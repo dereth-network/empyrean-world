@@ -1,0 +1,11 @@
+# Taste of Twilight
+
+The update of August 2000. It went live on 2000-08-08.
+New quests, as the wiki lists them: Baron's Amulet of Life Giving Quest; Skull of High Acolyte Quest.
+New places: Acolyte Towers; Arena (NPK); Arena (PK); New Lifestones & POI.
+
+The patch notes themselves are the original game's text, so they are linked here, not copied:
+
+- [The wiki's page for Taste of Twilight](https://wiki.dereth.network/wiki/Taste_of_Twilight)
+- [Announcements](https://wiki.dereth.network/wiki/Announcements_-_2000/08_-_Taste_of_Twilight)
+- [Release notes](https://wiki.dereth.network/wiki/Announcements_-_2000/08_-_Taste_of_Twilight#Release_Notes)

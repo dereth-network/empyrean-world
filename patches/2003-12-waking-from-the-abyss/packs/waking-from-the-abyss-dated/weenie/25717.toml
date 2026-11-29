@@ -1,0 +1,406 @@
+[[weenie]]
+class = 25717
+class_name = "guardnoir1"
+type = "Creature"
+prov = { from = "source", source = "ACE-World-16PY", revision = "v0.8.8", note = "named in the notes of 2003-12-waking-from-the-abyss (listed as new)" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 31
+ItemsCapacity = -1
+ContainersCapacity = -1
+Mass = 120
+ItemUseable = 32
+Level = 45
+ArmorType = 0
+PhysicsState = 6292504
+RadarBlipColor = 8
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+XpOverride = 4341
+
+[weenie.bool]
+Stuck = true
+AllowGive = true
+ReportCollisions = true
+Ethereal = false
+Attackable = false
+ReportCollisionsAsEnvironment = true
+AllowEdgeSlide = true
+AiImmobile = true
+
+[weenie.float]
+HeartbeatInterval = 5.0
+HeartbeatTimestamp = 0.0
+HealthRate = 0.16
+StaminaRate = 5.0
+ManaRate = 1.0
+ArmorModVsSlash = 0.9
+ArmorModVsPierce = 1.0
+ArmorModVsBludgeon = 1.1
+ArmorModVsCold = 0.4
+ArmorModVsFire = 0.4
+ArmorModVsAcid = 1.0
+ArmorModVsElectric = 0.6
+UseRadius = 3.0
+ResistSlash = 1.0
+ResistPierce = 1.0
+ResistBludgeon = 1.0
+ResistFire = 1.0
+ResistCold = 1.0
+ResistAcid = 1.0
+ResistElectric = 1.0
+ResistHealthBoost = 1.0
+ResistStaminaDrain = 1.0
+ResistStaminaBoost = 1.0
+ResistManaDrain = 1.0
+ResistManaBoost = 1.0
+ObviousRadarRange = 10.0
+ResistHealthDrain = 1.0
+
+[weenie.string]
+Name = "Guard Chandler Hammett"
+Sex = "Male"
+HeritageGroup = "Aluvian"
+Template = "Senior Guard"
+
+[weenie.did]
+Setup = 0x02000001
+MotionTable = 0x09000001
+SoundTable = 0x20000001
+CombatTable = 0x30000000
+Icon = 0x06001036
+
+[weenie.attribute]
+Strength = { init_level = 200 }
+Endurance = { init_level = 140 }
+Quickness = { init_level = 180 }
+Coordination = { init_level = 200 }
+Focus = { init_level = 90 }
+Self = { init_level = 90 }
+
+[weenie.vital]
+MaxHealth = { init_level = 125, current_level = 195 }
+MaxStamina = { init_level = 110, current_level = 250 }
+MaxMana = { init_level = 55, current_level = 145 }
+
+[weenie.skill]
+MeleeDefense = { sac = 2, init_level = 1, last_used_time = 1659.1890128516236 }
+MissileDefense = { sac = 2, init_level = 1, last_used_time = 1659.1890128516236 }
+UnarmedCombat = { sac = 2, init_level = 1, last_used_time = 1659.1890128516236 }
+CreatureEnchantment = { sac = 3, init_level = 400, last_used_time = 1659.1890128516236 }
+ItemEnchantment = { sac = 3, init_level = 400, last_used_time = 1659.1890128516236 }
+LifeMagic = { sac = 3, init_level = 400, last_used_time = 1659.1890128516236 }
+
+[weenie.body_part]
+Head = { d_type = 4, bh = 1, hlf = 0.33, hrf = 0.33, hlb = 0.33, hrb = 0.33 }
+Chest = { d_type = 4, bh = 2, hlf = 0.44, mlf = 0.17, hrf = 0.44, mrf = 0.17, hlb = 0.44, mlb = 0.17, hrb = 0.44, mrb = 0.17 }
+Abdomen = { d_type = 4, bh = 3, mlf = 0.17, mrf = 0.17, mlb = 0.17, mrb = 0.17 }
+UpperArm = { d_type = 4, bh = 1, hlf = 0.23, mlf = 0.03, hrf = 0.23, mrf = 0.03, hlb = 0.23, mlb = 0.03, hrb = 0.23, mrb = 0.03 }
+LowerArm = { d_type = 4, bh = 2, mlf = 0.3, mrf = 0.3, mlb = 0.3, mrb = 0.3 }
+Hand = { d_type = 4, d_val = 2, d_var = 0.75, bh = 2, mlf = 0.2, mrf = 0.2, mlb = 0.2, mrb = 0.2 }
+UpperLeg = { d_type = 4, bh = 3, mlf = 0.13, llf = 0.18, mrf = 0.13, lrf = 0.18, mlb = 0.13, llb = 0.18, mrb = 0.13, lrb = 0.18 }
+LowerLeg = { d_type = 4, bh = 3, llf = 0.6, lrf = 0.6, llb = 0.6, lrb = 0.6 }
+Foot = { d_type = 4, d_val = 2, d_var = 0.75, bh = 3, llf = 0.22, lrf = 0.22, llb = 0.22, lrb = 0.22 }
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 10870
+palette = 17
+shade = 0.7
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 118
+palette = 14
+shade = 1.0
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.06
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x13000094
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 2
+extent = 1.0
+message = "RoadsUndercoverAntius"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "RoadsUndercoverAntius"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "The guard listens intently as you explain what happened when you brought up the night of the attempted assassination.  \"Interesting discovery, %s. It seems as though Antius' suspicions could be well founded. We shall do our best to track Nuhmudira and ensure that she cannot harm Elysa ever again.\" For your efforts, Antius wants you well payed."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "I have been authorized to teach you the fourteen salvaging enhancements that have been crafted for learning the enhancement spells to the skill that Ciandra has created for all Isparians."
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 2
+extent = 1.0
+spell_id = 3499
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 3
+extent = 1.0
+spell_id = 3500
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 4
+extent = 1.0
+spell_id = 3501
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 5
+extent = 1.0
+spell_id = 3502
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 6
+extent = 1.0
+spell_id = 3503
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 7
+extent = 1.0
+spell_id = 3504
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 8
+extent = 1.0
+spell_id = 3505
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 9
+extent = 1.0
+spell_id = 3506
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 10
+extent = 1.0
+spell_id = 3507
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 11
+extent = 1.0
+spell_id = 3508
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 12
+extent = 1.0
+spell_id = 3509
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 13
+extent = 1.0
+spell_id = 3510
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 14
+extent = 1.0
+spell_id = 3511
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 15
+extent = 1.0
+spell_id = 3512
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 16
+delay = 2.0
+extent = 1.0
+message = "Thank you for your efforts, I will see that Antius is informed."
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 17
+extent = 1.0
+message = "RoadsUndercoverAntius"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "PoleNoir1PickUp"
+
+[[weenie.emote.action]]
+type = "TextDirect"
+extent = 1.0
+message = "You think, \"The guard was well-spoken and informative. He looked at me with a hint of surprise. He noticed the scroll case immediately and told me to hurry along to Dame Brinna. Apparently, this was what she was after. I'd never truly doubted it. A sense of pride and accomplishment fill me.\""
+
+[[weenie.emote.action]]
+type = "ForceMotion"
+order = 1
+extent = 1.0
+motion = 0x43000149
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 2
+delay = 1.0
+extent = 1.0
+motion = 0x13000095
+
+[[weenie.emote.action]]
+type = "TextDirect"
+order = 3
+delay = 3.5
+extent = 1.0
+message = "You think, \"I had the broken fishing pole...\""
+
+[[weenie.emote.action]]
+type = "ForceMotion"
+order = 4
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "ForceMotion"
+order = 5
+delay = 1.0
+extent = 1.0
+motion = 0x1300004C
+
+[[weenie.emote.action]]
+type = "TextDirect"
+order = 6
+delay = 0.5
+extent = 1.0
+message = "You think, \"...the bandit mask...\""
+
+[[weenie.emote.action]]
+type = "ForceMotion"
+order = 7
+delay = 1.0
+extent = 1.0
+motion = 0x1300004C
+
+[[weenie.emote.action]]
+type = "TextDirect"
+order = 8
+delay = 0.5
+extent = 1.0
+message = "You think, \"...and the scroll case...\""
+
+[[weenie.emote.action]]
+type = "ForceMotion"
+order = 9
+delay = 1.0
+extent = 1.0
+motion = 0x1300004C
+
+[[weenie.emote.action]]
+type = "TextDirect"
+order = 10
+delay = 0.5
+extent = 1.0
+message = "You think, \"...and the signed confession.\""
+
+[[weenie.emote.action]]
+type = "ForceMotion"
+order = 11
+delay = 0.5
+extent = 1.0
+motion = 0x420000F9
+
+[[weenie.emote.action]]
+type = "TextDirect"
+order = 12
+delay = 2.0
+extent = 1.0
+message = "You think, \"I suddenly realized that I was acting very foolish. I realized I didn't care. I was sure to make out like a bandit, the irony of that thought didn't escape me...\""
+
+[[weenie.emote.action]]
+type = "ForceMotion"
+order = 13
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "ForceMotion"
+order = 14
+delay = 0.5
+extent = 1.0
+motion = 0x13000089
+
+[[weenie.emote.action]]
+type = "TextDirect"
+order = 15
+delay = 1.5
+extent = 1.0
+message = "You think, \"This holiday season would bring me better gifts than I'd ever seen before, but something was missing. I didn't feel like I'd put the entire matter to rest.\""
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "RoadsUndercoverAntius"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "PoleNoir1PickUp"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "PoleNoir1PickUp"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Hail friend, perhaps you haven't seen the signs in the capital cities. We've been asked to assist in an investigation. Dame Brinna O'Shea is handling the proceedings..."
+
+[[weenie.emote.action]]
+type = "ForceMotion"
+order = 1
+delay = 2.0
+extent = 1.0
+motion = 0x1300008B
+
+[[weenie.emote.action]]
+type = "TextDirect"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "You think, \"The guard went on. This was beginning to look like an interesting proposition. The capital cities, eh. Who knows maybe they'd provide me with a little insight. I weighed the possibilities and thought about visiting this Dame. But first I needed to find out where she was hiding. The sign in the capital cities was my only clue.\""

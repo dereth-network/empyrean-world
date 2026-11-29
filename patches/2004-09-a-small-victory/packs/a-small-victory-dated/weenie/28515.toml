@@ -1,0 +1,2036 @@
+[[weenie]]
+class = 28515
+class_name = "captainkrank"
+type = "Creature"
+prov = { from = "source", source = "ACE-World-16PY", revision = "v0.8.8", note = "named in the notes of 2004-09-a-small-victory (listed as new)" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 5
+PaletteTemplate = 17
+ItemsCapacity = -1
+ContainersCapacity = -1
+Mass = 120
+ItemUseable = 32
+Level = 155
+ArmorType = 0
+PhysicsState = 6292504
+RadarBlipColor = 8
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+XpOverride = 17763
+
+[weenie.bool]
+Stuck = true
+AllowGive = true
+ReportCollisions = true
+Ethereal = false
+Attackable = false
+ReportCollisionsAsEnvironment = true
+AllowEdgeSlide = true
+AiImmobile = true
+
+[weenie.float]
+HeartbeatInterval = 5.0
+HeartbeatTimestamp = 0.0
+HealthRate = 0.16
+StaminaRate = 5.0
+ManaRate = 1.0
+Shade = 0.5
+ArmorModVsSlash = 0.9
+ArmorModVsPierce = 1.0
+ArmorModVsBludgeon = 1.1
+ArmorModVsCold = 0.4
+ArmorModVsFire = 0.4
+ArmorModVsAcid = 1.0
+ArmorModVsElectric = 0.6
+UseRadius = 3.0
+ResistSlash = 1.0
+ResistPierce = 1.0
+ResistBludgeon = 1.0
+ResistFire = 1.0
+ResistCold = 1.0
+ResistAcid = 1.0
+ResistElectric = 1.0
+ResistHealthBoost = 1.0
+ResistStaminaDrain = 1.0
+ResistStaminaBoost = 1.0
+ResistManaDrain = 1.0
+ResistManaBoost = 1.0
+ObviousRadarRange = 10.0
+ResistHealthDrain = 1.0
+
+[weenie.string]
+Name = "Captain K'rank"
+
+[weenie.did]
+Setup = 0x02000A0B
+MotionTable = 0x09000006
+SoundTable = 0x2000000A
+CombatTable = 0x30000003
+PaletteBase = 0x040010C6
+ClothingBase = 0x10000498
+Icon = 0x06001037
+
+[weenie.attribute]
+Strength = { init_level = 400 }
+Endurance = { init_level = 360 }
+Quickness = { init_level = 350 }
+Coordination = { init_level = 420 }
+Focus = { init_level = 250 }
+Self = { init_level = 270 }
+
+[weenie.vital]
+MaxHealth = { init_level = 200, current_level = 380 }
+MaxStamina = { init_level = 100, current_level = 460 }
+MaxMana = { init_level = 40, current_level = 310 }
+
+[weenie.skill]
+MeleeDefense = { sac = 2, init_level = 2, last_used_time = 2035.0444620719486 }
+MissileDefense = { sac = 2, init_level = 2, last_used_time = 2035.0444620719486 }
+UnarmedCombat = { sac = 2, init_level = 2, last_used_time = 2035.0444620719486 }
+
+[weenie.body_part]
+Head = { d_type = 4, bh = 1, hlf = 0.33, hrf = 0.33, hlb = 0.33, hrb = 0.33 }
+Chest = { d_type = 4, bh = 2, hlf = 0.44, mlf = 0.17, hrf = 0.44, mrf = 0.17, hlb = 0.44, mlb = 0.17, hrb = 0.44, mrb = 0.17 }
+Abdomen = { d_type = 4, bh = 3, mlf = 0.17, mrf = 0.17, mlb = 0.17, mrb = 0.17 }
+UpperArm = { d_type = 4, bh = 1, hlf = 0.23, mlf = 0.03, hrf = 0.23, mrf = 0.03, hlb = 0.23, mlb = 0.03, hrb = 0.23, mrb = 0.03 }
+LowerArm = { d_type = 4, bh = 2, mlf = 0.3, mrf = 0.3, mlb = 0.3, mrb = 0.3 }
+Hand = { d_type = 4, d_val = 2, d_var = 0.75, bh = 2, mlf = 0.2, mrf = 0.2, mlb = 0.2, mrb = 0.2 }
+UpperLeg = { d_type = 4, bh = 3, mlf = 0.13, llf = 0.18, mrf = 0.13, lrf = 0.18, mlb = 0.13, llb = 0.18, mrb = 0.13, lrb = 0.18 }
+LowerLeg = { d_type = 4, bh = 3, llf = 0.6, lrf = 0.6, llb = 0.6, lrb = 0.6 }
+Foot = { d_type = 4, d_val = 2, d_var = 0.75, bh = 3, llf = 0.22, lrf = 0.22, llb = 0.22, lrb = 0.22 }
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 28499
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 2
+extent = 1.0
+message = "EnterBurunCatacombs"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+extent = 1.0
+message = "Toberik, you crazy hoktor! Well Isparian, it appears as though you brought this report to me in good time. Toberik means to detain Morgluuk's brother, Torgluuk, so that we can face just the one brother. The plan is not without trouble though. We have managed to learn much from the blueprints that we obtained from the Burun fortress in the Blackmire Swamp."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 4
+delay = 0.5
+extent = 1.0
+message = "Currently, we believe that the best course of action is to approach the fortress from their north. The walls are weaker there, it appears as though the Renegade builders have been spending more time trying to discern the goals of the Burun and not enough on shoring up their work."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 5
+delay = 2.0
+extent = 1.0
+message = "This will not be a simple fight. We will need you to be quick and efficient in your assault. We Lugians will assist the Tumeroks of Marae Lassel in laying an assault against one of the Renegade fortresses to provide you a small amount of assistance."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 6
+delay = 2.0
+extent = 1.0
+message = "Once you break the walls down, you will need to enter the catacombs that the Burun have built beneath the fortress. Find your way through and defeat Morgluuk. He is very strong, there may be ways to weaken him without facing him... I would advise trying to find a way to weaken him before assaulting him directly."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 7
+delay = 0.5
+extent = 1.0
+message = "Captain K'rank says \"Good luck to you, %tn!\""
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 28488
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 2
+extent = 1.0
+message = "MorgluukKiller"
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 28487
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqEvent"
+order = 2
+extent = 1.0
+message = "EventHeadMorgluukLinvak"
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 28523
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "Incredible work. You've done a remarkable job in collecting these specimens. I can see that you spent a good deal of time collecting these at the Ma--in the wilderness! Great work! As promised, you are deserving of a fair reward."
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 3
+extent = 1.0
+message = "KrankCollectionArmoredillo"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 4
+extent = 1.0
+message = "KrankQuest"
+
+[[weenie.emote.action]]
+type = "AwardXP"
+order = 5
+extent = 1.0
+amount_64 = 150000
+hero_xp_64 = 0
+
+[[weenie.emote.action]]
+type = "Give"
+order = 6
+extent = 1.0
+destination_type = 0
+weenie_class_id = 28452
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Give"
+order = 7
+extent = 1.0
+destination_type = 0
+weenie_class_id = 28454
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Give"
+order = 8
+extent = 1.0
+destination_type = 0
+weenie_class_id = 28453
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Give"
+order = 9
+extent = 1.0
+destination_type = 0
+weenie_class_id = 27320
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Give"
+order = 10
+extent = 1.0
+destination_type = 0
+weenie_class_id = 27327
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Give"
+order = 11
+extent = 1.0
+destination_type = 0
+weenie_class_id = 27323
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Give"
+order = 12
+extent = 1.0
+destination_type = 0
+weenie_class_id = 20630
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 13
+extent = 1.0
+message = "Come back tomorrow, I might have more work for you then."
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 14
+extent = 1.0
+message = "KrankQuest"
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 28518
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "These are wonderful finds. I'm going to see that these find their way into our sages hands as quickly as possible. For now, I must get you your reward."
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 3
+extent = 1.0
+message = "KrankCollectionGolem"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 4
+extent = 1.0
+message = "KrankQuest"
+
+[[weenie.emote.action]]
+type = "AwardXP"
+order = 5
+extent = 1.0
+amount_64 = 150000
+hero_xp_64 = 0
+
+[[weenie.emote.action]]
+type = "Give"
+order = 6
+extent = 1.0
+destination_type = 0
+weenie_class_id = 28452
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Give"
+order = 7
+extent = 1.0
+destination_type = 0
+weenie_class_id = 28454
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Give"
+order = 8
+extent = 1.0
+destination_type = 0
+weenie_class_id = 28453
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Give"
+order = 9
+extent = 1.0
+destination_type = 0
+weenie_class_id = 27320
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Give"
+order = 10
+extent = 1.0
+destination_type = 0
+weenie_class_id = 27327
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Give"
+order = 11
+extent = 1.0
+destination_type = 0
+weenie_class_id = 27323
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Give"
+order = 12
+extent = 1.0
+destination_type = 0
+weenie_class_id = 20630
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 13
+extent = 1.0
+message = "Come back tomorrow, I might have more work for you then."
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 14
+extent = 1.0
+message = "KrankQuest"
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 28519
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "Nasty smell coming from this crate. You must have freshly killed the majority of these creatures. Your efforts should not go unrewarded and to prove that we Lugian's are as noble as we claim, I offer you these."
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 3
+extent = 1.0
+message = "KrankCollectionSclavus"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 4
+extent = 1.0
+message = "KrankQuest"
+
+[[weenie.emote.action]]
+type = "AwardXP"
+order = 5
+extent = 1.0
+amount_64 = 150000
+hero_xp_64 = 0
+
+[[weenie.emote.action]]
+type = "Give"
+order = 6
+extent = 1.0
+destination_type = 0
+weenie_class_id = 28452
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Give"
+order = 7
+extent = 1.0
+destination_type = 0
+weenie_class_id = 28454
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Give"
+order = 8
+extent = 1.0
+destination_type = 0
+weenie_class_id = 28453
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Give"
+order = 9
+extent = 1.0
+destination_type = 0
+weenie_class_id = 27320
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Give"
+order = 10
+extent = 1.0
+destination_type = 0
+weenie_class_id = 27327
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Give"
+order = 11
+extent = 1.0
+destination_type = 0
+weenie_class_id = 27323
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Give"
+order = 12
+extent = 1.0
+destination_type = 0
+weenie_class_id = 20630
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 13
+extent = 1.0
+message = "Come back tomorrow, I might have more work for you then."
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 14
+extent = 1.0
+message = "KrankQuest"
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 28525
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "I offer you my thanks and the small tokens that I shall give you in a moment. The information contained in this missive may one day save a great many lives."
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 3
+extent = 1.0
+message = "KrankDeliveryMacNiall"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 4
+extent = 1.0
+message = "KrankQuest"
+
+[[weenie.emote.action]]
+type = "AwardXP"
+order = 5
+extent = 1.0
+amount_64 = 50000
+hero_xp_64 = 0
+
+[[weenie.emote.action]]
+type = "Give"
+order = 6
+extent = 1.0
+destination_type = 0
+weenie_class_id = 2458
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Give"
+order = 7
+extent = 1.0
+destination_type = 0
+weenie_class_id = 2458
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Give"
+order = 8
+extent = 1.0
+destination_type = 0
+weenie_class_id = 2470
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Give"
+order = 9
+extent = 1.0
+destination_type = 0
+weenie_class_id = 2470
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Give"
+order = 10
+extent = 1.0
+destination_type = 0
+weenie_class_id = 2461
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Give"
+order = 11
+extent = 1.0
+destination_type = 0
+weenie_class_id = 2461
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 12
+extent = 1.0
+message = "Come back tomorrow, I might have more work for you then."
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 13
+extent = 1.0
+message = "KrankQuest"
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 28517
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "Gorak must have been pleased to see the axe, he overpaid. I'll make sure that this finds its way to him in a future payment. You've been a great help, please take this with my thanks."
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 3
+extent = 1.0
+message = "KrankDeliveryDryreach"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 4
+extent = 1.0
+message = "KrankQuest"
+
+[[weenie.emote.action]]
+type = "AwardXP"
+order = 5
+extent = 1.0
+amount_64 = 50000
+hero_xp_64 = 0
+
+[[weenie.emote.action]]
+type = "Give"
+order = 6
+extent = 1.0
+destination_type = 0
+weenie_class_id = 2458
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Give"
+order = 7
+extent = 1.0
+destination_type = 0
+weenie_class_id = 2458
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Give"
+order = 8
+extent = 1.0
+destination_type = 0
+weenie_class_id = 2470
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Give"
+order = 9
+extent = 1.0
+destination_type = 0
+weenie_class_id = 2470
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Give"
+order = 10
+extent = 1.0
+destination_type = 0
+weenie_class_id = 2461
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Give"
+order = 11
+extent = 1.0
+destination_type = 0
+weenie_class_id = 2461
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 12
+extent = 1.0
+message = "Come back tomorrow, I might have more work for you then."
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 13
+extent = 1.0
+message = "KrankQuest"
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 28524
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "Olcris is sure to have been up to something no good. I'll have a scholar look over this missive as soon as I take care of your reward."
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 3
+extent = 1.0
+message = "KrankDeliveryStonehold"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 4
+extent = 1.0
+message = "KrankQuest"
+
+[[weenie.emote.action]]
+type = "AwardXP"
+order = 5
+extent = 1.0
+amount_64 = 50000
+hero_xp_64 = 0
+
+[[weenie.emote.action]]
+type = "Give"
+order = 6
+extent = 1.0
+destination_type = 0
+weenie_class_id = 2458
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Give"
+order = 7
+extent = 1.0
+destination_type = 0
+weenie_class_id = 2458
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Give"
+order = 8
+extent = 1.0
+destination_type = 0
+weenie_class_id = 2470
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Give"
+order = 9
+extent = 1.0
+destination_type = 0
+weenie_class_id = 2470
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Give"
+order = 10
+extent = 1.0
+destination_type = 0
+weenie_class_id = 2461
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Give"
+order = 11
+extent = 1.0
+destination_type = 0
+weenie_class_id = 2461
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 12
+extent = 1.0
+message = "Come back tomorrow, I might have more work for you then."
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 13
+extent = 1.0
+message = "KrankQuest"
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 28527
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "Ugh! That was rather heavy, you could have warned me before just tossing into my arms like that. Cripes! Nonetheless, you did as I asked, so you are deserving of a fair reward. Here, take these."
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 3
+extent = 1.0
+message = "KrankDeliveryWaiJhou"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 4
+extent = 1.0
+message = "KrankQuest"
+
+[[weenie.emote.action]]
+type = "AwardXP"
+order = 5
+extent = 1.0
+amount_64 = 50000
+hero_xp_64 = 0
+
+[[weenie.emote.action]]
+type = "Give"
+order = 6
+extent = 1.0
+destination_type = 0
+weenie_class_id = 2458
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Give"
+order = 7
+extent = 1.0
+destination_type = 0
+weenie_class_id = 2458
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Give"
+order = 8
+extent = 1.0
+destination_type = 0
+weenie_class_id = 2470
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Give"
+order = 9
+extent = 1.0
+destination_type = 0
+weenie_class_id = 2470
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Give"
+order = 10
+extent = 1.0
+destination_type = 0
+weenie_class_id = 2461
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Give"
+order = 11
+extent = 1.0
+destination_type = 0
+weenie_class_id = 2461
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 12
+extent = 1.0
+message = "Come back tomorrow, I might have more work for you then."
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 13
+extent = 1.0
+message = "KrankQuest"
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 2
+extent = 1.0
+message = "SpokeToLugianSpy"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "SpokeToLugianSpy"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "KrankMorgluuk"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "MorgluukKiller"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "Captain K'rank says, \"Hail %tn.\""
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "I see that you have returned to shatter the morale of the Burun again. Your efforts continue to assist our people in lessening the threat these creatures pose. Here are your rewards."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 2
+extent = 1.0
+destination_type = 0
+weenie_class_id = 28455
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Give"
+order = 3
+extent = 1.0
+destination_type = 0
+weenie_class_id = 28470
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 4
+delay = 0.5
+extent = 1.0
+message = "The key will open whichever chest you choose in that room. Each chest should clearly display what it holds."
+
+[[weenie.emote.action]]
+type = "AwardNoShareXP"
+order = 5
+extent = 1.0
+amount_64 = 1500000
+hero_xp_64 = 0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 6
+extent = 1.0
+message = "That is all that I have to give."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 7
+extent = 1.0
+message = "Captain K'rank says, \"Thank you again for your efforts, %tn.\""
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "MorgluukKiller@01"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "Captain K'rank says, \"Hail %tn.\""
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Again you take the head of the Burun leader, Morgluuk. You are surely a hero to all. As we have already placed the creatures head outside of the city in your honor, this one will be turned into a trophy that you can display with honor."
+
+[[weenie.emote.action]]
+type = "LocalBroadcast"
+order = 2
+message = "%tn has defeated Morgluuk and received a glorious reward for their efforts."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 3
+extent = 1.0
+destination_type = 0
+weenie_class_id = 28451
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 4
+delay = 1.0
+extent = 1.0
+message = "You should also be able to draw your rewards from the High Queen's treasure as well. Here take this key and this gem."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 5
+extent = 1.0
+destination_type = 0
+weenie_class_id = 28455
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Give"
+order = 6
+extent = 1.0
+destination_type = 0
+weenie_class_id = 28470
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 7
+extent = 1.0
+message = "As you know, this key opens whichever chest you choose within that room. You are due just another small token, %tn."
+
+[[weenie.emote.action]]
+type = "AwardNoShareXP"
+order = 8
+extent = 1.0
+amount_64 = 5000000
+hero_xp_64 = 0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 9
+extent = 1.0
+message = "That is all I have to give."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 10
+extent = 1.0
+message = "Captain K'rank says, \"You are a hero to us all, %tn.\""
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "KrankMorgluuk"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "You come have to aid us, no? Well then, let me see what I have for you."
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 1
+extent = 1.0
+message = "KrankQuest"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "KrankQuest"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+delay = 1.0
+extent = 1.0
+message = "Captain K'rank says, \"Ah, you said your name was %tn, yes? Well it appears as though you've been here recently as your name appears in my notes. We're trying not to overwork you too much, so please finish up what we asked of you and then take some time for yourself. Come back to me tomorrow and I'll see what I can have you do.\""
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "KrankCollectionArmoredillo"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "No, it looks like you helped us with this one."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "KrankCollectionGolem"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "No, it looks like you helped us with this one."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "KrankCollectionSclavus"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "No, it looks like you helped us with this one."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "KrankDeliveryMacNiall"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "No, it looks like you helped us with this one."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "KrankDeliveryDryReach"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "No, it looks like you helped us with this one."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "KrankDeliveryStonehold"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "No, it looks like you helped us with this one."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "KrankDeliveryWaiJhou"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "No, it looks like you helped us with this one."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "KrankMorgluuk"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You've familiar blood on your armor. It is the blood of our brothers who succumbed to the way of the Virindi. Is it possible that you have found Toberik? Quickly, if have news from him let me see it."
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 1
+extent = 1.0
+message = "KrankMorgluuk"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "MorgluukKiller"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Filthy creatures these Burun. As promised you are to be rewarded for your efforts."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 28455
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Give"
+order = 2
+extent = 1.0
+destination_type = 0
+weenie_class_id = 28470
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+delay = 0.5
+extent = 1.0
+message = "The key will open whichever chest you choose in that room. Each chest should clearly display what it holds."
+
+[[weenie.emote.action]]
+type = "AwardNoShareXP"
+order = 4
+extent = 1.0
+amount_64 = 1500000
+hero_xp_64 = 0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 5
+extent = 1.0
+message = "That is all that I have to give."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 6
+extent = 1.0
+message = "Captain K'rank says, \"Thank you again for your efforts, %tn.\""
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "MorgluukKiller@01"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "A brave warrior who has continued our efforts to crush the morale of the Burun and the renegades. You have done well. Here take this and display it proudly."
+
+[[weenie.emote.action]]
+type = "LocalBroadcast"
+order = 1
+message = "%tn has defeated Morgluuk and received a glorious reward for their efforts."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 2
+extent = 1.0
+destination_type = 0
+weenie_class_id = 28451
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+extent = 1.0
+message = "The High Queen also wishes you to take a small reward from her coffers. Take these."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 4
+extent = 1.0
+destination_type = 0
+weenie_class_id = 28455
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Give"
+order = 5
+extent = 1.0
+destination_type = 0
+weenie_class_id = 28470
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 6
+delay = 0.5
+extent = 1.0
+message = "The key will open whichever chest you choose within the treasure room to which the gem brings you."
+
+[[weenie.emote.action]]
+type = "AwardNoShareXP"
+order = 7
+extent = 1.0
+amount_64 = 5000000
+hero_xp_64 = 0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 8
+extent = 1.0
+message = "That is all that I have to give."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 9
+extent = 1.0
+message = "Captain K'rank says, \"Thank you again for your efforts, %tn.\""
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "SpokeToLugianSpy"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "Hail Isparian, I am sorry if I appear preoccupied. I am waiting on a very important report from a spy working amongst the Renegades. His report from the Renegade fortress in the Direlands is overdue and we have seen an increase in the number of camps surrounding the fortress. I should not bother you with such concerns."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "You have come to aid us, no? Well then, let me see what I have for you."
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 2
+extent = 1.0
+message = "KrankQuest"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "KrankQuest"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "Captain K'rank seems to consult some notes."
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 1
+extent = 1.0
+motion = 0x10000052
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "Let me see what I have for you."
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 3
+extent = 1.0
+message = "KrankyQuests"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "KrankCollectionArmoredillo"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "Here is one. We are collecting information of the varying hides of the Armoredillos. We're looking into ways to create layered armor from their hides that would afford better than usual protection against all different forms of damage. Here take this."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 28510
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 2
+extent = 1.0
+message = "KrankCollectionArmoredillo"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 3
+extent = 1.0
+message = "KrankQuest"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 4
+delay = 2.0
+extent = 1.0
+message = "Put the specimens in this sack in the following order, no need to write this down, we've already listed the order on the outside of the sack. I'm just making sure that you've been told as well. Small armoredillo hide, followed by the regular hide, the large hide, then the sturdy hide and lastly the plate armoredillo hide. When you have filled the sack return it to me for a handsome reward of no less than five items. Hurry along now."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "KrankCollectionGolem"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "This one should prove interesting. Our sages are interested in the geomancy that makes the Golems 'live'. We need specimens of the Golem's hearts to continue our study. Since we're used to working with stones it comes as no surprise that we are specifically interested in the different stone and mineral golems. Take this."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 28500
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 2
+extent = 1.0
+message = "KrankCollectionGolem"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 3
+extent = 1.0
+message = "KrankQuest"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 4
+delay = 2.0
+extent = 1.0
+message = "Put the specimens in corresponding collection slots. They are listed on the front of the crate for easy reference. Just to be clear however, I will tell you the order they should be collected in. First collect a granite heart, followed by iron, copper, obsidian, gold and finally a diamond heart. Then return to me with the full crate."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "KrankCollectionSclavus"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "A little less sanitary than other collections, but no less important. Recent findings by Isparian adventurers, the High Queen, Lugian Sages and Tumerok Mystics, has resulted in a wide-spread belief that the Sclavus are an amalgam of creatures. Yes, this was first proffered forth by other more notable scholars, but even the recent findings are still full of conjecture. Perhaps the Sclavus that live today are just an evolutionary product of that first race. Whatever the case we need samples to continue our studies."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 28506
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 2
+extent = 1.0
+message = "KrankCollectionSclavus"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 3
+extent = 1.0
+message = "KrankQuest"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 4
+delay = 2.0
+extent = 1.0
+message = "Inside the crate you'll find several bags labeled for the different body parts that are commonly harvested from the Sclavus. You should collect the specimens in the following order and then place them into the bags in the crate. The outside of the crate also has the order listed. But I want to make certain that I have done my best to inform you of your duty. Collect the small hide of the creature first, followed by the normal sized hide, the large hide and lastly add the tongue. When you have collected these four parts bring them back to me and I will give you a nice reward of no less than five items."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "KrankDeliveryMacNiall"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Not long ago I met a rugged traveler from the Island town of MacNiall's Freehold. This savvy traveler struck an efficacious deal with me, one that I intend to uphold as best I can. I'm to deliver a collection of treated herbs to him in exchange for some information that he has been collecting for me. If you're so disposed to assisting me, bring these herbs to MacNiall and return to me with the missive that he supplies you."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 28521
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 2
+extent = 1.0
+message = "KrankDeliveryMacNiall"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 3
+extent = 1.0
+message = "KrankQuest"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 4
+delay = 1.0
+extent = 1.0
+message = "Be swift, MacNiall's information is very important to our cause of unity. Hurry along now."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "KrankDeliveryDryreach"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "An old friend of mine, Gorak, was sent to support the besieged town at Dryreach. Unfortunately, Gorak was sent to the beleaguered city before he had time to pick up his new axe. If you'd be so kind to deliver the axe and collect payment from Gorak for the work, I am certain that I can muster a small reward for you."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 28528
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 2
+extent = 1.0
+message = "KrankDeliveryDryreach"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 3
+extent = 1.0
+message = "KrankQuest"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 4
+delay = 2.0
+extent = 1.0
+message = "Please, hurry. Every moment that Gorak is without his axe is another that the townsfolk of Dryreach live in danger of invasion."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "KrankDeliveryStonehold"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "Though many believe that we Lugian's have either thrown our lot in with High Queen Elysa or with that traitorous dog, Muldaveus."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+extent = 1.0
+message = "Captain K'rank spits."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "Excuse me... That belief is untrue. Some Lugians actually struck out on their own when Nuhmudira was claiming that she desired to create a grand place of learning. One such Lugian, Olcris, joined with Nuhmudira and started acting very strangely. Well... my reach isn't so short that I don't have eyes on him. In fact, I have a contact at the Beach Fort that keeps up with all his comings and goings at Stonehold. His price is steep, but we honor his price. His name is Feruza ibn Salaq and his price is here."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 3
+extent = 1.0
+destination_type = 0
+weenie_class_id = 28522
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 4
+extent = 1.0
+message = "KrankDeliveryStonehold"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 5
+extent = 1.0
+message = "KrankQuest"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 6
+delay = 2.0
+extent = 1.0
+message = "It's a small price to pay someone for such important information. Feruza's reports and return them to me for a fair reward."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "KrankDeliveryWaiJhou"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "I am certain that you're aware that we assisted in the reclamation and restoration process of Wai Jhou, yes? I was never given to trying to make a swamp city better. Honestly, it's in a swamp. They'll be lucky if that town doesn't fall down, sink into the swamp, then burn and sink into the swamp before a real city thrives there. I'm sorry, got a little off topic. We have a worker stationed there, Kreavon."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "Kreavon is responsible for collecting minerals, they can get quite heavy over time. We've crafted this wheelcart for his use. Would you mind brining it to him?"
+
+[[weenie.emote.action]]
+type = "Give"
+order = 2
+extent = 1.0
+destination_type = 0
+weenie_class_id = 28526
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 3
+extent = 1.0
+message = "KrankDeliveryWaiJhou"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 4
+extent = 1.0
+message = "KrankQuest"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 5
+delay = 0.5
+extent = 1.0
+message = "Wait for Kreavon to fill the cart, then return it to me for a fair reward."
+
+[[weenie.emote]]
+category = "EventSuccess"
+probability = 1.0
+quest = "EventHeadMorgluukLinvak"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "MorgluukKiller@01"
+
+[[weenie.emote]]
+category = "EventFailure"
+probability = 1.0
+quest = "EventHeadMorgluukLinvak"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "Captain K'rank exclaims, %tn, \"You have killed the Burun leader, Morgluuk!\""
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "This head is proof of what you have done. All should know your name."
+
+[[weenie.emote.action]]
+type = "WorldBroadcast"
+order = 2
+extent = 1.0
+message = "%tn has slain Morgluuk and returned his head to the Lugian capital of Linvak Tukal. There it is to be placed on a pike as a symbol of victory for the Isparian, Lugian and Tumerok people and a symbol of defeat for the Burun that threaten our way of life. Huzzah, %tn!"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 3
+extent = 1.0
+message = "MorgluukKiller"
+
+[[weenie.emote.action]]
+type = "StartEvent"
+order = 4
+extent = 1.0
+message = "EventHeadMorgluukLinvak"
+
+[[weenie.emote.action]]
+type = "StopEvent"
+order = 5
+extent = 1.0
+message = "EventKivikLirMorgluukAlive"
+
+[[weenie.emote.action]]
+type = "StartEvent"
+order = 6
+extent = 1.0
+message = "EventKivikLirMorgluukDead"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 7
+delay = 1.0
+extent = 1.0
+message = "You must be rewarded for your efforts."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 8
+extent = 1.0
+destination_type = 0
+weenie_class_id = 28455
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Give"
+order = 9
+extent = 1.0
+destination_type = 0
+weenie_class_id = 28470
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 10
+delay = 1.0
+extent = 1.0
+message = "The portal gem will take you into the High Queen's Vault. There you will find many chests that house treasures and weaponry that has been worked on by the finest smiths in the land."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 11
+extent = 1.0
+message = "Captain K'rank says, \"Take your gift and use it well, %tn. You are deserved of much praise in this victory.\""
+
+[[weenie.emote.action]]
+type = "AwardNoShareXP"
+order = 12
+extent = 1.0
+amount_64 = 5000000
+hero_xp_64 = 0
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 13
+extent = 1.0
+message = "Captain K'rank says, \"That is the final reward I have for you. You have become a hero to all of Dereth, %tn. I shall never forget your name or your deeds.\""
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.143
+quest = "KrankyQuests"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "KrankCollectionArmoredillo"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.286
+quest = "KrankyQuests"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "KrankCollectionGolem"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.429
+quest = "KrankyQuests"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "KrankCollectionSclavus"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.571
+quest = "KrankyQuests"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "KrankDeliveryMacNiall"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.714
+quest = "KrankyQuests"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "KrankDeliveryStonehold"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.857
+quest = "KrankyQuests"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "KrankDeliveryDryreach"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "KrankyQuests"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "KrankDeliveryWaiJhou"

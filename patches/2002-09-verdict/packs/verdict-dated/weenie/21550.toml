@@ -1,0 +1,125 @@
+[[weenie]]
+class = 21550
+class_name = "wispstasis"
+type = "Creature"
+prov = { from = "source", source = "ACE-World-16PY", revision = "v0.8.8", note = "named in the notes of 2002-09-verdict (listed as new)" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 20
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 1
+Level = 95
+ArmorType = 0
+CombatMode = 2
+TargetingTactic = 9
+PhysicsState = 1032
+ShowableOnRadar = 4
+XpOverride = 28665
+
+[weenie.bool]
+Stuck = true
+AiUsesMana = true
+IgnoreCollisions = false
+ReportCollisions = true
+Ethereal = false
+NoCorpse = true
+NeverFailCasting = true
+
+[weenie.float]
+HeartbeatInterval = 5.0
+HeartbeatTimestamp = 0.0
+HealthRate = 0.4
+StaminaRate = 5.0
+ManaRate = 1.0
+ArmorModVsSlash = 1.0
+ArmorModVsPierce = 0.84
+ArmorModVsBludgeon = 0.84
+ArmorModVsCold = 10.0
+ArmorModVsFire = 2.56
+ArmorModVsAcid = 2.56
+ArmorModVsElectric = 0.84
+VisualAwarenessRange = 30.0
+PowerupTime = 1.0
+ChargeSpeed = 1.0
+DefaultScale = 1.3
+ResistSlash = 1.0
+ResistPierce = 0.9
+ResistBludgeon = 0.9
+ResistFire = 0.3
+ResistCold = 0.0
+ResistAcid = 0.3
+ResistElectric = 0.9
+ResistHealthBoost = 1.0
+ResistStaminaDrain = 1.0
+ResistStaminaBoost = 1.0
+ResistManaDrain = 1.0
+ResistManaBoost = 1.0
+AiUseMagicDelay = 3.0
+ObviousRadarRange = 10.0
+ResistHealthDrain = 1.0
+
+[weenie.string]
+Name = "Stasis Wisp"
+
+[weenie.did]
+Setup = 0x02000A29
+MotionTable = 0x0900008F
+SoundTable = 0x20000049
+CombatTable = 0x30000000
+Icon = 0x0600207C
+DeathTreasureType = 0x000001CC
+
+[weenie.attribute]
+Strength = { init_level = 120 }
+Endurance = { init_level = 150 }
+Quickness = { init_level = 300 }
+Coordination = { init_level = 250 }
+Focus = { init_level = 210 }
+Self = { init_level = 210 }
+
+[weenie.vital]
+MaxHealth = { init_level = 150, current_level = 225 }
+MaxStamina = { init_level = 200, current_level = 350 }
+MaxMana = { init_level = 100, current_level = 310 }
+
+[weenie.skill]
+MeleeDefense = { sac = 3, init_level = 275, last_used_time = 1314.4775997595361 }
+MissileDefense = { sac = 3, init_level = 370, last_used_time = 1314.4775997595361 }
+UnarmedCombat = { sac = 3, init_level = 212, last_used_time = 1314.4775997595361 }
+ArcaneLore = { sac = 3, init_level = 300, last_used_time = 1314.4775997595361 }
+MagicDefense = { sac = 3, init_level = 215, last_used_time = 1314.4775997595361 }
+Deception = { sac = 3, init_level = 100, last_used_time = 1314.4775997595361 }
+Run = { sac = 3, init_level = 50, last_used_time = 1314.4775997595361 }
+CreatureEnchantment = { sac = 3, init_level = 150, last_used_time = 1314.4775997595361 }
+LifeMagic = { sac = 3, init_level = 150, last_used_time = 1314.4775997595361 }
+WarMagic = { sac = 3, init_level = 150, last_used_time = 1314.4775997595361 }
+
+[weenie.body_part]
+Head = { d_type = 8, d_val = 50, d_var = 0.5, base_armor = 50, armor_vs_slash = 50, armor_vs_pierce = 42, armor_vs_bludgeon = 42, armor_vs_cold = 500, armor_vs_fire = 128, armor_vs_acid = 128, armor_vs_electric = 42, bh = 1, hlf = 0.2, mlf = 0.2, llf = 0.2, hrf = 0.2, mrf = 0.2, lrf = 0.2, hlb = 0.2, mlb = 0.2, llb = 0.2, hrb = 0.2, mrb = 0.2, lrb = 0.2 }
+Torso = { d_type = 16, base_armor = 50, armor_vs_slash = 50, armor_vs_pierce = 42, armor_vs_bludgeon = 42, armor_vs_cold = 500, armor_vs_fire = 128, armor_vs_acid = 128, armor_vs_electric = 42, bh = 2, hlf = 0.4, mlf = 0.4, llf = 0.4, hrf = 0.4, mrf = 0.4, lrf = 0.4, hlb = 0.4, mlb = 0.4, llb = 0.4, hrb = 0.4, mrb = 0.4, lrb = 0.4 }
+Tail = { d_type = 16, d_val = 5, d_var = 0.75, base_armor = 50, armor_vs_slash = 50, armor_vs_pierce = 42, armor_vs_bludgeon = 42, armor_vs_cold = 500, armor_vs_fire = 128, armor_vs_acid = 128, armor_vs_electric = 42, bh = 2, hlf = 0.2, mlf = 0.2, llf = 0.2, hrf = 0.2, mrf = 0.2, lrf = 0.2, hlb = 0.2, mlb = 0.2, llb = 0.2, hrb = 0.2, mrb = 0.2, lrb = 0.2 }
+Wings = { d_type = 16, base_armor = 40, armor_vs_slash = 40, armor_vs_pierce = 34, armor_vs_bludgeon = 34, armor_vs_cold = 400, armor_vs_fire = 102, armor_vs_acid = 102, armor_vs_electric = 34, bh = 2, hlf = 0.2, mlf = 0.2, llf = 0.2, hrf = 0.2, mrf = 0.2, lrf = 0.2, hlb = 0.2, mlb = 0.2, llb = 0.2, hrb = 0.2, mrb = 0.2, lrb = 0.2 }
+
+[weenie.spell_book]
+73 = 2.15
+222 = 2.17
+1160 = 2.1
+1175 = 2.17
+1199 = 2.17
+1223 = 2.17
+1241 = 2.67
+1253 = 2.67
+1264 = 2.67
+1419 = 2.17
+
+[[weenie.create_list]]
+destination_type = 9
+shade = 0.95
+
+[[weenie.event_filter]]
+event = 94
+
+[[weenie.event_filter]]
+event = 414

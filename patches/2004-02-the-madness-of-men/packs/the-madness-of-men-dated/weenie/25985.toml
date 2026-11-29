@@ -1,0 +1,378 @@
+[[weenie]]
+class = 25985
+class_name = "candethkeepbattledungeonportalnpc"
+type = "Creature"
+prov = { from = "source", source = "ACE-World-16PY", revision = "v0.8.8", note = "dated by wcid, window 2004-02-the-madness-of-men: confidence one-patch" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 63
+ItemsCapacity = -1
+ContainersCapacity = -1
+Mass = 120
+ItemUseable = 32
+Level = 18
+ArmorType = 0
+PhysicsState = 6292504
+RadarBlipColor = 8
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+XpOverride = 661
+
+[weenie.bool]
+Stuck = true
+AllowGive = true
+ReportCollisions = true
+Ethereal = false
+Attackable = false
+ReportCollisionsAsEnvironment = true
+AllowEdgeSlide = true
+AiImmobile = true
+DontTurnOrMoveWhenGiving = true
+NpcLooksLikeObject = true
+
+[weenie.float]
+HeartbeatInterval = 5.0
+HeartbeatTimestamp = 0.0
+HealthRate = 0.16
+StaminaRate = 5.0
+ManaRate = 1.0
+ArmorModVsSlash = 0.9
+ArmorModVsPierce = 1.0
+ArmorModVsBludgeon = 1.1
+ArmorModVsCold = 0.4
+ArmorModVsFire = 0.4
+ArmorModVsAcid = 1.0
+ArmorModVsElectric = 0.6
+DefaultScale = 0.5
+UseRadius = 3.0
+ResistSlash = 1.0
+ResistPierce = 1.0
+ResistBludgeon = 1.0
+ResistFire = 1.0
+ResistCold = 1.0
+ResistAcid = 1.0
+ResistElectric = 1.0
+ResistHealthBoost = 1.0
+ResistStaminaDrain = 1.0
+ResistStaminaBoost = 1.0
+ResistManaDrain = 1.0
+ResistManaBoost = 1.0
+ObviousRadarRange = 10.0
+ResistHealthDrain = 1.0
+
+[weenie.string]
+Name = "Small Creepy Statue"
+ShortDesc = "A small statue that looks just a little too life-like for comfort."
+
+[weenie.did]
+Setup = 0x0200042B
+MotionTable = 0x090000CB
+SoundTable = 0x2000008C
+CombatTable = 0x30000000
+Icon = 0x060030A1
+
+[weenie.attribute]
+Strength = { init_level = 100 }
+Endurance = { init_level = 100 }
+Quickness = { init_level = 120 }
+Coordination = { init_level = 140 }
+Focus = { init_level = 120 }
+Self = { init_level = 120 }
+
+[weenie.vital]
+MaxHealth = { init_level = 80, current_level = 130 }
+MaxStamina = { init_level = 120, current_level = 220 }
+MaxMana = { init_level = 50, current_level = 170 }
+
+[weenie.skill]
+MeleeDefense = { sac = 2, init_level = 1, last_used_time = 1687.4776120759807 }
+MissileDefense = { sac = 2, init_level = 1, last_used_time = 1687.4776120759807 }
+UnarmedCombat = { sac = 2, init_level = 1, last_used_time = 1687.4776120759807 }
+
+[weenie.body_part]
+Head = { d_type = 4, bh = 1, hlf = 0.33, hrf = 0.33, hlb = 0.33, hrb = 0.33 }
+Chest = { d_type = 4, bh = 2, hlf = 0.44, mlf = 0.17, hrf = 0.44, mrf = 0.17, hlb = 0.44, mlb = 0.17, hrb = 0.44, mrb = 0.17 }
+Abdomen = { d_type = 4, bh = 3, mlf = 0.17, mrf = 0.17, mlb = 0.17, mrb = 0.17 }
+UpperArm = { d_type = 4, bh = 1, hlf = 0.23, mlf = 0.03, hrf = 0.23, mrf = 0.03, hlb = 0.23, mlb = 0.03, hrb = 0.23, mrb = 0.03 }
+LowerArm = { d_type = 4, bh = 2, mlf = 0.3, mrf = 0.3, mlb = 0.3, mrb = 0.3 }
+Hand = { d_type = 4, d_val = 2, d_var = 0.75, bh = 2, mlf = 0.2, mrf = 0.2, mlb = 0.2, mrb = 0.2 }
+UpperLeg = { d_type = 4, bh = 3, mlf = 0.13, llf = 0.18, mrf = 0.13, lrf = 0.18, mlb = 0.13, llb = 0.18, mrb = 0.13, lrb = 0.18 }
+LowerLeg = { d_type = 4, bh = 3, llf = 0.6, lrf = 0.6, llb = 0.6, lrb = 0.6 }
+Foot = { d_type = 4, d_val = 2, d_var = 0.75, bh = 3, llf = 0.22, lrf = 0.22, llb = 0.22, lrb = 0.22 }
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 2627
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "TeleToAppropriateDungeon"
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 20628
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+destination_type = 0
+weenie_class_id = 2626
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 1
+extent = 1.0
+message = "TeleToAppropriateDungeon"
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 20629
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+destination_type = 0
+weenie_class_id = 2627
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 1
+extent = 1.0
+message = "TeleToAppropriateDungeon"
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 20630
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+destination_type = 0
+weenie_class_id = 20628
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 1
+extent = 1.0
+message = "TeleToAppropriateDungeon"
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "EnterBattleDungeon"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "EnterBattleDungeon"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "I can't let you back in for another %tqt, but a little donation might change my mind."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "EnterBattleDungeon"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "TeleToAppropriateDungeon"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "check_pk_status_on_pk_server"
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+extent = 1.0
+message = "check_level"
+min = 0
+max = 50
+stat = 25
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "check_level"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "TeleToPKL"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "check_for_pkl_status"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "TeleToPKL"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "check_pk_status"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "TeleToPK"
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "check_pk_status_on_pk_server"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You hide in the folds of Asheron's protection."
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "check_level"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "TeleToPK"
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "check_for_pkl_status"
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+extent = 1.0
+message = "check_pk_status"
+min = 4
+max = 4
+stat = 134
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "check_pk_status"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You hide in the folds of Asheron's protection."
+
+[[weenie.emote]]
+category = "EventSuccess"
+probability = 1.0
+quest = "EventIsPKWorld"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "HandlePKServerPortaling"
+
+[[weenie.emote]]
+category = "EventFailure"
+probability = 1.0
+quest = "EventIsPKWorld"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "HandleNPKServerPortaling"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "TeleToAppropriateDungeon"
+
+[[weenie.emote.action]]
+type = "InqEvent"
+extent = 1.0
+message = "EventIsPKWorld"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "HandlePKServerPortaling"
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+extent = 1.0
+message = "check_pk_status_on_pk_server"
+min = 4
+max = 4
+stat = 134
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "HandleNPKServerPortaling"
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+extent = 1.0
+message = "check_for_pkl_status"
+min = 64
+max = 64
+stat = 134
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "TeleToPK"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+extent = 1.0
+message = "EnterBattleDungeon"
+
+[[weenie.emote.action]]
+type = "CastSpellInstant"
+order = 1
+extent = 1.0
+spell_id = 3017
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "TeleToPKL"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+extent = 1.0
+message = "EnterBattleDungeon"
+
+[[weenie.emote.action]]
+type = "CastSpellInstant"
+order = 1
+extent = 1.0
+spell_id = 3026

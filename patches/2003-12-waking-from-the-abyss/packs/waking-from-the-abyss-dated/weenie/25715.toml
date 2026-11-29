@@ -1,0 +1,2471 @@
+[[weenie]]
+class = 25715
+class_name = "damenoir1"
+type = "Creature"
+prov = { from = "source", source = "ACE-World-16PY", revision = "v0.8.8", note = "named in the notes of 2003-12-waking-from-the-abyss (listed as new)" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 31
+ItemsCapacity = -1
+ContainersCapacity = -1
+Mass = 120
+ItemUseable = 32
+Level = 75
+ArmorType = 0
+PhysicsState = 6292504
+RadarBlipColor = 8
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+XpOverride = 5275
+
+[weenie.bool]
+Stuck = true
+AllowGive = true
+ReportCollisions = true
+Ethereal = false
+Attackable = false
+ReportCollisionsAsEnvironment = true
+AllowEdgeSlide = true
+AiImmobile = true
+
+[weenie.float]
+HeartbeatInterval = 5.0
+HeartbeatTimestamp = 0.0
+HealthRate = 0.16
+StaminaRate = 5.0
+ManaRate = 1.0
+ArmorModVsSlash = 0.9
+ArmorModVsPierce = 1.0
+ArmorModVsBludgeon = 1.1
+ArmorModVsCold = 0.4
+ArmorModVsFire = 0.4
+ArmorModVsAcid = 1.0
+ArmorModVsElectric = 0.6
+UseRadius = 3.0
+ResistSlash = 1.0
+ResistPierce = 1.0
+ResistBludgeon = 1.0
+ResistFire = 1.0
+ResistCold = 1.0
+ResistAcid = 1.0
+ResistElectric = 1.0
+ResistHealthBoost = 1.0
+ResistStaminaDrain = 1.0
+ResistStaminaBoost = 1.0
+ResistManaDrain = 1.0
+ResistManaBoost = 1.0
+ObviousRadarRange = 10.0
+ResistHealthDrain = 1.0
+
+[weenie.string]
+Name = "Dame Brinna O'Shea"
+Sex = "Female"
+HeritageGroup = "Aluvian"
+Template = "Senior Guard"
+
+[weenie.did]
+Setup = 0x0200004E
+MotionTable = 0x09000001
+SoundTable = 0x20000002
+CombatTable = 0x30000000
+Icon = 0x06001036
+
+[weenie.attribute]
+Strength = { init_level = 240 }
+Endurance = { init_level = 160 }
+Quickness = { init_level = 200 }
+Coordination = { init_level = 240 }
+Focus = { init_level = 140 }
+Self = { init_level = 140 }
+
+[weenie.vital]
+MaxHealth = { init_level = 100, current_level = 180 }
+MaxStamina = { init_level = 100, current_level = 260 }
+MaxMana = { init_level = 10, current_level = 150 }
+
+[weenie.skill]
+MeleeDefense = { sac = 2, init_level = 1, last_used_time = 1658.9397092439315 }
+MissileDefense = { sac = 2, init_level = 1, last_used_time = 1658.9397092439315 }
+UnarmedCombat = { sac = 2, init_level = 1, last_used_time = 1658.9397092439315 }
+CreatureEnchantment = { sac = 3, init_level = 400, last_used_time = 1658.9397092439315 }
+ItemEnchantment = { sac = 3, init_level = 400, last_used_time = 1658.9397092439315 }
+LifeMagic = { sac = 3, init_level = 400, last_used_time = 1658.9397092439315 }
+
+[weenie.body_part]
+Head = { d_type = 4, bh = 1, hlf = 0.33, hrf = 0.33, hlb = 0.33, hrb = 0.33 }
+Chest = { d_type = 4, bh = 2, hlf = 0.44, mlf = 0.17, hrf = 0.44, mrf = 0.17, hlb = 0.44, mlb = 0.17, hrb = 0.44, mrb = 0.17 }
+Abdomen = { d_type = 4, bh = 3, mlf = 0.17, mrf = 0.17, mlb = 0.17, mrb = 0.17 }
+UpperArm = { d_type = 4, bh = 1, hlf = 0.23, mlf = 0.03, hrf = 0.23, mrf = 0.03, hlb = 0.23, mlb = 0.03, hrb = 0.23, mrb = 0.03 }
+LowerArm = { d_type = 4, bh = 2, mlf = 0.3, mrf = 0.3, mlb = 0.3, mrb = 0.3 }
+Hand = { d_type = 4, d_val = 2, d_var = 0.75, bh = 2, mlf = 0.2, mrf = 0.2, mlb = 0.2, mrb = 0.2 }
+UpperLeg = { d_type = 4, bh = 3, mlf = 0.13, llf = 0.18, mrf = 0.13, lrf = 0.18, mlb = 0.13, llb = 0.18, mrb = 0.13, lrb = 0.18 }
+LowerLeg = { d_type = 4, bh = 3, llf = 0.6, lrf = 0.6, llb = 0.6, lrb = 0.6 }
+Foot = { d_type = 4, d_val = 2, d_var = 0.75, bh = 3, llf = 0.22, lrf = 0.22, llb = 0.22, lrb = 0.22 }
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 10870
+palette = 17
+shade = 0.7
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 118
+palette = 14
+shade = 1.0
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.01
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x13000094
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.02
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x13000119
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 25752
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "TextDirect"
+order = 2
+delay = 2.0
+extent = 1.0
+message = "You think, \"She looked me over like a jeweler appraising a fine gem, sunstone maybe, or white sapphire. Whatever the look meant, it made me feel appreciated. I was pleased that I had figured out what the Dame wanted. I could see by the expression on her face I'd done well.\""
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 3
+extent = 1.0
+message = "FinishedNoir1"
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+order = 4
+extent = 1.0
+message = "New_Scrollcase"
+min = 1
+max = 20
+stat = 25
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 25728
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "This is interesting. This man will certainly have information that we can use. Pretty swell work..."
+
+[[weenie.emote.action]]
+type = "TextDirect"
+order = 3
+extent = 1.0
+message = "You think, \" I felt proud, like an adventurer who killed his first drudge. I showed my pride by standing like a conquering hero.\""
+
+[[weenie.emote.action]]
+type = "ForceMotion"
+order = 4
+extent = 1.0
+motion = 0x430000F2
+
+[[weenie.emote.action]]
+type = "TextDirect"
+order = 5
+delay = 0.5
+extent = 1.0
+message = "You think, \"She handed me two gifts...\""
+
+[[weenie.emote.action]]
+type = "Turn"
+order = 6
+delay = 0.5
+extent = 1.0
+origin_x = 0.0
+origin_y = 0.0
+origin_z = 0.0
+angles_w = 0.0
+angles_x = 0.0
+angles_y = 0.0
+angles_z = -1.0
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 7
+delay = 1.0
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 8
+delay = 0.5
+extent = 1.0
+motion = 0x430000F0
+
+[[weenie.emote.action]]
+type = "ForceMotion"
+order = 9
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "ForceMotion"
+order = 10
+delay = 0.5
+extent = 1.0
+motion = 0x13000099
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 11
+delay = 1.0
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "ForceMotion"
+order = 12
+delay = 0.5
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "Give"
+order = 13
+extent = 1.0
+destination_type = 0
+weenie_class_id = 14932
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 14
+delay = 0.5
+extent = 1.0
+motion = 0x430000F0
+
+[[weenie.emote.action]]
+type = "ForceMotion"
+order = 15
+delay = 1.0
+extent = 1.0
+motion = 0x13000099
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 16
+delay = 1.0
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "ForceMotion"
+order = 17
+delay = 0.5
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "Give"
+order = 18
+extent = 1.0
+destination_type = 0
+weenie_class_id = 25707
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "TextDirect"
+order = 19
+delay = 0.5
+extent = 1.0
+message = "You think, \"...a hat and a token. She said she'd take the token and give me a new title. Something like, gumshoe. I didn't ken what the Dame was saying, but the words felt pretty good. Praise is best served warm and meaningful.\""
+
+[[weenie.emote.action]]
+type = "Turn"
+order = 20
+extent = 1.0
+origin_x = 0.0
+origin_y = 0.0
+origin_z = 0.0
+angles_w = 0.0
+angles_x = 0.0
+angles_y = 0.0
+angles_z = -1.0
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 21
+delay = 1.0
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 22
+extent = 1.0
+message = "FinishedNoir1"
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+order = 23
+extent = 1.0
+message = "New_Note"
+min = 1
+max = 20
+stat = 25
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 25706
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "It's broken..."
+
+[[weenie.emote.action]]
+type = "TextDirect"
+order = 3
+delay = 0.5
+extent = 1.0
+message = "You think, \"No getting that past this Dame. She spotted the missing line and reel before I handed the broken pole over. I made some quick comment to her about finding it in the bandit hideout. Maybe it'd turn up a clue here or there. It was a lie. It felt like a lie, thinking quick I scratched my head...\""
+
+[[weenie.emote.action]]
+type = "ForceMotion"
+order = 4
+delay = 3.0
+extent = 1.0
+motion = 0x1300008B
+
+[[weenie.emote.action]]
+type = "TextDirect"
+order = 5
+delay = 2.5
+extent = 1.0
+message = "You think, \"That threw her off, I don't believe it...it threw her off. Wait, why am I thinking this? Ooo, did she just say something funny...\""
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 6
+delay = 0.5
+extent = 1.0
+motion = 0x13000080
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 7
+delay = 0.5
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "ForceMotion"
+order = 8
+delay = 2.0
+extent = 1.0
+motion = 0x13000080
+
+[[weenie.emote.action]]
+type = "ForceMotion"
+order = 9
+delay = 1.0
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TextDirect"
+order = 10
+delay = 1.0
+extent = 1.0
+message = "You think, \"...drat, a second too late and now I look foolish, Hmmm...what to do?\""
+
+[[weenie.emote.action]]
+type = "ForceMotion"
+order = 11
+delay = 0.5
+extent = 1.0
+motion = 0x430000F5
+
+[[weenie.emote.action]]
+type = "TextDirect"
+order = 12
+delay = 2.0
+extent = 1.0
+message = "You think, \"The Dame paused and then turned away a moment...I stopped acting like a jerk...\""
+
+[[weenie.emote.action]]
+type = "Turn"
+order = 13
+delay = 2.0
+extent = 1.0
+origin_x = 0.0
+origin_y = 0.0
+origin_z = 0.0
+angles_w = 0.0
+angles_x = 0.0
+angles_y = 0.0
+angles_z = -1.0
+
+[[weenie.emote.action]]
+type = "ForceMotion"
+order = 14
+delay = 1.0
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 15
+delay = 1.0
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 16
+delay = 0.5
+extent = 1.0
+motion = 0x430000F0
+
+[[weenie.emote.action]]
+type = "ForceMotion"
+order = 17
+delay = 1.0
+extent = 1.0
+motion = 0x13000099
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 18
+delay = 1.0
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "ForceMotion"
+order = 19
+delay = 0.5
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "CreateTreasure"
+order = 20
+extent = 1.0
+wealth_rating = 4
+treasure_class = 6
+treasure_type = 1
+
+[[weenie.emote.action]]
+type = "TextDirect"
+order = 21
+delay = 1.0
+extent = 1.0
+message = "You think, \"Apparently she knew my ruse...still this was better than a useless fishing rod. She bowed...\""
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 22
+delay = 0.5
+extent = 1.0
+motion = 0x4300011A
+
+[[weenie.emote.action]]
+type = "ForceMotion"
+order = 23
+delay = 0.5
+extent = 1.0
+motion = 0x1300007D
+
+[[weenie.emote.action]]
+type = "TextDirect"
+order = 24
+extent = 1.0
+message = "You think, \"I bowed in response then headed out to join the festival celebrations. I wish that there was something I could do with this mask, this note and this scroll case. Something gnawed at my conscience, like a reedshark gnawing a shin bone, I didn't think that I'd found all there was to know. For now, I was content to enjoy the holiday cheer.\""
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 25
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 25707
+
+[[weenie.emote.action]]
+type = "TextDirect"
+extent = 1.0
+message = "You think, \"She started motioning...\""
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 1
+extent = 1.0
+motion = 0x13000090
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 2
+delay = 0.5
+extent = 1.0
+motion = 0x13000079
+
+[[weenie.emote.action]]
+type = "TextDirect"
+order = 3
+extent = 1.0
+message = "You think, \"Next thing I knew she was calling me a Gumshoe.\""
+
+[[weenie.emote.action]]
+type = "AddCharacterTitle"
+order = 4
+extent = 1.0
+amount = 0
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 25702
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Interesting, looks like they like to dress up... You too?"
+
+[[weenie.emote.action]]
+type = "TextDirect"
+order = 2
+extent = 1.0
+message = "You think, \"I didn't know if it was a question. It sounded more like a statement. I stood there, bewildered, like a mage waiting for his spell to kill a drudge, only to see the mana disappear into nowhere. She turned away from me as I shrugged.\""
+
+[[weenie.emote.action]]
+type = "Turn"
+order = 3
+extent = 1.0
+origin_x = 0.0
+origin_y = 0.0
+origin_z = 0.0
+angles_w = 0.0
+angles_x = 0.0
+angles_y = 0.0
+angles_z = -1.0
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 4
+extent = 1.0
+message = "FinishedNoir1"
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 5
+delay = 0.5
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqStringStat"
+order = 6
+delay = 0.5
+extent = 1.0
+message = "is_male"
+test_string = "Male"
+stat = 3
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 2
+extent = 1.0
+message = "FinishedNoir1"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "FinishedNoir1"
+
+[[weenie.emote.action]]
+type = "TextDirect"
+delay = 1.0
+extent = 1.0
+message = "You think,  \"As I approached, I noticed a hint of recognition on the Dame's face. I was here not that long ago, I'd have to wait a little longer. For now, I couldn't go on.\""
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "DameNoir1"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "We need to know if there are any clues. Please..."
+
+[[weenie.emote.action]]
+type = "TextDirect"
+order = 1
+extent = 1.0
+message = "You think, \"There it was again. That slow grating tone. We need your help. Can't you help us? Of course I could. The question was - would I?\""
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "The last spot we had heard about him was in a copse of trees, north of Nanto."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "FinishedNoir1"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "DameNoir1"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "DameNoir1"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You must have seen the sign. Please sit down."
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 1
+extent = 1.0
+motion = 0x13000152
+
+[[weenie.emote.action]]
+type = "ForceMotion"
+order = 2
+delay = 2.0
+extent = 1.0
+motion = 0x4300013D
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+delay = 0.5
+extent = 1.0
+message = "I'm so glad you came..."
+
+[[weenie.emote.action]]
+type = "TextDirect"
+order = 4
+extent = 1.0
+message = "You think, \"They were always glad. It meant that they no longer had to shoulder the weight of what they knew alone. Camaraderie came from such knowledge. She kept talking and I was having trouble listening.\""
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 5
+delay = 0.5
+extent = 1.0
+motion = 0x43000140
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 6
+delay = 0.5
+extent = 1.0
+motion = 0x13000086
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 7
+delay = 0.5
+extent = 1.0
+motion = 0x43000143
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 8
+delay = 0.5
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 9
+delay = 0.5
+extent = 1.0
+motion = 0x43000141
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 10
+delay = 0.5
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 11
+delay = 0.5
+extent = 1.0
+motion = 0x13000088
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 12
+delay = 0.5
+extent = 1.0
+motion = 0x13000085
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 13
+delay = 0.5
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 14
+delay = 0.5
+extent = 1.0
+motion = 0x13000083
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 15
+delay = 0.5
+extent = 1.0
+motion = 0x1300007A
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 16
+delay = 0.5
+extent = 1.0
+motion = 0x13000096
+
+[[weenie.emote.action]]
+type = "TextDirect"
+order = 17
+delay = 0.5
+extent = 1.0
+message = "You think, \"My mind kept drifting away to other thoughts. She talked fast, like the buzzing of bees around the first flower in spring. I was doing my best to keep up with the conversation but...there was too much. After a moment or two, I didn't care anymore. I got comfortable...\""
+
+[[weenie.emote.action]]
+type = "ForceMotion"
+order = 18
+extent = 1.0
+motion = 0x4300013E
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 19
+delay = 0.5
+extent = 1.0
+motion = 0x1300014A
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 20
+delay = 0.5
+extent = 1.0
+motion = 0x13000086
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 21
+delay = 0.5
+extent = 1.0
+motion = 0x430000FC
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 22
+delay = 0.5
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 23
+delay = 0.5
+extent = 1.0
+motion = 0x13000150
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 24
+delay = 0.5
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 25
+delay = 0.5
+extent = 1.0
+motion = 0x43000141
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 26
+delay = 0.5
+extent = 1.0
+motion = 0x13000085
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 27
+delay = 0.5
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 28
+delay = 0.5
+extent = 1.0
+motion = 0x1300014B
+
+[[weenie.emote.action]]
+type = "Turn"
+order = 29
+delay = 0.5
+extent = 1.0
+origin_x = 0.0
+origin_y = 0.0
+origin_z = 0.0
+angles_w = 0.0
+angles_x = 0.0
+angles_y = 0.0
+angles_z = -1.0
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 30
+delay = 0.5
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "TextDirect"
+order = 31
+delay = 0.5
+extent = 1.0
+message = "You think, \"The Dame kept going, talking about some man. Maybe in green armor, with a green dagger or something like that; I didn't care anymore. Her voice was grating on my nerves, like cheese drawn over a cheese grater. I shifted and got really comfortable.\""
+
+[[weenie.emote.action]]
+type = "ForceMotion"
+order = 32
+extent = 1.0
+motion = 0x4300013F
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 33
+delay = 0.5
+extent = 1.0
+motion = 0x13000135
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 34
+delay = 0.5
+extent = 1.0
+motion = 0x13000085
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 35
+delay = 0.5
+extent = 1.0
+motion = 0x430000F4
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 36
+delay = 1.0
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 37
+delay = 0.5
+extent = 1.0
+motion = 0x43000140
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 38
+delay = 0.5
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 39
+delay = 0.5
+extent = 1.0
+motion = 0x13000091
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 40
+delay = 0.5
+extent = 1.0
+motion = 0x13000083
+
+[[weenie.emote.action]]
+type = "TextDirect"
+order = 41
+delay = 0.5
+extent = 1.0
+message = "You think, \"The Dame was worried. I felt like I should stand up, clear my throat, tell her everything would be fine. But that would mean she'd sob.\""
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 42
+extent = 1.0
+motion = 0x1300007F
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 43
+delay = 1.0
+extent = 1.0
+motion = 0x1300007F
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 44
+delay = 0.5
+extent = 1.0
+motion = 0x1300007F
+
+[[weenie.emote.action]]
+type = "TextDirect"
+order = 45
+extent = 1.0
+message = "You think, \"Too late. The buzzing sound of her voice gave way to delirious talk about assassination. I pretended to listen and leaned forward...\""
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 46
+delay = 1.0
+extent = 1.0
+motion = 0x1300014E
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 47
+delay = 0.5
+extent = 1.0
+motion = 0x1300014D
+
+[[weenie.emote.action]]
+type = "ForceMotion"
+order = 48
+extent = 1.0
+motion = 0x43000147
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 49
+delay = 0.5
+extent = 1.0
+motion = 0x13000086
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 50
+delay = 0.5
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 51
+delay = 0.5
+extent = 1.0
+motion = 0x1300014A
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 52
+delay = 0.5
+extent = 1.0
+motion = 0x13000086
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 53
+delay = 0.5
+extent = 1.0
+motion = 0x430000FC
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 54
+delay = 0.5
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 55
+delay = 0.5
+extent = 1.0
+motion = 0x13000150
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 56
+delay = 0.5
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 57
+delay = 0.5
+extent = 1.0
+motion = 0x1300007A
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 58
+delay = 0.5
+extent = 1.0
+motion = 0x13000085
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 59
+delay = 0.5
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TextDirect"
+order = 60
+delay = 2.0
+extent = 1.0
+message = "You think, \"Then it ceased. It was like opening a Singularity Chest to find three perfectly matched dual major armor pieces, each enhancing a skill I possessed. But like every dream, it ended. Reality smacked me in the jaw, like a Peerless Drudge catching me with my faceplate up. The droning pitch of her voice returned. I got comfortable and listened to the rest of the Dame's tale.\""
+
+[[weenie.emote.action]]
+type = "ForceMotion"
+order = 61
+delay = 3.0
+extent = 1.0
+motion = 0x4300013F
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 62
+delay = 2.0
+extent = 1.0
+motion = 0x43000149
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 63
+delay = 2.0
+extent = 1.0
+message = "...and that's why I need you to help me."
+
+[[weenie.emote.action]]
+type = "ForceMotion"
+order = 64
+delay = 1.0
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TextDirect"
+order = 65
+delay = 1.0
+extent = 1.0
+message = "You think, \"I stood quickly. Better she thought I had heard everything that she had to say, rather than tell her the truth. I crossed my arms and gave her a stern look.\""
+
+[[weenie.emote.action]]
+type = "ForceMotion"
+order = 66
+delay = 0.5
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 67
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "ForceMotion"
+order = 68
+delay = 2.0
+extent = 1.0
+motion = 0x430000EE
+
+[[weenie.emote.action]]
+type = "Turn"
+order = 69
+delay = 1.0
+extent = 1.0
+origin_x = 0.0
+origin_y = 0.0
+origin_z = 0.0
+angles_w = 0.0
+angles_x = 0.0
+angles_y = 0.0
+angles_z = -1.0
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 70
+delay = 1.0
+extent = 1.0
+motion = 0x1300007F
+
+[[weenie.emote.action]]
+type = "TextDirect"
+order = 71
+delay = 1.0
+extent = 1.0
+message = "You think, \"Before I could think, I said 'I'll do it.'\""
+
+[[weenie.emote.action]]
+type = "TextDirect"
+order = 72
+extent = 1.0
+message = "You say, \"I'll do it.\""
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 73
+delay = 0.5
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 74
+delay = 0.5
+extent = 1.0
+motion = 0x13000083
+
+[[weenie.emote.action]]
+type = "ForceMotion"
+order = 75
+delay = 0.5
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TextDirect"
+order = 76
+extent = 1.0
+message = "You think, \"She gave me a clean towel...\""
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 77
+extent = 1.0
+motion = 0x430000F0
+
+[[weenie.emote.action]]
+type = "ForceMotion"
+order = 78
+delay = 1.0
+extent = 1.0
+motion = 0x13000099
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 79
+delay = 1.0
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "ForceMotion"
+order = 80
+delay = 0.5
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "Give"
+order = 81
+delay = 0.5
+extent = 1.0
+destination_type = 0
+weenie_class_id = 25708
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "TextDirect"
+order = 82
+delay = 1.0
+extent = 1.0
+message = "You think, \"...a trade note for my trouble...\""
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 83
+extent = 1.0
+motion = 0x430000F0
+
+[[weenie.emote.action]]
+type = "ForceMotion"
+order = 84
+delay = 1.0
+extent = 1.0
+motion = 0x13000099
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 85
+delay = 1.0
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "ForceMotion"
+order = 86
+delay = 0.5
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "Give"
+order = 87
+delay = 1.0
+extent = 1.0
+destination_type = 0
+weenie_class_id = 2621
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "TextDirect"
+order = 88
+extent = 1.0
+message = "You think, \"...and a location...\""
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 89
+delay = 1.0
+extent = 1.0
+motion = 0x43000140
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 90
+extent = 1.0
+message = "The last spot we knew he could be found was off the road in a copse of trees, north of Nanto."
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 91
+delay = 1.0
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 92
+delay = 0.5
+extent = 1.0
+motion = 0x43000149
+
+[[weenie.emote.action]]
+type = "TextDirect"
+order = 93
+delay = 2.0
+extent = 1.0
+message = "You think, \"I didn't have to ask what to expect there. Like I said before, Dames were always trouble. I was knee deep with this one.\""
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 94
+delay = 1.0
+extent = 1.0
+message = "Thank you, again."
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 95
+delay = 0.5
+extent = 1.0
+motion = 0x1300007C
+
+[[weenie.emote.action]]
+type = "ForceMotion"
+order = 96
+delay = 0.5
+extent = 1.0
+motion = 0x1300007B
+
+[[weenie.emote.action]]
+type = "TextDirect"
+order = 97
+delay = 2.0
+extent = 1.0
+message = "You think, \"The kiss was a nice touch. Though it left me with a sinking feeling. Like getting caught off your guard when the Hopeslayer asks you a question. Never peeve the 24 foot tall Lord of Darkness, you might find yourself falling from the top of the world and believe me, you can't see your house from there.\""
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 98
+delay = 0.5
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "ForceMotion"
+order = 99
+delay = 0.5
+extent = 1.0
+motion = 0x430000F4
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 100
+extent = 1.0
+message = "DameNoir1"
+
+[[weenie.emote.action]]
+type = "ForceMotion"
+order = 101
+delay = 1.5
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TextDirect"
+order = 102
+delay = 0.5
+extent = 1.0
+message = "You think, \"I weighed my choices and decided what I needed to do. The entrance to the place would be hidden amongst the trees, but I'd find a way in.\""
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "New_Scrollcase"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 5.0
+extent = 1.0
+message = "This looks like it could be something. I'll have it looked over. You've done well. You deserve a reward-"
+
+[[weenie.emote.action]]
+type = "TextDirect"
+order = 1
+delay = 3.0
+extent = 1.0
+message = "You think, \"She was talking again, but her voice wasn't as annoying as before. There was a pleasurable quality to it now. I'd done good. The Dame was pleased and I knew that I'd be handsomely rewarded. Well earned in my book. She said something funny and we both laughed.\""
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 2
+delay = 3.0
+extent = 1.0
+motion = 0x13000080
+
+[[weenie.emote.action]]
+type = "ForceMotion"
+order = 3
+extent = 1.0
+motion = 0x13000089
+
+[[weenie.emote.action]]
+type = "TextDirect"
+order = 4
+delay = 1.0
+extent = 1.0
+message = "You think, \"Then she handed me a gift...\""
+
+[[weenie.emote.action]]
+type = "Turn"
+order = 5
+delay = 0.5
+extent = 1.0
+origin_x = 0.0
+origin_y = 0.0
+origin_z = 0.0
+angles_w = 0.0
+angles_x = 0.0
+angles_y = 0.0
+angles_z = -1.0
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 6
+delay = 1.0
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 7
+delay = 0.5
+extent = 1.0
+motion = 0x430000F0
+
+[[weenie.emote.action]]
+type = "ForceMotion"
+order = 8
+delay = 1.0
+extent = 1.0
+motion = 0x430000FC
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 9
+delay = 1.0
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "ForceMotion"
+order = 10
+delay = 0.5
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "CreateTreasure"
+order = 11
+extent = 1.0
+wealth_rating = 4
+treasure_class = 5
+treasure_type = 2
+
+[[weenie.emote.action]]
+type = "TextDirect"
+order = 12
+delay = 0.5
+extent = 1.0
+message = "You think, \"Not bad. I bowed...\""
+
+[[weenie.emote.action]]
+type = "ForceMotion"
+order = 13
+delay = 1.0
+extent = 1.0
+motion = 0x1300007D
+
+[[weenie.emote.action]]
+type = "TextDirect"
+order = 14
+delay = 1.0
+extent = 1.0
+message = "You think, \"...and headed off to join the festival celebrations. I wish that there was something I could do with this broken fishing pole, the mask and this note. Something gnawed at my conscience, like a reedshark gnawing a shin bone, I didn't think that I'd found all there was to know. For now, I was content to enjoy the holiday cheer.\""
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "Low_Scrollcase"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 5.0
+extent = 1.0
+message = "This looks like it could be something. I'll have it looked over. You've done well. You deserve a reward-"
+
+[[weenie.emote.action]]
+type = "TextDirect"
+order = 1
+delay = 3.0
+extent = 1.0
+message = "You think, \"She was talking again, but her voice wasn't as annoying as before. There was a pleasurable quality to it now. I'd done good. The Dame was pleased and I knew that I'd be handsomely rewarded. Well earned in my book. She said something funny and we both laughed.\""
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 2
+delay = 3.0
+extent = 1.0
+motion = 0x13000080
+
+[[weenie.emote.action]]
+type = "ForceMotion"
+order = 3
+extent = 1.0
+motion = 0x13000089
+
+[[weenie.emote.action]]
+type = "TextDirect"
+order = 4
+delay = 1.0
+extent = 1.0
+message = "You think, \"Then she handed me a gift...\""
+
+[[weenie.emote.action]]
+type = "Turn"
+order = 5
+delay = 0.5
+extent = 1.0
+origin_x = 0.0
+origin_y = 0.0
+origin_z = 0.0
+angles_w = 0.0
+angles_x = 0.0
+angles_y = 0.0
+angles_z = -1.0
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 6
+delay = 1.0
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 7
+delay = 0.5
+extent = 1.0
+motion = 0x430000F0
+
+[[weenie.emote.action]]
+type = "ForceMotion"
+order = 8
+delay = 1.0
+extent = 1.0
+motion = 0x13000099
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 9
+delay = 1.0
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "ForceMotion"
+order = 10
+delay = 0.5
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "CreateTreasure"
+order = 11
+extent = 1.0
+wealth_rating = 5
+treasure_class = 5
+treasure_type = 2
+
+[[weenie.emote.action]]
+type = "TextDirect"
+order = 12
+delay = 0.5
+extent = 1.0
+message = "You think, \"Not bad. I bowed...\""
+
+[[weenie.emote.action]]
+type = "ForceMotion"
+order = 13
+delay = 1.0
+extent = 1.0
+motion = 0x1300007D
+
+[[weenie.emote.action]]
+type = "TextDirect"
+order = 14
+delay = 0.5
+extent = 1.0
+message = "You think, \"...and headed off to join the festival celebrations. I wish that there was something I could do with this broken fishing pole, this mask and this note. Something gnawed at my conscience, like a reedshark gnawing a shin bone, I didn't think that I'd found all there was to know. For now, I was content to enjoy the holiday cheer.\""
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "Other_Scrollcase"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 5.0
+extent = 1.0
+message = "This looks like it could be something. I'll have it looked over. You've done well. You deserve a reward-"
+
+[[weenie.emote.action]]
+type = "TextDirect"
+order = 1
+delay = 3.0
+extent = 1.0
+message = "You think, \"She was talking again, but her voice wasn't as annoying as before. There was a pleasurable quality to it now. I'd done good. The Dame was pleased and I knew that I'd be handsomely rewarded. Well earned in my book. She said something funny and we both laughed.\""
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 2
+delay = 3.0
+extent = 1.0
+motion = 0x13000080
+
+[[weenie.emote.action]]
+type = "ForceMotion"
+order = 3
+extent = 1.0
+motion = 0x13000089
+
+[[weenie.emote.action]]
+type = "TextDirect"
+order = 4
+delay = 1.0
+extent = 1.0
+message = "You think, \"Then she handed me a gift...\""
+
+[[weenie.emote.action]]
+type = "Turn"
+order = 5
+delay = 0.5
+extent = 1.0
+origin_x = 0.0
+origin_y = 0.0
+origin_z = 0.0
+angles_w = 0.0
+angles_x = 0.0
+angles_y = 0.0
+angles_z = -1.0
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 6
+delay = 1.0
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 7
+delay = 0.5
+extent = 1.0
+motion = 0x430000F0
+
+[[weenie.emote.action]]
+type = "ForceMotion"
+order = 8
+delay = 1.0
+extent = 1.0
+motion = 0x13000099
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 9
+delay = 1.0
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "ForceMotion"
+order = 10
+delay = 0.5
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "CreateTreasure"
+order = 11
+extent = 1.0
+wealth_rating = 6
+treasure_class = 5
+treasure_type = 2
+
+[[weenie.emote.action]]
+type = "TextDirect"
+order = 12
+delay = 0.5
+extent = 1.0
+message = "You think, \"Not bad. I bowed...\""
+
+[[weenie.emote.action]]
+type = "ForceMotion"
+order = 13
+delay = 1.0
+extent = 1.0
+motion = 0x1300007D
+
+[[weenie.emote.action]]
+type = "TextDirect"
+order = 14
+delay = 0.5
+extent = 1.0
+message = "You think, \"...and headed off to join the festival celebrations. I wish that there was something I could do with this broken fishing pole, this mask and this note. Something gnawed at my conscience, like a reedshark gnawing a shin bone, I didn't think that I'd found all there was to know. For now, I was content to enjoy the holiday cheer.\""
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "New_Note"
+
+[[weenie.emote.action]]
+type = "TextDirect"
+extent = 1.0
+message = "You think, \"She turned back, holding a trinket. I tried to tell her no.\""
+
+[[weenie.emote.action]]
+type = "ForceMotion"
+order = 1
+delay = 0.5
+extent = 1.0
+motion = 0x13000085
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 2
+delay = 0.5
+extent = 1.0
+motion = 0x430000F0
+
+[[weenie.emote.action]]
+type = "ForceMotion"
+order = 3
+delay = 0.5
+extent = 1.0
+motion = 0x43000142
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 4
+delay = 1.0
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "ForceMotion"
+order = 5
+delay = 0.5
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TextDirect"
+order = 6
+extent = 1.0
+message = "You think, \"She'd hear nothing of it...\""
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 7
+delay = 1.0
+extent = 1.0
+motion = 0x430000F0
+
+[[weenie.emote.action]]
+type = "ForceMotion"
+order = 8
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "CreateTreasure"
+order = 9
+extent = 1.0
+wealth_rating = 4
+treasure_class = 3
+treasure_type = 2
+
+[[weenie.emote.action]]
+type = "TextDirect"
+order = 10
+delay = 0.5
+extent = 1.0
+message = "You think, \"She dropped the trinkent into my hands. A reward for a job well done.\""
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 11
+delay = 1.0
+extent = 1.0
+motion = 0x1300007C
+
+[[weenie.emote.action]]
+type = "TextDirect"
+order = 12
+delay = 1.0
+extent = 1.0
+message = "You think, \"Again, she blew me a kiss. This Dame was strange, it was just a note. Sure it might be a lead to solving a question about who tried to kill the High Queen, but then again it might lead to an interesting new recipe for chicken. I smiled either way, bowed...\""
+
+[[weenie.emote.action]]
+type = "ForceMotion"
+order = 13
+delay = 0.5
+extent = 1.0
+motion = 0x430000EC
+
+[[weenie.emote.action]]
+type = "ForceMotion"
+order = 14
+delay = 2.0
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TextDirect"
+order = 15
+delay = 0.5
+extent = 1.0
+message = "You Think, \"...and headed out to join the festival celebrations. I wish that there was something I could do with this broken fishing pole and this scroll case. Something gnawed at my conscience, like a reedshark gnawing a shin bone, I didn't think that I'd found all there was to know. For now, I was content to enjoy the holiday cheer.\""
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "Low_Note"
+
+[[weenie.emote.action]]
+type = "TextDirect"
+extent = 1.0
+message = "You think, \"She turned back, holding a trinket. I tried to tell her no.\""
+
+[[weenie.emote.action]]
+type = "ForceMotion"
+order = 1
+delay = 0.5
+extent = 1.0
+motion = 0x13000085
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 2
+delay = 0.5
+extent = 1.0
+motion = 0x430000F0
+
+[[weenie.emote.action]]
+type = "ForceMotion"
+order = 3
+delay = 1.0
+extent = 1.0
+motion = 0x13000099
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 4
+delay = 1.0
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "ForceMotion"
+order = 5
+delay = 0.5
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TextDirect"
+order = 6
+extent = 1.0
+message = "You think, \"She'd hear nothing of it...\""
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 7
+delay = 1.0
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "ForceMotion"
+order = 8
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "CreateTreasure"
+order = 9
+extent = 1.0
+wealth_rating = 5
+treasure_class = 3
+treasure_type = 2
+
+[[weenie.emote.action]]
+type = "TextDirect"
+order = 10
+delay = 0.5
+extent = 1.0
+message = "You think, \"She dropped the trinkent into my hands. A reward for a job well done.\""
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 11
+delay = 1.0
+extent = 1.0
+motion = 0x1300007C
+
+[[weenie.emote.action]]
+type = "TextDirect"
+order = 12
+delay = 1.0
+extent = 1.0
+message = "You think, \"Again, she blew me a kiss. This Dame was strange, it was just a note. Sure it might be a lead to solving a question about who tried to kill the High Queen, but then again it might lead to an interesting new recipe for chicken. I smiled either way, bowed...\""
+
+[[weenie.emote.action]]
+type = "ForceMotion"
+order = 13
+delay = 0.5
+extent = 1.0
+motion = 0x430000EC
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 14
+delay = 1.0
+extent = 1.0
+motion = 0x4300011A
+
+[[weenie.emote.action]]
+type = "ForceMotion"
+order = 15
+delay = 1.0
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 16
+delay = 1.0
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TextDirect"
+order = 17
+delay = 0.5
+extent = 1.0
+message = "You Think, \"...and headed out to join the festival celebrations. I wish that there was something I could do with this broken fishing pole and this scroll case. Something gnawed at my conscience, like a reedshark gnawing a shin bone, I didn't think that I'd found all there was to know. For now, I was content to enjoy the holiday cheer.\""
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "Other_Note"
+
+[[weenie.emote.action]]
+type = "TextDirect"
+extent = 1.0
+message = "You think, \"She turned back, holding a trinket. I tried to tell her no.\""
+
+[[weenie.emote.action]]
+type = "ForceMotion"
+order = 1
+delay = 0.5
+extent = 1.0
+motion = 0x13000085
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 2
+delay = 0.5
+extent = 1.0
+motion = 0x430000F0
+
+[[weenie.emote.action]]
+type = "ForceMotion"
+order = 3
+delay = 1.0
+extent = 1.0
+motion = 0x13000099
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 4
+delay = 1.0
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "ForceMotion"
+order = 5
+delay = 0.5
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TextDirect"
+order = 6
+extent = 1.0
+message = "You think, \"She'd hear nothing of it...\""
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 7
+delay = 1.0
+extent = 1.0
+motion = 0x430000F0
+
+[[weenie.emote.action]]
+type = "ForceMotion"
+order = 8
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "CreateTreasure"
+order = 9
+extent = 1.0
+wealth_rating = 6
+treasure_class = 3
+treasure_type = 2
+
+[[weenie.emote.action]]
+type = "TextDirect"
+order = 10
+delay = 0.5
+extent = 1.0
+message = "You think, \"She dropped the trinkent into my hands. A reward for a job well done.\""
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 11
+extent = 1.0
+motion = 0x1300007C
+
+[[weenie.emote.action]]
+type = "TextDirect"
+order = 12
+delay = 0.5
+extent = 1.0
+message = "You think, \"Again, she blew me a kiss. This Dame was strange, it was just a note. Sure it might be a lead to solving a question about who tried to kill the High Queen, but then again it might lead to an interesting new recipe for chicken. I smiled either way, bowed...\""
+
+[[weenie.emote.action]]
+type = "ForceMotion"
+order = 13
+delay = 0.5
+extent = 1.0
+motion = 0x430000EC
+
+[[weenie.emote.action]]
+type = "ForceMotion"
+order = 14
+delay = 1.0
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TextDirect"
+order = 15
+delay = 1.5
+extent = 1.0
+message = "You Think, \"...and headed out to join the festival celebrations. I wish that there was something I could do with this broken fishing pole and this scroll case. Something gnawed at my conscience, like a reedshark gnawing a shin bone, I didn't think that I'd found all there was to know. For now, I was content to enjoy the holiday cheer.\""
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "is_male"
+
+[[weenie.emote.action]]
+type = "ForceMotion"
+delay = 0.5
+extent = 1.0
+motion = 0x13000086
+
+[[weenie.emote.action]]
+type = "TextDirect"
+order = 1
+extent = 1.0
+message = "You think, \"When she turned back she gave me the best gift of all.\""
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 2
+delay = 1.0
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "ForceMotion"
+order = 3
+delay = 1.0
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 4
+delay = 0.5
+extent = 1.0
+motion = 0x430000F0
+
+[[weenie.emote.action]]
+type = "ForceMotion"
+order = 5
+delay = 1.0
+extent = 1.0
+motion = 0x13000099
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 6
+delay = 1.0
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "ForceMotion"
+order = 7
+delay = 0.5
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "Give"
+order = 8
+extent = 1.0
+destination_type = 0
+weenie_class_id = 25703
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 9
+delay = 0.5
+extent = 1.0
+motion = 0x4300011A
+
+[[weenie.emote.action]]
+type = "TextDirect"
+order = 10
+extent = 1.0
+message = "You think, \"She curtseyed as I stared at her in quiet disbelief. Of all the gifts the High Queen bestowed on me for this little task, this was the best.\""
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 11
+extent = 1.0
+message = "Oh, and yes...you can dye it."
+
+[[weenie.emote.action]]
+type = "TextDirect"
+order = 12
+delay = 0.5
+extent = 1.0
+message = "You think, \"I bowed...\""
+
+[[weenie.emote.action]]
+type = "ForceMotion"
+order = 13
+delay = 0.5
+extent = 1.0
+motion = 0x1300007D
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 14
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TextDirect"
+order = 15
+delay = 1.0
+extent = 1.0
+message = "You think, \"...and headed out to join the festival celebrations. Something gnawed at my conscience, like a reedshark gnawing a shin bone, I didn't think that I'd found all there was to know. For now, I was content to enjoy the holiday cheer.\""
+
+[[weenie.emote.action]]
+type = "ForceMotion"
+order = 16
+delay = 1.5
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "is_female"
+
+[[weenie.emote.action]]
+type = "ForceMotion"
+delay = 0.5
+extent = 1.0
+motion = 0x13000086
+
+[[weenie.emote.action]]
+type = "TextDirect"
+order = 1
+extent = 1.0
+message = "You think, \"When she turned back she gave me the best gift of all.\""
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 2
+delay = 1.0
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "ForceMotion"
+order = 3
+delay = 1.0
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 4
+delay = 0.5
+extent = 1.0
+motion = 0x430000F0
+
+[[weenie.emote.action]]
+type = "ForceMotion"
+order = 5
+delay = 1.0
+extent = 1.0
+motion = 0x13000099
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 6
+delay = 1.0
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "ForceMotion"
+order = 7
+delay = 0.5
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "Give"
+order = 8
+extent = 1.0
+destination_type = 0
+weenie_class_id = 25701
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 9
+delay = 0.5
+extent = 1.0
+motion = 0x4300011A
+
+[[weenie.emote.action]]
+type = "TextDirect"
+order = 10
+extent = 1.0
+message = "You think, \"She curtseyed as I stared at her in quiet disbelief. Of all the gifts the High Queen bestowed on me for this little task, this was the best.\""
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 11
+delay = 1.0
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 12
+extent = 1.0
+message = "Oh, and yes...you can dye it."
+
+[[weenie.emote.action]]
+type = "TextDirect"
+order = 13
+delay = 0.5
+extent = 1.0
+message = "You think, \"I curtseyed...\""
+
+[[weenie.emote.action]]
+type = "ForceMotion"
+order = 14
+extent = 1.0
+motion = 0x4300011A
+
+[[weenie.emote.action]]
+type = "ForceMotion"
+order = 15
+delay = 1.0
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TextDirect"
+order = 16
+delay = 0.5
+extent = 1.0
+message = "You think, \"...and headed out to join the festival celebrations. Something gnawed at my conscience, like a reedshark gnawing a shin bone, I didn't think that I'd found all there was to know. For now, I was content to enjoy the holiday cheer.\""
+
+[[weenie.emote.action]]
+type = "ForceMotion"
+order = 17
+delay = 1.5
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "New_Scrollcase"
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+extent = 1.0
+message = "Low_Scrollcase"
+min = 21
+max = 40
+stat = 25
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "Low_Scrollcase"
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+extent = 1.0
+message = "Other_Scrollcase"
+min = 41
+max = 9999
+stat = 25
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "Other_Scrollcase"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Houston, we have a problem."
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "New_Note"
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+extent = 1.0
+message = "Low_Note"
+min = 21
+max = 40
+stat = 25
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "Low_Note"
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+extent = 1.0
+message = "Other_Note"
+min = 41
+max = 9999
+stat = 25
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "Other_Note"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Houston, we have a problem."
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "is_male"
+
+[[weenie.emote.action]]
+type = "InqStringStat"
+extent = 1.0
+message = "is_female"
+test_string = "Female"
+stat = 3
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "is_female"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Houston, we have a problem."

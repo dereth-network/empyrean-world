@@ -1,0 +1,986 @@
+[[weenie]]
+class = 10908
+class_name = "boygrubinfestedsoldier-nofall-xp"
+type = "Creature"
+prov = { from = "source", source = "ACE-World-16PY", revision = "v0.8.8", note = "dated by wcid, window 2001-10-dark-majesty: confidence one-patch" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 1
+PaletteTemplate = 82
+ItemsCapacity = -1
+ContainersCapacity = -1
+Mass = 8000
+ItemUseable = 1
+Level = 61
+ArmorType = 0
+CombatMode = 2
+TargetingTactic = 13
+FriendType = 35
+PhysicsState = 4195336
+ShowableOnRadar = 2
+AiOptions = 1
+XpOverride = 3951
+
+[weenie.bool]
+Stuck = true
+IgnoreCollisions = false
+ReportCollisions = true
+Ethereal = false
+AllowEdgeSlide = true
+
+[weenie.float]
+HeartbeatInterval = 5.0
+HeartbeatTimestamp = 0.0
+HealthRate = 0.65
+StaminaRate = 4.0
+ManaRate = 2.0
+Shade = 0.5
+ArmorModVsSlash = 0.66
+ArmorModVsPierce = 0.8
+ArmorModVsBludgeon = 0.6
+ArmorModVsCold = 0.66
+ArmorModVsFire = 0.66
+ArmorModVsAcid = 0.42
+ArmorModVsElectric = 0.24
+VisualAwarenessRange = 1.2
+PowerupTime = 1.0
+ChargeSpeed = 1.0
+ResistSlash = 0.75
+ResistPierce = 1.0
+ResistBludgeon = 1.0
+ResistFire = 0.75
+ResistCold = 0.75
+ResistAcid = 0.42
+ResistElectric = 0.25
+ResistHealthBoost = 1.0
+ResistStaminaDrain = 1.0
+ResistStaminaBoost = 1.0
+ResistManaDrain = 1.0
+ResistManaBoost = 1.0
+ObviousRadarRange = 10.0
+FocusedProbability = 0.6
+ResistHealthDrain = 1.0
+
+[weenie.string]
+Name = "Olthoi Soldier"
+
+[weenie.did]
+Setup = 0x02000AAA
+MotionTable = 0x09000002
+SoundTable = 0x2000000D
+CombatTable = 0x3000001B
+PaletteBase = 0x04001114
+ClothingBase = 0x10000477
+Icon = 0x060010E7
+PhysicsEffectTable = 0x340000A4
+PhysicsScript = 0x00000056
+
+[weenie.attribute]
+Strength = { init_level = 200 }
+Endurance = { init_level = 200 }
+Quickness = { init_level = 90 }
+Coordination = { init_level = 90 }
+Focus = { init_level = 70 }
+Self = { init_level = 35 }
+
+[weenie.vital]
+MaxHealth = { init_level = 90, current_level = 190 }
+MaxStamina = { init_level = 150, current_level = 350 }
+MaxMana = { current_level = 35 }
+
+[weenie.skill]
+MeleeDefense = { sac = 3, init_level = 130, last_used_time = 703.1820549401406 }
+MissileDefense = { sac = 3, init_level = 200, last_used_time = 703.1820549401406 }
+UnarmedCombat = { sac = 3, init_level = 130, last_used_time = 703.1820549401406 }
+MagicDefense = { sac = 3, init_level = 180, last_used_time = 703.1820549401406 }
+Deception = { sac = 2, init_level = 65, last_used_time = 703.1820549401406 }
+Jump = { sac = 2, init_level = 135, last_used_time = 703.1820549401406 }
+Run = { sac = 2, init_level = 40, last_used_time = 703.1820549401406 }
+
+[weenie.body_part]
+Head = { d_type = 4, d_val = 5, base_armor = 170, armor_vs_slash = 112, armor_vs_pierce = 136, armor_vs_bludgeon = 102, armor_vs_cold = 112, armor_vs_fire = 112, armor_vs_acid = 71, armor_vs_electric = 41, bh = 1, hlf = 0.1, hrf = 0.1, hlb = 0.1, hrb = 0.1 }
+Torso = { d_type = 4, d_val = 5, base_armor = 250, armor_vs_slash = 165, armor_vs_pierce = 200, armor_vs_bludgeon = 150, armor_vs_cold = 165, armor_vs_fire = 165, armor_vs_acid = 105, armor_vs_electric = 60, bh = 2, hlf = 0.45, mlf = 0.4, llf = 0.45, hrf = 0.45, mrf = 0.4, lrf = 0.45, hlb = 0.45, mlb = 0.4, llb = 0.45, hrb = 0.45, mrb = 0.4, lrb = 0.45 }
+Arm = { d_type = 4, d_val = 30, d_var = 0.5, base_armor = 200, armor_vs_slash = 132, armor_vs_pierce = 160, armor_vs_bludgeon = 120, armor_vs_cold = 132, armor_vs_fire = 132, armor_vs_acid = 84, armor_vs_electric = 48, bh = 2, mlf = 0.2, llf = 0.1, mrf = 0.2, lrf = 0.1, mlb = 0.2, llb = 0.1, mrb = 0.2, lrb = 0.1 }
+Leg = { d_type = 4, d_val = 6, base_armor = 200, armor_vs_slash = 132, armor_vs_pierce = 160, armor_vs_bludgeon = 120, armor_vs_cold = 132, armor_vs_fire = 132, armor_vs_acid = 84, armor_vs_electric = 48, bh = 3, mlf = 0.2, llf = 0.45, mrf = 0.2, lrf = 0.45, mlb = 0.2, llb = 0.45, mrb = 0.2, lrb = 0.45 }
+Claw = { d_type = 2, d_val = 30, d_var = 0.75, base_armor = 220, armor_vs_slash = 145, armor_vs_pierce = 176, armor_vs_bludgeon = 132, armor_vs_cold = 145, armor_vs_fire = 145, armor_vs_acid = 92, armor_vs_electric = 53, bh = 2, hlf = 0.45, mlf = 0.2, hrf = 0.45, mrf = 0.2, hlb = 0.45, mlb = 0.2, hrb = 0.45, mrb = 0.2 }
+Breath = { d_type = 32, d_val = 6, d_var = 0.5 }
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.15
+style = 0x8000003C
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000051
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.15
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000051
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.16
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Move"
+extent = 1.0
+origin_x = -1.5
+origin_y = 4.5
+origin_z = 0.0
+angles_w = 1.0
+angles_x = 0.0
+angles_y = 0.0
+angles_z = 0.0
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 1
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.17
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Move"
+extent = 1.0
+origin_x = 0.0
+origin_y = 4.5
+origin_z = 0.0
+angles_w = 1.0
+angles_x = 0.0
+angles_y = 0.0
+angles_z = 0.0
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 1
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.18
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Move"
+extent = 1.0
+origin_x = 1.5
+origin_y = 4.5
+origin_z = 0.0
+angles_w = 1.0
+angles_x = 0.0
+angles_y = 0.0
+angles_z = 0.0
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 1
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.19
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Move"
+extent = 1.0
+origin_x = -3.0
+origin_y = 3.0
+origin_z = 0.0
+angles_w = 1.0
+angles_x = 0.0
+angles_y = 0.0
+angles_z = 0.0
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 1
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.2
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Move"
+extent = 1.0
+origin_x = -1.5
+origin_y = 3.0
+origin_z = 0.0
+angles_w = 1.0
+angles_x = 0.0
+angles_y = 0.0
+angles_z = 0.0
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 1
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.21
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Move"
+extent = 1.0
+origin_x = 0.0
+origin_y = 3.0
+origin_z = 0.0
+angles_w = 1.0
+angles_x = 0.0
+angles_y = 0.0
+angles_z = 0.0
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 1
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.22
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Move"
+extent = 1.0
+origin_x = 1.5
+origin_y = 3.0
+origin_z = 0.0
+angles_w = 1.0
+angles_x = 0.0
+angles_y = 0.0
+angles_z = 0.0
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 1
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.23
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Move"
+extent = 1.0
+origin_x = 3.0
+origin_y = 3.0
+origin_z = 0.0
+angles_w = 1.0
+angles_x = 0.0
+angles_y = 0.0
+angles_z = 0.0
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 1
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.24
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Move"
+extent = 1.0
+origin_x = -4.5
+origin_y = 1.5
+origin_z = 0.0
+angles_w = 1.0
+angles_x = 0.0
+angles_y = 0.0
+angles_z = 0.0
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 1
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.25
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Move"
+extent = 1.0
+origin_x = -3.0
+origin_y = 1.5
+origin_z = 0.0
+angles_w = 1.0
+angles_x = 0.0
+angles_y = 0.0
+angles_z = 0.0
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 1
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.26
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Move"
+extent = 1.0
+origin_x = -1.5
+origin_y = 1.5
+origin_z = 0.0
+angles_w = 1.0
+angles_x = 0.0
+angles_y = 0.0
+angles_z = 0.0
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 1
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.27
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Move"
+extent = 1.0
+origin_x = 0.0
+origin_y = 1.5
+origin_z = 0.0
+angles_w = 1.0
+angles_x = 0.0
+angles_y = 0.0
+angles_z = 0.0
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 1
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.28
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Move"
+extent = 1.0
+origin_x = 1.5
+origin_y = 1.5
+origin_z = 0.0
+angles_w = 1.0
+angles_x = 0.0
+angles_y = 0.0
+angles_z = 0.0
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 1
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.29
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Move"
+extent = 1.0
+origin_x = 3.0
+origin_y = 1.5
+origin_z = 0.0
+angles_w = 1.0
+angles_x = 0.0
+angles_y = 0.0
+angles_z = 0.0
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 1
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.3
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Move"
+extent = 1.0
+origin_x = 4.5
+origin_y = 1.5
+origin_z = 0.0
+angles_w = 1.0
+angles_x = 0.0
+angles_y = 0.0
+angles_z = 0.0
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 1
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.31
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Move"
+extent = 1.0
+origin_x = -4.5
+origin_y = 0.0
+origin_z = 0.0
+angles_w = 1.0
+angles_x = 0.0
+angles_y = 0.0
+angles_z = 0.0
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 1
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.32
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Move"
+extent = 1.0
+origin_x = -3.0
+origin_y = 0.0
+origin_z = 0.0
+angles_w = 1.0
+angles_x = 0.0
+angles_y = 0.0
+angles_z = 0.0
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 1
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.33
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Move"
+extent = 1.0
+origin_x = -1.5
+origin_y = 0.0
+origin_z = 0.0
+angles_w = 1.0
+angles_x = 0.0
+angles_y = 0.0
+angles_z = 0.0
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 1
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.34
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Move"
+extent = 1.0
+origin_x = 0.0
+origin_y = 0.0
+origin_z = 0.0
+angles_w = 1.0
+angles_x = 0.0
+angles_y = 0.0
+angles_z = 0.0
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 1
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.35
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Move"
+extent = 1.0
+origin_x = 1.5
+origin_y = 0.0
+origin_z = 0.0
+angles_w = 1.0
+angles_x = 0.0
+angles_y = 0.0
+angles_z = 0.0
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 1
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.36
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Move"
+extent = 1.0
+origin_x = 3.0
+origin_y = 0.0
+origin_z = 0.0
+angles_w = 1.0
+angles_x = 0.0
+angles_y = 0.0
+angles_z = 0.0
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 1
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.37
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Move"
+extent = 1.0
+origin_x = 4.5
+origin_y = 0.0
+origin_z = 0.0
+angles_w = 1.0
+angles_x = 0.0
+angles_y = 0.0
+angles_z = 0.0
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 1
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.38
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Move"
+extent = 1.0
+origin_x = -4.5
+origin_y = -1.5
+origin_z = 0.0
+angles_w = 1.0
+angles_x = 0.0
+angles_y = 0.0
+angles_z = 0.0
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 1
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.39
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Move"
+extent = 1.0
+origin_x = -3.0
+origin_y = -1.5
+origin_z = 0.0
+angles_w = 1.0
+angles_x = 0.0
+angles_y = 0.0
+angles_z = 0.0
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 1
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.4
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Move"
+extent = 1.0
+origin_x = -1.5
+origin_y = -1.5
+origin_z = 0.0
+angles_w = 1.0
+angles_x = 0.0
+angles_y = 0.0
+angles_z = 0.0
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 1
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.41
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Move"
+extent = 1.0
+origin_x = 0.0
+origin_y = -1.5
+origin_z = 0.0
+angles_w = 1.0
+angles_x = 0.0
+angles_y = 0.0
+angles_z = 0.0
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 1
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.42
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Move"
+extent = 1.0
+origin_x = 1.5
+origin_y = -1.5
+origin_z = 0.0
+angles_w = 1.0
+angles_x = 0.0
+angles_y = 0.0
+angles_z = 0.0
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 1
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.43
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Move"
+extent = 1.0
+origin_x = 3.0
+origin_y = -1.5
+origin_z = 0.0
+angles_w = 1.0
+angles_x = 0.0
+angles_y = 0.0
+angles_z = 0.0
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 1
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.44
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Move"
+extent = 1.0
+origin_x = 4.5
+origin_y = -1.5
+origin_z = 0.0
+angles_w = 1.0
+angles_x = 0.0
+angles_y = 0.0
+angles_z = 0.0
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 1
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.45
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Move"
+extent = 1.0
+origin_x = -3.0
+origin_y = -3.0
+origin_z = 0.0
+angles_w = 1.0
+angles_x = 0.0
+angles_y = 0.0
+angles_z = 0.0
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 1
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.46
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Move"
+extent = 1.0
+origin_x = -1.5
+origin_y = -3.0
+origin_z = 0.0
+angles_w = 1.0
+angles_x = 0.0
+angles_y = 0.0
+angles_z = 0.0
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 1
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.47
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Move"
+extent = 1.0
+origin_x = 0.0
+origin_y = -3.0
+origin_z = 0.0
+angles_w = 1.0
+angles_x = 0.0
+angles_y = 0.0
+angles_z = 0.0
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 1
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.48
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Move"
+extent = 1.0
+origin_x = 1.5
+origin_y = -3.0
+origin_z = 0.0
+angles_w = 1.0
+angles_x = 0.0
+angles_y = 0.0
+angles_z = 0.0
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 1
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.49
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Move"
+extent = 1.0
+origin_x = 3.0
+origin_y = -3.0
+origin_z = 0.0
+angles_w = 1.0
+angles_x = 0.0
+angles_y = 0.0
+angles_z = 0.0
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 1
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.5
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Move"
+extent = 1.0
+origin_x = -1.5
+origin_y = -4.5
+origin_z = 0.0
+angles_w = 1.0
+angles_x = 0.0
+angles_y = 0.0
+angles_z = 0.0
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 1
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.51
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Move"
+extent = 1.0
+origin_x = 0.0
+origin_y = -4.5
+origin_z = 0.0
+angles_w = 1.0
+angles_x = 0.0
+angles_y = 0.0
+angles_z = 0.0
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 1
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.52
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Move"
+extent = 1.0
+origin_x = 1.5
+origin_y = -4.5
+origin_z = 0.0
+angles_w = 1.0
+angles_x = 0.0
+angles_y = 0.0
+angles_z = 0.0
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 1
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.event_filter]]
+event = 94
+
+[[weenie.event_filter]]
+event = 414

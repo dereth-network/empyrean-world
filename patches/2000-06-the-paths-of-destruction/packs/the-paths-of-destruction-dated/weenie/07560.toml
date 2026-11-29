@@ -1,0 +1,757 @@
+[[weenie]]
+class = 7560
+class_name = "stoneholdmotecollector"
+type = "Creature"
+prov = { from = "source", source = "ACE-World-16PY", revision = "v0.8.8", note = "named in the notes of 2000-06-the-paths-of-destruction (listed as new)" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 31
+ItemsCapacity = -1
+ContainersCapacity = -1
+Mass = 120
+ItemUseable = 32
+Level = 58
+ArmorType = 0
+PhysicsState = 6292504
+RadarBlipColor = 8
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+XpOverride = 880
+
+[weenie.bool]
+Stuck = true
+AllowGive = true
+ReportCollisions = true
+Ethereal = false
+Attackable = false
+ReportCollisionsAsEnvironment = true
+AllowEdgeSlide = true
+AiImmobile = true
+
+[weenie.float]
+HeartbeatInterval = 5.0
+HeartbeatTimestamp = 0.0
+HealthRate = 0.16
+StaminaRate = 5.0
+ManaRate = 1.0
+ArmorModVsSlash = 0.9
+ArmorModVsPierce = 1.0
+ArmorModVsBludgeon = 1.1
+ArmorModVsCold = 0.4
+ArmorModVsFire = 0.4
+ArmorModVsAcid = 1.0
+ArmorModVsElectric = 0.6
+UseRadius = 3.0
+ResistSlash = 1.0
+ResistPierce = 1.0
+ResistBludgeon = 1.0
+ResistFire = 1.0
+ResistCold = 1.0
+ResistAcid = 1.0
+ResistElectric = 1.0
+ResistHealthBoost = 1.0
+ResistStaminaDrain = 1.0
+ResistStaminaBoost = 1.0
+ResistManaDrain = 1.0
+ResistManaBoost = 1.0
+ObviousRadarRange = 10.0
+ResistHealthDrain = 1.0
+
+[weenie.string]
+Name = "Feruza ibn Salaq"
+Sex = "Male"
+HeritageGroup = "Gharu'ndim"
+Template = "Researcher"
+
+[weenie.did]
+Setup = 0x02000001
+MotionTable = 0x09000001
+SoundTable = 0x20000001
+CombatTable = 0x30000000
+Icon = 0x06001036
+
+[weenie.attribute]
+Strength = { init_level = 80 }
+Endurance = { init_level = 70 }
+Quickness = { init_level = 40 }
+Coordination = { init_level = 65 }
+Focus = { init_level = 250 }
+Self = { init_level = 240 }
+
+[weenie.vital]
+MaxHealth = { init_level = 50, current_level = 85 }
+MaxStamina = { init_level = 70, current_level = 140 }
+MaxMana = { init_level = 180, current_level = 420 }
+
+[weenie.skill]
+MeleeDefense = { sac = 2, init_level = 1, last_used_time = 538.0636745526125 }
+MissileDefense = { sac = 2, init_level = 1, last_used_time = 538.0636745526125 }
+UnarmedCombat = { sac = 2, init_level = 1, last_used_time = 538.0636745526125 }
+
+[weenie.body_part]
+Head = { d_type = 4, bh = 1, hlf = 0.33, hrf = 0.33, hlb = 0.33, hrb = 0.33 }
+Chest = { d_type = 4, bh = 2, hlf = 0.44, mlf = 0.17, hrf = 0.44, mrf = 0.17, hlb = 0.44, mlb = 0.17, hrb = 0.44, mrb = 0.17 }
+Abdomen = { d_type = 4, bh = 3, mlf = 0.17, mrf = 0.17, mlb = 0.17, mrb = 0.17 }
+UpperArm = { d_type = 4, bh = 1, hlf = 0.23, mlf = 0.03, hrf = 0.23, mrf = 0.03, hlb = 0.23, mlb = 0.03, hrb = 0.23, mrb = 0.03 }
+LowerArm = { d_type = 4, bh = 2, mlf = 0.3, mrf = 0.3, mlb = 0.3, mrb = 0.3 }
+Hand = { d_type = 4, d_val = 2, d_var = 0.75, bh = 2, mlf = 0.2, mrf = 0.2, mlb = 0.2, mrb = 0.2 }
+UpperLeg = { d_type = 4, bh = 3, mlf = 0.13, llf = 0.18, mrf = 0.13, lrf = 0.18, mlb = 0.13, llb = 0.18, mrb = 0.13, lrb = 0.18 }
+LowerLeg = { d_type = 4, bh = 3, llf = 0.6, lrf = 0.6, llb = 0.6, lrb = 0.6 }
+Foot = { d_type = 4, d_val = 2, d_var = 0.75, bh = 3, llf = 0.22, lrf = 0.22, llb = 0.22, lrb = 0.22 }
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 130
+palette = 4
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 5894
+palette = 2
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 2597
+palette = 14
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 115
+palette = 4
+shade = 0.4
+
+[[weenie.emote]]
+category = "Give"
+probability = 0.45
+weenie_class_id = 6353
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "Thank you, I'm conducting some experiments on motes. Are you working on the formulas for the new spells? How many tapers are you using? You may not need as many as you think..."
+
+[[weenie.emote]]
+category = "Give"
+probability = 0.9
+weenie_class_id = 6353
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "Thank you, this will be useful. Are you researching those new War Magic spells? Have you tried replacing a taper with a scarab?"
+
+[[weenie.emote]]
+category = "Give"
+probability = 0.95
+weenie_class_id = 6353
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "Thank you. In my travels, a powerful mage told me how to rid oneself of unwanted enchantments. Unfortunately, in the process the caster is also stripped of his beneficial spells."
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 6353
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "Thank you. I've received some new information that's allowing me to brew potions to counteract enchantments placed upon the imbiber."
+
+[[weenie.emote]]
+category = "Give"
+probability = 0.2
+weenie_class_id = 6355
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "A sliver of pyreal, excellent.  If you're interested in learning the new War Magic spells, I know they use the talisman of old. I just forget which property of the spell that affects..."
+
+[[weenie.emote]]
+category = "Give"
+probability = 0.4
+weenie_class_id = 6355
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "A pyreal sliver, how generous of you! While researching the new War Magic spells, I found the herb used in the slow moving wall spells has its ties in the realms of portal magic."
+
+[[weenie.emote]]
+category = "Give"
+probability = 0.6
+weenie_class_id = 6355
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "A sliver? I can certainly use this! As far as I can tell, the herb used in the ring spells is used nowhere else."
+
+[[weenie.emote]]
+category = "Give"
+probability = 0.8
+weenie_class_id = 6355
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "Excellent, a sliver! Thankfully, I did not need to smelt any new alchemical substances to determine the elements of the new War Magic spells."
+
+[[weenie.emote]]
+category = "Give"
+probability = 0.85
+weenie_class_id = 6355
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "A fine sliver! There are new counter-magics being found! The current research indicates that to use these spells, the counter spell must be a full order above the unwanted spell."
+
+[[weenie.emote]]
+category = "Give"
+probability = 0.9
+weenie_class_id = 6355
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "An excellent piece of pyreal! Thank you. I've been thinking a great deal about these 'dispels' and how they relate to the newly discovered war magics."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "I'm not sure, but I don't think the dispels are using only diamond scarabs."
+
+[[weenie.emote]]
+category = "Give"
+probability = 0.95
+weenie_class_id = 6355
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "It's a tiny one... but it's definitely a sliver of pyreal. I think I've finally realized what's happening with the new anti-magic spells."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "They use two scarabs, the first is used to focus the spell down to the power of the unwanted spells and the second is a powerful scarab used to amass the energies for the countereffects."
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 6355
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "Ooh, a fine sliver, indeed. It's become obvious in my research that I need to lean on the negative properties of the components."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "Apparently whomever discovered these spells thought that getting rid of enchantments was a bad thing."
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 6354
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "Ahh, a nugget of pyreal! Thank you. As a sign of gratitude, take these scarabs. I no longer need many since I've researched the new spells and they seem to burn far less once I was actually able to cast the spells."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 2
+extent = 1.0
+destination_type = 0
+weenie_class_id = 7299
+stack_size = 5
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "Give"
+probability = 0.07
+weenie_class_id = 6329
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "Ooh, I always forget how heavy an entire bar is. Thank you. With all of my spell research done, I've taken to writing down the formulas on scrolls. Here, take this scroll, I hope you can learn from it."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 2
+extent = 1.0
+destination_type = 0
+weenie_class_id = 7509
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "Give"
+probability = 0.14
+weenie_class_id = 6329
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "Ooh, I always forget how heavy an entire bar is. Thank you. With all of my spell research done, I've taken to writing down the formulas on scrolls. Here, take this scroll, I hope you can learn from it."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 2
+extent = 1.0
+destination_type = 0
+weenie_class_id = 7514
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "Give"
+probability = 0.21
+weenie_class_id = 6329
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "Ooh, I always forget how heavy an entire bar is. Thank you. With all of my spell research done, I've taken to writing down the formulas on scrolls. Here, take this scroll, I hope you can learn from it."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 2
+extent = 1.0
+destination_type = 0
+weenie_class_id = 7517
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "Give"
+probability = 0.28
+weenie_class_id = 6329
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "Ooh, I always forget how heavy an entire bar is. Thank you. With all of my spell research done, I've taken to writing down the formulas on scrolls. Here, take this scroll, I hope you can learn from it."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 2
+extent = 1.0
+destination_type = 0
+weenie_class_id = 7519
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "Give"
+probability = 0.36
+weenie_class_id = 6329
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "Ooh, I always forget how heavy an entire bar is. Thank you. With all of my spell research done, I've taken to writing down the formulas on scrolls. Here, take this scroll, I hope you can learn from it."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 2
+extent = 1.0
+destination_type = 0
+weenie_class_id = 7518
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "Give"
+probability = 0.43
+weenie_class_id = 6329
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "Ooh, I always forget how heavy an entire bar is. Thank you. With all of my spell research done, I've taken to writing down the formulas on scrolls. Here, take this scroll, I hope you can learn from it."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 2
+extent = 1.0
+destination_type = 0
+weenie_class_id = 7520
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "Give"
+probability = 0.5
+weenie_class_id = 6329
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "Ooh, I always forget how heavy an entire bar is. Thank you. With all of my spell research done, I've taken to writing down the formulas on scrolls. Here, take this scroll, I hope you can learn from it."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 2
+extent = 1.0
+destination_type = 0
+weenie_class_id = 7522
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "Give"
+probability = 0.57
+weenie_class_id = 6329
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "Ooh, I always forget how heavy an entire bar is. Thank you. With all of my spell research done, I've taken to writing down the formulas on scrolls. Here, take this scroll, I hope you can learn from it."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 2
+extent = 1.0
+destination_type = 0
+weenie_class_id = 7509
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "Give"
+probability = 0.64
+weenie_class_id = 6329
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "Ooh, I always forget how heavy an entire bar is. Thank you. With all of my spell research done, I've taken to writing down the formulas on scrolls. Here, take this scroll, I hope you can learn from it."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 2
+extent = 1.0
+destination_type = 0
+weenie_class_id = 7510
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "Give"
+probability = 0.71
+weenie_class_id = 6329
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "Ooh, I always forget how heavy an entire bar is. Thank you. With all of my spell research done, I've taken to writing down the formulas on scrolls. Here, take this scroll, I hope you can learn from it."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 2
+extent = 1.0
+destination_type = 0
+weenie_class_id = 7511
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "Give"
+probability = 0.79
+weenie_class_id = 6329
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "Ooh, I always forget how heavy an entire bar is. Thank you. With all of my spell research done, I've taken to writing down the formulas on scrolls. Here, take this scroll, I hope you can learn from it."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 2
+extent = 1.0
+destination_type = 0
+weenie_class_id = 7512
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "Give"
+probability = 0.86
+weenie_class_id = 6329
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "Ooh, I always forget how heavy an entire bar is. Thank you. With all of my spell research done, I've taken to writing down the formulas on scrolls. Here, take this scroll, I hope you can learn from it."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 2
+extent = 1.0
+destination_type = 0
+weenie_class_id = 7513
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "Give"
+probability = 0.93
+weenie_class_id = 6329
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "Ooh, I always forget how heavy an entire bar is. Thank you. With all of my spell research done, I've taken to writing down the formulas on scrolls. Here, take this scroll, I hope you can learn from it."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 2
+extent = 1.0
+destination_type = 0
+weenie_class_id = 7514
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 6329
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "Ooh, I always forget how heavy an entire bar is. Thank you. With all of my spell research done, I've taken to writing down the formulas on scrolls. Here, take this scroll, I hope you can learn from it."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 2
+extent = 1.0
+destination_type = 0
+weenie_class_id = 7515
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "I trade in rare metals and information. I am only interested in motes from golems and the new ore the Lugians have been mining."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "If you bring me motes, slivers, nuggets and bars of pyreal, I will share some of my knowledge with you."

@@ -1,0 +1,390 @@
+[[weenie]]
+class = 27949
+class_name = "guardianhizkri"
+type = "Creature"
+prov = { from = "source", source = "ACE-World-16PY", revision = "v0.8.8", note = "dated by wcid, window 2004-07-treaties-in-stone: confidence one-patch" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 63
+ItemsCapacity = -1
+ContainersCapacity = -1
+Mass = 120
+ItemUseable = 32
+Level = 427
+ArmorType = 0
+PhysicsState = 6292504
+RadarBlipColor = 3
+Active = 1
+ShowableOnRadar = 0
+PlayerKillerStatus = 16
+XpOverride = 39036
+
+[weenie.bool]
+Stuck = true
+ReportCollisions = true
+Ethereal = false
+Attackable = false
+ReportCollisionsAsEnvironment = true
+AllowEdgeSlide = true
+AiImmobile = true
+DontTurnOrMoveWhenGiving = true
+NpcLooksLikeObject = true
+
+[weenie.float]
+HeartbeatInterval = 5.0
+HeartbeatTimestamp = 0.0
+HealthRate = 1.1
+StaminaRate = 0.5
+ManaRate = 2.0
+ArmorModVsSlash = 0.79
+ArmorModVsPierce = 0.79
+ArmorModVsBludgeon = 0.8
+ArmorModVsCold = 1.0
+ArmorModVsFire = 1.0
+ArmorModVsAcid = 1.0
+ArmorModVsElectric = 1.0
+DefaultScale = 1.4
+UseRadius = 3.0
+ResistSlash = 1.0
+ResistPierce = 1.0
+ResistBludgeon = 1.0
+ResistFire = 1.0
+ResistCold = 1.0
+ResistAcid = 1.0
+ResistElectric = 1.0
+ResistHealthBoost = 1.0
+ResistStaminaDrain = 1.0
+ResistStaminaBoost = 1.0
+ResistManaDrain = 1.0
+ResistManaBoost = 1.0
+ObviousRadarRange = 10.0
+ResistHealthDrain = 1.0
+
+[weenie.string]
+Name = "Guardian"
+
+[weenie.did]
+Setup = 0x02001055
+MotionTable = 0x090000CB
+SoundTable = 0x2000008C
+CombatTable = 0x3000001E
+Icon = 0x060030C4
+PhysicsEffectTable = 0x3400002A
+
+[weenie.iid]
+ActivationTarget = 0x75C4C077
+
+[weenie.attribute]
+Strength = { init_level = 380 }
+Endurance = { init_level = 340 }
+Quickness = { init_level = 250 }
+Coordination = { init_level = 330 }
+Focus = { init_level = 250 }
+Self = { init_level = 285 }
+
+[weenie.vital]
+MaxHealth = { init_level = 200, current_level = 370 }
+MaxStamina = { init_level = 151, current_level = 491 }
+MaxMana = { init_level = 201, current_level = 486 }
+
+[weenie.skill]
+CreatureEnchantment = { sac = 3, init_level = 900, last_used_time = 1970.8709855355087 }
+ItemEnchantment = { sac = 3, init_level = 900, last_used_time = 1970.8709855355087 }
+LifeMagic = { sac = 3, init_level = 900, last_used_time = 1970.8709855355087 }
+WarMagic = { sac = 3, init_level = 900, last_used_time = 1970.8709855355087 }
+
+[weenie.body_part]
+Head = { d_type = 8, d_val = 3, d_var = 0.5, base_armor = 20, armor_vs_slash = 16, armor_vs_pierce = 16, armor_vs_bludgeon = 16, armor_vs_cold = 20, armor_vs_fire = 20, armor_vs_acid = 20, armor_vs_electric = 20, bh = 1, hlf = 0.2, mlf = 0.2, llf = 0.2, hrf = 0.2, mrf = 0.2, lrf = 0.2, hlb = 0.2, mlb = 0.2, llb = 0.2, hrb = 0.2, mrb = 0.2, lrb = 0.2 }
+Torso = { d_type = 64, d_val = 3, d_var = 0.5, base_armor = 20, armor_vs_slash = 16, armor_vs_pierce = 16, armor_vs_bludgeon = 16, armor_vs_cold = 20, armor_vs_fire = 20, armor_vs_acid = 20, armor_vs_electric = 20, bh = 2, hlf = 0.4, mlf = 0.4, llf = 0.4, hrf = 0.4, mrf = 0.4, lrf = 0.4, hlb = 0.4, mlb = 0.4, llb = 0.4, hrb = 0.4, mrb = 0.4, lrb = 0.4 }
+Tail = { d_type = 64, d_val = 3, d_var = 0.75, base_armor = 20, armor_vs_slash = 16, armor_vs_pierce = 16, armor_vs_bludgeon = 16, armor_vs_cold = 20, armor_vs_fire = 20, armor_vs_acid = 20, armor_vs_electric = 20, bh = 2, hlf = 0.2, mlf = 0.2, llf = 0.2, hrf = 0.2, mrf = 0.2, lrf = 0.2, hlb = 0.2, mlb = 0.2, llb = 0.2, hrb = 0.2, mrb = 0.2, lrb = 0.2 }
+Wings = { d_type = 64, d_val = 3, d_var = 0.5, base_armor = 10, armor_vs_slash = 8, armor_vs_pierce = 8, armor_vs_bludgeon = 8, armor_vs_cold = 10, armor_vs_fire = 10, armor_vs_acid = 10, armor_vs_electric = 10, bh = 2, hlf = 0.2, mlf = 0.2, llf = 0.2, hrf = 0.2, mrf = 0.2, lrf = 0.2, hlb = 0.2, mlb = 0.2, llb = 0.2, hrb = 0.2, mrb = 0.2, lrb = 0.2 }
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "HizkRiEntranceFail"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "HizkRiEntranceFail"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+extent = 1.0
+message = "HizkRiEntrance"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 1
+extent = 1.0
+message = "HizkRiEntranceFail"
+
+[[weenie.emote.action]]
+type = "CastSpellInstant"
+order = 2
+extent = 1.0
+spell_id = 3054
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "HizkRiEntrance"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "HizkRiEntrance1"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "HizkRiEntrance1"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "HizkRiEntrance2"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "HizkRiEntrance2"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "HizkRiEntrance3"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "HizkRiEntrance3"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "HizkRiEntrance4"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "HizkRiEntrance4"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You may advance through the halls of Hizk Ri, Matron of Pain. Be warned, you dwell amongst the hopeless and cruel."
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 1
+extent = 1.0
+message = "HizkRiEntranceFail"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 2
+extent = 1.0
+message = "HizkRiEntrance"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 3
+extent = 1.0
+message = "HizkRiEntrance1"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 4
+extent = 1.0
+message = "HizkRiEntrance2"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 5
+extent = 1.0
+message = "HizkRiEntrance3"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 6
+extent = 1.0
+message = "HizkRiEntrance4"
+
+[[weenie.emote.action]]
+type = "Activate"
+order = 7
+extent = 1.0
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "HizkRiEntranceFail"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "HizkRiEntrance"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "HizkRiEntrance"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "You have entered the halls of Hizk Ri, the Matron of Pain. Your presence is unwelcome. You have disturbed a perfect order that has existed for eons. What right have you to enter these halls, cur?"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 3.0
+extent = 1.0
+message = "Do not answer. Your presence marks a return of the ancient ways. You shall be tested and if not found wanting, you shall find your way to the seat of the Matron's power and wake her from her slumber."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 3.0
+extent = 1.0
+message = "I pray that you fail, for power such as Hizk Ri's should never be loosed upon the world. We have suffered for millennia under her cruel wiles."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+delay = 3.0
+extent = 1.0
+message = "The pillars scattered about the room are devoted to the bodies that hang in the sky above. A riddle seals their secret and bars entrance to the halls beyond. I shall issue this riddle after this final warning: return to me for judgment only when the riddle is solved. If you fail to do so you will be struck dead where you stand. If you return to me with only half the puzzle solved you will be struck dead where you stand. You have been warned."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 4
+delay = 3.0
+extent = 1.0
+message = "The riddle is as follows: Au, the light of this world, hangs in the east, opposed to star of portent. To the north, the moon run red with blood watches its twin in the south. Prove your worth, or die trying."
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 5
+extent = 1.0
+message = "HizkRiEntrance"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "HizkRiEntrance1"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Au, the light of this world, hangs in the east, opposed to the star of portent. To the north, the moon run red with blood, watched its twin in the south. Prove your worth, or die trying."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "HizkRiEntrance2"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+extent = 1.0
+message = "HizkRiEntranceFail"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 1
+extent = 1.0
+message = "HizkRiEntrance"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 2
+extent = 1.0
+message = "HizkRiEntrance1"
+
+[[weenie.emote.action]]
+type = "CastSpellInstant"
+order = 3
+extent = 1.0
+spell_id = 3054
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "HizkRiEntrance3"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+extent = 1.0
+message = "HizkRiEntranceFail"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 1
+extent = 1.0
+message = "HizkRiEntrance"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 2
+extent = 1.0
+message = "HizkRiEntrance1"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 3
+extent = 1.0
+message = "HizkRiEntrance2"
+
+[[weenie.emote.action]]
+type = "CastSpellInstant"
+order = 4
+extent = 1.0
+spell_id = 3054
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "HizkRiEntrance4"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+extent = 1.0
+message = "HizkRiEntranceFail"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 1
+extent = 1.0
+message = "HizkRiEntrance"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 2
+extent = 1.0
+message = "HizkRiEntrance1"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 3
+extent = 1.0
+message = "HizkRiEntrance2"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 4
+extent = 1.0
+message = "HizkRiEntrance3"
+
+[[weenie.emote.action]]
+type = "CastSpellInstant"
+order = 5
+extent = 1.0
+spell_id = 3054

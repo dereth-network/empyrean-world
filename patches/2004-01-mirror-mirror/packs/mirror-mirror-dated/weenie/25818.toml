@@ -1,0 +1,87 @@
+[[weenie]]
+class = 25818
+class_name = "fontemptysoul"
+type = "Hooker"
+prov = { from = "source", source = "ACE-World-16PY", revision = "v0.8.8", note = "named in the notes of 2004-01-mirror-mirror (listed as new)" }
+
+[weenie.int]
+ItemType = 128
+EncumbranceVal = 1750
+Mass = 25
+ValidLocations = 0
+ItemUseable = 32
+Value = 24000
+PhysicsState = 1044
+HookPlacement = 103
+HookType = 9
+HookGroup = 1
+
+[weenie.bool]
+Ethereal = true
+Inscribable = true
+IsSellable = false
+
+[weenie.float]
+UseRadius = 3.0
+
+[weenie.string]
+Name = "Font of Jojii"
+LongDesc = "A font crafted from objects representative of the teachings of Sho belief."
+
+[weenie.did]
+Setup = 0x02001027
+SoundTable = 0x20000019
+Icon = 0x06003045
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "EmptySoulZen"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "EmptySoulZen"
+
+[[weenie.emote.action]]
+type = "TextDirect"
+extent = 1.0
+message = "You have reached an enlightened state."
+
+[[weenie.emote.action]]
+type = "CastSpellInstant"
+order = 1
+extent = 1.0
+spell_id = 2997
+
+[[weenie.emote.action]]
+type = "CastSpellInstant"
+order = 2
+extent = 1.0
+spell_id = 2993
+
+[[weenie.emote.action]]
+type = "CastSpellInstant"
+order = 3
+extent = 1.0
+spell_id = 2995
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "EmptySoulZen"
+
+[[weenie.emote.action]]
+type = "TextDirect"
+extent = 1.0
+message = "You fail to reach an enlightened state."
+
+[[weenie.emote.action]]
+type = "ForceMotion"
+order = 1
+extent = 1.0
+motion = 0x41000003

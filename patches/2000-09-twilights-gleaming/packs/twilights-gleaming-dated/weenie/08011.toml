@@ -1,0 +1,171 @@
+[[weenie]]
+class = 8011
+class_name = "crystalcaulnalain"
+type = "Creature"
+prov = { from = "source", source = "ACE-World-16PY", revision = "v0.8.8", note = "named in the notes of 2000-09-twilights-gleaming (listed as new)" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 47
+PaletteTemplate = 13
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 1
+Level = 79
+ArmorType = 0
+CombatMode = 2
+TargetingTactic = 5
+CombatTactic = 4
+PhysicsState = 3080
+ShowableOnRadar = 4
+XpOverride = 16000
+
+[weenie.bool]
+Stuck = true
+AiUsesMana = true
+IgnoreCollisions = false
+ReportCollisions = true
+Ethereal = false
+LightsStatus = true
+NeverFailCasting = true
+
+[weenie.float]
+HeartbeatInterval = 5.0
+HeartbeatTimestamp = 0.0
+HealthRate = 8.0
+StaminaRate = 5.0
+ManaRate = 2.0
+Shade = 0.5
+ArmorModVsSlash = 1.4
+ArmorModVsPierce = 1.1
+ArmorModVsBludgeon = 1.0
+ArmorModVsCold = 1.5
+ArmorModVsFire = 2.0
+ArmorModVsAcid = 1.4
+ArmorModVsElectric = 1.0
+VisualAwarenessRange = 12.0
+ChargeSpeed = 1.0
+DefaultScale = 1.5
+ResistSlash = 0.5
+ResistPierce = 0.8
+ResistBludgeon = 0.9
+ResistFire = 0.2
+ResistCold = 0.6
+ResistAcid = 0.3
+ResistElectric = 0.9
+ResistHealthBoost = 1.0
+ResistStaminaDrain = 0.0
+ResistStaminaBoost = 1.0
+ResistManaDrain = 0.0
+ResistManaBoost = 1.0
+AiUseMagicDelay = 2.0
+ObviousRadarRange = 10.0
+AiAcquireHealth = 2.0
+ResistHealthDrain = 0.0
+
+[weenie.string]
+Name = "Caulnalain Crystal"
+
+[weenie.did]
+Setup = 0x020008FC
+MotionTable = 0x09000097
+SoundTable = 0x20000059
+CombatTable = 0x30000027
+PaletteBase = 0x04000BEF
+ClothingBase = 0x10000193
+Icon = 0x06001B4B
+PhysicsEffectTable = 0x34000073
+
+[weenie.attribute]
+Strength = { init_level = 150 }
+Endurance = { init_level = 180 }
+Quickness = { init_level = 170 }
+Coordination = { init_level = 170 }
+Focus = { init_level = 180 }
+Self = { init_level = 180 }
+
+[weenie.vital]
+MaxHealth = { init_level = 510, current_level = 600 }
+MaxStamina = { init_level = 420, current_level = 600 }
+MaxMana = { init_level = 420, current_level = 600 }
+
+[weenie.skill]
+MeleeDefense = { sac = 3, init_level = 250, last_used_time = 564.9194014794396 }
+MissileDefense = { sac = 3, init_level = 347, last_used_time = 564.9194014794396 }
+UnarmedCombat = { sac = 3, init_level = 213, last_used_time = 564.9194014794396 }
+MagicDefense = { sac = 3, init_level = 199, last_used_time = 564.9194014794396 }
+Deception = { sac = 3, init_level = 100, last_used_time = 564.9194014794396 }
+Run = { sac = 3, init_level = 10, last_used_time = 564.9194014794396 }
+CreatureEnchantment = { sac = 3, init_level = 160, last_used_time = 564.9194014794396 }
+LifeMagic = { sac = 3, init_level = 160, last_used_time = 564.9194014794396 }
+WarMagic = { sac = 3, init_level = 160, last_used_time = 564.9194014794396 }
+
+[weenie.body_part]
+Head = { d_type = 4, d_val = 90, d_var = 0.75, base_armor = 300, armor_vs_slash = 420, armor_vs_pierce = 330, armor_vs_bludgeon = 300, armor_vs_cold = 450, armor_vs_fire = 600, armor_vs_acid = 420, armor_vs_electric = 300, bh = 1, hlf = 0.5, mlf = 0.2, hrf = 0.5, mrf = 0.2 }
+FrontLeg = { d_type = 4, base_armor = 300, armor_vs_slash = 420, armor_vs_pierce = 330, armor_vs_bludgeon = 300, armor_vs_cold = 450, armor_vs_fire = 600, armor_vs_acid = 420, armor_vs_electric = 300, bh = 2, hlf = 0.2, mlf = 0.4, llf = 0.5, hrf = 0.2, mrf = 0.4, lrf = 0.5 }
+FrontFoot = { d_type = 4, d_val = 90, d_var = 0.75, base_armor = 300, armor_vs_slash = 420, armor_vs_pierce = 330, armor_vs_bludgeon = 300, armor_vs_cold = 450, armor_vs_fire = 600, armor_vs_acid = 420, armor_vs_electric = 300, bh = 3, llf = 0.25, lrf = 0.25 }
+RearLeg = { d_type = 4, base_armor = 300, armor_vs_slash = 420, armor_vs_pierce = 330, armor_vs_bludgeon = 300, armor_vs_cold = 450, armor_vs_fire = 600, armor_vs_acid = 420, armor_vs_electric = 300, bh = 2, hlb = 0.3, mlb = 0.4, llb = 0.5, hrb = 0.3, mrb = 0.4, lrb = 0.5 }
+RearFoot = { d_type = 4, d_val = 90, d_var = 0.75, base_armor = 300, armor_vs_slash = 420, armor_vs_pierce = 330, armor_vs_bludgeon = 300, armor_vs_cold = 450, armor_vs_fire = 600, armor_vs_acid = 420, armor_vs_electric = 300, bh = 3, llb = 0.25, lrb = 0.25 }
+Torso = { d_type = 4, base_armor = 300, armor_vs_slash = 420, armor_vs_pierce = 330, armor_vs_bludgeon = 300, armor_vs_cold = 450, armor_vs_fire = 600, armor_vs_acid = 420, armor_vs_electric = 300, bh = 2, hlf = 0.3, mlf = 0.4, llf = 0.25, hrf = 0.3, mrf = 0.4, lrf = 0.25, hlb = 0.6, mlb = 0.5, llb = 0.25, hrb = 0.6, mrb = 0.5, lrb = 0.25 }
+Tail = { d_type = 4, d_val = 90, d_var = 0.75, base_armor = 300, armor_vs_slash = 420, armor_vs_pierce = 330, armor_vs_bludgeon = 300, armor_vs_cold = 450, armor_vs_fire = 600, armor_vs_acid = 420, armor_vs_electric = 300, bh = 2, hlb = 0.1, mlb = 0.1, hrb = 0.1, mrb = 0.1 }
+
+[weenie.spell_book]
+78 = 2.04
+79 = 2.07
+141 = 2.03
+168 = 2.05
+278 = 2.04
+626 = 2.06
+650 = 2.06
+1087 = 2.06
+1159 = 2.07
+1174 = 2.06
+1240 = 2.06
+1310 = 2.07
+1418 = 2.06
+
+[[weenie.create_list]]
+destination_type = 9
+weenie_class_id = 8111
+shade = 1.0
+
+[[weenie.create_list]]
+destination_type = 9
+
+[[weenie.create_list]]
+destination_type = 9
+weenie_class_id = 8111
+shade = 1.0
+
+[[weenie.create_list]]
+destination_type = 9
+
+[[weenie.create_list]]
+destination_type = 9
+weenie_class_id = 8111
+shade = 1.0
+
+[[weenie.create_list]]
+destination_type = 9
+
+[[weenie.create_list]]
+destination_type = 9
+weenie_class_id = 8111
+shade = 1.0
+
+[[weenie.create_list]]
+destination_type = 9
+
+[[weenie.create_list]]
+destination_type = 9
+weenie_class_id = 8111
+shade = 1.0
+
+[[weenie.create_list]]
+destination_type = 9
+
+[[weenie.event_filter]]
+event = 94
+
+[[weenie.event_filter]]
+event = 414

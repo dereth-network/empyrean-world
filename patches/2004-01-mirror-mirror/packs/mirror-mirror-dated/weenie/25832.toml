@@ -1,0 +1,329 @@
+[[weenie]]
+class = 25832
+class_name = "toutouadherent"
+type = "Creature"
+prov = { from = "source", source = "ACE-World-16PY", revision = "v0.8.8", note = "named in the notes of 2004-01-mirror-mirror (listed as new)" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 31
+ItemsCapacity = -1
+ContainersCapacity = -1
+Mass = 120
+ItemUseable = 32
+Level = 53
+ArmorType = 0
+PhysicsState = 6292504
+RadarBlipColor = 8
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+XpOverride = 3394
+
+[weenie.bool]
+Stuck = true
+AllowGive = true
+ReportCollisions = true
+Ethereal = false
+Attackable = false
+ReportCollisionsAsEnvironment = true
+AllowEdgeSlide = true
+AiImmobile = true
+
+[weenie.float]
+HeartbeatInterval = 5.0
+HeartbeatTimestamp = 0.0
+HealthRate = 0.16
+StaminaRate = 5.0
+ManaRate = 1.0
+ArmorModVsSlash = 0.9
+ArmorModVsPierce = 1.0
+ArmorModVsBludgeon = 1.1
+ArmorModVsCold = 0.4
+ArmorModVsFire = 0.4
+ArmorModVsAcid = 1.0
+ArmorModVsElectric = 0.6
+UseRadius = 3.0
+ResistSlash = 1.0
+ResistPierce = 1.0
+ResistBludgeon = 1.0
+ResistFire = 1.0
+ResistCold = 1.0
+ResistAcid = 1.0
+ResistElectric = 1.0
+ResistHealthBoost = 1.0
+ResistStaminaDrain = 1.0
+ResistStaminaBoost = 1.0
+ResistManaDrain = 1.0
+ResistManaBoost = 1.0
+ObviousRadarRange = 10.0
+ResistHealthDrain = 1.0
+
+[weenie.string]
+Name = "Han Rin-Jo, Jojii Adherent"
+Sex = "Male"
+HeritageGroup = "Sho"
+Template = "Monk"
+
+[weenie.did]
+Setup = 0x02000001
+MotionTable = 0x09000001
+SoundTable = 0x20000001
+CombatTable = 0x30000000
+Icon = 0x06001036
+
+[weenie.attribute]
+Strength = { init_level = 220 }
+Endurance = { init_level = 200 }
+Quickness = { init_level = 170 }
+Coordination = { init_level = 220 }
+Focus = { init_level = 150 }
+Self = { init_level = 150 }
+
+[weenie.vital]
+MaxHealth = { init_level = 150, current_level = 250 }
+MaxStamina = { init_level = 235, current_level = 435 }
+MaxMana = { init_level = 150, current_level = 300 }
+
+[weenie.skill]
+MeleeDefense = { sac = 2, init_level = 1, last_used_time = 1671.2297920133722 }
+MissileDefense = { sac = 2, init_level = 1, last_used_time = 1671.2297920133722 }
+UnarmedCombat = { sac = 2, init_level = 1, last_used_time = 1671.2297920133722 }
+
+[weenie.body_part]
+Head = { d_type = 4, bh = 1, hlf = 0.33, hrf = 0.33, hlb = 0.33, hrb = 0.33 }
+Chest = { d_type = 4, bh = 2, hlf = 0.44, mlf = 0.17, hrf = 0.44, mrf = 0.17, hlb = 0.44, mlb = 0.17, hrb = 0.44, mrb = 0.17 }
+Abdomen = { d_type = 4, bh = 3, mlf = 0.17, mrf = 0.17, mlb = 0.17, mrb = 0.17 }
+UpperArm = { d_type = 4, bh = 1, hlf = 0.23, mlf = 0.03, hrf = 0.23, mrf = 0.03, hlb = 0.23, mlb = 0.03, hrb = 0.23, mrb = 0.03 }
+LowerArm = { d_type = 4, bh = 2, mlf = 0.3, mrf = 0.3, mlb = 0.3, mrb = 0.3 }
+Hand = { d_type = 4, d_val = 2, d_var = 0.75, bh = 2, mlf = 0.2, mrf = 0.2, mlb = 0.2, mrb = 0.2 }
+UpperLeg = { d_type = 4, bh = 3, mlf = 0.13, llf = 0.18, mrf = 0.13, lrf = 0.18, mlb = 0.13, llb = 0.18, mrb = 0.13, lrb = 0.18 }
+LowerLeg = { d_type = 4, bh = 3, llf = 0.6, lrf = 0.6, llb = 0.6, lrb = 0.6 }
+Foot = { d_type = 4, d_val = 2, d_var = 0.75, bh = 3, llf = 0.22, lrf = 0.22, llb = 0.22, lrb = 0.22 }
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 130
+palette = 2
+shade = 0.67
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 2604
+palette = 9
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 115
+palette = 4
+shade = 0.8
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+order = 1
+extent = 1.0
+message = "level_test"
+min = 35
+max = 9999
+stat = 25
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 0.17
+quest = "EmptySoul"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "The narrow path allows all who walk upon it to attain balance."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 0.34
+quest = "EmptySoul"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "The journey of the obstinate is to find the will to become as pliable as the reed in the riverbed."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 0.51
+quest = "EmptySoul"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Within the bounds of grace lies the wisdom to know strength."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 0.68
+quest = "EmptySoul"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Seek what you know and discover what you shall."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 0.85
+quest = "EmptySoul"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "There is no grace in the bull. Passion is the way of the poet, not wisdom. Ignorance is a shield that protects none."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "EmptySoul"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Seek the truth of Jojii. His teaching can be found in every aspect of life. To follow his words is to walk the right way in life."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "EmptySoul"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Sit, Please."
+
+[[weenie.emote.action]]
+type = "ForceMotion"
+order = 1
+extent = 1.0
+motion = 0x4300011C
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 2
+delay = 1.0
+extent = 1.0
+motion = 0x4300011C
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+delay = 1.0
+extent = 1.0
+message = "In my life, I have seen a great many wonders that have challenged my beliefs, and driven me near the edge of forsaking all that I had known. But in Jojii, I have found the virtuous path."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 4
+delay = 3.0
+extent = 1.0
+message = "Not so long ago, another came to me. He was as accomplished as you, more so perhaps. What he had accomplished is not as important as what he had learned."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 5
+delay = 2.0
+extent = 1.0
+message = "His name is Honshu Takeda, and he has begun to learn about himself and the way of Jojii. He had lost his way, and I have set him back upon his path. He will follow the shrines to Jojii. The first lies within this very town, just beyond these doors between the trees."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 6
+delay = 2.0
+extent = 1.0
+message = "His journey will end in Kara. Much wisdom can be garnered by following the path and incorporating the lessons of the four stones in your actions."
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 7
+extent = 1.0
+message = "EmptySoul"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 8
+delay = 2.0
+extent = 1.0
+message = "Should you wish to follow in his steps, seek the shrine and pray as I am sure he has done."
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "level_test"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "EmptySoul"
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 0.17
+quest = "level_test"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "The narrow path, allows all who walk upon it, to attain balance."
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 0.34
+quest = "level_test"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "The journey of the obstinate, is to find the will to become as pliable as the reed in the riverbed."
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 0.51
+quest = "level_test"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Within the bounds of grace lies the wisdom to know strength."
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 0.68
+quest = "level_test"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Seek what you know and discover what you shall."
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 0.85
+quest = "level_test"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "There is no grace in the bull. Passion is the way of the poet, no wisdom. Ignorance is a shield that protects none."
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "level_test"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Seek the truth of Jojii. His teaching can be found in every aspect of life. To follow his words is to walk the right way in life."

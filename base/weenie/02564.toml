@@ -1,0 +1,166 @@
+[[weenie]]
+class = 2564
+class_name = "armoredillofreshwater"
+type = "Creature"
+
+[weenie.int]
+ItemType = 16
+CreatureType = 17
+PaletteTemplate = 9
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 1
+Level = 17
+CombatMode = 2
+TargetingTactic = 3
+PhysicsState = 1032
+ShowableOnRadar = 2
+AiOptions = 0
+
+[weenie.bool]
+Stuck = true
+IgnoreCollisions = false
+ReportCollisions = true
+Ethereal = false
+
+[weenie.float]
+HeartbeatInterval = 5.0
+HeartbeatTimestamp = 0.0
+HealthRate = 0.3
+StaminaRate = 0.5
+ManaRate = 2.0
+Shade = 0.5
+ArmorModVsSlash = 1.2
+ArmorModVsPierce = 0.7
+ArmorModVsBludgeon = 1.4
+ArmorModVsCold = 1.5
+ArmorModVsFire = 1.0
+ArmorModVsAcid = 2.0
+ArmorModVsElectric = 1.0
+VisualAwarenessRange = 22.0
+PowerupTime = 5.0
+ChargeSpeed = 1.0
+DefaultScale = 0.8
+ResistSlash = 0.53
+ResistPierce = 1.0
+ResistBludgeon = 0.5
+ResistFire = 0.7
+ResistCold = 0.5
+ResistAcid = 0.5
+ResistElectric = 0.7
+ResistHealthBoost = 1.0
+ResistStaminaDrain = 1.0
+ResistStaminaBoost = 1.0
+ResistManaDrain = 1.0
+ResistManaBoost = 1.0
+ObviousRadarRange = 10.0
+FocusedProbability = 0.6
+ResistHealthDrain = 1.0
+
+[weenie.string]
+Name = "Freshwater Armoredillo"
+
+[weenie.did]
+Setup = 0x02000004
+MotionTable = 0x0900001C
+SoundTable = 0x20000003
+CombatTable = 0x3000000E
+PaletteBase = 0x040001B5
+ClothingBase = 0x1000005B
+Icon = 0x0600121F
+PhysicsEffectTable = 0x34000015
+DeathTreasureType = 0x00003114
+
+[weenie.attribute]
+Strength = { init_level = 130 }
+Endurance = { init_level = 130 }
+Quickness = { init_level = 70 }
+Coordination = { init_level = 75 }
+Focus = { init_level = 70 }
+Self = { init_level = 70 }
+
+[weenie.vital]
+MaxHealth = { init_level = 40, current_level = 105 }
+MaxStamina = { init_level = 150, current_level = 280 }
+MaxMana = { current_level = 70 }
+
+[weenie.skill]
+MeleeDefense = { sac = 3, init_level = 40, last_used_time = 335.42465400321106 }
+MissileDefense = { sac = 3, init_level = 59, last_used_time = 335.42465400321106 }
+UnarmedCombat = { sac = 3, init_level = 30, last_used_time = 335.42465400321106 }
+MagicDefense = { sac = 3, init_level = 49, last_used_time = 335.42465400321106 }
+Deception = { sac = 3, init_level = 20, last_used_time = 335.42465400321106 }
+Jump = { sac = 3, init_level = 20, last_used_time = 335.42465400321106 }
+Run = { sac = 3, init_level = 50, last_used_time = 335.42465400321106 }
+
+[weenie.body_part]
+Head = { d_type = 1, d_val = 15, d_var = 0.75, base_armor = 70, bh = 1, hlf = 0.7, mlf = 0.34, hrf = 0.7, mrf = 0.34 }
+Horn = { d_type = 1, d_val = 40, d_var = 0.75, base_armor = 80, bh = 1, hlf = 0.3, mlf = 0.33, hrf = 0.3, mrf = 0.33 }
+Torso = { d_type = 1, d_val = 40, d_var = 0.5, base_armor = 70, bh = 2, mlf = 0.33, llf = 0.3, mrf = 0.33, lrf = 0.3, hlb = 0.5, mlb = 0.34, llb = 0.3, hrb = 0.5, mrb = 0.34, lrb = 0.3 }
+Tail = { d_type = 4, base_armor = 70, bh = 2, hlb = 0.5, mlb = 0.33, hrb = 0.5, mrb = 0.33 }
+Leg = { d_type = 4, base_armor = 70, bh = 3, llf = 0.7, lrf = 0.7, mlb = 0.33, llb = 0.7, mrb = 0.33, lrb = 0.7 }
+
+[[weenie.create_list]]
+destination_type = 9
+weenie_class_id = 3689
+shade = 0.08
+
+[[weenie.create_list]]
+destination_type = 9
+shade = 0.92
+
+[[weenie.create_list]]
+destination_type = 9
+weenie_class_id = 4234
+shade = 0.05
+
+[[weenie.create_list]]
+destination_type = 9
+shade = 0.95
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.05
+style = 0x8000003C
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000051
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.1
+style = 0x8000003C
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000052
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.05
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000051
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.1
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000052
+
+[[weenie.event_filter]]
+event = 414

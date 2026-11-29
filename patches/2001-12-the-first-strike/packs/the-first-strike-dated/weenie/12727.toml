@@ -1,0 +1,1440 @@
+[[weenie]]
+class = 12727
+class_name = "academyguard2holts"
+type = "Creature"
+prov = { from = "source", source = "ACE-World-16PY", revision = "v0.8.8", note = "named in the notes of 2001-12-the-first-strike (listed as new)" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 31
+ItemsCapacity = -1
+ContainersCapacity = -1
+Mass = 120
+ItemUseable = 32
+Level = 45
+ArmorType = 0
+PhysicsState = 6292504
+RadarBlipColor = 8
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+XpOverride = 845
+
+[weenie.bool]
+Stuck = true
+AllowGive = true
+ReportCollisions = true
+Ethereal = false
+Attackable = false
+ReportCollisionsAsEnvironment = true
+AllowEdgeSlide = true
+AiImmobile = true
+
+[weenie.float]
+HeartbeatInterval = 5.0
+HeartbeatTimestamp = 0.0
+HealthRate = 0.16
+StaminaRate = 5.0
+ManaRate = 1.0
+ArmorModVsSlash = 0.9
+ArmorModVsPierce = 1.0
+ArmorModVsBludgeon = 1.1
+ArmorModVsCold = 0.4
+ArmorModVsFire = 0.4
+ArmorModVsAcid = 1.0
+ArmorModVsElectric = 0.6
+UseRadius = 3.0
+ResistSlash = 1.0
+ResistPierce = 1.0
+ResistBludgeon = 1.0
+ResistFire = 1.0
+ResistCold = 1.0
+ResistAcid = 1.0
+ResistElectric = 1.0
+ResistHealthBoost = 1.0
+ResistStaminaDrain = 1.0
+ResistStaminaBoost = 1.0
+ResistManaDrain = 1.0
+ResistManaBoost = 1.0
+ObviousRadarRange = 10.0
+ResistHealthDrain = 1.0
+
+[weenie.string]
+Name = "Senior Guard"
+Sex = "Male"
+HeritageGroup = "Sho"
+Template = "Soldier"
+
+[weenie.did]
+Setup = 0x02000001
+MotionTable = 0x09000001
+SoundTable = 0x20000001
+CombatTable = 0x30000000
+Icon = 0x06001036
+
+[weenie.attribute]
+Strength = { init_level = 145 }
+Endurance = { init_level = 140 }
+Quickness = { init_level = 130 }
+Coordination = { init_level = 135 }
+Focus = { init_level = 110 }
+Self = { init_level = 115 }
+
+[weenie.vital]
+MaxHealth = { init_level = 70, current_level = 140 }
+MaxStamina = { init_level = 70, current_level = 210 }
+MaxMana = { init_level = 50, current_level = 165 }
+
+[weenie.skill]
+MeleeDefense = { sac = 2, init_level = 1, last_used_time = 816.0114108927223 }
+MissileDefense = { sac = 2, init_level = 1, last_used_time = 816.0114108927223 }
+UnarmedCombat = { sac = 2, init_level = 1, last_used_time = 816.0114108927223 }
+
+[weenie.body_part]
+Head = { d_type = 4, bh = 1, hlf = 0.33, hrf = 0.33, hlb = 0.33, hrb = 0.33 }
+Chest = { d_type = 4, bh = 2, hlf = 0.44, mlf = 0.17, hrf = 0.44, mrf = 0.17, hlb = 0.44, mlb = 0.17, hrb = 0.44, mrb = 0.17 }
+Abdomen = { d_type = 4, bh = 3, mlf = 0.17, mrf = 0.17, mlb = 0.17, mrb = 0.17 }
+UpperArm = { d_type = 4, bh = 1, hlf = 0.23, mlf = 0.03, hrf = 0.23, mrf = 0.03, hlb = 0.23, mlb = 0.03, hrb = 0.23, mrb = 0.03 }
+LowerArm = { d_type = 4, bh = 2, mlf = 0.3, mrf = 0.3, mlb = 0.3, mrb = 0.3 }
+Hand = { d_type = 4, d_val = 2, d_var = 0.75, bh = 2, mlf = 0.2, mrf = 0.2, mlb = 0.2, mrb = 0.2 }
+UpperLeg = { d_type = 4, bh = 3, mlf = 0.13, llf = 0.18, mrf = 0.13, lrf = 0.18, mlb = 0.13, llb = 0.18, mrb = 0.13, lrb = 0.18 }
+LowerLeg = { d_type = 4, bh = 3, llf = 0.6, lrf = 0.6, llb = 0.6, lrb = 0.6 }
+Foot = { d_type = 4, d_val = 2, d_var = 0.75, bh = 3, llf = 0.22, lrf = 0.22, llb = 0.22, lrb = 0.22 }
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 10870
+palette = 17
+shade = 0.7
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 118
+palette = 14
+shade = 1.0
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.001
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Say"
+extent = 100.0
+message = "Double-click on me to hear what I have to say."
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 12710
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "So this is the pair of bellows the Blacksmith has been so worried about! I see that you've vanquished those pesky Mosswarts. Take this to him--I'm sure he'll appreciate it and reward you to boot!"
+
+[[weenie.emote.action]]
+type = "Give"
+order = 3
+delay = 1.0
+extent = 1.0
+destination_type = 0
+weenie_class_id = 12710
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 12709
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "Aha! You have vanquished our fearsome Sparring Golems. Thank you -- I'll be sure to replenish them with this for future arrivals."
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 1077
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "No thank you. This will come in useful later on in your adventures--keep it."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 3
+delay = 1.0
+extent = 1.0
+destination_type = 0
+weenie_class_id = 1077
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 13089
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "This looks like a wing pulled off one of those Carpenter Wasps that have been bothering the Academy Foreman lately. Take this to him--I'm sure he'll appreciate it."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 3
+delay = 1.0
+extent = 1.0
+destination_type = 0
+weenie_class_id = 13089
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 12711
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "Ah! The Blacksmith must have rewarded you for helping him with his little...problem. This oil was prepared especially for us by the alchemists among our beloved Queen's most trusted advisors. Use this oil on one of the items sold by the Academy Quartermaster--you'll find that it will improve significantly."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 3
+delay = 1.0
+extent = 1.0
+destination_type = 0
+weenie_class_id = 12711
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 12746
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "This is one of the Training items forged in our Academy. If you use the Blacksmith's Oil of Rendering on it, you'll find its powers will improve greatly."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 3
+delay = 1.0
+extent = 1.0
+destination_type = 0
+weenie_class_id = 12746
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 12740
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "This is one of the Training items forged in our Academy. If you use the Blacksmith's Oil of Rendering on it, you'll find its powers will improve greatly."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 3
+delay = 1.0
+extent = 1.0
+destination_type = 0
+weenie_class_id = 12740
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 12741
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "This is one of the Training items forged in our Academy. If you use the Blacksmith's Oil of Rendering on it, you'll find its powers will improve greatly."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 3
+delay = 1.0
+extent = 1.0
+destination_type = 0
+weenie_class_id = 12741
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 12742
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "This is one of the Training items forged in our Academy. If you use the Blacksmith's Oil of Rendering on it, you'll find its powers will improve greatly."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 3
+delay = 1.0
+extent = 1.0
+destination_type = 0
+weenie_class_id = 12742
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 12739
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "This is one of the Training items forged in our Academy. If you use the Blacksmith's Oil of Rendering on it, you'll find its powers will improve greatly."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 3
+delay = 1.0
+extent = 1.0
+destination_type = 0
+weenie_class_id = 12739
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 12744
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "This is one of the Training items forged in our Academy. If you use the Blacksmith's Oil of Rendering on it, you'll find its powers will improve greatly."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 3
+delay = 1.0
+extent = 1.0
+destination_type = 0
+weenie_class_id = 12744
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 12745
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "This is one of the Training items forged in our Academy. If you use the Blacksmith's Oil of Rendering on it, you'll find its powers will improve greatly."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 3
+delay = 1.0
+extent = 1.0
+destination_type = 0
+weenie_class_id = 12745
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 12743
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "This is one of the Training items forged in our Academy. If you use the Blacksmith's Oil of Rendering on it, you'll find its powers will improve greatly."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 3
+delay = 1.0
+extent = 1.0
+destination_type = 0
+weenie_class_id = 12743
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 12747
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "This is one of the Training items forged in our Academy. If you use the Blacksmith's Oil of Rendering on it, you'll find its powers will improve greatly."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 3
+delay = 1.0
+extent = 1.0
+destination_type = 0
+weenie_class_id = 12747
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 12748
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "This is one of the Training items forged in our Academy. If you use the Blacksmith's Oil of Rendering on it, you'll find its powers will improve greatly."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 3
+delay = 1.0
+extent = 1.0
+destination_type = 0
+weenie_class_id = 12748
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 12749
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "This is one of the Training items forged in our Academy. If you use the Blacksmith's Oil of Rendering on it, you'll find its powers will improve greatly."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 2
+delay = 1.0
+extent = 1.0
+destination_type = 0
+weenie_class_id = 12749
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 12752
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "The Senior Guard smiles as he weighs it in his hands and slowly inspects its craftmanship."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+delay = 1.0
+extent = 1.0
+message = "Congratulations! You have created one of the Academy weapons! Your progress has been excellent. You should keep this as a reward, for you have come far."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 4
+delay = 1.0
+extent = 1.0
+destination_type = 0
+weenie_class_id = 12752
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 5
+extent = 1.0
+message = "RecruitSent"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 6
+delay = 1.0
+extent = 1.0
+message = "Suddenly the Senior Guard's face turns grave, and he pauses a moment before speaking again."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 7
+delay = 1.0
+extent = 1.0
+message = "I have learned that the outer courtyard of the Academy has come under attack. The blast has weakened our defenses and caused a breach in the outer walls. There is no time to lose--the Sentry in that area has requested immediate help. I now give you permission to use the Portal to the Outer Courtyard. You must go to her aid!"
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 12751
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "The Senior Guard smiles as he weighs it in his hands and slowly inspects its craftmanship."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+delay = 1.0
+extent = 1.0
+message = "Congratulations! You have created one of the Academy weapons! Your progress has been excellent. You should keep this as a reward, for you have come far."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 4
+delay = 1.0
+extent = 1.0
+destination_type = 0
+weenie_class_id = 12751
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 5
+extent = 1.0
+message = "RecruitSent"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 6
+delay = 1.0
+extent = 1.0
+message = "Suddenly the Senior Guard's face turns grave, and he pauses a moment before speaking again."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 7
+delay = 1.0
+extent = 1.0
+message = "I have learned that the outer courtyard of the Academy has come under attack. The blast has weakened our defenses and caused a breach in the outer walls. There is no time to lose--the Sentry in that area has requested immediate help. I now give you permission to use the Portal to the Outer Courtyard. You must go to her aid!"
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 12754
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "The Senior Guard smiles as he weighs it in his hands and slowly inspects its craftmanship."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+delay = 1.0
+extent = 1.0
+message = "Congratulations! You have created one of the Academy weapons! Your progress has been excellent. You should keep this as a reward, for you have come far."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 4
+delay = 1.0
+extent = 1.0
+destination_type = 0
+weenie_class_id = 12754
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 5
+extent = 1.0
+message = "RecruitSent"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 6
+delay = 1.0
+extent = 1.0
+message = "Suddenly the Senior Guard's face turns grave, and he pauses a moment before speaking again."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 7
+delay = 1.0
+extent = 1.0
+message = "I have learned that the outer courtyard of the Academy has come under attack. The blast has weakened our defenses and caused a breach in the outer walls. There is no time to lose--the Sentry in that area has requested immediate help. I now give you permission to use the Portal to the Outer Courtyard. You must go to her aid!"
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 12753
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "The Senior Guard smiles as he weighs it in his hands and slowly inspects its craftmanship."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+delay = 1.0
+extent = 1.0
+message = "Congratulations! You have created one of the Academy weapons! Your progress has been excellent. You should keep this as a reward, for you have come far."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 4
+delay = 1.0
+extent = 1.0
+destination_type = 0
+weenie_class_id = 12753
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 5
+extent = 1.0
+message = "RecruitSent"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 6
+delay = 1.0
+extent = 1.0
+message = "Suddenly the Senior Guard's face turns grave, and he pauses a moment before speaking again."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 7
+delay = 1.0
+extent = 1.0
+message = "I have learned that the outer courtyard of the Academy has come under attack. The blast has weakened our defenses and caused a breach in the outer walls. There is no time to lose--the Sentry in that area has requested immediate help. I now give you permission to use the Portal to the Outer Courtyard. You must go to her aid!"
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 12750
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "The Senior Guard smiles as he weighs it in his hands and slowly inspects its craftmanship."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+delay = 1.0
+extent = 1.0
+message = "Congratulations! You have created one of the Academy weapons! Your progress has been excellent. You should keep this as a reward, for you have come far."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 4
+delay = 1.0
+extent = 1.0
+destination_type = 0
+weenie_class_id = 12750
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 5
+extent = 1.0
+message = "RecruitSent"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 6
+delay = 1.0
+extent = 1.0
+message = "Suddenly the Senior Guard's face turns grave, and he pauses a moment before speaking again."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 7
+delay = 1.0
+extent = 1.0
+message = "I have learned that the outer courtyard of the Academy has come under attack. The blast has weakened our defenses and caused a breach in the outer walls. There is no time to lose--the Sentry in that area has requested immediate help. I now give you permission to use the Portal to the Outer Courtyard. You must go to her aid!"
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 12755
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "The Senior Guard smiles as he weighs it in his hands and slowly inspects its craftmanship."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+delay = 1.0
+extent = 1.0
+message = "Congratulations! You have created one of the Academy weapons! Your progress has been excellent. You should keep this as a reward, for you have come far."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 4
+delay = 1.0
+extent = 1.0
+destination_type = 0
+weenie_class_id = 12755
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 5
+extent = 1.0
+message = "RecruitSent"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 6
+delay = 1.0
+extent = 1.0
+message = "Suddenly the Senior Guard's face turns grave, and he pauses a moment before speaking again."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 7
+delay = 1.0
+extent = 1.0
+message = "I have learned that the outer courtyard of the Academy has come under attack. The blast has weakened our defenses and caused a breach in the outer walls. There is no time to lose--the Sentry in that area has requested immediate help. I now give you permission to use the Portal to the Outer Courtyard. You must go to her aid!"
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 12756
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "The Senior Guard smiles as he weighs it in his hands and slowly inspects its craftmanship."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+delay = 1.0
+extent = 1.0
+message = "Congratulations! You have created one of the Academy weapons! Your progress has been excellent. You should keep this as a reward, for you have come far."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 4
+delay = 1.0
+extent = 1.0
+destination_type = 0
+weenie_class_id = 12756
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 5
+extent = 1.0
+message = "RecruitSent"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 6
+delay = 1.0
+extent = 1.0
+message = "Suddenly the Senior Guard's face turns grave, and he pauses a moment before speaking again."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 7
+delay = 1.0
+extent = 1.0
+message = "I have learned that the outer courtyard of the Academy has come under attack. The blast has weakened our defenses and caused a breach in the outer walls. There is no time to lose--the Sentry in that area has requested immediate help. I now give you permission to use the Portal to the Outer Courtyard. You must go to her aid!"
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 12757
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "The Senior Guard smiles as he weighs it in his hands and slowly inspects its craftmanship."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+delay = 1.0
+extent = 1.0
+message = "Congratulations! You have created one of the Academy weapons! Your progress has been excellent. You should keep this as a reward, for you have come far."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 4
+delay = 1.0
+extent = 1.0
+destination_type = 0
+weenie_class_id = 12757
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 5
+extent = 1.0
+message = "RecruitSent"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 6
+delay = 1.0
+extent = 1.0
+message = "Suddenly the Senior Guard's face turns grave, and he pauses a moment before speaking again."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 7
+delay = 1.0
+extent = 1.0
+message = "I have learned that the outer courtyard of the Academy has come under attack. The blast has weakened our defenses and caused a breach in the outer walls. There is no time to lose--the Sentry in that area has requested immediate help. I now give you permission to use the Portal to the Outer Courtyard. You must go to her aid!"
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 12758
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "The Senior Guard smiles as he weighs it in his hands and slowly inspects its craftmanship."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+delay = 1.0
+extent = 1.0
+message = "Congratulations! You have created one of the Academy weapons! Your progress has been excellent. You should keep this as a reward, for you have come far."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 4
+delay = 1.0
+extent = 1.0
+destination_type = 0
+weenie_class_id = 12758
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 5
+extent = 1.0
+message = "RecruitSent"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 6
+delay = 1.0
+extent = 1.0
+message = "Suddenly the Senior Guard's face turns grave, and he pauses a moment before speaking again."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 7
+delay = 1.0
+extent = 1.0
+message = "I have learned that the outer courtyard of the Academy has come under attack. The blast has weakened our defenses and caused a breach in the outer walls. There is no time to lose--the Sentry in that area has requested immediate help. I now give you permission to use the Portal to the Outer Courtyard. You must go to her aid!"
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 12759
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "The Senior Guard smiles as he weighs it in his hands and slowly inspects its craftmanship."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+delay = 1.0
+extent = 1.0
+message = "Congratulations! You have created one of the Academy weapons! Your progress has been excellent. You should keep this as a reward, for you have come far."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 4
+delay = 1.0
+extent = 1.0
+destination_type = 0
+weenie_class_id = 12759
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 5
+extent = 1.0
+message = "RecruitSent"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 6
+delay = 1.0
+extent = 1.0
+message = "Suddenly the Senior Guard's face turns grave, and he pauses a moment before speaking again."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 7
+delay = 1.0
+extent = 1.0
+message = "I have learned that the outer courtyard of the Academy has come under attack. The blast has weakened our defenses and caused a breach in the outer walls. There is no time to lose--the Sentry in that area has requested immediate help. I now give you permission to use the Portal to the Outer Courtyard. You must go to her aid!"
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 12760
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "The Senior Guard smiles as he weighs it in his hands and slowly inspects its craftmanship."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+delay = 1.0
+extent = 1.0
+message = "Congratulations! You have created one of the Academy weapons! Your progress has been excellent. You should keep this as a reward, for you have come far."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 4
+delay = 1.0
+extent = 1.0
+destination_type = 0
+weenie_class_id = 12760
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 5
+extent = 1.0
+message = "RecruitSent"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 6
+delay = 1.0
+extent = 1.0
+message = "Suddenly the Senior Guard's face turns grave, and he pauses a moment before speaking again."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 7
+delay = 1.0
+extent = 1.0
+message = "I have learned that the outer courtyard of the Academy has come under attack. The blast has weakened our defenses and caused a breach in the outer walls. There is no time to lose--the Sentry in that area has requested immediate help. I now give you permission to use the Portal to the Outer Courtyard. You must go to her aid!"
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 12707
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "This is the key to the Quartermaster's workshop. You should pay him a visit! To unlock the door, double-click on the key, then click on the door."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 3
+delay = 1.0
+extent = 1.0
+destination_type = 0
+weenie_class_id = 12707
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 2
+extent = 1.0
+message = "WaspWingGiven"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "WaspWingGiven"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "OilGiven"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "OilGiven"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "RecruitSent"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "RecruitSent"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "What? You're still here? They Royal Guard needs your help immediately! You must assist him! Use the portal to the Outer Courtyard!"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "RecruitSent"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "Goodness. You've vanquished the Carpenter Wasps AND the Mosswarts? You are unbeatable! Good job! Truly deserving of a weapons upgrade, in my mind. Have you taken the Blacksmith's Oil of Rendering to the Quartermaster's yet? Once you craft your Academy weapon, give it to me for inspection--I would like to oversee your further progress."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "OilGiven"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "Congratulations on helping the Academy Foreman clear out those Carpenter Wasps--one can't build a fortification with rotten wood! Now, you should visit the Academy Blacksmith--undoubtably he will have a task for you as well."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "WaspWingGiven"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "Greetings! As you can see, we are still fortifying this area. We are still unprepared to give proper training drills, but you can do much to help us prepare the Academy for others! Feel free to explore this area--we have hidden chests filled with goodies for you to discover. Also, talk to the others who work here with me--they all enjoy meeting new arrivals and will have tasks for you. When you have finished those tasks, come back to see me--I would love to see your progress."

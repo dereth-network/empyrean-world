@@ -1,0 +1,11 @@
+# That Which Is Ours
+
+The update of February 2003. It went live on 2003-02-20.
+New quests, as the wiki lists them: Sanguinary Aegis Quest; Spear of the Given Heart Quest.
+New places: Abandoned Armory; An Archive; Tower Base Dungeon.
+
+The patch notes themselves are the original game's text, so they are linked here, not copied:
+
+- [The wiki's page for That Which Is Ours](https://wiki.dereth.network/wiki/That_Which_Is_Ours)
+- [Announcements](https://wiki.dereth.network/wiki/Announcements_-_2003/02_-_That_Which_Is_Ours)
+- [Release notes](https://wiki.dereth.network/wiki/Announcements_-_2003/02_-_That_Which_Is_Ours#Release_Notes)

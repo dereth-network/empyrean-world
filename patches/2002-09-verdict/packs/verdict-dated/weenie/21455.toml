@@ -1,0 +1,188 @@
+[[weenie]]
+class = 21455
+class_name = "arwicworkergolem2"
+type = "Creature"
+prov = { from = "source", source = "ACE-World-16PY", revision = "v0.8.8", note = "dated by wcid, window 2002-09-verdict: confidence one-patch" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 13
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+Level = 49
+ArmorType = 0
+CombatMode = 2
+PhysicsState = 2098200
+RadarBlipColor = 8
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+XpOverride = 2887
+
+[weenie.bool]
+Stuck = true
+AllowGive = true
+ReportCollisions = true
+Ethereal = false
+Attackable = false
+ReportCollisionsAsEnvironment = true
+AiImmobile = true
+
+[weenie.float]
+HeartbeatInterval = 5.0
+HeartbeatTimestamp = 0.0
+HealthRate = 0.067
+StaminaRate = 5.0
+ManaRate = 2.0
+ArmorModVsSlash = 0.34
+ArmorModVsPierce = 0.18
+ArmorModVsBludgeon = 0.26
+ArmorModVsCold = 0.34
+ArmorModVsFire = 0.6
+ArmorModVsAcid = 0.18
+ArmorModVsElectric = 0.6
+PowerupTime = 4.0
+ChargeSpeed = 1.0
+DefaultScale = 0.95
+ResistSlash = 0.86
+ResistPierce = 0.8
+ResistBludgeon = 0.8
+ResistFire = 1.0
+ResistCold = 0.86
+ResistAcid = 0.8
+ResistElectric = 1.0
+ResistHealthBoost = 1.0
+ResistStaminaDrain = 1.0
+ResistStaminaBoost = 1.0
+ResistManaDrain = 1.0
+ResistManaBoost = 1.0
+ObviousRadarRange = 10.0
+ResistHealthDrain = 1.0
+
+[weenie.string]
+Name = "Construction Golem"
+
+[weenie.did]
+Setup = 0x020007CB
+MotionTable = 0x09000081
+SoundTable = 0x20000015
+CombatTable = 0x30000008
+Icon = 0x06001224
+PhysicsEffectTable = 0x3400005D
+
+[weenie.attribute]
+Strength = { init_level = 250 }
+Endurance = { init_level = 300 }
+Quickness = { init_level = 150 }
+Coordination = { init_level = 150 }
+Focus = { init_level = 150 }
+Self = { init_level = 150 }
+
+[weenie.vital]
+MaxHealth = { init_level = 50, current_level = 200 }
+MaxStamina = { init_level = 150, current_level = 450 }
+MaxMana = { init_level = 200, current_level = 350 }
+
+[weenie.skill]
+MeleeDefense = { sac = 2, last_used_time = 1307.7923632178179 }
+MissileDefense = { sac = 2, last_used_time = 1307.7923632178179 }
+UnarmedCombat = { sac = 2, last_used_time = 1307.7923632178179 }
+MagicDefense = { sac = 2, last_used_time = 1307.7923632178179 }
+Deception = { sac = 2, init_level = 1, last_used_time = 1307.7923632178179 }
+Run = { sac = 2, init_level = 10, last_used_time = 1307.7923632178179 }
+
+[weenie.body_part]
+Head = { d_type = 4, d_val = 6, d_var = 0.75, base_armor = 20, armor_vs_slash = 7, armor_vs_pierce = 4, armor_vs_bludgeon = 5, armor_vs_cold = 7, armor_vs_fire = 12, armor_vs_acid = 4, armor_vs_electric = 12, bh = 1, hlf = 0.5, mlf = 0.2, hrf = 0.5, mrf = 0.2 }
+FrontLeg = { d_type = 4, base_armor = 10, armor_vs_slash = 3, armor_vs_pierce = 2, armor_vs_bludgeon = 3, armor_vs_cold = 3, armor_vs_fire = 6, armor_vs_acid = 2, armor_vs_electric = 6, bh = 2, hlf = 0.2, mlf = 0.4, llf = 0.5, hrf = 0.2, mrf = 0.4, lrf = 0.5 }
+FrontFoot = { d_type = 4, d_val = 3, d_var = 0.3, base_armor = 10, armor_vs_slash = 3, armor_vs_pierce = 2, armor_vs_bludgeon = 3, armor_vs_cold = 3, armor_vs_fire = 6, armor_vs_acid = 2, armor_vs_electric = 6, bh = 3, llf = 0.25, lrf = 0.25 }
+RearLeg = { d_type = 4, base_armor = 10, armor_vs_slash = 3, armor_vs_pierce = 2, armor_vs_bludgeon = 3, armor_vs_cold = 3, armor_vs_fire = 6, armor_vs_acid = 2, armor_vs_electric = 6, bh = 2, hlb = 0.3, mlb = 0.4, llb = 0.5, hrb = 0.3, mrb = 0.4, lrb = 0.5 }
+RearFoot = { d_type = 4, d_val = 3, d_var = 0.3, base_armor = 10, armor_vs_slash = 3, armor_vs_pierce = 2, armor_vs_bludgeon = 3, armor_vs_cold = 3, armor_vs_fire = 6, armor_vs_acid = 2, armor_vs_electric = 6, bh = 3, llb = 0.25, lrb = 0.25 }
+Torso = { d_type = 4, base_armor = 12, armor_vs_slash = 4, armor_vs_pierce = 2, armor_vs_bludgeon = 3, armor_vs_cold = 4, armor_vs_fire = 7, armor_vs_acid = 2, armor_vs_electric = 7, bh = 2, hlf = 0.3, mlf = 0.4, llf = 0.25, hrf = 0.3, mrf = 0.4, lrf = 0.25, hlb = 0.6, mlb = 0.5, llb = 0.25, hrb = 0.6, mrb = 0.5, lrb = 0.25 }
+Tail = { d_type = 4, d_val = 1, d_var = 0.9, base_armor = 10, armor_vs_slash = 3, armor_vs_pierce = 2, armor_vs_bludgeon = 3, armor_vs_cold = 3, armor_vs_fire = 6, armor_vs_acid = 2, armor_vs_electric = 6, bh = 2, hlb = 0.1, mlb = 0.1, hrb = 0.1, mrb = 0.1 }
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.075
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000051
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 7412
+
+[[weenie.emote.action]]
+type = "UpdateQuest"
+extent = 1.0
+message = "AerlintheSluice"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "AerlintheSluice"
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 2
+delay = 1.0
+extent = 1.0
+motion = 0x10000051
+
+[[weenie.emote.action]]
+type = "LocalBroadcast"
+order = 3
+message = "The golem turns and fuses the bar into the Sluice Gate. Somewhere below, you feel a grinding vibration through the ground... The fires of Tenkarrdun have been redirected to the ancient Yalaini forges."
+
+[[weenie.emote.action]]
+type = "StartEvent"
+order = 4
+extent = 1.0
+message = "ForgeGolemGen"
+
+[[weenie.emote.action]]
+type = "StopEvent"
+order = 5
+extent = 1.0
+message = "SluiceGolemGen"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "AerlintheSluice"
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+extent = 1.0
+message = "You have completed this quest too recently. You may only give the golem this item once a week."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 2
+delay = 2.0
+extent = 1.0
+destination_type = 0
+weenie_class_id = 7412
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false

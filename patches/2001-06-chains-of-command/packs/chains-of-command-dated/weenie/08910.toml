@@ -1,0 +1,2694 @@
+[[weenie]]
+class = 8910
+class_name = "monolithcreature"
+type = "Creature"
+prov = { from = "source", source = "ACE-World-16PY", revision = "v0.8.8", note = "named in the notes of 2001-06-chains-of-command (listed as new)" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 40
+ItemsCapacity = -1
+ContainersCapacity = -1
+Mass = 120
+ItemUseable = 32
+Level = 500
+ArmorType = 0
+PhysicsState = 6294552
+RadarBlipColor = 8
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+XpOverride = 26680
+
+[weenie.bool]
+Stuck = true
+AllowGive = true
+ReportCollisions = true
+Ethereal = false
+LightsStatus = true
+Attackable = false
+ReportCollisionsAsEnvironment = true
+AllowEdgeSlide = true
+AiImmobile = true
+
+[weenie.float]
+HeartbeatInterval = 5.0
+HeartbeatTimestamp = 0.0
+HealthRate = 0.16
+StaminaRate = 5.0
+ManaRate = 1.0
+ArmorModVsSlash = 0.9
+ArmorModVsPierce = 1.0
+ArmorModVsBludgeon = 1.1
+ArmorModVsCold = 0.4
+ArmorModVsFire = 0.4
+ArmorModVsAcid = 1.0
+ArmorModVsElectric = 0.6
+UseRadius = 3.0
+ResistSlash = 1.0
+ResistPierce = 1.0
+ResistBludgeon = 1.0
+ResistFire = 1.0
+ResistCold = 1.0
+ResistAcid = 1.0
+ResistElectric = 1.0
+ResistHealthBoost = 1.0
+ResistStaminaDrain = 1.0
+ResistStaminaBoost = 1.0
+ResistManaDrain = 1.0
+ResistManaBoost = 1.0
+ObviousRadarRange = 10.0
+ResistHealthDrain = 1.0
+
+[weenie.string]
+Name = "Essence of Enchantment"
+
+[weenie.did]
+Setup = 0x02000A29
+MotionTable = 0x0900008F
+SoundTable = 0x20000049
+CombatTable = 0x30000000
+Icon = 0x0600207C
+
+[weenie.attribute]
+Strength = { init_level = 200 }
+Endurance = { init_level = 200 }
+Quickness = { init_level = 200 }
+Coordination = { init_level = 200 }
+Focus = { init_level = 400 }
+Self = { init_level = 400 }
+
+[weenie.vital]
+MaxHealth = { init_level = 150, current_level = 250 }
+MaxStamina = { init_level = 150, current_level = 350 }
+MaxMana = { init_level = 300, current_level = 700 }
+
+[weenie.skill]
+MeleeDefense = { sac = 2, init_level = 1, last_used_time = 612.4731479512914 }
+MissileDefense = { sac = 2, init_level = 1, last_used_time = 612.4731479512914 }
+UnarmedCombat = { sac = 2, init_level = 1, last_used_time = 612.4731479512914 }
+Deception = { sac = 3, init_level = 999, last_used_time = 612.4731479512914 }
+
+[weenie.body_part]
+Head = { d_type = 4, bh = 1, hlf = 0.33, hrf = 0.33, hlb = 0.33, hrb = 0.33 }
+Chest = { d_type = 4, bh = 2, hlf = 0.44, mlf = 0.17, hrf = 0.44, mrf = 0.17, hlb = 0.44, mlb = 0.17, hrb = 0.44, mrb = 0.17 }
+Abdomen = { d_type = 4, bh = 3, mlf = 0.17, mrf = 0.17, mlb = 0.17, mrb = 0.17 }
+UpperArm = { d_type = 4, bh = 1, hlf = 0.23, mlf = 0.03, hrf = 0.23, mrf = 0.03, hlb = 0.23, mlb = 0.03, hrb = 0.23, mrb = 0.03 }
+LowerArm = { d_type = 4, bh = 2, mlf = 0.3, mrf = 0.3, mlb = 0.3, mrb = 0.3 }
+Hand = { d_type = 4, d_val = 2, d_var = 0.75, bh = 2, mlf = 0.2, mrf = 0.2, mlb = 0.2, mrb = 0.2 }
+UpperLeg = { d_type = 4, bh = 3, mlf = 0.13, llf = 0.18, mrf = 0.13, lrf = 0.18, mlb = 0.13, llb = 0.18, mrb = 0.13, lrb = 0.18 }
+LowerLeg = { d_type = 4, bh = 3, llf = 0.6, lrf = 0.6, llb = 0.6, lrb = 0.6 }
+Foot = { d_type = 4, d_val = 2, d_var = 0.75, bh = 3, llf = 0.22, lrf = 0.22, llb = 0.22, lrb = 0.22 }
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.05
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Act"
+extent = 1.0
+message = "The Essence of Enchantment emits a soft light, illuminating the area."
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 2638
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Act"
+order = 1
+extent = 1.0
+message = "The Essence of Enchantment begins to emit a soft blue light, and you feel an oily sensation in the back of your mind."
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 2
+extent = 1.0
+spell_id = 2054
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 2643
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Act"
+order = 1
+extent = 1.0
+message = "The Essence of Enchantment begins to emit a soft blue light, and you feel an oily sensation in the back of your mind."
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 2
+extent = 1.0
+spell_id = 2056
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 2653
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Act"
+order = 1
+extent = 1.0
+message = "The Essence of Enchantment begins to emit a soft blue light, and you feel an oily sensation in the back of your mind."
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 2
+extent = 1.0
+spell_id = 2059
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 2648
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Act"
+order = 1
+extent = 1.0
+message = "The Essence of Enchantment begins to emit a soft blue light, and you feel an oily sensation in the back of your mind."
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 2
+extent = 1.0
+spell_id = 2058
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 2658
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Act"
+order = 1
+extent = 1.0
+message = "The Essence of Enchantment begins to emit a soft blue light, and you feel an oily sensation in the back of your mind."
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 2
+extent = 1.0
+spell_id = 2060
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 2663
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Act"
+order = 1
+extent = 1.0
+message = "The Essence of Enchantment begins to emit a soft blue light, and you feel an oily sensation in the back of your mind."
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 2
+extent = 1.0
+spell_id = 2061
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 2673
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Act"
+order = 1
+extent = 1.0
+message = "The Essence of Enchantment begins to emit a soft blue light, and you feel an oily sensation in the back of your mind."
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 2
+extent = 1.0
+spell_id = 2064
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 2678
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Act"
+order = 1
+extent = 1.0
+message = "The Essence of Enchantment begins to emit a soft blue light, and you feel an oily sensation in the back of your mind."
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 2
+extent = 1.0
+spell_id = 2066
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 2681
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Act"
+order = 1
+extent = 1.0
+message = "The Essence of Enchantment begins to emit a soft blue light, and you feel an oily sensation in the back of your mind."
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 2
+extent = 1.0
+spell_id = 2067
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 2686
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Act"
+order = 1
+extent = 1.0
+message = "The Essence of Enchantment begins to emit a soft blue light, and you feel an oily sensation in the back of your mind."
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 2
+extent = 1.0
+spell_id = 2068
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 2716
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Act"
+order = 1
+extent = 1.0
+message = "The Essence of Enchantment begins to emit a soft blue light, and you feel an oily sensation in the back of your mind."
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 2
+extent = 1.0
+spell_id = 2080
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 2721
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Act"
+order = 1
+extent = 1.0
+message = "The Essence of Enchantment begins to emit a soft blue light, and you feel an oily sensation in the back of your mind."
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 2
+extent = 1.0
+spell_id = 2081
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 2736
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Act"
+order = 1
+extent = 1.0
+message = "The Essence of Enchantment begins to emit a soft blue light, and you feel an oily sensation in the back of your mind."
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 2
+extent = 1.0
+spell_id = 2084
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 2741
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Act"
+order = 1
+extent = 1.0
+message = "The Essence of Enchantment begins to emit a soft blue light, and you feel an oily sensation in the back of your mind."
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 2
+extent = 1.0
+spell_id = 2086
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 2746
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Act"
+order = 1
+extent = 1.0
+message = "The Essence of Enchantment begins to emit a soft blue light, and you feel an oily sensation in the back of your mind."
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 2
+extent = 1.0
+spell_id = 2087
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 2751
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Act"
+order = 1
+extent = 1.0
+message = "The Essence of Enchantment begins to emit a soft blue light, and you feel an oily sensation in the back of your mind."
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 2
+extent = 1.0
+spell_id = 2088
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 2756
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Act"
+order = 1
+extent = 1.0
+message = "The Essence of Enchantment begins to emit a soft blue light, and you feel an oily sensation in the back of your mind."
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 2
+extent = 1.0
+spell_id = 2090
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 2761
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Act"
+order = 1
+extent = 1.0
+message = "The Essence of Enchantment begins to emit a soft blue light, and you feel an oily sensation in the back of your mind."
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 2
+extent = 1.0
+spell_id = 2091
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 5985
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Act"
+order = 1
+extent = 1.0
+message = "The Essence of Enchantment begins to emit a soft blue light, and you feel an oily sensation in the back of your mind."
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 2
+extent = 1.0
+spell_id = 2188
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 5991
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Act"
+order = 1
+extent = 1.0
+message = "The Essence of Enchantment begins to emit a soft blue light, and you feel an oily sensation in the back of your mind."
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 2
+extent = 1.0
+spell_id = 2190
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 5997
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Act"
+order = 1
+extent = 1.0
+message = "The Essence of Enchantment begins to emit a soft blue light, and you feel an oily sensation in the back of your mind."
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 2
+extent = 1.0
+spell_id = 2191
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 3132
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Act"
+order = 1
+extent = 1.0
+message = "The Essence of Enchantment begins to emit a soft blue light, and you feel an oily sensation in the back of your mind."
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 2
+extent = 1.0
+spell_id = 2192
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 3137
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Act"
+order = 1
+extent = 1.0
+message = "The Essence of Enchantment begins to emit a soft blue light, and you feel an oily sensation in the back of your mind."
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 2
+extent = 1.0
+spell_id = 2194
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 3142
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Act"
+order = 1
+extent = 1.0
+message = "The Essence of Enchantment begins to emit a soft blue light, and you feel an oily sensation in the back of your mind."
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 2
+extent = 1.0
+spell_id = 2195
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 3147
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Act"
+order = 1
+extent = 1.0
+message = "The Essence of Enchantment begins to emit a soft blue light, and you feel an oily sensation in the back of your mind."
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 2
+extent = 1.0
+spell_id = 2196
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 3152
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Act"
+order = 1
+extent = 1.0
+message = "The Essence of Enchantment begins to emit a soft blue light, and you feel an oily sensation in the back of your mind."
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 2
+extent = 1.0
+spell_id = 2197
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 3157
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Act"
+order = 1
+extent = 1.0
+message = "The Essence of Enchantment begins to emit a soft blue light, and you feel an oily sensation in the back of your mind."
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 2
+extent = 1.0
+spell_id = 2198
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 3162
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Act"
+order = 1
+extent = 1.0
+message = "The Essence of Enchantment begins to emit a soft blue light, and you feel an oily sensation in the back of your mind."
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 2
+extent = 1.0
+spell_id = 2200
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 3167
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Act"
+order = 1
+extent = 1.0
+message = "The Essence of Enchantment begins to emit a soft blue light, and you feel an oily sensation in the back of your mind."
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 2
+extent = 1.0
+spell_id = 2202
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 3172
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Act"
+order = 1
+extent = 1.0
+message = "The Essence of Enchantment begins to emit a soft blue light, and you feel an oily sensation in the back of your mind."
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 2
+extent = 1.0
+spell_id = 2203
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 3177
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Act"
+order = 1
+extent = 1.0
+message = "The Essence of Enchantment begins to emit a soft blue light, and you feel an oily sensation in the back of your mind."
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 2
+extent = 1.0
+spell_id = 2204
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 3182
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Act"
+order = 1
+extent = 1.0
+message = "The Essence of Enchantment begins to emit a soft blue light, and you feel an oily sensation in the back of your mind."
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 2
+extent = 1.0
+spell_id = 2206
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 3187
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Act"
+order = 1
+extent = 1.0
+message = "The Essence of Enchantment begins to emit a soft blue light, and you feel an oily sensation in the back of your mind."
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 2
+extent = 1.0
+spell_id = 2207
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 5949
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Act"
+order = 1
+extent = 1.0
+message = "The Essence of Enchantment begins to emit a soft blue light, and you feel an oily sensation in the back of your mind."
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 2
+extent = 1.0
+spell_id = 2208
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 5955
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Act"
+order = 1
+extent = 1.0
+message = "The Essence of Enchantment begins to emit a soft blue light, and you feel an oily sensation in the back of your mind."
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 2
+extent = 1.0
+spell_id = 2210
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 5961
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Act"
+order = 1
+extent = 1.0
+message = "The Essence of Enchantment begins to emit a soft blue light, and you feel an oily sensation in the back of your mind."
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 2
+extent = 1.0
+spell_id = 2211
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 3192
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Act"
+order = 1
+extent = 1.0
+message = "The Essence of Enchantment begins to emit a soft blue light, and you feel an oily sensation in the back of your mind."
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 2
+extent = 1.0
+spell_id = 2212
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 3197
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Act"
+order = 1
+extent = 1.0
+message = "The Essence of Enchantment begins to emit a soft blue light, and you feel an oily sensation in the back of your mind."
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 2
+extent = 1.0
+spell_id = 2214
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 3202
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Act"
+order = 1
+extent = 1.0
+message = "The Essence of Enchantment begins to emit a soft blue light, and you feel an oily sensation in the back of your mind."
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 2
+extent = 1.0
+spell_id = 2215
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 3207
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Act"
+order = 1
+extent = 1.0
+message = "The Essence of Enchantment begins to emit a soft blue light, and you feel an oily sensation in the back of your mind."
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 2
+extent = 1.0
+spell_id = 2216
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 3217
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Act"
+order = 1
+extent = 1.0
+message = "The Essence of Enchantment begins to emit a soft blue light, and you feel an oily sensation in the back of your mind."
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 2
+extent = 1.0
+spell_id = 2219
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 3212
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Act"
+order = 1
+extent = 1.0
+message = "The Essence of Enchantment begins to emit a soft blue light, and you feel an oily sensation in the back of your mind."
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 2
+extent = 1.0
+spell_id = 2218
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 3222
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Act"
+order = 1
+extent = 1.0
+message = "The Essence of Enchantment begins to emit a soft blue light, and you feel an oily sensation in the back of your mind."
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 2
+extent = 1.0
+spell_id = 2220
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 3232
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Act"
+order = 1
+extent = 1.0
+message = "The Essence of Enchantment begins to emit a soft blue light, and you feel an oily sensation in the back of your mind."
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 2
+extent = 1.0
+spell_id = 2223
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 3227
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Act"
+order = 1
+extent = 1.0
+message = "The Essence of Enchantment begins to emit a soft blue light, and you feel an oily sensation in the back of your mind."
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 2
+extent = 1.0
+spell_id = 2222
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 3237
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Act"
+order = 1
+extent = 1.0
+message = "The Essence of Enchantment begins to emit a soft blue light, and you feel an oily sensation in the back of your mind."
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 2
+extent = 1.0
+spell_id = 2224
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 3242
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Act"
+order = 1
+extent = 1.0
+message = "The Essence of Enchantment begins to emit a soft blue light, and you feel an oily sensation in the back of your mind."
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 2
+extent = 1.0
+spell_id = 2226
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 3247
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Act"
+order = 1
+extent = 1.0
+message = "The Essence of Enchantment begins to emit a soft blue light, and you feel an oily sensation in the back of your mind."
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 2
+extent = 1.0
+spell_id = 2227
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 3252
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Act"
+order = 1
+extent = 1.0
+message = "The Essence of Enchantment begins to emit a soft blue light, and you feel an oily sensation in the back of your mind."
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 2
+extent = 1.0
+spell_id = 2228
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 3257
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Act"
+order = 1
+extent = 1.0
+message = "The Essence of Enchantment begins to emit a soft blue light, and you feel an oily sensation in the back of your mind."
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 2
+extent = 1.0
+spell_id = 2230
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 3262
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Act"
+order = 1
+extent = 1.0
+message = "The Essence of Enchantment begins to emit a soft blue light, and you feel an oily sensation in the back of your mind."
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 2
+extent = 1.0
+spell_id = 2232
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 3267
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Act"
+order = 1
+extent = 1.0
+message = "The Essence of Enchantment begins to emit a soft blue light, and you feel an oily sensation in the back of your mind."
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 2
+extent = 1.0
+spell_id = 2233
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 5973
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Act"
+order = 1
+extent = 1.0
+message = "The Essence of Enchantment begins to emit a soft blue light, and you feel an oily sensation in the back of your mind."
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 2
+extent = 1.0
+spell_id = 2236
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 5967
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Act"
+order = 1
+extent = 1.0
+message = "The Essence of Enchantment begins to emit a soft blue light, and you feel an oily sensation in the back of your mind."
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 2
+extent = 1.0
+spell_id = 2234
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 5979
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Act"
+order = 1
+extent = 1.0
+message = "The Essence of Enchantment begins to emit a soft blue light, and you feel an oily sensation in the back of your mind."
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 2
+extent = 1.0
+spell_id = 2237
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 3272
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Act"
+order = 1
+extent = 1.0
+message = "The Essence of Enchantment begins to emit a soft blue light, and you feel an oily sensation in the back of your mind."
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 2
+extent = 1.0
+spell_id = 2238
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 3277
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Act"
+order = 1
+extent = 1.0
+message = "The Essence of Enchantment begins to emit a soft blue light, and you feel an oily sensation in the back of your mind."
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 2
+extent = 1.0
+spell_id = 2240
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 3282
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Act"
+order = 1
+extent = 1.0
+message = "The Essence of Enchantment begins to emit a soft blue light, and you feel an oily sensation in the back of your mind."
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 2
+extent = 1.0
+spell_id = 2241
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 3287
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Act"
+order = 1
+extent = 1.0
+message = "The Essence of Enchantment begins to emit a soft blue light, and you feel an oily sensation in the back of your mind."
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 2
+extent = 1.0
+spell_id = 2242
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 3292
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Act"
+order = 1
+extent = 1.0
+message = "The Essence of Enchantment begins to emit a soft blue light, and you feel an oily sensation in the back of your mind."
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 2
+extent = 1.0
+spell_id = 2243
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 3297
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Act"
+order = 1
+extent = 1.0
+message = "The Essence of Enchantment begins to emit a soft blue light, and you feel an oily sensation in the back of your mind."
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 2
+extent = 1.0
+spell_id = 2244
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 3302
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Act"
+order = 1
+extent = 1.0
+message = "The Essence of Enchantment begins to emit a soft blue light, and you feel an oily sensation in the back of your mind."
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 2
+extent = 1.0
+spell_id = 2245
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 3307
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Act"
+order = 1
+extent = 1.0
+message = "The Essence of Enchantment begins to emit a soft blue light, and you feel an oily sensation in the back of your mind."
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 2
+extent = 1.0
+spell_id = 2246
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 3312
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Act"
+order = 1
+extent = 1.0
+message = "The Essence of Enchantment begins to emit a soft blue light, and you feel an oily sensation in the back of your mind."
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 2
+extent = 1.0
+spell_id = 2248
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 3317
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Act"
+order = 1
+extent = 1.0
+message = "The Essence of Enchantment begins to emit a soft blue light, and you feel an oily sensation in the back of your mind."
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 2
+extent = 1.0
+spell_id = 2249
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 3322
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Act"
+order = 1
+extent = 1.0
+message = "The Essence of Enchantment begins to emit a soft blue light, and you feel an oily sensation in the back of your mind."
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 2
+extent = 1.0
+spell_id = 2250
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 3327
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Act"
+order = 1
+extent = 1.0
+message = "The Essence of Enchantment begins to emit a soft blue light, and you feel an oily sensation in the back of your mind."
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 2
+extent = 1.0
+spell_id = 2251
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 3332
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Act"
+order = 1
+extent = 1.0
+message = "The Essence of Enchantment begins to emit a soft blue light, and you feel an oily sensation in the back of your mind."
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 2
+extent = 1.0
+spell_id = 2252
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 3337
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Act"
+order = 1
+extent = 1.0
+message = "The Essence of Enchantment begins to emit a soft blue light, and you feel an oily sensation in the back of your mind."
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 2
+extent = 1.0
+spell_id = 2256
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 3342
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Act"
+order = 1
+extent = 1.0
+message = "The Essence of Enchantment begins to emit a soft blue light, and you feel an oily sensation in the back of your mind."
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 2
+extent = 1.0
+spell_id = 2257
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 9629
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Act"
+order = 1
+extent = 1.0
+message = "The Essence of Enchantment begins to emit a soft blue light, and you feel an oily sensation in the back of your mind."
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 2
+extent = 1.0
+spell_id = 2254
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 3347
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Act"
+order = 1
+extent = 1.0
+message = "The Essence of Enchantment begins to emit a soft blue light, and you feel an oily sensation in the back of your mind."
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 2
+extent = 1.0
+spell_id = 2258
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 3357
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Act"
+order = 1
+extent = 1.0
+message = "The Essence of Enchantment begins to emit a soft blue light, and you feel an oily sensation in the back of your mind."
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 2
+extent = 1.0
+spell_id = 2262
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 3362
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Act"
+order = 1
+extent = 1.0
+message = "The Essence of Enchantment begins to emit a soft blue light, and you feel an oily sensation in the back of your mind."
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 2
+extent = 1.0
+spell_id = 2263
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 3352
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Act"
+order = 1
+extent = 1.0
+message = "The Essence of Enchantment begins to emit a soft blue light, and you feel an oily sensation in the back of your mind."
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 2
+extent = 1.0
+spell_id = 2260
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 3367
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Act"
+order = 1
+extent = 1.0
+message = "The Essence of Enchantment begins to emit a soft blue light, and you feel an oily sensation in the back of your mind."
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 2
+extent = 1.0
+spell_id = 2264
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 3372
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Act"
+order = 1
+extent = 1.0
+message = "The Essence of Enchantment begins to emit a soft blue light, and you feel an oily sensation in the back of your mind."
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 2
+extent = 1.0
+spell_id = 2266
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 3377
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Act"
+order = 1
+extent = 1.0
+message = "The Essence of Enchantment begins to emit a soft blue light, and you feel an oily sensation in the back of your mind."
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 2
+extent = 1.0
+spell_id = 2267
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 3382
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Act"
+order = 1
+extent = 1.0
+message = "The Essence of Enchantment begins to emit a soft blue light, and you feel an oily sensation in the back of your mind."
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 2
+extent = 1.0
+spell_id = 2268
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 3387
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Act"
+order = 1
+extent = 1.0
+message = "The Essence of Enchantment begins to emit a soft blue light, and you feel an oily sensation in the back of your mind."
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 2
+extent = 1.0
+spell_id = 2270
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 3392
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Act"
+order = 1
+extent = 1.0
+message = "The Essence of Enchantment begins to emit a soft blue light, and you feel an oily sensation in the back of your mind."
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 2
+extent = 1.0
+spell_id = 2271
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 3397
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Act"
+order = 1
+extent = 1.0
+message = "The Essence of Enchantment begins to emit a soft blue light, and you feel an oily sensation in the back of your mind."
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 2
+extent = 1.0
+spell_id = 2272
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 3402
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Act"
+order = 1
+extent = 1.0
+message = "The Essence of Enchantment begins to emit a soft blue light, and you feel an oily sensation in the back of your mind."
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 2
+extent = 1.0
+spell_id = 2274
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 3407
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Act"
+order = 1
+extent = 1.0
+message = "The Essence of Enchantment begins to emit a soft blue light, and you feel an oily sensation in the back of your mind."
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 2
+extent = 1.0
+spell_id = 2275
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 3412
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Act"
+order = 1
+extent = 1.0
+message = "The Essence of Enchantment begins to emit a soft blue light, and you feel an oily sensation in the back of your mind."
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 2
+extent = 1.0
+spell_id = 2276
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 3417
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Act"
+order = 1
+extent = 1.0
+message = "The Essence of Enchantment begins to emit a soft blue light, and you feel an oily sensation in the back of your mind."
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 2
+extent = 1.0
+spell_id = 2277
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 3422
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Act"
+order = 1
+extent = 1.0
+message = "The Essence of Enchantment begins to emit a soft blue light, and you feel an oily sensation in the back of your mind."
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 2
+extent = 1.0
+spell_id = 2278
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 3427
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Act"
+order = 1
+extent = 1.0
+message = "The Essence of Enchantment begins to emit a soft blue light, and you feel an oily sensation in the back of your mind."
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 2
+extent = 1.0
+spell_id = 2282
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 9613
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Act"
+order = 1
+extent = 1.0
+message = "The Essence of Enchantment begins to emit a soft blue light, and you feel an oily sensation in the back of your mind."
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 2
+extent = 1.0
+spell_id = 2284
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 3432
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Act"
+order = 1
+extent = 1.0
+message = "The Essence of Enchantment begins to emit a soft blue light, and you feel an oily sensation in the back of your mind."
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 2
+extent = 1.0
+spell_id = 2286
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 3437
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Act"
+order = 1
+extent = 1.0
+message = "The Essence of Enchantment begins to emit a soft blue light, and you feel an oily sensation in the back of your mind."
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 2
+extent = 1.0
+spell_id = 2287
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 3447
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Act"
+order = 1
+extent = 1.0
+message = "The Essence of Enchantment begins to emit a soft blue light, and you feel an oily sensation in the back of your mind."
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 2
+extent = 1.0
+spell_id = 2290
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 3442
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Act"
+order = 1
+extent = 1.0
+message = "The Essence of Enchantment begins to emit a soft blue light, and you feel an oily sensation in the back of your mind."
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 2
+extent = 1.0
+spell_id = 2288
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 5547
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Act"
+order = 1
+extent = 1.0
+message = "The Essence of Enchantment begins to emit a soft blue light, and you feel an oily sensation in the back of your mind."
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 2
+extent = 1.0
+spell_id = 2289
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 3462
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Act"
+order = 1
+extent = 1.0
+message = "The Essence of Enchantment begins to emit a soft blue light, and you feel an oily sensation in the back of your mind."
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 2
+extent = 1.0
+spell_id = 2294
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 3452
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Act"
+order = 1
+extent = 1.0
+message = "The Essence of Enchantment begins to emit a soft blue light, and you feel an oily sensation in the back of your mind."
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 2
+extent = 1.0
+spell_id = 2292
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 3457
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Act"
+order = 1
+extent = 1.0
+message = "The Essence of Enchantment begins to emit a soft blue light, and you feel an oily sensation in the back of your mind."
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 2
+extent = 1.0
+spell_id = 2293
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 3467
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Act"
+order = 1
+extent = 1.0
+message = "The Essence of Enchantment begins to emit a soft blue light, and you feel an oily sensation in the back of your mind."
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 2
+extent = 1.0
+spell_id = 2280
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 3472
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Act"
+order = 1
+extent = 1.0
+message = "The Essence of Enchantment begins to emit a soft blue light, and you feel an oily sensation in the back of your mind."
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 2
+extent = 1.0
+spell_id = 2281
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 3477
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Act"
+order = 1
+extent = 1.0
+message = "The Essence of Enchantment begins to emit a soft blue light, and you feel an oily sensation in the back of your mind."
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 2
+extent = 1.0
+spell_id = 2296
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 3482
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Act"
+order = 1
+extent = 1.0
+message = "The Essence of Enchantment begins to emit a soft blue light, and you feel an oily sensation in the back of your mind."
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 2
+extent = 1.0
+spell_id = 2298
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 3487
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Act"
+order = 1
+extent = 1.0
+message = "The Essence of Enchantment begins to emit a soft blue light, and you feel an oily sensation in the back of your mind."
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 2
+extent = 1.0
+spell_id = 2299
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 3492
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Act"
+order = 1
+extent = 1.0
+message = "The Essence of Enchantment begins to emit a soft blue light, and you feel an oily sensation in the back of your mind."
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 2
+extent = 1.0
+spell_id = 2300
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 3497
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Act"
+order = 1
+extent = 1.0
+message = "The Essence of Enchantment begins to emit a soft blue light, and you feel an oily sensation in the back of your mind."
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 2
+extent = 1.0
+spell_id = 2301
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 3502
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Act"
+order = 1
+extent = 1.0
+message = "The Essence of Enchantment begins to emit a soft blue light, and you feel an oily sensation in the back of your mind."
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 2
+extent = 1.0
+spell_id = 2302
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 3507
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Act"
+order = 1
+extent = 1.0
+message = "The Essence of Enchantment begins to emit a soft blue light, and you feel an oily sensation in the back of your mind."
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 2
+extent = 1.0
+spell_id = 2304
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 3512
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Act"
+order = 1
+extent = 1.0
+message = "The Essence of Enchantment begins to emit a soft blue light, and you feel an oily sensation in the back of your mind."
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 2
+extent = 1.0
+spell_id = 2305
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 3517
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Act"
+order = 1
+extent = 1.0
+message = "The Essence of Enchantment begins to emit a soft blue light, and you feel an oily sensation in the back of your mind."
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 2
+extent = 1.0
+spell_id = 2306
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 3522
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Act"
+order = 1
+extent = 1.0
+message = "The Essence of Enchantment begins to emit a soft blue light, and you feel an oily sensation in the back of your mind."
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 2
+extent = 1.0
+spell_id = 2308
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 3527
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Act"
+order = 1
+extent = 1.0
+message = "The Essence of Enchantment begins to emit a soft blue light, and you feel an oily sensation in the back of your mind."
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 2
+extent = 1.0
+spell_id = 2309
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 3532
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Act"
+order = 1
+extent = 1.0
+message = "The Essence of Enchantment begins to emit a soft blue light, and you feel an oily sensation in the back of your mind."
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 2
+extent = 1.0
+spell_id = 2310
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 3537
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Act"
+order = 1
+extent = 1.0
+message = "The Essence of Enchantment begins to emit a soft blue light, and you feel an oily sensation in the back of your mind."
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 2
+extent = 1.0
+spell_id = 2312
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 3542
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Act"
+order = 1
+extent = 1.0
+message = "The Essence of Enchantment begins to emit a soft blue light, and you feel an oily sensation in the back of your mind."
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 2
+extent = 1.0
+spell_id = 2313
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 3547
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Act"
+order = 1
+extent = 1.0
+message = "The Essence of Enchantment begins to emit a soft blue light, and you feel an oily sensation in the back of your mind."
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 2
+extent = 1.0
+spell_id = 2314
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 3552
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Act"
+order = 1
+extent = 1.0
+message = "The Essence of Enchantment begins to emit a soft blue light, and you feel an oily sensation in the back of your mind."
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 2
+extent = 1.0
+spell_id = 2315
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 3557
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Act"
+order = 1
+extent = 1.0
+message = "The Essence of Enchantment begins to emit a soft blue light, and you feel an oily sensation in the back of your mind."
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 2
+extent = 1.0
+spell_id = 2316
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 3562
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Act"
+order = 1
+extent = 1.0
+message = "The Essence of Enchantment begins to emit a soft blue light, and you feel an oily sensation in the back of your mind."
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 2
+extent = 1.0
+spell_id = 2318
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 3567
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Act"
+order = 1
+extent = 1.0
+message = "The Essence of Enchantment begins to emit a soft blue light, and you feel an oily sensation in the back of your mind."
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 2
+extent = 1.0
+spell_id = 2320
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 3572
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Act"
+order = 1
+extent = 1.0
+message = "The Essence of Enchantment begins to emit a soft blue light, and you feel an oily sensation in the back of your mind."
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 2
+extent = 1.0
+spell_id = 2322
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 3577
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Act"
+order = 1
+extent = 1.0
+message = "The Essence of Enchantment begins to emit a soft blue light, and you feel an oily sensation in the back of your mind."
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 2
+extent = 1.0
+spell_id = 2323
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 3582
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Act"
+order = 1
+extent = 1.0
+message = "The Essence of Enchantment begins to emit a soft blue light, and you feel an oily sensation in the back of your mind."
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 2
+extent = 1.0
+spell_id = 2324
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 3587
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Act"
+order = 1
+extent = 1.0
+message = "The Essence of Enchantment begins to emit a soft blue light, and you feel an oily sensation in the back of your mind."
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 2
+extent = 1.0
+spell_id = 2325
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 3592
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Act"
+order = 1
+extent = 1.0
+message = "The Essence of Enchantment begins to emit a soft blue light, and you feel an oily sensation in the back of your mind."
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 2
+extent = 1.0
+spell_id = 2326

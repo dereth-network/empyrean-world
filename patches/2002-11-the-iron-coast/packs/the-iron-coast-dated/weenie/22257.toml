@@ -1,0 +1,2044 @@
+[[weenie]]
+class = 22257
+class_name = "fishingholenewbie"
+type = "Creature"
+prov = { from = "source", source = "ACE-World-16PY", revision = "v0.8.8", note = "dated by wcid, window 2002-11-the-iron-coast..2002-12-the-hall-of-the-tusker-king: confidence two-patch" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 31
+PaletteTemplate = 76
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+Level = 5
+ArmorType = 0
+PhysicsState = 2098204
+RadarBlipColor = 1
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+XpOverride = 24
+
+[weenie.bool]
+Stuck = true
+AllowGive = true
+ReportCollisions = true
+Ethereal = true
+Attackable = false
+ReportCollisionsAsEnvironment = true
+AiImmobile = true
+DontTurnOrMoveWhenGiving = true
+NpcLooksLikeObject = true
+IgnoreCloIcons = true
+NpcInteractsSilently = true
+
+[weenie.float]
+HeartbeatInterval = 5.0
+HeartbeatTimestamp = 0.0
+HealthRate = 0.16
+StaminaRate = 5.0
+ManaRate = 1.0
+ArmorModVsSlash = 0.9
+ArmorModVsPierce = 1.0
+ArmorModVsBludgeon = 1.1
+ArmorModVsCold = 0.4
+ArmorModVsFire = 0.4
+ArmorModVsAcid = 1.0
+ArmorModVsElectric = 0.6
+UseRadius = 55.0
+ResistSlash = 1.0
+ResistPierce = 1.0
+ResistBludgeon = 1.0
+ResistFire = 1.0
+ResistCold = 1.0
+ResistAcid = 1.0
+ResistElectric = 1.0
+ResistHealthBoost = 1.0
+ResistStaminaDrain = 1.0
+ResistStaminaBoost = 1.0
+ResistManaDrain = 1.0
+ResistManaBoost = 1.0
+ObviousRadarRange = 10.0
+ResistHealthDrain = 1.0
+
+[weenie.string]
+Name = "Fishing Hole"
+Use = "Use the fishing hole while wielding a fishing rod in order to catch fish."
+ShortDesc = "An inviting pool of quiet water."
+
+[weenie.did]
+Setup = 0x02000F0D
+MotionTable = 0x09000122
+SoundTable = 0x20000001
+PaletteBase = 0x040014DB
+ClothingBase = 0x10000466
+Icon = 0x06002ABF
+
+[weenie.attribute]
+Strength = { init_level = 200 }
+Endurance = { init_level = 10 }
+Quickness = { init_level = 10 }
+Coordination = { init_level = 10 }
+Focus = { init_level = 10 }
+Self = { init_level = 10 }
+
+[weenie.vital]
+MaxHealth = { init_level = 10, current_level = 15 }
+MaxStamina = { init_level = 10, current_level = 20 }
+MaxMana = { init_level = 10, current_level = 20 }
+
+[weenie.body_part]
+Head = { d_type = 4, bh = 1, hlf = 0.33, hrf = 0.33, hlb = 0.33, hrb = 0.33 }
+Chest = { d_type = 4, bh = 2, hlf = 0.44, mlf = 0.17, hrf = 0.44, mrf = 0.17, hlb = 0.44, mlb = 0.17, hrb = 0.44, mrb = 0.17 }
+Abdomen = { d_type = 4, bh = 3, mlf = 0.17, mrf = 0.17, mlb = 0.17, mrb = 0.17 }
+UpperArm = { d_type = 4, bh = 1, hlf = 0.23, mlf = 0.03, hrf = 0.23, mrf = 0.03, hlb = 0.23, mlb = 0.03, hrb = 0.23, mrb = 0.03 }
+LowerArm = { d_type = 4, bh = 2, mlf = 0.3, mrf = 0.3, mlb = 0.3, mrb = 0.3 }
+Hand = { d_type = 4, d_val = 2, d_var = 0.75, bh = 2, mlf = 0.2, mrf = 0.2, mlb = 0.2, mrb = 0.2 }
+UpperLeg = { d_type = 4, bh = 3, mlf = 0.13, llf = 0.18, mrf = 0.13, lrf = 0.18, mlb = 0.13, llb = 0.18, mrb = 0.13, lrb = 0.18 }
+LowerLeg = { d_type = 4, bh = 3, llf = 0.6, lrf = 0.6, llb = 0.6, lrb = 0.6 }
+Foot = { d_type = 4, d_val = 2, d_var = 0.75, bh = 3, llf = 0.22, lrf = 0.22, llb = 0.22, lrb = 0.22 }
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.1
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000051
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.2
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000052
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 263
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "The fish plops into the water and slowly sinks to the bottom."
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "TalkedToTackleMaster"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TalkedToTackleMaster"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "HaveFishingLicense"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "HaveFishingLicense"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "WieldingFishingPole"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "WieldingFishingPole"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "FishingDelay"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "FishingDelay"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "Your line isn't ready yet to cast."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "TalkedToTackleMaster"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You think: Hey! I've never done this before. I might need to talk to that Tackle Master to learn how to do this."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "HaveFishingLicense"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You need a fishing license to fish here."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "WieldingFishingPole"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You must be wielding a fishing pole or rod to fish here."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "FishingDelay"
+
+[[weenie.emote.action]]
+type = "ForceMotion"
+extent = 1.0
+motion = 0x10000165
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 1
+extent = 1.0
+message = "FishingDelay"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 2
+extent = 1.0
+message = "FishingDelay"
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+order = 3
+extent = 1.0
+message = "FishingTest_1"
+min = 0
+max = 49
+stat = 192
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 0.555
+quest = "FishingTest_1"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "Nothing"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 0.565
+quest = "FishingTest_1"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "Junk"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 0.955
+quest = "FishingTest_1"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "MinnowX"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 0.995
+quest = "FishingTest_1"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "GuppyX"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "FishingTest_1"
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+delay = 4.0
+extent = 1.0
+message = "You pull a trinket from the water."
+
+[[weenie.emote.action]]
+type = "CreateTreasure"
+order = 2
+extent = 1.0
+wealth_rating = 1
+treasure_class = 3
+treasure_type = 1
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 0.565
+quest = "FishingTest_2"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "Nothing"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 0.585
+quest = "FishingTest_2"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "Junk"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 0.955
+quest = "FishingTest_2"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "MinnowX"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 0.975
+quest = "FishingTest_2"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "GuppyX"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 0.995
+quest = "FishingTest_2"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "MollyX"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 0.9988
+quest = "FishingTest_2"
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+delay = 4.0
+extent = 1.0
+message = "You pull a trinket from the water."
+
+[[weenie.emote.action]]
+type = "CreateTreasure"
+order = 2
+extent = 1.0
+wealth_rating = 1
+treasure_class = 3
+treasure_type = 1
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "FishingTest_2"
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+delay = 4.0
+extent = 1.0
+message = "You pull a trinket from the water."
+
+[[weenie.emote.action]]
+type = "CreateTreasure"
+order = 2
+extent = 1.0
+wealth_rating = 1
+treasure_class = 3
+treasure_type = 2
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 0.565
+quest = "FishingTest_3"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "Nothing"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 0.585
+quest = "FishingTest_3"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "Junk"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 0.945
+quest = "FishingTest_3"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "MinnowX"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 0.962
+quest = "FishingTest_3"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "GuppyX"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 0.979
+quest = "FishingTest_3"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "MollyX"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 0.995
+quest = "FishingTest_3"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "FishX"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 0.9988
+quest = "FishingTest_3"
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+delay = 4.0
+extent = 1.0
+message = "You pull a trinket from the water."
+
+[[weenie.emote.action]]
+type = "CreateTreasure"
+order = 2
+extent = 1.0
+wealth_rating = 1
+treasure_class = 3
+treasure_type = 1
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "FishingTest_3"
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+delay = 4.0
+extent = 1.0
+message = "You pull a trinket from the water."
+
+[[weenie.emote.action]]
+type = "CreateTreasure"
+order = 2
+extent = 1.0
+wealth_rating = 1
+treasure_class = 3
+treasure_type = 2
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 0.565
+quest = "FishingTest_4"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "Nothing"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 0.585
+quest = "FishingTest_4"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "Junk"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 0.935
+quest = "FishingTest_4"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "MinnowX"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 0.95
+quest = "FishingTest_4"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "GuppyX"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 0.965
+quest = "FishingTest_4"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "MollyX"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 0.98
+quest = "FishingTest_4"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "FishX"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 0.995
+quest = "FishingTest_4"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "FishLargeX"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 0.9988
+quest = "FishingTest_4"
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+delay = 4.0
+extent = 1.0
+message = "You pull a trinket from the water."
+
+[[weenie.emote.action]]
+type = "CreateTreasure"
+order = 2
+extent = 1.0
+wealth_rating = 1
+treasure_class = 3
+treasure_type = 1
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "FishingTest_4"
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+delay = 4.0
+extent = 1.0
+message = "You pull a trinket from the water."
+
+[[weenie.emote.action]]
+type = "CreateTreasure"
+order = 2
+extent = 1.0
+wealth_rating = 1
+treasure_class = 3
+treasure_type = 2
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 0.565
+quest = "FishingTest_5"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "Nothing"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 0.585
+quest = "FishingTest_5"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "Junk"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 0.925
+quest = "FishingTest_5"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "MinnowX"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 0.9425
+quest = "FishingTest_5"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "GuppyX"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 0.96
+quest = "FishingTest_5"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "MollyX"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 0.9775
+quest = "FishingTest_5"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "FishX"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 0.995
+quest = "FishingTest_5"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "FishLargeX"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 0.9988
+quest = "FishingTest_5"
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+delay = 4.0
+extent = 1.0
+message = "You pull a trinket from the water."
+
+[[weenie.emote.action]]
+type = "CreateTreasure"
+order = 2
+extent = 1.0
+wealth_rating = 1
+treasure_class = 3
+treasure_type = 1
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "FishingTest_5"
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+delay = 4.0
+extent = 1.0
+message = "You pull a trinket from the water."
+
+[[weenie.emote.action]]
+type = "CreateTreasure"
+order = 2
+extent = 1.0
+wealth_rating = 1
+treasure_class = 3
+treasure_type = 2
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 0.565
+quest = "FishingTest_6"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "Nothing"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 0.585
+quest = "FishingTest_6"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "Junk"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 0.915
+quest = "FishingTest_6"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "MinnowX"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 0.935
+quest = "FishingTest_6"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "GuppyX"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 0.955
+quest = "FishingTest_6"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "MollyX"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 0.975
+quest = "FishingTest_6"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "FishX"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 0.995
+quest = "FishingTest_6"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "FishLargeX"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 0.9988
+quest = "FishingTest_6"
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+delay = 4.0
+extent = 1.0
+message = "You pull a trinket from the water."
+
+[[weenie.emote.action]]
+type = "CreateTreasure"
+order = 2
+extent = 1.0
+wealth_rating = 1
+treasure_class = 3
+treasure_type = 1
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "FishingTest_6"
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+delay = 4.0
+extent = 1.0
+message = "You pull a trinket from the water."
+
+[[weenie.emote.action]]
+type = "CreateTreasure"
+order = 2
+extent = 1.0
+wealth_rating = 1
+treasure_class = 3
+treasure_type = 2
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "SkillReward_1"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You have become as skilled as you can at this fishing hole."
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "SkillReward_2"
+
+[[weenie.emote.action]]
+type = "SetIntStat"
+extent = 1.0
+stat = 192
+amount = 700
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+extent = 1.0
+message = "You have become as skilled as you can at this fishing hole."
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "SkillReward_3"
+
+[[weenie.emote.action]]
+type = "SetIntStat"
+extent = 1.0
+stat = 192
+amount = 700
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+extent = 1.0
+message = "You have become as skilled as you can at this fishing hole."
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "FishingTest_1"
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+extent = 1.0
+message = "FishingTest_2"
+min = 50
+max = 124
+stat = 192
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "FishingTest_2"
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+extent = 1.0
+message = "FishingTest_3"
+min = 125
+max = 224
+stat = 192
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "FishingTest_3"
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+extent = 1.0
+message = "FishingTest_4"
+min = 225
+max = 349
+stat = 192
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "FishingTest_4"
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+extent = 1.0
+message = "FishingTest_5"
+min = 350
+max = 499
+stat = 192
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "FishingTest_5"
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+extent = 1.0
+message = "FishingTest_6"
+min = 500
+max = 700
+stat = 192
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "FishingTest_6"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "Your fishing skill is outside the range of this fishing hole."
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "SkillReward_1"
+
+[[weenie.emote.action]]
+type = "IncrementIntStat"
+extent = 1.0
+stat = 192
+amount = 1
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "SkillReward_2"
+
+[[weenie.emote.action]]
+type = "IncrementIntStat"
+extent = 1.0
+stat = 192
+amount = 2
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "SkillReward_3"
+
+[[weenie.emote.action]]
+type = "IncrementIntStat"
+extent = 1.0
+stat = 192
+amount = 3
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.02
+quest = "Nothing"
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+delay = 4.0
+extent = 1.0
+message = "You thought you felt a nibble... the bait's gone."
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.04
+quest = "Nothing"
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+delay = 4.0
+extent = 1.0
+message = "You caught something! Arghh! The line broke!"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.06
+quest = "Nothing"
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+delay = 4.0
+extent = 1.0
+message = "You hooked something! Unfortunately it appears to be your ear. Ewwww, that's gonna hurt."
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.08
+quest = "Nothing"
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+delay = 4.0
+extent = 1.0
+message = "You catch... ABSOLUTELY NOTHING!"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.1
+quest = "Nothing"
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+delay = 4.0
+extent = 1.0
+message = "You fail to catch anything."
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.12
+quest = "Nothing"
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+delay = 4.0
+extent = 1.0
+message = "You fail to catch anything.  Nope, not a thing."
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.14
+quest = "Nothing"
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+delay = 4.0
+extent = 1.0
+message = "You fail to catch anything.  Where the heck are all the fish?!"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.16
+quest = "Nothing"
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+delay = 4.0
+extent = 1.0
+message = "You fail to catch anything, but this is so peaceful."
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.18
+quest = "Nothing"
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+delay = 4.0
+extent = 1.0
+message = "You fail to catch anything.  There's nothing like the fresh air and fishing though."
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.2
+quest = "Nothing"
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+delay = 4.0
+extent = 1.0
+message = "You fail to catch anything, but you think you see some movement in another spot."
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.22
+quest = "Nothing"
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+delay = 4.0
+extent = 1.0
+message = "You fail to catch anything, but your line gets caught in some water weeds."
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.24
+quest = "Nothing"
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+delay = 4.0
+extent = 1.0
+message = "You fail to catch anything and spill your beer in the process."
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.26
+quest = "Nothing"
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+delay = 4.0
+extent = 1.0
+message = "You fail to catch anything.  You worry: Did I leave the fireplace lit at home?"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.28
+quest = "Nothing"
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+delay = 4.0
+extent = 1.0
+message = "You fail to catch anything.  You worry: What if we over-fish and wind up without any fish?"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.3
+quest = "Nothing"
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+delay = 4.0
+extent = 1.0
+message = "You fail to catch anything.  You wonder: What would a virindi altered fish taste like?"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.32
+quest = "Nothing"
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+delay = 4.0
+extent = 1.0
+message = "You fail to catch anything.  You wonder: Do fish lifestone?"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.34
+quest = "Nothing"
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+delay = 4.0
+extent = 1.0
+message = "You fail to catch anything.  You wonder: What would Bael'Zharon do?"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.36
+quest = "Nothing"
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+delay = 4.0
+extent = 1.0
+message = "You fail to catch anything.  You wonder: If I were a fish where would I be right now?"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.38
+quest = "Nothing"
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+delay = 4.0
+extent = 1.0
+message = "You fail to catch anything.  You wonder: Why do Town Criers work at night? They must have shifts or something."
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.4
+quest = "Nothing"
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+delay = 4.0
+extent = 1.0
+message = "You fail to catch anything.  You wonder: How did he make those boots anyway?"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.42
+quest = "Nothing"
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+delay = 4.0
+extent = 1.0
+message = "You fail to catch anything.  You wonder: Can fish cast magic? Maybe something like Fishing Ineptitude Other or Turn Hook VI."
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.44
+quest = "Nothing"
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+delay = 4.0
+extent = 1.0
+message = "You fail to catch anything.  You wonder: Why can't I just zap all the fish with Alset's Coil?"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.46
+quest = "Nothing"
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+delay = 4.0
+extent = 1.0
+message = "You fail to catch anything.  I wonder if Queen Elysa fishes?"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.48
+quest = "Nothing"
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+delay = 4.0
+extent = 1.0
+message = "You fail to catch anything.  You muse: Fish, fish, fish, all I want is fish."
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.5
+quest = "Nothing"
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+delay = 4.0
+extent = 1.0
+message = "You fail to catch anything.  You muse: Maybe I'm left handed..."
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.52
+quest = "Nothing"
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+delay = 4.0
+extent = 1.0
+message = "You fail to catch anything.  You muse: F is for your fins, I wish I had some too. I is for I'd like to catch a large fish that is blue. S is the standing in the water all time. And H is for the Hagrajag I just made up to fit this rhyme."
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.54
+quest = "Nothing"
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+delay = 4.0
+extent = 1.0
+message = "You fail to catch anything.  You muse: I fish therefore I am."
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.56
+quest = "Nothing"
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+delay = 4.0
+extent = 1.0
+message = "You fail to catch anything.  You muse: I catch a fish. I cook a fish. I eat a fish. I like it."
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.58
+quest = "Nothing"
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+delay = 4.0
+extent = 1.0
+message = "You fail to catch anything.  You muse: Les poissons, les poissons..."
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.6
+quest = "Nothing"
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+delay = 4.0
+extent = 1.0
+message = "You fail to catch anything.  You muse: Wish I could cast Fish Seeker VI on this thing."
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.62
+quest = "Nothing"
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+delay = 4.0
+extent = 1.0
+message = "You fail to catch anything.  You muse: We can fish and hunt chickens now. I wonder if we'll ever get to hunt pigs?"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.64
+quest = "Nothing"
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+delay = 4.0
+extent = 1.0
+message = "You fail to catch anything.  You sing: Fish heads, fish heads..."
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.66
+quest = "Nothing"
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+delay = 4.0
+extent = 1.0
+message = "You fail to catch anything.  You sing: Fishie, Fishie, Fishie Fish, swimming in the fishie sea."
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.68
+quest = "Nothing"
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+delay = 4.0
+extent = 1.0
+message = "You fail to catch anything.  You sing: If I had a fish, I'd cook it up for dinner, I'd cook it up for lunch in a sizzlin' frying pan."
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.7
+quest = "Nothing"
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+delay = 4.0
+extent = 1.0
+message = "You fail to catch anything.  You sing: Fishin' ain't easy."
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.72
+quest = "Nothing"
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+delay = 4.0
+extent = 1.0
+message = "You fail to catch anything.  You sing: ... I move to where I'd hoped they'd be."
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.74
+quest = "Nothing"
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+delay = 4.0
+extent = 1.0
+message = "You fail to catch anything.  You sing: Come on and bite on the line fish. Come on and get on my hook fish fish."
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.76
+quest = "Nothing"
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+delay = 4.0
+extent = 1.0
+message = "You fail to catch anything.  You think: I'm having fish for dinner tonight!"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.78
+quest = "Nothing"
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+delay = 4.0
+extent = 1.0
+message = "You fail to catch anything.  You think: Fish may be the only animal on Dereth that haven't tried to kill me yet."
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.8
+quest = "Nothing"
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+delay = 4.0
+extent = 1.0
+message = "You fail to catch anything.  You think: One fish"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.82
+quest = "Nothing"
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+delay = 4.0
+extent = 1.0
+message = "You fail to catch anything.  You think: Two fish"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.84
+quest = "Nothing"
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+delay = 4.0
+extent = 1.0
+message = "You fail to catch anything.  You think: Red fish"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.86
+quest = "Nothing"
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+delay = 4.0
+extent = 1.0
+message = "You fail to catch anything.  You think: Blue fish"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.88
+quest = "Nothing"
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+delay = 4.0
+extent = 1.0
+message = "You fail to catch anything.  You think: Sure could use a cold one."
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.9
+quest = "Nothing"
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+delay = 4.0
+extent = 1.0
+message = "You fail to catch anything.  You think: Just have to catch one more blue one and then I can decorate my house with fish."
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.92
+quest = "Nothing"
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+delay = 4.0
+extent = 1.0
+message = "You fail to catch anything.  Maybe you need to switch what type of bait you're using."
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.94
+quest = "Nothing"
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+delay = 4.0
+extent = 1.0
+message = "You fail to catch anything.  A fish swims by ignoring your line. You could swear it's almost mocking you."
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.96
+quest = "Nothing"
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+delay = 4.0
+extent = 1.0
+message = "You fail to catch anything.  A fish swims by your leg giving you the fishy wishies."
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.979
+quest = "Nothing"
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+delay = 4.0
+extent = 1.0
+message = "You fail to catch anything.  Yarrrr, this be the life."
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.98
+quest = "Nothing"
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+delay = 4.0
+extent = 1.0
+message = "You fail to catch anything.  You sing: I once saw a fish that was big as a barn. It took my line'n hook and it ripped off my arm! I swam for dry land as the fish came around and I'm lucky to be here cause I shoulda drowned. Ooooh!!! a whale of a fish makes a hell of a yarn, but an actual whale... can rip off your arm! So don't be lookin' for big fish unless you are strong and can reel in a whale like the one in my song!"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.999
+quest = "Nothing"
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+delay = 4.0
+extent = 1.0
+message = "You hooked something! Unfortunately it appears to be a fellow fisherman. Hehe, better run."
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "Nothing"
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+delay = 4.0
+extent = 1.0
+message = "You hooked something! Unfortunately it appears to be a fellow fisherman. Hehe, better run."
+
+[[weenie.emote.action]]
+type = "LocalBroadcast"
+order = 2
+message = "%s accidently hooks your ear."
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.99
+quest = "Junk"
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+delay = 4.0
+extent = 1.0
+message = "You catch something!"
+
+[[weenie.emote.action]]
+type = "Give"
+order = 2
+extent = 1.0
+destination_type = 0
+weenie_class_id = 5894
+stack_size = 1
+palette = 5
+shade = 0.67
+try_to_bond = false
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.1
+quest = "FishX"
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 1
+delay = 1.0
+extent = 1.0
+motion = 0x10000053
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 2
+delay = 2.0
+extent = 1.0
+message = "You catch a Fish!"
+
+[[weenie.emote.action]]
+type = "Give"
+order = 3
+extent = 1.0
+destination_type = 0
+weenie_class_id = 263
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "IncrementQuest"
+order = 4
+extent = 1.0
+message = "FishCounter"
+amount = 1
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+order = 5
+extent = 1.0
+message = "SkillReward_1"
+min = 700
+max = 700
+stat = 192
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.92
+quest = "Release"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "The fish splashes happily into the water. It seems a bit stunned, but after a few seconds it swims away."
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.98
+quest = "Release"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "The fish splashes happily into the water. It seems shaken, but swims away strongly."
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+order = 1
+extent = 1.0
+message = "SkillReward_1"
+min = 700
+max = 700
+stat = 192
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "Release"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "The fish splashes happily into the water. It seems fine and swims away quickly."
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+order = 1
+extent = 1.0
+message = "SkillReward_2"
+min = 699
+max = 700
+stat = 192

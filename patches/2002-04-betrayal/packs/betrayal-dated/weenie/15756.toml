@@ -1,0 +1,64 @@
+[[weenie]]
+class = 15756
+class_name = "leversacrifice"
+type = "Switch"
+prov = { from = "source", source = "ACE-World-16PY", revision = "v0.8.8", note = "dated by wcid, window 2002-04-betrayal..2002-05-hidden-vein: confidence two-patch" }
+
+[weenie.int]
+ItemType = 128
+ItemUseable = 48
+ActivationResponse = 2048
+PhysicsState = 20
+Active = 1
+
+[weenie.bool]
+Stuck = true
+GravityStatus = false
+
+[weenie.float]
+UseRadius = 2.0
+
+[weenie.string]
+Name = "Lever"
+LongDesc = "A lever, mounted on the floor, decorated with a skull. Pulling this lever will sacrifice some of your life force to aid Nuhmudira."
+
+[weenie.did]
+Setup = 0x02000C7C
+MotionTable = 0x0900006F
+SoundTable = 0x20000044
+Icon = 0x060010E8
+PhysicsEffectTable = 0x3400002B
+UseTargetAnimation = 0x10000051
+
+[[weenie.emote]]
+category = "Activation"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "StampQuest"
+extent = 1.0
+message = "SacrificedNuhmudira"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 1
+extent = 1.0
+message = "PortalOublietteBypass"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 2
+extent = 1.0
+message = "Your strength deserts you as your soul is stripped of essence. In your mind, a woman's voice says, \"Thank You.\""
+
+[[weenie.emote.action]]
+type = "InflictVitaePenalty"
+order = 3
+extent = 1.0
+amount = 5
+
+[[weenie.emote.action]]
+type = "CastSpellInstant"
+order = 4
+extent = 1.0
+spell_id = 2651

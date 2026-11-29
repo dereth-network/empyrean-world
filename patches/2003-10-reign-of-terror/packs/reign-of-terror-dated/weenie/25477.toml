@@ -1,0 +1,57 @@
+[[weenie]]
+class = 25477
+class_name = "pendantrenegade"
+type = "Generic"
+prov = { from = "source", source = "ACE-World-16PY", revision = "v0.8.8", note = "named in the notes of 2003-10-reign-of-terror (listed as new)" }
+
+[weenie.int]
+ItemType = 8
+PaletteTemplate = 8
+EncumbranceVal = 300
+Mass = 30
+ValidLocations = 32768
+ItemUseable = 1
+Value = 1500
+Bonded = 1
+PhysicsState = 1044
+Attuned = 1
+HookPlacement = 103
+HookType = 2
+
+[weenie.bool]
+Inscribable = true
+DestroyOnSell = true
+Ivoryable = true
+
+[weenie.float]
+DefaultScale = 1.2
+
+[weenie.string]
+Name = "Renegade Pendant"
+LongDesc = "A large green gem hung from a silver necklace. The pendant marks you as a Renegade ally."
+
+[weenie.did]
+Setup = 0x020000F8
+SoundTable = 0x20000014
+PaletteBase = 0x04000BEF
+ClothingBase = 0x1000027F
+Icon = 0x06002CED
+PhysicsEffectTable = 0x3400002B
+
+[[weenie.emote]]
+category = "Wield"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "StampQuest"
+extent = 1.0
+message = "PendantRenegade"
+
+[[weenie.emote]]
+category = "UnWield"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+extent = 1.0
+message = "PendantRenegade"

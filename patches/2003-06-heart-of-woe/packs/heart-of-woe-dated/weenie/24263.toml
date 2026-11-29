@@ -1,0 +1,3532 @@
+[[weenie]]
+class = 24263
+class_name = "shoshrinenpc"
+type = "Creature"
+prov = { from = "source", source = "ACE-World-16PY", revision = "v0.8.8", note = "dated by wcid, window 2003-06-heart-of-woe..2003-07-a-swelling-tide: confidence two-patch" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 40
+EncumbranceVal = 8000
+ItemsCapacity = -1
+ContainersCapacity = -1
+Mass = 8000
+ItemUseable = 32
+Level = 66
+ArmorType = 0
+PhysicsState = 6292504
+RadarBlipColor = 3
+ShowableOnRadar = 0
+PlayerKillerStatus = 16
+XpOverride = 4517
+
+[weenie.bool]
+Stuck = true
+AllowGive = true
+ReportCollisions = true
+Ethereal = false
+Attackable = false
+ReportCollisionsAsEnvironment = true
+AllowEdgeSlide = true
+AiImmobile = true
+DontTurnOrMoveWhenGiving = true
+NpcLooksLikeObject = true
+
+[weenie.float]
+HeartbeatInterval = 5.0
+HeartbeatTimestamp = 0.0
+HealthRate = 0.16
+StaminaRate = 5.0
+ManaRate = 1.0
+ArmorModVsSlash = 0.9
+ArmorModVsPierce = 1.0
+ArmorModVsBludgeon = 1.1
+ArmorModVsCold = 0.4
+ArmorModVsFire = 0.4
+ArmorModVsAcid = 1.0
+ArmorModVsElectric = 0.6
+UseRadius = 3.0
+ResistSlash = 1.0
+ResistPierce = 1.0
+ResistBludgeon = 1.0
+ResistFire = 1.0
+ResistCold = 1.0
+ResistAcid = 1.0
+ResistElectric = 1.0
+ResistHealthBoost = 1.0
+ResistStaminaDrain = 1.0
+ResistStaminaBoost = 1.0
+ResistManaDrain = 1.0
+ResistManaBoost = 1.0
+ObviousRadarRange = 10.0
+ResistHealthDrain = 1.0
+
+[weenie.string]
+Name = "Jojii Shrine"
+Use = "Donate a few coins to help upkeep the shrine."
+LongDesc = "A simple shrine to Jojii."
+
+[weenie.did]
+Setup = 0x02000F48
+MotionTable = 0x090000FC
+SoundTable = 0x20000014
+Icon = 0x06002B14
+
+[weenie.attribute]
+Strength = { init_level = 200 }
+Endurance = { init_level = 250 }
+Quickness = { init_level = 200 }
+Coordination = { init_level = 260 }
+Focus = { init_level = 240 }
+Self = { init_level = 30 }
+
+[weenie.vital]
+MaxHealth = { init_level = 150, current_level = 275 }
+MaxStamina = { init_level = 235, current_level = 485 }
+MaxMana = { init_level = 80, current_level = 110 }
+
+[weenie.skill]
+MeleeDefense = { sac = 2, init_level = 1, last_used_time = 1538.4248088385152 }
+MissileDefense = { sac = 2, init_level = 1, last_used_time = 1538.4248088385152 }
+UnarmedCombat = { sac = 2, init_level = 1, last_used_time = 1538.4248088385152 }
+
+[weenie.body_part]
+Head = { d_type = 4, bh = 1, hlf = 0.33, hrf = 0.33, hlb = 0.33, hrb = 0.33 }
+Chest = { d_type = 4, bh = 2, hlf = 0.44, mlf = 0.17, hrf = 0.44, mrf = 0.17, hlb = 0.44, mlb = 0.17, hrb = 0.44, mrb = 0.17 }
+Abdomen = { d_type = 4, bh = 3, mlf = 0.17, mrf = 0.17, mlb = 0.17, mrb = 0.17 }
+UpperArm = { d_type = 4, bh = 1, hlf = 0.23, mlf = 0.03, hrf = 0.23, mrf = 0.03, hlb = 0.23, mlb = 0.03, hrb = 0.23, mrb = 0.03 }
+LowerArm = { d_type = 4, bh = 2, mlf = 0.3, mrf = 0.3, mlb = 0.3, mrb = 0.3 }
+Hand = { d_type = 4, d_val = 2, d_var = 0.75, bh = 2, mlf = 0.2, mrf = 0.2, mlb = 0.2, mrb = 0.2 }
+UpperLeg = { d_type = 4, bh = 3, mlf = 0.13, llf = 0.18, mrf = 0.13, lrf = 0.18, mlb = 0.13, llb = 0.18, mrb = 0.13, lrb = 0.18 }
+LowerLeg = { d_type = 4, bh = 3, llf = 0.6, lrf = 0.6, llb = 0.6, lrb = 0.6 }
+Foot = { d_type = 4, d_val = 2, d_var = 0.75, bh = 3, llf = 0.22, lrf = 0.22, llb = 0.22, lrb = 0.22 }
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 273
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "Fortune"
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "The shrine appears to be very well kept and tidy. You feel a sense of well being just standing and looking at it."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "FortuneCounter@Number1"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "FortuneCounter"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "FortuneCounter@Number2"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "FortuneCounter"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "FortuneCounter@Number3"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+extent = 1.0
+message = "FortuneCounter"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "FortuneCounter"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "0"
+
+[[weenie.emote.action]]
+type = "IncrementQuest"
+order = 1
+extent = 1.0
+message = "FortuneCounter"
+amount = 1
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+order = 2
+extent = 1.0
+message = "FortuneCounter@Number1"
+min = 1
+max = 1
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "FortuneCounter@Number1"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "FortuneCounter@Number2"
+min = 2
+max = 2
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "FortuneCounter@Number2"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "FortuneCounter@Number3"
+min = 3
+max = 3
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "FortuneCounter@Number3"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+extent = 1.0
+message = "FortuneCounter"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 0.01
+quest = "FortuneCounter"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "1"
+
+[[weenie.emote.action]]
+type = "IncrementQuest"
+order = 1
+extent = 1.0
+message = "FortuneCounter"
+amount = 1
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+order = 2
+extent = 1.0
+message = "FortuneCounter@Number1"
+min = 1
+max = 1
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 0.02
+quest = "FortuneCounter"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "2"
+
+[[weenie.emote.action]]
+type = "IncrementQuest"
+order = 1
+extent = 1.0
+message = "FortuneCounter"
+amount = 1
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+order = 2
+extent = 1.0
+message = "FortuneCounter@Number1"
+min = 1
+max = 1
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 0.03
+quest = "FortuneCounter"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "3"
+
+[[weenie.emote.action]]
+type = "IncrementQuest"
+order = 1
+extent = 1.0
+message = "FortuneCounter"
+amount = 1
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+order = 2
+extent = 1.0
+message = "FortuneCounter@Number1"
+min = 1
+max = 1
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 0.04
+quest = "FortuneCounter"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "4"
+
+[[weenie.emote.action]]
+type = "IncrementQuest"
+order = 1
+extent = 1.0
+message = "FortuneCounter"
+amount = 1
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+order = 2
+extent = 1.0
+message = "FortuneCounter@Number1"
+min = 1
+max = 1
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 0.05
+quest = "FortuneCounter"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "5"
+
+[[weenie.emote.action]]
+type = "IncrementQuest"
+order = 1
+extent = 1.0
+message = "FortuneCounter"
+amount = 1
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+order = 2
+extent = 1.0
+message = "FortuneCounter@Number1"
+min = 1
+max = 1
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 0.06
+quest = "FortuneCounter"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "6"
+
+[[weenie.emote.action]]
+type = "IncrementQuest"
+order = 1
+extent = 1.0
+message = "FortuneCounter"
+amount = 1
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+order = 2
+extent = 1.0
+message = "FortuneCounter@Number1"
+min = 1
+max = 1
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 0.07
+quest = "FortuneCounter"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "7"
+
+[[weenie.emote.action]]
+type = "IncrementQuest"
+order = 1
+extent = 1.0
+message = "FortuneCounter"
+amount = 1
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+order = 2
+extent = 1.0
+message = "FortuneCounter@Number1"
+min = 1
+max = 1
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 0.08
+quest = "FortuneCounter"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "8"
+
+[[weenie.emote.action]]
+type = "IncrementQuest"
+order = 1
+extent = 1.0
+message = "FortuneCounter"
+amount = 1
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+order = 2
+extent = 1.0
+message = "FortuneCounter@Number1"
+min = 1
+max = 1
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 0.09
+quest = "FortuneCounter"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "9"
+
+[[weenie.emote.action]]
+type = "IncrementQuest"
+order = 1
+extent = 1.0
+message = "FortuneCounter"
+amount = 1
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+order = 2
+extent = 1.0
+message = "FortuneCounter@Number1"
+min = 1
+max = 1
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 0.1
+quest = "FortuneCounter"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "10"
+
+[[weenie.emote.action]]
+type = "IncrementQuest"
+order = 1
+extent = 1.0
+message = "FortuneCounter"
+amount = 1
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+order = 2
+extent = 1.0
+message = "FortuneCounter@Number1"
+min = 1
+max = 1
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 0.11
+quest = "FortuneCounter"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "11"
+
+[[weenie.emote.action]]
+type = "IncrementQuest"
+order = 1
+extent = 1.0
+message = "FortuneCounter"
+amount = 1
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+order = 2
+extent = 1.0
+message = "FortuneCounter@Number1"
+min = 1
+max = 1
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 0.12
+quest = "FortuneCounter"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "12"
+
+[[weenie.emote.action]]
+type = "IncrementQuest"
+order = 1
+extent = 1.0
+message = "FortuneCounter"
+amount = 1
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+order = 2
+extent = 1.0
+message = "FortuneCounter@Number1"
+min = 1
+max = 1
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 0.13
+quest = "FortuneCounter"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "13"
+
+[[weenie.emote.action]]
+type = "IncrementQuest"
+order = 1
+extent = 1.0
+message = "FortuneCounter"
+amount = 1
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+order = 2
+extent = 1.0
+message = "FortuneCounter@Number1"
+min = 1
+max = 1
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 0.14
+quest = "FortuneCounter"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "14"
+
+[[weenie.emote.action]]
+type = "IncrementQuest"
+order = 1
+extent = 1.0
+message = "FortuneCounter"
+amount = 1
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+order = 2
+extent = 1.0
+message = "FortuneCounter@Number1"
+min = 1
+max = 1
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 0.15
+quest = "FortuneCounter"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "15"
+
+[[weenie.emote.action]]
+type = "IncrementQuest"
+order = 1
+extent = 1.0
+message = "FortuneCounter"
+amount = 1
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+order = 2
+extent = 1.0
+message = "FortuneCounter@Number1"
+min = 1
+max = 1
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 0.16
+quest = "FortuneCounter"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "16"
+
+[[weenie.emote.action]]
+type = "IncrementQuest"
+order = 1
+extent = 1.0
+message = "FortuneCounter"
+amount = 1
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+order = 2
+extent = 1.0
+message = "FortuneCounter@Number1"
+min = 1
+max = 1
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 0.17
+quest = "FortuneCounter"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "17"
+
+[[weenie.emote.action]]
+type = "IncrementQuest"
+order = 1
+extent = 1.0
+message = "FortuneCounter"
+amount = 1
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+order = 2
+extent = 1.0
+message = "FortuneCounter@Number1"
+min = 1
+max = 1
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 0.18
+quest = "FortuneCounter"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "18"
+
+[[weenie.emote.action]]
+type = "IncrementQuest"
+order = 1
+extent = 1.0
+message = "FortuneCounter"
+amount = 1
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+order = 2
+extent = 1.0
+message = "FortuneCounter@Number1"
+min = 1
+max = 1
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 0.19
+quest = "FortuneCounter"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "19"
+
+[[weenie.emote.action]]
+type = "IncrementQuest"
+order = 1
+extent = 1.0
+message = "FortuneCounter"
+amount = 1
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+order = 2
+extent = 1.0
+message = "FortuneCounter@Number1"
+min = 1
+max = 1
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 0.2
+quest = "FortuneCounter"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "20"
+
+[[weenie.emote.action]]
+type = "IncrementQuest"
+order = 1
+extent = 1.0
+message = "FortuneCounter"
+amount = 1
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+order = 2
+extent = 1.0
+message = "FortuneCounter@Number1"
+min = 1
+max = 1
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 0.21
+quest = "FortuneCounter"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "21"
+
+[[weenie.emote.action]]
+type = "IncrementQuest"
+order = 1
+extent = 1.0
+message = "FortuneCounter"
+amount = 1
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+order = 2
+extent = 1.0
+message = "FortuneCounter@Number1"
+min = 1
+max = 1
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 0.22
+quest = "FortuneCounter"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "22"
+
+[[weenie.emote.action]]
+type = "IncrementQuest"
+order = 1
+extent = 1.0
+message = "FortuneCounter"
+amount = 1
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+order = 2
+extent = 1.0
+message = "FortuneCounter@Number1"
+min = 1
+max = 1
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 0.23
+quest = "FortuneCounter"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "23"
+
+[[weenie.emote.action]]
+type = "IncrementQuest"
+order = 1
+extent = 1.0
+message = "FortuneCounter"
+amount = 1
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+order = 2
+extent = 1.0
+message = "FortuneCounter@Number1"
+min = 1
+max = 1
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 0.24
+quest = "FortuneCounter"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "24"
+
+[[weenie.emote.action]]
+type = "IncrementQuest"
+order = 1
+extent = 1.0
+message = "FortuneCounter"
+amount = 1
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+order = 2
+extent = 1.0
+message = "FortuneCounter@Number1"
+min = 1
+max = 1
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 0.25
+quest = "FortuneCounter"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "25"
+
+[[weenie.emote.action]]
+type = "IncrementQuest"
+order = 1
+extent = 1.0
+message = "FortuneCounter"
+amount = 1
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+order = 2
+extent = 1.0
+message = "FortuneCounter@Number1"
+min = 1
+max = 1
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 0.26
+quest = "FortuneCounter"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "26"
+
+[[weenie.emote.action]]
+type = "IncrementQuest"
+order = 1
+extent = 1.0
+message = "FortuneCounter"
+amount = 1
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+order = 2
+extent = 1.0
+message = "FortuneCounter@Number1"
+min = 1
+max = 1
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 0.27
+quest = "FortuneCounter"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "27"
+
+[[weenie.emote.action]]
+type = "IncrementQuest"
+order = 1
+extent = 1.0
+message = "FortuneCounter"
+amount = 1
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+order = 2
+extent = 1.0
+message = "FortuneCounter@Number1"
+min = 1
+max = 1
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 0.28
+quest = "FortuneCounter"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "28"
+
+[[weenie.emote.action]]
+type = "IncrementQuest"
+order = 1
+extent = 1.0
+message = "FortuneCounter"
+amount = 1
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+order = 2
+extent = 1.0
+message = "FortuneCounter@Number1"
+min = 1
+max = 1
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 0.29
+quest = "FortuneCounter"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "29"
+
+[[weenie.emote.action]]
+type = "IncrementQuest"
+order = 1
+extent = 1.0
+message = "FortuneCounter"
+amount = 1
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+order = 2
+extent = 1.0
+message = "FortuneCounter@Number1"
+min = 1
+max = 1
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 0.3
+quest = "FortuneCounter"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "30"
+
+[[weenie.emote.action]]
+type = "IncrementQuest"
+order = 1
+extent = 1.0
+message = "FortuneCounter"
+amount = 1
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+order = 2
+extent = 1.0
+message = "FortuneCounter@Number1"
+min = 1
+max = 1
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 0.31
+quest = "FortuneCounter"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "31"
+
+[[weenie.emote.action]]
+type = "IncrementQuest"
+order = 1
+extent = 1.0
+message = "FortuneCounter"
+amount = 1
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+order = 2
+extent = 1.0
+message = "FortuneCounter@Number1"
+min = 1
+max = 1
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 0.32
+quest = "FortuneCounter"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "32"
+
+[[weenie.emote.action]]
+type = "IncrementQuest"
+order = 1
+extent = 1.0
+message = "FortuneCounter"
+amount = 1
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+order = 2
+extent = 1.0
+message = "FortuneCounter@Number1"
+min = 1
+max = 1
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 0.33
+quest = "FortuneCounter"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "33"
+
+[[weenie.emote.action]]
+type = "IncrementQuest"
+order = 1
+extent = 1.0
+message = "FortuneCounter"
+amount = 1
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+order = 2
+extent = 1.0
+message = "FortuneCounter@Number1"
+min = 1
+max = 1
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 0.34
+quest = "FortuneCounter"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "34"
+
+[[weenie.emote.action]]
+type = "IncrementQuest"
+order = 1
+extent = 1.0
+message = "FortuneCounter"
+amount = 1
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+order = 2
+extent = 1.0
+message = "FortuneCounter@Number1"
+min = 1
+max = 1
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 0.35
+quest = "FortuneCounter"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "35"
+
+[[weenie.emote.action]]
+type = "IncrementQuest"
+order = 1
+extent = 1.0
+message = "FortuneCounter"
+amount = 1
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+order = 2
+extent = 1.0
+message = "FortuneCounter@Number1"
+min = 1
+max = 1
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 0.36
+quest = "FortuneCounter"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "36"
+
+[[weenie.emote.action]]
+type = "IncrementQuest"
+order = 1
+extent = 1.0
+message = "FortuneCounter"
+amount = 1
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+order = 2
+extent = 1.0
+message = "FortuneCounter@Number1"
+min = 1
+max = 1
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 0.37
+quest = "FortuneCounter"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "37"
+
+[[weenie.emote.action]]
+type = "IncrementQuest"
+order = 1
+extent = 1.0
+message = "FortuneCounter"
+amount = 1
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+order = 2
+extent = 1.0
+message = "FortuneCounter@Number1"
+min = 1
+max = 1
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 0.38
+quest = "FortuneCounter"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "38"
+
+[[weenie.emote.action]]
+type = "IncrementQuest"
+order = 1
+extent = 1.0
+message = "FortuneCounter"
+amount = 1
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+order = 2
+extent = 1.0
+message = "FortuneCounter@Number1"
+min = 1
+max = 1
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 0.39
+quest = "FortuneCounter"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "39"
+
+[[weenie.emote.action]]
+type = "IncrementQuest"
+order = 1
+extent = 1.0
+message = "FortuneCounter"
+amount = 1
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+order = 2
+extent = 1.0
+message = "FortuneCounter@Number1"
+min = 1
+max = 1
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 0.4
+quest = "FortuneCounter"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "40"
+
+[[weenie.emote.action]]
+type = "IncrementQuest"
+order = 1
+extent = 1.0
+message = "FortuneCounter"
+amount = 1
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+order = 2
+extent = 1.0
+message = "FortuneCounter@Number1"
+min = 1
+max = 1
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 0.41
+quest = "FortuneCounter"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "41"
+
+[[weenie.emote.action]]
+type = "IncrementQuest"
+order = 1
+extent = 1.0
+message = "FortuneCounter"
+amount = 1
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+order = 2
+extent = 1.0
+message = "FortuneCounter@Number1"
+min = 1
+max = 1
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 0.42
+quest = "FortuneCounter"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "42"
+
+[[weenie.emote.action]]
+type = "IncrementQuest"
+order = 1
+extent = 1.0
+message = "FortuneCounter"
+amount = 1
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+order = 2
+extent = 1.0
+message = "FortuneCounter@Number1"
+min = 1
+max = 1
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 0.43
+quest = "FortuneCounter"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "43"
+
+[[weenie.emote.action]]
+type = "IncrementQuest"
+order = 1
+extent = 1.0
+message = "FortuneCounter"
+amount = 1
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+order = 2
+extent = 1.0
+message = "FortuneCounter@Number1"
+min = 1
+max = 1
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 0.44
+quest = "FortuneCounter"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "44"
+
+[[weenie.emote.action]]
+type = "IncrementQuest"
+order = 1
+extent = 1.0
+message = "FortuneCounter"
+amount = 1
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+order = 2
+extent = 1.0
+message = "FortuneCounter@Number1"
+min = 1
+max = 1
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 0.45
+quest = "FortuneCounter"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "45"
+
+[[weenie.emote.action]]
+type = "IncrementQuest"
+order = 1
+extent = 1.0
+message = "FortuneCounter"
+amount = 1
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+order = 2
+extent = 1.0
+message = "FortuneCounter@Number1"
+min = 1
+max = 1
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 0.46
+quest = "FortuneCounter"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "46"
+
+[[weenie.emote.action]]
+type = "IncrementQuest"
+order = 1
+extent = 1.0
+message = "FortuneCounter"
+amount = 1
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+order = 2
+extent = 1.0
+message = "FortuneCounter@Number1"
+min = 1
+max = 1
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 0.47
+quest = "FortuneCounter"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "47"
+
+[[weenie.emote.action]]
+type = "IncrementQuest"
+order = 1
+extent = 1.0
+message = "FortuneCounter"
+amount = 1
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+order = 2
+extent = 1.0
+message = "FortuneCounter@Number1"
+min = 1
+max = 1
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 0.48
+quest = "FortuneCounter"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "48"
+
+[[weenie.emote.action]]
+type = "IncrementQuest"
+order = 1
+extent = 1.0
+message = "FortuneCounter"
+amount = 1
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+order = 2
+extent = 1.0
+message = "FortuneCounter@Number1"
+min = 1
+max = 1
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 0.49
+quest = "FortuneCounter"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "49"
+
+[[weenie.emote.action]]
+type = "IncrementQuest"
+order = 1
+extent = 1.0
+message = "FortuneCounter"
+amount = 1
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+order = 2
+extent = 1.0
+message = "FortuneCounter@Number1"
+min = 1
+max = 1
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 0.5
+quest = "FortuneCounter"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "50"
+
+[[weenie.emote.action]]
+type = "IncrementQuest"
+order = 1
+extent = 1.0
+message = "FortuneCounter"
+amount = 1
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+order = 2
+extent = 1.0
+message = "FortuneCounter@Number1"
+min = 1
+max = 1
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 0.51
+quest = "FortuneCounter"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "51"
+
+[[weenie.emote.action]]
+type = "IncrementQuest"
+order = 1
+extent = 1.0
+message = "FortuneCounter"
+amount = 1
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+order = 2
+extent = 1.0
+message = "FortuneCounter@Number1"
+min = 1
+max = 1
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 0.52
+quest = "FortuneCounter"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "52"
+
+[[weenie.emote.action]]
+type = "IncrementQuest"
+order = 1
+extent = 1.0
+message = "FortuneCounter"
+amount = 1
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+order = 2
+extent = 1.0
+message = "FortuneCounter@Number1"
+min = 1
+max = 1
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 0.53
+quest = "FortuneCounter"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "53"
+
+[[weenie.emote.action]]
+type = "IncrementQuest"
+order = 1
+extent = 1.0
+message = "FortuneCounter"
+amount = 1
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+order = 2
+extent = 1.0
+message = "FortuneCounter@Number1"
+min = 1
+max = 1
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 0.54
+quest = "FortuneCounter"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "54"
+
+[[weenie.emote.action]]
+type = "IncrementQuest"
+order = 1
+extent = 1.0
+message = "FortuneCounter"
+amount = 1
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+order = 2
+extent = 1.0
+message = "FortuneCounter@Number1"
+min = 1
+max = 1
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 0.55
+quest = "FortuneCounter"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "55"
+
+[[weenie.emote.action]]
+type = "IncrementQuest"
+order = 1
+extent = 1.0
+message = "FortuneCounter"
+amount = 1
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+order = 2
+extent = 1.0
+message = "FortuneCounter@Number1"
+min = 1
+max = 1
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 0.56
+quest = "FortuneCounter"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "56"
+
+[[weenie.emote.action]]
+type = "IncrementQuest"
+order = 1
+extent = 1.0
+message = "FortuneCounter"
+amount = 1
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+order = 2
+extent = 1.0
+message = "FortuneCounter@Number1"
+min = 1
+max = 1
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 0.57
+quest = "FortuneCounter"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "57"
+
+[[weenie.emote.action]]
+type = "IncrementQuest"
+order = 1
+extent = 1.0
+message = "FortuneCounter"
+amount = 1
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+order = 2
+extent = 1.0
+message = "FortuneCounter@Number1"
+min = 1
+max = 1
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 0.58
+quest = "FortuneCounter"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "58"
+
+[[weenie.emote.action]]
+type = "IncrementQuest"
+order = 1
+extent = 1.0
+message = "FortuneCounter"
+amount = 1
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+order = 2
+extent = 1.0
+message = "FortuneCounter@Number1"
+min = 1
+max = 1
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 0.59
+quest = "FortuneCounter"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "59"
+
+[[weenie.emote.action]]
+type = "IncrementQuest"
+order = 1
+extent = 1.0
+message = "FortuneCounter"
+amount = 1
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+order = 2
+extent = 1.0
+message = "FortuneCounter@Number1"
+min = 1
+max = 1
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 0.6
+quest = "FortuneCounter"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "60"
+
+[[weenie.emote.action]]
+type = "IncrementQuest"
+order = 1
+extent = 1.0
+message = "FortuneCounter"
+amount = 1
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+order = 2
+extent = 1.0
+message = "FortuneCounter@Number1"
+min = 1
+max = 1
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 0.61
+quest = "FortuneCounter"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "61"
+
+[[weenie.emote.action]]
+type = "IncrementQuest"
+order = 1
+extent = 1.0
+message = "FortuneCounter"
+amount = 1
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+order = 2
+extent = 1.0
+message = "FortuneCounter@Number1"
+min = 1
+max = 1
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 0.62
+quest = "FortuneCounter"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "62"
+
+[[weenie.emote.action]]
+type = "IncrementQuest"
+order = 1
+extent = 1.0
+message = "FortuneCounter"
+amount = 1
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+order = 2
+extent = 1.0
+message = "FortuneCounter@Number1"
+min = 1
+max = 1
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 0.63
+quest = "FortuneCounter"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "63"
+
+[[weenie.emote.action]]
+type = "IncrementQuest"
+order = 1
+extent = 1.0
+message = "FortuneCounter"
+amount = 1
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+order = 2
+extent = 1.0
+message = "FortuneCounter@Number1"
+min = 1
+max = 1
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 0.64
+quest = "FortuneCounter"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "64"
+
+[[weenie.emote.action]]
+type = "IncrementQuest"
+order = 1
+extent = 1.0
+message = "FortuneCounter"
+amount = 1
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+order = 2
+extent = 1.0
+message = "FortuneCounter@Number1"
+min = 1
+max = 1
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 0.65
+quest = "FortuneCounter"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "65"
+
+[[weenie.emote.action]]
+type = "IncrementQuest"
+order = 1
+extent = 1.0
+message = "FortuneCounter"
+amount = 1
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+order = 2
+extent = 1.0
+message = "FortuneCounter@Number1"
+min = 1
+max = 1
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 0.66
+quest = "FortuneCounter"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "66"
+
+[[weenie.emote.action]]
+type = "IncrementQuest"
+order = 1
+extent = 1.0
+message = "FortuneCounter"
+amount = 1
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+order = 2
+extent = 1.0
+message = "FortuneCounter@Number1"
+min = 1
+max = 1
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 0.67
+quest = "FortuneCounter"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "67"
+
+[[weenie.emote.action]]
+type = "IncrementQuest"
+order = 1
+extent = 1.0
+message = "FortuneCounter"
+amount = 1
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+order = 2
+extent = 1.0
+message = "FortuneCounter@Number1"
+min = 1
+max = 1
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 0.68
+quest = "FortuneCounter"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "68"
+
+[[weenie.emote.action]]
+type = "IncrementQuest"
+order = 1
+extent = 1.0
+message = "FortuneCounter"
+amount = 1
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+order = 2
+extent = 1.0
+message = "FortuneCounter@Number1"
+min = 1
+max = 1
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 0.69
+quest = "FortuneCounter"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "69"
+
+[[weenie.emote.action]]
+type = "IncrementQuest"
+order = 1
+extent = 1.0
+message = "FortuneCounter"
+amount = 1
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+order = 2
+extent = 1.0
+message = "FortuneCounter@Number1"
+min = 1
+max = 1
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 0.7
+quest = "FortuneCounter"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "70"
+
+[[weenie.emote.action]]
+type = "IncrementQuest"
+order = 1
+extent = 1.0
+message = "FortuneCounter"
+amount = 1
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+order = 2
+extent = 1.0
+message = "FortuneCounter@Number1"
+min = 1
+max = 1
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 0.71
+quest = "FortuneCounter"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "71"
+
+[[weenie.emote.action]]
+type = "IncrementQuest"
+order = 1
+extent = 1.0
+message = "FortuneCounter"
+amount = 1
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+order = 2
+extent = 1.0
+message = "FortuneCounter@Number1"
+min = 1
+max = 1
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 0.72
+quest = "FortuneCounter"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "72"
+
+[[weenie.emote.action]]
+type = "IncrementQuest"
+order = 1
+extent = 1.0
+message = "FortuneCounter"
+amount = 1
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+order = 2
+extent = 1.0
+message = "FortuneCounter@Number1"
+min = 1
+max = 1
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 0.73
+quest = "FortuneCounter"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "73"
+
+[[weenie.emote.action]]
+type = "IncrementQuest"
+order = 1
+extent = 1.0
+message = "FortuneCounter"
+amount = 1
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+order = 2
+extent = 1.0
+message = "FortuneCounter@Number1"
+min = 1
+max = 1
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 0.74
+quest = "FortuneCounter"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "74"
+
+[[weenie.emote.action]]
+type = "IncrementQuest"
+order = 1
+extent = 1.0
+message = "FortuneCounter"
+amount = 1
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+order = 2
+extent = 1.0
+message = "FortuneCounter@Number1"
+min = 1
+max = 1
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 0.75
+quest = "FortuneCounter"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "75"
+
+[[weenie.emote.action]]
+type = "IncrementQuest"
+order = 1
+extent = 1.0
+message = "FortuneCounter"
+amount = 1
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+order = 2
+extent = 1.0
+message = "FortuneCounter@Number1"
+min = 1
+max = 1
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 0.76
+quest = "FortuneCounter"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "76"
+
+[[weenie.emote.action]]
+type = "IncrementQuest"
+order = 1
+extent = 1.0
+message = "FortuneCounter"
+amount = 1
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+order = 2
+extent = 1.0
+message = "FortuneCounter@Number1"
+min = 1
+max = 1
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 0.77
+quest = "FortuneCounter"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "77"
+
+[[weenie.emote.action]]
+type = "IncrementQuest"
+order = 1
+extent = 1.0
+message = "FortuneCounter"
+amount = 1
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+order = 2
+extent = 1.0
+message = "FortuneCounter@Number1"
+min = 1
+max = 1
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 0.78
+quest = "FortuneCounter"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "78"
+
+[[weenie.emote.action]]
+type = "IncrementQuest"
+order = 1
+extent = 1.0
+message = "FortuneCounter"
+amount = 1
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+order = 2
+extent = 1.0
+message = "FortuneCounter@Number1"
+min = 1
+max = 1
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 0.79
+quest = "FortuneCounter"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "79"
+
+[[weenie.emote.action]]
+type = "IncrementQuest"
+order = 1
+extent = 1.0
+message = "FortuneCounter"
+amount = 1
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+order = 2
+extent = 1.0
+message = "FortuneCounter@Number1"
+min = 1
+max = 1
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 0.8
+quest = "FortuneCounter"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "80"
+
+[[weenie.emote.action]]
+type = "IncrementQuest"
+order = 1
+extent = 1.0
+message = "FortuneCounter"
+amount = 1
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+order = 2
+extent = 1.0
+message = "FortuneCounter@Number1"
+min = 1
+max = 1
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 0.81
+quest = "FortuneCounter"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "81"
+
+[[weenie.emote.action]]
+type = "IncrementQuest"
+order = 1
+extent = 1.0
+message = "FortuneCounter"
+amount = 1
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+order = 2
+extent = 1.0
+message = "FortuneCounter@Number1"
+min = 1
+max = 1
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 0.82
+quest = "FortuneCounter"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "82"
+
+[[weenie.emote.action]]
+type = "IncrementQuest"
+order = 1
+extent = 1.0
+message = "FortuneCounter"
+amount = 1
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+order = 2
+extent = 1.0
+message = "FortuneCounter@Number1"
+min = 1
+max = 1
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 0.83
+quest = "FortuneCounter"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "83"
+
+[[weenie.emote.action]]
+type = "IncrementQuest"
+order = 1
+extent = 1.0
+message = "FortuneCounter"
+amount = 1
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+order = 2
+extent = 1.0
+message = "FortuneCounter@Number1"
+min = 1
+max = 1
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 0.84
+quest = "FortuneCounter"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "84"
+
+[[weenie.emote.action]]
+type = "IncrementQuest"
+order = 1
+extent = 1.0
+message = "FortuneCounter"
+amount = 1
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+order = 2
+extent = 1.0
+message = "FortuneCounter@Number1"
+min = 1
+max = 1
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 0.85
+quest = "FortuneCounter"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "85"
+
+[[weenie.emote.action]]
+type = "IncrementQuest"
+order = 1
+extent = 1.0
+message = "FortuneCounter"
+amount = 1
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+order = 2
+extent = 1.0
+message = "FortuneCounter@Number1"
+min = 1
+max = 1
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 0.86
+quest = "FortuneCounter"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "86"
+
+[[weenie.emote.action]]
+type = "IncrementQuest"
+order = 1
+extent = 1.0
+message = "FortuneCounter"
+amount = 1
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+order = 2
+extent = 1.0
+message = "FortuneCounter@Number1"
+min = 1
+max = 1
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 0.87
+quest = "FortuneCounter"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "87"
+
+[[weenie.emote.action]]
+type = "IncrementQuest"
+order = 1
+extent = 1.0
+message = "FortuneCounter"
+amount = 1
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+order = 2
+extent = 1.0
+message = "FortuneCounter@Number1"
+min = 1
+max = 1
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 0.88
+quest = "FortuneCounter"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "88"
+
+[[weenie.emote.action]]
+type = "IncrementQuest"
+order = 1
+extent = 1.0
+message = "FortuneCounter"
+amount = 1
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+order = 2
+extent = 1.0
+message = "FortuneCounter@Number1"
+min = 1
+max = 1
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 0.889999
+quest = "FortuneCounter"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "89"
+
+[[weenie.emote.action]]
+type = "IncrementQuest"
+order = 1
+extent = 1.0
+message = "FortuneCounter"
+amount = 1
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+order = 2
+extent = 1.0
+message = "FortuneCounter@Number1"
+min = 1
+max = 1
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 0.899999
+quest = "FortuneCounter"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "90"
+
+[[weenie.emote.action]]
+type = "IncrementQuest"
+order = 1
+extent = 1.0
+message = "FortuneCounter"
+amount = 1
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+order = 2
+extent = 1.0
+message = "FortuneCounter@Number1"
+min = 1
+max = 1
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 0.909999
+quest = "FortuneCounter"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "91"
+
+[[weenie.emote.action]]
+type = "IncrementQuest"
+order = 1
+extent = 1.0
+message = "FortuneCounter"
+amount = 1
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+order = 2
+extent = 1.0
+message = "FortuneCounter@Number1"
+min = 1
+max = 1
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 0.919999
+quest = "FortuneCounter"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "92"
+
+[[weenie.emote.action]]
+type = "IncrementQuest"
+order = 1
+extent = 1.0
+message = "FortuneCounter"
+amount = 1
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+order = 2
+extent = 1.0
+message = "FortuneCounter@Number1"
+min = 1
+max = 1
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 0.929999
+quest = "FortuneCounter"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "93"
+
+[[weenie.emote.action]]
+type = "IncrementQuest"
+order = 1
+extent = 1.0
+message = "FortuneCounter"
+amount = 1
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+order = 2
+extent = 1.0
+message = "FortuneCounter@Number1"
+min = 1
+max = 1
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 0.939999
+quest = "FortuneCounter"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "94"
+
+[[weenie.emote.action]]
+type = "IncrementQuest"
+order = 1
+extent = 1.0
+message = "FortuneCounter"
+amount = 1
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+order = 2
+extent = 1.0
+message = "FortuneCounter@Number1"
+min = 1
+max = 1
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 0.949999
+quest = "FortuneCounter"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "95"
+
+[[weenie.emote.action]]
+type = "IncrementQuest"
+order = 1
+extent = 1.0
+message = "FortuneCounter"
+amount = 1
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+order = 2
+extent = 1.0
+message = "FortuneCounter@Number1"
+min = 1
+max = 1
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 0.959999
+quest = "FortuneCounter"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "96"
+
+[[weenie.emote.action]]
+type = "IncrementQuest"
+order = 1
+extent = 1.0
+message = "FortuneCounter"
+amount = 1
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+order = 2
+extent = 1.0
+message = "FortuneCounter@Number1"
+min = 1
+max = 1
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 0.969999
+quest = "FortuneCounter"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "97"
+
+[[weenie.emote.action]]
+type = "IncrementQuest"
+order = 1
+extent = 1.0
+message = "FortuneCounter"
+amount = 1
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+order = 2
+extent = 1.0
+message = "FortuneCounter@Number1"
+min = 1
+max = 1
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 0.979999
+quest = "FortuneCounter"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "98"
+
+[[weenie.emote.action]]
+type = "IncrementQuest"
+order = 1
+extent = 1.0
+message = "FortuneCounter"
+amount = 1
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+order = 2
+extent = 1.0
+message = "FortuneCounter@Number1"
+min = 1
+max = 1
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 0.989999
+quest = "FortuneCounter"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "99"
+
+[[weenie.emote.action]]
+type = "IncrementQuest"
+order = 1
+extent = 1.0
+message = "FortuneCounter"
+amount = 1
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+order = 2
+extent = 1.0
+message = "FortuneCounter@Number1"
+min = 1
+max = 1
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 0.999999
+quest = "FortuneCounter"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "100"
+
+[[weenie.emote.action]]
+type = "IncrementQuest"
+order = 1
+extent = 1.0
+message = "FortuneCounter"
+amount = 1
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+order = 2
+extent = 1.0
+message = "FortuneCounter@Number1"
+min = 1
+max = 1
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "GetLuckyNumbers"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "Your Lucky Numbers are:"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 1
+extent = 1.0
+message = "FortuneCounter"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 2
+extent = 1.0
+message = "FortuneCounter"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.02
+quest = "Fortune"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "Run with dragons while you are young."
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 1
+extent = 1.0
+message = "GetLuckyNumbers"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.04
+quest = "Fortune"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "Search for the good in all things. You may be overlooking your own fortune."
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 1
+extent = 1.0
+message = "GetLuckyNumbers"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.06
+quest = "Fortune"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You will meet a tall shadowy figure."
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 1
+extent = 1.0
+message = "GetLuckyNumbers"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.08
+quest = "Fortune"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "Someone in your Allegiance will soon die."
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 1
+extent = 1.0
+message = "GetLuckyNumbers"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.1
+quest = "Fortune"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "Never build a tower in a swamp."
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 1
+extent = 1.0
+message = "GetLuckyNumbers"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.12
+quest = "Fortune"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "Your journeys will be long and rewarding."
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 1
+extent = 1.0
+message = "GetLuckyNumbers"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.14
+quest = "Fortune"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "Life shall visit upon you hardship before reward."
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 1
+extent = 1.0
+message = "GetLuckyNumbers"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.16
+quest = "Fortune"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "Look beneath the trees, you may find treasures there."
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 1
+extent = 1.0
+message = "GetLuckyNumbers"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.18
+quest = "Fortune"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "Not every guardian hides a treasure."
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 1
+extent = 1.0
+message = "GetLuckyNumbers"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.2
+quest = "Fortune"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "Nothing is not something."
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 1
+extent = 1.0
+message = "GetLuckyNumbers"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.22
+quest = "Fortune"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "It is the wise man that knows to walk around the site of danger."
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 1
+extent = 1.0
+message = "GetLuckyNumbers"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.24
+quest = "Fortune"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "Death; it is the end for us all."
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 1
+extent = 1.0
+message = "GetLuckyNumbers"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.26
+quest = "Fortune"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You shall travel far and do much."
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 1
+extent = 1.0
+message = "GetLuckyNumbers"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.28
+quest = "Fortune"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "The only number that stands alone is one."
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 1
+extent = 1.0
+message = "GetLuckyNumbers"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.3
+quest = "Fortune"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "Take time to smell the snowflowers, but do not bring them into the sun."
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 1
+extent = 1.0
+message = "GetLuckyNumbers"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.32
+quest = "Fortune"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You will have great success."
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 1
+extent = 1.0
+message = "GetLuckyNumbers"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.34
+quest = "Fortune"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You will find happiness at the end of the day."
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 1
+extent = 1.0
+message = "GetLuckyNumbers"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.36
+quest = "Fortune"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "There is no journey to long."
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 1
+extent = 1.0
+message = "GetLuckyNumbers"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.38
+quest = "Fortune"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "Wealth is for the wicked."
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 1
+extent = 1.0
+message = "GetLuckyNumbers"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.4
+quest = "Fortune"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "When you are faced with danger do not think, act."
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 1
+extent = 1.0
+message = "GetLuckyNumbers"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.42
+quest = "Fortune"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "Actions will speak louder than words."
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 1
+extent = 1.0
+message = "GetLuckyNumbers"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.44
+quest = "Fortune"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "Danger lurks in the brush."
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 1
+extent = 1.0
+message = "GetLuckyNumbers"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.46
+quest = "Fortune"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "Carry a torch to light your way in darkness."
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 1
+extent = 1.0
+message = "GetLuckyNumbers"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.48
+quest = "Fortune"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "A boulder that flies level with the eye is not falling from the sky."
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 1
+extent = 1.0
+message = "GetLuckyNumbers"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.5
+quest = "Fortune"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "Stifle your words or back them with action."
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 1
+extent = 1.0
+message = "GetLuckyNumbers"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.52
+quest = "Fortune"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You will see a Lifestone soon."
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 1
+extent = 1.0
+message = "GetLuckyNumbers"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.54
+quest = "Fortune"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "Time runs away.  So will you."
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 1
+extent = 1.0
+message = "GetLuckyNumbers"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.56
+quest = "Fortune"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "If you are red your blood will be shed."
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 1
+extent = 1.0
+message = "GetLuckyNumbers"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.58
+quest = "Fortune"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You may catch a fish. You may catch a boot."
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 1
+extent = 1.0
+message = "GetLuckyNumbers"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.6
+quest = "Fortune"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "If you give a man a fish, for a day he will eat.  If you give a man a fishing rod, for a day he will fish, eat and drink beer."
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 1
+extent = 1.0
+message = "GetLuckyNumbers"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.62
+quest = "Fortune"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You will lose something precious to you."
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 1
+extent = 1.0
+message = "GetLuckyNumbers"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.64
+quest = "Fortune"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "Follow the white rabbit."
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 1
+extent = 1.0
+message = "GetLuckyNumbers"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.66
+quest = "Fortune"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "Don't worry about the vase."
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 1
+extent = 1.0
+message = "GetLuckyNumbers"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.68
+quest = "Fortune"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "It may snow tomorrow.  Somewhere.  Where it is cold.  And snowy."
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 1
+extent = 1.0
+message = "GetLuckyNumbers"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.7
+quest = "Fortune"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "Save at Lifestones often."
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 1
+extent = 1.0
+message = "GetLuckyNumbers"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.72
+quest = "Fortune"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "Beware the claws of the... (the rest of the fortune is shredded)"
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 1
+extent = 1.0
+message = "GetLuckyNumbers"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.74
+quest = "Fortune"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "Pay the Town Criers."
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 1
+extent = 1.0
+message = "GetLuckyNumbers"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.76
+quest = "Fortune"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "Got Sub?"
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 1
+extent = 1.0
+message = "GetLuckyNumbers"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.78
+quest = "Fortune"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "Mmm... go PKLite you will, mmmm"
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 1
+extent = 1.0
+message = "GetLuckyNumbers"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.8
+quest = "Fortune"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You will scream like a mite when you see an Olthoi."
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 1
+extent = 1.0
+message = "GetLuckyNumbers"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.82
+quest = "Fortune"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "Sometimes the reward is experience."
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 1
+extent = 1.0
+message = "GetLuckyNumbers"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.84
+quest = "Fortune"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "Beware the ideas of Mark."
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 1
+extent = 1.0
+message = "GetLuckyNumbers"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.86
+quest = "Fortune"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "A wise man seldom swings first."
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 1
+extent = 1.0
+message = "GetLuckyNumbers"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.88
+quest = "Fortune"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You will help an ungrateful warrior."
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 1
+extent = 1.0
+message = "GetLuckyNumbers"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.9
+quest = "Fortune"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "Harmony is found in the simple tasks."
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 1
+extent = 1.0
+message = "GetLuckyNumbers"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.92
+quest = "Fortune"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "Oui ryja ymud uv vnaa desa uh ouin ryhtc."
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 1
+extent = 1.0
+message = "GetLuckyNumbers"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.94
+quest = "Fortune"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "Don't ask, don't say, everything lies in Magic."
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 1
+extent = 1.0
+message = "GetLuckyNumbers"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.96
+quest = "Fortune"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "Always expect the worst when you take a portal."
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 1
+extent = 1.0
+message = "GetLuckyNumbers"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.98
+quest = "Fortune"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "True wisdom comes from the heart not the head."
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 1
+extent = 1.0
+message = "GetLuckyNumbers"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "Fortune"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "Swords don't kill people. Things wielding swords kill people."
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 1
+extent = 1.0
+message = "GetLuckyNumbers"

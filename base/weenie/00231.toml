@@ -1,0 +1,178 @@
+[[weenie]]
+class = 231
+class_name = "tumerokpriest"
+type = "Creature"
+
+[weenie.int]
+ItemType = 16
+CreatureType = 6
+PaletteTemplate = 26
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 1
+Level = 17
+ArmorType = 0
+TargetingTactic = 257
+PhysicsState = 1032
+AiAllowedCombatStyle = 183
+ShowableOnRadar = 2
+AiOptions = 1
+
+[weenie.bool]
+Stuck = true
+AiUsesMana = true
+IgnoreCollisions = false
+ReportCollisions = true
+Ethereal = false
+NeverFailCasting = true
+
+[weenie.float]
+HeartbeatInterval = 5.0
+HeartbeatTimestamp = 0.0
+HealthRate = 0.5
+StaminaRate = 0.5
+ManaRate = 2.0
+Shade = 0.5
+ArmorModVsSlash = 1.0
+ArmorModVsPierce = 1.0
+ArmorModVsBludgeon = 1.0
+ArmorModVsCold = 1.0
+ArmorModVsFire = 1.0
+ArmorModVsAcid = 1.0
+ArmorModVsElectric = 1.0
+VisualAwarenessRange = 16.0
+PowerupTime = 1.0
+ChargeSpeed = 1.0
+DefaultScale = 1.1
+ResistSlash = 1.0
+ResistPierce = 1.0
+ResistBludgeon = 1.0
+ResistFire = 1.0
+ResistCold = 1.0
+ResistAcid = 1.0
+ResistElectric = 1.0
+ResistHealthBoost = 1.0
+ResistStaminaDrain = 1.0
+ResistStaminaBoost = 1.0
+ResistManaDrain = 1.0
+ResistManaBoost = 1.0
+AiUseMagicDelay = 3.0
+ObviousRadarRange = 10.0
+ResistHealthDrain = 1.0
+
+[weenie.string]
+Name = "Tumerok Priest"
+
+[weenie.did]
+Setup = 0x02000040
+MotionTable = 0x0900000A
+SoundTable = 0x20000013
+CombatTable = 0x3000000C
+PaletteBase = 0x040001C2
+ClothingBase = 0x100000BF
+Icon = 0x0600103C
+PhysicsEffectTable = 0x34000026
+WieldedTreasureType = 0x000000DE
+DeathTreasureType = 0x000027F7
+
+[weenie.attribute]
+Strength = { init_level = 80 }
+Endurance = { init_level = 70 }
+Quickness = { init_level = 120 }
+Coordination = { init_level = 75 }
+Focus = { init_level = 110 }
+Self = { init_level = 130 }
+
+[weenie.vital]
+MaxHealth = { init_level = 50, current_level = 85 }
+MaxStamina = { init_level = 30, current_level = 100 }
+MaxMana = { current_level = 130 }
+
+[weenie.skill]
+Axe = { sac = 3, init_level = 90, last_used_time = 273.3421021531785 }
+Dagger = { sac = 3, init_level = 77, last_used_time = 273.3421021531785 }
+Mace = { sac = 3, init_level = 90, last_used_time = 273.3421021531785 }
+MeleeDefense = { sac = 3, init_level = 75, last_used_time = 273.3421021531785 }
+MissileDefense = { sac = 3, init_level = 86, last_used_time = 273.3421021531785 }
+Spear = { sac = 3, init_level = 90, last_used_time = 273.3421021531785 }
+Staff = { sac = 3, init_level = 90, last_used_time = 273.3421021531785 }
+Sword = { sac = 3, init_level = 90, last_used_time = 273.3421021531785 }
+UnarmedCombat = { sac = 3, init_level = 90, last_used_time = 273.3421021531785 }
+ArcaneLore = { sac = 2, init_level = 190, last_used_time = 273.3421021531785 }
+MagicDefense = { sac = 3, init_level = 116, last_used_time = 273.3421021531785 }
+Deception = { sac = 3, init_level = 50, last_used_time = 273.3421021531785 }
+Run = { sac = 2, init_level = 200, last_used_time = 273.3421021531785 }
+CreatureEnchantment = { sac = 3, init_level = 180, last_used_time = 273.3421021531785 }
+LifeMagic = { sac = 3, init_level = 180, last_used_time = 273.3421021531785 }
+WarMagic = { sac = 3, init_level = 180, last_used_time = 273.3421021531785 }
+
+[weenie.body_part]
+Head = { d_type = 4, base_armor = 110, bh = 1, hlf = 0.33, hrf = 0.33, hlb = 0.33, hrb = 0.33 }
+Chest = { d_type = 4, base_armor = 120, bh = 2, hlf = 0.44, mlf = 0.17, hrf = 0.44, mrf = 0.17, hlb = 0.44, mlb = 0.17, hrb = 0.44, mrb = 0.17 }
+Abdomen = { d_type = 4, base_armor = 120, bh = 3, mlf = 0.17, mrf = 0.17, mlb = 0.17, mrb = 0.17 }
+UpperArm = { d_type = 4, base_armor = 120, bh = 1, hlf = 0.23, mlf = 0.03, hrf = 0.23, mrf = 0.03, hlb = 0.23, mlb = 0.03, hrb = 0.23, mrb = 0.03 }
+LowerArm = { d_type = 4, base_armor = 120, bh = 2, mlf = 0.3, mrf = 0.3, mlb = 0.3, mrb = 0.3 }
+Hand = { d_type = 4, d_val = 5, d_var = 0.75, base_armor = 110, bh = 2, mlf = 0.2, mrf = 0.2, mlb = 0.2, mrb = 0.2 }
+UpperLeg = { d_type = 4, base_armor = 110, bh = 3, mlf = 0.13, llf = 0.18, mrf = 0.13, lrf = 0.18, mlb = 0.13, llb = 0.18, mrb = 0.13, lrb = 0.18 }
+LowerLeg = { d_type = 4, base_armor = 110, bh = 3, llf = 0.6, lrf = 0.6, llb = 0.6, lrb = 0.6 }
+Foot = { d_type = 4, d_val = 5, d_var = 0.75, base_armor = 110, bh = 3, llf = 0.22, lrf = 0.22, llb = 0.22, lrb = 0.22 }
+
+[weenie.spell_book]
+61 = 2.033
+62 = 2.007
+67 = 2.033
+68 = 2.007
+72 = 2.033
+73 = 2.007
+78 = 2.033
+79 = 2.007
+83 = 2.033
+84 = 2.007
+89 = 2.033
+90 = 2.007
+95 = 2.033
+96 = 2.007
+132 = 2.033
+133 = 2.007
+136 = 2.033
+137 = 2.007
+140 = 2.033
+141 = 2.007
+144 = 2.033
+145 = 2.007
+152 = 2.033
+153 = 2.007
+247 = 2.027
+259 = 2.027
+277 = 2.027
+283 = 2.04
+1157 = 2.04
+1158 = 2.04
+1174 = 2.04
+1198 = 2.04
+1222 = 2.04
+
+[[weenie.create_list]]
+destination_type = 9
+shade = 0.97
+
+[[weenie.create_list]]
+destination_type = 9
+shade = 0.97
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.04
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "PhysScript"
+extent = 0.5
+p_script = 8
+
+[[weenie.event_filter]]
+event = 414
+
+[[weenie.event_filter]]
+event = 94

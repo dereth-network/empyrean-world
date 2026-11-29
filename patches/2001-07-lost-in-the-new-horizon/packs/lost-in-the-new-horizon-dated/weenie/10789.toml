@@ -1,0 +1,171 @@
+[[weenie]]
+class = 10789
+class_name = "hollowminionterebroussummoned"
+type = "Creature"
+prov = { from = "source", source = "ACE-World-16PY", revision = "v0.8.8", note = "dated by wcid, window 2001-07-lost-in-the-new-horizon: confidence one-patch" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 48
+PaletteTemplate = 39
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 1
+Level = 85
+ArmorType = 0
+TargetingTactic = 3
+FriendType = 19
+PhysicsState = 1032
+ShowableOnRadar = 2
+AiOptions = 1
+XpOverride = 22201
+
+[weenie.bool]
+Stuck = true
+IgnoreCollisions = false
+ReportCollisions = true
+Ethereal = false
+IgnoreMagicResist = true
+IgnoreMagicArmor = true
+
+[weenie.float]
+HeartbeatInterval = 5.0
+HeartbeatTimestamp = 0.0
+HealthRate = 3.7
+StaminaRate = 8.5
+ManaRate = 1.0
+Shade = 0.5
+ArmorModVsSlash = 0.76
+ArmorModVsPierce = 0.76
+ArmorModVsBludgeon = 0.68
+ArmorModVsCold = 0.84
+ArmorModVsFire = 0.64
+ArmorModVsAcid = 0.76
+ArmorModVsElectric = 0.64
+VisualAwarenessRange = 12.0
+PowerupTime = 1.0
+ChargeSpeed = 1.0
+ResistSlash = 0.5
+ResistPierce = 0.5
+ResistBludgeon = 0.33
+ResistFire = 0.25
+ResistCold = 0.67
+ResistAcid = 0.5
+ResistElectric = 0.25
+ResistHealthBoost = 1.0
+ResistStaminaDrain = 1.0
+ResistStaminaBoost = 1.0
+ResistManaDrain = 1.0
+ResistManaBoost = 1.0
+ObviousRadarRange = 10.0
+ResistHealthDrain = 1.0
+
+[weenie.string]
+Name = "Terebrous Hollow Minion"
+
+[weenie.did]
+Setup = 0x02000938
+MotionTable = 0x0900009D
+SoundTable = 0x20000065
+CombatTable = 0x3000002D
+PaletteBase = 0x04001007
+ClothingBase = 0x10000275
+Icon = 0x06001EA4
+PhysicsEffectTable = 0x34000087
+
+[weenie.attribute]
+Strength = { init_level = 250 }
+Endurance = { init_level = 250 }
+Quickness = { init_level = 170 }
+Coordination = { init_level = 210 }
+Focus = { init_level = 230 }
+Self = { init_level = 50 }
+
+[weenie.vital]
+MaxHealth = { init_level = 175, current_level = 300 }
+MaxStamina = { init_level = 250, current_level = 500 }
+MaxMana = { current_level = 50 }
+
+[weenie.skill]
+MeleeDefense = { sac = 3, init_level = 270, last_used_time = 695.252398554284 }
+MissileDefense = { sac = 3, init_level = 365, last_used_time = 695.252398554284 }
+UnarmedCombat = { sac = 3, init_level = 265, last_used_time = 695.252398554284 }
+MagicDefense = { sac = 3, init_level = 250, last_used_time = 695.252398554284 }
+Deception = { sac = 3, init_level = 150, last_used_time = 695.252398554284 }
+Run = { sac = 3, init_level = 180, last_used_time = 695.252398554284 }
+
+[weenie.body_part]
+Head = { d_type = 4, base_armor = 270, armor_vs_slash = 205, armor_vs_pierce = 205, armor_vs_bludgeon = 184, armor_vs_cold = 227, armor_vs_fire = 173, armor_vs_acid = 205, armor_vs_electric = 173, bh = 1, hlf = 0.33, hrf = 0.33, hlb = 0.33, hrb = 0.33 }
+Chest = { d_type = 4, base_armor = 270, armor_vs_slash = 205, armor_vs_pierce = 205, armor_vs_bludgeon = 184, armor_vs_cold = 227, armor_vs_fire = 173, armor_vs_acid = 205, armor_vs_electric = 173, bh = 2, hlf = 0.44, mlf = 0.23, hrf = 0.44, mrf = 0.23, hlb = 0.44, mlb = 0.17, hrb = 0.44, mrb = 0.17 }
+Abdomen = { d_type = 4, base_armor = 270, armor_vs_slash = 205, armor_vs_pierce = 205, armor_vs_bludgeon = 184, armor_vs_cold = 227, armor_vs_fire = 173, armor_vs_acid = 205, armor_vs_electric = 173, bh = 3, mlf = 0.23, llf = 0.1, mrf = 0.23, lrf = 0.2, mlb = 0.17, llb = 0.45, mrb = 0.17, lrb = 0.45 }
+UpperArm = { d_type = 4, base_armor = 250, armor_vs_slash = 190, armor_vs_pierce = 190, armor_vs_bludgeon = 170, armor_vs_cold = 210, armor_vs_fire = 160, armor_vs_acid = 190, armor_vs_electric = 160, bh = 1, hlf = 0.23, mlf = 0.04, llf = 0.2, hrf = 0.23, mrf = 0.04, lrf = 0.1, hlb = 0.23, mlb = 0.03, hrb = 0.23, mrb = 0.03 }
+LowerArm = { d_type = 4, base_armor = 250, armor_vs_slash = 190, armor_vs_pierce = 190, armor_vs_bludgeon = 170, armor_vs_cold = 210, armor_vs_fire = 160, armor_vs_acid = 190, armor_vs_electric = 160, bh = 2, mlf = 0.3, llf = 0.3, mrf = 0.3, lrf = 0.4, mlb = 0.3, llb = 0.1, mrb = 0.3, lrb = 0.1 }
+Hand = { d_type = 4, d_val = 14, d_var = 0.75, base_armor = 250, armor_vs_slash = 190, armor_vs_pierce = 190, armor_vs_bludgeon = 170, armor_vs_cold = 210, armor_vs_fire = 160, armor_vs_acid = 190, armor_vs_electric = 160, bh = 2, mlf = 0.2, llf = 0.3, mrf = 0.2, lrf = 0.2, mlb = 0.2, mrb = 0.2 }
+Tail = { d_type = 4, base_armor = 250, armor_vs_slash = 190, armor_vs_pierce = 190, armor_vs_bludgeon = 170, armor_vs_cold = 210, armor_vs_fire = 160, armor_vs_acid = 190, armor_vs_electric = 160, bh = 3, llf = 0.1, lrf = 0.1, mlb = 0.13, llb = 0.45, mrb = 0.13, lrb = 0.45 }
+
+[[weenie.create_list]]
+destination_type = 9
+weenie_class_id = 9292
+shade = 0.06
+
+[[weenie.create_list]]
+destination_type = 9
+shade = 0.94
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.075
+style = 0x8000003C
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000051
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 1.0
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 1
+extent = 1.0
+motion = 0x41000014
+
+[[weenie.emote]]
+category = "Generation"
+probability = 0.33
+
+[[weenie.emote.action]]
+type = "LocalBroadcast"
+message = "The rift pulses, and disgorges a creature!"
+
+[[weenie.emote]]
+category = "Generation"
+probability = 0.66
+
+[[weenie.emote.action]]
+type = "LocalBroadcast"
+message = "The rift surges with crackling energy, and a creature appears!"
+
+[[weenie.emote]]
+category = "Generation"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "LocalBroadcast"
+message = "The air becomes heavy with ozone, and another creature spawns from the rift!"
+
+[[weenie.event_filter]]
+event = 94
+
+[[weenie.event_filter]]
+event = 414

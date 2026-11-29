@@ -1,0 +1,434 @@
+[[weenie]]
+class = 27160
+class_name = "statueliazkitziguardian"
+type = "Creature"
+prov = { from = "source", source = "ACE-World-16PY", revision = "v0.8.8", note = "dated by wcid, window 2004-04-a-new-threat: confidence one-patch" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 63
+ItemsCapacity = -1
+ContainersCapacity = -1
+Mass = 120
+ItemUseable = 32
+Level = 276
+ArmorType = 0
+PhysicsState = 6292504
+RadarBlipColor = 3
+Active = 1
+ShowableOnRadar = 0
+PlayerKillerStatus = 16
+XpOverride = 23940
+
+[weenie.bool]
+Stuck = true
+AllowGive = true
+ReportCollisions = true
+Ethereal = false
+Attackable = false
+ReportCollisionsAsEnvironment = true
+AllowEdgeSlide = true
+AiImmobile = true
+DontTurnOrMoveWhenGiving = true
+NpcLooksLikeObject = true
+
+[weenie.float]
+HeartbeatInterval = 5.0
+HeartbeatTimestamp = 0.0
+HealthRate = 1.1
+StaminaRate = 0.5
+ManaRate = 2.0
+ArmorModVsSlash = 0.79
+ArmorModVsPierce = 0.79
+ArmorModVsBludgeon = 0.8
+ArmorModVsCold = 1.0
+ArmorModVsFire = 1.0
+ArmorModVsAcid = 1.0
+ArmorModVsElectric = 1.0
+DefaultScale = 1.4
+UseRadius = 3.0
+ResistSlash = 1.0
+ResistPierce = 1.0
+ResistBludgeon = 1.0
+ResistFire = 1.0
+ResistCold = 1.0
+ResistAcid = 1.0
+ResistElectric = 1.0
+ResistHealthBoost = 1.0
+ResistStaminaDrain = 1.0
+ResistStaminaBoost = 1.0
+ResistManaDrain = 1.0
+ResistManaBoost = 1.0
+ObviousRadarRange = 10.0
+ResistHealthDrain = 1.0
+
+[weenie.string]
+Name = "Guardian"
+LongDesc = "The Arbiter of Liazk Itzi's Temple."
+
+[weenie.did]
+Setup = 0x02001055
+MotionTable = 0x090000CB
+SoundTable = 0x2000008C
+CombatTable = 0x3000001E
+Icon = 0x060030C4
+PhysicsEffectTable = 0x3400002A
+
+[weenie.iid]
+ActivationTarget = 0x762430EB
+
+[weenie.attribute]
+Strength = { init_level = 380 }
+Endurance = { init_level = 340 }
+Quickness = { init_level = 250 }
+Coordination = { init_level = 330 }
+Focus = { init_level = 250 }
+Self = { init_level = 285 }
+
+[weenie.vital]
+MaxHealth = { init_level = 200, current_level = 370 }
+MaxStamina = { init_level = 151, current_level = 491 }
+MaxMana = { init_level = 201, current_level = 486 }
+
+[weenie.skill]
+CreatureEnchantment = { sac = 3, init_level = 500, last_used_time = 1873.609893037543 }
+LifeMagic = { sac = 3, init_level = 500, last_used_time = 1873.609893037543 }
+
+[weenie.body_part]
+Head = { d_type = 8, d_val = 3, d_var = 0.5, base_armor = 20, armor_vs_slash = 16, armor_vs_pierce = 16, armor_vs_bludgeon = 16, armor_vs_cold = 20, armor_vs_fire = 20, armor_vs_acid = 20, armor_vs_electric = 20, bh = 1, hlf = 0.2, mlf = 0.2, llf = 0.2, hrf = 0.2, mrf = 0.2, lrf = 0.2, hlb = 0.2, mlb = 0.2, llb = 0.2, hrb = 0.2, mrb = 0.2, lrb = 0.2 }
+Torso = { d_type = 64, d_val = 3, d_var = 0.5, base_armor = 20, armor_vs_slash = 16, armor_vs_pierce = 16, armor_vs_bludgeon = 16, armor_vs_cold = 20, armor_vs_fire = 20, armor_vs_acid = 20, armor_vs_electric = 20, bh = 2, hlf = 0.4, mlf = 0.4, llf = 0.4, hrf = 0.4, mrf = 0.4, lrf = 0.4, hlb = 0.4, mlb = 0.4, llb = 0.4, hrb = 0.4, mrb = 0.4, lrb = 0.4 }
+Tail = { d_type = 64, d_val = 3, d_var = 0.75, base_armor = 20, armor_vs_slash = 16, armor_vs_pierce = 16, armor_vs_bludgeon = 16, armor_vs_cold = 20, armor_vs_fire = 20, armor_vs_acid = 20, armor_vs_electric = 20, bh = 2, hlf = 0.2, mlf = 0.2, llf = 0.2, hrf = 0.2, mrf = 0.2, lrf = 0.2, hlb = 0.2, mlb = 0.2, llb = 0.2, hrb = 0.2, mrb = 0.2, lrb = 0.2 }
+Wings = { d_type = 64, d_val = 3, d_var = 0.5, base_armor = 10, armor_vs_slash = 8, armor_vs_pierce = 8, armor_vs_bludgeon = 8, armor_vs_cold = 10, armor_vs_fire = 10, armor_vs_acid = 10, armor_vs_electric = 10, bh = 2, hlf = 0.2, mlf = 0.2, llf = 0.2, hrf = 0.2, mrf = 0.2, lrf = 0.2, hlb = 0.2, mlb = 0.2, llb = 0.2, hrb = 0.2, mrb = 0.2, lrb = 0.2 }
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 785
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "I thank you for your sacrifice."
+
+[[weenie.emote.action]]
+type = "CastSpellInstant"
+order = 1
+extent = 1.0
+spell_id = 3054
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 8317
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "I thank you for your sacrifice."
+
+[[weenie.emote.action]]
+type = "CastSpellInstant"
+order = 1
+extent = 1.0
+spell_id = 3054
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 15408
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "I thank you for your sacrifice."
+
+[[weenie.emote.action]]
+type = "CastSpellInstant"
+order = 1
+extent = 1.0
+spell_id = 3054
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 15407
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "I thank you for your sacrifice."
+
+[[weenie.emote.action]]
+type = "CastSpellInstant"
+order = 1
+extent = 1.0
+spell_id = 3054
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 15409
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "I thank you for your sacrifice."
+
+[[weenie.emote.action]]
+type = "CastSpellInstant"
+order = 1
+extent = 1.0
+spell_id = 3054
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 15410
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "I thank you for your sacrifice."
+
+[[weenie.emote.action]]
+type = "CastSpellInstant"
+order = 1
+extent = 1.0
+spell_id = 3054
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 5337
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "I thank you for your sacrifice."
+
+[[weenie.emote.action]]
+type = "CastSpellInstant"
+order = 1
+extent = 1.0
+spell_id = 3054
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 5329
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "I thank you for your sacrifice."
+
+[[weenie.emote.action]]
+type = "CastSpellInstant"
+order = 1
+extent = 1.0
+spell_id = 3054
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 9343
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "I thank you for your sacrifice."
+
+[[weenie.emote.action]]
+type = "CastSpellInstant"
+order = 1
+extent = 1.0
+spell_id = 3054
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 21041
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "I thank you for your sacrifice."
+
+[[weenie.emote.action]]
+type = "CastSpellInstant"
+order = 1
+extent = 1.0
+spell_id = 3054
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 2427
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "I thank you for your sacrifice."
+
+[[weenie.emote.action]]
+type = "CastSpellInstant"
+order = 1
+extent = 1.0
+spell_id = 3054
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 26634
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "A remnant of the Temple watched by Ixir Zi, second amongst the thirteen keepers. Impressive, but a failure nonetheless. Your blood shall be refreshing."
+
+[[weenie.emote.action]]
+type = "CastSpellInstant"
+order = 1
+extent = 1.0
+spell_id = 3054
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 26645
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "A remnant of the Temple watched by Ixir Zi, second amongst the thirteen keepers. Impressive, but a failure nonetheless. Your blood shall be refreshing."
+
+[[weenie.emote.action]]
+type = "CastSpellInstant"
+order = 1
+extent = 1.0
+spell_id = 3054
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 15856
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "I thank you for your sacrifice."
+
+[[weenie.emote.action]]
+type = "CastSpellInstant"
+order = 1
+extent = 1.0
+spell_id = 3054
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 15858
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "I thank you for your sacrifice."
+
+[[weenie.emote.action]]
+type = "CastSpellInstant"
+order = 1
+extent = 1.0
+spell_id = 3054
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 15857
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "I thank you for your sacrifice."
+
+[[weenie.emote.action]]
+type = "CastSpellInstant"
+order = 1
+extent = 1.0
+spell_id = 3054
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 8552
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Foul! Your blood will be spilled and not consumed. You are of the ill get. Begone you foul usurper!"
+
+[[weenie.emote.action]]
+type = "CastSpellInstant"
+order = 1
+extent = 1.0
+spell_id = 3054
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 769
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You have answered the riddle correctly and may pass through the door. The door will close within ten grains. Move quickly."
+
+[[weenie.emote.action]]
+type = "Activate"
+order = 1
+extent = 1.0
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 8909
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Curious. This is not what the High Matriarch desires, but it may serve to awaken her more quickly. Alas, you have failed the riddle and are mine to feast upon."
+
+[[weenie.emote.action]]
+type = "CastSpellInstant"
+order = 1
+extent = 1.0
+spell_id = 3054
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You have entered the sacred halls of Liazk Itzi, the sleeping High Matriarch of the lush and fertile Iktzil Delta. The High Matriarch sleeps and you are not of the spirits that make this temple their home. Your business then must be to bring the sacrifices that will awaken the High Matriarch and allow her to reclaim this land once more."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 4.0
+extent = 1.0
+message = "Beyond the door that I guard are guardians of the tunnels that lead to her resting place. They stand vigil over the spirits who were tasked to defend her temple in her absence. You may prove yourself worthy of entrance to the halls beyond by answering the riddle she has devised."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 3.0
+extent = 1.0
+message = "I shall act as arbiter for her and I am prepared to receive the answer that you will posit. Know this. Failure to answer this correctly will allow me to feed, and I am ever so hungry. Listen carefully, and hand me that which you believe is the answer to the High Matriarch's riddle only when you are certain. The High Matriarch wishes that the sacrifices brought to her are hers, and not mine."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+delay = 4.0
+extent = 1.0
+message = "The riddle is as follows: Blood of flesh has sealed me and blood can see my locks undone. Though blood came first from opened flesh, the blood to see my joints unbound is found when ground is opened."

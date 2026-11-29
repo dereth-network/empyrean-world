@@ -1,0 +1,160 @@
+[[weenie]]
+class = 200
+class_name = "golemmud"
+type = "Creature"
+
+[weenie.int]
+ItemType = 16
+CreatureType = 13
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 1
+Level = 10
+ArmorType = 0
+CombatMode = 2
+TargetingTactic = 5
+PhysicsState = 1032
+ShowableOnRadar = 2
+
+[weenie.bool]
+Stuck = true
+AiUsesMana = true
+IgnoreCollisions = false
+ReportCollisions = true
+Ethereal = false
+
+[weenie.float]
+HeartbeatInterval = 5.0
+HeartbeatTimestamp = 0.0
+HealthRate = 0.15
+StaminaRate = 5.0
+ManaRate = 2.0
+Shade = 0.5
+ArmorModVsSlash = 1.2
+ArmorModVsPierce = 1.2
+ArmorModVsBludgeon = 1.2
+ArmorModVsCold = 0.8
+ArmorModVsFire = 0.7
+ArmorModVsAcid = 3.0
+ArmorModVsElectric = 1.2
+VisualAwarenessRange = 13.0
+PowerupTime = 2.0
+ChargeSpeed = 1.0
+DefaultScale = 1.1
+ResistSlash = 0.83
+ResistPierce = 0.83
+ResistBludgeon = 0.83
+ResistFire = 1.0
+ResistCold = 1.0
+ResistAcid = 0.33
+ResistElectric = 0.83
+ResistHealthBoost = 1.0
+ResistStaminaDrain = 1.0
+ResistStaminaBoost = 1.0
+ResistManaDrain = 1.0
+ResistManaBoost = 1.0
+AiUseMagicDelay = 3.0
+ObviousRadarRange = 10.0
+ResistHealthDrain = 1.0
+
+[weenie.string]
+Name = "Mud Golem"
+
+[weenie.did]
+Setup = 0x02000055
+MotionTable = 0x09000081
+SoundTable = 0x20000015
+CombatTable = 0x30000008
+PaletteBase = 0x04000B9D
+ClothingBase = 0x100000C3
+Icon = 0x06001224
+PhysicsEffectTable = 0x3400005E
+DeathTreasureType = 0x000027D8
+
+[weenie.attribute]
+Strength = { init_level = 50 }
+Endurance = { init_level = 40 }
+Quickness = { init_level = 120 }
+Coordination = { init_level = 120 }
+Focus = { init_level = 50 }
+Self = { init_level = 50 }
+
+[weenie.vital]
+MaxHealth = { init_level = 20, current_level = 40 }
+MaxStamina = { init_level = 100, current_level = 140 }
+MaxMana = { init_level = 100, current_level = 150 }
+
+[weenie.skill]
+MeleeDefense = { sac = 3, init_level = 10, last_used_time = 270.49489087483414 }
+MissileDefense = { sac = 3, init_level = 42, last_used_time = 270.49489087483414 }
+UnarmedCombat = { sac = 3, init_level = 10, last_used_time = 270.49489087483414 }
+ArcaneLore = { sac = 3, init_level = 100, last_used_time = 270.49489087483414 }
+MagicDefense = { sac = 3, init_level = 57, last_used_time = 270.49489087483414 }
+Deception = { sac = 3, init_level = 80, last_used_time = 270.49489087483414 }
+Run = { sac = 3, last_used_time = 270.49489087483414 }
+CreatureEnchantment = { sac = 3, init_level = 42, last_used_time = 270.49489087483414 }
+LifeMagic = { sac = 3, init_level = 42, last_used_time = 270.49489087483414 }
+WarMagic = { sac = 3, init_level = 42, last_used_time = 270.49489087483414 }
+
+[weenie.body_part]
+Head = { d_type = 4, base_armor = 50, bh = 1, hlf = 0.33, hrf = 0.33, hlb = 0.33, hrb = 0.33 }
+Chest = { d_type = 4, base_armor = 50, bh = 2, hlf = 0.44, mlf = 0.17, hrf = 0.44, mrf = 0.17, hlb = 0.44, mlb = 0.17, hrb = 0.44, mrb = 0.17 }
+Abdomen = { d_type = 4, base_armor = 50, bh = 3, mlf = 0.17, mrf = 0.17, mlb = 0.17, mrb = 0.17 }
+UpperArm = { d_type = 4, base_armor = 50, bh = 1, hlf = 0.23, mlf = 0.03, hrf = 0.23, mrf = 0.03, hlb = 0.23, mlb = 0.03, hrb = 0.23, mrb = 0.03 }
+LowerArm = { d_type = 4, base_armor = 50, bh = 2, mlf = 0.3, mrf = 0.3, mlb = 0.3, mrb = 0.3 }
+Hand = { d_type = 4, d_val = 15, d_var = 0.75, base_armor = 50, bh = 2, mlf = 0.2, mrf = 0.2, mlb = 0.2, mrb = 0.2 }
+UpperLeg = { d_type = 4, base_armor = 50, bh = 3, mlf = 0.13, llf = 0.18, mrf = 0.13, lrf = 0.18, mlb = 0.13, llb = 0.18, mrb = 0.13, lrb = 0.18 }
+LowerLeg = { d_type = 4, base_armor = 50, bh = 3, llf = 0.6, lrf = 0.6, llb = 0.6, lrb = 0.6 }
+Foot = { d_type = 4, d_val = 15, d_var = 0.75, base_armor = 50, bh = 3, llf = 0.22, lrf = 0.22, llb = 0.22, lrb = 0.22 }
+
+[weenie.spell_book]
+58 = 2.06
+64 = 2.06
+65 = 2.02
+1249 = 2.06
+
+[[weenie.create_list]]
+destination_type = 9
+shade = 0.95
+
+[[weenie.create_list]]
+destination_type = 9
+shade = 0.995
+
+[[weenie.create_list]]
+destination_type = 9
+shade = 0.97
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.075
+style = 0x8000003C
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000051
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 1.0
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 1
+extent = 1.0
+motion = 0x41000014
+
+[[weenie.event_filter]]
+event = 414
+
+[[weenie.event_filter]]
+event = 94

@@ -1,0 +1,2594 @@
+[[weenie]]
+class = 16892
+class_name = "researcherarcanumgreekgiftsii"
+type = "Creature"
+prov = { from = "source", source = "ACE-World-16PY", revision = "v0.8.8", note = "named in the notes of 2002-04-betrayal (listed as new)" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 31
+ItemsCapacity = -1
+ContainersCapacity = -1
+Mass = 120
+ItemUseable = 32
+Level = 44
+ArmorType = 0
+PhysicsState = 6292504
+RadarBlipColor = 8
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+XpOverride = 2444
+
+[weenie.bool]
+Stuck = true
+AllowGive = true
+ReportCollisions = true
+Ethereal = false
+Attackable = false
+ReportCollisionsAsEnvironment = true
+AllowEdgeSlide = true
+AiImmobile = true
+
+[weenie.float]
+HeartbeatInterval = 5.0
+HeartbeatTimestamp = 0.0
+HealthRate = 0.16
+StaminaRate = 5.0
+ManaRate = 1.0
+ArmorModVsSlash = 0.9
+ArmorModVsPierce = 1.0
+ArmorModVsBludgeon = 1.1
+ArmorModVsCold = 0.4
+ArmorModVsFire = 0.4
+ArmorModVsAcid = 1.0
+ArmorModVsElectric = 0.6
+UseRadius = 3.0
+ResistSlash = 1.0
+ResistPierce = 1.0
+ResistBludgeon = 1.0
+ResistFire = 1.0
+ResistCold = 1.0
+ResistAcid = 1.0
+ResistElectric = 1.0
+ResistHealthBoost = 1.0
+ResistStaminaDrain = 1.0
+ResistStaminaBoost = 1.0
+ResistManaDrain = 1.0
+ResistManaBoost = 1.0
+ObviousRadarRange = 10.0
+ResistHealthDrain = 1.0
+
+[weenie.string]
+Name = "Arcanum Researcher"
+Sex = "Female"
+HeritageGroup = "Sho"
+Template = "Arcanum Researcher"
+
+[weenie.did]
+Setup = 0x0200004E
+MotionTable = 0x09000001
+SoundTable = 0x20000002
+CombatTable = 0x30000000
+Icon = 0x06001036
+
+[weenie.attribute]
+Strength = { init_level = 220 }
+Endurance = { init_level = 200 }
+Quickness = { init_level = 170 }
+Coordination = { init_level = 220 }
+Focus = { init_level = 150 }
+Self = { init_level = 150 }
+
+[weenie.vital]
+MaxHealth = { init_level = 80, current_level = 180 }
+MaxStamina = { init_level = 110, current_level = 310 }
+MaxMana = { init_level = 40, current_level = 190 }
+
+[weenie.skill]
+MeleeDefense = { sac = 2, init_level = 1, last_used_time = 1003.9657523661504 }
+MissileDefense = { sac = 2, init_level = 1, last_used_time = 1003.9657523661504 }
+UnarmedCombat = { sac = 2, init_level = 1, last_used_time = 1003.9657523661504 }
+
+[weenie.body_part]
+Head = { d_type = 4, bh = 1, hlf = 0.33, hrf = 0.33, hlb = 0.33, hrb = 0.33 }
+Chest = { d_type = 4, bh = 2, hlf = 0.44, mlf = 0.17, hrf = 0.44, mrf = 0.17, hlb = 0.44, mlb = 0.17, hrb = 0.44, mrb = 0.17 }
+Abdomen = { d_type = 4, bh = 3, mlf = 0.17, mrf = 0.17, mlb = 0.17, mrb = 0.17 }
+UpperArm = { d_type = 4, bh = 1, hlf = 0.23, mlf = 0.03, hrf = 0.23, mrf = 0.03, hlb = 0.23, mlb = 0.03, hrb = 0.23, mrb = 0.03 }
+LowerArm = { d_type = 4, bh = 2, mlf = 0.3, mrf = 0.3, mlb = 0.3, mrb = 0.3 }
+Hand = { d_type = 4, d_val = 2, d_var = 0.75, bh = 2, mlf = 0.2, mrf = 0.2, mlb = 0.2, mrb = 0.2 }
+UpperLeg = { d_type = 4, bh = 3, mlf = 0.13, llf = 0.18, mrf = 0.13, lrf = 0.18, mlb = 0.13, llb = 0.18, mrb = 0.13, lrb = 0.18 }
+LowerLeg = { d_type = 4, bh = 3, llf = 0.6, lrf = 0.6, llb = 0.6, lrb = 0.6 }
+Foot = { d_type = 4, d_val = 2, d_var = 0.75, bh = 3, llf = 0.22, lrf = 0.22, llb = 0.22, lrb = 0.22 }
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 130
+palette = 9
+shade = 1.0
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 127
+palette = 9
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 2606
+palette = 4
+shade = 0.8
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 15889
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+order = 2
+extent = 1.0
+message = "level_test@01"
+min = 21
+max = 9999
+stat = 25
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 15895
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+order = 2
+extent = 1.0
+message = "level_test@02"
+min = 21
+max = 9999
+stat = 25
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 15868
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+order = 2
+extent = 1.0
+message = "level_test@03"
+min = 21
+max = 9999
+stat = 25
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 15890
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+order = 2
+extent = 1.0
+message = "level_test@04"
+min = 20
+max = 9999
+stat = 25
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 15886
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+order = 2
+extent = 1.0
+message = "level_test@05"
+min = 20
+max = 9999
+stat = 25
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 15892
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+order = 2
+extent = 1.0
+message = "level_test@06"
+min = 20
+max = 9999
+stat = 25
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 15891
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+order = 2
+extent = 1.0
+message = "level_test@07"
+min = 20
+max = 9999
+stat = 25
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 15882
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+order = 2
+extent = 1.0
+message = "level_test@08"
+min = 20
+max = 9999
+stat = 25
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 15896
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+order = 2
+extent = 1.0
+message = "level_test@09"
+min = 20
+max = 9999
+stat = 25
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 15866
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+order = 2
+extent = 1.0
+message = "level_test@10"
+min = 20
+max = 9999
+stat = 25
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 15884
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+order = 2
+extent = 1.0
+message = "level_test@11"
+min = 20
+max = 9999
+stat = 25
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 15867
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+order = 2
+extent = 1.0
+message = "level_test@12"
+min = 30
+max = 9999
+stat = 25
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 15887
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+order = 2
+extent = 1.0
+message = "level_test@13"
+min = 30
+max = 9999
+stat = 25
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 15883
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+order = 2
+extent = 1.0
+message = "level_test@14"
+min = 30
+max = 9999
+stat = 25
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 15888
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+order = 2
+extent = 1.0
+message = "level_test@20"
+min = 30
+max = 9999
+stat = 25
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 15869
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+order = 2
+extent = 1.0
+message = "level_test@15"
+min = 40
+max = 9999
+stat = 25
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 15893
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+order = 2
+extent = 1.0
+message = "level_test@16"
+min = 40
+max = 9999
+stat = 25
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 15894
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+order = 2
+extent = 1.0
+message = "level_test@17"
+min = 40
+max = 9999
+stat = 25
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 15885
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+order = 2
+extent = 1.0
+message = "level_test@18"
+min = 40
+max = 9999
+stat = 25
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 19215
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 2
+extent = 1.0
+message = "GearDrudgeGiven"
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 19217
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 2
+extent = 1.0
+message = "GearMosswartGiven"
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 19218
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 2
+extent = 1.0
+message = "GearMosswartGiven"
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 19216
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 2
+extent = 1.0
+message = "GearGromnieGiven"
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 19209
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 2
+extent = 1.0
+message = "CoilBanderlingGiven"
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 19210
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 2
+extent = 1.0
+message = "CoilBenTenGiven"
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 19211
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 2
+extent = 1.0
+message = "CoilSclavusGiven"
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 19212
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 2
+extent = 1.0
+message = "CoilSkeletonGiven"
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 19213
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 2
+extent = 1.0
+message = "CoilThorstenGiven"
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 19214
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 2
+extent = 1.0
+message = "CoilZharalimGiven"
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 19252
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 2
+extent = 1.0
+message = "SpringGolemGiven"
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 19253
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 2
+extent = 1.0
+message = "SpringSclavusGiven"
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 19254
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 2
+extent = 1.0
+message = "SpringSkeletonGiven"
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 19255
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 2
+extent = 1.0
+message = "SpringTumerokGiven"
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 19249
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 2
+extent = 1.0
+message = "NutBoltGrievverGiven"
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 19250
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 2
+extent = 1.0
+message = "NutBoltShadowGiven"
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 19251
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 2
+extent = 1.0
+message = "NutBoltVirindiGiven"
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 2
+extent = 1.0
+message = "EventKiller"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "EventKiller"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+delay = 1.0
+extent = 1.0
+message = "Hail, %s, word of your valiant deeds proceed you! What can I do for you on this fine day? If you carry a trophy from one of the statues infesting the foundries beneath the cities of Dereth, I will reward you with experience for them."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "GearDrudgeGiven"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "I'm sorry--I have to spend the day packing up all these statue parts so I can send them off to the Arcanum. Come back tomorrow--I'll make sure I have enough empty boxes!"
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+delay = 1.0
+extent = 1.0
+destination_type = 0
+weenie_class_id = 19215
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "GearMosswartGiven"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "I'm sorry--I have to spend the day packing up all these statue parts so I can send them off to the Arcanum. Come back tomorrow--I'll make sure I have enough empty boxes!"
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+delay = 1.0
+extent = 1.0
+destination_type = 0
+weenie_class_id = 19217
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "GearReedsharkGiven"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "I'm sorry--I have to spend the day packing up all these statue parts so I can send them off to the Arcanum. Come back tomorrow--I'll make sure I have enough empty boxes!"
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+delay = 1.0
+extent = 1.0
+destination_type = 0
+weenie_class_id = 19218
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "GearGromnieGiven"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "I'm sorry--I have to spend the day packing up all these statue parts so I can send them off to the Arcanum. Come back tomorrow--I'll make sure I have enough empty boxes!"
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+delay = 1.0
+extent = 1.0
+destination_type = 0
+weenie_class_id = 19216
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "CoilBanderlingGiven"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "I'm sorry--I have to spend the day packing up all these statue parts so I can send them off to the Arcanum. Come back tomorrow--I'll make sure I have enough empty boxes!"
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+delay = 1.0
+extent = 1.0
+destination_type = 0
+weenie_class_id = 19209
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "CoilBenTenGiven"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "I'm sorry--I have to spend the day packing up all these statue parts so I can send them off to the Arcanum. Come back tomorrow--I'll make sure I have enough empty boxes!"
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+delay = 1.0
+extent = 1.0
+destination_type = 0
+weenie_class_id = 19210
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "CoilSclavusGiven"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "I'm sorry--I have to spend the day packing up all these statue parts so I can send them off to the Arcanum. Come back tomorrow--I'll make sure I have enough empty boxes!"
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+delay = 1.0
+extent = 1.0
+destination_type = 0
+weenie_class_id = 19211
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "CoilSkeletonGiven"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "I'm sorry--I have to spend the day packing up all these statue parts so I can send them off to the Arcanum. Come back tomorrow--I'll make sure I have enough empty boxes!"
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+delay = 1.0
+extent = 1.0
+destination_type = 0
+weenie_class_id = 19212
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "CoilThorstenGiven"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "I'm sorry--I have to spend the day packing up all these statue parts so I can send them off to the Arcanum. Come back tomorrow--I'll make sure I have enough empty boxes!"
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+delay = 1.0
+extent = 1.0
+destination_type = 0
+weenie_class_id = 19213
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "CoilZharalimGiven"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "I'm sorry--I have to spend the day packing up all these statue parts so I can send them off to the Arcanum. Come back tomorrow--I'll make sure I have enough empty boxes!"
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+delay = 1.0
+extent = 1.0
+destination_type = 0
+weenie_class_id = 19214
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "SpringGolemGiven"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "I'm sorry--I have to spend the day packing up all these statue parts so I can send them off to the Arcanum. Come back tomorrow--I'll make sure I have enough empty boxes!"
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+delay = 1.0
+extent = 1.0
+destination_type = 0
+weenie_class_id = 19252
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "SpringSclavusGiven"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "I'm sorry--I have to spend the day packing up all these statue parts so I can send them off to the Arcanum. Come back tomorrow--I'll make sure I have enough empty boxes!"
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+delay = 1.0
+extent = 1.0
+destination_type = 0
+weenie_class_id = 19253
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "SpringSkeletonGiven"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "I'm sorry--I have to spend the day packing up all these statue parts so I can send them off to the Arcanum. Come back tomorrow--I'll make sure I have enough empty boxes!"
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+delay = 1.0
+extent = 1.0
+destination_type = 0
+weenie_class_id = 19254
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "SpringTumerokGiven"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "I'm sorry--I have to spend the day packing up all these statue parts so I can send them off to the Arcanum. Come back tomorrow--I'll make sure I have enough empty boxes!"
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+delay = 1.0
+extent = 1.0
+destination_type = 0
+weenie_class_id = 19255
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "NutBoltGrievverGiven"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "I'm sorry--I have to spend the day packing up all these statue parts so I can send them off to the Arcanum. Come back tomorrow--I'll make sure I have enough empty boxes!"
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+delay = 1.0
+extent = 1.0
+destination_type = 0
+weenie_class_id = 19249
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "NutBoltShadowGiven"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "I'm sorry--I have to spend the day packing up all these statue parts so I can send them off to the Arcanum. Come back tomorrow--I'll make sure I have enough empty boxes!"
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+delay = 1.0
+extent = 1.0
+destination_type = 0
+weenie_class_id = 19250
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "NutBoltVirindiGiven"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "I'm sorry--I have to spend the day packing up all these statue parts so I can send them off to the Arcanum. Come back tomorrow--I'll make sure I have enough empty boxes!"
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+delay = 1.0
+extent = 1.0
+destination_type = 0
+weenie_class_id = 19251
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "EventKiller"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "I have the latest reports from the Arcanum with me. Asheron stopped by the Arcanum workshops and gifted the Tinkers with knowledge of Yalaini transmutation magic. Using their new insights, the Tinkers have found the way to penetrate the Foundries from which these statues have come. If you seek out the Arcanum Tinker in the Consortium near Xarabydun, he will be able to tell you more!"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 2.0
+extent = 1.0
+message = "Meanwhile, I will still deliver the same rewards for any trophies that you might find on the statues menacing our towns. I will give additional rewards for any interesting items found within the Foundries, for I am sure the Arcanum would be interested in studying them further."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "GearDrudgeGiven"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "The Arcanum will surely be interested in this artifact! For this I shall reward you with 2000 experience. Thank you!"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 1
+extent = 1.0
+message = "GearDrudgeGiven"
+
+[[weenie.emote.action]]
+type = "AwardXP"
+order = 2
+delay = 1.0
+extent = 1.0
+amount_64 = 2000
+hero_xp_64 = 0
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "GearMosswartGiven"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "The Arcanum will surely be interested in this artifact! For this I shall reward you with 2000 experience. Thank you!"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 1
+extent = 1.0
+message = "GearMosswartGiven"
+
+[[weenie.emote.action]]
+type = "AwardXP"
+order = 2
+delay = 1.0
+extent = 1.0
+amount_64 = 2000
+hero_xp_64 = 0
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "GearReedsharkGiven"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "The Arcanum will surely be interested in this artifact! For this I shall reward you with 2000 experience. Thank you!"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 1
+extent = 1.0
+message = "GearReedsharkGiven"
+
+[[weenie.emote.action]]
+type = "AwardXP"
+order = 2
+delay = 1.0
+extent = 1.0
+amount_64 = 2000
+hero_xp_64 = 0
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "GearGromnieGiven"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "The Arcanum will surely be interested in this artifact! For this I shall reward you with 2000 experience. Thank you!"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 1
+extent = 1.0
+message = "GearGromnieGiven"
+
+[[weenie.emote.action]]
+type = "AwardXP"
+order = 2
+delay = 1.0
+extent = 1.0
+amount_64 = 2000
+hero_xp_64 = 0
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "CoilBanderlingGiven"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "The Arcanum will surely be interested in this artifact! For this I shall reward you with 18,000 experience. Thank you!"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 1
+extent = 1.0
+message = "CoilBanderlingGiven"
+
+[[weenie.emote.action]]
+type = "AwardXP"
+order = 2
+delay = 1.0
+extent = 1.0
+amount_64 = 18000
+hero_xp_64 = 0
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "CoilBenTenGiven"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "The Arcanum will surely be interested in this artifact! For this I shall reward you with 18,000 experience. Thank you!"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 1
+extent = 1.0
+message = "CoilBenTenGiven"
+
+[[weenie.emote.action]]
+type = "AwardXP"
+order = 2
+delay = 1.0
+extent = 1.0
+amount_64 = 18000
+hero_xp_64 = 0
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "CoilSclavusGiven"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "The Arcanum will surely be interested in this artifact! For this I shall reward you with 18,000 experience. Thank you!"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 1
+extent = 1.0
+message = "CoilSclavusGiven"
+
+[[weenie.emote.action]]
+type = "AwardXP"
+order = 2
+delay = 1.0
+extent = 1.0
+amount_64 = 18000
+hero_xp_64 = 0
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "CoilSkeletonGiven"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "The Arcanum will surely be interested in this artifact! For this I shall reward you with 18,000 experience. Thank you!"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 1
+extent = 1.0
+message = "CoilSkeletonGiven"
+
+[[weenie.emote.action]]
+type = "AwardXP"
+order = 2
+delay = 1.0
+extent = 1.0
+amount_64 = 18000
+hero_xp_64 = 0
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "CoilThorstenGiven"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "The Arcanum will surely be interested in this artifact! For this I shall reward you with 18,000 experience. Thank you!"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 1
+extent = 1.0
+message = "CoilThorstenGiven"
+
+[[weenie.emote.action]]
+type = "AwardXP"
+order = 2
+delay = 1.0
+extent = 1.0
+amount_64 = 18000
+hero_xp_64 = 0
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "CoilZharalimGiven"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "The Arcanum will surely be interested in this artifact! For this I shall reward you with 18,000 experience. Thank you!"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 1
+extent = 1.0
+message = "CoilZharalimGiven"
+
+[[weenie.emote.action]]
+type = "AwardXP"
+order = 2
+delay = 1.0
+extent = 1.0
+amount_64 = 18000
+hero_xp_64 = 0
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "SpringGolemGiven"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "The Arcanum will surely be interested in this artifact! For this I shall reward you with 30,000 experience. Thank you!"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 1
+extent = 1.0
+message = "SpringGolemGiven"
+
+[[weenie.emote.action]]
+type = "AwardXP"
+order = 2
+delay = 1.0
+extent = 1.0
+amount_64 = 30000
+hero_xp_64 = 0
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "SpringSclavusGiven"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "The Arcanum will surely be interested in this artifact! For this I shall reward you with 30,000 experience. Thank you!"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 1
+extent = 1.0
+message = "SpringSclavusGiven"
+
+[[weenie.emote.action]]
+type = "AwardXP"
+order = 2
+delay = 1.0
+extent = 1.0
+amount_64 = 30000
+hero_xp_64 = 0
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "SpringSkeletonGiven"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "The Arcanum will surely be interested in this artifact! For this I shall reward you with 30,000 experience. Thank you!"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 1
+extent = 1.0
+message = "SpringSkeletonGiven"
+
+[[weenie.emote.action]]
+type = "AwardXP"
+order = 2
+delay = 1.0
+extent = 1.0
+amount_64 = 30000
+hero_xp_64 = 0
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "SpringTumerokGiven"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "The Arcanum will surely be interested in this artifact! For this I shall reward you with 30,000 experience. Thank you!"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 1
+extent = 1.0
+message = "SpringTumerokGiven"
+
+[[weenie.emote.action]]
+type = "AwardXP"
+order = 2
+delay = 1.0
+extent = 1.0
+amount_64 = 30000
+hero_xp_64 = 0
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "NutBoltGrievverGiven"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "The Arcanum will surely be interested in this artifact! For this I shall reward you with 60,000 experience. Thank you!"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 1
+extent = 1.0
+message = "NutBoltGrievverGiven"
+
+[[weenie.emote.action]]
+type = "AwardXP"
+order = 2
+delay = 1.0
+extent = 1.0
+amount_64 = 60000
+hero_xp_64 = 0
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "NutBoltShadowGiven"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "The Arcanum will surely be interested in this artifact! For this I shall reward you with 60,000 experience. Thank you!"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 1
+extent = 1.0
+message = "NutBoltShadowGiven"
+
+[[weenie.emote.action]]
+type = "AwardXP"
+order = 2
+delay = 1.0
+extent = 1.0
+amount_64 = 60000
+hero_xp_64 = 0
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "NutBoltVirindiGiven"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "The Arcanum will surely be interested in this artifact! For this I shall reward you with 60,000 experience. Thank you!"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 1
+extent = 1.0
+message = "NutBoltVirindiGiven"
+
+[[weenie.emote.action]]
+type = "AwardXP"
+order = 2
+delay = 1.0
+extent = 1.0
+amount_64 = 60000
+hero_xp_64 = 0
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "level_test@01"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "This is indeed an intriguing item, but I am afraid you are too powerful to benefit from the experience that the redemption of this item would merit."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+delay = 1.0
+extent = 1.0
+destination_type = 0
+weenie_class_id = 15889
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "level_test@02"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "This is indeed an intriguing item, but I am afraid you are too powerful to benefit from the experience that the redemption of this item would merit."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+delay = 1.0
+extent = 1.0
+destination_type = 0
+weenie_class_id = 15895
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "level_test@03"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "This is indeed an intriguing item, but I am afraid you are too powerful to benefit from the experience that the redemption of this item would merit."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+delay = 1.0
+extent = 1.0
+destination_type = 0
+weenie_class_id = 15868
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "level_test@04"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "Although I have seen many items like this in the past weeks, the Arcanum has directed me to bestow the same rewards as before. Thank you for your diligence--the statues may yet be defeated!"
+
+[[weenie.emote.action]]
+type = "AwardXP"
+order = 1
+delay = 1.0
+extent = 1.0
+amount_64 = 25000
+hero_xp_64 = 0
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "level_test@05"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "Although I have seen many items like this in the past weeks, the Arcanum has directed me to bestow the same rewards as before. Thank you for your diligence--the statues may yet be defeated!"
+
+[[weenie.emote.action]]
+type = "AwardXP"
+order = 1
+delay = 1.0
+extent = 1.0
+amount_64 = 25000
+hero_xp_64 = 0
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "level_test@06"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "Although I have seen many items like this in the past weeks, the Arcanum has directed me to bestow the same rewards as before. Thank you for your diligence--the statues may yet be defeated!"
+
+[[weenie.emote.action]]
+type = "AwardXP"
+order = 1
+delay = 1.0
+extent = 1.0
+amount_64 = 25000
+hero_xp_64 = 0
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "level_test@07"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "Although I have seen many items like this in the past weeks, the Arcanum has directed me to bestow the same rewards as before. Thank you for your diligence--the statues may yet be defeated!"
+
+[[weenie.emote.action]]
+type = "AwardXP"
+order = 1
+delay = 1.0
+extent = 1.0
+amount_64 = 25000
+hero_xp_64 = 0
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "level_test@08"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "Although I have seen many items like this in the past weeks, the Arcanum has directed me to bestow the same rewards as before. Thank you for your diligence--the statues may yet be defeated!"
+
+[[weenie.emote.action]]
+type = "AwardXP"
+order = 1
+delay = 1.0
+extent = 1.0
+amount_64 = 25000
+hero_xp_64 = 0
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "level_test@09"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "Although I have seen many items like this in the past weeks, the Arcanum has directed me to bestow the same rewards as before. Thank you for your diligence--the statues may yet be defeated!"
+
+[[weenie.emote.action]]
+type = "AwardXP"
+order = 1
+delay = 1.0
+extent = 1.0
+amount_64 = 25000
+hero_xp_64 = 0
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "level_test@10"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "Although I have seen many items like this in the past weeks, the Arcanum has directed me to bestow the same rewards as before. Thank you for your diligence--the statues may yet be defeated!"
+
+[[weenie.emote.action]]
+type = "AwardXP"
+order = 1
+delay = 1.0
+extent = 1.0
+amount_64 = 25000
+hero_xp_64 = 0
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "level_test@11"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "Although I have seen many items like this in the past weeks, the Arcanum has directed me to bestow the same rewards as before. Thank you for your diligence--the statues may yet be defeated!"
+
+[[weenie.emote.action]]
+type = "AwardXP"
+order = 1
+delay = 1.0
+extent = 1.0
+amount_64 = 25000
+hero_xp_64 = 0
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "level_test@12"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "Although I have seen many items like this in the past weeks, the Arcanum has directed me to bestow the same rewards as before. Thank you for your diligence--the statues may yet be defeated!"
+
+[[weenie.emote.action]]
+type = "AwardXP"
+order = 1
+delay = 1.0
+extent = 1.0
+amount_64 = 250000
+hero_xp_64 = 0
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "level_test@13"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "Although I have seen many items like this in the past weeks, the Arcanum has directed me to bestow the same rewards as before. Thank you for your diligence--the statues may yet be defeated!"
+
+[[weenie.emote.action]]
+type = "AwardXP"
+order = 1
+delay = 1.0
+extent = 1.0
+amount_64 = 250000
+hero_xp_64 = 0
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "level_test@14"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "Although I have seen many items like this in the past weeks, the Arcanum has directed me to bestow the same rewards as before. Thank you for your diligence--the statues may yet be defeated!"
+
+[[weenie.emote.action]]
+type = "AwardXP"
+order = 1
+delay = 1.0
+extent = 1.0
+amount_64 = 250000
+hero_xp_64 = 0
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "level_test@20"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "Although I have seen many items like this in the past weeks, the Arcanum has directed me to bestow the same rewards as before. Thank you for your diligence--the statues may yet be defeated!"
+
+[[weenie.emote.action]]
+type = "AwardXP"
+order = 1
+delay = 1.0
+extent = 1.0
+amount_64 = 250000
+hero_xp_64 = 0
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "level_test@15"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "Although I have seen many items like this in the past weeks, the Arcanum has directed me to bestow the same rewards as before. Thank you for your diligence--the statues may yet be defeated!"
+
+[[weenie.emote.action]]
+type = "AwardXP"
+order = 1
+delay = 1.0
+extent = 1.0
+amount_64 = 500000
+hero_xp_64 = 0
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "level_test@16"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "Although I have seen many items like this in the past weeks, the Arcanum has directed me to bestow the same rewards as before. Thank you for your diligence--the statues may yet be defeated!"
+
+[[weenie.emote.action]]
+type = "AwardXP"
+order = 1
+delay = 1.0
+extent = 1.0
+amount_64 = 500000
+hero_xp_64 = 0
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "level_test@17"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "Although I have seen many items like this in the past weeks, the Arcanum has directed me to bestow the same rewards as before. Thank you for your diligence--the statues may yet be defeated!"
+
+[[weenie.emote.action]]
+type = "AwardXP"
+order = 1
+delay = 1.0
+extent = 1.0
+amount_64 = 500000
+hero_xp_64 = 0
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "level_test@18"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "Although I have seen many items like this in the past weeks, the Arcanum has directed me to bestow the same rewards as before. Thank you for your diligence--the statues may yet be defeated!"
+
+[[weenie.emote.action]]
+type = "AwardXP"
+order = 1
+delay = 1.0
+extent = 1.0
+amount_64 = 500000
+hero_xp_64 = 0
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "level_test@01"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "Although I have seen many items like this in the past weeks, the Arcanum has directed me to bestow the same rewards as before. Thank you for your diligence--the statues may yet be defeated!"
+
+[[weenie.emote.action]]
+type = "AwardXP"
+order = 1
+delay = 1.0
+extent = 1.0
+amount_64 = 5000
+hero_xp_64 = 0
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "level_test@02"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "Although I have seen many items like this in the past weeks, the Arcanum has directed me to bestow the same rewards as before. Thank you for your diligence--the statues may yet be defeated!"
+
+[[weenie.emote.action]]
+type = "AwardXP"
+order = 1
+delay = 1.0
+extent = 1.0
+amount_64 = 5000
+hero_xp_64 = 0
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "level_test@03"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "Although I have seen many items like this in the past weeks, the Arcanum has directed me to bestow the same rewards as before. Thank you for your diligence--the statues may yet be defeated!"
+
+[[weenie.emote.action]]
+type = "AwardXP"
+order = 1
+delay = 1.0
+extent = 1.0
+amount_64 = 5000
+hero_xp_64 = 0
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "level_test@04"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "This is indeed an intriguing item, but I am afraid you are not powerful enough  to receive the experience that  the redemption of this item would merit."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+delay = 1.0
+extent = 1.0
+destination_type = 0
+weenie_class_id = 15890
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "level_test@05"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "This is indeed an intriguing item, but I am afraid you are not powerful enough  to receive the experience that  the redemption of this item would merit."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+delay = 1.0
+extent = 1.0
+destination_type = 0
+weenie_class_id = 15886
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "level_test@06"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "This is indeed an intriguing item, but I am afraid you are not powerful enough  to receive the experience that  the redemption of this item would merit."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+delay = 1.0
+extent = 1.0
+destination_type = 0
+weenie_class_id = 15892
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "level_test@07"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "This is indeed an intriguing item, but I am afraid you are not powerful enough  to receive the experience that  the redemption of this item would merit."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+delay = 1.0
+extent = 1.0
+destination_type = 0
+weenie_class_id = 15891
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "level_test@08"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "This is indeed an intriguing item, but I am afraid you are not powerful enough  to receive the experience that  the redemption of this item would merit."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+delay = 1.0
+extent = 1.0
+destination_type = 0
+weenie_class_id = 15882
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "level_test@09"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "This is indeed an intriguing item, but I am afraid you are not powerful enough  to receive the experience that  the redemption of this item would merit."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+delay = 1.0
+extent = 1.0
+destination_type = 0
+weenie_class_id = 15896
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "level_test@10"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "This is indeed an intriguing item, but I am afraid you are not powerful enough  to receive the experience that  the redemption of this item would merit."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+delay = 1.0
+extent = 1.0
+destination_type = 0
+weenie_class_id = 15866
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "level_test@11"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "This is indeed an intriguing item, but I am afraid you are not powerful enough  to receive the experience that  the redemption of this item would merit."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+delay = 1.0
+extent = 1.0
+destination_type = 0
+weenie_class_id = 15884
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "level_test@12"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "This is indeed an intriguing item, but I am afraid you are not powerful enough  to receive the experience that  the redemption of this item would merit."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+delay = 1.0
+extent = 1.0
+destination_type = 0
+weenie_class_id = 15867
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "level_test@13"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "This is indeed an intriguing item, but I am afraid you are not powerful enough  to receive the experience that  the redemption of this item would merit."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+delay = 1.0
+extent = 1.0
+destination_type = 0
+weenie_class_id = 15887
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "level_test@14"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "This is indeed an intriguing item, but I am afraid you are not powerful enough  to receive the experience that  the redemption of this item would merit."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+delay = 1.0
+extent = 1.0
+destination_type = 0
+weenie_class_id = 15883
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "level_test@20"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "This is indeed an intriguing item, but I am afraid you are not powerful enough  to receive the experience that  the redemption of this item would merit."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+delay = 1.0
+extent = 1.0
+destination_type = 0
+weenie_class_id = 15888
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "level_test@15"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "This is indeed an intriguing item, but I am afraid you are not powerful enough  to receive the experience that  the redemption of this item would merit."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+delay = 1.0
+extent = 1.0
+destination_type = 0
+weenie_class_id = 15869
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "level_test@16"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "This is indeed an intriguing item, but I am afraid you are not powerful enough  to receive the experience that  the redemption of this item would merit."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+delay = 1.0
+extent = 1.0
+destination_type = 0
+weenie_class_id = 15893
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "level_test@17"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "This is indeed an intriguing item, but I am afraid you are not powerful enough  to receive the experience that  the redemption of this item would merit."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+delay = 1.0
+extent = 1.0
+destination_type = 0
+weenie_class_id = 15894
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "level_test@18"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "This is indeed an intriguing item, but I am afraid you are not powerful enough  to receive the experience that  the redemption of this item would merit."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+delay = 1.0
+extent = 1.0
+destination_type = 0
+weenie_class_id = 15885
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false

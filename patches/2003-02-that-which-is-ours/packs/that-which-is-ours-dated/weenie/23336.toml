@@ -1,0 +1,2587 @@
+[[weenie]]
+class = 23336
+class_name = "tacklemasternewbie"
+type = "Creature"
+prov = { from = "source", source = "ACE-World-16PY", revision = "v0.8.8", note = "dated by wcid, window 2003-02-that-which-is-ours: confidence one-patch" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 31
+ItemsCapacity = -1
+ContainersCapacity = -1
+Mass = 120
+ItemUseable = 32
+Level = 24
+ArmorType = 0
+PhysicsState = 6292504
+RadarBlipColor = 8
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+XpOverride = 635
+
+[weenie.bool]
+Stuck = true
+AllowGive = true
+ReportCollisions = true
+Ethereal = false
+Attackable = false
+NoCorpse = true
+ReportCollisionsAsEnvironment = true
+AllowEdgeSlide = true
+AiImmobile = true
+
+[weenie.float]
+HeartbeatInterval = 5.0
+HeartbeatTimestamp = 0.0
+HealthRate = 0.16
+StaminaRate = 5.0
+ManaRate = 1.0
+ArmorModVsSlash = 0.9
+ArmorModVsPierce = 1.0
+ArmorModVsBludgeon = 1.1
+ArmorModVsCold = 0.4
+ArmorModVsFire = 0.4
+ArmorModVsAcid = 1.0
+ArmorModVsElectric = 0.6
+UseRadius = 3.0
+ResistSlash = 1.0
+ResistPierce = 1.0
+ResistBludgeon = 1.0
+ResistFire = 1.0
+ResistCold = 1.0
+ResistAcid = 1.0
+ResistElectric = 1.0
+ResistHealthBoost = 1.0
+ResistStaminaDrain = 1.0
+ResistStaminaBoost = 1.0
+ResistManaDrain = 1.0
+ResistManaBoost = 1.0
+ObviousRadarRange = 10.0
+ResistHealthDrain = 1.0
+
+[weenie.string]
+Name = "Tackle Master"
+Sex = "Male"
+HeritageGroup = "Gharu'ndim"
+Template = "Pro Fisherman"
+
+[weenie.did]
+Setup = 0x02000001
+MotionTable = 0x09000001
+SoundTable = 0x20000001
+CombatTable = 0x30000000
+Icon = 0x06001036
+
+[weenie.attribute]
+Strength = { init_level = 180 }
+Endurance = { init_level = 100 }
+Quickness = { init_level = 180 }
+Coordination = { init_level = 260 }
+Focus = { init_level = 110 }
+Self = { init_level = 110 }
+
+[weenie.vital]
+MaxHealth = { init_level = 5, current_level = 55 }
+MaxStamina = { init_level = 110, current_level = 210 }
+MaxMana = { init_level = 5, current_level = 115 }
+
+[weenie.skill]
+MeleeDefense = { sac = 2, init_level = 1, last_used_time = 1438.4537017514278 }
+MissileDefense = { sac = 2, init_level = 1, last_used_time = 1438.4537017514278 }
+UnarmedCombat = { sac = 2, init_level = 1, last_used_time = 1438.4537017514278 }
+
+[weenie.body_part]
+Head = { d_type = 4, bh = 1, hlf = 0.33, hrf = 0.33, hlb = 0.33, hrb = 0.33 }
+Chest = { d_type = 4, bh = 2, hlf = 0.44, mlf = 0.17, hrf = 0.44, mrf = 0.17, hlb = 0.44, mlb = 0.17, hrb = 0.44, mrb = 0.17 }
+Abdomen = { d_type = 4, bh = 3, mlf = 0.17, mrf = 0.17, mlb = 0.17, mrb = 0.17 }
+UpperArm = { d_type = 4, bh = 1, hlf = 0.23, mlf = 0.03, hrf = 0.23, mrf = 0.03, hlb = 0.23, mlb = 0.03, hrb = 0.23, mrb = 0.03 }
+LowerArm = { d_type = 4, bh = 2, mlf = 0.3, mrf = 0.3, mlb = 0.3, mrb = 0.3 }
+Hand = { d_type = 4, d_val = 2, d_var = 0.75, bh = 2, mlf = 0.2, mrf = 0.2, mlb = 0.2, mrb = 0.2 }
+UpperLeg = { d_type = 4, bh = 3, mlf = 0.13, llf = 0.18, mrf = 0.13, lrf = 0.18, mlb = 0.13, llb = 0.18, mrb = 0.13, lrb = 0.18 }
+LowerLeg = { d_type = 4, bh = 3, llf = 0.6, lrf = 0.6, llb = 0.6, lrb = 0.6 }
+Foot = { d_type = 4, d_val = 2, d_var = 0.75, bh = 3, llf = 0.22, lrf = 0.22, llb = 0.22, lrb = 0.22 }
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 128
+palette = 17
+shade = 1.0
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 2590
+palette = 17
+shade = 1.0
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 2597
+palette = 17
+shade = 1.0
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 10696
+palette = 17
+shade = 0.5
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 115
+palette = 9
+shade = 0.01
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 2625
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "HaveFishingLicense@3"
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 23471
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 1
+extent = 1.0
+message = "MinnowCounter"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "Don't know why you want other people knowin' you're the master of catchin' small fish, but it's up to you."
+
+[[weenie.emote.action]]
+type = "AddCharacterTitle"
+order = 3
+extent = 1.0
+amount = 0
+
+[[weenie.emote]]
+category = "Give"
+probability = 0.25
+weenie_class_id = 23272
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 273
+stack_size = 10
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 2
+extent = 1.0
+message = "HadFishingLicense@MinnowTest"
+
+[[weenie.emote]]
+category = "Give"
+probability = 0.25
+weenie_class_id = 23273
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 273
+stack_size = 50
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 2
+extent = 1.0
+message = "HadFishingLicense@MinnowTest"
+
+[[weenie.emote]]
+category = "Give"
+probability = 0.25
+weenie_class_id = 23274
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 273
+stack_size = 100
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 2
+extent = 1.0
+message = "HadFishingLicense@MinnowTest"
+
+[[weenie.emote]]
+category = "Give"
+probability = 0.25
+weenie_class_id = 23275
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 273
+stack_size = 10
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 2
+extent = 1.0
+message = "HadFishingLicense@MinnowTest"
+
+[[weenie.emote]]
+category = "Give"
+probability = 0.25
+weenie_class_id = 23276
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 273
+stack_size = 10
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 2
+extent = 1.0
+message = "HadFishingLicense@MinnowTest"
+
+[[weenie.emote]]
+category = "Give"
+probability = 0.25
+weenie_class_id = 23277
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 273
+stack_size = 100
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 2
+extent = 1.0
+message = "HadFishingLicense@MinnowTest"
+
+[[weenie.emote]]
+category = "Give"
+probability = 0.25
+weenie_class_id = 23278
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 273
+stack_size = 50
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 2
+extent = 1.0
+message = "HadFishingLicense@MinnowTest"
+
+[[weenie.emote]]
+category = "Give"
+probability = 0.25
+weenie_class_id = 23279
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 273
+stack_size = 50
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 2
+extent = 1.0
+message = "HadFishingLicense@MinnowTest"
+
+[[weenie.emote]]
+category = "Give"
+probability = 0.25
+weenie_class_id = 23280
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 273
+stack_size = 50
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 2
+extent = 1.0
+message = "HadFishingLicense@MinnowTest"
+
+[[weenie.emote]]
+category = "Give"
+probability = 0.25
+weenie_class_id = 23281
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 273
+stack_size = 100
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 2
+extent = 1.0
+message = "HadFishingLicense@MinnowTest"
+
+[[weenie.emote]]
+category = "Give"
+probability = 0.25
+weenie_class_id = 23282
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 273
+stack_size = 10
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 2
+extent = 1.0
+message = "HadFishingLicense@MinnowTest"
+
+[[weenie.emote]]
+category = "Give"
+probability = 0.25
+weenie_class_id = 23283
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 273
+stack_size = 10
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 2
+extent = 1.0
+message = "HadFishingLicense@MinnowTest"
+
+[[weenie.emote]]
+category = "Give"
+probability = 0.25
+weenie_class_id = 23259
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 273
+stack_size = 100
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 2
+extent = 1.0
+message = "HadFishingLicense@GuppyTest"
+
+[[weenie.emote]]
+category = "Give"
+probability = 0.25
+weenie_class_id = 23260
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 273
+stack_size = 200
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 2
+extent = 1.0
+message = "HadFishingLicense@GuppyTest"
+
+[[weenie.emote]]
+category = "Give"
+probability = 0.25
+weenie_class_id = 23261
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 273
+stack_size = 50
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 2
+extent = 1.0
+message = "HadFishingLicense@GuppyTest"
+
+[[weenie.emote]]
+category = "Give"
+probability = 0.25
+weenie_class_id = 23262
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 273
+stack_size = 50
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 2
+extent = 1.0
+message = "HadFishingLicense@GuppyTest"
+
+[[weenie.emote]]
+category = "Give"
+probability = 0.25
+weenie_class_id = 23263
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 273
+stack_size = 50
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 2
+extent = 1.0
+message = "HadFishingLicense@GuppyTest"
+
+[[weenie.emote]]
+category = "Give"
+probability = 0.25
+weenie_class_id = 23264
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 273
+stack_size = 50
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 2
+extent = 1.0
+message = "HadFishingLicense@GuppyTest"
+
+[[weenie.emote]]
+category = "Give"
+probability = 0.25
+weenie_class_id = 23265
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 273
+stack_size = 50
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 2
+extent = 1.0
+message = "HadFishingLicense@GuppyTest"
+
+[[weenie.emote]]
+category = "Give"
+probability = 0.25
+weenie_class_id = 23266
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 273
+stack_size = 100
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 2
+extent = 1.0
+message = "HadFishingLicense@GuppyTest"
+
+[[weenie.emote]]
+category = "Give"
+probability = 0.25
+weenie_class_id = 23267
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 273
+stack_size = 200
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 2
+extent = 1.0
+message = "HadFishingLicense@GuppyTest"
+
+[[weenie.emote]]
+category = "Give"
+probability = 0.25
+weenie_class_id = 23268
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 273
+stack_size = 100
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 2
+extent = 1.0
+message = "HadFishingLicense@GuppyTest"
+
+[[weenie.emote]]
+category = "Give"
+probability = 0.25
+weenie_class_id = 23269
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 273
+stack_size = 100
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 2
+extent = 1.0
+message = "HadFishingLicense@GuppyTest"
+
+[[weenie.emote]]
+category = "Give"
+probability = 0.25
+weenie_class_id = 23271
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 273
+stack_size = 200
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 2
+extent = 1.0
+message = "HadFishingLicense@GuppyTest"
+
+[[weenie.emote]]
+category = "Give"
+probability = 0.25
+weenie_class_id = 23284
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 273
+stack_size = 500
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 2
+extent = 1.0
+message = "HadFishingLicense@MollyTest"
+
+[[weenie.emote]]
+category = "Give"
+probability = 0.25
+weenie_class_id = 23285
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 273
+stack_size = 200
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 2
+extent = 1.0
+message = "HadFishingLicense@MollyTest"
+
+[[weenie.emote]]
+category = "Give"
+probability = 0.25
+weenie_class_id = 23286
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 273
+stack_size = 200
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 2
+extent = 1.0
+message = "HadFishingLicense@MollyTest"
+
+[[weenie.emote]]
+category = "Give"
+probability = 0.25
+weenie_class_id = 23287
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 273
+stack_size = 100
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 2
+extent = 1.0
+message = "HadFishingLicense@MollyTest"
+
+[[weenie.emote]]
+category = "Give"
+probability = 0.25
+weenie_class_id = 23288
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 273
+stack_size = 100
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 2
+extent = 1.0
+message = "HadFishingLicense@MollyTest"
+
+[[weenie.emote]]
+category = "Give"
+probability = 0.25
+weenie_class_id = 23289
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 273
+stack_size = 100
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 2
+extent = 1.0
+message = "HadFishingLicense@MollyTest"
+
+[[weenie.emote]]
+category = "Give"
+probability = 0.25
+weenie_class_id = 23290
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 273
+stack_size = 100
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 2
+extent = 1.0
+message = "HadFishingLicense@MollyTest"
+
+[[weenie.emote]]
+category = "Give"
+probability = 0.25
+weenie_class_id = 23291
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 273
+stack_size = 500
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 2
+extent = 1.0
+message = "HadFishingLicense@MollyTest"
+
+[[weenie.emote]]
+category = "Give"
+probability = 0.25
+weenie_class_id = 23292
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 273
+stack_size = 200
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 2
+extent = 1.0
+message = "HadFishingLicense@MollyTest"
+
+[[weenie.emote]]
+category = "Give"
+probability = 0.25
+weenie_class_id = 23293
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 273
+stack_size = 100
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 2
+extent = 1.0
+message = "HadFishingLicense@MollyTest"
+
+[[weenie.emote]]
+category = "Give"
+probability = 0.25
+weenie_class_id = 23294
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 273
+stack_size = 500
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 2
+extent = 1.0
+message = "HadFishingLicense@MollyTest"
+
+[[weenie.emote]]
+category = "Give"
+probability = 0.25
+weenie_class_id = 23295
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 273
+stack_size = 200
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 2
+extent = 1.0
+message = "HadFishingLicense@MollyTest"
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 263
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 273
+stack_size = 10
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "By the way, these fish don't count towards a Fish Title Token. They are way too common and easy to catch."
+
+[[weenie.emote]]
+category = "Give"
+probability = 0.25
+weenie_class_id = 23218
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 273
+stack_size = 500
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 2
+extent = 1.0
+message = "HadFishingLicense@FishTest"
+
+[[weenie.emote]]
+category = "Give"
+probability = 0.25
+weenie_class_id = 23219
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 273
+stack_size = 1000
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 2
+extent = 1.0
+message = "HadFishingLicense@FishTest"
+
+[[weenie.emote]]
+category = "Give"
+probability = 0.25
+weenie_class_id = 23220
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 273
+stack_size = 200
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 2
+extent = 1.0
+message = "HadFishingLicense@FishTest"
+
+[[weenie.emote]]
+category = "Give"
+probability = 0.25
+weenie_class_id = 23221
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 273
+stack_size = 200
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 2
+extent = 1.0
+message = "HadFishingLicense@FishTest"
+
+[[weenie.emote]]
+category = "Give"
+probability = 0.25
+weenie_class_id = 23234
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 273
+stack_size = 1000
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 2
+extent = 1.0
+message = "HadFishingLicense@FishTest"
+
+[[weenie.emote]]
+category = "Give"
+probability = 0.25
+weenie_class_id = 23247
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 273
+stack_size = 500
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 2
+extent = 1.0
+message = "HadFishingLicense@FishTest"
+
+[[weenie.emote]]
+category = "Give"
+probability = 0.25
+weenie_class_id = 23248
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 273
+stack_size = 200
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 2
+extent = 1.0
+message = "HadFishingLicense@FishTest"
+
+[[weenie.emote]]
+category = "Give"
+probability = 0.25
+weenie_class_id = 23249
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 273
+stack_size = 500
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 2
+extent = 1.0
+message = "HadFishingLicense@FishTest"
+
+[[weenie.emote]]
+category = "Give"
+probability = 0.25
+weenie_class_id = 23250
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 273
+stack_size = 500
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 2
+extent = 1.0
+message = "HadFishingLicense@FishTest"
+
+[[weenie.emote]]
+category = "Give"
+probability = 0.25
+weenie_class_id = 23251
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 273
+stack_size = 200
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 2
+extent = 1.0
+message = "HadFishingLicense@FishTest"
+
+[[weenie.emote]]
+category = "Give"
+probability = 0.25
+weenie_class_id = 23252
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 273
+stack_size = 200
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 2
+extent = 1.0
+message = "HadFishingLicense@FishTest"
+
+[[weenie.emote]]
+category = "Give"
+probability = 0.25
+weenie_class_id = 23253
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 273
+stack_size = 1000
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 2
+extent = 1.0
+message = "HadFishingLicense@FishTest"
+
+[[weenie.emote]]
+category = "Give"
+probability = 0.25
+weenie_class_id = 23235
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 273
+stack_size = 500
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 2
+extent = 1.0
+message = "HadFishingLicense@FishLargeTest"
+
+[[weenie.emote]]
+category = "Give"
+probability = 0.25
+weenie_class_id = 23236
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 273
+stack_size = 1000
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 2
+extent = 1.0
+message = "HadFishingLicense@FishLargeTest"
+
+[[weenie.emote]]
+category = "Give"
+probability = 0.25
+weenie_class_id = 23237
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 273
+stack_size = 2000
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 2
+extent = 1.0
+message = "HadFishingLicense@FishLargeTest"
+
+[[weenie.emote]]
+category = "Give"
+probability = 0.25
+weenie_class_id = 23238
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 273
+stack_size = 500
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 2
+extent = 1.0
+message = "HadFishingLicense@FishLargeTest"
+
+[[weenie.emote]]
+category = "Give"
+probability = 0.25
+weenie_class_id = 23239
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 273
+stack_size = 1000
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 2
+extent = 1.0
+message = "HadFishingLicense@FishLargeTest"
+
+[[weenie.emote]]
+category = "Give"
+probability = 0.25
+weenie_class_id = 23240
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 273
+stack_size = 1000
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 2
+extent = 1.0
+message = "HadFishingLicense@FishLargeTest"
+
+[[weenie.emote]]
+category = "Give"
+probability = 0.25
+weenie_class_id = 23241
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 273
+stack_size = 500
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 2
+extent = 1.0
+message = "HadFishingLicense@FishLargeTest"
+
+[[weenie.emote]]
+category = "Give"
+probability = 0.25
+weenie_class_id = 23242
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 273
+stack_size = 2000
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 2
+extent = 1.0
+message = "HadFishingLicense@FishLargeTest"
+
+[[weenie.emote]]
+category = "Give"
+probability = 0.25
+weenie_class_id = 23243
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 273
+stack_size = 2000
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 2
+extent = 1.0
+message = "HadFishingLicense@FishLargeTest"
+
+[[weenie.emote]]
+category = "Give"
+probability = 0.25
+weenie_class_id = 23244
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 273
+stack_size = 500
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 2
+extent = 1.0
+message = "HadFishingLicense@FishLargeTest"
+
+[[weenie.emote]]
+category = "Give"
+probability = 0.25
+weenie_class_id = 23245
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 273
+stack_size = 500
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 2
+extent = 1.0
+message = "HadFishingLicense@FishLargeTest"
+
+[[weenie.emote]]
+category = "Give"
+probability = 0.25
+weenie_class_id = 23246
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 273
+stack_size = 1000
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 2
+extent = 1.0
+message = "HadFishingLicense@FishLargeTest"
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "TalkedToTackleMaster"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TalkedToTacklemaster"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "HaveFishingLicense"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "HaveFishingLicense"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "WieldingFishingPole"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "WieldingFishingPole"
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "You should be all set to start fishing now. Good luck and remember a true fisherman releases the small catches."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "HadFishingLicense"
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Welcome back chum! Do you need a fishing license today? Just give me a C note and I'll get you all signed up and ready to fish."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "HaveFishingLicense@2"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 3.0
+extent = 1.0
+message = "You should be all set to start fishing now. Good luck and remember the minnow released today is the big catch of tomorrow. Well, not literally tomorrow, it takes a while for the fish to get big enough, but you know what I mean."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "HaveFishingLicense@3"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+extent = 1.0
+message = "HaveFishingLicense"
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "You're all set, I renewed your license for another day."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "HadFishingLicense@2"
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 1
+extent = 1.0
+message = "HaveFishingLicense"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "Welcome back! You'll be wanting a license..."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+delay = 2.0
+extent = 1.0
+message = "Hmmm, money... put you down on the list... Ok, you're licensed for the day."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 4
+delay = 2.0
+extent = 1.0
+message = "Don't forget that I'll buy your catch if you're willing to sell. Good luck and remember to throw the small ones back."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "HadFishingLicense@MinnowTest"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "MinnowCounter"
+min = 400
+max = 599
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "MinnowCounter"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "GotMinnowToken"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "GotMinnowToken"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You catch'em, I release'em. Come again!"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "HadFishingLicense@GuppyTest"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "GuppyCounter"
+min = 100
+max = 100
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "HadFishingLicense@MollyTest"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "MollyCounter"
+min = 100
+max = 100
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "HadFishingLicense@FishTest"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "FishCounter"
+min = 100
+max = 100
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "HadFishingLicense@FishLargeTest"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "FishLargeCounter"
+min = 300
+max = 300
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "WieldingFishingPole"
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "I see you're already licensed to fish. Make sure you have your rod ready and don't crowd the other fisherman. If you still need to get a fishing pole, I'll give you the instructions for a few pyreal."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "HaveFishingLicense"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "HadFishingLicense"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "HadFishingLicense"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "I license fisherman for a C note. That covers you for an entire day."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "If you still need help getting ready to fish I sell a good beginner's fishing guide for only a few coins. Just hand me whatever you can and I'll give you a guide."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "HaveFishingLicense@2"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 3.0
+extent = 1.0
+message = "I license fisherman for a C note if you care to fish. The license covers all fishing holes run by the Department of Fish and Games."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "HaveFishingLicense@3"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "HadFishingLicense@2"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "HadFishingLicense@2"
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 1
+extent = 1.0
+message = "HaveFishingLicense"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 2
+extent = 1.0
+message = "HadFishingLicense"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+extent = 1.0
+message = "So you want to go fishing, eh? Ok then, lets see here..."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 4
+delay = 2.0
+extent = 1.0
+message = "You know, I used to fish back in Ispar. One time I had this giant fish on the line and it was a real fighter. Had to lash... oh, right, sorry, you're all set. Remember the license is only good for a day, so catch a big one before then!"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 5
+delay = 5.0
+extent = 1.0
+message = "Oh, I also supply the local grocers with fresh fish, so I'll buy your catch from you if you like. I pay a lot more than most grocers will, because I know the fish are fresh. Good luck and remember to throw the small ones back."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "HadFishingLicense@MinnowTest"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Thank you, come again."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "GotMinnowToken"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You caught 400 Minnows? That's not very impressive, but I suppose I should give you something. Here take this and try catching some bigger fish. I'll just release these little ones."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 23471
+stack_size = 1
+palette = 0
+shade = 1.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "MinnowCounter"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "Minnowcounter@2"
+min = 600
+max = 600
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "MinnowCounter@2"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You know, I just have to release these little ones. Why do you bother to keep catching these anyway? Have you heard of a thing called catch and release?"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "HadFishingLicense@GuppyTest"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Thank you, come again."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "GuppyCounter"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Thank you, come again."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "HadFishingLicense@MollyTest"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Thank you, come again."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "MollyCounter"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Thank you, come again."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "HadFishingLicense@FishTest"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Thank you, come again."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "FishCounter"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Thank you, come again."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "HadFishingLicense@FishLargeTest"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Thank you, come again."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "FishLargeCounter"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Thank you, come again."
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.2
+quest = "MinnowExpiredEmote"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "Just hold your nose when you drink that."
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 1
+extent = 1.0
+message = "HadFishingLicense@MinnowTest"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.4
+quest = "MinnowExpiredEmote"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "I get these potions wholesale from the healers!"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 1
+extent = 1.0
+message = "HadFishingLicense@MinnowTest"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.6
+quest = "MinnowExpiredEmote"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "What? No, that potion is still good! They get better with age, like wine."
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 1
+extent = 1.0
+message = "HadFishingLicense@MinnowTest"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.8
+quest = "MinnowExpiredEmote"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+delay = 1.0
+extent = 1.0
+message = "You notice what looks like a date scratched out on the side of the bottle."
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 1
+extent = 1.0
+message = "HadFishingLicense@MinnowTest"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "MinnowExpiredEmote"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "HadFishingLicense@MinnowTest"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.2
+quest = "GuppyExpiredEmote"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "Just hold your nose when you drink that."
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 1
+extent = 1.0
+message = "HadFishingLicense@GuppyTest"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.4
+quest = "GuppyExpiredEmote"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "I get these potions wholesale from the healers!"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 1
+extent = 1.0
+message = "HadFishingLicense@GuppyTest"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.6
+quest = "GuppyExpiredEmote"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "What? No, that potion is still good! They get better with age, like wine."
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 1
+extent = 1.0
+message = "HadFishingLicense@GuppyTest"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.8
+quest = "GuppyExpiredEmote"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+delay = 1.0
+extent = 1.0
+message = "You notice what looks like a date scratched out on the side of the bottle."
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 1
+extent = 1.0
+message = "HadFishingLicense@GuppyTest"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "GuppyExpiredEmote"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "HadFishingLicense@GuppyTest"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.2
+quest = "MollyExpiredEmote"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "Just hold your nose when you drink that."
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 1
+extent = 1.0
+message = "HadFishingLicense@MollyTest"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.4
+quest = "MollyExpiredEmote"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "I get these potions wholesale from the healers!"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 1
+extent = 1.0
+message = "HadFishingLicense@MollyTest"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.6
+quest = "MollyExpiredEmote"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "What? No, that potion is still good! They get better with age, like wine."
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 1
+extent = 1.0
+message = "HadFishingLicense@MollyTest"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.8
+quest = "MollyExpiredEmote"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+delay = 1.0
+extent = 1.0
+message = "You notice what looks like a date scratched out on the side of the bottle."
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 1
+extent = 1.0
+message = "HadFishingLicense@MollyTest"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "MollyExpiredEmote"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "HadFishingLicense@MollyTest"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.2
+quest = "FishExpiredEmote"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "Just hold your nose when you drink that."
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 1
+extent = 1.0
+message = "HadFishingLicense@FishTest"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.4
+quest = "FishExpiredEmote"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "I get these potions wholesale from the healers!"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 1
+extent = 1.0
+message = "HadFishingLicense@FishTest"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.6
+quest = "FishExpiredEmote"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "What? No, that potion is still good! They get better with age, like wine."
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 1
+extent = 1.0
+message = "HadFishingLicense@FishTest"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.8
+quest = "FishExpiredEmote"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+delay = 1.0
+extent = 1.0
+message = "You notice what looks like a date scratched out on the side of the bottle."
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 1
+extent = 1.0
+message = "HadFishingLicense@FishTest"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "FishExpiredEmote"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "HadFishingLicense@FishTest"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.2
+quest = "FishLargeExpiredEmote"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "Just hold your nose when you drink that."
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 1
+extent = 1.0
+message = "HadFishingLicense@FishLargeTest"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.4
+quest = "FishLargeExpiredEmote"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "I get these potions wholesale from the healers!"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 1
+extent = 1.0
+message = "HadFishingLicense@FishLargeTest"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.6
+quest = "FishLargeExpiredEmote"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "What? No, that potion is still good! They get better with age, like wine."
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 1
+extent = 1.0
+message = "HadFishingLicense@FishLargeTest"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.8
+quest = "FishLargeExpiredEmote"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+delay = 1.0
+extent = 1.0
+message = "You notice what looks like a date scratched out on the side of the bottle."
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 1
+extent = 1.0
+message = "HadFishingLicense@FishLargeTest"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "FishLargeExpiredEmote"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "HadFishingLicense@FishLargeTest"

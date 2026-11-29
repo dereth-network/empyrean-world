@@ -1,0 +1,427 @@
+[[weenie]]
+class = 10924
+class_name = "boygrubpetgrub-xp"
+type = "Creature"
+prov = { from = "source", source = "ACE-World-16PY", revision = "v0.8.8", note = "named in the notes of 2003-06-heart-of-woe (listed as new)" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 35
+PaletteTemplate = 2
+ItemsCapacity = -1
+ContainersCapacity = -1
+Mass = 120
+ItemUseable = 32
+Level = 7
+ArmorType = 0
+PhysicsState = 6292504
+RadarBlipColor = 2
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+XpOverride = 186
+
+[weenie.bool]
+Stuck = true
+AllowGive = true
+ReportCollisions = true
+Ethereal = false
+Attackable = false
+ReportCollisionsAsEnvironment = true
+AllowEdgeSlide = true
+AiImmobile = true
+NpcInteractsSilently = true
+
+[weenie.float]
+HeartbeatInterval = 5.0
+HeartbeatTimestamp = 0.0
+HealthRate = 0.16
+StaminaRate = 5.0
+ManaRate = 1.0
+ArmorModVsSlash = 0.9
+ArmorModVsPierce = 1.0
+ArmorModVsBludgeon = 1.1
+ArmorModVsCold = 0.4
+ArmorModVsFire = 0.4
+ArmorModVsAcid = 1.0
+ArmorModVsElectric = 0.6
+DefaultScale = 0.5
+UseRadius = 3.0
+ResistSlash = 1.0
+ResistPierce = 1.0
+ResistBludgeon = 1.0
+ResistFire = 1.0
+ResistCold = 1.0
+ResistAcid = 1.0
+ResistElectric = 1.0
+ResistHealthBoost = 1.0
+ResistStaminaDrain = 1.0
+ResistStaminaBoost = 1.0
+ResistManaDrain = 1.0
+ResistManaBoost = 1.0
+ObviousRadarRange = 10.0
+ResistHealthDrain = 1.0
+
+[weenie.string]
+Name = "Putiputipuh"
+
+[weenie.did]
+Setup = 0x02000F3D
+MotionTable = 0x09000126
+SoundTable = 0x20000040
+CombatTable = 0x30000032
+PaletteBase = 0x040014FC
+ClothingBase = 0x10000478
+Icon = 0x06002AFA
+
+[weenie.attribute]
+Strength = { init_level = 80 }
+Endurance = { init_level = 90 }
+Quickness = { init_level = 70 }
+Coordination = { init_level = 70 }
+Focus = { init_level = 10 }
+Self = { init_level = 20 }
+
+[weenie.vital]
+MaxHealth = { init_level = 80, current_level = 125 }
+MaxStamina = { init_level = 110, current_level = 200 }
+MaxMana = { init_level = 40, current_level = 60 }
+
+[weenie.skill]
+MeleeDefense = { sac = 2, init_level = 1, last_used_time = 704.7216219584614 }
+MissileDefense = { sac = 2, last_used_time = 704.7216219584614 }
+UnarmedCombat = { sac = 2, last_used_time = 704.7216219584614 }
+
+[weenie.body_part]
+Head = { d_type = 2, d_val = 2, d_var = 0.75, base_armor = 8, armor_vs_slash = 7, armor_vs_pierce = 8, armor_vs_bludgeon = 9, armor_vs_cold = 3, armor_vs_fire = 3, armor_vs_acid = 8, armor_vs_electric = 5, bh = 1, hlf = 0.33, mlf = 0.4, hrf = 0.33, mrf = 0.4, hlb = 0.33, mlb = 0.4, hrb = 0.33, mrb = 0.4 }
+Torso = { d_type = 4, d_val = 4, d_var = 0.75, base_armor = 8, armor_vs_slash = 7, armor_vs_pierce = 8, armor_vs_bludgeon = 9, armor_vs_cold = 3, armor_vs_fire = 3, armor_vs_acid = 8, armor_vs_electric = 5, bh = 2, hlf = 0.67, mlf = 0.4, llf = 0.75, hrf = 0.67, mrf = 0.4, lrf = 0.75, hlb = 0.67, mlb = 0.4, llb = 0.75, hrb = 0.67, mrb = 0.4, lrb = 0.75 }
+Tail = { d_type = 4, base_armor = 8, armor_vs_slash = 7, armor_vs_pierce = 8, armor_vs_bludgeon = 9, armor_vs_cold = 3, armor_vs_fire = 3, armor_vs_acid = 8, armor_vs_electric = 5, bh = 3, mlf = 0.2, llf = 0.25, mrf = 0.2, lrf = 0.25, mlb = 0.2, llb = 0.25, mrb = 0.2, lrb = 0.25 }
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 10917
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+extent = 1.0
+message = "Putiputipuh idly nibbles at the artifact."
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 10918
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+extent = 1.0
+message = "Putiputipuh rubs up against the artifact, then ignores it."
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 10919
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+extent = 1.0
+message = "Putiputipuh stares (if you can call it that) at the artifact for a moment. Then stops."
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 10916
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+extent = 1.0
+message = "Putiputipuh happily gnaws on the end of the bow for a moment, but does nothing more."
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.01
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000051
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.02
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000052
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 258
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "BoyGrubInfested@GaveApple"
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 10921
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 1
+extent = 1.0
+motion = 0x10000051
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 2
+extent = 1.0
+message = "Putiputipuh smells the note, chews it up, then spits it out. Yuck."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 3
+delay = 2.0
+extent = 1.0
+destination_type = 0
+weenie_class_id = 10921
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "BoyGrubInfested@Used"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "BoyGrubInfested@Used"
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 1
+extent = 1.0
+motion = 0x10000051
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 2
+extent = 1.0
+message = "Putiputipuh whines, so softly and at so high a pitch you can bearly hear it."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "BoyGrubInfested@GaveApple"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "BoyGrubCompletedQuest@GaveApple"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "BoyGrubCompletedQuest@GaveApple"
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+extent = 1.0
+message = "The grub doesn't seem hungry at the moment."
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 2
+extent = 1.0
+motion = 0x10000051
+
+[[weenie.emote.action]]
+type = "Give"
+order = 3
+extent = 1.0
+destination_type = 0
+weenie_class_id = 258
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 4
+extent = 1.0
+message = "BoyGrubInfested"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 5
+extent = 1.0
+message = "BoyGrubFoundApple"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 6
+extent = 1.0
+message = "BoyGrubFedWrongApple"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 7
+extent = 1.0
+message = "BoyGrubStartedQuest"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "BoyGrubInfested@Used"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "The grub rustles, but otherwise ignores you."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "BoyGrubInfested@GaveApple"
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+extent = 1.0
+message = "The grub seems to sniff the air, but doesn't eat."
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 2
+extent = 1.0
+motion = 0x10000051
+
+[[weenie.emote.action]]
+type = "Give"
+order = 3
+extent = 1.0
+destination_type = 0
+weenie_class_id = 258
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 4
+delay = 1.0
+extent = 1.0
+message = "Tekapuapuh sighs. \"Hmm. I remember washing my hands in those splashy-bubble-pots, before feeding her an onga. Maybe your hands are dirty?\""
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 5
+extent = 1.0
+message = "BoyGrubFoundApple"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 6
+extent = 1.0
+message = "BoyGrubFedWrongApple"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "BoyGrubCompletedQuest@GaveApple"
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+extent = 1.0
+message = "As you reach out with the apple, the grub emits a faint, high-pitched whine. You feel something squirming under your skin, along your arm and into the apple."
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 2
+extent = 1.0
+motion = 0x10000052
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 3
+delay = 1.0
+extent = 1.0
+message = "The grub happily devours the apple, swallowing it core and all."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 4
+delay = 1.0
+extent = 1.0
+message = "Tekapuapuh squeals with delight. \"You did it! Putiputipuh's happy again! Thank you thank you thank you!\""
+
+[[weenie.emote.action]]
+type = "AwardXP"
+order = 5
+extent = 1.0
+amount_64 = 25000
+hero_xp_64 = 0
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 6
+extent = 1.0
+message = "BoyGrubCompletedQuest"

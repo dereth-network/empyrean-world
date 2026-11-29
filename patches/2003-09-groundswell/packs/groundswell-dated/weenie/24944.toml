@@ -1,0 +1,667 @@
+[[weenie]]
+class = 24944
+class_name = "testhooker"
+type = "Hooker"
+prov = { from = "source", source = "ACE-World-16PY", revision = "v0.8.8", note = "dated by wcid, window 2003-09-groundswell: confidence one-patch" }
+
+[weenie.int]
+ItemType = 128
+EncumbranceVal = 450
+Mass = 100
+ItemUseable = 32
+Value = 9800
+PhysicsState = 1044
+HookType = 31
+HookGroup = 2
+
+[weenie.bool]
+Inscribable = true
+
+[weenie.float]
+Shade = 0.5
+DefaultScale = 0.75
+UseRadius = 3.0
+
+[weenie.string]
+Name = "EmoteTestHooker"
+ShortDesc = "TestHooker - put me on a hook!"
+LongDesc = "TestHooker - put me on a hook and use me!"
+Quest = "TestHookerQuest"
+
+[weenie.did]
+Setup = 0x02000AB7
+MotionTable = 0x090000C0
+SoundTable = 0x20000076
+PaletteBase = 0x04001140
+ClothingBase = 0x100002E1
+Icon = 0x0600210C
+PhysicsEffectTable = 0x34000026
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "TextDirect"
+delay = 1.0
+extent = 1.0
+message = "Here, have a blue taper"
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+delay = 3.0
+extent = 1.0
+destination_type = 0
+weenie_class_id = 1643
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "TextDirect"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "I ring a bell"
+
+[[weenie.emote.action]]
+type = "Sound"
+order = 3
+extent = 1.0
+sound = 29
+
+[[weenie.emote.action]]
+type = "TextDirect"
+order = 4
+delay = 1.0
+extent = 1.0
+message = "I make perty green swirlies"
+
+[[weenie.emote.action]]
+type = "PhysScript"
+order = 5
+extent = 1.0
+p_script = 12
+
+[[weenie.emote.action]]
+type = "TextDirect"
+order = 6
+delay = 1.0
+extent = 1.0
+message = "You shake your fist"
+
+[[weenie.emote.action]]
+type = "ForceMotion"
+order = 7
+extent = 1.0
+motion = 0x13000079
+
+[[weenie.emote.action]]
+type = "TextDirect"
+order = 8
+delay = 1.0
+extent = 1.0
+message = "I shake my fist"
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 9
+extent = 1.0
+motion = 0x13000079
+
+[[weenie.emote.action]]
+type = "TextDirect"
+order = 10
+delay = 1.0
+extent = 1.0
+message = "I am done shaking my fist"
+
+[[weenie.emote.action]]
+type = "TextDirect"
+order = 11
+delay = 2.0
+extent = 1.0
+message = "I check your quest flag"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 12
+extent = 1.0
+message = "TestHookerQuest"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TestHookerQuest"
+
+[[weenie.emote.action]]
+type = "TextDirect"
+delay = 1.0
+extent = 1.0
+message = "I have already changed your title. Now I'm looking at your level."
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+order = 1
+extent = 1.0
+message = "level_test"
+min = 20
+max = 9999
+stat = 25
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "TestHookerQuest"
+
+[[weenie.emote.action]]
+type = "LocalBroadcast"
+delay = 1.0
+message = "I change your title to \"Been Seen\" and stamp you with my quest."
+
+[[weenie.emote.action]]
+type = "AddCharacterTitle"
+order = 1
+extent = 1.0
+amount = 0
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 2
+extent = 1.0
+message = "TestHookerQuest"
+
+[[weenie.emote.action]]
+type = "TextDirect"
+order = 3
+delay = 1.0
+extent = 1.0
+message = "Now I'm looking at your level."
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+order = 4
+extent = 1.0
+message = "level_test"
+min = 20
+max = 9999
+stat = 25
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "level_test"
+
+[[weenie.emote.action]]
+type = "TextDirect"
+delay = 1.0
+extent = 1.0
+message = "You are level 20 or over!"
+
+[[weenie.emote.action]]
+type = "InqBoolStat"
+order = 1
+extent = 1.0
+message = "acceptingtells"
+stat = 60
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "acceptingtells"
+
+[[weenie.emote.action]]
+type = "TextDirect"
+delay = 1.0
+extent = 1.0
+message = "You are accepting tells"
+
+[[weenie.emote.action]]
+type = "InqFloatStat"
+order = 1
+extent = 1.0
+message = "acidresist_test"
+min_dbl = 0.9
+max_dbl = 1.1
+stat = 69
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "acidresist_test"
+
+[[weenie.emote.action]]
+type = "TextDirect"
+delay = 1.0
+extent = 1.0
+message = "You are normally resistant to acid."
+
+[[weenie.emote.action]]
+type = "InqRawAttributeStat"
+order = 1
+extent = 1.0
+message = "unbuffed_coord"
+min = 0
+max = 200
+stat = 4
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "unbuffed_coord"
+
+[[weenie.emote.action]]
+type = "TextDirect"
+delay = 1.0
+extent = 1.0
+message = "Your un-buffed coordination is under 200"
+
+[[weenie.emote.action]]
+type = "InqAttributeStat"
+order = 1
+extent = 1.0
+message = "buffed_coord"
+min = 0
+max = 200
+stat = 4
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "buffed_coord"
+
+[[weenie.emote.action]]
+type = "TextDirect"
+delay = 1.0
+extent = 1.0
+message = "Your buffed coordination is under 200"
+
+[[weenie.emote.action]]
+type = "InqRawSecondaryAttributeStat"
+order = 1
+extent = 1.0
+message = "stamina_check"
+min = 100
+max = 500
+stat = 3
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "stamina_check"
+
+[[weenie.emote.action]]
+type = "TextDirect"
+delay = 1.0
+extent = 1.0
+message = "You have between 100 and 500 base stamina"
+
+[[weenie.emote.action]]
+type = "InqSecondaryAttributeStat"
+order = 1
+extent = 1.0
+message = "buffed_stamina_check"
+min = 100
+max = 500
+stat = 3
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "buffed_stamina_check"
+
+[[weenie.emote.action]]
+type = "TextDirect"
+delay = 1.0
+extent = 1.0
+message = "You have between 100 and 500 buffed stamina"
+
+[[weenie.emote.action]]
+type = "InqSkillSpecialized"
+order = 1
+extent = 1.0
+message = "mace_specced"
+stat = 5
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "mace_specced"
+
+[[weenie.emote.action]]
+type = "TextDirect"
+delay = 1.0
+extent = 1.0
+message = "You have specialized Mace!"
+
+[[weenie.emote.action]]
+type = "InqSkillTrained"
+order = 1
+extent = 1.0
+message = "mace_trained"
+stat = 5
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "mace_trained"
+
+[[weenie.emote.action]]
+type = "TextDirect"
+delay = 1.0
+extent = 1.0
+message = "You have trained Mace!"
+
+[[weenie.emote.action]]
+type = "InqSkillStat"
+order = 1
+extent = 1.0
+message = "mace_low"
+min = 0
+max = 100
+stat = 5
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "mace_low"
+
+[[weenie.emote.action]]
+type = "TextDirect"
+delay = 1.0
+extent = 1.0
+message = "Buffed Mace skill is under 100."
+
+[[weenie.emote.action]]
+type = "InqRawSkillStat"
+order = 1
+extent = 1.0
+message = "mace_low_base"
+min = 0
+max = 100
+stat = 5
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "mace_low_base"
+
+[[weenie.emote.action]]
+type = "TextDirect"
+delay = 1.0
+extent = 1.0
+message = "Base Mace skill is under 100."
+
+[[weenie.emote.action]]
+type = "InqStringStat"
+order = 1
+extent = 1.0
+message = "female"
+test_string = "Female"
+stat = 3
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "female"
+
+[[weenie.emote.action]]
+type = "TextDirect"
+delay = 1.0
+extent = 1.0
+message = "You are female."
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 1
+extent = 1.0
+message = "the_end"
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "level_test"
+
+[[weenie.emote.action]]
+type = "TextDirect"
+delay = 1.0
+extent = 1.0
+message = "You are under level 20!"
+
+[[weenie.emote.action]]
+type = "InqBoolStat"
+order = 1
+extent = 1.0
+message = "acceptingtells"
+stat = 60
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "acceptingtells"
+
+[[weenie.emote.action]]
+type = "TextDirect"
+delay = 1.0
+extent = 1.0
+message = "You are not accepting tells"
+
+[[weenie.emote.action]]
+type = "InqFloatStat"
+order = 1
+extent = 1.0
+message = "acidresist_test"
+min_dbl = 0.9
+max_dbl = 1.1
+stat = 69
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "acidresist_test"
+
+[[weenie.emote.action]]
+type = "TextDirect"
+delay = 1.0
+extent = 1.0
+message = "You have an abnormal resistance to acid."
+
+[[weenie.emote.action]]
+type = "InqRawAttributeStat"
+order = 1
+extent = 1.0
+message = "unbuffed_coord"
+min = 0
+max = 200
+stat = 4
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "unbuffed_coord"
+
+[[weenie.emote.action]]
+type = "TextDirect"
+delay = 1.0
+extent = 1.0
+message = "Your un-buffed coordination is over 200"
+
+[[weenie.emote.action]]
+type = "InqAttributeStat"
+order = 1
+extent = 1.0
+message = "buffed_coord"
+min = 0
+max = 200
+stat = 4
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "buffed_coord"
+
+[[weenie.emote.action]]
+type = "TextDirect"
+delay = 1.0
+extent = 1.0
+message = "Your buffed coordination is over 200"
+
+[[weenie.emote.action]]
+type = "InqRawSecondaryAttributeStat"
+order = 1
+extent = 1.0
+message = "stamina_check"
+min = 100
+max = 500
+stat = 3
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "stamina_check"
+
+[[weenie.emote.action]]
+type = "TextDirect"
+delay = 1.0
+extent = 1.0
+message = "You do not have between 100 and 500 base stamina"
+
+[[weenie.emote.action]]
+type = "InqSecondaryAttributeStat"
+order = 1
+extent = 1.0
+message = "buffed_stamina_check"
+min = 100
+max = 500
+stat = 3
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "buffed_stamina_check"
+
+[[weenie.emote.action]]
+type = "TextDirect"
+delay = 1.0
+extent = 1.0
+message = "You do not have between 100 and 500 buffed stamina"
+
+[[weenie.emote.action]]
+type = "InqSkillSpecialized"
+order = 1
+extent = 1.0
+message = "mace_specced"
+stat = 5
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "mace_specced"
+
+[[weenie.emote.action]]
+type = "TextDirect"
+delay = 1.0
+extent = 1.0
+message = "You didn't specialize mace ?!?!?!?"
+
+[[weenie.emote.action]]
+type = "InqSkillTrained"
+order = 1
+extent = 1.0
+message = "mace_trained"
+stat = 5
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "mace_trained"
+
+[[weenie.emote.action]]
+type = "TextDirect"
+delay = 1.0
+extent = 1.0
+message = "You didn't train mace ?!?!?!?"
+
+[[weenie.emote.action]]
+type = "InqSkillStat"
+order = 1
+extent = 1.0
+message = "mace_low"
+min = 0
+max = 100
+stat = 5
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "mace_low"
+
+[[weenie.emote.action]]
+type = "TextDirect"
+delay = 1.0
+extent = 1.0
+message = "Buffed Mace skill is over 100."
+
+[[weenie.emote.action]]
+type = "InqRawSkillStat"
+order = 1
+extent = 1.0
+message = "mace_low_base"
+min = 0
+max = 100
+stat = 5
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "mace_low_base"
+
+[[weenie.emote.action]]
+type = "TextDirect"
+delay = 1.0
+extent = 1.0
+message = "Base Mace skill is over 100."
+
+[[weenie.emote.action]]
+type = "InqStringStat"
+order = 1
+extent = 1.0
+message = "female"
+test_string = "Female"
+stat = 3
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "female"
+
+[[weenie.emote.action]]
+type = "TextDirect"
+delay = 1.0
+extent = 1.0
+message = "You are male."
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 1
+extent = 1.0
+message = "the_end"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "the_end"
+
+[[weenie.emote.action]]
+type = "TextDirect"
+delay = 1.0
+extent = 1.0
+message = "The End."
+
+[[weenie.emote.action]]
+type = "ForceMotion"
+order = 1
+extent = 1.0
+motion = 0x43000145

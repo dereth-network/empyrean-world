@@ -1,0 +1,1389 @@
+[[weenie]]
+class = 14414
+class_name = "guardtenshin"
+type = "Creature"
+prov = { from = "source", source = "ACE-World-16PY", revision = "v0.8.8", note = "named in the notes of 2002-01-flesh-and-blood (listed as new)" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 31
+ItemsCapacity = -1
+ContainersCapacity = -1
+Mass = 120
+ItemUseable = 32
+Level = 45
+ArmorType = 0
+PhysicsState = 6292504
+RadarBlipColor = 8
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+XpOverride = 4341
+
+[weenie.bool]
+Stuck = true
+AllowGive = true
+ReportCollisions = true
+Ethereal = false
+Attackable = false
+ReportCollisionsAsEnvironment = true
+AllowEdgeSlide = true
+AiImmobile = true
+
+[weenie.float]
+HeartbeatInterval = 5.0
+HeartbeatTimestamp = 0.0
+HealthRate = 0.16
+StaminaRate = 5.0
+ManaRate = 1.0
+ArmorModVsSlash = 0.9
+ArmorModVsPierce = 1.0
+ArmorModVsBludgeon = 1.1
+ArmorModVsCold = 0.4
+ArmorModVsFire = 0.4
+ArmorModVsAcid = 1.0
+ArmorModVsElectric = 0.6
+UseRadius = 3.0
+ResistSlash = 1.0
+ResistPierce = 1.0
+ResistBludgeon = 1.0
+ResistFire = 1.0
+ResistCold = 1.0
+ResistAcid = 1.0
+ResistElectric = 1.0
+ResistHealthBoost = 1.0
+ResistStaminaDrain = 1.0
+ResistStaminaBoost = 1.0
+ResistManaDrain = 1.0
+ResistManaBoost = 1.0
+ObviousRadarRange = 10.0
+ResistHealthDrain = 1.0
+
+[weenie.string]
+Name = "Sir Tenshin"
+Sex = "Male"
+HeritageGroup = "Sho"
+Template = "Senior Guard"
+
+[weenie.did]
+Setup = 0x02000001
+MotionTable = 0x09000001
+SoundTable = 0x20000001
+CombatTable = 0x30000000
+Icon = 0x06001036
+
+[weenie.attribute]
+Strength = { init_level = 200 }
+Endurance = { init_level = 140 }
+Quickness = { init_level = 180 }
+Coordination = { init_level = 200 }
+Focus = { init_level = 90 }
+Self = { init_level = 90 }
+
+[weenie.vital]
+MaxHealth = { init_level = 125, current_level = 195 }
+MaxStamina = { init_level = 110, current_level = 250 }
+MaxMana = { init_level = 55, current_level = 145 }
+
+[weenie.skill]
+MeleeDefense = { sac = 2, init_level = 1, last_used_time = 886.037610902986 }
+MissileDefense = { sac = 2, init_level = 1, last_used_time = 886.037610902986 }
+UnarmedCombat = { sac = 2, init_level = 1, last_used_time = 886.037610902986 }
+CreatureEnchantment = { sac = 3, init_level = 400, last_used_time = 886.037610902986 }
+ItemEnchantment = { sac = 3, init_level = 400, last_used_time = 886.037610902986 }
+LifeMagic = { sac = 3, init_level = 400, last_used_time = 886.037610902986 }
+
+[weenie.body_part]
+Head = { d_type = 4, bh = 1, hlf = 0.33, hrf = 0.33, hlb = 0.33, hrb = 0.33 }
+Chest = { d_type = 4, bh = 2, hlf = 0.44, mlf = 0.17, hrf = 0.44, mrf = 0.17, hlb = 0.44, mlb = 0.17, hrb = 0.44, mrb = 0.17 }
+Abdomen = { d_type = 4, bh = 3, mlf = 0.17, mrf = 0.17, mlb = 0.17, mrb = 0.17 }
+UpperArm = { d_type = 4, bh = 1, hlf = 0.23, mlf = 0.03, hrf = 0.23, mrf = 0.03, hlb = 0.23, mlb = 0.03, hrb = 0.23, mrb = 0.03 }
+LowerArm = { d_type = 4, bh = 2, mlf = 0.3, mrf = 0.3, mlb = 0.3, mrb = 0.3 }
+Hand = { d_type = 4, d_val = 2, d_var = 0.75, bh = 2, mlf = 0.2, mrf = 0.2, mlb = 0.2, mrb = 0.2 }
+UpperLeg = { d_type = 4, bh = 3, mlf = 0.13, llf = 0.18, mrf = 0.13, lrf = 0.18, mlb = 0.13, llb = 0.18, mrb = 0.13, lrb = 0.18 }
+LowerLeg = { d_type = 4, bh = 3, llf = 0.6, lrf = 0.6, llb = 0.6, lrb = 0.6 }
+Foot = { d_type = 4, d_val = 2, d_var = 0.75, bh = 3, llf = 0.22, lrf = 0.22, llb = 0.22, lrb = 0.22 }
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 10870
+palette = 17
+shade = 0.7
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 118
+palette = 14
+shade = 1.0
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.06
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x13000094
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 14445
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "You say you found this note near Holtburg? You should take it to Sir Rylanan. He is overseeing the garrision in Shoushi and will be interested in any local developments."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 3
+delay = 1.0
+extent = 1.0
+destination_type = 0
+weenie_class_id = 14445
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 14446
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "My instincts were correct. I wonder who his new patron is? Here, you may have this back. I have already committed it to memory."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 3
+delay = 1.0
+extent = 1.0
+destination_type = 0
+weenie_class_id = 14446
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 14447
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "You say you found this note near Yaraq? You should take it to Dame Tsaya. She is overseeing the garrision in Yaraq and will be interested in any local developments."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 3
+delay = 1.0
+extent = 1.0
+destination_type = 0
+weenie_class_id = 14447
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 14424
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "You say you found this strange  object near Holtburg? You should take it to Sir Rylanan. He is overseeing the garrison in Holtburg and will be interested in any local developments."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 3
+delay = 1.0
+extent = 1.0
+destination_type = 0
+weenie_class_id = 14424
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 14425
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 2
+extent = 1.0
+message = "ShoushiComplete@02"
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 14422
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "Sir Tenshin takes one look at the object you just handed and turns a delicate shade of green."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+delay = 1.0
+extent = 1.0
+message = "I think I'm going to be ill. You say you found this near Yaraq? Quickly, take it to Dame Tsaya. She is overseeing the garrision in Yaraq and will be interested in any local developments. Go now, and take this with you."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 4
+delay = 1.0
+extent = 1.0
+destination_type = 0
+weenie_class_id = 14422
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 14439
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "Sir Tenshin reads the letter from Sir Rylanan with no small amount of amazement."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+delay = 2.0
+extent = 1.0
+message = "A glass spherule encapulating what looks as if it could be portal space energy? For what purpose? They say that Dereth is full of wonders...but if Hollow Minions are playing around with portal space, no good can come of it. Mark my words..."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 4
+delay = 2.0
+extent = 1.0
+message = "Come to think of it, I've remarked on some suspicious characters lately myself. Perhaps you can help me. There is a farmer who lives a little ways past the Shoushi South Outpost. He's been a normal townsmember for a very long time, but no one can speak for how he's come into so much wealth recently. Normally it's a cause to celebrate when one's neighbor moves up in the world...but why is he acting so distantly when he comes to town to stock up on provisions?"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 5
+delay = 2.0
+extent = 1.0
+message = "Could you go and check in on him? I am sure there is nothing amiss, but I just want to be sure..."
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 6
+extent = 1.0
+message = "ShoushiGreetingGiven"
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 14440
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 2
+extent = 1.0
+message = "LetterRylanan2Given"
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 14441
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "This letter is addressed to Dame Tsaya. You should take it to her in Yaraq."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 3
+delay = 1.0
+extent = 1.0
+destination_type = 0
+weenie_class_id = 14441
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 14442
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "This letter is addressed to Dame Tsaya. You should take it to her in Yaraq."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 3
+delay = 1.0
+extent = 1.0
+destination_type = 0
+weenie_class_id = 14442
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 14443
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "This letter is addressed to Sir Rylanan. You should take it to him in Holtburg."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 3
+delay = 1.0
+extent = 1.0
+destination_type = 0
+weenie_class_id = 14443
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 14444
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "This letter is addressed to Sir Rylanan. You should take it to him in Holtburg."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 3
+delay = 1.0
+extent = 1.0
+destination_type = 0
+weenie_class_id = 14443
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "Give"
+probability = 0.25
+weenie_class_id = 14438
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "Sir Tenshin reads the note you found in the Hall of Hollows."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+delay = 2.0
+extent = 1.0
+message = "As I suspected--I thought they would try to infiltrate our ranks to gain access to Queen Elysa. But who would have thought they would be so low as to try to murder Borealean, Thorsten Cragstone's own son? The storm gathers once more...but nevermind. Your efforts have not gone unnoticed this day, comrade. Let me bestow upon you a mark of our Queen's favor, in recognition of your service to the crown of New Aluvia."
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 4
+delay = 2.0
+extent = 1.0
+motion = 0x1300007D
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 5
+extent = 1.0
+message = "RegicideComplete"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 6
+extent = 1.0
+message = "PortalRegicideWitshirePermissionGiven"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 7
+extent = 1.0
+message = "RegicideSpherule"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 8
+extent = 1.0
+message = "RegicideHusk"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 9
+extent = 1.0
+message = "RegicideUniform"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 10
+extent = 1.0
+message = "YaraqRegicideBanditGreeting"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 11
+extent = 1.0
+message = "LetterTenshin2Given"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 12
+extent = 1.0
+message = "LetterTsaya2Given"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 13
+extent = 1.0
+message = "LetterRylanan2Given"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 14
+extent = 1.0
+message = "ShoushiGreetingGiven"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 15
+extent = 1.0
+message = "YaraqGreetingGiven"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 16
+extent = 1.0
+message = "HoltburgGreetingGiven"
+
+[[weenie.emote.action]]
+type = "Give"
+order = 17
+delay = 1.0
+extent = 1.0
+destination_type = 0
+weenie_class_id = 14452
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Give"
+order = 18
+delay = 1.0
+extent = 1.0
+destination_type = 0
+weenie_class_id = 6876
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Give"
+order = 19
+delay = 1.0
+extent = 1.0
+destination_type = 0
+weenie_class_id = 6876
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 2
+extent = 1.0
+message = "RegicideComplete"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "RegicideComplete"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "It is always a pleasure to greet those who have helped the kingdom as you have done. Things seem to have died down a little bit--perhaps if you come back in two weeks or so I'll have more news to impart."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "LetterRegicideMenacetPickUp"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "Good to see you again. I am glad  to see that you survived infiltrating Fort Witshire unscathed. Did you find anything of note while you were there?"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "PortalRegicideWitshirePermissionGiven"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "Oh there you are. Need to go back underneath Fort Witshire? The portal is right there."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "ShoushiGreetingGiven"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "ShoushiComplete"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "ShoushiComplete"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "Good to see you again! Have you taken my letter to Dame Tsaya yet? I think that she really ought to be informed of your discoveries here."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "UniformRegicidePickup"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "There you are! Have you found out what that farmer's secret is? Let me know if he's been hoarding anything that could be considered...unusual in his house."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "HoltburgComplete"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "Greetings. Sir Rylanan mentioned he might be sending updates to me from Holtburg every so often. Might he have sent one with you?"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "YaraqComplete"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "Oh hello! I've got my hands full at the moment with a little local problem...perhaps you should visit Sir Rylanan up in Holtburg for now. He's heading up the garrison up there and will probably have a task for you."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "ShoushiComplete@01"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "Good to see you again! Have you taken my letter to Dame Tsaya yet? I think that she really ought to be informed of your discoveries here."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "UniformRegicidePickup@01"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "There you are! Have you found out what that farmer's secret is? Let me know if he's been hoarding anything that could be considered...unusual in his house."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "ShoushiComplete@02"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "Well, this is interesting! A Guard's uniform, no less! But I must apologize--I must tend to my duties as senior Guard here in Shoushi today. Keep this for now--but be sure to return and remind me of it in the future when I have more time."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+delay = 1.0
+extent = 1.0
+destination_type = 0
+weenie_class_id = 14425
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "RegicideSpherule"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "RegicideHusk"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "RegicideHusk"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "You say you found this Guard's uniform in a hidden room in the farmer's basement? What's more, he had many of them? And he's stockpiling a large armament as well?"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 2.0
+extent = 1.0
+message = "How could he have found access to these uniforms? These are the sole property of Her Majesty's Guard--and are dispensed only through our headquarters. They must have been stolen whilst our quartermaster was in his cups...I will alert our Queen of this affair immediately."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 2.0
+extent = 1.0
+message = "I believe Dame Tsaya in Yaraq should be alerted to this affair as well. Please take this letter to her--I have included your recent discoveries. I'm sure she will be highly interested to hear of what you have found."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 3
+delay = 1.0
+extent = 1.0
+destination_type = 0
+weenie_class_id = 14442
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 4
+extent = 1.0
+message = "RegicideUniform"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 5
+extent = 1.0
+message = "LetterTsaya2Given"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 6
+extent = 1.0
+message = "ShoushiComplete"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 7
+delay = 2.0
+extent = 1.0
+message = "Thank you for your help--here is your reward."
+
+[[weenie.emote.action]]
+type = "AwardXP"
+order = 8
+delay = 1.0
+extent = 1.0
+amount_64 = 15000
+hero_xp_64 = 0
+
+[[weenie.emote.action]]
+type = "Give"
+order = 9
+delay = 1.0
+extent = 1.0
+destination_type = 0
+weenie_class_id = 9324
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Give"
+order = 10
+delay = 1.0
+extent = 1.0
+destination_type = 0
+weenie_class_id = 9324
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Give"
+order = 11
+delay = 1.0
+extent = 1.0
+destination_type = 0
+weenie_class_id = 9324
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "LetterRylanan2Given"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+delay = 1.0
+extent = 1.0
+message = "Sir Tenshin reads the letter from Sir Rylanan with no small amount of amazement and disgust."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 2.0
+extent = 1.0
+message = "This is just too much. Farmers stockpiling arsenals in their hidden basements, Hollow Minions torturing hapless victims and removing the very skin from their bodies, filling spherules with portal space energy, I can't take it! Why was I ever promoted?"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 2
+delay = 3.0
+extent = 1.0
+message = "Sir Tenshin quickly descends into a short flurry of hysteria, hiccups, and pulls himself together."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+delay = 3.0
+extent = 1.0
+message = "There must be connection here...could the Hollow Minions be taking the skins from their victims in order to fill them with the portal space in those spherules Rylanan told me about? All to clothe them in our Guards uniforms? This must be a plot to strike down our Queen! Every one knows that our station here is intended only to be temporary--we're only here to restore stability and then return to her. This is terrible...I'm never going home, am I? Alright, pull yourself together, soldier!"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 4
+delay = 3.0
+extent = 1.0
+message = "We have heard that a group of Hollow Minions have recently claimed Fort Witshire and barricaded themselves inside. Now that I think of it, this must be where their headquarters for this plot are located. It has long been known that Fort Witshire was built upon the ruins of an old Empyrean prison. We have been planning to infiltrate the fort by using the hidden corridors deep beneath the fort--and you seem like just the person to help us with this.   Here is a key that was found among Witshire's effects--it may be useful when you reach the surface to enter the fort."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 5
+delay = 1.0
+extent = 1.0
+destination_type = 0
+weenie_class_id = 2200
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 6
+extent = 1.0
+message = "PortalRegicideWitshirePermissionGiven"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 7
+delay = 1.0
+extent = 1.0
+message = "Use the portal next to me to enter the prison, then find your way to the top to reach the confines of Fort Witshire. Now, hurry! Try to find out what those Minions are plotting! There is no time to waste!"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "RegicideComplete"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "LetterRegicideMenacetPickUp"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "LetterRegicideMenacetPickUp"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "PortalRegicideWitshirePermissionGiven"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "PortalRegicideWitshirePermissionGiven"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "ShoushiGreetingGiven"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "ShoushiComplete"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "UniformRegicidePickup"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "UniformRegicidePickup"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "Greetings! I've just come to head the garrison here in Shoushi. The townsfolk of this peaceful city must be protected, and everyone should do their share to help! Could you help me to investigate a certain matter?"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 2.0
+extent = 1.0
+message = "There is a farmer who lives a little ways past the Shoushi South Outpost. He's been a normal townsmember for a very long time, but no one can speak for how he's come into so much wealth recently. Normally it's a cause to celebrate when one's neighbor moves up in the world...but why is he acting so distantly when he comes to town to stock up on provisions?"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "Could you go and check in on him? I am sure there is nothing amiss, but I just want to be sure..."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "ShoushiGreetingGiven"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "HoltburgComplete"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "HoltburgComplete"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "YaraqComplete"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "YaraqComplete"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "ShoushiComplete@01"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "ShoushiComplete@01"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "UniformRegicidePickup@01"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "UniformRegicidePickup@01"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "Greetings! I've just come to head the garrison here in Shoushi. The townsfolk of this peaceful city must be protected, and everyone should do their share to help! Could you help me to investigate a certain matter?"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 2.0
+extent = 1.0
+message = "There is a farmer who lives a little ways past the Shoushi South Outpost. He's been a normal townsmember for a very long time, but no one can speak for how he's come into so much wealth recently. Normally it's a cause to celebrate when one's neighbor moves up in the world...but why is he acting so distantly when he comes to town to stock up on provisions?"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "Could you go and check in on him? I am sure there is nothing amiss, but I just want to be sure..."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "ShoushiComplete@02"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "RegicideSpherule"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "RegicideHusk"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "You say you found this Guard's uniform in a hidden room in the farmer's basement? What's more, he had many of them? And he's stockpiling a large armament as well?"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 2.0
+extent = 1.0
+message = "How could he have found access to these uniforms? These are the sole property of Her Majesty's Guard--and are dispensed only through our headquarters. They must have been stolen whilst our quartermaster was in his cups...I will alert our Queen of this affair immediately."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 2.0
+extent = 1.0
+message = "I believe Dame Tsaya in Yaraq should be alerted to this affair as well. Please take this letter to her--I have included your recent discoveries. I'm sure she will be highly interested to hear of what you have found."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 3
+extent = 1.0
+destination_type = 0
+weenie_class_id = 14442
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 4
+extent = 1.0
+message = "RegicideUniform"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 5
+extent = 1.0
+message = "LetterTsaya2Given"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 6
+extent = 1.0
+message = "ShoushiComplete"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 7
+delay = 1.0
+extent = 1.0
+message = "Thank you for your help--here is your reward."
+
+[[weenie.emote.action]]
+type = "AwardXP"
+order = 8
+delay = 1.0
+extent = 1.0
+amount_64 = 10000
+hero_xp_64 = 0
+
+[[weenie.emote.action]]
+type = "Give"
+order = 9
+delay = 1.0
+extent = 1.0
+destination_type = 0
+weenie_class_id = 3670
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Give"
+order = 10
+delay = 1.0
+extent = 1.0
+destination_type = 0
+weenie_class_id = 3670
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Give"
+order = 11
+delay = 1.0
+extent = 1.0
+destination_type = 0
+weenie_class_id = 3670
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "RegicideSpherule"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "You say you found this Guard's uniform in a hidden room in the farmer's basement? What's more, he had many of them? And he's stockpiling a large armament as well?"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 2.0
+extent = 1.0
+message = "How could he have found access to these uniforms? These are the sole property of Her Majesty's Guard--and are dispensed only through our headquarters. They must have been stolen whilst our quartermaster was in his cups...I will alert our Queen of this affair immediately."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 2.0
+extent = 1.0
+message = "I believe Dame Tsaya in Yaraq should be alerted to this affair as well. Please take this letter to her--I have included your recent discoveries. I'm sure she will be highly interested to hear of what you have found."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 3
+extent = 1.0
+destination_type = 0
+weenie_class_id = 14441
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 4
+extent = 1.0
+message = "RegicideUniform"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 5
+extent = 1.0
+message = "ShoushiComplete"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 6
+delay = 1.0
+extent = 1.0
+message = "Thank you for your help--here is your reward."
+
+[[weenie.emote.action]]
+type = "AwardXP"
+order = 7
+delay = 1.0
+extent = 1.0
+amount_64 = 5000
+hero_xp_64 = 0
+
+[[weenie.emote.action]]
+type = "Give"
+order = 8
+delay = 1.0
+extent = 1.0
+destination_type = 0
+weenie_class_id = 3673
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Give"
+order = 9
+delay = 1.0
+extent = 1.0
+destination_type = 0
+weenie_class_id = 3673
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Give"
+order = 10
+delay = 1.0
+extent = 1.0
+destination_type = 0
+weenie_class_id = 3673
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "LetterRylanan2Given"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+delay = 1.0
+extent = 1.0
+message = "Sir Tenshin reads the letter from Sir Rylanan with no small amount of amazement and disgust."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 2.0
+extent = 1.0
+message = "A glass spherule encapulating what looks as if it could be portal space energy? And what's this? Husks made from human skins? Poor Rylanan and Tsaya--they have more to deal with than they signed up for, I'll wager.  Hollow Minions playing around with portal space and harvesting the skin off of people's backs--no good will come of it. Mark my words..."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 2.0
+extent = 1.0
+message = "Come to think of it, I've remarked on some suspicious characters lately myself. Perhaps you can help me. There is a farmer who lives a little ways past the Shoushi South Outpost. He's been a normal townsmember for a very long time, but no one can speak for how he's come into so much wealth recently. Normally it's a cause to celebrate when one's neighbor moves up in the world...but why is he acting so distantly when he comes to town to stock up on provisions?"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+delay = 2.0
+extent = 1.0
+message = "Could you go and check in on him? I am sure there is nothing amiss, but after hearing all of this I have to be sure..."
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 4
+extent = 1.0
+message = "ShoushiGreetingGiven"

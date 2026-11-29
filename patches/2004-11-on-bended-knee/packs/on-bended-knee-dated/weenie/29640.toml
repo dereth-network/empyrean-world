@@ -1,0 +1,46 @@
+[[weenie]]
+class = 29640
+class_name = "lever-numberpi-toc"
+type = "Switch"
+prov = { from = "source", source = "ACE-World-16PY", revision = "v0.8.8", note = "named in the notes of 2004-11-on-bended-knee (listed as new)" }
+
+[weenie.int]
+ItemType = 128
+ItemUseable = 48
+ActivationResponse = 2048
+PhysicsState = 20
+Active = 1
+
+[weenie.bool]
+Stuck = true
+GravityStatus = false
+
+[weenie.float]
+UseRadius = 2.0
+
+[weenie.string]
+Name = "3 1 4 1"
+LongDesc = "A lever marked with the numbers 3, 1, 4, and 1."
+
+[weenie.did]
+Setup = 0x02001166
+MotionTable = 0x0900006F
+SoundTable = 0x20000044
+Icon = 0x060010E8
+PhysicsEffectTable = 0x3400002B
+UseTargetAnimation = 0x10000051
+
+[[weenie.emote]]
+category = "Activation"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "Continue the sequence of numbers starting with 3, 1, 4, 1 ..."
+
+[[weenie.emote.action]]
+type = "CastSpellInstant"
+order = 1
+extent = 1.0
+spell_id = 3558

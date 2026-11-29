@@ -1,0 +1,1288 @@
+[[weenie]]
+class = 25314
+class_name = "undeadmechanic"
+type = "Creature"
+prov = { from = "source", source = "ACE-World-16PY", revision = "v0.8.8", note = "named in the notes of 2003-10-reign-of-terror (listed as new)" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 14
+PaletteTemplate = 67
+ItemsCapacity = -1
+ContainersCapacity = -1
+Mass = 120
+ItemUseable = 32
+Level = 67
+ArmorType = 0
+PhysicsState = 6292504
+RadarBlipColor = 8
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+XpOverride = 4517
+
+[weenie.bool]
+Stuck = true
+AllowGive = true
+ReportCollisions = true
+Ethereal = false
+Attackable = false
+ReportCollisionsAsEnvironment = true
+AllowEdgeSlide = true
+AiImmobile = true
+
+[weenie.float]
+HeartbeatInterval = 5.0
+HeartbeatTimestamp = 0.0
+HealthRate = 0.16
+StaminaRate = 5.0
+ManaRate = 1.0
+Shade = 0.5
+ArmorModVsSlash = 0.9
+ArmorModVsPierce = 1.0
+ArmorModVsBludgeon = 1.1
+ArmorModVsCold = 0.4
+ArmorModVsFire = 0.4
+ArmorModVsAcid = 1.0
+ArmorModVsElectric = 0.6
+UseRadius = 3.0
+ResistSlash = 1.0
+ResistPierce = 1.0
+ResistBludgeon = 1.0
+ResistFire = 1.0
+ResistCold = 1.0
+ResistAcid = 1.0
+ResistElectric = 1.0
+ResistHealthBoost = 1.0
+ResistStaminaDrain = 1.0
+ResistStaminaBoost = 1.0
+ResistManaDrain = 1.0
+ResistManaBoost = 1.0
+ObviousRadarRange = 10.0
+ResistHealthDrain = 1.0
+
+[weenie.string]
+Name = "Undead Mechanic"
+
+[weenie.did]
+Setup = 0x02000197
+MotionTable = 0x09000017
+SoundTable = 0x20000016
+CombatTable = 0x30000000
+PaletteBase = 0x04000742
+ClothingBase = 0x10000066
+Icon = 0x06001226
+
+[weenie.attribute]
+Strength = { init_level = 200 }
+Endurance = { init_level = 250 }
+Quickness = { init_level = 200 }
+Coordination = { init_level = 260 }
+Focus = { init_level = 240 }
+Self = { init_level = 30 }
+
+[weenie.vital]
+MaxHealth = { init_level = 150, current_level = 275 }
+MaxStamina = { init_level = 235, current_level = 485 }
+MaxMana = { init_level = 80, current_level = 110 }
+
+[weenie.skill]
+MeleeDefense = { sac = 2, init_level = 1, last_used_time = 1621.1731824080116 }
+MissileDefense = { sac = 2, init_level = 1, last_used_time = 1621.1731824080116 }
+UnarmedCombat = { sac = 2, init_level = 1, last_used_time = 1621.1731824080116 }
+
+[weenie.body_part]
+Head = { d_type = 4, bh = 1, hlf = 0.33, hrf = 0.33, hlb = 0.33, hrb = 0.33 }
+Chest = { d_type = 4, bh = 2, hlf = 0.44, mlf = 0.17, hrf = 0.44, mrf = 0.17, hlb = 0.44, mlb = 0.17, hrb = 0.44, mrb = 0.17 }
+Abdomen = { d_type = 4, bh = 3, mlf = 0.17, mrf = 0.17, mlb = 0.17, mrb = 0.17 }
+UpperArm = { d_type = 4, bh = 1, hlf = 0.23, mlf = 0.03, hrf = 0.23, mrf = 0.03, hlb = 0.23, mlb = 0.03, hrb = 0.23, mrb = 0.03 }
+LowerArm = { d_type = 4, bh = 2, mlf = 0.3, mrf = 0.3, mlb = 0.3, mrb = 0.3 }
+Hand = { d_type = 4, d_val = 2, d_var = 0.75, bh = 2, mlf = 0.2, mrf = 0.2, mlb = 0.2, mrb = 0.2 }
+UpperLeg = { d_type = 4, bh = 3, mlf = 0.13, llf = 0.18, mrf = 0.13, lrf = 0.18, mlb = 0.13, llb = 0.18, mrb = 0.13, lrb = 0.18 }
+LowerLeg = { d_type = 4, bh = 3, llf = 0.6, lrf = 0.6, llb = 0.6, lrb = 0.6 }
+Foot = { d_type = 4, d_val = 2, d_var = 0.75, bh = 3, llf = 0.22, lrf = 0.22, llb = 0.22, lrb = 0.22 }
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 25315
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Ah, yes, one of our mechanisms. Very good. I have always maintained that Isparians must be good for something."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 2
+extent = 1.0
+destination_type = 0
+weenie_class_id = 25428
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "AwardXP"
+order = 3
+extent = 1.0
+amount_64 = 5000
+hero_xp_64 = 0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 4
+extent = 1.0
+message = "Here is your reward -- a page from a great work of our literature. Perhaps it will improve your puny mind."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 5
+delay = 1.0
+extent = 1.0
+message = "What do you mean you cannot read it? Illiterate!"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 6
+delay = 1.0
+extent = 1.0
+message = "Well, I will give you a different page for each different part you bring me, and if you collect them all into a volume, I will exchange that for something more suited to your ... abilities ."
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 25316
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Ah, yes, one of our mechanisms. Very good. I have always maintained that Isparians must be good for something."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 2
+extent = 1.0
+destination_type = 0
+weenie_class_id = 25429
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "AwardXP"
+order = 3
+extent = 1.0
+amount_64 = 7500
+hero_xp_64 = 0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 4
+extent = 1.0
+message = "Here is your reward -- a page from a great work of our literature. Perhaps it will improve your puny mind."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 5
+delay = 1.0
+extent = 1.0
+message = "What do you mean you cannot read it? Illiterate!"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 6
+delay = 1.0
+extent = 1.0
+message = "Well, I will give you a different page for each different part you bring me, and if you collect them all into a volume, I will exchange that for something more suited to your ... abilities ."
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 25317
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Ah, yes, one of our mechanisms. Very good. I have always maintained that Isparians must be good for something."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 2
+extent = 1.0
+destination_type = 0
+weenie_class_id = 25430
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "AwardXP"
+order = 3
+extent = 1.0
+amount_64 = 10000
+hero_xp_64 = 0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 4
+extent = 1.0
+message = "Here is your reward -- a page from a great work of our literature. Perhaps it will improve your puny mind."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 5
+delay = 1.0
+extent = 1.0
+message = "What do you mean you cannot read it? Illiterate!"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 6
+delay = 1.0
+extent = 1.0
+message = "Well, I will give you a different page for each different part you bring me, and if you collect them all into a volume, I will exchange that for something more suited to your ... abilities ."
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 25318
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Ah, yes, one of our mechanisms. Very good. I have always maintained that Isparians must be good for something."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 2
+extent = 1.0
+destination_type = 0
+weenie_class_id = 25431
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "AwardXP"
+order = 3
+extent = 1.0
+amount_64 = 20000
+hero_xp_64 = 0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 4
+extent = 1.0
+message = "Here is your reward -- a page from a great work of our literature. Perhaps it will improve your puny mind."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 5
+delay = 1.0
+extent = 1.0
+message = "What do you mean you cannot read it? Illiterate!"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 6
+delay = 1.0
+extent = 1.0
+message = "Well, I will give you a different page for each different part you bring me, and if you collect them all into a volume, I will exchange that for something more suited to your ... abilities ."
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 25319
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Ah, yes, one of our mechanisms. Very good. I have always maintained that Isparians must be good for something."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 2
+extent = 1.0
+destination_type = 0
+weenie_class_id = 25432
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "AwardXP"
+order = 3
+extent = 1.0
+amount_64 = 25000
+hero_xp_64 = 0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 4
+extent = 1.0
+message = "Here is your reward -- a page from a great work of our literature. Perhaps it will improve your puny mind."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 5
+delay = 1.0
+extent = 1.0
+message = "What do you mean you cannot read it? Illiterate!"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 6
+delay = 1.0
+extent = 1.0
+message = "Well, I will give you a different page for each different part you bring me, and if you collect them all into a volume, I will exchange that for something more suited to your ... abilities ."
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 25320
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Ah, yes, one of our mechanisms. Very good. I have always maintained that Isparians must be good for something."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 2
+extent = 1.0
+destination_type = 0
+weenie_class_id = 25433
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "AwardXP"
+order = 3
+extent = 1.0
+amount_64 = 30000
+hero_xp_64 = 0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 4
+extent = 1.0
+message = "Here is your reward -- a page from a great work of our literature. Perhaps it will improve your puny mind."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 5
+delay = 1.0
+extent = 1.0
+message = "What do you mean you cannot read it? Illiterate!"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 6
+delay = 1.0
+extent = 1.0
+message = "Well, I will give you a different page for each different part you bring me, and if you collect them all into a volume, I will exchange that for something more suited to your ... abilities ."
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 25321
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Ah, yes, one of our mechanisms. Very good. I have always maintained that Isparians must be good for something."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 2
+extent = 1.0
+destination_type = 0
+weenie_class_id = 25434
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "AwardXP"
+order = 3
+extent = 1.0
+amount_64 = 35000
+hero_xp_64 = 0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 4
+extent = 1.0
+message = "Here is your reward -- a page from a great work of our literature. Perhaps it will improve your puny mind."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 5
+delay = 1.0
+extent = 1.0
+message = "What do you mean you cannot read it? Illiterate!"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 6
+delay = 1.0
+extent = 1.0
+message = "Well, I will give you a different page for each different part you bring me, and if you collect them all into a volume, I will exchange that for something more suited to your ... abilities ."
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 25322
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Ah, yes, one of our mechanisms. Very good. I have always maintained that Isparians must be good for something."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 2
+extent = 1.0
+destination_type = 0
+weenie_class_id = 25435
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "AwardXP"
+order = 3
+extent = 1.0
+amount_64 = 40000
+hero_xp_64 = 0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 4
+extent = 1.0
+message = "Here is your reward -- a page from a great work of our literature. Perhaps it will improve your puny mind."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 5
+delay = 1.0
+extent = 1.0
+message = "What do you mean you cannot read it? Illiterate!"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 6
+delay = 1.0
+extent = 1.0
+message = "Well, I will give you a different page for each different part you bring me, and if you collect them all into a volume, I will exchange that for something more suited to your ... abilities ."
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 25323
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Ah, yes, one of our mechanisms. Very good. I have always maintained that Isparians must be good for something."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 2
+extent = 1.0
+destination_type = 0
+weenie_class_id = 25436
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "AwardXP"
+order = 3
+extent = 1.0
+amount_64 = 45000
+hero_xp_64 = 0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 4
+extent = 1.0
+message = "Here is your reward -- a page from a great work of our literature. Perhaps it will improve your puny mind."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 5
+delay = 1.0
+extent = 1.0
+message = "What do you mean you cannot read it? Illiterate!"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 6
+delay = 1.0
+extent = 1.0
+message = "Well, I will give you a different page for each different part you bring me, and if you collect them all into a volume, I will exchange that for something more suited to your ... abilities ."
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 25324
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Ah, yes, one of our mechanisms. Very good. I have always maintained that Isparians must be good for something."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 2
+extent = 1.0
+destination_type = 0
+weenie_class_id = 25437
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "AwardXP"
+order = 3
+extent = 1.0
+amount_64 = 50000
+hero_xp_64 = 0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 4
+extent = 1.0
+message = "Here is your reward -- a page from a great work of our literature. Perhaps it will improve your puny mind."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 5
+delay = 1.0
+extent = 1.0
+message = "What do you mean you cannot read it? Illiterate!"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 6
+delay = 1.0
+extent = 1.0
+message = "Well, I will give you a different page for each different part you bring me, and if you collect them all into a volume, I will exchange that for something more suited to your ... abilities ."
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 25325
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Ah, yes, one of our mechanisms. Very good. I have always maintained that Isparians must be good for something."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 2
+extent = 1.0
+destination_type = 0
+weenie_class_id = 25438
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "AwardXP"
+order = 3
+extent = 1.0
+amount_64 = 75000
+hero_xp_64 = 0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 4
+extent = 1.0
+message = "Here is your reward -- a page from a great work of our literature. Perhaps it will improve your puny mind."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 5
+delay = 1.0
+extent = 1.0
+message = "What do you mean you cannot read it? Illiterate!"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 6
+delay = 1.0
+extent = 1.0
+message = "Well, I will give you a different page for each different part you bring me, and if you collect them all into a volume, I will exchange that for something more suited to your ... abilities ."
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 25326
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Ah, yes, one of our mechanisms. Very good. I have always maintained that Isparians must be good for something."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 2
+extent = 1.0
+destination_type = 0
+weenie_class_id = 25439
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "AwardXP"
+order = 3
+extent = 1.0
+amount_64 = 100000
+hero_xp_64 = 0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 4
+extent = 1.0
+message = "Here is your reward -- a page from a great work of our literature. Perhaps it will improve your puny mind."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 5
+delay = 1.0
+extent = 1.0
+message = "What do you mean you cannot read it? Illiterate!"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 6
+delay = 1.0
+extent = 1.0
+message = "Well, I will give you a different page for each different part you bring me, and if you collect them all into a volume, I will exchange that for something more suited to your ... abilities ."
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 25327
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Ah, yes, one of our mechanisms. Very good. I have always maintained that Isparians must be good for something."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 2
+extent = 1.0
+destination_type = 0
+weenie_class_id = 25440
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "AwardXP"
+order = 3
+extent = 1.0
+amount_64 = 150000
+hero_xp_64 = 0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 4
+extent = 1.0
+message = "Here is your reward -- a page from a great work of our literature. Perhaps it will improve your puny mind."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 5
+delay = 1.0
+extent = 1.0
+message = "What do you mean you cannot read it? Illiterate!"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 6
+delay = 1.0
+extent = 1.0
+message = "Well, I will give you a different page for each different part you bring me, and if you collect them all into a volume, I will exchange that for something more suited to your ... abilities ."
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 25328
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Ah, yes, one of our mechanisms. Very good. I have always maintained that Isparians must be good for something."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 2
+extent = 1.0
+destination_type = 0
+weenie_class_id = 25441
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "AwardXP"
+order = 3
+extent = 1.0
+amount_64 = 200000
+hero_xp_64 = 0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 4
+extent = 1.0
+message = "Here is your reward -- a page from a great work of our literature. Perhaps it will improve your puny mind."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 5
+delay = 1.0
+extent = 1.0
+message = "What do you mean you cannot read it? Illiterate!"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 6
+delay = 1.0
+extent = 1.0
+message = "Well, I will give you a different page for each different part you bring me, and if you collect them all into a volume, I will exchange that for something more suited to your ... abilities ."
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 25329
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Ah, yes, one of our mechanisms. Very good. I have always maintained that Isparians must be good for something."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 2
+extent = 1.0
+destination_type = 0
+weenie_class_id = 25442
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "AwardXP"
+order = 3
+extent = 1.0
+amount_64 = 250000
+hero_xp_64 = 0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 4
+extent = 1.0
+message = "Here is your reward -- a page from a great work of our literature. Perhaps it will improve your puny mind."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 5
+delay = 1.0
+extent = 1.0
+message = "What do you mean you cannot read it? Illiterate!"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 6
+delay = 1.0
+extent = 1.0
+message = "Well, I will give you a different page for each different part you bring me, and if you collect them all into a volume, I will exchange that for something more suited to your ... abilities ."
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 25330
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Ah, yes, one of our mechanisms. Very good. I have always maintained that Isparians must be good for something."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 2
+extent = 1.0
+destination_type = 0
+weenie_class_id = 25443
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "AwardXP"
+order = 3
+extent = 1.0
+amount_64 = 300000
+hero_xp_64 = 0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 4
+extent = 1.0
+message = "Here is your reward -- a page from a great work of our literature. Perhaps it will improve your puny mind."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 5
+delay = 1.0
+extent = 1.0
+message = "What do you mean you cannot read it? Illiterate!"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 6
+delay = 1.0
+extent = 1.0
+message = "Well, I will give you a different page for each different part you bring me, and if you collect them all into a volume, I will exchange that for something more suited to your ... abilities ."
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 25331
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Ah, yes, one of our mechanisms. Very good. I have always maintained that Isparians must be good for something."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 2
+extent = 1.0
+destination_type = 0
+weenie_class_id = 25444
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "AwardXP"
+order = 3
+extent = 1.0
+amount_64 = 350000
+hero_xp_64 = 0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 4
+extent = 1.0
+message = "Here is your reward -- a page from a great work of our literature. Perhaps it will improve your puny mind."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 5
+delay = 1.0
+extent = 1.0
+message = "What do you mean you cannot read it? Illiterate!"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 6
+delay = 1.0
+extent = 1.0
+message = "Well, I will give you a different page for each different part you bring me, and if you collect them all into a volume, I will exchange that for something more suited to your ... abilities ."
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 25332
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Ah, yes, one of our mechanisms. Very good. I have always maintained that Isparians must be good for something."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 2
+extent = 1.0
+destination_type = 0
+weenie_class_id = 25445
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "AwardXP"
+order = 3
+extent = 1.0
+amount_64 = 400000
+hero_xp_64 = 0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 4
+extent = 1.0
+message = "Here is your reward -- a page from a great work of our literature. Perhaps it will improve your puny mind."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 5
+delay = 1.0
+extent = 1.0
+message = "What do you mean you cannot read it? Illiterate!"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 6
+delay = 1.0
+extent = 1.0
+message = "Well, I will give you a different page for each different part you bring me, and if you collect them all into a volume, I will exchange that for something more suited to your ... abilities ."
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 25333
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Ah, yes, one of our mechanisms. Very good. I have always maintained that Isparians must be good for something."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 2
+extent = 1.0
+destination_type = 0
+weenie_class_id = 25446
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "AwardXP"
+order = 3
+extent = 1.0
+amount_64 = 450000
+hero_xp_64 = 0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 4
+extent = 1.0
+message = "Here is your reward -- a page from a great work of our literature. Perhaps it will improve your puny mind."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 5
+delay = 1.0
+extent = 1.0
+message = "What do you mean you cannot read it? Illiterate!"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 6
+delay = 1.0
+extent = 1.0
+message = "Well, I will give you a different page for each different part you bring me, and if you collect them all into a volume, I will exchange that for something more suited to your ... abilities ."
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 25334
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Ah, yes, one of our mechanisms. Very good. I have always maintained that Isparians must be good for something."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 2
+extent = 1.0
+destination_type = 0
+weenie_class_id = 25447
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "AwardXP"
+order = 3
+extent = 1.0
+amount_64 = 500000
+hero_xp_64 = 0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 4
+extent = 1.0
+message = "Here is your reward -- a page from a great work of our literature. Perhaps it will improve your puny mind."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 5
+delay = 1.0
+extent = 1.0
+message = "What do you mean you cannot read it? Illiterate!"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 6
+delay = 1.0
+extent = 1.0
+message = "Well, I will give you a different page for each different part you bring me, and if you collect them all into a volume, I will exchange that for something more suited to your ... abilities ."
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 25427
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Ah, so you have collected all the pieces for us, have you? Very good, very good."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 2
+extent = 1.0
+destination_type = 0
+weenie_class_id = 25408
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Give"
+order = 3
+extent = 1.0
+destination_type = 0
+weenie_class_id = 25313
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Give"
+order = 4
+extent = 1.0
+destination_type = 0
+weenie_class_id = 25449
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 25408
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Well, it's not something that I myself would be proud of, but here you are."
+
+[[weenie.emote.action]]
+type = "LocalBroadcast"
+order = 2
+delay = 1.0
+message = "From this day forward %s shall be known as Explorer."
+
+[[weenie.emote.action]]
+type = "AddCharacterTitle"
+order = 3
+extent = 1.0
+amount = 0
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "You should thank us, Isparian! Was our help not instrumental in orchestrating the retreat of the Ancient Olthoi Queen? But I do not expect good manners from your kind."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "The undead studies you coldly, then nods."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+extent = 1.0
+message = "Regardless, the machine parts that your people have brought to us have been efficacious in our recent efforts to ... in our recent efforts. Therefore, we will continue this program. You no longer require our poison, so we have found other rewards."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 4
+extent = 1.0
+destination_type = 0
+weenie_class_id = 25448
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 5
+extent = 1.0
+message = "This text details the parts we will need. At one time there were stores of these parts cached about the land, but now, with the chaos of the times and your meddling, intrusive ways, Isparian, who knows where the parts may lie?"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 6
+delay = 1.0
+extent = 1.0
+message = "But find them, and bring them to me, and I will reward you."

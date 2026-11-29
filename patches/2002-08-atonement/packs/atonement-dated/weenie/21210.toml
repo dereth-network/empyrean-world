@@ -1,0 +1,121 @@
+[[weenie]]
+class = 21210
+class_name = "elementalcloudcreature"
+type = "Creature"
+prov = { from = "source", source = "ACE-World-16PY", revision = "v0.8.8", note = "named in the notes of 2002-08-atonement (listed as new)" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 62
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 1
+Level = 6
+ArmorType = 0
+CombatMode = 2
+TargetingTactic = 13
+PhysicsState = 2098196
+ShowableOnRadar = 0
+XpOverride = 0
+
+[weenie.bool]
+Stuck = true
+AiUsesMana = false
+IgnoreCollisions = true
+ReportCollisions = false
+Ethereal = true
+GravityStatus = true
+Attackable = false
+UiHidden = true
+NoCorpse = true
+ReportCollisionsAsEnvironment = true
+NeverFailCasting = true
+AiImmobile = true
+
+[weenie.float]
+HeartbeatInterval = 60.0
+HeartbeatTimestamp = 0.0
+HealthRate = 0.4
+StaminaRate = 5.0
+ManaRate = 200.0
+ArmorModVsSlash = 1.0
+ArmorModVsPierce = 1.0
+ArmorModVsBludgeon = 1.0
+ArmorModVsCold = 0.81
+ArmorModVsFire = 0.81
+ArmorModVsAcid = 0.81
+ArmorModVsElectric = 0.18
+VisualAwarenessRange = 30.0
+PowerupTime = 1.0
+ChargeSpeed = 1.0
+DefaultScale = 1.0
+ResistSlash = 1.0
+ResistPierce = 1.0
+ResistBludgeon = 1.0
+ResistFire = 0.3
+ResistCold = 0.3
+ResistAcid = 0.3
+ResistElectric = 0.8
+ResistHealthBoost = 1.0
+ResistStaminaDrain = 1.0
+ResistStaminaBoost = 1.0
+ResistManaDrain = 1.0
+ResistManaBoost = 1.0
+AiUseMagicDelay = 8.0
+ObviousRadarRange = 10.0
+ResistHealthDrain = 1.0
+
+[weenie.string]
+Name = "Elemental Cloud"
+
+[weenie.did]
+Setup = 0x02000D7D
+MotionTable = 0x09000018
+SoundTable = 0x20000049
+CombatTable = 0x30000008
+Icon = 0x06002762
+PhysicsEffectTable = 0x34000063
+
+[weenie.attribute]
+Strength = { init_level = 10 }
+Endurance = { init_level = 10 }
+Quickness = { init_level = 10 }
+Coordination = { init_level = 10 }
+Focus = { init_level = 100 }
+Self = { init_level = 100 }
+
+[weenie.vital]
+MaxHealth = { init_level = 20, current_level = 25 }
+MaxStamina = { init_level = 200, current_level = 210 }
+MaxMana = { current_level = 100 }
+
+[weenie.skill]
+MeleeDefense = { sac = 3, init_level = 999, last_used_time = 1293.7477040827548 }
+MissileDefense = { sac = 3, init_level = 999, last_used_time = 1293.7477040827548 }
+UnarmedCombat = { sac = 2, init_level = 80, last_used_time = 1293.7477040827548 }
+ArcaneLore = { sac = 3, init_level = 999, last_used_time = 1293.7477040827548 }
+MagicDefense = { sac = 3, init_level = 999, last_used_time = 1293.7477040827548 }
+Deception = { sac = 3, init_level = 999, last_used_time = 1293.7477040827548 }
+Run = { sac = 2, init_level = 10, last_used_time = 1293.7477040827548 }
+CreatureEnchantment = { sac = 3, init_level = 999, last_used_time = 1293.7477040827548 }
+LifeMagic = { sac = 3, init_level = 999, last_used_time = 1293.7477040827548 }
+WarMagic = { sac = 3, init_level = 999, last_used_time = 1293.7477040827548 }
+
+[weenie.body_part]
+Head = { d_type = 8, d_val = 3, d_var = 0.5, base_armor = 20, armor_vs_slash = 20, armor_vs_pierce = 20, armor_vs_bludgeon = 20, armor_vs_cold = 16, armor_vs_fire = 16, armor_vs_acid = 16, armor_vs_electric = 4, bh = 1, hlf = 0.2, mlf = 0.2, llf = 0.2, hrf = 0.2, mrf = 0.2, lrf = 0.2, hlb = 0.2, mlb = 0.2, llb = 0.2, hrb = 0.2, mrb = 0.2, lrb = 0.2 }
+Torso = { d_type = 64, d_val = 3, d_var = 0.5, base_armor = 20, armor_vs_slash = 20, armor_vs_pierce = 20, armor_vs_bludgeon = 20, armor_vs_cold = 16, armor_vs_fire = 16, armor_vs_acid = 16, armor_vs_electric = 4, bh = 2, hlf = 0.4, mlf = 0.4, llf = 0.4, hrf = 0.4, mrf = 0.4, lrf = 0.4, hlb = 0.4, mlb = 0.4, llb = 0.4, hrb = 0.4, mrb = 0.4, lrb = 0.4 }
+Tail = { d_type = 64, d_val = 3, d_var = 0.75, base_armor = 20, armor_vs_slash = 20, armor_vs_pierce = 20, armor_vs_bludgeon = 20, armor_vs_cold = 16, armor_vs_fire = 16, armor_vs_acid = 16, armor_vs_electric = 4, bh = 2, hlf = 0.2, mlf = 0.2, llf = 0.2, hrf = 0.2, mrf = 0.2, lrf = 0.2, hlb = 0.2, mlb = 0.2, llb = 0.2, hrb = 0.2, mrb = 0.2, lrb = 0.2 }
+Wings = { d_type = 64, d_val = 3, d_var = 0.5, base_armor = 10, armor_vs_slash = 10, armor_vs_pierce = 10, armor_vs_bludgeon = 10, armor_vs_cold = 8, armor_vs_fire = 8, armor_vs_acid = 8, armor_vs_electric = 2, bh = 2, hlf = 0.2, mlf = 0.2, llf = 0.2, hrf = 0.2, mrf = 0.2, lrf = 0.2, hlb = 0.2, mlb = 0.2, llb = 0.2, hrb = 0.2, mrb = 0.2, lrb = 0.2 }
+
+[weenie.spell_book]
+2122 = 2.23
+2128 = 2.23
+2136 = 2.23
+2140 = 2.23
+2701 = 2.08
+
+[[weenie.event_filter]]
+event = 94
+
+[[weenie.event_filter]]
+event = 414

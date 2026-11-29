@@ -1,0 +1,120 @@
+[[weenie]]
+class = 28448
+class_name = "eggsburunmorgluuk"
+type = "Creature"
+prov = { from = "source", source = "ACE-World-16PY", revision = "v0.8.8", note = "dated by wcid, window 2004-09-a-small-victory: confidence one-patch" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 35
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+Level = 5
+ArmorType = 0
+CombatMode = 1
+Tolerance = 1
+PhysicsState = 1032
+ShowableOnRadar = 0
+XpOverride = 500
+
+[weenie.bool]
+Stuck = true
+IgnoreCollisions = false
+ReportCollisions = true
+Ethereal = false
+NoCorpse = true
+AiImmobile = true
+DontTurnOrMoveWhenGiving = true
+NpcLooksLikeObject = true
+NpcInteractsSilently = true
+
+[weenie.float]
+HeartbeatInterval = 5.0
+HeartbeatTimestamp = 0.0
+HealthRate = 0.01
+StaminaRate = 4.0
+ManaRate = 2.0
+Shade = 0.8
+ArmorModVsSlash = 1.0
+ArmorModVsPierce = 1.0
+ArmorModVsBludgeon = 1.0
+ArmorModVsCold = 1.0
+ArmorModVsFire = 1.0
+ArmorModVsAcid = 1.0
+ArmorModVsElectric = 1.0
+VisualAwarenessRange = 0.3
+PowerupTime = 1.2
+ChargeSpeed = 1.0
+DefaultScale = 0.9
+UseRadius = 3.0
+ResistSlash = 0.8
+ResistPierce = 1.5
+ResistBludgeon = 1.0
+ResistFire = 1.5
+ResistCold = 1.0
+ResistAcid = 0.0
+ResistElectric = 0.8
+ResistHealthBoost = 1.0
+ResistStaminaDrain = 1.0
+ResistStaminaBoost = 1.0
+ResistManaDrain = 1.0
+ResistManaBoost = 1.0
+ObviousRadarRange = 10.0
+ResistHealthDrain = 1.0
+
+[weenie.string]
+Name = "Burun Egg"
+
+[weenie.did]
+Setup = 0x02001145
+MotionTable = 0x09000127
+SoundTable = 0x2000009D
+CombatTable = 0x30000001
+Icon = 0x0600355E
+PhysicsEffectTable = 0x34000021
+PhysicsScript = 0x00000056
+
+[weenie.attribute]
+Strength = { init_level = 1 }
+Endurance = { init_level = 1 }
+Quickness = { init_level = 1 }
+Coordination = { init_level = 1 }
+Focus = { init_level = 1 }
+Self = { init_level = 1 }
+
+[weenie.vital]
+MaxHealth = { init_level = 9999, current_level = 10000 }
+MaxStamina = { init_level = 9999, current_level = 10000 }
+MaxMana = { current_level = 1 }
+
+[weenie.skill]
+ItemEnchantment = { sac = 3, last_used_time = 2026.6550832459698 }
+
+[weenie.body_part]
+Head = { d_type = 4, d_val = 35, d_var = 0.75, base_armor = 600, armor_vs_slash = 600, armor_vs_pierce = 600, armor_vs_bludgeon = 600, armor_vs_cold = 600, armor_vs_fire = 600, armor_vs_acid = 600, armor_vs_electric = 600, bh = 1, hlf = 0.1, hrf = 0.1, hlb = 0.1, hrb = 0.1 }
+Torso = { d_type = 4, base_armor = 600, armor_vs_slash = 600, armor_vs_pierce = 600, armor_vs_bludgeon = 600, armor_vs_cold = 600, armor_vs_fire = 600, armor_vs_acid = 600, armor_vs_electric = 600, bh = 2, hlf = 0.45, mlf = 0.4, llf = 0.45, hrf = 0.45, mrf = 0.4, lrf = 0.45, hlb = 0.45, mlb = 0.4, llb = 0.45, hrb = 0.45, mrb = 0.4, lrb = 0.45 }
+Arm = { d_type = 4, d_val = 35, d_var = 0.75, base_armor = 600, armor_vs_slash = 600, armor_vs_pierce = 600, armor_vs_bludgeon = 600, armor_vs_cold = 600, armor_vs_fire = 600, armor_vs_acid = 600, armor_vs_electric = 600, bh = 2, mlf = 0.2, llf = 0.1, mrf = 0.2, lrf = 0.1, mlb = 0.2, llb = 0.1, mrb = 0.2, lrb = 0.1 }
+Leg = { d_type = 4, d_val = 20, base_armor = 600, armor_vs_slash = 600, armor_vs_pierce = 600, armor_vs_bludgeon = 600, armor_vs_cold = 600, armor_vs_fire = 600, armor_vs_acid = 600, armor_vs_electric = 600, bh = 3, mlf = 0.2, llf = 0.45, mrf = 0.2, lrf = 0.45, mlb = 0.2, llb = 0.45, mrb = 0.2, lrb = 0.45 }
+Claw = { d_type = 4, d_val = 35, d_var = 0.75, base_armor = 600, armor_vs_slash = 600, armor_vs_pierce = 600, armor_vs_bludgeon = 600, armor_vs_cold = 600, armor_vs_fire = 600, armor_vs_acid = 600, armor_vs_electric = 600, bh = 2, hlf = 0.45, mlf = 0.2, hrf = 0.45, mrf = 0.2, hlb = 0.45, mlb = 0.2, hrb = 0.45, mrb = 0.2 }
+Breath = { d_type = 32, d_val = 30, d_var = 0.5 }
+
+[[weenie.emote]]
+category = "Death"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "StopEvent"
+extent = 1.0
+message = "EventMorgluukTough"
+
+[[weenie.emote.action]]
+type = "StartEvent"
+order = 1
+extent = 1.0
+message = "EventMorgluukWeak"
+
+[[weenie.emote.action]]
+type = "LocalBroadcast"
+order = 2
+message = "The egg explodes violently. A shrill sound reverberates off of the halls, Morgluuk is howling in pain. This egg may have contained his offspring! He has become weaker!"

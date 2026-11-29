@@ -1,0 +1,45 @@
+[[weenie]]
+class = 14467
+class_name = "doorfireplace"
+type = "Door"
+prov = { from = "source", source = "ACE-World-16PY", revision = "v0.8.8", note = "dated by wcid, window 2002-01-flesh-and-blood..2002-02-fever-dreams: confidence two-patch" }
+
+[weenie.int]
+ItemType = 128
+Mass = 2000
+ItemUseable = 1
+Value = 0
+ActivationResponse = 2
+PhysicsState = 24
+
+[weenie.bool]
+Stuck = true
+Open = false
+ReportCollisions = true
+Ethereal = false
+GravityStatus = false
+ResetMessagePending = false
+DefaultOpen = false
+
+[weenie.float]
+ResetInterval = 6.0
+UseRadius = 2.0
+
+[weenie.string]
+Name = "Fireplace"
+ShortDesc = "Just an ordinary fireplace."
+
+[weenie.did]
+Setup = 0x02000BDE
+MotionTable = 0x090000CC
+SoundTable = 0x20000084
+Icon = 0x060023AD
+PhysicsEffectTable = 0x3400002B
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "LocalBroadcast"
+message = "The fireplace slides smoothly aside."

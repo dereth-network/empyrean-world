@@ -1,0 +1,48 @@
+[[weenie]]
+class = 27439
+class_name = "sarcophagushookable"
+type = "Hooker"
+prov = { from = "source", source = "ACE-World-16PY", revision = "v0.8.8", note = "dated by wcid, window 2004-05-mired-hearts: confidence one-patch" }
+
+[weenie.int]
+ItemType = 128
+EncumbranceVal = 1000
+Mass = 1000
+ItemUseable = 1
+Value = 200
+PhysicsState = 1044
+HookPlacement = 103
+HookType = 9
+HookGroup = 1
+
+[weenie.bool]
+Ethereal = true
+Inscribable = true
+
+[weenie.string]
+Name = "Coffin"
+Use = "Use this item on floor and yard hooks."
+LongDesc = "A coffin in very good condition. Whomever owned it before you took good care of it."
+Quest = "PickedUpSarchophagusHookable"
+
+[weenie.did]
+Setup = 0x020000CE
+MotionTable = 0x09000159
+SoundTable = 0x20000026
+Icon = 0x060012C7
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x4000000B
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 1
+delay = 1.0
+extent = 1.0
+motion = 0x4000000C

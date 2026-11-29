@@ -1,0 +1,392 @@
+[[weenie]]
+class = 30461
+class_name = "craftingforgesalvaging"
+type = "Creature"
+prov = { from = "source", source = "ACE-World-16PY", revision = "v0.8.8", note = "named in the notes of 2004-12-the-calm (listed as new)" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 63
+ItemsCapacity = -1
+ContainersCapacity = -1
+Mass = 120
+ItemUseable = 32
+Level = 239
+ArmorType = 0
+PhysicsState = 6292504
+RadarBlipColor = 3
+ShowableOnRadar = 0
+PlayerKillerStatus = 16
+XpOverride = 20166
+
+[weenie.bool]
+Stuck = true
+AiUsesMana = false
+AllowGive = true
+ReportCollisions = true
+Ethereal = false
+Attackable = false
+ReportCollisionsAsEnvironment = true
+AllowEdgeSlide = true
+NeverFailCasting = true
+AiImmobile = true
+DontTurnOrMoveWhenGiving = true
+NpcLooksLikeObject = true
+
+[weenie.float]
+HeartbeatInterval = 5.0
+HeartbeatTimestamp = 0.0
+HealthRate = 1.1
+StaminaRate = 0.5
+ManaRate = 2.0
+ArmorModVsSlash = 0.79
+ArmorModVsPierce = 0.79
+ArmorModVsBludgeon = 0.8
+ArmorModVsCold = 1.0
+ArmorModVsFire = 1.0
+ArmorModVsAcid = 1.0
+ArmorModVsElectric = 1.0
+DefaultScale = 1.4
+UseRadius = 3.0
+ResistSlash = 1.0
+ResistPierce = 1.0
+ResistBludgeon = 1.0
+ResistFire = 1.0
+ResistCold = 1.0
+ResistAcid = 1.0
+ResistElectric = 1.0
+ResistHealthBoost = 1.0
+ResistStaminaDrain = 1.0
+ResistStaminaBoost = 1.0
+ResistManaDrain = 1.0
+ResistManaBoost = 1.0
+ObviousRadarRange = 10.0
+ResistHealthDrain = 1.0
+
+[weenie.string]
+Name = "Salvaging Forge"
+
+[weenie.did]
+Setup = 0x0200124A
+MotionTable = 0x090000CB
+SoundTable = 0x20000014
+CombatTable = 0x3000001E
+Icon = 0x060036E0
+PhysicsEffectTable = 0x3400002A
+
+[weenie.attribute]
+Strength = { init_level = 380 }
+Endurance = { init_level = 340 }
+Quickness = { init_level = 250 }
+Coordination = { init_level = 330 }
+Focus = { init_level = 250 }
+Self = { init_level = 285 }
+
+[weenie.vital]
+MaxHealth = { init_level = 200, current_level = 370 }
+MaxStamina = { init_level = 151, current_level = 491 }
+MaxMana = { init_level = 201, current_level = 486 }
+
+[weenie.skill]
+ItemEnchantment = { sac = 3, init_level = 400, last_used_time = 2261.881881483545 }
+
+[weenie.body_part]
+Head = { d_type = 8, d_val = 3, d_var = 0.5, base_armor = 20, armor_vs_slash = 16, armor_vs_pierce = 16, armor_vs_bludgeon = 16, armor_vs_cold = 20, armor_vs_fire = 20, armor_vs_acid = 20, armor_vs_electric = 20, bh = 1, hlf = 0.2, mlf = 0.2, llf = 0.2, hrf = 0.2, mrf = 0.2, lrf = 0.2, hlb = 0.2, mlb = 0.2, llb = 0.2, hrb = 0.2, mrb = 0.2, lrb = 0.2 }
+Torso = { d_type = 64, d_val = 3, d_var = 0.5, base_armor = 20, armor_vs_slash = 16, armor_vs_pierce = 16, armor_vs_bludgeon = 16, armor_vs_cold = 20, armor_vs_fire = 20, armor_vs_acid = 20, armor_vs_electric = 20, bh = 2, hlf = 0.4, mlf = 0.4, llf = 0.4, hrf = 0.4, mrf = 0.4, lrf = 0.4, hlb = 0.4, mlb = 0.4, llb = 0.4, hrb = 0.4, mrb = 0.4, lrb = 0.4 }
+Tail = { d_type = 64, d_val = 3, d_var = 0.75, base_armor = 20, armor_vs_slash = 16, armor_vs_pierce = 16, armor_vs_bludgeon = 16, armor_vs_cold = 20, armor_vs_fire = 20, armor_vs_acid = 20, armor_vs_electric = 20, bh = 2, hlf = 0.2, mlf = 0.2, llf = 0.2, hrf = 0.2, mrf = 0.2, lrf = 0.2, hlb = 0.2, mlb = 0.2, llb = 0.2, hrb = 0.2, mrb = 0.2, lrb = 0.2 }
+Wings = { d_type = 64, d_val = 3, d_var = 0.5, base_armor = 10, armor_vs_slash = 8, armor_vs_pierce = 8, armor_vs_bludgeon = 8, armor_vs_cold = 10, armor_vs_fire = 10, armor_vs_acid = 10, armor_vs_electric = 10, bh = 2, hlf = 0.2, mlf = 0.2, llf = 0.2, hrf = 0.2, mrf = 0.2, lrf = 0.2, hlb = 0.2, mlb = 0.2, llb = 0.2, hrb = 0.2, mrb = 0.2, lrb = 0.2 }
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 30476
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "ForgeEssenceGiven1204@North"
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 30474
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "ForgeEssenceGiven1204@South"
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 30475
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "ForgeEssenceGiven1204@West"
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "ForgeEssenceGiven1204@Use"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 0.01
+quest = "ForgeEssenceGiven1204@Use"
+
+[[weenie.emote.action]]
+type = "TextDirect"
+extent = 1.0
+message = "Your Salvaging skill is temporarily increased. You feel more confident - more powerful. But at the same time, your heart flutters within your chest, your breath catches in your throat, and you feel a deep, dark cold in the pit of your stomach. You wonder briefly just what long-term effect this crafting forge may have on you."
+
+[[weenie.emote.action]]
+type = "CastSpellInstant"
+order = 1
+extent = 1.0
+spell_id = 3748
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 2
+extent = 1.0
+message = "CraftingForgeUsed1204"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 3
+extent = 1.0
+message = "CraftingForgeUsed1204"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "ForgeEssenceGiven1204@Use"
+
+[[weenie.emote.action]]
+type = "CastSpellInstant"
+extent = 1.0
+spell_id = 3748
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 1
+extent = 1.0
+message = "CraftingForgeUsed1204"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 2
+extent = 1.0
+message = "CraftingForgeUsed1204"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "ForgeEssenceGiven1204@North"
+
+[[weenie.emote.action]]
+type = "TextDirect"
+extent = 1.0
+message = "You are commended for fueling the Salvaging Forge!"
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+order = 1
+extent = 1.0
+message = "Test_Level"
+min = 1
+max = 125
+stat = 25
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "ForgeEssenceGiven1204@South"
+
+[[weenie.emote.action]]
+type = "TextDirect"
+extent = 1.0
+message = "You are commended for fueling the Salvaging Forge!"
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+order = 1
+extent = 1.0
+message = "Test_Level"
+min = 1
+max = 125
+stat = 25
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "ForgeEssenceGiven1204@West"
+
+[[weenie.emote.action]]
+type = "TextDirect"
+extent = 1.0
+message = "You are commended for fueling the Salvaging Forge!"
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+order = 1
+extent = 1.0
+message = "Test_Level"
+min = 1
+max = 125
+stat = 25
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 0.01
+quest = "ForgeEssenceGiven1204@Use"
+
+[[weenie.emote.action]]
+type = "TextDirect"
+extent = 1.0
+message = "Your Salvaging skill is temporarily increased. You feel more confident - more powerful. But at the same time, your heart flutters within your chest, your breath catches in your throat, and you feel a deep, dark cold in the pit of your stomach. You wonder briefly just what long-term effect this crafting forge may have on you."
+
+[[weenie.emote.action]]
+type = "CastSpellInstant"
+order = 1
+extent = 1.0
+spell_id = 3757
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 2
+extent = 1.0
+message = "CraftingForgeUsed1204"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 3
+extent = 1.0
+message = "CraftingForgeUsed1204"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "ForgeEssenceGiven1204@Use"
+
+[[weenie.emote.action]]
+type = "CastSpellInstant"
+extent = 1.0
+spell_id = 3757
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 1
+extent = 1.0
+message = "CraftingForgeUsed1204"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 2
+extent = 1.0
+message = "CraftingForgeUsed1204"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "ForgeEssenceGiven1204@North"
+
+[[weenie.emote.action]]
+type = "TextDirect"
+extent = 1.0
+message = "You are commended for fueling the Salvaging Forge! From now on you shall obtain a longer-lasting boon from all crafting forges!"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 1
+extent = 1.0
+message = "ForgeEssenceGiven1204"
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+order = 2
+extent = 1.0
+message = "Test_Level"
+min = 1
+max = 125
+stat = 25
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "ForgeEssenceGiven1204@South"
+
+[[weenie.emote.action]]
+type = "TextDirect"
+extent = 1.0
+message = "You are commended for fueling the Salvaging Forge! From now on you shall obtain a longer-lasting boon from all crafting forges!"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 1
+extent = 1.0
+message = "ForgeEssenceGiven1204"
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+order = 2
+extent = 1.0
+message = "Test_Level"
+min = 1
+max = 125
+stat = 25
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "ForgeEssenceGiven1204@West"
+
+[[weenie.emote.action]]
+type = "TextDirect"
+extent = 1.0
+message = "You are commended for fueling the Salvaging Forge! From now on you shall obtain a longer-lasting boon from all crafting forges!"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 1
+extent = 1.0
+message = "ForgeEssenceGiven1204"
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+order = 2
+extent = 1.0
+message = "Test_Level"
+min = 1
+max = 125
+stat = 25
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "Test_Level"
+
+[[weenie.emote.action]]
+type = "AwardLevelProportionalXP"
+extent = 1.0
+min_64 = 0
+max_64 = 3322562
+display = false
+percent = 0.02
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "Test_Level"
+
+[[weenie.emote.action]]
+type = "AwardNoShareXP"
+extent = 1.0
+amount_64 = 3322562
+hero_xp_64 = 0

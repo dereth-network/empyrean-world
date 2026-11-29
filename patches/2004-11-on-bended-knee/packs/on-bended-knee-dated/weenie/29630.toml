@@ -1,0 +1,40 @@
+[[weenie]]
+class = 29630
+class_name = "lever-number16-toc"
+type = "Switch"
+prov = { from = "source", source = "ACE-World-16PY", revision = "v0.8.8", note = "dated by wcid, window 2004-11-on-bended-knee: confidence one-patch" }
+
+[weenie.int]
+ItemType = 128
+ItemUseable = 48
+ActivationResponse = 2048
+PhysicsState = 20
+Active = 1
+
+[weenie.bool]
+Stuck = true
+GravityStatus = false
+
+[weenie.float]
+UseRadius = 2.0
+
+[weenie.string]
+Name = "16"
+LongDesc = "A lever marked with the number 16."
+
+[weenie.did]
+Setup = 0x02001166
+MotionTable = 0x0900006F
+SoundTable = 0x20000044
+Icon = 0x060010E8
+PhysicsEffectTable = 0x3400002B
+UseTargetAnimation = 0x10000051
+
+[[weenie.emote]]
+category = "Activation"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "CastSpellInstant"
+extent = 1.0
+spell_id = 3558

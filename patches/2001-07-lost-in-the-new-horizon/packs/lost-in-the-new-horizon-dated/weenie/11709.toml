@@ -1,0 +1,47 @@
+[[weenie]]
+class = 11709
+class_name = "leverawardxp"
+type = "Switch"
+prov = { from = "source", source = "ACE-World-16PY", revision = "v0.8.8", note = "dated by wcid in Dark Majesty's stretch, window 2001-07-lost-in-the-new-horizon..2001-08-crests-of-a-turbulent-sea: confidence two-patch" }
+
+[weenie.int]
+ItemType = 128
+ItemUseable = 48
+ActivationResponse = 2048
+PhysicsState = 16
+Active = 1
+
+[weenie.bool]
+Stuck = true
+Ethereal = false
+GravityStatus = false
+
+[weenie.float]
+UseRadius = 2.5
+
+[weenie.string]
+Name = "Lever of Experience"
+
+[weenie.did]
+Setup = 0x0200031F
+MotionTable = 0x0900006F
+SoundTable = 0x20000045
+Icon = 0x060010E8
+PhysicsEffectTable = 0x3400002B
+UseTargetAnimation = 0x10000051
+
+[[weenie.emote]]
+category = "Activation"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "AwardXP"
+extent = 1.0
+amount_64 = 1000000
+hero_xp_64 = 0
+
+[[weenie.emote.action]]
+type = "InflictVitaePenalty"
+order = 1
+extent = 1.0
+amount = 5

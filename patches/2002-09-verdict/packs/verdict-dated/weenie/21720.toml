@@ -1,0 +1,1414 @@
+[[weenie]]
+class = 21720
+class_name = "chestgaerlanprison"
+type = "Creature"
+prov = { from = "source", source = "ACE-World-16PY", revision = "v0.8.8", note = "named in the notes of 2002-09-verdict (listed as new)" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 47
+ItemsCapacity = -1
+ContainersCapacity = -1
+Mass = 120
+ItemUseable = 32
+Level = 710
+ArmorType = 0
+PhysicsState = 6292504
+RadarBlipColor = 3
+ShowableOnRadar = 0
+PlayerKillerStatus = 16
+XpOverride = 5228
+
+[weenie.bool]
+Stuck = true
+ReportCollisions = true
+Ethereal = false
+Attackable = false
+ReportCollisionsAsEnvironment = true
+AllowEdgeSlide = true
+AiImmobile = true
+DontTurnOrMoveWhenGiving = true
+NpcLooksLikeObject = true
+
+[weenie.float]
+HeartbeatInterval = 5.0
+HeartbeatTimestamp = 0.0
+HealthRate = 1.1
+StaminaRate = 0.5
+ManaRate = 2.0
+ArmorModVsSlash = 0.79
+ArmorModVsPierce = 0.79
+ArmorModVsBludgeon = 0.8
+ArmorModVsCold = 1.0
+ArmorModVsFire = 1.0
+ArmorModVsAcid = 1.0
+ArmorModVsElectric = 1.0
+UseRadius = 3.0
+ResistSlash = 1.0
+ResistPierce = 1.0
+ResistBludgeon = 1.0
+ResistFire = 1.0
+ResistCold = 1.0
+ResistAcid = 1.0
+ResistElectric = 1.0
+ResistHealthBoost = 1.0
+ResistStaminaDrain = 1.0
+ResistStaminaBoost = 1.0
+ResistManaDrain = 1.0
+ResistManaBoost = 1.0
+ObviousRadarRange = 10.0
+ResistHealthDrain = 1.0
+
+[weenie.string]
+Name = "Gaerlan's Phylacteric Prison"
+ShortDesc = "A crystal prison containing Gaerlan's life essence."
+
+[weenie.did]
+Setup = 0x02000DDA
+MotionTable = 0x09000117
+SoundTable = 0x20000059
+CombatTable = 0x30000027
+Icon = 0x06002631
+PhysicsEffectTable = 0x34000074
+
+[weenie.attribute]
+Strength = { init_level = 100 }
+Endurance = { init_level = 1 }
+Quickness = { init_level = 1 }
+Coordination = { init_level = 1 }
+Focus = { init_level = 1 }
+Self = { init_level = 1 }
+
+[weenie.vital]
+MaxHealth = { init_level = 200, current_level = 201 }
+MaxStamina = { init_level = 151, current_level = 152 }
+MaxMana = { init_level = 201, current_level = 202 }
+
+[weenie.skill]
+ArcaneLore = { sac = 3, init_level = 200, last_used_time = 1315.029230148897 }
+ManaConversion = { sac = 3, init_level = 200, last_used_time = 1315.029230148897 }
+Jump = { sac = 3, init_level = 200, last_used_time = 1315.029230148897 }
+Run = { sac = 3, init_level = 200, last_used_time = 1315.029230148897 }
+CreatureEnchantment = { sac = 3, init_level = 900, last_used_time = 1315.029230148897 }
+LifeMagic = { sac = 3, init_level = 900, last_used_time = 1315.029230148897 }
+WarMagic = { sac = 3, init_level = 900, last_used_time = 1315.029230148897 }
+
+[weenie.body_part]
+Head = { d_type = 4, base_armor = 200, armor_vs_slash = 158, armor_vs_pierce = 158, armor_vs_bludgeon = 160, armor_vs_cold = 200, armor_vs_fire = 200, armor_vs_acid = 200, armor_vs_electric = 200, bh = 1, hlf = 0.33, hrf = 0.33, hlb = 0.33, hrb = 0.33 }
+Chest = { d_type = 4, base_armor = 200, armor_vs_slash = 158, armor_vs_pierce = 158, armor_vs_bludgeon = 160, armor_vs_cold = 200, armor_vs_fire = 200, armor_vs_acid = 200, armor_vs_electric = 200, bh = 2, hlf = 0.44, mlf = 0.17, hrf = 0.44, mrf = 0.17, hlb = 0.44, mlb = 0.17, hrb = 0.44, mrb = 0.17 }
+Abdomen = { d_type = 4, base_armor = 200, armor_vs_slash = 158, armor_vs_pierce = 158, armor_vs_bludgeon = 160, armor_vs_cold = 200, armor_vs_fire = 200, armor_vs_acid = 200, armor_vs_electric = 200, bh = 3, mlf = 0.17, mrf = 0.17, mlb = 0.17, mrb = 0.17 }
+UpperArm = { d_type = 4, base_armor = 200, armor_vs_slash = 158, armor_vs_pierce = 158, armor_vs_bludgeon = 160, armor_vs_cold = 200, armor_vs_fire = 200, armor_vs_acid = 200, armor_vs_electric = 200, bh = 1, hlf = 0.23, mlf = 0.03, hrf = 0.23, mrf = 0.03, hlb = 0.23, mlb = 0.03, hrb = 0.23, mrb = 0.03 }
+LowerArm = { d_type = 4, base_armor = 200, armor_vs_slash = 158, armor_vs_pierce = 158, armor_vs_bludgeon = 160, armor_vs_cold = 200, armor_vs_fire = 200, armor_vs_acid = 200, armor_vs_electric = 200, bh = 2, mlf = 0.3, mrf = 0.3, mlb = 0.3, mrb = 0.3 }
+Hand = { d_type = 4, d_val = 90, d_var = 0.75, base_armor = 200, armor_vs_slash = 158, armor_vs_pierce = 158, armor_vs_bludgeon = 160, armor_vs_cold = 200, armor_vs_fire = 200, armor_vs_acid = 200, armor_vs_electric = 200, bh = 2, mlf = 0.2, mrf = 0.2, mlb = 0.2, mrb = 0.2 }
+UpperLeg = { d_type = 4, base_armor = 200, armor_vs_slash = 158, armor_vs_pierce = 158, armor_vs_bludgeon = 160, armor_vs_cold = 200, armor_vs_fire = 200, armor_vs_acid = 200, armor_vs_electric = 200, bh = 3, mlf = 0.13, llf = 0.18, mrf = 0.13, lrf = 0.18, mlb = 0.13, llb = 0.18, mrb = 0.13, lrb = 0.18 }
+LowerLeg = { d_type = 4, base_armor = 200, armor_vs_slash = 158, armor_vs_pierce = 158, armor_vs_bludgeon = 160, armor_vs_cold = 200, armor_vs_fire = 200, armor_vs_acid = 200, armor_vs_electric = 200, bh = 3, llf = 0.6, lrf = 0.6, llb = 0.6, lrb = 0.6 }
+Foot = { d_type = 4, d_val = 90, d_var = 0.75, base_armor = 200, armor_vs_slash = 158, armor_vs_pierce = 158, armor_vs_bludgeon = 160, armor_vs_cold = 200, armor_vs_fire = 200, armor_vs_acid = 200, armor_vs_electric = 200, bh = 3, llf = 0.22, lrf = 0.22, llb = 0.22, lrb = 0.22 }
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "GaerlanDefeated"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "GaerlanDefeated"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "A woman's voice sounds in your mind, \"You have not yet earned the right to draw what you will from his soul. Return when you have waited a full cycle of the days. Greed is a poor attribute to have, child."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "GaerlanKiller"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+extent = 1.0
+message = "GaerlanDefeated"
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 21374
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Give"
+order = 2
+extent = 1.0
+destination_type = 0
+weenie_class_id = 21434
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 3
+extent = 1.0
+message = "GaerlanKiller"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 4
+extent = 1.0
+message = "GaerlanCrit"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 5
+extent = 1.0
+message = "GaerlanPreamble"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 6
+extent = 1.0
+message = "GaerlanQuest"
+
+[[weenie.emote.action]]
+type = "InqSkillTrained"
+order = 7
+extent = 1.0
+message = "war_magic_trained"
+stat = 34
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "GaerlanCrit"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+extent = 1.0
+message = "GaerlanDefeated"
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 21375
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Give"
+order = 2
+extent = 1.0
+destination_type = 0
+weenie_class_id = 21434
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 3
+extent = 1.0
+message = "GaerlanCrit"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 4
+extent = 1.0
+message = "GaerlanPreamble"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 5
+extent = 1.0
+message = "GaerlanQuest"
+
+[[weenie.emote.action]]
+type = "InqSkillTrained"
+order = 6
+extent = 1.0
+message = "war_magic_trained"
+stat = 34
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "GaerlanWar1"
+
+[[weenie.emote.action]]
+type = "InqSkillTrained"
+extent = 1.0
+message = "life_magic_trained"
+stat = 33
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "GaerlanLife"
+
+[[weenie.emote.action]]
+type = "InqSkillTrained"
+extent = 1.0
+message = "melee_defense_trained"
+stat = 6
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "GaerlanShield"
+
+[[weenie.emote.action]]
+type = "InqSkillTrained"
+extent = 1.0
+message = "sword_trained"
+stat = 11
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "GaerlanSword"
+
+[[weenie.emote.action]]
+type = "InqSkillTrained"
+extent = 1.0
+message = "bow_trained"
+stat = 2
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "GaerlanBow"
+
+[[weenie.emote.action]]
+type = "InqSkillTrained"
+extent = 1.0
+message = "missile_defense_trained"
+stat = 7
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "GaerlanBreastplate"
+
+[[weenie.emote.action]]
+type = "InqSkillTrained"
+extent = 1.0
+message = "axe_trained"
+stat = 1
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "GaerlanWarhammer"
+
+[[weenie.emote.action]]
+type = "InqSkillTrained"
+extent = 1.0
+message = "mace_trained"
+stat = 5
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "GaerlanMace"
+
+[[weenie.emote.action]]
+type = "InqSkillTrained"
+extent = 1.0
+message = "crossbow_trained"
+stat = 3
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "GaerlanCrossbow"
+
+[[weenie.emote.action]]
+type = "InqSkillTrained"
+extent = 1.0
+message = "spear_trained"
+stat = 9
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "GaerlanSpear"
+
+[[weenie.emote.action]]
+type = "InqSkillTrained"
+extent = 1.0
+message = "unarmed_combat_trained"
+stat = 13
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "GaerlanCestus"
+
+[[weenie.emote.action]]
+type = "InqSkillTrained"
+extent = 1.0
+message = "thrown_weapon_trained"
+stat = 12
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "GaerlanAtlatl"
+
+[[weenie.emote.action]]
+type = "InqSkillTrained"
+extent = 1.0
+message = "staff_trained"
+stat = 10
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "GaerlanStaff"
+
+[[weenie.emote.action]]
+type = "InqSkillTrained"
+extent = 1.0
+message = "dagger_trained"
+stat = 4
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "GaerlanDagger"
+
+[[weenie.emote.action]]
+type = "InqSkillTrained"
+extent = 1.0
+message = "mana_conversion_trained"
+stat = 16
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "GaerlanRing"
+
+[[weenie.emote.action]]
+type = "InqSkillTrained"
+extent = 1.0
+message = "arcane_lore_trained"
+stat = 14
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "GaerlanBracelet"
+
+[[weenie.emote.action]]
+type = "InqSkillTrained"
+extent = 1.0
+message = "magic_defense_trained"
+stat = 15
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "GaerlanNecklace"
+
+[[weenie.emote.action]]
+type = "InqSkillTrained"
+extent = 1.0
+message = "leadership_trained"
+stat = 35
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "GaerlanCirclet"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "RepeatText"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "GaerlanDefeated"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "GaerlanKiller"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "GaerlanKiller"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "GaerlanCrit"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "GaerlanCrit"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "There is nothing for you here, child."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 0.25
+quest = "GaerlanWar1"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+destination_type = 0
+weenie_class_id = 21912
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 1
+extent = 1.0
+message = "GaerlanWar1"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 0.5
+quest = "GaerlanWar1"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+destination_type = 0
+weenie_class_id = 21911
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 1
+extent = 1.0
+message = "GaerlanWar1"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 0.75
+quest = "GaerlanWar1"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+destination_type = 0
+weenie_class_id = 21910
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 1
+extent = 1.0
+message = "GaerlanWar1"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "GaerlanWar1"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+destination_type = 0
+weenie_class_id = 21395
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 1
+extent = 1.0
+message = "GaerlanWar1"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "GaerlanLife"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+extent = 1.0
+message = "GaerlanLife"
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 21396
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "GaerlanShield"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+extent = 1.0
+message = "GaerlanShield"
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 21377
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "GaerlanSword"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+extent = 1.0
+message = "GaerlanSword"
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 21913
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "GaerlanBow"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+extent = 1.0
+message = "GaerlanBow"
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 21427
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "GaerlanBreastplate"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+extent = 1.0
+message = "GaerlanBreastplate"
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 21527
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "GaerlanWarhammer"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+extent = 1.0
+message = "GaerlanWarhammer"
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 21435
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "GaerlanMace"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+extent = 1.0
+message = "GaerlanMace"
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 21431
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "GaerlanCrossbow"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+extent = 1.0
+message = "GaerlanCrossbow"
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 21429
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "GaerlanSpear"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+extent = 1.0
+message = "GaerlanSpear"
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 21432
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "GaerlanCestus"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+extent = 1.0
+message = "GaerlanCestus"
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 21428
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "GaerlanAtlatl"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+extent = 1.0
+message = "GaerlanAtlatl"
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 21426
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "GaerlanStaff"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+extent = 1.0
+message = "GaerlanStaff"
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 21433
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "GaerlanDagger"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+extent = 1.0
+message = "GaerlanDagger"
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 21430
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "GaerlanRing"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+extent = 1.0
+message = "GaerlanRing"
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 21394
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "GaerlanBracelet"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+extent = 1.0
+message = "GaerlanBracelet"
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 21392
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "GaerlanNecklace"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+extent = 1.0
+message = "GaerlanNecklace"
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 21393
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "GaerlanCirclet"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+extent = 1.0
+message = "GaerlanCirclet"
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 21372
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "war_magic_trained"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "GaerlanWar1"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "life_magic_trained"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "GaerlanLife"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "melee_defense_trained"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "GaerlanShield"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "sword_trained"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "GaerlanSword"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "bow_trained"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "GaerlanBow"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "missile_defense_trained"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "GaerlanBreastplate"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "axe_trained"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "GaerlanWarhammer"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "mace_trained"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "GaerlanMace"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "crossbow_trained"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "GaerlanCrossbow"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "spear_trained"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "GaerlanSpear"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "unarmed_combat_trained"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "GaerlanCestus"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "thrown_weapon_trained"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "GaerlanAtlatl"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "staff_trained"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "GaerlanStaff"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "dagger_trained"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "GaerlanDagger"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "mana_conversion_trained"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "GaerlanRing"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "arcane_lore_trained"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "GaerlanBracelet"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "magic_defense_trained"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "GaerlanNecklace"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "leadership_trained"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "GaerlanCirclet"
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "war_magic_trained"
+
+[[weenie.emote.action]]
+type = "InqSkillTrained"
+extent = 1.0
+message = "life_magic_trained"
+stat = 33
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "life_magic_trained"
+
+[[weenie.emote.action]]
+type = "InqSkillTrained"
+extent = 1.0
+message = "melee_defense_trained"
+stat = 6
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "melee_defense_trained"
+
+[[weenie.emote.action]]
+type = "InqSkillTrained"
+extent = 1.0
+message = "sword_trained"
+stat = 11
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "sword_trained"
+
+[[weenie.emote.action]]
+type = "InqSkillTrained"
+extent = 1.0
+message = "bow_trained"
+stat = 2
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "bow_trained"
+
+[[weenie.emote.action]]
+type = "InqSkillTrained"
+extent = 1.0
+message = "missile_defense_trained"
+stat = 7
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "missile_defense_trained"
+
+[[weenie.emote.action]]
+type = "InqSkillTrained"
+extent = 1.0
+message = "axe_trained"
+stat = 1
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "axe_trained"
+
+[[weenie.emote.action]]
+type = "InqSkillTrained"
+extent = 1.0
+message = "mace_trained"
+stat = 5
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "mace_trained"
+
+[[weenie.emote.action]]
+type = "InqSkillTrained"
+extent = 1.0
+message = "crossbow_trained"
+stat = 3
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "crossbow_trained"
+
+[[weenie.emote.action]]
+type = "InqSkillTrained"
+extent = 1.0
+message = "spear_trained"
+stat = 9
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "spear_trained"
+
+[[weenie.emote.action]]
+type = "InqSkillTrained"
+extent = 1.0
+message = "unarmed_combat_trained"
+stat = 13
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "unarmed_combat_trained"
+
+[[weenie.emote.action]]
+type = "InqSkillTrained"
+extent = 1.0
+message = "thrown_weapon_trained"
+stat = 12
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "thrown_weapon_trained"
+
+[[weenie.emote.action]]
+type = "InqSkillTrained"
+extent = 1.0
+message = "staff_trained"
+stat = 10
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "staff_trained"
+
+[[weenie.emote.action]]
+type = "InqSkillTrained"
+extent = 1.0
+message = "dagger_trained"
+stat = 4
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "dagger_trained"
+
+[[weenie.emote.action]]
+type = "InqSkillTrained"
+extent = 1.0
+message = "mana_conversion_trained"
+stat = 16
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "mana_conversion_trained"
+
+[[weenie.emote.action]]
+type = "InqSkillTrained"
+extent = 1.0
+message = "arcane_lore_trained"
+stat = 14
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "arcane_lore_trained"
+
+[[weenie.emote.action]]
+type = "InqSkillTrained"
+extent = 1.0
+message = "magic_defense_trained"
+stat = 15
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "magic_defense_trained"
+
+[[weenie.emote.action]]
+type = "InqSkillTrained"
+extent = 1.0
+message = "leadership_trained"
+stat = 35
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "leadership_trained"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "RepeatText"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "RepeatText"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+extent = 1.0
+message = "GaerlanWar1"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 1
+extent = 1.0
+message = "GaerlanLife"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 2
+extent = 1.0
+message = "GaerlanSword"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 3
+extent = 1.0
+message = "GaerlanShield"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 4
+extent = 1.0
+message = "GaerlanBow"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 5
+extent = 1.0
+message = "GaerlanCrossbow"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 6
+extent = 1.0
+message = "GaerlanNecklace"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 7
+extent = 1.0
+message = "GaerlanBracelet"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 8
+extent = 1.0
+message = "GaerlanWarhammer"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 9
+extent = 1.0
+message = "GaerlanMace"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 10
+extent = 1.0
+message = "GaerlanSpear"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 11
+extent = 1.0
+message = "GaerlanStaff"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 12
+extent = 1.0
+message = "GaerlanStave"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 13
+extent = 1.0
+message = "GaerlanCestus"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 14
+extent = 1.0
+message = "GaerlanAtlatl"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 15
+extent = 1.0
+message = "GaerlanDagger"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 16
+extent = 1.0
+message = "GaerlanRing"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 17
+extent = 1.0
+message = "GaerlanCirclet"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 18
+extent = 1.0
+message = "GaerlanBreastplate"
+
+[[weenie.emote.action]]
+type = "InqSkillTrained"
+order = 19
+extent = 1.0
+message = "war_magic_trained"
+stat = 34

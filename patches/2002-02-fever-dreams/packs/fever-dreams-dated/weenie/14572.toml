@@ -1,0 +1,369 @@
+[[weenie]]
+class = 14572
+class_name = "empyreanfemaleinvoking"
+type = "Creature"
+prov = { from = "source", source = "ACE-World-16PY", revision = "v0.8.8", note = "named in the notes of 2002-02-fever-dreams (listed as new)" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 51
+PaletteTemplate = 90
+ItemsCapacity = -1
+ContainersCapacity = -1
+Mass = 120
+ItemUseable = 32
+Level = 620
+ArmorType = 0
+PhysicsState = 6292504
+RadarBlipColor = 8
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+XpOverride = 23974
+
+[weenie.bool]
+Stuck = true
+AllowGive = false
+ReportCollisions = true
+Ethereal = false
+Attackable = false
+NoCorpse = true
+ReportCollisionsAsEnvironment = true
+AllowEdgeSlide = true
+AiImmobile = true
+AiAcceptEverything = true
+
+[weenie.float]
+HeartbeatInterval = 5.0
+HeartbeatTimestamp = 0.0
+HealthRate = 0.16
+StaminaRate = 5.0
+ManaRate = 1.0
+ArmorModVsSlash = 0.9
+ArmorModVsPierce = 1.0
+ArmorModVsBludgeon = 1.1
+ArmorModVsCold = 0.4
+ArmorModVsFire = 0.4
+ArmorModVsAcid = 1.0
+ArmorModVsElectric = 0.6
+DefaultScale = 1.8
+UseRadius = 20.0
+ResistSlash = 1.0
+ResistPierce = 1.0
+ResistBludgeon = 1.0
+ResistFire = 1.0
+ResistCold = 1.0
+ResistAcid = 1.0
+ResistElectric = 1.0
+ResistHealthBoost = 1.0
+ResistStaminaDrain = 1.0
+ResistStaminaBoost = 1.0
+ResistManaDrain = 1.0
+ResistManaBoost = 1.0
+ObviousRadarRange = 10.0
+ResistHealthDrain = 1.0
+
+[weenie.string]
+Name = "Yalaini Woman"
+Sex = "Female"
+HeritageGroup = "Empyrean"
+Template = "Yalaini"
+
+[weenie.did]
+Setup = 0x0200004E
+MotionTable = 0x09000001
+SoundTable = 0x20000002
+CombatTable = 0x30000000
+PaletteBase = 0x0400007E
+ClothingBase = 0x10000374
+Icon = 0x06001036
+
+[weenie.attribute]
+Strength = { init_level = 400 }
+Endurance = { init_level = 610 }
+Quickness = { init_level = 100 }
+Coordination = { init_level = 300 }
+Focus = { init_level = 500 }
+Self = { init_level = 600 }
+
+[weenie.vital]
+MaxHealth = { init_level = 5, current_level = 310 }
+MaxStamina = { init_level = 110, current_level = 720 }
+MaxMana = { init_level = 5, current_level = 605 }
+
+[weenie.skill]
+MeleeDefense = { sac = 2, init_level = 1, last_used_time = 897.0323315469601 }
+MissileDefense = { sac = 2, init_level = 1, last_used_time = 897.0323315469601 }
+UnarmedCombat = { sac = 2, init_level = 1, last_used_time = 897.0323315469601 }
+
+[weenie.body_part]
+Head = { d_type = 4, bh = 1, hlf = 0.33, hrf = 0.33, hlb = 0.33, hrb = 0.33 }
+Chest = { d_type = 4, bh = 2, hlf = 0.44, mlf = 0.17, hrf = 0.44, mrf = 0.17, hlb = 0.44, mlb = 0.17, hrb = 0.44, mrb = 0.17 }
+Abdomen = { d_type = 4, bh = 3, mlf = 0.17, mrf = 0.17, mlb = 0.17, mrb = 0.17 }
+UpperArm = { d_type = 4, bh = 1, hlf = 0.23, mlf = 0.03, hrf = 0.23, mrf = 0.03, hlb = 0.23, mlb = 0.03, hrb = 0.23, mrb = 0.03 }
+LowerArm = { d_type = 4, bh = 2, mlf = 0.3, mrf = 0.3, mlb = 0.3, mrb = 0.3 }
+Hand = { d_type = 4, d_val = 2, d_var = 0.75, bh = 2, mlf = 0.2, mrf = 0.2, mlb = 0.2, mrb = 0.2 }
+UpperLeg = { d_type = 4, bh = 3, mlf = 0.13, llf = 0.18, mrf = 0.13, lrf = 0.18, mlb = 0.13, llb = 0.18, mrb = 0.13, lrb = 0.18 }
+LowerLeg = { d_type = 4, bh = 3, llf = 0.6, lrf = 0.6, llb = 0.6, lrb = 0.6 }
+Foot = { d_type = 4, d_val = 2, d_var = 0.75, bh = 3, llf = 0.22, lrf = 0.22, llb = 0.22, lrb = 0.22 }
+
+[[weenie.emote]]
+category = "Use"
+probability = 0.12
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "Your vision swims. A wall of arid heat slams into your face, nearly  knocking you back. You blink, eyes dry and stinging."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+delay = 2.0
+extent = 1.0
+message = "You stand over a raw lava flow. The craggy walls are black stone, scarcely lit by the damask shadows from the liquid earth that rolls and flops beneath you. Down in the flow, figures are moving; constellations of stone, burning white from their inhospitable wading pool."
+
+[[weenie.emote]]
+category = "Use"
+probability = 0.24
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "Your vision swims. For a moment, you seem to be sitting before an orb wreathed in sourceless, clean blue flame. Across from you sits a young man, his hands  knotted in anguish, his golden eyes flaring with anger. He speaks, the words flowing like the musical speech of the sea peoples of Ispar. Like an afterimage, the words come again a moment later, in your own tongue. \"Someone has to do something. They say  we may only watch. But the things we see! You cannot believe what she subjects these people to. This mad queen should be cast down!\""
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+delay = 3.0
+extent = 1.0
+message = "You hear words, as if from your own mouth, saying, \"But what can you do?\""
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 2
+delay = 2.0
+extent = 1.0
+message = "\"I can do what's right. I'm going back with the next study group,\" he says, looking at you carefully. \"Maybe... for good.\""
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 3
+delay = 2.0
+extent = 1.0
+message = "\"How could you stay without being found as something... other?\""
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 4
+delay = 1.0
+extent = 1.0
+message = "The man laughs, a bitter thing. \"The same way we take our smug notes. We don't hide away in hunting blinds, you know. The life masters create flesh glamors for us. I've strolled through the markets, smelling the crops.\" He rubs his head, chin ducking with some faint embarrassment. \"Being that short takes some getting used to.\""
+
+[[weenie.emote]]
+category = "Use"
+probability = 0.36
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "Your vision swims. For a moment, you stand upon a crest, a frigid wind blowing icy knives through you, the land dropping away from your toes. You stumble back a step back from the precipice, dazzled by the light that skitters and skips across the snowy ground. Squinting, you raise a hand against the light of the dying sun to see..."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+delay = 2.0
+extent = 1.0
+message = "Mount Esper. But not as you know it. Heat haze causes the sun to dance a jig as the cinder cone's lake boils white. On all sides, people and golems move about. A floating stone pallet is loaded with bars of greenish gold metal; a white-hot golem illuminates the entry shaft it trundles out of, the the echo filling the crater with the sound of a mountain falling down."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 2
+delay = 2.0
+extent = 1.0
+message = "You turn to your left. An distinguished elderly woman looks to the west, the clean white light of the sun sharpening the crags of her cheeks. One hand rests on a platinum cane inscribed with fine, elegant calligraphy. Impossibly, you know her friend Ejan made it for her. And impossibly, you find yourself speaking words you cannot guess the meanings of; and you seem to hear it in Roulean. \"Shaura... All these things... the great books, the monuments... The Cathedral that stood for eight millenia. What will happen to our works? They'll fall to dust if  we're away so long.\""
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 3
+delay = 3.0
+extent = 1.0
+message = "\"Time will come when these things will be again,\" the old woman smiles, her silver hair glinting in the waning sun. \"Don't worry, my dear. When all has fallen down, you and I will be there to rebuild it, won't we?\""
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 4
+delay = 2.0
+extent = 1.0
+message = "Her storm-grey eyes turn away to the west again, like ship sailing over sea. Distantly, she murmurs, \"He's a good boy, Resanne. I believe in him. Unlike that daft Emperor who has us make him coins as the olthoi approach.\""
+
+[[weenie.emote]]
+category = "Use"
+probability = 0.88
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "Your vision swims. For a moment, you see a group of men and women in white and purple. Somehow, you recognize the pattern of the robes; the colors of the Knorr Lyceum. The fabric is torn, sweat-stained, the anonymous faces floating above them white with fatigue. You are jostled and shoved into a group. You blink into the shadows. What..? The adepts raise their hands. Their eyes fill with radiance, growing blinding, growing until you can see the shadow of their skulls."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+delay = 3.0
+extent = 1.0
+message = "You fall into the silvered tube of portalspace. It snakes and writhes, following safe courses through dimensions no eye can see, and magic can scarcely chart. And then..."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 2
+delay = 2.0
+extent = 1.0
+message = "The tunnel does not collapse as it always does. It peels open. You are weightless, formless, tumbling through an empty violet abyss. So tired... Sleep..."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 3
+delay = 2.0
+extent = 1.0
+message = "And something, somewhere, tears a little more..."
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "Your vision swims."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "Violet light."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "Violet light."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 3
+delay = 1.0
+extent = 1.0
+message = "Violet light."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 4
+delay = 1.0
+extent = 1.0
+message = "Crackflash."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 5
+delay = 1.0
+extent = 1.0
+message = "Violet light."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 6
+delay = 1.0
+extent = 1.0
+message = "Violet light."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 7
+delay = 1.0
+extent = 1.0
+message = "A column of blue light, vague as smoke, shimmers briefly in the distance."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 8
+delay = 1.0
+extent = 1.0
+message = "Violet light."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 9
+delay = 1.0
+extent = 1.0
+message = "Violet light."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 10
+delay = 1.0
+extent = 1.0
+message = "Violet light."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 11
+delay = 1.0
+extent = 1.0
+message = "Am I awake? He said we would --"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 12
+delay = 1.0
+extent = 1.0
+message = "Violet light."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 13
+delay = 1.0
+extent = 1.0
+message = "Crackflash."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 14
+delay = 1.0
+extent = 1.0
+message = "There's something moving in the light..."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 15
+delay = 1.0
+extent = 1.0
+message = "Violet light."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 16
+delay = 1.0
+extent = 1.0
+message = "Violet light."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 17
+delay = 1.0
+extent = 1.0
+message = "Violet light."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 18
+delay = 1.0
+extent = 1.0
+message = "SLAMRIPTEARINGSHUDDERBLEEDBLEEDAWFULOHSWEETLIGHTITHURTSTOPITSTOPITMOTHERSTOPITSTOPITSTOPITSTOPITSTOPITSTOPITPUTMEBACKINTHEAIRLIKEKNIVESFORGOTHOWTOBREATHEVERYTOUCHBRUISESLIGHTLIGHTBURNINGTHROUGHMEBURNINGTHROUGHEYELIDSMOTHERSTOPITSTOPITSTOPITSTOPITSTOPITSTOPITSTOPITSTOPITSTOPIT-"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 19
+delay = 1.0
+extent = 1.0
+message = "The vision releases you abruptly, leaving you trembling and breathless."

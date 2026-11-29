@@ -1,0 +1,937 @@
+# When each of the era systems (dereth-primitives, `EraFeatures`) took effect in this world's lineage.
+# Kept by hand; PROGRESS.md summarizes it.
+#
+# change:      "on" (the patch brought it) or "off" (the patch took it away; it is on at the base).
+# confidence:  "dated" (the wiki page linked says so), "inferred" (the note says why) or "unmapped".
+# eras:        whether the era tables of the same name have it on.
+# Each patch folder that changes any also lists them in its features.toml, which the world's
+# builder reads: each layer has the base era's systems, switched by every patch up to it. A
+# features.toml may also say `era`: the era the world is in from that patch on, its rules and its
+# data files. Throne of Destiny's says "eor", so from 2005-07 the world is drawn from the later data
+# files, under the systems its patches have turned on.
+#
+# [[unflagged]] rows are changes retail made that no era system covers yet: content, or rules the
+# server has no switch for. They are kept here, dated, and nothing reads them.
+
+format_version = 1
+
+[base]
+# The systems the base has: the ones a later patch takes away.
+features_on = ["creation_skill_bonus_as_experience", "spell_charge", "spell_economy", "spell_research", "swear_xp_cost"]
+
+[[feature]]
+name = "lifestone_protection"
+change = "on"
+patch = "2000-05-heroes-respite"
+date = "2000-05-02"
+evidence = "https://wiki.dereth.network/wiki/Announcements_-_2000/05_-_Heroes'_Respite#Release_Notes"
+confidence = "dated"
+eras = { launch = false, infiltration = true, eor = true }
+notes = "A minute of invulnerability after death, lost by teleporting, casting or attacking."
+
+[[feature]]
+name = "spell_tabs"
+change = "on"
+patch = "2000-05-heroes-respite"
+date = "2000-05-02"
+evidence = "https://wiki.dereth.network/wiki/Heroes'_Respite"
+confidence = "dated"
+eras = { launch = false, infiltration = true, eor = true }
+notes = "Tabs added to the spellcasting panel. Two more came 2002-05-15 and an eighth 2010-11-30."
+
+[[feature]]
+name = "character_restore"
+change = "on"
+patch = "2000-05-heroes-respite"
+date = "2000-05-02"
+evidence = "https://wiki.dereth.network/wiki/Announcements_-_2000/05_-_Heroes'_Respite#Release_Notes"
+confidence = "dated"
+eras = { launch = false, infiltration = true, eor = true }
+notes = "Restoring a deleted character within the hour its deletion takes. The client's Restore Character first appears in its 2000-05-31 build; its 2000-03-10 build lacks it."
+
+[[feature]]
+name = "squelch_filters"
+change = "on"
+patch = "2000-07-to-raise-a-banner-of-flame"
+date = "2000-07-11"
+evidence = "https://wiki.dereth.network/wiki/Announcements_-_2000/07_-_To_Raise_a_Banner_of_Flame#Release_Notes"
+confidence = "dated"
+eras = { launch = false, infiltration = true, eor = true }
+notes = "Squelching every character of a player, squelching by kind of message, and @filter. The client has them in its 2000-07-05 build, six days before the patch, and not in its 2000-05-31 build. The 1999 client already squelched a whole character and could turn local chat off. Squelches lasting across logins came 2000-05-02."
+
+[[feature]]
+name = "trade"
+change = "on"
+patch = "2000-09-twilights-gleaming"
+date = "2000-09-12"
+evidence = "https://wiki.dereth.network/wiki/Twilight's_Gleaming#Details_of_Secure_Trade"
+confidence = "dated"
+eras = { launch = false, infiltration = true, eor = true }
+notes = "Secure trade arrived with its own article. The client has it in its 2000-09-06 build, six days before the patch, and not in its 2000-07-05 build."
+
+[[feature]]
+name = "player_corpse_hour_minimum"
+change = "on"
+patch = "2000-12-the-child-of-daralet"
+date = "2000-12-12"
+evidence = "https://wiki.dereth.network/wiki/The_Child_of_Daralet#New_UI_and_Game_Changes"
+confidence = "dated"
+eras = { launch = false, infiltration = true, eor = true }
+notes = "Corpses last at least sixty minutes."
+
+[[feature]]
+name = "fellowship_options"
+change = "on"
+patch = "2000-12-the-child-of-daralet"
+date = "2000-12-12"
+evidence = "https://wiki.dereth.network/wiki/The_Child_of_Daralet#New_UI_and_Game_Changes"
+confidence = "dated"
+eras = { launch = false, infiltration = true, eor = true }
+notes = "Fellowships that do not share experience. The client's option first appears in its 2000-12-06 build; its 2000-11-08 build lacks it."
+
+[[feature]]
+name = "multi_strike_attacks"
+change = "on"
+patch = "2001-01-now-in-this-hush"
+date = "2001-01-09"
+evidence = "https://wiki.dereth.network/wiki/Dagger"
+confidence = "dated"
+eras = { launch = false, infiltration = true, eor = true }
+notes = "Double and triple strikes: \"In Now In This Hush, it became possible to hilt certain daggers and gain double and triple strike damage.\" A player's question of 2001-02-18 speaks of \"the double/triple strike patch\". The client's double and triple strike motions first appear in its 2000-12-06 build; its 2000-11-08 build lacks them."
+
+[[feature]]
+name = "corpse_permissions"
+change = "on"
+patch = "2001-04-a-reign-of-stone"
+date = "2001-04-17"
+evidence = "https://wiki.dereth.network/wiki/Announcements_-_2001/04_-_A_Reign_of_Stone#Release_Notes"
+confidence = "dated"
+eras = { launch = false, infiltration = true, eor = true }
+notes = "@permit, and letting fellows loot your corpse. The client gained @consent between its 2000-12-06 and 2001-06-15 builds."
+
+[[feature]]
+name = "fellowship_share_loot"
+change = "on"
+patch = "2001-04-a-reign-of-stone"
+date = "2001-04-17"
+evidence = "https://wiki.dereth.network/wiki/Announcements_-_2001/03_-_Spring's_Sorrows"
+confidence = "inferred"
+eras = { launch = false, infiltration = true, eor = true }
+notes = "A letter on the wiki's March 2001 page names \"fellowship loot-sharing\" among April 2001's new features; April's own notes only mention fellows looting your corpse. The client gained it between its 2000-12-06 and 2001-06-15 builds."
+
+[[feature]]
+name = "corpse_location_notices"
+change = "on"
+patch = "2001-05-the-changing-of-the-ways"
+date = "2001-05-16"
+evidence = "https://wiki.dereth.network/wiki/The_Changing_of_the_Ways#New_UI_and_Game_Changes"
+confidence = "dated"
+eras = { launch = false, infiltration = true, eor = true }
+notes = "Corpse coordinates after an outdoor death."
+
+[[feature]]
+name = "chat_log"
+change = "on"
+patch = "2001-05-the-changing-of-the-ways"
+date = "2001-05-16"
+evidence = "https://wiki.dereth.network/wiki/Announcements_-_2001/05_-_The_Changing_of_the_Ways#Release_Notes"
+confidence = "dated"
+eras = { launch = false, infiltration = true, eor = true }
+notes = "The @log command. The client gained it between its 2000-12-06 and 2001-06-15 builds."
+
+[[feature]]
+name = "allegiance_messages"
+change = "on"
+patch = "2001-06-chains-of-command"
+date = "2001-06-14"
+evidence = "https://wiki.dereth.network/wiki/Chains_of_Command#New_UI_and_Game_Changes"
+confidence = "dated"
+eras = { launch = false, infiltration = true, eor = true }
+notes = "Allegiance broadcasts, messages of the day and co-vassal chat."
+
+[[feature]]
+name = "corpse_command"
+change = "on"
+patch = "2001-08-crests-of-a-turbulent-sea"
+date = "2001-08-14"
+evidence = "https://wiki.dereth.network/wiki/Crests_of_a_Turbulent_Sea#New_UI_and_Game_Changes"
+confidence = "dated"
+eras = { launch = false, infiltration = true, eor = true }
+notes = "The @corpse command."
+
+[[feature]]
+name = "housing"
+change = "on"
+patch = "2001-10-dark-majesty"
+date = "2001-10-23"
+evidence = "https://wiki.dereth.network/wiki/Announcements_-_2001/10_-_Dark_Majesty_(expansion)"
+confidence = "dated"
+eras = { launch = false, infiltration = true, eor = true }
+notes = "Player-owned housing, the expansion's headline feature. Allegiance mansions followed 2001-11-09. The client has housing text in its 2001-09-13 build, a month before the expansion, and not in its 2001-06-15 build."
+
+[[feature]]
+name = "cantrips"
+change = "on"
+patch = "2002-01-flesh-and-blood"
+date = "2002-01-22"
+evidence = "https://wiki.dereth.network/wiki/Flesh_and_Blood#New_UI_and_Game_Changes"
+confidence = "dated"
+eras = { launch = false, infiltration = true, eor = true }
+notes = "Cantrips on high-level loot."
+
+[[feature]]
+name = "allegiance_oath_confirmation"
+change = "on"
+patch = "2002-03-persuasion"
+date = "2002-03-13"
+evidence = "https://wiki.dereth.network/wiki/Persuasion#New_UI_and_Game_Changes"
+confidence = "dated"
+eras = { launch = false, infiltration = true, eor = true }
+notes = "The allegiance confirmation dialog."
+
+[[feature]]
+name = "apartments"
+change = "on"
+patch = "2002-04-betrayal"
+date = "2002-04-09"
+evidence = "https://wiki.dereth.network/wiki/Betrayal#New_UI_and_Game_Changes"
+confidence = "dated"
+eras = { launch = false, infiltration = true, eor = true }
+notes = "Residential Quarters. House and mansion recalls, which the flag also gates, came at other times (2001 to 2002). The client has the mansion recall in its 2002-02-16 build, not in its 2002-01-15 build, and apartment availability in its 2002-05-08 build, not in its 2002-02-16 build."
+
+[[feature]]
+name = "endurance_benefits"
+change = "on"
+patch = "2002-04-betrayal"
+date = "2002-04-09"
+evidence = "https://wiki.dereth.network/wiki/Betrayal#New_UI_and_Game_Changes"
+confidence = "dated"
+eras = { launch = false, infiltration = true, eor = true }
+notes = "Endurance made useful."
+
+[[feature]]
+name = "lifestone_recall"
+change = "on"
+patch = "2002-04-betrayal"
+date = "2002-04-09"
+evidence = "https://wiki.dereth.network/wiki/Betrayal#New_UI_and_Game_Changes"
+confidence = "dated"
+eras = { launch = false, infiltration = true, eor = true }
+notes = "The new @lifestone recall."
+
+[[feature]]
+name = "allegiance_boot"
+change = "on"
+patch = "2002-04-betrayal"
+date = "2002-04-09"
+evidence = "https://wiki.dereth.network/wiki/Announcements_-_2002/04_-_Betrayal#Release_Notes"
+confidence = "dated"
+eras = { launch = false, infiltration = true, eor = true }
+notes = "@allegiance boot."
+
+[[feature]]
+name = "appraisal_without_skills"
+change = "on"
+patch = "2002-05-hidden-vein"
+date = "2002-05-15"
+evidence = "https://wiki.dereth.network/wiki/Announcements_-_2002/05_-_Hidden_Vein#Release_Notes"
+confidence = "dated"
+eras = { launch = false, infiltration = true, eor = true }
+notes = "Appraisal no longer needs the appraisal skills."
+
+[[feature]]
+name = "spell_research"
+change = "off"
+patch = "2002-06-castling"
+date = "2002-06-13"
+evidence = "https://wiki.dereth.network/wiki/Announcements_-_2002/06_-_Castling"
+confidence = "dated"
+eras = { launch = true, infiltration = false, eor = false }
+notes = "Research replaced by scrolls."
+
+[[feature]]
+name = "spell_charge"
+change = "off"
+patch = "2002-06-castling"
+date = "2002-06-13"
+evidence = "https://wiki.dereth.network/wiki/Castling#New_UI_and_Game_Changes"
+confidence = "inferred"
+eras = { launch = true, infiltration = false, eor = false }
+notes = "The wiki records the spell economy's removal; the per-spell charge is taken to have gone with it, as the flag's own date says."
+
+[[feature]]
+name = "spell_economy"
+change = "off"
+patch = "2002-06-castling"
+date = "2002-06-13"
+evidence = "https://wiki.dereth.network/wiki/Castling#New_UI_and_Game_Changes"
+confidence = "dated"
+eras = { launch = true, infiltration = false, eor = false }
+notes = "The spell economy removed."
+
+[[feature]]
+name = "tinkering"
+change = "on"
+patch = "2002-07-repercussions"
+date = "2002-07-18"
+evidence = "https://wiki.dereth.network/wiki/Repercussions#New_UI_and_Game_Changes"
+confidence = "dated"
+eras = { launch = false, infiltration = true, eor = true }
+notes = "Tinkering in place of the appraisal skills. More effects came later. The client gained the salvage materials' names between its 2002-07-12 and 2002-08-07 builds. The Salvaging skill is its own flag."
+
+[[feature]]
+name = "transfer_overflow_reduces_source"
+change = "on"
+patch = "2002-07-repercussions"
+date = "2002-07-18"
+evidence = "https://wiki.dereth.network/wiki/Repercussions#New_UI_and_Game_Changes"
+confidence = "dated"
+eras = { launch = false, infiltration = true, eor = true }
+notes = "The transfer spell changes, detailed in the June letter the notes point to."
+
+[[feature]]
+name = "war_and_life_projectile_criticals"
+change = "on"
+patch = "2002-08-atonement"
+date = "2002-08-15"
+evidence = "https://wiki.dereth.network/wiki/Atonement#New_UI_and_Game_Changes"
+confidence = "dated"
+eras = { launch = false, infiltration = true, eor = true }
+notes = "Skill-based damage and critical bonuses for War Magic; the Life half is inferred."
+
+[[feature]]
+name = "war_magic_skill_damage_bonus"
+change = "on"
+patch = "2002-08-atonement"
+date = "2002-08-15"
+evidence = "https://wiki.dereth.network/wiki/Announcements_-_2002/08_-_Atonement#Release_Notes"
+confidence = "dated"
+eras = { launch = false, infiltration = true, eor = true }
+notes = "War Magic's skill-based damage bonus."
+
+[[feature]]
+name = "chess"
+change = "on"
+patch = "2002-10-festivus"
+date = "2002-10-11"
+evidence = "https://wiki.dereth.network/wiki/Festivus#New_UI_and_Game_Changes"
+confidence = "dated"
+eras = { launch = false, infiltration = true, eor = true }
+notes = "Chess on the town boards. The client gained chess between its 2002-09-11 and 2002-10-10 builds."
+
+[[feature]]
+name = "creation_skill_bonus_as_experience"
+change = "off"
+patch = "2002-10-festivus"
+date = "2002-10-11"
+evidence = "https://wiki.dereth.network/wiki/Announcements_-_2002/10_-_Festivus"
+confidence = "dated"
+eras = { launch = true, infiltration = false, eor = false }
+notes = "A specialized skill's creation bonus became 10 free ranks instead of 671 free experience, retroactively."
+
+[[feature]]
+name = "creation_credit_carry_over"
+change = "on"
+patch = "2002-11-the-iron-coast"
+date = "2002-11-12"
+evidence = "https://wiki.dereth.network/wiki/Announcements_-_2002/11_-_The_Iron_Coast"
+confidence = "dated"
+eras = { launch = false, infiltration = true, eor = true }
+notes = "Unspent creation credits carried over."
+
+[[feature]]
+name = "skill_alteration"
+change = "on"
+patch = "2002-11-the-iron-coast"
+date = "2002-11-12"
+evidence = "https://wiki.dereth.network/wiki/The_Iron_Coast#New_UI_and_Game_Changes"
+confidence = "dated"
+eras = { launch = false, infiltration = true, eor = true }
+notes = "Untraining and specializing after creation. The client has untraining in its 2002-11-07 build, five days before the patch, and not in its 2002-10-10 build."
+
+[[feature]]
+name = "marketplace_recall"
+change = "on"
+patch = "2003-01-the-slumbering-giant"
+date = "2003-01-23"
+evidence = "https://wiki.dereth.network/wiki/The_Slumbering_Giant#New_UI_and_Game_Changes"
+confidence = "dated"
+eras = { launch = false, infiltration = true, eor = true }
+notes = "The Marketplace and its recall."
+
+[[feature]]
+name = "trade_notes_cash_anywhere"
+change = "on"
+patch = "2003-05-discoveries"
+date = "2003-05-18"
+evidence = "https://wiki.dereth.network/wiki/Announcements_-_2003/05_-_Discoveries#Release_Notes"
+confidence = "dated"
+eras = { launch = false, infiltration = true, eor = true }
+notes = "The flat 15% markup, and no penalty at another vendor."
+
+[[feature]]
+name = "pk_lite"
+change = "on"
+patch = "2003-09-groundswell"
+date = "2003-09-18"
+evidence = "https://wiki.dereth.network/wiki/Groundswell#New_UI_and_Game_Changes"
+confidence = "dated"
+eras = { launch = false, infiltration = true, eor = true }
+notes = "PK Lite."
+
+[[feature]]
+name = "item_enchantment_redirection"
+change = "on"
+patch = "2003-09-groundswell"
+date = "2003-09-18"
+evidence = "https://wiki.dereth.network/wiki/Groundswell#New_UI_and_Game_Changes"
+confidence = "dated"
+eras = { launch = false, infiltration = true, eor = true }
+notes = "Item enchantments cast on a creature's weapon or shield. Armor came 2004-06-09."
+
+[[feature]]
+name = "fellowship_auto_accept"
+change = "on"
+patch = "2003-09-groundswell"
+date = "2003-09-18"
+evidence = "https://wiki.dereth.network/wiki/Groundswell#New_UI_and_Game_Changes"
+confidence = "dated"
+eras = { launch = false, infiltration = true, eor = true }
+notes = "The option to accept fellowship requests automatically. The request dialog itself is from 2002-11-12; before it, requests were not asked."
+
+[[feature]]
+name = "fellowship_open"
+change = "on"
+patch = "2003-10-reign-of-terror"
+date = "2003-10-29"
+evidence = "https://wiki.dereth.network/wiki/Announcements_-_2003/10_-_Reign_of_Terror"
+confidence = "dated"
+eras = { launch = false, infiltration = true, eor = true }
+notes = "Open fellowships. The client gained closed fellowships between its 2003-10-20 and 2004-01-20 builds."
+
+[[feature]]
+name = "allegiance_chat"
+change = "on"
+patch = "2004-01-mirror-mirror"
+date = "2004-01-27"
+evidence = "https://wiki.dereth.network/wiki/Mirror,_Mirror#New_UI_and_Game_Changes"
+confidence = "dated"
+eras = { launch = false, infiltration = true, eor = true }
+notes = "The allegiance chat channel."
+
+[[feature]]
+name = "allegiance_officers_and_bans"
+change = "on"
+patch = "2004-05-mired-hearts"
+date = "2004-05-12"
+evidence = "https://wiki.dereth.network/wiki/Mired_Hearts#New_UI_and_Game_Changes"
+confidence = "dated"
+eras = { launch = false, infiltration = true, eor = true }
+notes = "Allegiance officers and account bans. The client has the allegiance room's boot in its 2004-05-04 build, a week before the patch, and not in its 2004-02-16 build."
+
+[[feature]]
+name = "salvaging"
+change = "on"
+patch = "2004-10-all-that-they-survey"
+date = "2004-10-13"
+evidence = "https://wiki.dereth.network/wiki/Announcements_-_2004/10_-_All_That_They_Survey#Release_Notes"
+confidence = "dated"
+eras = { launch = false, infiltration = true, eor = true }
+notes = "The Salvaging skill, free to every character, and salvaging items of several materials at once. The client's salvage results first appear in its 2005-01-05 build; no client between it and the 2004-08-31 build, which lacks them, is held."
+
+[[feature]]
+name = "swear_to_lower_level"
+change = "on"
+patch = "2005-07-throne-of-destiny"
+date = "2005-07-17"
+evidence = "https://wiki.dereth.network/wiki/Announcements_-_2005/07_-_Throne_of_Destiny_(expansion)"
+confidence = "dated"
+eras = { launch = false, infiltration = false, eor = true }
+notes = "\"Any character will be able to swear to any other character, regardless of level.\""
+
+[[feature]]
+name = "pre_order_items_and_rares"
+change = "on"
+patch = "2005-07-throne-of-destiny"
+date = "2005-07-17"
+evidence = "https://wiki.dereth.network/wiki/Throne_of_Destiny_(expansion)#Rares:_Frankenstein_Lives!"
+confidence = "dated"
+eras = { launch = false, infiltration = false, eor = true }
+notes = "Rares. The pre-order gifts are not on the wiki; real-time rares came 2006-02-15."
+
+[[feature]]
+name = "swear_xp_cost"
+change = "off"
+patch = "2005-07-throne-of-destiny"
+date = "2005-07-17"
+evidence = "https://wiki.dereth.network/wiki/Announcements_-_2005/07_-_Throne_of_Destiny_(expansion)"
+confidence = "inferred"
+eras = { launch = true, infiltration = true, eor = false }
+notes = "The wiki's pre-release level-cap article describes the oath's experience cost as current; nothing on the wiki states its removal. The cost code is in client 01.00.69 (January 2005) and gone in Throne of Destiny's client."
+
+[[feature]]
+name = "augmentations"
+change = "on"
+patch = "2005-07-throne-of-destiny"
+date = "2005-07-17"
+evidence = "https://wiki.dereth.network/wiki/Throne_of_Destiny_(expansion)#AC:TD_Level_Cap_and_Augmentations"
+confidence = "dated"
+eras = { launch = false, infiltration = false, eor = true }
+notes = "Augmentation gems."
+
+[[feature]]
+name = "heritage_viamontian"
+change = "on"
+patch = "2005-07-throne-of-destiny"
+date = "2005-07-17"
+evidence = "https://wiki.dereth.network/wiki/Announcements_-_2005/07_-_Throne_of_Destiny_(expansion)#Throne_of_Destiny_Fact_Sheet"
+confidence = "dated"
+eras = { launch = false, infiltration = false, eor = true }
+notes = "Viamontian, a playable heritage, with Sanamar its starting town."
+
+[[feature]]
+name = "global_chat_rooms"
+change = "on"
+patch = "2005-09-under-cover-of-night"
+date = "2005-09-21"
+evidence = "https://wiki.dereth.network/wiki/Under_Cover_of_Night#New_UI_and_Game_Changes"
+confidence = "dated"
+eras = { launch = false, infiltration = false, eor = true }
+notes = "Global chat channels."
+
+[[feature]]
+name = "pk_arena_recalls"
+change = "on"
+patch = "2006-01-reprisals"
+date = "2006-01-18"
+evidence = "https://wiki.dereth.network/wiki/Reprisals"
+confidence = "dated"
+eras = { launch = false, infiltration = false, eor = true }
+notes = "The PK arenas with /pkarena and /pklarena. Arenas themselves are from 2000-08."
+
+[[feature]]
+name = "titles"
+change = "on"
+patch = "2006-02-a-change-in-tactics"
+date = "2006-02-15"
+evidence = "https://wiki.dereth.network/wiki/A_Change_in_Tactics#New_UI_and_Game_Changes"
+confidence = "dated"
+eras = { launch = false, infiltration = false, eor = true }
+notes = "The title system: a list of earned titles, the panel, and choosing which to display. Before it a character had one title, the line under its name (string quality 5, shown by every client since launch); from 2001-05-16 quests such as the Bestowers' Guild could replace it. That is world content, not this flag."
+
+[[feature]]
+name = "allegiance_name"
+change = "on"
+patch = "2006-05-the-price-of-loyalty"
+date = "2006-05-17"
+evidence = "https://wiki.dereth.network/wiki/Announcements_-_2006/05_-_The_Price_of_Loyalty"
+confidence = "dated"
+eras = { launch = false, infiltration = false, eor = true }
+notes = "Naming the allegiance."
+
+[[feature]]
+name = "allegiance_titles_and_lock"
+change = "on"
+patch = "2006-05-the-price-of-loyalty"
+date = "2006-05-17"
+evidence = "https://wiki.dereth.network/wiki/The_Price_of_Loyalty#New_UI_and_Game_Changes"
+confidence = "dated"
+eras = { launch = false, infiltration = false, eor = true }
+notes = "Officer ranks, custom titles and the allegiance lock."
+
+[[feature]]
+name = "allegiance_house_commands"
+change = "on"
+patch = "2006-05-the-price-of-loyalty"
+date = "2006-05-17"
+evidence = "https://wiki.dereth.network/wiki/The_Price_of_Loyalty"
+confidence = "inferred"
+eras = { launch = false, infiltration = false, eor = true }
+notes = "Not on the wiki. The client gained the command between 2005-06-02 and 2006-05-10; this month's allegiance overhaul is the likeliest home. Allegiance access to house storage (@house storage add_allegiance) is older, 2004-05-12."
+
+[[feature]]
+name = "ratings"
+change = "on"
+patch = "2009-10-gears-of-change"
+date = "2009-10-27"
+evidence = "https://wiki.dereth.network/wiki/Gears_of_Change"
+confidence = "dated"
+eras = { launch = false, infiltration = false, eor = true }
+notes = "The first ratings, from augmentations. More kinds came to 2013-02-20."
+
+[[feature]]
+name = "trinkets"
+change = "on"
+patch = "2009-10-gears-of-change"
+date = "2009-10-27"
+evidence = "https://wiki.dereth.network/wiki/Gears_of_Change#New_UI_and_Game_Changes"
+confidence = "dated"
+eras = { launch = false, infiltration = false, eor = true }
+notes = "The trinket slot."
+
+[[feature]]
+name = "journal"
+change = "on"
+patch = "2009-10-gears-of-change"
+date = "2009-10-27"
+evidence = "https://wiki.dereth.network/wiki/Gears_of_Change#New_UI_and_Game_Changes"
+confidence = "dated"
+eras = { launch = false, infiltration = false, eor = true }
+notes = "The quest journal."
+
+[[feature]]
+name = "aetheria"
+change = "on"
+patch = "2010-04-shedding-skin"
+date = "2010-04-13"
+evidence = "https://wiki.dereth.network/wiki/Shedding_Skin#New_UI_and_Game_Changes"
+confidence = "dated"
+eras = { launch = false, infiltration = false, eor = true }
+notes = "Aetheria."
+
+[[feature]]
+name = "heritage_umbraen"
+change = "on"
+patch = "2010-04-shedding-skin"
+date = "2010-04-13"
+evidence = "https://wiki.dereth.network/wiki/Shedding_Skin#New_UI_and_Game_Changes"
+confidence = "dated"
+eras = { launch = false, infiltration = false, eor = true }
+notes = "Umbraen, the first of the two Shadow heritages."
+
+[[feature]]
+name = "heritage_penumbraen"
+change = "on"
+patch = "2010-04-shedding-skin"
+date = "2010-04-13"
+evidence = "https://wiki.dereth.network/wiki/Shedding_Skin#New_UI_and_Game_Changes"
+confidence = "dated"
+eras = { launch = false, infiltration = false, eor = true }
+notes = "Penumbraen, the second of the two Shadow heritages."
+
+[[feature]]
+name = "heritage_gear_knight"
+change = "on"
+patch = "2010-06-shifting-gears"
+date = "2010-06-15"
+evidence = "https://wiki.dereth.network/wiki/Shifting_Gears#New_UI_and_Major_Game_Changes"
+confidence = "dated"
+eras = { launch = false, infiltration = false, eor = true }
+notes = "Gear Knight, with a new character slot for everyone."
+
+[[feature]]
+name = "assessed_armor_and_ratings"
+change = "on"
+patch = "2010-08-quiet-before-the-storm"
+date = "2010-08-10"
+evidence = "https://wiki.dereth.network/wiki/Announcements_-_2010/08_-_Quiet_Before_the_Storm#Release_Notes"
+confidence = "dated"
+eras = { launch = false, infiltration = false, eor = true }
+notes = "Armor level in the examination panel; ratings there came by 2012-01."
+
+[[feature]]
+name = "heritage_undead"
+change = "on"
+patch = "2010-09-plans-within-plans"
+date = "2010-09-21"
+evidence = "https://wiki.dereth.network/wiki/Plans_Within_Plans#New_UI_and_Game_Changes"
+confidence = "dated"
+eras = { launch = false, infiltration = false, eor = true }
+notes = "Undead."
+
+[[feature]]
+name = "luminance"
+change = "on"
+patch = "2010-11-from-darkness-light"
+date = "2010-11-30"
+evidence = "https://wiki.dereth.network/wiki/From_Darkness,_Light#Luminance"
+confidence = "dated"
+eras = { launch = false, infiltration = false, eor = true }
+notes = "Luminance."
+
+[[feature]]
+name = "heritage_empyrean"
+change = "on"
+patch = "2010-11-from-darkness-light"
+date = "2010-11-30"
+evidence = "https://wiki.dereth.network/wiki/From_Darkness,_Light#New_UI_and_Game_Changes"
+confidence = "dated"
+eras = { launch = false, infiltration = false, eor = true }
+notes = "Empyrean."
+
+[[feature]]
+name = "heritage_olthoi"
+change = "on"
+patch = "2010-11-from-darkness-light"
+date = "2010-11-30"
+evidence = "https://wiki.dereth.network/wiki/From_Darkness,_Light#New_UI_and_Game_Changes"
+confidence = "dated"
+eras = { launch = false, infiltration = false, eor = true }
+notes = "Olthoi Soldier, for the Olthoi's player-killer island."
+
+[[feature]]
+name = "heritage_olthoi_spitter"
+change = "on"
+patch = "2010-11-from-darkness-light"
+date = "2010-11-30"
+evidence = "https://wiki.dereth.network/wiki/From_Darkness,_Light#New_UI_and_Game_Changes"
+confidence = "dated"
+eras = { launch = false, infiltration = false, eor = true }
+notes = "Olthoi Spitter, for the Olthoi's player-killer island."
+
+[[feature]]
+name = "contracts"
+change = "on"
+patch = "2011-05-lost-city-of-neftet"
+date = "2011-05-17"
+evidence = "https://wiki.dereth.network/wiki/Lost_City_of_Neftet#Contracts"
+confidence = "dated"
+eras = { launch = false, infiltration = false, eor = true }
+notes = "Contracts."
+
+[[feature]]
+name = "cloaks"
+change = "on"
+patch = "2011-10-cloak-of-darkness"
+date = "2011-10-11"
+evidence = "https://wiki.dereth.network/wiki/Cloak_of_Darkness#New_UI_and_Game_Changes"
+confidence = "dated"
+eras = { launch = false, infiltration = false, eor = true }
+notes = "The cloak slot, and cloaks in loot."
+
+[[feature]]
+name = "heritage_tumerok"
+change = "on"
+patch = "2011-10-cloak-of-darkness"
+date = "2011-10-11"
+evidence = "https://wiki.dereth.network/wiki/Cloak_of_Darkness#New_UI_and_Game_Changes"
+confidence = "dated"
+eras = { launch = false, infiltration = false, eor = true }
+notes = "Aun Tumerok."
+
+[[feature]]
+name = "innate_augmentations"
+change = "on"
+patch = "2011-11-master-of-design"
+date = "2011-11-08"
+evidence = "https://wiki.dereth.network/wiki/Master_of_Design#New_UI_and_Game_Changes"
+confidence = "dated"
+eras = { launch = false, infiltration = false, eor = true }
+notes = "Jack of All Trades for every Isparian."
+
+[[feature]]
+name = "consolidated_weapon_skills"
+change = "on"
+patch = "2012-02-master-of-arms"
+date = "2012-02-21"
+evidence = "https://wiki.dereth.network/wiki/Master_of_Arms#New_UI_and_Game_Changes"
+confidence = "dated"
+eras = { launch = false, infiltration = false, eor = true }
+notes = "The weapon skills consolidated."
+
+[[feature]]
+name = "dual_wield"
+change = "on"
+patch = "2012-02-master-of-arms"
+date = "2012-02-21"
+evidence = "https://wiki.dereth.network/wiki/Master_of_Arms#New_UI_and_Game_Changes"
+confidence = "dated"
+eras = { launch = false, infiltration = false, eor = true }
+notes = "Dual Wield."
+
+[[feature]]
+name = "weapon_masteries"
+change = "on"
+patch = "2012-02-master-of-arms"
+date = "2012-02-21"
+evidence = "https://wiki.dereth.network/wiki/Master_of_Arms#New_UI_and_Game_Changes"
+confidence = "dated"
+eras = { launch = false, infiltration = false, eor = true }
+notes = "Weapon masteries. Made universal 2014-03-04."
+
+[[feature]]
+name = "heritage_lugian"
+change = "on"
+patch = "2012-04-retributions"
+date = "2012-04-12"
+evidence = "https://wiki.dereth.network/wiki/Retributions#New_UI_and_Game_Changes"
+confidence = "dated"
+eras = { launch = false, infiltration = false, eor = true }
+notes = "Lugian, with another new character slot."
+
+[[feature]]
+name = "item_spell_auras"
+change = "on"
+patch = "2012-09-lessons-from-the-past"
+date = "2012-09-11"
+evidence = "https://wiki.dereth.network/wiki/Lessons_from_the_Past#New_UI_and_Game_Changes"
+confidence = "dated"
+eras = { launch = false, infiltration = false, eor = true }
+notes = "Weapon item spells became auras on the wielder."
+
+[[feature]]
+name = "two_handed_combat"
+change = "on"
+patch = "2009-10-gears-of-change"
+date = "2009-10-27"
+evidence = "https://wiki.dereth.network/wiki/Announcements_-_2009/10_-_Gears_of_Change#Release_Notes"
+confidence = "dated"
+eras = { launch = false, infiltration = false, eor = true }
+notes = "The Two Handed Combat skill, with the tenth anniversary. The portal file's skill table changes at this patch; its first capture after it is of 2010-02-22."
+
+[[feature]]
+name = "void_magic"
+change = "on"
+patch = "2010-11-from-darkness-light"
+date = "2010-11-30"
+evidence = "https://wiki.dereth.network/wiki/From_Darkness,_Light#New_UI_and_Game_Changes"
+confidence = "dated"
+eras = { launch = false, infiltration = false, eor = true }
+notes = "The Void Magic school and its skill. The portal file's skill table first has it in its capture of 2010-12-19, with new spell components and character creation."
+
+[[feature]]
+name = "shield_skill"
+change = "on"
+patch = "2012-02-master-of-arms"
+date = "2012-02-21"
+evidence = "https://wiki.dereth.network/wiki/Master_of_Arms#New_UI_and_Game_Changes"
+confidence = "dated"
+eras = { launch = false, infiltration = false, eor = true }
+notes = "The Shield skill, one of the five new skills of the weapon skill revamp. The skill table and five combat tables change at this patch (first captured 2012-03-01)."
+
+[[feature]]
+name = "recklessness"
+change = "on"
+patch = "2012-02-master-of-arms"
+date = "2012-02-21"
+evidence = "https://wiki.dereth.network/wiki/Master_of_Arms#New_UI_and_Game_Changes"
+confidence = "dated"
+eras = { launch = false, infiltration = false, eor = true }
+notes = "The Recklessness skill, with the weapon skill revamp."
+
+[[feature]]
+name = "sneak_attack"
+change = "on"
+patch = "2012-02-master-of-arms"
+date = "2012-02-21"
+evidence = "https://wiki.dereth.network/wiki/Master_of_Arms#New_UI_and_Game_Changes"
+confidence = "dated"
+eras = { launch = false, infiltration = false, eor = true }
+notes = "The Sneak Attack skill, with the weapon skill revamp."
+
+[[feature]]
+name = "dirty_fighting"
+change = "on"
+patch = "2012-02-master-of-arms"
+date = "2012-02-21"
+evidence = "https://wiki.dereth.network/wiki/Master_of_Arms#New_UI_and_Game_Changes"
+confidence = "dated"
+eras = { launch = false, infiltration = false, eor = true }
+notes = "The Dirty Fighting skill, with the weapon skill revamp. Its heal debuff was eased 2012-03-20 and moved to the high attack height 2012-05-08."
+
+[[feature]]
+name = "summoning"
+change = "on"
+patch = "2013-02-balance-of-power"
+date = "2013-02-20"
+evidence = "https://wiki.dereth.network/wiki/Announcements_-_2013/02_-_Balance_of_Power#Release_Notes"
+confidence = "dated"
+eras = { launch = false, infiltration = false, eor = true }
+notes = "The Summoning skill: short-lived minions from summoning devices, with three masteries from level 50."
+
+[[feature]]
+name = "component_burn_skill_discount"
+confidence = "unmapped"
+eras = { launch = false, infiltration = true, eor = true }
+notes = "No patch found. A developer answer of 2000-11-01 says skill affects burns only through fizzles. Infiltration and the end of retail have it on."
+
+[[unflagged]]
+name = "spell_components_and_scrolls"
+patch = "2002-06-castling"
+date = "2002-06-13"
+evidence = "https://wiki.dereth.network/wiki/Castling"
+notes = "The foci and taper component system, and spell scrolls."
+
+[[unflagged]]
+name = "stamps"
+patch = "2002-07-repercussions"
+date = "2002-07-18"
+evidence = "https://wiki.dereth.network/wiki/Repercussions"
+notes = "Stamps."
+
+[[unflagged]]
+name = "fishing"
+patch = "2003-05-discoveries"
+date = "2003-05-18"
+evidence = "https://wiki.dereth.network/wiki/Discoveries"
+notes = "Fishing: the fishing holes (308 statics in 12 landblocks, first in the cell file captured 2003-06-11) and their content."
+
+[[unflagged]]
+name = "alchemy_gems"
+patch = "2003-08-into-the-darkness"
+date = "2003-08-21"
+evidence = "https://wiki.dereth.network/wiki/Into_the_Darkness"
+notes = "Alchemy gems that cast life protections. Alchemy itself is a skill from launch."
+
+[[unflagged]]
+name = "level_cap_275"
+patch = "2005-07-throne-of-destiny"
+date = "2005-07-17"
+evidence = "https://wiki.dereth.network/wiki/Throne_of_Destiny_(expansion)"
+notes = "The level cap from 126 to 275, and the new interface: the era's rules and data files, which the end of retail's era brings from this patch."
+
+[[unflagged]]
+name = "non_combat_pets"
+patch = "2006-09-come-what-follows"
+date = "2006-09-12"
+evidence = "https://wiki.dereth.network/wiki/Come_What_Follows"
+notes = "Non-combat pets."
+
+[[unflagged]]
+name = "land_control"
+patch = "2008-08-ancient-powers"
+date = "2008-08-26"
+evidence = "https://wiki.dereth.network/wiki/Ancient_Powers"
+notes = "Land Control."
+
+[[unflagged]]
+name = "gearcrafting"
+patch = "2009-10-gears-of-change"
+date = "2009-10-27"
+evidence = "https://wiki.dereth.network/wiki/Gears_of_Change"
+notes = "Gearcrafting, quest experience passing up allegiances, and the ninth character slot."
+
+[[unflagged]]
+name = "barbers_and_tailoring"
+patch = "2010-04-shedding-skin"
+date = "2010-04-13"
+evidence = "https://wiki.dereth.network/wiki/Shedding_Skin"
+notes = "Barbers and tailoring."
+
+[[unflagged]]
+name = "olthoi_island"
+patch = "2010-11-from-darkness-light"
+date = "2010-11-30"
+evidence = "https://wiki.dereth.network/wiki/From_Darkness,_Light"
+notes = "The Olthoi's player-killer island and its Slag currency (the Olthoi heritages are their own systems)."
+
+[[unflagged]]
+name = "loot_tier_8"
+patch = "2013-02-balance-of-power"
+date = "2013-02-20"
+evidence = "https://wiki.dereth.network/wiki/Balance_of_Power"
+notes = "Loot tier 8, with Legendary cantrips."
+
+[[unflagged]]
+name = "weapon_tailoring"
+patch = "2013-08-emotions-unbound"
+date = "2013-08-13"
+evidence = "https://wiki.dereth.network/wiki/Emotions_Unbound"
+notes = "Weapon tailoring."
+
+[[unflagged]]
+name = "paragon_and_enlightenment"
+patch = "2014-03-spring-2014"
+date = "2014-03-04"
+evidence = "https://wiki.dereth.network/wiki/Spring_2014"
+notes = "The new Colosseum, Paragon weapons and Enlightenment."

@@ -1,0 +1,48 @@
+[[weenie]]
+class = 29613
+class_name = "memorygameaxe"
+type = "Generic"
+prov = { from = "source", source = "ACE-World-16PY", revision = "v0.8.8", note = "named in the notes of 2004-11-on-bended-knee (listed as new)" }
+
+[weenie.int]
+ItemType = 128
+PaletteTemplate = 20
+EncumbranceVal = 1
+Mass = 1
+ValidLocations = 0
+ItemUseable = 1
+Value = 0
+PhysicsState = 1044
+
+[weenie.bool]
+Inscribable = true
+DestroyOnSell = true
+
+[weenie.string]
+Name = "Axe"
+LongDesc = "An axe that does not look like it could be used in battle or even wielded."
+Quest = "MemoryGamePickedupAxe"
+
+[weenie.did]
+Setup = 0x02000125
+PaletteBase = 0x04000BEF
+ClothingBase = 0x10000143
+Icon = 0x06001639
+
+[[weenie.emote]]
+category = "PickUp"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+extent = 1.0
+message = "MemoryGameDroppedAxe"
+
+[[weenie.emote]]
+category = "Drop"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "StampQuest"
+extent = 1.0
+message = "MemoryGameDroppedAxe"

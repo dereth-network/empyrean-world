@@ -1,0 +1,417 @@
+[[weenie]]
+class = 5178
+class_name = "yaraqlubziklan"
+type = "Creature"
+
+[weenie.int]
+ItemType = 16
+CreatureType = 31
+ItemsCapacity = -1
+ContainersCapacity = -1
+Mass = 120
+ItemUseable = 32
+Level = 5
+ArmorType = 0
+PhysicsState = 6292504
+RadarBlipColor = 8
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+
+[weenie.bool]
+Stuck = true
+AllowGive = true
+ReportCollisions = true
+Ethereal = false
+Attackable = false
+ReportCollisionsAsEnvironment = true
+AllowEdgeSlide = true
+AiImmobile = true
+
+[weenie.float]
+HeartbeatInterval = 5.0
+HeartbeatTimestamp = 0.0
+HealthRate = 0.16
+StaminaRate = 5.0
+ManaRate = 1.0
+ArmorModVsSlash = 0.9
+ArmorModVsPierce = 1.0
+ArmorModVsBludgeon = 1.1
+ArmorModVsCold = 0.4
+ArmorModVsFire = 0.4
+ArmorModVsAcid = 1.0
+ArmorModVsElectric = 0.6
+UseRadius = 3.0
+ResistSlash = 1.0
+ResistPierce = 1.0
+ResistBludgeon = 1.0
+ResistFire = 1.0
+ResistCold = 1.0
+ResistAcid = 1.0
+ResistElectric = 1.0
+ResistHealthBoost = 1.0
+ResistStaminaDrain = 1.0
+ResistStaminaBoost = 1.0
+ResistManaDrain = 1.0
+ResistManaBoost = 1.0
+ObviousRadarRange = 10.0
+ResistHealthDrain = 1.0
+
+[weenie.string]
+Name = "Lubziklan al-Luq"
+Sex = "Male"
+HeritageGroup = "Gharu'ndim"
+Template = "Merchant"
+
+[weenie.did]
+Setup = 0x02000001
+MotionTable = 0x09000001
+SoundTable = 0x20000001
+CombatTable = 0x30000000
+Icon = 0x06001036
+
+[weenie.attribute]
+Strength = { init_level = 120 }
+Endurance = { init_level = 112 }
+Quickness = { init_level = 85 }
+Coordination = { init_level = 85 }
+Focus = { init_level = 60 }
+Self = { init_level = 50 }
+
+[weenie.vital]
+MaxHealth = { init_level = 120, current_level = 176 }
+MaxStamina = { init_level = 135, current_level = 247 }
+MaxMana = { init_level = 50, current_level = 100 }
+
+[weenie.skill]
+MeleeDefense = { sac = 2, init_level = 1, last_used_time = 415.1603557106515 }
+MissileDefense = { sac = 2, init_level = 1, last_used_time = 415.1603557106515 }
+UnarmedCombat = { sac = 2, init_level = 1, last_used_time = 415.1603557106515 }
+
+[weenie.body_part]
+Head = { d_type = 4, bh = 1, hlf = 0.33, hrf = 0.33, hlb = 0.33, hrb = 0.33 }
+Chest = { d_type = 4, bh = 2, hlf = 0.44, mlf = 0.17, hrf = 0.44, mrf = 0.17, hlb = 0.44, mlb = 0.17, hrb = 0.44, mrb = 0.17 }
+Abdomen = { d_type = 4, bh = 3, mlf = 0.17, mrf = 0.17, mlb = 0.17, mrb = 0.17 }
+UpperArm = { d_type = 4, bh = 1, hlf = 0.23, mlf = 0.03, hrf = 0.23, mrf = 0.03, hlb = 0.23, mlb = 0.03, hrb = 0.23, mrb = 0.03 }
+LowerArm = { d_type = 4, bh = 2, mlf = 0.3, mrf = 0.3, mlb = 0.3, mrb = 0.3 }
+Hand = { d_type = 4, d_val = 2, d_var = 0.75, bh = 2, mlf = 0.2, mrf = 0.2, mlb = 0.2, mrb = 0.2 }
+UpperLeg = { d_type = 4, bh = 3, mlf = 0.13, llf = 0.18, mrf = 0.13, lrf = 0.18, mlb = 0.13, llb = 0.18, mrb = 0.13, lrb = 0.18 }
+LowerLeg = { d_type = 4, bh = 3, llf = 0.6, lrf = 0.6, llb = 0.6, lrb = 0.6 }
+Foot = { d_type = 4, d_val = 2, d_var = 0.75, bh = 3, llf = 0.22, lrf = 0.22, llb = 0.22, lrb = 0.22 }
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 134
+palette = 13
+shade = 0.5
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 2598
+palette = 6
+shade = 1.0
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 2606
+palette = 9
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 5174
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "MaraItems"
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 5361
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "MayadItems"
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 5363
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "AkyafiItems"
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.001
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Say"
+extent = 20.0
+message = "The sea is beautiful, is it not? I should miss it if we find a way to return to our deserts in Ispar."
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.002
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Say"
+extent = 20.0
+message = "Oh, those cursed Drudges... Can't they find someplace else to steal food from?"
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.003
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Say"
+extent = 20.0
+message = "Another shipment of cider waylaid by Drudges... may their bones be devoured by sand!"
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 258
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "I know not where you found this, but it is not from my orchard. My Cove Apples are the finest in Dereth."
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 2
+extent = 1.0
+motion = 0x13000086
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 4709
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "This isn't my daughter's! I can tell just by smelling it."
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 5090
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "You know, I used to have faith in my fellow man, but trying to pass this bruised apple for one found in my orchard re-affirms my belief that people are untrustworthy!"
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 2
+extent = 1.0
+motion = 0x13000079
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 5161
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "One of my Cove Apples! And taken from a Drudge, no doubt. Perhaps you can help me. One of those filthy pests stole another of my daughter's apple pies from the sill."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 2
+delay = 1.0
+extent = 1.0
+destination_type = 0
+weenie_class_id = 5167
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+delay = 1.0
+extent = 1.0
+message = "Take this key and travel to the Mesa Ruin in the hills west of Yaraq's North Outpost. That is where the band of mewling pests reside. Kill them, and bring back that pie!"
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 5175
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Ah, some of the very good stuff! You have my thanks!"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "My daughter baked one of her pies for you!"
+
+[[weenie.emote.action]]
+type = "Give"
+order = 3
+delay = 1.0
+extent = 1.0
+destination_type = 0
+weenie_class_id = 5174
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 5176
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Ah, my daughter's pie! She makes the finest in the A'mun Desert. Not that there's much competition out here, mind. But don't tell her I said that."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "Since you have done so well thus far, could I prevail upon you to help me one last time?"
+
+[[weenie.emote.action]]
+type = "Give"
+order = 3
+delay = 1.0
+extent = 1.0
+destination_type = 0
+weenie_class_id = 5166
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 4
+delay = 1.0
+extent = 1.0
+message = "I have just had word that the same Drudges have waylaid a cider caravan of mine, which included a rare bottle of perfectly aged cider. This key will open the chest it was carried in - bring it back to me."
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "Can I help you, traveler? I am the owner of these orchards. Please, make haste. I must give thought to the Drudge band which is stealing my harvest."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+delay = 1.0
+extent = 1.0
+message = "I need someone willing to protect my poor trees - willing to slay the Drudges in my orchard to the north of Yaraq, and bring back any of my Cove Apples that they've stolen."
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "MaraItems"
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "That's for you to keep. Enjoy!"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "MayadItems"
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "You found something of Abmim's! Quick, take this to Ma'yad in Yaraq! She must be worried sick!"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "AkyafiItems"
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "I don't want this! But it looks like the sort of thing Akyafi might be interested in. Why don't you try taking it to him?"

@@ -1,0 +1,308 @@
+[[weenie]]
+class = 21450
+class_name = "arwicconsultanttumerok"
+type = "Creature"
+prov = { from = "source", source = "ACE-World-16PY", revision = "v0.8.8", note = "named in the notes of 2003-07-a-swelling-tide (listed as new)" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 57
+PaletteTemplate = 8
+ItemsCapacity = -1
+ContainersCapacity = -1
+Mass = 120
+ItemUseable = 32
+Level = 78
+ArmorType = 0
+PhysicsState = 6292504
+RadarBlipColor = 8
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+XpOverride = 2420
+
+[weenie.bool]
+Stuck = true
+AllowGive = true
+ReportCollisions = true
+Ethereal = false
+Attackable = false
+ReportCollisionsAsEnvironment = true
+AllowEdgeSlide = true
+AiImmobile = true
+
+[weenie.float]
+HeartbeatInterval = 5.0
+HeartbeatTimestamp = 0.0
+HealthRate = 0.16
+StaminaRate = 5.0
+ManaRate = 1.0
+Shade = 0.7
+ArmorModVsSlash = 0.9
+ArmorModVsPierce = 1.0
+ArmorModVsBludgeon = 1.1
+ArmorModVsCold = 0.4
+ArmorModVsFire = 0.4
+ArmorModVsAcid = 1.0
+ArmorModVsElectric = 0.6
+DefaultScale = 1.2
+UseRadius = 3.0
+ResistSlash = 1.0
+ResistPierce = 1.0
+ResistBludgeon = 1.0
+ResistFire = 1.0
+ResistCold = 1.0
+ResistAcid = 1.0
+ResistElectric = 1.0
+ResistHealthBoost = 1.0
+ResistStaminaDrain = 1.0
+ResistStaminaBoost = 1.0
+ResistManaDrain = 1.0
+ResistManaBoost = 1.0
+ObviousRadarRange = 10.0
+ResistHealthDrain = 1.0
+
+[weenie.string]
+Name = "Aun Utauri"
+Sex = "Male"
+Template = "Shaman"
+
+[weenie.did]
+Setup = 0x02000AB7
+MotionTable = 0x090000C0
+SoundTable = 0x20000076
+CombatTable = 0x3000000C
+PaletteBase = 0x04001140
+ClothingBase = 0x100002E1
+Icon = 0x0600210C
+WieldedTreasureType = 0x0000017C
+
+[weenie.attribute]
+Strength = { init_level = 100 }
+Endurance = { init_level = 100 }
+Quickness = { init_level = 120 }
+Coordination = { init_level = 140 }
+Focus = { init_level = 300 }
+Self = { init_level = 320 }
+
+[weenie.vital]
+MaxHealth = { init_level = 80, current_level = 130 }
+MaxStamina = { init_level = 120, current_level = 220 }
+MaxMana = { init_level = 50, current_level = 370 }
+
+[weenie.skill]
+MeleeDefense = { sac = 2, init_level = 1, last_used_time = 1307.2005381113318 }
+MissileDefense = { sac = 2, init_level = 1, last_used_time = 1307.2005381113318 }
+UnarmedCombat = { sac = 2, init_level = 1, last_used_time = 1307.2005381113318 }
+
+[weenie.body_part]
+Head = { d_type = 4, bh = 1, hlf = 0.33, hrf = 0.33, hlb = 0.33, hrb = 0.33 }
+Chest = { d_type = 4, bh = 2, hlf = 0.44, mlf = 0.17, hrf = 0.44, mrf = 0.17, hlb = 0.44, mlb = 0.17, hrb = 0.44, mrb = 0.17 }
+Abdomen = { d_type = 4, bh = 3, mlf = 0.17, mrf = 0.17, mlb = 0.17, mrb = 0.17 }
+UpperArm = { d_type = 4, bh = 1, hlf = 0.23, mlf = 0.03, hrf = 0.23, mrf = 0.03, hlb = 0.23, mlb = 0.03, hrb = 0.23, mrb = 0.03 }
+LowerArm = { d_type = 4, bh = 2, mlf = 0.3, mrf = 0.3, mlb = 0.3, mrb = 0.3 }
+Hand = { d_type = 4, d_val = 2, d_var = 0.75, bh = 2, mlf = 0.2, mrf = 0.2, mlb = 0.2, mrb = 0.2 }
+UpperLeg = { d_type = 4, bh = 3, mlf = 0.13, llf = 0.18, mrf = 0.13, lrf = 0.18, mlb = 0.13, llb = 0.18, mrb = 0.13, lrb = 0.18 }
+LowerLeg = { d_type = 4, bh = 3, llf = 0.6, lrf = 0.6, llb = 0.6, lrb = 0.6 }
+Foot = { d_type = 4, d_val = 2, d_var = 0.75, bh = 3, llf = 0.22, lrf = 0.22, llb = 0.22, lrb = 0.22 }
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.7
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Turn"
+extent = 1.0
+origin_x = 0.0
+origin_y = 0.0
+origin_z = 0.0
+angles_w = 0.422618
+angles_x = 0.0
+angles_y = 0.0
+angles_z = -0.906308
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 1
+extent = 1.0
+motion = 0x4300011B
+
+[[weenie.emote]]
+category = "Give"
+probability = 0.5
+weenie_class_id = 4746
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "Ah, the water, thank you."
+
+[[weenie.emote.action]]
+type = "Turn"
+order = 3
+extent = 1.0
+origin_x = 0.0
+origin_y = 0.0
+origin_z = 0.0
+angles_w = 0.422618
+angles_x = 0.0
+angles_y = 0.0
+angles_z = -0.906308
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 4
+extent = 1.0
+motion = 0x430000F0
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 5
+delay = 1.0
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 6
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 7
+extent = 1.0
+message = "You see that small sapling? It is very special to my people. You should be proud that we have chosen to plant it here. When it has grown it will represent the unity of our xuta's. I am asking the spirits to watch over her and give her the strength that we can share in our endeavors here."
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 4746
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "Ah, yes."
+
+[[weenie.emote.action]]
+type = "Turn"
+order = 3
+extent = 1.0
+origin_x = 0.0
+origin_y = 0.0
+origin_z = 0.0
+angles_w = 0.422618
+angles_x = 0.0
+angles_y = 0.0
+angles_z = -0.906308
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 4
+extent = 1.0
+motion = 0x430000F0
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 5
+delay = 1.0
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 6
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 7
+extent = 1.0
+message = "She thanks you for the water. Once the grey-skins have done their work this tree and our akiekie will be fed from the water which lies below."
+
+[[weenie.emote]]
+category = "Use"
+probability = 0.25
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "Oh, a visitor! Fetch me some water for this tree and I will tell you of my labors."
+
+[[weenie.emote]]
+category = "Use"
+probability = 0.5
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 2
+extent = 1.0
+motion = 0x13000087
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+extent = 1.0
+message = "Hello no-tail! Do you like our tree? She will stand taller than most and stronger than some. Bring me water so that I may continue my drumming."
+
+[[weenie.emote]]
+category = "Use"
+probability = 0.75
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "I'm sorry, I can't talk at the moment. This spell must be cast with precise drumming. Bring me some water. I should be done with the difficult magics by then and will talk with you."
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Did you see her keh swell? It's so beautiful! She is growing faster than I could have hoped. All this work makes it thirsty though."

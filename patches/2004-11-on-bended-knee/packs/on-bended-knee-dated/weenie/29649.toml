@@ -1,0 +1,213 @@
+[[weenie]]
+class = 29649
+class_name = "colorpuzzlecluecard"
+type = "Generic"
+prov = { from = "source", source = "ACE-World-16PY", revision = "v0.8.8", note = "named in the notes of 2004-11-on-bended-knee (listed as new)" }
+
+[weenie.int]
+ItemType = 128
+EncumbranceVal = 1
+Mass = 1
+ValidLocations = 0
+ItemUseable = 1
+Value = 0
+Bonded = 1
+PhysicsState = 1044
+Attuned = 1
+
+[weenie.bool]
+Inscribable = true
+DestroyOnSell = true
+
+[weenie.float]
+DefaultScale = 2.0
+
+[weenie.string]
+Name = "Clue Card"
+LongDesc = "A card with a clue!  The fine print reads: \"Clue given at time of pickup.  Only one clue card may be obtained at one time.  Give this card to the arbiter if you need to get a new clue card.\""
+Quest = "ClueCardPickedUp"
+
+[weenie.did]
+Setup = 0x02000155
+SoundTable = 0x20000014
+Icon = 0x06001310
+PhysicsEffectTable = 0x3400002B
+
+[[weenie.emote]]
+category = "PickUp"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+extent = 1.0
+message = "ColorPuzzleRedRiddle"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 1
+extent = 1.0
+message = "ColorPuzzleOrangeRiddle"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 2
+extent = 1.0
+message = "ColorPuzzleYellowRiddle"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 3
+extent = 1.0
+message = "ColorPuzzleGreenRiddle"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 4
+extent = 1.0
+message = "ColorPuzzleBlueRiddle"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 5
+extent = 1.0
+message = "ColorPuzzleIndigoRiddle"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 6
+extent = 1.0
+message = "ColorPuzzleVioletRiddle"
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 7
+extent = 1.0
+message = "pick_riddle"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.14
+quest = "pick_riddle"
+
+[[weenie.emote.action]]
+type = "TextDirect"
+extent = 1.0
+message = "The answer is at the short end of the rainbow."
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 1
+extent = 1.0
+message = "ColorPuzzleVioletRiddle"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.28
+quest = "pick_riddle"
+
+[[weenie.emote.action]]
+type = "TextDirect"
+extent = 1.0
+message = "It's that thing you read me yesterday, between me and you."
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 1
+extent = 1.0
+message = "ColorPuzzleRedRiddle"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.42
+quest = "pick_riddle"
+
+[[weenie.emote.action]]
+type = "TextDirect"
+extent = 1.0
+message = "The answer starts after you ..."
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 1
+extent = 1.0
+message = "ColorPuzzleVioletRiddle"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.56
+quest = "pick_riddle"
+
+[[weenie.emote.action]]
+type = "TextDirect"
+extent = 1.0
+message = "What is: I doing."
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 1
+extent = 1.0
+message = "ColorPuzzleIndigoRiddle"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.7
+quest = "pick_riddle"
+
+[[weenie.emote.action]]
+type = "TextDirect"
+extent = 1.0
+message = "The answer comes to me when I yell \"OW!\""
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 1
+extent = 1.0
+message = "ColorPuzzleYellowRiddle"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.84
+quest = "pick_riddle"
+
+[[weenie.emote.action]]
+type = "TextDirect"
+extent = 1.0
+message = "The answer is sad."
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 1
+extent = 1.0
+message = "ColorPuzzleBlueRiddle"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.98
+quest = "pick_riddle"
+
+[[weenie.emote.action]]
+type = "TextDirect"
+extent = 1.0
+message = "It's also a fruit."
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 1
+extent = 1.0
+message = "ColorPuzzleOrangeRiddle"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "pick_riddle"
+
+[[weenie.emote.action]]
+type = "TextDirect"
+extent = 1.0
+message = "The answer is green."
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 1
+extent = 1.0
+message = "ColorPuzzleGreenRiddle"

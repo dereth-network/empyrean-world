@@ -1,0 +1,656 @@
+[[weenie]]
+class = 26458
+class_name = "ulgrimcopyeastham"
+type = "Creature"
+prov = { from = "source", source = "ACE-World-16PY", revision = "v0.8.8", note = "named in the notes of 2004-03-across-the-vast-divide (listed as new)" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 31
+PaletteTemplate = 9
+ItemsCapacity = -1
+ContainersCapacity = -1
+Mass = 120
+ItemUseable = 32
+Level = 50
+ArmorType = 0
+PhysicsState = 6292504
+RadarBlipColor = 8
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+XpOverride = 3709
+
+[weenie.bool]
+Stuck = true
+AllowGive = true
+ReportCollisions = true
+Ethereal = false
+Attackable = false
+ReportCollisionsAsEnvironment = true
+AllowEdgeSlide = true
+AiImmobile = true
+
+[weenie.float]
+HeartbeatInterval = 5.0
+HeartbeatTimestamp = 0.0
+HealthRate = 0.16
+StaminaRate = 5.0
+ManaRate = 1.0
+ResetInterval = 300.0
+Shade = 1.0
+ArmorModVsSlash = 0.9
+ArmorModVsPierce = 1.0
+ArmorModVsBludgeon = 1.1
+ArmorModVsCold = 0.4
+ArmorModVsFire = 0.4
+ArmorModVsAcid = 1.0
+ArmorModVsElectric = 0.6
+UseRadius = 3.0
+ResistSlash = 1.0
+ResistPierce = 1.0
+ResistBludgeon = 1.0
+ResistFire = 1.0
+ResistCold = 1.0
+ResistAcid = 1.0
+ResistElectric = 1.0
+ResistHealthBoost = 1.0
+ResistStaminaDrain = 1.0
+ResistStaminaBoost = 1.0
+ResistManaDrain = 1.0
+ResistManaBoost = 1.0
+ObviousRadarRange = 10.0
+ResistHealthDrain = 1.0
+
+[weenie.string]
+Name = "Ulgrim the Underhanded"
+Sex = "Male"
+HeritageGroup = "Aluvian"
+Template = "Royal Advisor"
+
+[weenie.did]
+Setup = 0x02000001
+MotionTable = 0x09000001
+SoundTable = 0x20000001
+CombatTable = 0x30000000
+PaletteBase = 0x0400007E
+ClothingBase = 0x10000059
+Icon = 0x06001036
+
+[weenie.attribute]
+Strength = { init_level = 160 }
+Endurance = { init_level = 120 }
+Quickness = { init_level = 120 }
+Coordination = { init_level = 110 }
+Focus = { init_level = 180 }
+Self = { init_level = 165 }
+
+[weenie.vital]
+MaxHealth = { init_level = 100, current_level = 160 }
+MaxStamina = { init_level = 110, current_level = 230 }
+MaxMana = { init_level = 100, current_level = 265 }
+
+[weenie.skill]
+MeleeDefense = { sac = 2, init_level = 2, last_used_time = 1777.9945197686268 }
+MissileDefense = { sac = 2, init_level = 2, last_used_time = 1777.9945197686268 }
+UnarmedCombat = { sac = 2, init_level = 2, last_used_time = 1777.9945197686268 }
+CreatureEnchantment = { sac = 2, init_level = 2, last_used_time = 1777.9945197686268 }
+ItemEnchantment = { sac = 3, init_level = 400, last_used_time = 1777.9945197686268 }
+
+[weenie.body_part]
+Head = { d_type = 4, bh = 1, hlf = 0.33, hrf = 0.33, hlb = 0.33, hrb = 0.33 }
+Chest = { d_type = 4, bh = 2, hlf = 0.44, mlf = 0.17, hrf = 0.44, mrf = 0.17, hlb = 0.44, mlb = 0.17, hrb = 0.44, mrb = 0.17 }
+Abdomen = { d_type = 4, bh = 3, mlf = 0.17, mrf = 0.17, mlb = 0.17, mrb = 0.17 }
+UpperArm = { d_type = 4, bh = 1, hlf = 0.23, mlf = 0.03, hrf = 0.23, mrf = 0.03, hlb = 0.23, mlb = 0.03, hrb = 0.23, mrb = 0.03 }
+LowerArm = { d_type = 4, bh = 2, mlf = 0.3, mrf = 0.3, mlb = 0.3, mrb = 0.3 }
+Hand = { d_type = 4, d_val = 2, d_var = 0.75, bh = 2, mlf = 0.2, mrf = 0.2, mlb = 0.2, mrb = 0.2 }
+UpperLeg = { d_type = 4, bh = 3, mlf = 0.13, llf = 0.18, mrf = 0.13, lrf = 0.18, mlb = 0.13, llb = 0.18, mrb = 0.13, lrb = 0.18 }
+LowerLeg = { d_type = 4, bh = 3, llf = 0.6, lrf = 0.6, llb = 0.6, lrb = 0.6 }
+Foot = { d_type = 4, d_val = 2, d_var = 0.75, bh = 3, llf = 0.22, lrf = 0.22, llb = 0.22, lrb = 0.22 }
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 2588
+palette = 9
+shade = 1.0
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 2597
+palette = 9
+shade = 1.0
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 5850
+palette = 4
+shade = 0.5
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 161
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 2467
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 1
+extent = 1.0
+motion = 0x13000099
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "No thank you, but I prefer a sweeter wine."
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.1
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x13000082
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.15
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x1300008D
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.2
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x13000083
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.22
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x1300007B
+
+[[weenie.emote]]
+category = "Give"
+probability = 0.45
+weenie_class_id = 2471
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 1
+extent = 1.0
+motion = 0x13000082
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "Very good. If you could find a handful of wine I might be convinced to tell you of my adventures and heroic deeds."
+
+[[weenie.emote]]
+category = "Give"
+probability = 0.9
+weenie_class_id = 2471
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 1
+extent = 1.0
+motion = 0x13000082
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "Nice, but I prefer wine."
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 2471
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 1
+extent = 1.0
+motion = 0x13000082
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "This drink reminds me of a crazy fellow I met in a desert fort south of here. He was very serious and wanted us to help him cast some spell. I saw nothing for me in that, so I headed out to find my fortune and drink my fill of wine."
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 2465
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 1
+extent = 1.0
+message = "SplinterUlgrimEastham"
+
+[[weenie.emote]]
+category = "Use"
+probability = 0.9
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 2
+extent = 1.0
+motion = 0x1300007D
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+extent = 1.0
+message = "If it's no bother, would you be kind enough to buy me something to wet my thirst? Byrdara seems to have locked up the liquor for some reason."
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "Alas I am so very thirsty after my trip from the southern reaches. I fear that I will be unable to enlighten you lest this terrible thirst is quenched."
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 3
+delay = 2.0
+extent = 1.0
+motion = 0x13000086
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 0.3
+quest = "SplinterUlgrimEastham"
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x13000082
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "It would appear that I have told you all that I know. Or have I? Perhaps I know something that I do not know that I knew. I find drink of great utility in remembering things I have forgotten."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 4.0
+extent = 1.0
+message = "Yes, one more drink may finally get us to the bottom of this enigma! Run off and fetch me more wine before I forget to remember!"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "SplinterUlgrimEastham"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "Drink"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 0.1
+quest = "SplinterUlgrimEastham"
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x4000001B
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Mmmmm..Mmmmm..Ow!!!"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 1.5
+extent = 1.0
+message = "Vers thomfing thuck in ma mouf!"
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 3
+delay = 1.0
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 4
+delay = 1.0
+extent = 1.0
+message = "A splinter? I guess they add all sorts of stuff to wine to give it that woody flavor."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 5
+extent = 1.0
+message = "Ulgrim tosses the splinter aside."
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 6
+extent = 2.0
+motion = 0x1300007B
+
+[[weenie.emote.action]]
+type = "Give"
+order = 7
+delay = 0.5
+extent = 1.0
+destination_type = 0
+weenie_class_id = 26467
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 8
+extent = 1.0
+message = "SplinterUlgrimEastham"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "SplinterUlgrimEastham"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "Drink"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.17
+quest = "Drink"
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x13000084
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "What's that over there, behind you?!"
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 2
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+delay = 2.0
+extent = 1.0
+message = "What, nothing? My mistake, I thought I saw something. Well never mind, here let us drink to our continued friendship."
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 4
+delay = 2.0
+extent = 1.0
+motion = 0x4000001B
+
+[[weenie.emote.action]]
+type = "ForceMotion"
+order = 5
+extent = 1.0
+motion = 0x13000082
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 6
+delay = 0.5
+extent = 1.0
+message = "Ulgrim watches you expectantly from over his mug."
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 7
+delay = 1.5
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.34
+quest = "Drink"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "So, I've got a small problem maybe you can help me with. There's this guy in Dryreach thats been posing as me, Ulgrim!"
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 1
+delay = 3.0
+extent = 1.0
+motion = 0x13000082
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "If you could maybe just scare him a little? You know, make him realize that there can be only one."
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.51
+quest = "Drink"
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x13000082
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Yes, yes, I think I'm remembering something..."
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 2
+extent = 1.0
+motion = 0x1300008B
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 3
+delay = 2.0
+extent = 1.0
+motion = 0x13000096
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 4
+extent = 1.0
+message = "No, I've lost it."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 5
+delay = 1.5
+extent = 1.0
+message = "Perhaps one more wine will help me cogitate."
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.68
+quest = "Drink"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 0.5
+extent = 1.0
+message = "Yes and what would you like my friend?"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 2.0
+extent = 1.0
+message = "Drink? I'm sure I don't know what drink you are talking of."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 4.0
+extent = 1.0
+message = "No, you are mistaken, but if you were to bring me more drink I might be able to devise of an elaborate plan to track down the culprit."
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 3
+delay = 4.0
+extent = 5.0
+motion = 0x13000082
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.84
+quest = "Drink"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "So, are you looking to earn a little extra pyreal on the side? We could perhaps enter into a mutually beneficial arrangement."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 3.0
+extent = 1.0
+message = "Think about it. I'm always looking for bright new people to join my allegiance."
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 2
+delay = 1.0
+extent = 1.0
+motion = 0x13000082
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "Drink"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You look at me expectantly. You think this drink puts me in your debt? I would think again my friend. It is you who are in my debt. I have graced you with knowledge that you cannot acquire anywhere else. I would step carefully were I you."
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 1
+delay = 5.0
+extent = 1.0
+motion = 0x43000143
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "Now kiss the ring."
+
+[[weenie.emote.action]]
+type = "ForceMotion"
+order = 3
+extent = 1.0
+motion = 0x13000092
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 4
+delay = 1.0
+extent = 1.0
+message = "Very Good."
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 5
+delay = 0.8
+extent = 1.0
+motion = 0x41000003

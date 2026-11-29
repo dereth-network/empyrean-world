@@ -1,0 +1,296 @@
+[[weenie]]
+class = 27150
+class_name = "sarcophagusliazkitzi"
+type = "Creature"
+prov = { from = "source", source = "ACE-World-16PY", revision = "v0.8.8", note = "named in the notes of 2004-04-a-new-threat (listed as new)" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 63
+ItemsCapacity = -1
+ContainersCapacity = -1
+Mass = 120
+ItemUseable = 32
+Level = 427
+ArmorType = 0
+PhysicsState = 6292504
+RadarBlipColor = 3
+ShowableOnRadar = 0
+PlayerKillerStatus = 16
+XpOverride = 39036
+
+[weenie.bool]
+Stuck = true
+ReportCollisions = true
+Ethereal = false
+Attackable = false
+ReportCollisionsAsEnvironment = true
+AllowEdgeSlide = true
+AiImmobile = true
+DontTurnOrMoveWhenGiving = true
+NpcLooksLikeObject = true
+NpcInteractsSilently = true
+
+[weenie.float]
+HeartbeatInterval = 5.0
+HeartbeatTimestamp = 0.0
+HealthRate = 1.1
+StaminaRate = 0.5
+ManaRate = 2.0
+ArmorModVsSlash = 0.79
+ArmorModVsPierce = 0.79
+ArmorModVsBludgeon = 0.8
+ArmorModVsCold = 1.0
+ArmorModVsFire = 1.0
+ArmorModVsAcid = 1.0
+ArmorModVsElectric = 1.0
+DefaultScale = 1.6
+UseRadius = 3.0
+ResistSlash = 1.0
+ResistPierce = 1.0
+ResistBludgeon = 1.0
+ResistFire = 1.0
+ResistCold = 1.0
+ResistAcid = 1.0
+ResistElectric = 1.0
+ResistHealthBoost = 1.0
+ResistStaminaDrain = 1.0
+ResistStaminaBoost = 1.0
+ResistManaDrain = 1.0
+ResistManaBoost = 1.0
+ObviousRadarRange = 10.0
+ResistHealthDrain = 1.0
+
+[weenie.string]
+Name = "Sarcophagus of High Matriarch, Liazk Itzi"
+LongDesc = "A sarcophagus sealed by powerful magics. There appear to be a set of bracers beneath a heavy clear stone. Perhaps if you had moved through the halls of this temple in a fellowship you could have obtained the bracers."
+
+[weenie.did]
+Setup = 0x02001051
+MotionTable = 0x0900013D
+SoundTable = 0x20000015
+CombatTable = 0x30000004
+Icon = 0x060030CB
+PhysicsEffectTable = 0x34000060
+
+[weenie.attribute]
+Strength = { init_level = 380 }
+Endurance = { init_level = 340 }
+Quickness = { init_level = 250 }
+Coordination = { init_level = 330 }
+Focus = { init_level = 250 }
+Self = { init_level = 285 }
+
+[weenie.vital]
+MaxHealth = { init_level = 200, current_level = 370 }
+MaxStamina = { init_level = 151, current_level = 491 }
+MaxMana = { init_level = 201, current_level = 486 }
+
+[weenie.skill]
+CreatureEnchantment = { sac = 3, init_level = 900, last_used_time = 1872.4760426090336 }
+LifeMagic = { sac = 3, init_level = 900, last_used_time = 1872.4760426090336 }
+
+[weenie.body_part]
+Head = { d_type = 8, d_val = 3, d_var = 0.5, base_armor = 20, armor_vs_slash = 16, armor_vs_pierce = 16, armor_vs_bludgeon = 16, armor_vs_cold = 20, armor_vs_fire = 20, armor_vs_acid = 20, armor_vs_electric = 20, bh = 1, hlf = 0.2, mlf = 0.2, llf = 0.2, hrf = 0.2, mrf = 0.2, lrf = 0.2, hlb = 0.2, mlb = 0.2, llb = 0.2, hrb = 0.2, mrb = 0.2, lrb = 0.2 }
+Torso = { d_type = 64, d_val = 3, d_var = 0.5, base_armor = 20, armor_vs_slash = 16, armor_vs_pierce = 16, armor_vs_bludgeon = 16, armor_vs_cold = 20, armor_vs_fire = 20, armor_vs_acid = 20, armor_vs_electric = 20, bh = 2, hlf = 0.4, mlf = 0.4, llf = 0.4, hrf = 0.4, mrf = 0.4, lrf = 0.4, hlb = 0.4, mlb = 0.4, llb = 0.4, hrb = 0.4, mrb = 0.4, lrb = 0.4 }
+Tail = { d_type = 64, d_val = 3, d_var = 0.75, base_armor = 20, armor_vs_slash = 16, armor_vs_pierce = 16, armor_vs_bludgeon = 16, armor_vs_cold = 20, armor_vs_fire = 20, armor_vs_acid = 20, armor_vs_electric = 20, bh = 2, hlf = 0.2, mlf = 0.2, llf = 0.2, hrf = 0.2, mrf = 0.2, lrf = 0.2, hlb = 0.2, mlb = 0.2, llb = 0.2, hrb = 0.2, mrb = 0.2, lrb = 0.2 }
+Wings = { d_type = 64, d_val = 3, d_var = 0.5, base_armor = 10, armor_vs_slash = 8, armor_vs_pierce = 8, armor_vs_bludgeon = 8, armor_vs_cold = 10, armor_vs_fire = 10, armor_vs_acid = 10, armor_vs_electric = 10, bh = 2, hlf = 0.2, mlf = 0.2, llf = 0.2, hrf = 0.2, mrf = 0.2, lrf = 0.2, hlb = 0.2, mlb = 0.2, llb = 0.2, hrb = 0.2, mrb = 0.2, lrb = 0.2 }
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "ReceivedLiazkArmor"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "ReceivedLiazkArmor"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You feel the presence of the High Matriarch watching you and withdraw your hand. You are not beneath her notice it seems. Perhaps if you wait a full cycle of the moons."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "LiazkBeaten@01"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You are not able to wrest the bracers from the cold grasp of the matron alone."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "LiazkBeaten"
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+extent = 1.0
+message = "Brace1"
+min = 40
+max = 69
+stat = 25
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "ReceivedLiazkArmor"
+
+[[weenie.emote.action]]
+type = "InqFellowQuest"
+extent = 1.0
+message = "LiazkBeaten"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "LiazkBeaten@01"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You are not able to wrest the bracers from the cold grasp of the matron alone."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "LiazkBeaten"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "Another grave robber has looted this crypt. There is nothing here for you."
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "Brace1"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+destination_type = 0
+weenie_class_id = 27128
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 1
+extent = 1.0
+message = "ReceivedLiazkArmor"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 2
+extent = 1.0
+message = "You find that the bracers placed atop the sarcophagus is intact and take it for yourself."
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "Brace2"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+destination_type = 0
+weenie_class_id = 27129
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 1
+extent = 1.0
+message = "ReceivedLiazkArmor"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 2
+extent = 1.0
+message = "You find that the bracers placed atop the sarcophagus is intact and take it for yourself."
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "Brace3"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+destination_type = 0
+weenie_class_id = 27130
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 1
+extent = 1.0
+message = "ReceivedLiazkArmor"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 2
+extent = 1.0
+message = "You find that the bracers placed atop the sarcophagus is intact and take it for yourself."
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "Brace1"
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+extent = 1.0
+message = "Brace2"
+min = 70
+max = 99
+stat = 25
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "Brace2"
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+extent = 1.0
+message = "Brace3"
+min = 100
+max = 9999
+stat = 25
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "Brace3"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "Another grave robber has looted this crypt. There is nothing here for you."
+
+[[weenie.emote]]
+category = "QuestNoFellow"
+probability = 1.0
+quest = "LiazkBeaten"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "LiazkBeaten@01"

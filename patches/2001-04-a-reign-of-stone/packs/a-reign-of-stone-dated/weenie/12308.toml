@@ -1,0 +1,608 @@
+[[weenie]]
+class = 12308
+class_name = "gamblerpawnshopkeep"
+type = "Vendor"
+prov = { from = "source", source = "ACE-World-16PY", revision = "v0.8.8", note = "named in the notes of 2001-04-a-reign-of-stone (listed as new)" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 31
+ItemsCapacity = -1
+ContainersCapacity = -1
+Mass = 120
+ItemUseable = 32
+Level = 7
+ArmorType = 0
+MerchandiseItemTypes = 134770607
+MerchandiseMinValue = 0
+MerchandiseMaxValue = 100000
+PhysicsState = 2098200
+VendorHappyMean = 125
+VendorHappyVariance = 125
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+XpOverride = 51
+
+[weenie.bool]
+Stuck = true
+ReportCollisions = true
+Ethereal = false
+Attackable = false
+DealMagicalItems = true
+ReportCollisionsAsEnvironment = true
+
+[weenie.float]
+HeartbeatInterval = 5.0
+HeartbeatTimestamp = 0.0
+HealthRate = 0.16
+StaminaRate = 5.0
+ManaRate = 1.0
+ResetInterval = 300.0
+ArmorModVsSlash = 0.9
+ArmorModVsPierce = 1.0
+ArmorModVsBludgeon = 1.1
+ArmorModVsCold = 0.4
+ArmorModVsFire = 0.4
+ArmorModVsAcid = 1.0
+ArmorModVsElectric = 0.6
+BuyPrice = 0.8
+SellPrice = 1.7
+UseRadius = 5.0
+ResistSlash = 1.0
+ResistPierce = 1.0
+ResistBludgeon = 1.0
+ResistFire = 1.0
+ResistCold = 1.0
+ResistAcid = 1.0
+ResistElectric = 1.0
+ResistHealthBoost = 1.0
+ResistStaminaDrain = 1.0
+ResistStaminaBoost = 1.0
+ResistManaDrain = 1.0
+ResistManaBoost = 1.0
+ObviousRadarRange = 10.0
+ResistHealthDrain = 1.0
+
+[weenie.string]
+Name = "Pawn Shopkeep"
+Sex = "Male"
+HeritageGroup = "Aluvian"
+Template = "Fence"
+TownName = "Gambling Den"
+
+[weenie.did]
+Setup = 0x02000001
+MotionTable = 0x09000001
+SoundTable = 0x20000001
+CombatTable = 0x30000000
+Icon = 0x06001036
+
+[weenie.attribute]
+Strength = { init_level = 80 }
+Endurance = { init_level = 50 }
+Quickness = { init_level = 60 }
+Coordination = { init_level = 65 }
+Focus = { init_level = 50 }
+Self = { init_level = 40 }
+
+[weenie.vital]
+MaxHealth = { init_level = 10, current_level = 35 }
+MaxStamina = { init_level = 10, current_level = 60 }
+MaxMana = { init_level = 15, current_level = 55 }
+
+[weenie.body_part]
+Head = { d_type = 4, bh = 1, hlf = 0.33, hrf = 0.33, hlb = 0.33, hrb = 0.33 }
+Chest = { d_type = 4, bh = 2, hlf = 0.44, mlf = 0.17, hrf = 0.44, mrf = 0.17, hlb = 0.44, mlb = 0.17, hrb = 0.44, mrb = 0.17 }
+Abdomen = { d_type = 4, bh = 3, mlf = 0.17, mrf = 0.17, mlb = 0.17, mrb = 0.17 }
+UpperArm = { d_type = 4, bh = 1, hlf = 0.23, mlf = 0.03, hrf = 0.23, mrf = 0.03, hlb = 0.23, mlb = 0.03, hrb = 0.23, mrb = 0.03 }
+LowerArm = { d_type = 4, bh = 2, mlf = 0.3, mrf = 0.3, mlb = 0.3, mrb = 0.3 }
+Hand = { d_type = 4, d_val = 2, d_var = 0.75, bh = 2, mlf = 0.2, mrf = 0.2, mlb = 0.2, mrb = 0.2 }
+UpperLeg = { d_type = 4, bh = 3, mlf = 0.13, llf = 0.18, mrf = 0.13, lrf = 0.18, mlb = 0.13, llb = 0.18, mrb = 0.13, lrb = 0.18 }
+LowerLeg = { d_type = 4, bh = 3, llf = 0.6, lrf = 0.6, llb = 0.6, lrb = 0.6 }
+Foot = { d_type = 4, d_val = 2, d_var = 0.75, bh = 3, llf = 0.22, lrf = 0.22, llb = 0.22, lrb = 0.22 }
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 130
+palette = 8
+shade = 1.0
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 117
+palette = 7
+shade = 0.33
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 2606
+palette = 7
+shade = 0.33
+
+[[weenie.create_list]]
+destination_type = 4
+weenie_class_id = 309
+stack_size = -1
+
+[[weenie.create_list]]
+destination_type = 4
+weenie_class_id = 316
+stack_size = -1
+
+[[weenie.create_list]]
+destination_type = 4
+weenie_class_id = 303
+stack_size = -1
+
+[[weenie.create_list]]
+destination_type = 4
+weenie_class_id = 329
+stack_size = -1
+
+[[weenie.create_list]]
+destination_type = 4
+weenie_class_id = 352
+stack_size = -1
+
+[[weenie.create_list]]
+destination_type = 4
+weenie_class_id = 348
+stack_size = -1
+
+[[weenie.create_list]]
+destination_type = 4
+weenie_class_id = 551
+stack_size = -1
+
+[[weenie.create_list]]
+destination_type = 4
+weenie_class_id = 115
+stack_size = -1
+
+[[weenie.create_list]]
+destination_type = 4
+weenie_class_id = 36
+stack_size = -1
+
+[[weenie.create_list]]
+destination_type = 4
+weenie_class_id = 39
+stack_size = -1
+
+[[weenie.create_list]]
+destination_type = 4
+weenie_class_id = 45
+stack_size = -1
+
+[[weenie.create_list]]
+destination_type = 4
+weenie_class_id = 458
+stack_size = -1
+
+[[weenie.create_list]]
+destination_type = 4
+weenie_class_id = 56
+stack_size = -1
+
+[[weenie.create_list]]
+destination_type = 4
+weenie_class_id = 60
+stack_size = -1
+
+[[weenie.create_list]]
+destination_type = 4
+weenie_class_id = 65
+stack_size = -1
+
+[[weenie.create_list]]
+destination_type = 4
+weenie_class_id = 81
+stack_size = -1
+
+[[weenie.create_list]]
+destination_type = 4
+weenie_class_id = 86
+stack_size = -1
+
+[[weenie.create_list]]
+destination_type = 4
+weenie_class_id = 44
+stack_size = -1
+
+[[weenie.create_list]]
+destination_type = 4
+weenie_class_id = 307
+stack_size = -1
+
+[[weenie.create_list]]
+destination_type = 4
+weenie_class_id = 300
+stack_size = -1
+
+[[weenie.create_list]]
+destination_type = 4
+weenie_class_id = 4586
+stack_size = -1
+
+[[weenie.create_list]]
+destination_type = 4
+weenie_class_id = 4585
+stack_size = -1
+
+[[weenie.create_list]]
+destination_type = 4
+weenie_class_id = 5339
+stack_size = -1
+
+[[weenie.create_list]]
+destination_type = 4
+weenie_class_id = 5778
+stack_size = -1
+
+[[weenie.create_list]]
+destination_type = 4
+weenie_class_id = 258
+stack_size = -1
+
+[[weenie.create_list]]
+destination_type = 4
+weenie_class_id = 4761
+stack_size = -1
+
+[[weenie.create_list]]
+destination_type = 4
+weenie_class_id = 4746
+stack_size = -1
+
+[[weenie.create_list]]
+destination_type = 4
+weenie_class_id = 4762
+stack_size = -1
+
+[[weenie.create_list]]
+destination_type = 4
+weenie_class_id = 4757
+stack_size = -1
+
+[[weenie.create_list]]
+destination_type = 4
+weenie_class_id = 5778
+stack_size = -1
+
+[[weenie.create_list]]
+destination_type = 4
+weenie_class_id = 365
+stack_size = -1
+
+[[weenie.create_list]]
+destination_type = 4
+weenie_class_id = 293
+stack_size = -1
+
+[[weenie.create_list]]
+destination_type = 4
+weenie_class_id = 166
+stack_size = -1
+palette = 17
+shade = 1.0
+
+[[weenie.create_list]]
+destination_type = 4
+weenie_class_id = 166
+stack_size = -1
+palette = 8
+shade = 1.0
+
+[[weenie.create_list]]
+destination_type = 4
+weenie_class_id = 136
+stack_size = -1
+palette = 17
+shade = 1.0
+
+[[weenie.create_list]]
+destination_type = 4
+weenie_class_id = 136
+stack_size = -1
+palette = 8
+shade = 1.0
+
+[[weenie.create_list]]
+destination_type = 4
+weenie_class_id = 513
+stack_size = -1
+
+[[weenie.create_list]]
+destination_type = 4
+weenie_class_id = 545
+stack_size = -1
+
+[[weenie.create_list]]
+destination_type = 4
+weenie_class_id = 2457
+stack_size = -1
+
+[[weenie.create_list]]
+destination_type = 4
+weenie_class_id = 377
+stack_size = -1
+
+[[weenie.create_list]]
+destination_type = 4
+weenie_class_id = 2460
+stack_size = -1
+
+[[weenie.create_list]]
+destination_type = 4
+weenie_class_id = 379
+stack_size = -1
+
+[[weenie.create_list]]
+destination_type = 4
+weenie_class_id = 378
+stack_size = -1
+
+[[weenie.create_list]]
+destination_type = 4
+weenie_class_id = 2470
+stack_size = -1
+
+[[weenie.create_list]]
+destination_type = 4
+weenie_class_id = 628
+stack_size = -1
+
+[[weenie.create_list]]
+destination_type = 4
+weenie_class_id = 629
+stack_size = -1
+
+[[weenie.create_list]]
+destination_type = 4
+weenie_class_id = 295
+stack_size = -1
+
+[[weenie.create_list]]
+destination_type = 4
+weenie_class_id = 297
+stack_size = -1
+
+[[weenie.create_list]]
+destination_type = 4
+weenie_class_id = 2431
+stack_size = -1
+
+[[weenie.create_list]]
+destination_type = 4
+weenie_class_id = 2428
+stack_size = -1
+
+[[weenie.create_list]]
+destination_type = 4
+weenie_class_id = 4612
+stack_size = -1
+
+[[weenie.create_list]]
+destination_type = 4
+weenie_class_id = 4613
+stack_size = -1
+
+[[weenie.create_list]]
+destination_type = 4
+weenie_class_id = 4614
+stack_size = -1
+
+[[weenie.create_list]]
+destination_type = 4
+weenie_class_id = 4615
+stack_size = -1
+
+[[weenie.create_list]]
+destination_type = 4
+weenie_class_id = 2434
+stack_size = -1
+
+[[weenie.create_list]]
+destination_type = 4
+weenie_class_id = 2621
+stack_size = -1
+
+[[weenie.create_list]]
+destination_type = 4
+weenie_class_id = 2622
+stack_size = -1
+
+[[weenie.create_list]]
+destination_type = 4
+weenie_class_id = 2623
+stack_size = -1
+
+[[weenie.create_list]]
+destination_type = 4
+weenie_class_id = 2624
+stack_size = -1
+
+[[weenie.create_list]]
+destination_type = 4
+weenie_class_id = 2625
+stack_size = -1
+
+[[weenie.create_list]]
+destination_type = 4
+weenie_class_id = 2626
+stack_size = -1
+
+[[weenie.create_list]]
+destination_type = 4
+weenie_class_id = 2627
+stack_size = -1
+
+[[weenie.emote]]
+category = "Vendor"
+probability = 0.5
+vendor_type = 1
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Welcome to my table! I buy and sell most anything."
+
+[[weenie.emote]]
+category = "Vendor"
+probability = 1.0
+vendor_type = 1
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You have something that'll interest me?"
+
+[[weenie.emote]]
+category = "Vendor"
+probability = 0.3
+vendor_type = 2
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Heh, come again, and better luck next time... Sucker!"
+
+[[weenie.emote]]
+category = "Vendor"
+probability = 0.5
+vendor_type = 2
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Thank you, come again."
+
+[[weenie.emote]]
+category = "Vendor"
+probability = 1.0
+vendor_type = 2
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You'd think after all this time, you guys would know this place was fixed..."
+
+[[weenie.emote]]
+category = "Vendor"
+probability = 0.2
+vendor_type = 3
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Ah yes, family heirloom no doubt?"
+
+[[weenie.emote]]
+category = "Vendor"
+probability = 0.4
+vendor_type = 3
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "And here's your money. Please visit again when you get short on pyreals, but bring something valuable."
+
+[[weenie.emote]]
+category = "Vendor"
+probability = 0.6
+vendor_type = 3
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Right then, more junk means more money for me."
+
+[[weenie.emote]]
+category = "Vendor"
+probability = 1.0
+vendor_type = 3
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Thanks!  This is useful... honest."
+
+[[weenie.emote]]
+category = "Vendor"
+probability = 0.07
+vendor_type = 4
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Can't find that make anymore, at least not around here. That's a rare item I bet. No wait, I don't bet, it's a waste of money."
+
+[[weenie.emote]]
+category = "Vendor"
+probability = 0.3
+vendor_type = 4
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "That's a fine choice there! Almost like brand new that is. Enjoy."
+
+[[weenie.emote]]
+category = "Vendor"
+probability = 0.6
+vendor_type = 4
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Keep buying my friend. There's plenty more where that came from."
+
+[[weenie.emote]]
+category = "Vendor"
+probability = 1.0
+vendor_type = 4
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Here you go."
+
+[[weenie.emote]]
+category = "Vendor"
+probability = 0.125
+vendor_type = 5
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x13000087
+
+[[weenie.emote]]
+category = "Vendor"
+probability = 0.25
+vendor_type = 5
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x1300007D
+
+[[weenie.emote]]
+category = "Vendor"
+probability = 0.375
+vendor_type = 5
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x13000086
+
+[[weenie.emote]]
+category = "Vendor"
+probability = 0.5
+vendor_type = 5
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x13000083

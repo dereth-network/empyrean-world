@@ -1,0 +1,12 @@
+# Shedding Skin
+
+The update of April 2010. It went live on 2010-04-13.
+New quests, as the wiki lists them: Aetheria Quest; Kidnapped Handmaiden.
+New places: Empyrean Facility Upper Level; Empyrean Facility Middle Level; Empyrean Facility Lower Level.
+
+The patch notes themselves are the original game's text, so they are linked here, not copied:
+
+- [The wiki's page for Shedding Skin](https://wiki.dereth.network/wiki/Shedding_Skin)
+- [Announcements](https://wiki.dereth.network/wiki/Announcements_-_2010/04_-_Shedding_Skin)
+- [Release notes](https://wiki.dereth.network/wiki/Announcements_-_2010/04_-_Shedding_Skin#Release_Notes)
+- [Preview](https://wiki.dereth.network/wiki/Announcements_-_Asheron's_Call_Big_Spring_Patch)

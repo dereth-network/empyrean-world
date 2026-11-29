@@ -1,0 +1,81 @@
+[[weenie]]
+class = 27435
+class_name = "coinattachment"
+type = "Generic"
+prov = { from = "source", source = "ACE-World-16PY", revision = "v0.8.8", note = "named in the notes of 2004-05-mired-hearts (listed as new)" }
+
+[weenie.int]
+ItemType = 2048
+PaletteTemplate = 21
+EncumbranceVal = 80
+Mass = 500
+ValidLocations = 16777216
+ItemUseable = 1
+Value = 1000
+Bonded = 1
+PhysicsState = 1044
+Attuned = 1
+
+[weenie.bool]
+Inscribable = true
+IsSellable = false
+
+[weenie.float]
+DefaultScale = 1.6
+
+[weenie.string]
+Name = "Large Golden Coin"
+Use = "This coin may be wielded."
+LongDesc = "A large golden coin with a small green snake coiled protectively around it."
+Quest = "CoinAttachmentPickup"
+
+[weenie.did]
+Setup = 0x02000172
+PaletteBase = 0x04000BEF
+ClothingBase = 0x10000123
+Icon = 0x06003338
+
+[[weenie.emote]]
+category = "PickUp"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "A small green snake which is coiled around the coin grips it covetously and flicks its tongue at you."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+extent = 1.0
+message = "\"My coin will not fulfill the ache of wretched greed. My curse on those who take my coin and mistake that ache with need.\""
+
+[[weenie.emote]]
+category = "Wield"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "The snake wraps itself around your fingers, preventing you from dropping the coin."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+extent = 1.0
+message = "\"You cannot discard my curse so easily. You are charged with a mission to help those in need and I will see that you fulfill it.\""
+
+[[weenie.emote]]
+category = "UnWield"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "The snake releases its grip on your fingers as you slip the coin back into your backpack."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+extent = 1.0
+message = "\"Do not forget that you are bound to this coin as much as I am.\""

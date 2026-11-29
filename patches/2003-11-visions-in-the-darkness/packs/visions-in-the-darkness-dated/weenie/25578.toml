@@ -1,0 +1,413 @@
+[[weenie]]
+class = 25578
+class_name = "chickencrossingroad"
+type = "Creature"
+prov = { from = "source", source = "ACE-World-16PY", revision = "v0.8.8", note = "dated by wcid, window 2003-11-visions-in-the-darkness: confidence one-patch" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 69
+PaletteTemplate = 17
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+Level = 4
+ArmorType = 0
+CombatMode = 2
+Tolerance = 64
+TargetingTactic = 5
+MaxGeneratedObjects = 3
+InitGeneratedObjects = 0
+PhysicsState = 1032
+ShowableOnRadar = 4
+XpOverride = 30
+
+[weenie.bool]
+Stuck = true
+IgnoreCollisions = false
+ReportCollisions = true
+Ethereal = false
+
+[weenie.float]
+HeartbeatInterval = 5.0
+HeartbeatTimestamp = 0.0
+HealthRate = 0.067
+StaminaRate = 5.0
+ManaRate = 2.0
+Shade = 0.5
+ArmorModVsSlash = 0.34
+ArmorModVsPierce = 0.18
+ArmorModVsBludgeon = 0.26
+ArmorModVsCold = 0.34
+ArmorModVsFire = 0.6
+ArmorModVsAcid = 0.18
+ArmorModVsElectric = 0.6
+VisualAwarenessRange = 10.0
+PowerupTime = 4.0
+ChargeSpeed = 1.0
+DefaultScale = 1.0
+RegenerationInterval = 300.0
+GeneratorRadius = 0.01
+ResistSlash = 0.86
+ResistPierce = 0.8
+ResistBludgeon = 0.8
+ResistFire = 1.0
+ResistCold = 0.86
+ResistAcid = 0.8
+ResistElectric = 1.0
+ResistHealthBoost = 1.0
+ResistStaminaDrain = 1.0
+ResistStaminaBoost = 1.0
+ResistManaDrain = 1.0
+ResistManaBoost = 1.0
+ObviousRadarRange = 10.0
+ResistHealthDrain = 1.0
+
+[weenie.string]
+Name = "The Chicken"
+
+[weenie.did]
+Setup = 0x020005A2
+MotionTable = 0x0900012C
+SoundTable = 0x2000009F
+CombatTable = 0x30000037
+PaletteBase = 0x040015CF
+ClothingBase = 0x100004B4
+Icon = 0x06002C41
+PhysicsEffectTable = 0x340000A5
+
+[weenie.attribute]
+Strength = { init_level = 5 }
+Endurance = { init_level = 5 }
+Quickness = { init_level = 10 }
+Coordination = { init_level = 5 }
+Focus = { init_level = 1 }
+Self = { init_level = 1 }
+
+[weenie.vital]
+MaxHealth = { current_level = 3 }
+MaxStamina = { current_level = 5 }
+MaxMana = { current_level = 1 }
+
+[weenie.skill]
+MeleeDefense = { sac = 3, init_level = 20, last_used_time = 1641.5337530699471 }
+MissileDefense = { sac = 3, init_level = 20, last_used_time = 1641.5337530699471 }
+UnarmedCombat = { sac = 3, init_level = 25, last_used_time = 1641.5337530699471 }
+MagicDefense = { sac = 3, init_level = 5, last_used_time = 1641.5337530699471 }
+Deception = { sac = 2, init_level = 1, last_used_time = 1641.5337530699471 }
+Run = { sac = 2, init_level = 20, last_used_time = 1641.5337530699471 }
+
+[weenie.body_part]
+Head = { d_type = 2, d_val = 6, d_var = 0.75, base_armor = 20, armor_vs_slash = 7, armor_vs_pierce = 4, armor_vs_bludgeon = 5, armor_vs_cold = 7, armor_vs_fire = 12, armor_vs_acid = 4, armor_vs_electric = 12, bh = 1, hlf = 0.5, mlf = 0.2, hrf = 0.5, mrf = 0.2 }
+FrontLeg = { d_type = 4, base_armor = 10, armor_vs_slash = 3, armor_vs_pierce = 2, armor_vs_bludgeon = 3, armor_vs_cold = 3, armor_vs_fire = 6, armor_vs_acid = 2, armor_vs_electric = 6, bh = 2, hlf = 0.2, mlf = 0.4, llf = 0.5, hrf = 0.2, mrf = 0.4, lrf = 0.5 }
+FrontFoot = { d_type = 1, d_val = 3, d_var = 0.3, base_armor = 10, armor_vs_slash = 3, armor_vs_pierce = 2, armor_vs_bludgeon = 3, armor_vs_cold = 3, armor_vs_fire = 6, armor_vs_acid = 2, armor_vs_electric = 6, bh = 3, llf = 0.25, lrf = 0.25 }
+RearLeg = { d_type = 4, base_armor = 10, armor_vs_slash = 3, armor_vs_pierce = 2, armor_vs_bludgeon = 3, armor_vs_cold = 3, armor_vs_fire = 6, armor_vs_acid = 2, armor_vs_electric = 6, bh = 2, hlb = 0.3, mlb = 0.4, llb = 0.5, hrb = 0.3, mrb = 0.4, lrb = 0.5 }
+RearFoot = { d_type = 1, d_val = 3, d_var = 0.3, base_armor = 10, armor_vs_slash = 3, armor_vs_pierce = 2, armor_vs_bludgeon = 3, armor_vs_cold = 3, armor_vs_fire = 6, armor_vs_acid = 2, armor_vs_electric = 6, bh = 3, llb = 0.25, lrb = 0.25 }
+Torso = { d_type = 4, base_armor = 12, armor_vs_slash = 4, armor_vs_pierce = 2, armor_vs_bludgeon = 3, armor_vs_cold = 4, armor_vs_fire = 7, armor_vs_acid = 2, armor_vs_electric = 7, bh = 2, hlf = 0.3, mlf = 0.4, llf = 0.25, hrf = 0.3, mrf = 0.4, lrf = 0.25, hlb = 0.6, mlb = 0.5, llb = 0.25, hrb = 0.6, mrb = 0.5, lrb = 0.25 }
+Tail = { d_type = 4, d_val = 1, d_var = 0.9, base_armor = 10, armor_vs_slash = 3, armor_vs_pierce = 2, armor_vs_bludgeon = 3, armor_vs_cold = 3, armor_vs_fire = 6, armor_vs_acid = 2, armor_vs_electric = 6, bh = 2, hlb = 0.1, mlb = 0.1, hrb = 0.1, mrb = 0.1 }
+
+[[weenie.create_list]]
+destination_type = 9
+weenie_class_id = 262
+shade = 0.75
+
+[[weenie.create_list]]
+destination_type = 9
+shade = 0.25
+
+[[weenie.create_list]]
+destination_type = 9
+weenie_class_id = 546
+shade = 0.05
+
+[[weenie.create_list]]
+destination_type = 9
+shade = 0.95
+
+[[weenie.create_list]]
+destination_type = 9
+weenie_class_id = 546
+shade = 0.05
+
+[[weenie.create_list]]
+destination_type = 9
+shade = 0.95
+
+[[weenie.create_list]]
+destination_type = 9
+weenie_class_id = 546
+shade = 0.05
+
+[[weenie.create_list]]
+destination_type = 9
+shade = 0.95
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.25
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000051
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.5
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000052
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.51
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Turn"
+extent = 1.0
+origin_x = 0.0
+origin_y = 0.0
+origin_z = 0.0
+angles_w = 1.0
+angles_x = 0.0
+angles_y = 0.0
+angles_z = 0.0
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.52
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Turn"
+extent = 1.0
+origin_x = 0.0
+origin_y = 0.0
+origin_z = 0.0
+angles_w = 0.951057
+angles_x = 0.0
+angles_y = 0.0
+angles_z = -0.309017
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.53
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Turn"
+extent = 1.0
+origin_x = 0.0
+origin_y = 0.0
+origin_z = 0.0
+angles_w = 0.809017
+angles_x = 0.0
+angles_y = 0.0
+angles_z = -0.587785
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.54
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Turn"
+extent = 1.0
+origin_x = 0.0
+origin_y = 0.0
+origin_z = 0.0
+angles_w = 0.587785
+angles_x = 0.0
+angles_y = 0.0
+angles_z = -0.809017
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.55
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Turn"
+extent = 1.0
+origin_x = 0.0
+origin_y = 0.0
+origin_z = 0.0
+angles_w = 0.309017
+angles_x = 0.0
+angles_y = 0.0
+angles_z = -0.951057
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.56
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Turn"
+extent = 1.0
+origin_x = 0.0
+origin_y = 0.0
+origin_z = 0.0
+angles_w = 0.0
+angles_x = 0.0
+angles_y = 0.0
+angles_z = -1.0
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.57
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Turn"
+extent = 1.0
+origin_x = 0.0
+origin_y = 0.0
+origin_z = 0.0
+angles_w = -0.309017
+angles_x = 0.0
+angles_y = 0.0
+angles_z = -0.951057
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.58
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Turn"
+extent = 1.0
+origin_x = 0.0
+origin_y = 0.0
+origin_z = 0.0
+angles_w = -0.587785
+angles_x = 0.0
+angles_y = 0.0
+angles_z = -0.809017
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.59
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Turn"
+extent = 1.0
+origin_x = 0.0
+origin_y = 0.0
+origin_z = 0.0
+angles_w = -0.809017
+angles_x = 0.0
+angles_y = 0.0
+angles_z = -0.587785
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.6
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Turn"
+extent = 1.0
+origin_x = 0.0
+origin_y = 0.0
+origin_z = 0.0
+angles_w = -0.951057
+angles_x = 0.0
+angles_y = 0.0
+angles_z = -0.309017
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.7
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "CrossedRoad"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "CrossedRoad"
+
+[[weenie.emote.action]]
+type = "Move"
+extent = 1.0
+origin_x = 10.0
+origin_y = 0.0
+origin_z = 0.0
+angles_w = 0.707107
+angles_x = 0.0
+angles_y = 0.0
+angles_z = -0.707107
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 1
+extent = 1.0
+message = "CrossedRoad"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "CrossedRoad"
+
+[[weenie.emote.action]]
+type = "Move"
+extent = 1.0
+origin_x = 0.0
+origin_y = 0.0
+origin_z = 0.0
+angles_w = -0.707107
+angles_x = 0.0
+angles_y = 0.0
+angles_z = -0.707107
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 1
+extent = 1.0
+message = "CrossedRoad"
+
+[[weenie.event_filter]]
+event = 414
+
+[[weenie.generator]]
+probability = 0.005
+weenie_class_id = 546
+delay = 20.0
+init_create = 1
+max_create = -1
+when_create = 2
+where_create = 2
+stack_size = -1
+palette_id = 0
+shade = 0.0
+obj_cell_id = 0x00000000
+origin_x = 0.0
+origin_y = 0.0
+origin_z = 0.0
+angles_w = 1.0
+angles_x = 0.0
+angles_y = 0.0
+angles_z = 0.0

@@ -1,0 +1,1200 @@
+[[weenie]]
+class = 24216
+class_name = "trophysmithblackhill"
+type = "Creature"
+prov = { from = "source", source = "ACE-World-16PY", revision = "v0.8.8", note = "named in the notes of 2003-06-heart-of-woe (listed as new)" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 31
+ItemsCapacity = -1
+ContainersCapacity = -1
+Mass = 120
+ItemUseable = 32
+Level = 8
+ArmorType = 0
+PhysicsState = 6292504
+RadarBlipColor = 8
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+XpOverride = 241
+
+[weenie.bool]
+Stuck = true
+AllowGive = true
+ReportCollisions = true
+Ethereal = false
+Attackable = false
+ReportCollisionsAsEnvironment = true
+AllowEdgeSlide = true
+AiImmobile = true
+
+[weenie.float]
+HeartbeatInterval = 5.0
+HeartbeatTimestamp = 0.0
+HealthRate = 0.16
+StaminaRate = 5.0
+ManaRate = 1.0
+ArmorModVsSlash = 0.9
+ArmorModVsPierce = 1.0
+ArmorModVsBludgeon = 1.1
+ArmorModVsCold = 0.4
+ArmorModVsFire = 0.4
+ArmorModVsAcid = 1.0
+ArmorModVsElectric = 0.6
+UseRadius = 3.0
+ResistSlash = 1.0
+ResistPierce = 1.0
+ResistBludgeon = 1.0
+ResistFire = 1.0
+ResistCold = 1.0
+ResistAcid = 1.0
+ResistElectric = 1.0
+ResistHealthBoost = 1.0
+ResistStaminaDrain = 1.0
+ResistStaminaBoost = 1.0
+ResistManaDrain = 1.0
+ResistManaBoost = 1.0
+ObviousRadarRange = 10.0
+ResistHealthDrain = 1.0
+
+[weenie.string]
+Name = "Black Hill Trophy Smith"
+Sex = "Female"
+HeritageGroup = "Gharu'ndim"
+Template = "Trophy Collector"
+
+[weenie.did]
+Setup = 0x0200004E
+MotionTable = 0x09000001
+SoundTable = 0x20000002
+CombatTable = 0x30000000
+Icon = 0x06001036
+
+[weenie.attribute]
+Strength = { init_level = 75 }
+Endurance = { init_level = 75 }
+Quickness = { init_level = 80 }
+Coordination = { init_level = 70 }
+Focus = { init_level = 55 }
+Self = { init_level = 65 }
+
+[weenie.vital]
+MaxHealth = { init_level = 90, current_level = 128 }
+MaxStamina = { init_level = 120, current_level = 195 }
+MaxMana = { init_level = 40, current_level = 105 }
+
+[weenie.skill]
+MeleeDefense = { sac = 2, init_level = 1, last_used_time = 1533.402964744177 }
+MissileDefense = { sac = 2, init_level = 1, last_used_time = 1533.402964744177 }
+UnarmedCombat = { sac = 2, init_level = 1, last_used_time = 1533.402964744177 }
+
+[weenie.body_part]
+Head = { d_type = 4, bh = 1, hlf = 0.33, hrf = 0.33, hlb = 0.33, hrb = 0.33 }
+Chest = { d_type = 4, bh = 2, hlf = 0.44, mlf = 0.17, hrf = 0.44, mrf = 0.17, hlb = 0.44, mlb = 0.17, hrb = 0.44, mrb = 0.17 }
+Abdomen = { d_type = 4, bh = 3, mlf = 0.17, mrf = 0.17, mlb = 0.17, mrb = 0.17 }
+UpperArm = { d_type = 4, bh = 1, hlf = 0.23, mlf = 0.03, hrf = 0.23, mrf = 0.03, hlb = 0.23, mlb = 0.03, hrb = 0.23, mrb = 0.03 }
+LowerArm = { d_type = 4, bh = 2, mlf = 0.3, mrf = 0.3, mlb = 0.3, mrb = 0.3 }
+Hand = { d_type = 4, d_val = 2, d_var = 0.75, bh = 2, mlf = 0.2, mrf = 0.2, mlb = 0.2, mrb = 0.2 }
+UpperLeg = { d_type = 4, bh = 3, mlf = 0.13, llf = 0.18, mrf = 0.13, lrf = 0.18, mlb = 0.13, llb = 0.18, mrb = 0.13, lrb = 0.18 }
+LowerLeg = { d_type = 4, bh = 3, llf = 0.6, lrf = 0.6, llb = 0.6, lrb = 0.6 }
+Foot = { d_type = 4, d_val = 2, d_var = 0.75, bh = 3, llf = 0.22, lrf = 0.22, llb = 0.22, lrb = 0.22 }
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 134
+palette = 9
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 2601
+palette = 14
+shade = 0.6
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 2606
+palette = 9
+shade = 1.0
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.001
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Say"
+extent = 20.0
+message = "I can craft you an axe from an armoredillo spine.  Any spine will do.  I'll also return something for a wood or iron heart."
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.002
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Say"
+extent = 20.0
+message = "I don't have a use for gromnie teeth.  But I will reward you for auroch horns."
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.003
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Say"
+extent = 20.0
+message = "Spines and golem hearts are what I use.  Have any?"
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 3692
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "A Black Stone, so easily confused with a Black Rock. Let's see, Mana Potions for the stones."
+
+[[weenie.emote.action]]
+type = "AwardXP"
+order = 2
+extent = 1.0
+amount_64 = 5000
+hero_xp_64 = 0
+
+[[weenie.emote.action]]
+type = "Give"
+order = 3
+extent = 1.0
+destination_type = 0
+weenie_class_id = 2461
+stack_size = 10
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 3686
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Wonderful, I've been looking for more of these Black Rocks. Health Potions for the rocks I believe."
+
+[[weenie.emote.action]]
+type = "AwardXP"
+order = 2
+extent = 1.0
+amount_64 = 7500
+hero_xp_64 = 0
+
+[[weenie.emote.action]]
+type = "Give"
+order = 3
+extent = 1.0
+destination_type = 0
+weenie_class_id = 2458
+stack_size = 10
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 7399
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "This is a very impressive rock!"
+
+[[weenie.emote.action]]
+type = "AwardXP"
+order = 2
+extent = 1.0
+amount_64 = 100000
+hero_xp_64 = 0
+
+[[weenie.emote.action]]
+type = "Give"
+order = 3
+extent = 1.0
+destination_type = 0
+weenie_class_id = 7469
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 11351
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "A heart of mud."
+
+[[weenie.emote.action]]
+type = "AwardXP"
+order = 2
+extent = 1.0
+amount_64 = 500
+hero_xp_64 = 0
+
+[[weenie.emote.action]]
+type = "Give"
+order = 3
+extent = 1.0
+destination_type = 0
+weenie_class_id = 273
+stack_size = 600
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 4
+extent = 1.0
+message = "Is it the golem's heart that animates them do you think?"
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 11354
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "A heart of water."
+
+[[weenie.emote.action]]
+type = "AwardXP"
+order = 2
+extent = 1.0
+amount_64 = 750
+hero_xp_64 = 0
+
+[[weenie.emote.action]]
+type = "Give"
+order = 3
+extent = 1.0
+destination_type = 0
+weenie_class_id = 273
+stack_size = 900
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 4
+delay = 1.0
+extent = 1.0
+motion = 0x1300008B
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 5
+extent = 1.0
+message = "I am confounded by these solid pieces of water. They aren't cold like ice. Hmmm..."
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 3673
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "A heart of wood."
+
+[[weenie.emote.action]]
+type = "AwardXP"
+order = 2
+extent = 1.0
+amount_64 = 1000
+hero_xp_64 = 0
+
+[[weenie.emote.action]]
+type = "Give"
+order = 3
+extent = 1.0
+destination_type = 0
+weenie_class_id = 3718
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 4
+extent = 1.0
+message = "The most understandable and natural golem heart. Quite pretty too."
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 3670
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "A heart of copper."
+
+[[weenie.emote.action]]
+type = "AwardXP"
+order = 2
+extent = 1.0
+amount_64 = 2500
+hero_xp_64 = 0
+
+[[weenie.emote.action]]
+type = "Give"
+order = 3
+extent = 1.0
+destination_type = 0
+weenie_class_id = 273
+stack_size = 2000
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 4
+extent = 1.0
+message = "Living copper. Did you know golem hearts have hollow chambers much like our hearts."
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 3671
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "A heart of granite."
+
+[[weenie.emote.action]]
+type = "AwardXP"
+order = 2
+extent = 1.0
+amount_64 = 3000
+hero_xp_64 = 0
+
+[[weenie.emote.action]]
+type = "Give"
+order = 3
+extent = 1.0
+destination_type = 0
+weenie_class_id = 2458
+stack_size = 10
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 4
+extent = 1.0
+message = "Imagine what it would be like to have a heart of stone."
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 3672
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "A heart of iron."
+
+[[weenie.emote.action]]
+type = "AwardXP"
+order = 2
+extent = 1.0
+amount_64 = 3500
+hero_xp_64 = 0
+
+[[weenie.emote.action]]
+type = "Give"
+order = 3
+extent = 1.0
+destination_type = 0
+weenie_class_id = 3719
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 4
+extent = 1.0
+message = "The materials these hearts are made of are purer than our blacksmiths can refine."
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 23201
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "A heart of ice! How apt."
+
+[[weenie.emote.action]]
+type = "AwardXP"
+order = 2
+extent = 1.0
+amount_64 = 4000
+hero_xp_64 = 0
+
+[[weenie.emote.action]]
+type = "Give"
+order = 3
+extent = 1.0
+destination_type = 0
+weenie_class_id = 273
+stack_size = 2500
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 4
+extent = 1.0
+message = "At least this one is cold."
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 9324
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "A heart of obsidian."
+
+[[weenie.emote.action]]
+type = "AwardXP"
+order = 2
+extent = 1.0
+amount_64 = 5000
+hero_xp_64 = 0
+
+[[weenie.emote.action]]
+type = "Give"
+order = 3
+extent = 1.0
+destination_type = 0
+weenie_class_id = 273
+stack_size = 5000
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 4
+extent = 1.0
+message = "These are among the most beautiful of the golem hearts. See how it shines when I polish it?"
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 7338
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "A heart of diamond."
+
+[[weenie.emote.action]]
+type = "AwardXP"
+order = 2
+extent = 1.0
+amount_64 = 5000
+hero_xp_64 = 0
+
+[[weenie.emote.action]]
+type = "Give"
+order = 3
+extent = 1.0
+destination_type = 0
+weenie_class_id = 7299
+stack_size = 3
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 4
+extent = 1.0
+message = "The materials toughness seems to have a direct correlation to the golems toughness."
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 23203
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "A heart of pure pyreal!"
+
+[[weenie.emote.action]]
+type = "AwardXP"
+order = 2
+extent = 1.0
+amount_64 = 9000
+hero_xp_64 = 0
+
+[[weenie.emote.action]]
+type = "Give"
+order = 3
+extent = 1.0
+destination_type = 0
+weenie_class_id = 690
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 4
+extent = 1.0
+message = "This is very valuable."
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 23202
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "A heart of pure platinum!"
+
+[[weenie.emote.action]]
+type = "AwardXP"
+order = 2
+extent = 1.0
+amount_64 = 10000
+hero_xp_64 = 0
+
+[[weenie.emote.action]]
+type = "Give"
+order = 3
+extent = 1.0
+destination_type = 0
+weenie_class_id = 8897
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 4
+extent = 1.0
+message = "This is very valuable."
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 11353
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 1
+delay = 1.0
+extent = 1.0
+motion = 0x1300008B
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "A heart of... vapor."
+
+[[weenie.emote.action]]
+type = "AwardXP"
+order = 3
+extent = 1.0
+amount_64 = 10000
+hero_xp_64 = 0
+
+[[weenie.emote.action]]
+type = "Give"
+order = 4
+extent = 1.0
+destination_type = 0
+weenie_class_id = 2626
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 5
+extent = 1.0
+message = "These are even more mystifying than the Water Golem Hearts."
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 3690
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Spines are nice."
+
+[[weenie.emote.action]]
+type = "AwardXP"
+order = 2
+extent = 1.0
+amount_64 = 1000
+hero_xp_64 = 0
+
+[[weenie.emote.action]]
+type = "Give"
+order = 3
+extent = 1.0
+destination_type = 0
+weenie_class_id = 3705
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 4
+delay = 1.0
+extent = 1.0
+motion = 0x13000087
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 5
+extent = 1.0
+message = "Thank you."
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 3688
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Spines are good."
+
+[[weenie.emote.action]]
+type = "AwardXP"
+order = 2
+extent = 1.0
+amount_64 = 2000
+hero_xp_64 = 0
+
+[[weenie.emote.action]]
+type = "Give"
+order = 3
+extent = 1.0
+destination_type = 0
+weenie_class_id = 3705
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 4
+delay = 1.0
+extent = 1.0
+motion = 0x13000087
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 5
+extent = 1.0
+message = "Come again."
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 3689
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Spines are great!"
+
+[[weenie.emote.action]]
+type = "AwardXP"
+order = 2
+extent = 1.0
+amount_64 = 3000
+hero_xp_64 = 0
+
+[[weenie.emote.action]]
+type = "Give"
+order = 3
+extent = 1.0
+destination_type = 0
+weenie_class_id = 3705
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 4
+delay = 1.0
+extent = 1.0
+motion = 0x13000087
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 5
+extent = 1.0
+message = "Thank you."
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 3691
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Spines are wonderful!"
+
+[[weenie.emote.action]]
+type = "AwardXP"
+order = 2
+extent = 1.0
+amount_64 = 4000
+hero_xp_64 = 0
+
+[[weenie.emote.action]]
+type = "Give"
+order = 3
+extent = 1.0
+destination_type = 0
+weenie_class_id = 3705
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 4
+delay = 1.0
+extent = 1.0
+motion = 0x13000087
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 5
+extent = 1.0
+message = "Come again."
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 8424
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Well, would you look at that? I can probably make a slightly better axe from this."
+
+[[weenie.emote.action]]
+type = "AwardXP"
+order = 2
+extent = 1.0
+amount_64 = 5000
+hero_xp_64 = 0
+
+[[weenie.emote.action]]
+type = "Give"
+order = 3
+extent = 1.0
+destination_type = 0
+weenie_class_id = 8473
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 22950
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Oh wonderful, a new spine! Maybe I can .. No .. Well .. Hmm. I'll just hold onto it for now."
+
+[[weenie.emote.action]]
+type = "AwardXP"
+order = 2
+extent = 1.0
+amount_64 = 7000
+hero_xp_64 = 0
+
+[[weenie.emote.action]]
+type = "Give"
+order = 3
+extent = 1.0
+destination_type = 0
+weenie_class_id = 377
+stack_size = 20
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 4
+delay = 1.0
+extent = 1.0
+motion = 0x13000087
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 5
+extent = 1.0
+message = "Thank you."
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 22951
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Oh wonderful, a new spine! Maybe I can .. No .. Well .. Hmm. I'll just hold onto it for now."
+
+[[weenie.emote.action]]
+type = "AwardXP"
+order = 2
+extent = 1.0
+amount_64 = 8000
+hero_xp_64 = 0
+
+[[weenie.emote.action]]
+type = "Give"
+order = 3
+extent = 1.0
+destination_type = 0
+weenie_class_id = 377
+stack_size = 20
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 4
+delay = 1.0
+extent = 1.0
+motion = 0x13000087
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 5
+extent = 1.0
+message = "Come again."
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 266
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "A fine quality horn."
+
+[[weenie.emote.action]]
+type = "AwardXP"
+order = 2
+extent = 1.0
+amount_64 = 1000
+hero_xp_64 = 0
+
+[[weenie.emote.action]]
+type = "Give"
+order = 3
+extent = 1.0
+destination_type = 0
+weenie_class_id = 273
+stack_size = 1000
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 4
+extent = 1.0
+message = "May your future see good fortune."
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 12011
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 1
+delay = 1.0
+extent = 1.0
+motion = 0x1300007E
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "I can resecure this to a haft."
+
+[[weenie.emote.action]]
+type = "AwardXP"
+order = 3
+extent = 1.0
+amount_64 = 7500
+hero_xp_64 = 0
+
+[[weenie.emote.action]]
+type = "Give"
+order = 4
+extent = 1.0
+destination_type = 0
+weenie_class_id = 11982
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 5
+extent = 1.0
+message = "And now you have a Basalt Axe instead."
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 23538
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 1
+delay = 1.0
+extent = 1.0
+motion = 0x1300007E
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "I can resecure this to a haft."
+
+[[weenie.emote.action]]
+type = "AwardXP"
+order = 3
+extent = 1.0
+amount_64 = 7500
+hero_xp_64 = 0
+
+[[weenie.emote.action]]
+type = "Give"
+order = 4
+extent = 1.0
+destination_type = 0
+weenie_class_id = 23535
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 5
+extent = 1.0
+message = "And now you have an Obsidian Axe instead."
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 2
+delay = 1.0
+extent = 1.0
+motion = 0x1300008F
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+delay = 1.0
+extent = 1.0
+message = "I am interested in armoredillo spines and golem hearts of all kinds.  If you give me one I will craft an item from it, or give you something else of value."

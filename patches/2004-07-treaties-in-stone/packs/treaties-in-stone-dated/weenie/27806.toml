@@ -1,0 +1,1083 @@
+[[weenie]]
+class = 27806
+class_name = "npclighthousehermit"
+type = "Creature"
+prov = { from = "source", source = "ACE-World-16PY", revision = "v0.8.8", note = "named in the notes of 2004-07-treaties-in-stone (listed as new)" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 31
+ItemsCapacity = -1
+ContainersCapacity = -1
+Mass = 120
+ItemUseable = 32
+Level = 101
+ArmorType = 0
+PhysicsState = 6292504
+RadarBlipColor = 8
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+XpOverride = 8231
+
+[weenie.bool]
+Stuck = true
+AllowGive = true
+ReportCollisions = true
+Ethereal = false
+Attackable = false
+ReportCollisionsAsEnvironment = true
+AllowEdgeSlide = true
+AiImmobile = true
+
+[weenie.float]
+HeartbeatInterval = 5.0
+HeartbeatTimestamp = 0.0
+HealthRate = 0.16
+StaminaRate = 5.0
+ManaRate = 1.0
+ArmorModVsSlash = 0.9
+ArmorModVsPierce = 1.0
+ArmorModVsBludgeon = 1.1
+ArmorModVsCold = 0.4
+ArmorModVsFire = 0.4
+ArmorModVsAcid = 1.0
+ArmorModVsElectric = 0.6
+UseRadius = 3.0
+ResistSlash = 1.0
+ResistPierce = 1.0
+ResistBludgeon = 1.0
+ResistFire = 1.0
+ResistCold = 1.0
+ResistAcid = 1.0
+ResistElectric = 1.0
+ResistHealthBoost = 1.0
+ResistStaminaDrain = 1.0
+ResistStaminaBoost = 1.0
+ResistManaDrain = 1.0
+ResistManaBoost = 1.0
+ObviousRadarRange = 10.0
+ResistHealthDrain = 1.0
+
+[weenie.string]
+Name = "Lighthouse Hermit"
+Sex = "Male"
+HeritageGroup = "Gharu'ndim"
+Template = "Hermit"
+
+[weenie.did]
+Setup = 0x02000001
+MotionTable = 0x09000001
+SoundTable = 0x20000001
+CombatTable = 0x30000000
+Icon = 0x06001036
+
+[weenie.attribute]
+Strength = { init_level = 150 }
+Endurance = { init_level = 270 }
+Quickness = { init_level = 250 }
+Coordination = { init_level = 270 }
+Focus = { init_level = 210 }
+Self = { init_level = 210 }
+
+[weenie.vital]
+MaxHealth = { init_level = 300, current_level = 435 }
+MaxStamina = { init_level = 350, current_level = 620 }
+MaxMana = { init_level = 270, current_level = 480 }
+
+[weenie.skill]
+MeleeDefense = { sac = 2, init_level = 1, last_used_time = 1947.0536087915955 }
+MissileDefense = { sac = 2, init_level = 1, last_used_time = 1947.0536087915955 }
+UnarmedCombat = { sac = 2, init_level = 1, last_used_time = 1947.0536087915955 }
+
+[weenie.body_part]
+Head = { d_type = 4, bh = 1, hlf = 0.33, hrf = 0.33, hlb = 0.33, hrb = 0.33 }
+Chest = { d_type = 4, bh = 2, hlf = 0.44, mlf = 0.17, hrf = 0.44, mrf = 0.17, hlb = 0.44, mlb = 0.17, hrb = 0.44, mrb = 0.17 }
+Abdomen = { d_type = 4, bh = 3, mlf = 0.17, mrf = 0.17, mlb = 0.17, mrb = 0.17 }
+UpperArm = { d_type = 4, bh = 1, hlf = 0.23, mlf = 0.03, hrf = 0.23, mrf = 0.03, hlb = 0.23, mlb = 0.03, hrb = 0.23, mrb = 0.03 }
+LowerArm = { d_type = 4, bh = 2, mlf = 0.3, mrf = 0.3, mlb = 0.3, mrb = 0.3 }
+Hand = { d_type = 4, d_val = 2, d_var = 0.75, bh = 2, mlf = 0.2, mrf = 0.2, mlb = 0.2, mrb = 0.2 }
+UpperLeg = { d_type = 4, bh = 3, mlf = 0.13, llf = 0.18, mrf = 0.13, lrf = 0.18, mlb = 0.13, llb = 0.18, mrb = 0.13, lrb = 0.18 }
+LowerLeg = { d_type = 4, bh = 3, llf = 0.6, lrf = 0.6, llb = 0.6, lrb = 0.6 }
+Foot = { d_type = 4, d_val = 2, d_var = 0.75, bh = 3, llf = 0.22, lrf = 0.22, llb = 0.22, lrb = 0.22 }
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 5893
+stack_size = 1
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 3715
+stack_size = 1
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 57
+stack_size = 1
+palette = 13
+shade = 0.66
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 312
+stack_size = 1
+palette = 82
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 27811
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 2
+delay = 1.0
+extent = 1.0
+motion = 0x4000001C
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 3
+delay = 1.0
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 4
+delay = 1.0
+extent = 1.0
+message = "The hermit strains to read the handwriting, then returns the note to you."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 5
+delay = 1.0
+extent = 1.0
+message = "I wrote this?"
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 6
+delay = 1.0
+extent = 1.0
+motion = 0x1300008C
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 7
+delay = 1.0
+extent = 1.0
+message = "Yes, yes it seems I did write this, so very long ago..."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 8
+delay = 1.0
+extent = 1.0
+message = "The secret...yes, the secret -- I remember something now."
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 9
+delay = 1.0
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 27807
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 2
+extent = 1.0
+message = "The hermit's eyes grow wide as he looks at the diamond relic."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+delay = 1.0
+extent = 1.0
+message = "So you found the golems then?  I trust they did not give you too much trouble -- I see a stout and strong dead-eye when I look into your eyes!"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 4
+delay = 1.0
+extent = 1.0
+message = "Do not lose this priceless artifact.  You will need to harness the magical, protective power found within it -- eventually."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 5
+delay = 1.0
+extent = 1.0
+message = "Ah, but you have so much to do yet.  Let us not delay any longer!  You must venture to the Itheanc Cathedral, in the Veseyan Islands.  The horrible fleshless dead, the blood fiends, have a most precious treasure in their possession -- a bright, silvery ring."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 6
+delay = 1.0
+extent = 1.0
+message = "You must find this ring, for it contains a most vital magical element."
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 7
+delay = 1.0
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 27810
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 2
+extent = 1.0
+message = "The hermit rolls the ring back and forth in his hand slowly, thinking deeply about the past."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+delay = 1.0
+extent = 1.0
+message = "A warding ring..."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 4
+delay = 1.0
+extent = 1.0
+message = "Long ago I took a ring identical to this one from the charred and burning hand of a fiend.  That time seems unreal to me now, beyond my grasp in memory."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 5
+delay = 1.0
+extent = 1.0
+message = "I do remember some of the important details, though.  This ring conceals a small glass vial containing blood.  You will need this foul fluid."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 6
+delay = 1.0
+extent = 1.0
+message = "There is no way for either of us to remove the vial from the ring, I'm afraid.  But there is one who can -- one who knows of the darker magics."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 7
+delay = 1.0
+extent = 1.0
+message = "You must locate the seer that calls the wild jungles of Aphus Lassel her home, and show this ring to her."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 8
+delay = 1.0
+extent = 1.0
+message = "She will know what to do, and she will help you."
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 9
+delay = 1.0
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 27797
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "So you have been to the seer's jungle abode?  You seem to be handling all of this adventure and excitement quite easily."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+delay = 1.0
+extent = 1.0
+message = "Hold onto this vial as if your life depended on it.  The blood will be useful...but I am having trouble remembering in what way."
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 4
+delay = 1.0
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 27809
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "Oh, what an awful smell!  I remember this stench more than ever!  I hope the experience did not make you too ill."
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 3
+delay = 1.0
+extent = 1.0
+motion = 0x430000EE
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 4
+extent = 1.0
+message = "The old hermit thinks hard for a few moments."
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 5
+delay = 1.0
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 6
+extent = 1.0
+message = "I remember...I took the fur somewhere, and it was fashioned into a sturdy piece of rope, or cord if you will."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 7
+delay = 1.0
+extent = 1.0
+message = "I am sorry, but I cannot recall how this was accomplished.  You will have to figure out a way to bind or weave this fur."
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 8
+delay = 1.0
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 27794
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "Ah, you've done it -- I knew you would find a way!"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 3
+delay = 1.0
+extent = 1.0
+message = "Suddenly a thought bursts into your mind:  \"The blood will strengthen the bond.\"  Had Kleeoh said this?"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 4
+delay = 1.0
+extent = 1.0
+message = "I remember now!  The braided tusker fur is physically strong, indeed -- however it must be magically strong as well, otherwise it is useless."
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 5
+delay = 1.0
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 27793
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "The hermit pulls on the ends of the blood-soaked cord, testing it's toughness."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+delay = 1.0
+extent = 1.0
+message = "You could not have done better!  This braided cord, soaked in the black blood of the fiends, will serve as a bridge between the two idol guardians.  It will also bind the powerful magic of the idols to your weapon."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 4
+delay = 1.0
+extent = 1.0
+message = "Speaking of idols, you will be pleased to know there is only one more relic to obtain."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 5
+delay = 1.0
+extent = 1.0
+message = "The diamond relic will provide magical protection, but used alone it is heavy and unbalancing.  You would hardly be able to steady your weapon with only one idol hanging from it!"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 6
+delay = 1.0
+extent = 1.0
+message = "A similar idol is necessary not only to balance the weight of the first idol, but to balance it's protective powers as well."
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 7
+extent = 1.0
+motion = 0x13000090
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 8
+delay = 1.0
+extent = 1.0
+message = "It is getting late, so I will not keep you any longer.  You must make your way to Marae Lassel, and retrieve a relic from the Great Elariwood golems that inhabit the wild northern forests of that island."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 9
+delay = 1.0
+extent = 1.0
+message = "You will know it when you see it.  An elariwood idol is very similar to a diamond idol in appearance.  Find it and return to me."
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 10
+delay = 1.0
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 27808
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "The hermit eyes the elariwood idol, hefting the weight of the relic in his hands."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+delay = 1.0
+extent = 1.0
+message = "You should be proud of yourself!  These creatures do not part with their treasures easily.  This elariwood idol is the final component of my secret -- and your quest."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 4
+delay = 1.0
+extent = 1.0
+message = "You should now have the items necessary to create your own fetish.  Attach the blood-soaked cord to the ancient diamond idol first, then to the great elariwood idol."
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 5
+delay = 1.0
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 27796
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "You are doing well.  Do you now see why the second idol is needed?"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+delay = 1.0
+extent = 1.0
+message = "If you were to attach this incomplete fetish to your weapon, it would become so unbalanced and unwieldy you would not be able to aim or fire it!"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 4
+delay = 1.0
+extent = 1.0
+message = "The great elariwood golems which roam the northern plains of Marae Lassel will provide you with the second and final idol."
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 5
+delay = 1.0
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 28044
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 2
+extent = 1.0
+message = "DarkIdolsCompleted"
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "Motion"
+delay = 2.0
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 2
+extent = 1.0
+message = "TalkedToLighthouseHermit"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 0.3
+quest = "TalkedToLighthouseHermit"
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "Do you intend to linger?  I suppose I could make some cinnamon tea if you'd like to stay a while longer...if only I could remember where I put the cinnamon."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 0.6
+quest = "TalkedToLighthouseHermit"
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "What were we talking about?  Oh that's right, your departure!  Hurry along now and return soon!"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 0.9
+quest = "TalkedToLighthouseHermit"
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "I can't remember if you were arriving or leaving -- I am just that old."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 0.95
+quest = "TalkedToLighthouseHermit"
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "When I was your age I had to walk uphill in the snow both ways to get to the Lyceum.  You kids have it easy these days."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TalkedToLighthouseHermit"
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "If you aren't leaving, at least make yourself useful.  Go stand at the bottom of the tower and put this apple on your head.  I want to try something..."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 3
+extent = 1.0
+destination_type = 0
+weenie_class_id = 258
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "DarkIdolsCompleted"
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "Another fetish?  This one has been bound even shoddier than the last one!"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+delay = 1.0
+extent = 1.0
+message = "I suppose I can try to fix this one as well..."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 4
+delay = 1.0
+extent = 1.0
+message = "The hermit struggles with the fetish for a moment, then hands it back to you -- obviously disappointed with himself."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 5
+delay = 1.0
+extent = 1.0
+destination_type = 0
+weenie_class_id = 28044
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 6
+delay = 1.0
+extent = 1.0
+message = "I am sorry, but my hands are far too weak to fix this now."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 7
+delay = 1.0
+extent = 1.0
+message = "When my strength returns, I should be able to help you.  But who knows when that will be?"
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 8
+extent = 1.0
+motion = 0x1300007F
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 9
+delay = 1.0
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "TalkedToLighthouseHermit"
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "The hermit's eyes grow wide as he begins to speak."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+delay = 1.0
+extent = 1.0
+message = "Ah, I do remember now.  I didn't think it would take this long, but no matter - you are here.  If you will but listen to my story, I will reveal a great secret to you."
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 4
+delay = 1.0
+extent = 1.0
+motion = 0x41000013
+
+[[weenie.emote.action]]
+type = "ForceMotion"
+order = 5
+extent = 1.0
+motion = 0x41000013
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 6
+delay = 1.0
+extent = 1.0
+message = "I once was the greatest and most feared arbalister in all of Dereth.  I once had everything a man could want from this life, and I have enjoyed all that I have experienced over the long years."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 7
+delay = 1.0
+extent = 1.0
+message = "But decades of adventure and excitement have caught up finally, I'm afraid.  I find myself unable to see the bull's-eye any longer, thanks to the slow dimming of my sight.  And more often than not I find the string to be too powerful for these feeble hands to draw or load."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 8
+delay = 1.0
+extent = 1.0
+message = "However, a ghost of the past still stirs in this old body.  And before death's final arrow tears through the dark night in search of this weary target, I must see to it that my secret becomes known -- it is with you I entrust this knowledge."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 9
+delay = 1.0
+extent = 1.0
+message = "The old hermit shifts his position, and begins to talk with a slow and deliberate voice."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 10
+delay = 1.0
+extent = 1.0
+message = "I have seen with my own eyes the devastating power of magic; how easily a burning fireball can send the most skilled archer to his demise!"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 11
+delay = 1.0
+extent = 1.0
+message = "It has long been said:  \"The only way to combat magic is with stronger magic.\"  Before you sits an old man who has come to understand what this truly means."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 12
+delay = 1.0
+extent = 1.0
+message = "I obtained certain artifacts and studied about old, forgotten magic.  I devised for myself a way to empower my crossbow with a powerful, arcane device - a fetish, one might call it."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 13
+delay = 1.0
+extent = 1.0
+message = "Any missile weapon may be empowered similarly.  Be warned - the magic is strong, and thus irreversible by any process I know of.  I will tell you all I can remember soon enough.  But today I have talked long enough."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 14
+delay = 1.0
+extent = 1.0
+message = "Travel now to Aerlinthe Island.  Find the old ones, the ancient diamond behemoths roaming that enchanted, volcanic isle.  Retrieve the ancient diamond relic, and return to me.  I should more clearly see the past when I am again holding a piece of it."
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 15
+delay = 1.0
+extent = 1.0
+message = "TalkedToLighthouseHermit"
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 16
+delay = 1.0
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "DarkIdolsCompleted"
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "You are truly a hunter worthy of this powerful magic fetish.  I have no doubt that you are excited to head out and t--"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 3
+delay = 1.0
+extent = 1.0
+message = "The hermit stutters, then begins to laugh loudly."
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 4
+extent = 1.0
+motion = 0x13000080
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 5
+delay = 1.0
+extent = 1.0
+message = "Aha!  It's a good thing you showed this to me.  You did not properly secure the idols to the cord!"
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 6
+delay = 1.0
+extent = 1.0
+motion = 0x1300007E
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 7
+extent = 1.0
+message = "The hermit rebinds the cord to both idols, using a method of tying you have never seen before."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 8
+extent = 1.0
+destination_type = 0
+weenie_class_id = 27795
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 9
+delay = 1.0
+extent = 1.0
+message = "DarkIdolsCompleted"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 10
+delay = 1.0
+extent = 1.0
+message = "There you are.  It took some effort, but I have fixed it for you."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 11
+delay = 1.0
+extent = 1.0
+message = "You have done well.  I am very content in the knowledge that the secret will not die with me now."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 12
+delay = 1.0
+extent = 1.0
+message = "One final request:  Tell no one of what you have learned from me!"
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 13
+delay = 1.0
+extent = 1.0
+motion = 0x41000003

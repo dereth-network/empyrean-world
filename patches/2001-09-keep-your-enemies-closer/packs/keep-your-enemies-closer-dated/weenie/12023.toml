@@ -1,0 +1,184 @@
+[[weenie]]
+class = 12023
+class_name = "shadowbossmonster"
+type = "Creature"
+prov = { from = "source", source = "ACE-World-16PY", revision = "v0.8.8", note = "named in the notes of 2001-09-keep-your-enemies-closer (listed as new)" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 22
+PaletteTemplate = 52
+ItemsCapacity = -1
+ContainersCapacity = -1
+Mass = 90
+ItemUseable = 1
+Level = 105
+ArmorType = 0
+TargetingTactic = 3
+MaxGeneratedObjects = 3
+InitGeneratedObjects = 2
+PhysicsState = 1032
+AiAllowedCombatStyle = 183
+GeneratorDestructionType = 1
+ShowableOnRadar = 2
+AiOptions = 1
+XpOverride = 46886
+
+[weenie.bool]
+Stuck = true
+AiUsesMana = true
+IgnoreCollisions = false
+ReportCollisions = true
+Ethereal = false
+
+[weenie.float]
+HeartbeatInterval = 5.0
+HeartbeatTimestamp = 0.0
+HealthRate = 20.0
+StaminaRate = 32.5
+ManaRate = 15.0
+Shade = 0.1
+ArmorModVsSlash = 1.0
+ArmorModVsPierce = 0.86
+ArmorModVsBludgeon = 0.91
+ArmorModVsCold = 0.76
+ArmorModVsFire = 1.0
+ArmorModVsAcid = 0.78
+ArmorModVsElectric = 0.86
+VisualAwarenessRange = 28.0
+PowerupTime = 1.1
+ChargeSpeed = 1.0
+DefaultScale = 0.9
+RegenerationInterval = 3600.0
+GeneratorRadius = 2.5
+ResistSlash = 1.0
+ResistPierce = 0.5
+ResistBludgeon = 0.67
+ResistFire = 1.0
+ResistCold = 0.1
+ResistAcid = 0.2
+ResistElectric = 0.5
+ResistHealthBoost = 1.0
+ResistStaminaDrain = 1.0
+ResistStaminaBoost = 1.0
+ResistManaDrain = 1.0
+ResistManaBoost = 1.0
+Translucency = 0.5
+AiUseMagicDelay = 3.0
+ObviousRadarRange = 10.0
+AiAcquireHealth = 2.0
+ResistHealthDrain = 1.0
+
+[weenie.string]
+Name = "Dark Inferno"
+
+[weenie.did]
+Setup = 0x02000001
+MotionTable = 0x09000001
+SoundTable = 0x20000001
+CombatTable = 0x30000000
+PaletteBase = 0x0400007E
+ClothingBase = 0x100000B0
+Icon = 0x06001BBD
+PhysicsEffectTable = 0x34000063
+
+[weenie.attribute]
+Strength = { init_level = 240 }
+Endurance = { init_level = 240 }
+Quickness = { init_level = 300 }
+Coordination = { init_level = 260 }
+Focus = { init_level = 245 }
+Self = { init_level = 295 }
+
+[weenie.vital]
+MaxHealth = { init_level = 500, current_level = 620 }
+MaxStamina = { init_level = 250, current_level = 490 }
+MaxMana = { init_level = 400, current_level = 695 }
+
+[weenie.skill]
+Axe = { sac = 3, init_level = 240, last_used_time = 780.2879622882194 }
+Bow = { sac = 3, init_level = 220, last_used_time = 780.2879622882194 }
+Crossbow = { sac = 3, init_level = 220, last_used_time = 780.2879622882194 }
+Dagger = { sac = 3, init_level = 180, last_used_time = 780.2879622882194 }
+Mace = { sac = 3, init_level = 240, last_used_time = 780.2879622882194 }
+MeleeDefense = { sac = 3, init_level = 295, last_used_time = 780.2879622882194 }
+MissileDefense = { sac = 3, init_level = 375, last_used_time = 780.2879622882194 }
+Spear = { sac = 3, init_level = 240, last_used_time = 780.2879622882194 }
+Staff = { sac = 3, init_level = 240, last_used_time = 780.2879622882194 }
+Sword = { sac = 3, init_level = 240, last_used_time = 780.2879622882194 }
+UnarmedCombat = { sac = 3, init_level = 240, last_used_time = 780.2879622882194 }
+ArcaneLore = { sac = 2, init_level = 320, last_used_time = 780.2879622882194 }
+MagicDefense = { sac = 3, init_level = 230, last_used_time = 780.2879622882194 }
+Deception = { sac = 2, init_level = 150, last_used_time = 780.2879622882194 }
+CreatureEnchantment = { sac = 3, init_level = 140, last_used_time = 780.2879622882194 }
+LifeMagic = { sac = 3, init_level = 140, last_used_time = 780.2879622882194 }
+WarMagic = { sac = 3, init_level = 140, last_used_time = 780.2879622882194 }
+
+[weenie.body_part]
+Head = { d_type = 4, base_armor = 800, armor_vs_slash = 800, armor_vs_pierce = 688, armor_vs_bludgeon = 728, armor_vs_cold = 608, armor_vs_fire = 800, armor_vs_acid = 624, armor_vs_electric = 688, bh = 1, hlf = 0.33, hrf = 0.33, hlb = 0.33, hrb = 0.33 }
+Chest = { d_type = 4, base_armor = 800, armor_vs_slash = 800, armor_vs_pierce = 688, armor_vs_bludgeon = 728, armor_vs_cold = 608, armor_vs_fire = 800, armor_vs_acid = 624, armor_vs_electric = 688, bh = 2, hlf = 0.44, mlf = 0.17, hrf = 0.44, mrf = 0.17, hlb = 0.44, mlb = 0.17, hrb = 0.44, mrb = 0.17 }
+Abdomen = { d_type = 4, base_armor = 800, armor_vs_slash = 800, armor_vs_pierce = 688, armor_vs_bludgeon = 728, armor_vs_cold = 608, armor_vs_fire = 800, armor_vs_acid = 624, armor_vs_electric = 688, bh = 3, mlf = 0.17, mrf = 0.17, mlb = 0.17, mrb = 0.17 }
+UpperArm = { d_type = 4, base_armor = 800, armor_vs_slash = 800, armor_vs_pierce = 688, armor_vs_bludgeon = 728, armor_vs_cold = 608, armor_vs_fire = 800, armor_vs_acid = 624, armor_vs_electric = 688, bh = 1, hlf = 0.23, mlf = 0.03, hrf = 0.23, mrf = 0.03, hlb = 0.23, mlb = 0.03, hrb = 0.23, mrb = 0.03 }
+LowerArm = { d_type = 4, base_armor = 800, armor_vs_slash = 800, armor_vs_pierce = 688, armor_vs_bludgeon = 728, armor_vs_cold = 608, armor_vs_fire = 800, armor_vs_acid = 624, armor_vs_electric = 688, bh = 2, mlf = 0.3, mrf = 0.3, mlb = 0.3, mrb = 0.3 }
+Hand = { d_type = 4, d_val = 45, d_var = 0.75, base_armor = 800, armor_vs_slash = 800, armor_vs_pierce = 688, armor_vs_bludgeon = 728, armor_vs_cold = 608, armor_vs_fire = 800, armor_vs_acid = 624, armor_vs_electric = 688, bh = 2, mlf = 0.2, mrf = 0.2, mlb = 0.2, mrb = 0.2 }
+UpperLeg = { d_type = 4, base_armor = 800, armor_vs_slash = 800, armor_vs_pierce = 688, armor_vs_bludgeon = 728, armor_vs_cold = 608, armor_vs_fire = 800, armor_vs_acid = 624, armor_vs_electric = 688, bh = 3, mlf = 0.13, llf = 0.18, mrf = 0.13, lrf = 0.18, mlb = 0.13, llb = 0.18, mrb = 0.13, lrb = 0.18 }
+LowerLeg = { d_type = 4, base_armor = 800, armor_vs_slash = 800, armor_vs_pierce = 688, armor_vs_bludgeon = 728, armor_vs_cold = 608, armor_vs_fire = 800, armor_vs_acid = 624, armor_vs_electric = 688, bh = 3, llf = 0.6, lrf = 0.6, llb = 0.6, lrb = 0.6 }
+Foot = { d_type = 4, d_val = 45, d_var = 0.75, base_armor = 800, armor_vs_slash = 800, armor_vs_pierce = 688, armor_vs_bludgeon = 728, armor_vs_cold = 608, armor_vs_fire = 800, armor_vs_acid = 624, armor_vs_electric = 688, bh = 3, llf = 0.22, lrf = 0.22, llb = 0.22, lrb = 0.22 }
+
+[weenie.spell_book]
+73 = 2.032
+79 = 2.032
+84 = 2.032
+90 = 2.032
+96 = 2.032
+137 = 2.003
+141 = 2.003
+145 = 2.003
+149 = 2.003
+153 = 2.003
+233 = 2.023
+278 = 2.006
+285 = 2.023
+609 = 2.006
+627 = 2.023
+657 = 2.006
+1159 = 2.02
+1175 = 2.023
+1240 = 2.011
+1241 = 2.023
+1311 = 2.006
+1419 = 2.023
+1467 = 2.023
+
+[[weenie.create_list]]
+destination_type = 9
+weenie_class_id = 6058
+shade = 0.8
+
+[[weenie.create_list]]
+destination_type = 9
+shade = 0.2
+
+[[weenie.create_list]]
+destination_type = 9
+weenie_class_id = 6876
+shade = 0.8
+
+[[weenie.create_list]]
+destination_type = 9
+shade = 0.2
+
+[[weenie.create_list]]
+destination_type = 9
+weenie_class_id = 12022
+shade = 0.3
+
+[[weenie.create_list]]
+destination_type = 9
+shade = 0.7
+
+[[weenie.event_filter]]
+event = 94
+
+[[weenie.event_filter]]
+event = 414

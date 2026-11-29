@@ -1,0 +1,52 @@
+[[weenie]]
+class = 29619
+class_name = "memorygamespear"
+type = "Generic"
+prov = { from = "source", source = "ACE-World-16PY", revision = "v0.8.8", note = "dated by wcid, window 2004-11-on-bended-knee: confidence one-patch" }
+
+[weenie.int]
+ItemType = 128
+PaletteTemplate = 20
+EncumbranceVal = 1
+Mass = 1
+ValidLocations = 0
+ItemUseable = 1
+Value = 0
+Bonded = 0
+PhysicsState = 1044
+Attuned = 0
+
+[weenie.bool]
+Inscribable = true
+DestroyOnSell = true
+
+[weenie.string]
+Name = "Spear"
+LongDesc = "A Spear that does not look like it could be used in battle or even wielded."
+Quest = "MemoryGamePickedupSpear"
+
+[weenie.did]
+Setup = 0x02000144
+SoundTable = 0x20000014
+PaletteBase = 0x04000BEF
+ClothingBase = 0x10000138
+Icon = 0x0600164D
+PhysicsEffectTable = 0x3400002B
+
+[[weenie.emote]]
+category = "PickUp"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+extent = 1.0
+message = "MemoryGameDroppedSpear"
+
+[[weenie.emote]]
+category = "Drop"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "StampQuest"
+extent = 1.0
+message = "MemoryGameDroppedSpear"

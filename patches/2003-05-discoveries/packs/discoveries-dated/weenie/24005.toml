@@ -1,0 +1,47 @@
+[[weenie]]
+class = 24005
+class_name = "trapportal-knorrbarracks"
+type = "Portal"
+prov = { from = "source", source = "ACE-World-16PY", revision = "v0.8.8", note = "dated by wcid, window 2003-05-discoveries: confidence one-patch" }
+
+[weenie.int]
+ItemType = 65536
+ValidLocations = 0
+ItemUseable = 1
+ActivationResponse = 4096
+PhysicsState = 2060
+PortalBitmask = 49
+ShowableOnRadar = 4
+
+[weenie.bool]
+Stuck = true
+IgnoreCollisions = false
+ReportCollisions = true
+Ethereal = true
+GravityStatus = false
+LightsStatus = true
+UiHidden = false
+PortalIgnoresPkAttackTimer = true
+
+[weenie.float]
+DefaultScale = 1.0
+
+[weenie.string]
+Name = "Barracks Conveyance"
+
+[weenie.did]
+Setup = 0x02000EFC
+SoundTable = 0x20000060
+Icon = 0x06002A68
+
+[weenie.position]
+Destination = { cell = 0x6343028E, at = [100.0, -90.0, 0.005], rotation = [1.0, 0.0, 0.0, 0.0] }
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "\"This area has been deemed passable by Arikas, Warden of the Seat of Knorr. Conveyance shall commence instantly. Be warned there are dangers from the life forms catalogued Olthoi within this section of the Lyceum.\""

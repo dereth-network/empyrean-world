@@ -1,0 +1,370 @@
+[[weenie]]
+class = 11020
+class_name = "olthoibroodnoblenortheast-xp"
+type = "Creature"
+prov = { from = "source", source = "ACE-World-16PY", revision = "v0.8.8", note = "dated by wcid, window 2001-10-dark-majesty: confidence one-patch" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 1
+ItemsCapacity = -1
+ContainersCapacity = -1
+Mass = 8000
+ItemUseable = 1
+Level = 125
+ArmorType = 0
+CombatMode = 2
+TargetingTactic = 13
+FriendType = 35
+MaxGeneratedObjects = 2
+InitGeneratedObjects = 2
+PhysicsState = 1032
+GeneratorDestructionType = 3
+ShowableOnRadar = 2
+AiOptions = 1
+XpOverride = 126729
+
+[weenie.bool]
+Stuck = true
+IgnoreCollisions = false
+ReportCollisions = true
+Ethereal = false
+
+[weenie.float]
+HeartbeatInterval = 5.0
+HeartbeatTimestamp = 0.0
+HealthRate = 10.0
+StaminaRate = 30.0
+ManaRate = 2.0
+ArmorModVsSlash = 1.1
+ArmorModVsPierce = 0.8
+ArmorModVsBludgeon = 0.8
+ArmorModVsCold = 1.0
+ArmorModVsFire = 1.1
+ArmorModVsAcid = 1.1
+ArmorModVsElectric = 1.0
+VisualAwarenessRange = 24.0
+PowerupTime = 1.0
+ChargeSpeed = 1.0
+RegenerationInterval = 300.0
+GeneratorRadius = 10.0
+ResistSlash = 0.75
+ResistPierce = 0.7
+ResistBludgeon = 1.0
+ResistFire = 0.75
+ResistCold = 0.75
+ResistAcid = 0.25
+ResistElectric = 0.4
+ResistHealthBoost = 1.0
+ResistStaminaDrain = 0.25
+ResistStaminaBoost = 1.0
+ResistManaDrain = 0.25
+ResistManaBoost = 1.0
+ObviousRadarRange = 10.0
+FocusedProbability = 0.6
+ResistHealthDrain = 0.25
+
+[weenie.string]
+Name = "Olthoi Brood Noble"
+
+[weenie.did]
+Setup = 0x02000A36
+MotionTable = 0x090000BA
+SoundTable = 0x2000007C
+CombatTable = 0x3000001B
+Icon = 0x060010E7
+PhysicsEffectTable = 0x34000092
+PhysicsScript = 0x00000056
+
+[weenie.attribute]
+Strength = { init_level = 360 }
+Endurance = { init_level = 360 }
+Quickness = { init_level = 220 }
+Coordination = { init_level = 240 }
+Focus = { init_level = 160 }
+Self = { init_level = 160 }
+
+[weenie.vital]
+MaxHealth = { init_level = 820, current_level = 1000 }
+MaxStamina = { init_level = 240, current_level = 600 }
+MaxMana = { init_level = 10, current_level = 170 }
+
+[weenie.skill]
+MeleeDefense = { sac = 3, init_level = 320, last_used_time = 711.9088031788157 }
+MissileDefense = { sac = 3, init_level = 400, last_used_time = 711.9088031788157 }
+UnarmedCombat = { sac = 3, init_level = 240, last_used_time = 711.9088031788157 }
+MagicDefense = { sac = 3, init_level = 330, last_used_time = 711.9088031788157 }
+Deception = { sac = 2, init_level = 100, last_used_time = 711.9088031788157 }
+Jump = { sac = 2, init_level = 200, last_used_time = 711.9088031788157 }
+Run = { sac = 2, init_level = 50, last_used_time = 711.9088031788157 }
+
+[weenie.body_part]
+Head = { d_type = 4, d_val = 5, base_armor = 600, armor_vs_slash = 660, armor_vs_pierce = 480, armor_vs_bludgeon = 480, armor_vs_cold = 600, armor_vs_fire = 660, armor_vs_acid = 660, armor_vs_electric = 600, bh = 1, hlf = 0.1, hrf = 0.1, hlb = 0.1, hrb = 0.1 }
+Torso = { d_type = 4, d_val = 5, base_armor = 600, armor_vs_slash = 660, armor_vs_pierce = 480, armor_vs_bludgeon = 480, armor_vs_cold = 600, armor_vs_fire = 660, armor_vs_acid = 660, armor_vs_electric = 600, bh = 2, hlf = 0.45, mlf = 0.4, llf = 0.45, hrf = 0.45, mrf = 0.4, lrf = 0.45, hlb = 0.45, mlb = 0.4, llb = 0.45, hrb = 0.45, mrb = 0.4, lrb = 0.45 }
+Arm = { d_type = 4, d_val = 90, d_var = 0.5, base_armor = 600, armor_vs_slash = 660, armor_vs_pierce = 480, armor_vs_bludgeon = 480, armor_vs_cold = 600, armor_vs_fire = 660, armor_vs_acid = 660, armor_vs_electric = 600, bh = 2, mlf = 0.2, llf = 0.1, mrf = 0.2, lrf = 0.1, mlb = 0.2, llb = 0.1, mrb = 0.2, lrb = 0.1 }
+Leg = { d_type = 4, d_val = 15, base_armor = 600, armor_vs_slash = 660, armor_vs_pierce = 480, armor_vs_bludgeon = 480, armor_vs_cold = 600, armor_vs_fire = 660, armor_vs_acid = 660, armor_vs_electric = 600, bh = 3, mlf = 0.2, llf = 0.45, mrf = 0.2, lrf = 0.45, mlb = 0.2, llb = 0.45, mrb = 0.2, lrb = 0.45 }
+Claw = { d_type = 2, d_val = 90, d_var = 0.75, base_armor = 600, armor_vs_slash = 660, armor_vs_pierce = 480, armor_vs_bludgeon = 480, armor_vs_cold = 600, armor_vs_fire = 660, armor_vs_acid = 660, armor_vs_electric = 600, bh = 2, hlf = 0.45, mlf = 0.2, hrf = 0.45, mrf = 0.2, hlb = 0.45, mlb = 0.2, hrb = 0.45, mrb = 0.2 }
+Breath = { d_type = 32, d_val = 60, d_var = 0.5 }
+
+[[weenie.create_list]]
+destination_type = 9
+weenie_class_id = 11157
+shade = 0.03
+
+[[weenie.create_list]]
+destination_type = 9
+weenie_class_id = 11158
+shade = 0.03
+
+[[weenie.create_list]]
+destination_type = 9
+weenie_class_id = 11159
+shade = 0.02
+
+[[weenie.create_list]]
+destination_type = 9
+weenie_class_id = 11160
+shade = 0.03
+
+[[weenie.create_list]]
+destination_type = 9
+weenie_class_id = 11161
+shade = 0.03
+
+[[weenie.create_list]]
+destination_type = 9
+weenie_class_id = 11162
+shade = 0.03
+
+[[weenie.create_list]]
+destination_type = 9
+weenie_class_id = 11163
+shade = 0.02
+
+[[weenie.create_list]]
+destination_type = 9
+weenie_class_id = 11164
+shade = 0.03
+
+[[weenie.create_list]]
+destination_type = 9
+weenie_class_id = 11165
+shade = 0.03
+
+[[weenie.create_list]]
+destination_type = 9
+weenie_class_id = 11166
+shade = 0.03
+
+[[weenie.create_list]]
+destination_type = 9
+weenie_class_id = 11167
+shade = 0.03
+
+[[weenie.create_list]]
+destination_type = 9
+weenie_class_id = 11168
+shade = 0.03
+
+[[weenie.create_list]]
+destination_type = 9
+weenie_class_id = 11169
+shade = 0.03
+
+[[weenie.create_list]]
+destination_type = 9
+weenie_class_id = 11170
+shade = 0.03
+
+[[weenie.create_list]]
+destination_type = 9
+weenie_class_id = 11171
+shade = 0.03
+
+[[weenie.create_list]]
+destination_type = 9
+weenie_class_id = 11172
+shade = 0.03
+
+[[weenie.create_list]]
+destination_type = 9
+weenie_class_id = 11173
+shade = 0.03
+
+[[weenie.create_list]]
+destination_type = 9
+weenie_class_id = 11174
+shade = 0.03
+
+[[weenie.create_list]]
+destination_type = 9
+weenie_class_id = 11175
+shade = 0.03
+
+[[weenie.create_list]]
+destination_type = 9
+weenie_class_id = 11176
+shade = 0.03
+
+[[weenie.create_list]]
+destination_type = 9
+weenie_class_id = 11177
+shade = 0.03
+
+[[weenie.create_list]]
+destination_type = 9
+weenie_class_id = 11178
+shade = 0.02
+
+[[weenie.create_list]]
+destination_type = 9
+weenie_class_id = 11179
+shade = 0.03
+
+[[weenie.create_list]]
+destination_type = 9
+weenie_class_id = 11180
+shade = 0.03
+
+[[weenie.create_list]]
+destination_type = 9
+weenie_class_id = 11181
+shade = 0.03
+
+[[weenie.create_list]]
+destination_type = 9
+weenie_class_id = 11182
+shade = 0.03
+
+[[weenie.create_list]]
+destination_type = 9
+weenie_class_id = 11183
+shade = 0.02
+
+[[weenie.create_list]]
+destination_type = 9
+weenie_class_id = 11184
+shade = 0.03
+
+[[weenie.create_list]]
+destination_type = 9
+weenie_class_id = 11185
+shade = 0.03
+
+[[weenie.create_list]]
+destination_type = 9
+weenie_class_id = 11186
+shade = 0.03
+
+[[weenie.create_list]]
+destination_type = 9
+weenie_class_id = 11187
+shade = 0.03
+
+[[weenie.create_list]]
+destination_type = 9
+weenie_class_id = 11188
+shade = 0.03
+
+[[weenie.create_list]]
+destination_type = 9
+weenie_class_id = 11189
+shade = 0.03
+
+[[weenie.create_list]]
+destination_type = 9
+weenie_class_id = 11190
+shade = 0.03
+
+[[weenie.create_list]]
+destination_type = 9
+weenie_class_id = 11191
+shade = 0.02
+
+[[weenie.emote]]
+category = "Death"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "StampQuest"
+extent = 1.0
+message = "InvasionQuest02"
+
+[[weenie.emote.action]]
+type = "LocalBroadcast"
+order = 1
+message = "%s hews the head from the Brood Noble! The chittering of the swarming Olthoi begins to subside... the danger in the northeast of Marae has been averted."
+
+[[weenie.emote.action]]
+type = "StopEvent"
+order = 2
+extent = 1.0
+message = "NorthEastSwarmC"
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.15
+style = 0x8000003C
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000051
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.15
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000051
+
+[[weenie.event_filter]]
+event = 94
+
+[[weenie.event_filter]]
+event = 414
+
+[[weenie.generator]]
+probability = -1.0
+weenie_class_id = 11025
+delay = 60.0
+init_create = 1
+max_create = 1
+when_create = 1
+where_create = 4
+stack_size = -1
+palette_id = 0
+shade = 0.0
+obj_cell_id = 0x00000000
+origin_x = -3.0
+origin_y = 5.0
+origin_z = 20.0
+angles_w = 0.0
+angles_x = 0.0
+angles_y = 0.0
+angles_z = -1.0
+
+[[weenie.generator]]
+probability = -1.0
+weenie_class_id = 11025
+delay = 60.0
+init_create = 1
+max_create = 1
+when_create = 1
+where_create = 4
+stack_size = -1
+palette_id = 0
+shade = 0.0
+obj_cell_id = 0x00000000
+origin_x = 1.0
+origin_y = -5.0
+origin_z = 20.0
+angles_w = 1.0
+angles_x = 0.0
+angles_y = 0.0
+angles_z = 0.0

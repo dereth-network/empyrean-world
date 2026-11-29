@@ -1,0 +1,548 @@
+[[weenie]]
+class = 9406
+class_name = "linvaktukalleader"
+type = "Creature"
+prov = { from = "source", source = "ACE-World-16PY", revision = "v0.8.8", note = "named in the notes of 2001-04-a-reign-of-stone (listed as new)" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 5
+PaletteTemplate = 13
+ItemsCapacity = -1
+ContainersCapacity = -1
+Mass = 120
+ItemUseable = 32
+Level = 221
+ArmorType = 0
+PhysicsState = 6292504
+RadarBlipColor = 8
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+XpOverride = 17763
+
+[weenie.bool]
+Stuck = true
+AllowGive = true
+ReportCollisions = true
+Ethereal = false
+Attackable = false
+ReportCollisionsAsEnvironment = true
+AllowEdgeSlide = true
+AiImmobile = true
+
+[weenie.float]
+HeartbeatInterval = 5.0
+HeartbeatTimestamp = 0.0
+HealthRate = 0.16
+StaminaRate = 5.0
+ManaRate = 1.0
+ResetInterval = 300.0
+Shade = 0.5
+ArmorModVsSlash = 0.9
+ArmorModVsPierce = 1.0
+ArmorModVsBludgeon = 1.1
+ArmorModVsCold = 0.4
+ArmorModVsFire = 0.4
+ArmorModVsAcid = 1.0
+ArmorModVsElectric = 0.6
+UseRadius = 3.0
+ResistSlash = 1.0
+ResistPierce = 1.0
+ResistBludgeon = 1.0
+ResistFire = 1.0
+ResistCold = 1.0
+ResistAcid = 1.0
+ResistElectric = 1.0
+ResistHealthBoost = 1.0
+ResistStaminaDrain = 1.0
+ResistStaminaBoost = 1.0
+ResistManaDrain = 1.0
+ResistManaBoost = 1.0
+ObviousRadarRange = 10.0
+ResistHealthDrain = 1.0
+
+[weenie.string]
+Name = "Lord Kresovus"
+
+[weenie.did]
+Setup = 0x02000A0B
+MotionTable = 0x09000006
+SoundTable = 0x2000000A
+CombatTable = 0x30000003
+PaletteBase = 0x040010C6
+ClothingBase = 0x100002BA
+Icon = 0x06001037
+
+[weenie.attribute]
+Strength = { init_level = 400 }
+Endurance = { init_level = 360 }
+Quickness = { init_level = 350 }
+Coordination = { init_level = 420 }
+Focus = { init_level = 250 }
+Self = { init_level = 270 }
+
+[weenie.vital]
+MaxHealth = { init_level = 200, current_level = 380 }
+MaxStamina = { init_level = 100, current_level = 460 }
+MaxMana = { init_level = 40, current_level = 310 }
+
+[weenie.skill]
+MeleeDefense = { sac = 2, init_level = 2, last_used_time = 639.8474904510898 }
+MissileDefense = { sac = 2, init_level = 2, last_used_time = 639.8474904510898 }
+UnarmedCombat = { sac = 2, init_level = 2, last_used_time = 639.8474904510898 }
+
+[weenie.body_part]
+Head = { d_type = 4, bh = 1, hlf = 0.33, hrf = 0.33, hlb = 0.33, hrb = 0.33 }
+Chest = { d_type = 4, bh = 2, hlf = 0.44, mlf = 0.17, hrf = 0.44, mrf = 0.17, hlb = 0.44, mlb = 0.17, hrb = 0.44, mrb = 0.17 }
+Abdomen = { d_type = 4, bh = 3, mlf = 0.17, mrf = 0.17, mlb = 0.17, mrb = 0.17 }
+UpperArm = { d_type = 4, bh = 1, hlf = 0.23, mlf = 0.03, hrf = 0.23, mrf = 0.03, hlb = 0.23, mlb = 0.03, hrb = 0.23, mrb = 0.03 }
+LowerArm = { d_type = 4, bh = 2, mlf = 0.3, mrf = 0.3, mlb = 0.3, mrb = 0.3 }
+Hand = { d_type = 4, d_val = 2, d_var = 0.75, bh = 2, mlf = 0.2, mrf = 0.2, mlb = 0.2, mrb = 0.2 }
+UpperLeg = { d_type = 4, bh = 3, mlf = 0.13, llf = 0.18, mrf = 0.13, lrf = 0.18, mlb = 0.13, llb = 0.18, mrb = 0.13, lrb = 0.18 }
+LowerLeg = { d_type = 4, bh = 3, llf = 0.6, lrf = 0.6, llb = 0.6, lrb = 0.6 }
+Foot = { d_type = 4, d_val = 2, d_var = 0.75, bh = 3, llf = 0.22, lrf = 0.22, llb = 0.22, lrb = 0.22 }
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 9390
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "This is indeed armor of station amongst the Gotrok.  By presenting it to me, I am assuming you defeated it in combat?  Show this to Ulkas, and he will reward you for you great deed."
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 9391
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "This is an old crest with the symbol of our fortress on it.  Perhaps you can get Ulkas to repair it for you."
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 9421
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "This is one of the old scepters of office we brought with us through the rifts.  They were traditionally held by our defenders, before they were slain in combat.  Due to your deeds, I think you should keep this.  If you wish, Master Ulkas will repair it for you, and refuel its inner power."
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 9394
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "This pauldron belongs to one of the Gotrok generals!  You are indeed mighty to have slain it.  Perhaps if you show it to Ulkas, you will impress him.  He is not easily shocked, however the fact you have slain a Gotrok general..."
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 9469
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "RefuseTrophiesText"
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 9470
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "RefuseTrophiesText"
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 9468
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "RefuseTrophiesText"
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 9472
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "RefuseTrophiesText"
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 9473
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "I am not worthy to possess such an item.  Please, return it to one of the emissaries my people sent to contact you."
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 9471
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "RefuseTrophiesText"
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 9474
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "RefuseInfusionText"
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 9475
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "RefuseInfusionText"
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 9476
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "RefuseInfusionText"
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 9489
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "RefuseQuestRewardsText"
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 9491
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "RefuseQuestRewardsText"
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 9490
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "RefuseQuestRewardsText"
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.025
+style = 0x8000003C
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000052
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.1
+style = 0x8000003C
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000051
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.125
+style = 0x8000003C
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000053
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.025
+style = 0x8000003E
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000051
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.025
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000052
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.1
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000051
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.125
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000053
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.135
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "LocalBroadcast"
+message = "Lord Kresovus rears back and screams a great cry of anguish to the uncaring skies above. \"BAAAAAAAAAAALLLLLOOOOOOOOOOOOOOORR!!!!!\""
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Greetings, small one. You have come at a most critical time. After years of siege, our walls have been breached. Though not by the Gotrok. Some other foul tribe forced their way past defenses which have long stood fast. A tribe of some foul thing I cannot begin to describe. Bodies usurped, brothers possessed... the mind recoils at such horrors."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "These fiends invaded under cover of darkness. They attacked while I slept. They meant to slay me - or take me prisoner - I do not know which. There was one with them, one whose appearance matched my own! I do believe he meant to assume control of Linvak Tukal in my stead."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+delay = 1.0
+extent = 1.0
+message = "Were it not for the valiant efforts of Captain K'rank, and my own doomed Balor, I fear I would have been overwhelmed. As it turns out, we were not overwhelmed. We repelled the invaders. But not without our own casualties."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 4
+delay = 1.0
+extent = 1.0
+message = "Several of our own were taken prisoner by these beasts of Shadow. And Balor... my dear Balor..."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 5
+delay = 0.5
+extent = 1.0
+message = "My scouts tracked the demons to a location in the northernmost reaches of the Direlands. I fear I do not know more than that."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 6
+delay = 0.5
+extent = 1.0
+message = "If you seek to aid us in this conflict, find these demons. Slay these demons. Return whatever information you might find."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 7
+delay = 0.5
+extent = 1.0
+message = "And if you happen to find him, please do return my precious Balor to me."
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "Level126Check@NOTEINFILTRATIONORDERS"
+
+[[weenie.emote.action]]
+type = "AwardNoShareXP"
+extent = 1.0
+amount_64 = 6882668
+hero_xp_64 = 0
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "Level126Check@FURBALORINFILTRATION"
+
+[[weenie.emote.action]]
+type = "AwardNoShareXP"
+extent = 1.0
+amount_64 = 3441334
+hero_xp_64 = 0
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "Level126Check@NOTEINFILTRATIONORDERS"
+
+[[weenie.emote.action]]
+type = "AwardLevelProportionalXP"
+extent = 1.0
+min_64 = 0
+max_64 = 6882668
+display = false
+percent = 0.1
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "Level126Check@FURBALORINFILTRATION"
+
+[[weenie.emote.action]]
+type = "AwardLevelProportionalXP"
+extent = 1.0
+min_64 = 0
+max_64 = 3441334
+display = false
+percent = 0.05
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "RefuseTrophiesText"
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "I am not worthy to possess such an item.  Please, return it to one of the emissaries my people sent to contact you."
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "RefuseInfusionText"
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "I do not want this, Isparian."
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "RefuseQuestRewardsText"
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "Wonderous! Wear these with pride, human, for they are a strong portion of my people's beliefs."

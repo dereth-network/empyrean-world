@@ -1,0 +1,170 @@
+[[weenie]]
+class = 19
+class_name = "armoredillobronze"
+type = "Creature"
+
+[weenie.int]
+ItemType = 16
+CreatureType = 17
+PaletteTemplate = 40
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 1
+Level = 17
+CombatMode = 2
+TargetingTactic = 5
+MaxGeneratedObjects = 3
+InitGeneratedObjects = 3
+PhysicsState = 1032
+GeneratorDestructionType = 1
+ShowableOnRadar = 2
+AiOptions = 0
+
+[weenie.bool]
+Stuck = true
+IgnoreCollisions = false
+ReportCollisions = true
+Ethereal = false
+
+[weenie.float]
+HeartbeatInterval = 5.0
+HeartbeatTimestamp = 0.0
+HealthRate = 0.3
+StaminaRate = 0.5
+ManaRate = 2.0
+Shade = 0.5
+ArmorModVsSlash = 1.2
+ArmorModVsPierce = 0.7
+ArmorModVsBludgeon = 1.4
+ArmorModVsCold = 0.8
+ArmorModVsFire = 2.0
+ArmorModVsAcid = 1.0
+ArmorModVsElectric = 0.8
+VisualAwarenessRange = 22.0
+PowerupTime = 1.0
+ChargeSpeed = 1.0
+DefaultScale = 0.95
+RegenerationInterval = 3600.0
+GeneratorRadius = 3.0
+ResistSlash = 0.53
+ResistPierce = 1.0
+ResistBludgeon = 0.5
+ResistFire = 0.5
+ResistCold = 0.95
+ResistAcid = 0.7
+ResistElectric = 0.95
+ResistHealthBoost = 1.0
+ResistStaminaDrain = 1.0
+ResistStaminaBoost = 1.0
+ResistManaDrain = 1.0
+ResistManaBoost = 1.0
+ObviousRadarRange = 10.0
+ResistHealthDrain = 1.0
+
+[weenie.string]
+Name = "Bronze Armoredillo"
+
+[weenie.did]
+Setup = 0x02000004
+MotionTable = 0x0900001C
+SoundTable = 0x20000003
+CombatTable = 0x3000000E
+PaletteBase = 0x040001B5
+ClothingBase = 0x1000005B
+Icon = 0x0600121F
+PhysicsEffectTable = 0x34000015
+DeathTreasureType = 0x00002723
+
+[weenie.attribute]
+Strength = { init_level = 120 }
+Endurance = { init_level = 140 }
+Quickness = { init_level = 60 }
+Coordination = { init_level = 90 }
+Focus = { init_level = 60 }
+Self = { init_level = 50 }
+
+[weenie.vital]
+MaxHealth = { init_level = 30, current_level = 100 }
+MaxStamina = { init_level = 150, current_level = 290 }
+MaxMana = { current_level = 50 }
+
+[weenie.skill]
+MeleeDefense = { sac = 3, init_level = 50, last_used_time = 268.110204614268 }
+MissileDefense = { sac = 3, init_level = 55, last_used_time = 268.110204614268 }
+UnarmedCombat = { sac = 3, init_level = 40, last_used_time = 268.110204614268 }
+MagicDefense = { sac = 3, init_level = 22, last_used_time = 268.110204614268 }
+Deception = { sac = 3, init_level = 5, last_used_time = 268.110204614268 }
+Jump = { sac = 3, init_level = 25, last_used_time = 268.110204614268 }
+Run = { sac = 3, init_level = 50, last_used_time = 268.110204614268 }
+
+[weenie.body_part]
+Head = { d_type = 2, d_val = 15, d_var = 0.75, base_armor = 90, bh = 1, hlf = 0.7, mlf = 0.34, hrf = 0.7, mrf = 0.34 }
+Horn = { d_type = 1, d_val = 40, d_var = 0.75, base_armor = 90, bh = 1, hlf = 0.3, mlf = 0.33, hrf = 0.3, mrf = 0.33 }
+Torso = { d_type = 1, d_val = 40, d_var = 0.5, base_armor = 90, bh = 2, mlf = 0.33, llf = 0.3, mrf = 0.33, lrf = 0.3, hlb = 0.5, mlb = 0.34, llb = 0.3, hrb = 0.5, mrb = 0.34, lrb = 0.3 }
+Tail = { d_type = 4, base_armor = 80, bh = 2, hlb = 0.5, mlb = 0.33, hrb = 0.5, mrb = 0.33 }
+Leg = { d_type = 4, base_armor = 80, bh = 3, llf = 0.7, lrf = 0.7, mlb = 0.33, llb = 0.7, mrb = 0.33, lrb = 0.7 }
+
+[[weenie.create_list]]
+destination_type = 9
+weenie_class_id = 3688
+shade = 0.07
+
+[[weenie.create_list]]
+destination_type = 9
+shade = 0.93
+
+[[weenie.create_list]]
+destination_type = 9
+weenie_class_id = 4234
+shade = 0.05
+
+[[weenie.create_list]]
+destination_type = 9
+shade = 0.95
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.05
+style = 0x8000003C
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000051
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.1
+style = 0x8000003C
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000052
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.05
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000051
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.1
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000052
+
+[[weenie.event_filter]]
+event = 414

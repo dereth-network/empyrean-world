@@ -1,0 +1,183 @@
+[[weenie]]
+class = 16913
+class_name = "grievverspinner"
+type = "Creature"
+prov = { from = "source", source = "ACE-World-16PY", revision = "v0.8.8", note = "named in the notes of 2002-06-castling (listed as new)" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 44
+PaletteTemplate = 61
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 1
+Level = 85
+ArmorType = 0
+CombatMode = 2
+TargetingTactic = 3
+FriendType = 22
+PhysicsState = 1032
+AiAllowedCombatStyle = 131
+ShowableOnRadar = 2
+AiOptions = 1
+XpOverride = 20849
+
+[weenie.bool]
+Stuck = true
+AiUsesMana = true
+IgnoreCollisions = false
+ReportCollisions = true
+Ethereal = false
+NeverFailCasting = true
+
+[weenie.float]
+HeartbeatInterval = 5.0
+HeartbeatTimestamp = 0.0
+HealthRate = 0.8
+StaminaRate = 3.0
+ManaRate = 1.0
+ArmorModVsSlash = 0.6
+ArmorModVsPierce = 0.7
+ArmorModVsBludgeon = 0.92
+ArmorModVsCold = 0.31
+ArmorModVsFire = 0.31
+ArmorModVsAcid = 0.31
+ArmorModVsElectric = 0.31
+VisualAwarenessRange = 5.0
+PowerupTime = 1.0
+ChargeSpeed = 1.0
+DefaultScale = 1.3
+ResistSlash = 1.0
+ResistPierce = 0.9
+ResistBludgeon = 0.67
+ResistFire = 0.25
+ResistCold = 0.25
+ResistAcid = 0.25
+ResistElectric = 0.25
+ResistHealthBoost = 1.0
+ResistStaminaDrain = 0.8
+ResistStaminaBoost = 1.0
+ResistManaDrain = 0.8
+ResistManaBoost = 1.0
+AiUseMagicDelay = 3.0
+ObviousRadarRange = 10.0
+ResistHealthDrain = 0.8
+AiCounteractEnchantment = 2.0
+
+[weenie.string]
+Name = "Spinning Grievver"
+
+[weenie.did]
+Setup = 0x020008DA
+MotionTable = 0x0900009A
+SoundTable = 0x20000061
+CombatTable = 0x3000002B
+PaletteBase = 0x04000FDF
+ClothingBase = 0x10000246
+Icon = 0x06001DF0
+PhysicsEffectTable = 0x34000084
+PhysicsScript = 0x00000057
+DeathTreasureType = 0x000001CE
+
+[weenie.attribute]
+Strength = { init_level = 250 }
+Endurance = { init_level = 190 }
+Quickness = { init_level = 270 }
+Coordination = { init_level = 255 }
+Focus = { init_level = 130 }
+Self = { init_level = 150 }
+
+[weenie.vital]
+MaxHealth = { init_level = 1000, current_level = 1095 }
+MaxStamina = { init_level = 1000, current_level = 1190 }
+MaxMana = { init_level = 200, current_level = 350 }
+
+[weenie.skill]
+MeleeDefense = { sac = 3, init_level = 244, last_used_time = 1005.1157927611563 }
+MissileDefense = { sac = 3, init_level = 255, last_used_time = 1005.1157927611563 }
+UnarmedCombat = { sac = 3, init_level = 198, last_used_time = 1005.1157927611563 }
+ArcaneLore = { sac = 3, init_level = 150, last_used_time = 1005.1157927611563 }
+MagicDefense = { sac = 3, init_level = 240, last_used_time = 1005.1157927611563 }
+Deception = { sac = 3, init_level = 100, last_used_time = 1005.1157927611563 }
+CreatureEnchantment = { sac = 3, init_level = 145, last_used_time = 1005.1157927611563 }
+LifeMagic = { sac = 3, init_level = 145, last_used_time = 1005.1157927611563 }
+WarMagic = { sac = 3, init_level = 145, last_used_time = 1005.1157927611563 }
+
+[weenie.body_part]
+Head = { d_type = 4, base_armor = 250, armor_vs_slash = 150, armor_vs_pierce = 175, armor_vs_bludgeon = 230, armor_vs_cold = 78, armor_vs_fire = 78, armor_vs_acid = 78, armor_vs_electric = 78, bh = 1, hlf = 0.33, mlf = 0.23, llf = 0.1, hrf = 0.1, mrf = 0.1, lrf = 0.1, hlb = 0.1, mrb = 0.1 }
+Torso = { d_type = 4, base_armor = 230, armor_vs_slash = 138, armor_vs_pierce = 161, armor_vs_bludgeon = 212, armor_vs_cold = 71, armor_vs_fire = 71, armor_vs_acid = 71, armor_vs_electric = 71, bh = 2, hlf = 0.34, mlf = 0.34, llf = 0.1, hrf = 0.1, mrf = 0.1, lrf = 0.1, hlb = 0.45, mlb = 0.5, llb = 0.45, hrb = 0.5, mrb = 0.5, lrb = 0.3 }
+Arm = { d_type = 2, d_val = 50, d_var = 0.5, base_armor = 240, armor_vs_slash = 144, armor_vs_pierce = 168, armor_vs_bludgeon = 221, armor_vs_cold = 74, armor_vs_fire = 74, armor_vs_acid = 74, armor_vs_electric = 74, bh = 2, hlf = 0.23, mlf = 0.33, llf = 0.35, hrf = 0.35, mrf = 0.35, lrf = 0.35, llb = 0.1, lrb = 0.1 }
+Leg = { d_type = 2, base_armor = 250, armor_vs_slash = 150, armor_vs_pierce = 175, armor_vs_bludgeon = 230, armor_vs_cold = 78, armor_vs_fire = 78, armor_vs_acid = 78, armor_vs_electric = 78, bh = 3, llf = 0.35, hrf = 0.35, mrf = 0.35, lrf = 0.35, hlb = 0.45, mlb = 0.5, llb = 0.45, hrb = 0.5, mrb = 0.4, lrb = 0.6 }
+Claw = { d_type = 2, d_val = 50, d_var = 0.75, base_armor = 250, armor_vs_slash = 150, armor_vs_pierce = 175, armor_vs_bludgeon = 230, armor_vs_cold = 78, armor_vs_fire = 78, armor_vs_acid = 78, armor_vs_electric = 78, bh = 2, hlf = 0.1, mlf = 0.1, llf = 0.1, hrf = 0.1, mrf = 0.1, lrf = 0.1 }
+Breath = { d_type = 64, d_val = 50, d_var = 0.5 }
+
+[weenie.spell_book]
+61 = 2.023
+78 = 2.023
+277 = 2.0
+1112 = 2.0
+1136 = 2.0
+1159 = 2.008
+1240 = 2.008
+1310 = 2.0
+1341 = 2.015
+1370 = 2.015
+1394 = 2.015
+1418 = 2.015
+1442 = 2.015
+1466 = 2.015
+
+[[weenie.create_list]]
+destination_type = 1
+weenie_class_id = 16921
+stack_size = 1
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.025
+style = 0x8000003C
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000052
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.03
+style = 0x8000003C
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000051
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.025
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000052
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.03
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000051
+
+[[weenie.event_filter]]
+event = 94
+
+[[weenie.event_filter]]
+event = 414

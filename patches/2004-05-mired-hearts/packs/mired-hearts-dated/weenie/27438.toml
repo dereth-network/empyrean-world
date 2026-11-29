@@ -1,0 +1,69 @@
+[[weenie]]
+class = 27438
+class_name = "headhomunculus"
+type = "Hooker"
+prov = { from = "source", source = "ACE-World-16PY", revision = "v0.8.8", note = "dated by wcid, window 2004-05-mired-hearts: confidence one-patch" }
+
+[weenie.int]
+ItemType = 128
+EncumbranceVal = 800
+Mass = 800
+ValidLocations = 0
+ItemUseable = 32
+Value = 2000
+PhysicsState = 1044
+HookPlacement = 103
+HookType = 9
+HookGroup = 16
+
+[weenie.bool]
+Ethereal = true
+Inscribable = true
+
+[weenie.float]
+DefaultScale = 0.9
+UseRadius = 3.0
+
+[weenie.string]
+Name = "Head of the Homunculus"
+Use = "This item can be placed on floor and yard hooks,  where it can be used to cast it's spells."
+LongDesc = "A small stone head. It appears to be staring at you."
+Quest = "PickedUpHeadHomunculus"
+
+[weenie.did]
+Setup = 0x0200109F
+Icon = 0x0600333C
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "ForceMotion"
+extent = 1.0
+motion = 0x13000083
+
+[[weenie.emote.action]]
+type = "CastSpellInstant"
+order = 1
+delay = 1.0
+extent = 1.0
+spell_id = 3237
+
+[[weenie.emote.action]]
+type = "CastSpellInstant"
+order = 2
+extent = 1.0
+spell_id = 3245
+
+[[weenie.emote.action]]
+type = "CastSpellInstant"
+order = 3
+extent = 1.0
+spell_id = 3244
+
+[[weenie.emote.action]]
+type = "CastSpellInstant"
+order = 4
+extent = 1.0
+spell_id = 3243

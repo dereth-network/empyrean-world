@@ -1,0 +1,64 @@
+[[weenie]]
+class = 22719
+class_name = "traptuskerfriendextreme"
+type = "PressurePlate"
+prov = { from = "source", source = "ACE-World-16PY", revision = "v0.8.8", note = "dated by wcid, window 2002-11-the-iron-coast: confidence one-patch" }
+
+[weenie.int]
+ItemType = 128
+EncumbranceVal = 500
+Mass = 250
+ValidLocations = 0
+ItemUseable = 1
+Value = 1000
+ActivationResponse = 2048
+PhysicsState = 1036
+ItemSpellcraft = 325
+Active = 1
+
+[weenie.bool]
+Stuck = true
+IgnoreCollisions = false
+ReportCollisions = true
+Ethereal = true
+Visibility = true
+
+[weenie.float]
+ResetInterval = 2.0
+
+[weenie.string]
+Name = "Tusker's Friend"
+
+[weenie.did]
+Setup = 0x02000450
+MotionTable = 0x09000021
+Icon = 0x060012D2
+UseSound = 0x00000095
+
+[weenie.iid]
+ActivationTarget = 0x00000000
+
+[weenie.skill]
+CreatureEnchantment = { sac = 3, init_level = 325, last_used_time = 1373.2180518023797 }
+LifeMagic = { sac = 3, init_level = 325, last_used_time = 1373.2180518023797 }
+
+[[weenie.emote]]
+category = "Activation"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "A powerful wave of magic washes over you removing enchantments and making your form vulnerable to tusker assaults."
+
+[[weenie.emote.action]]
+type = "CastSpellInstant"
+order = 1
+extent = 1.0
+spell_id = 1878
+
+[[weenie.emote.action]]
+type = "CastSpellInstant"
+order = 2
+extent = 1.0
+spell_id = 2166

@@ -1,0 +1,974 @@
+[[weenie]]
+class = 24159
+class_name = "puzzleboxoswald"
+type = "Creature"
+prov = { from = "source", source = "ACE-World-16PY", revision = "v0.8.8", note = "dated by wcid, window 2003-06-heart-of-woe: confidence one-patch" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 47
+ItemsCapacity = -1
+ContainersCapacity = -1
+Mass = 120
+ItemUseable = 32
+Level = 710
+ArmorType = 0
+PhysicsState = 6292504
+RadarBlipColor = 3
+ShowableOnRadar = 0
+PlayerKillerStatus = 16
+XpOverride = 5228
+
+[weenie.bool]
+Stuck = true
+AiUsesMana = true
+ReportCollisions = true
+Ethereal = false
+Attackable = false
+ReportCollisionsAsEnvironment = true
+AllowEdgeSlide = true
+NeverFailCasting = true
+AiImmobile = true
+DontTurnOrMoveWhenGiving = true
+NpcLooksLikeObject = true
+
+[weenie.float]
+HeartbeatInterval = 5.0
+HeartbeatTimestamp = 0.0
+HealthRate = 1.1
+StaminaRate = 0.5
+ManaRate = 500.0
+ArmorModVsSlash = 0.79
+ArmorModVsPierce = 0.79
+ArmorModVsBludgeon = 0.8
+ArmorModVsCold = 1.0
+ArmorModVsFire = 1.0
+ArmorModVsAcid = 1.0
+ArmorModVsElectric = 1.0
+UseRadius = 3.0
+ResistSlash = 1.0
+ResistPierce = 1.0
+ResistBludgeon = 1.0
+ResistFire = 1.0
+ResistCold = 1.0
+ResistAcid = 1.0
+ResistElectric = 1.0
+ResistHealthBoost = 1.0
+ResistStaminaDrain = 1.0
+ResistStaminaBoost = 1.0
+ResistManaDrain = 1.0
+ResistManaBoost = 1.0
+AiUseMagicDelay = 3.0
+ObviousRadarRange = 10.0
+ResistHealthDrain = 1.0
+
+[weenie.string]
+Name = "Puzzle Box"
+
+[weenie.did]
+Setup = 0x02000F33
+MotionTable = 0x09000124
+SoundTable = 0x20000059
+CombatTable = 0x30000027
+Icon = 0x06002AD5
+PhysicsEffectTable = 0x34000074
+
+[weenie.attribute]
+Strength = { init_level = 100 }
+Endurance = { init_level = 1 }
+Quickness = { init_level = 1 }
+Coordination = { init_level = 1 }
+Focus = { init_level = 1 }
+Self = { init_level = 1 }
+
+[weenie.vital]
+MaxHealth = { init_level = 200, current_level = 201 }
+MaxStamina = { init_level = 151, current_level = 152 }
+MaxMana = { init_level = 20000, current_level = 20001 }
+
+[weenie.skill]
+ArcaneLore = { sac = 3, init_level = 200, last_used_time = 1526.4926290477483 }
+ManaConversion = { sac = 3, init_level = 200, last_used_time = 1526.4926290477483 }
+Deception = { sac = 3, init_level = 900, last_used_time = 1526.4926290477483 }
+Jump = { sac = 3, init_level = 200, last_used_time = 1526.4926290477483 }
+Run = { sac = 3, init_level = 200, last_used_time = 1526.4926290477483 }
+CreatureEnchantment = { sac = 3, init_level = 900, last_used_time = 1526.4926290477483 }
+LifeMagic = { sac = 3, init_level = 900, last_used_time = 1526.4926290477483 }
+WarMagic = { sac = 3, init_level = 900, last_used_time = 1526.4926290477483 }
+
+[weenie.body_part]
+Head = { d_type = 4, base_armor = 200, armor_vs_slash = 158, armor_vs_pierce = 158, armor_vs_bludgeon = 160, armor_vs_cold = 200, armor_vs_fire = 200, armor_vs_acid = 200, armor_vs_electric = 200, bh = 1, hlf = 0.33, hrf = 0.33, hlb = 0.33, hrb = 0.33 }
+Chest = { d_type = 4, base_armor = 200, armor_vs_slash = 158, armor_vs_pierce = 158, armor_vs_bludgeon = 160, armor_vs_cold = 200, armor_vs_fire = 200, armor_vs_acid = 200, armor_vs_electric = 200, bh = 2, hlf = 0.44, mlf = 0.17, hrf = 0.44, mrf = 0.17, hlb = 0.44, mlb = 0.17, hrb = 0.44, mrb = 0.17 }
+Abdomen = { d_type = 4, base_armor = 200, armor_vs_slash = 158, armor_vs_pierce = 158, armor_vs_bludgeon = 160, armor_vs_cold = 200, armor_vs_fire = 200, armor_vs_acid = 200, armor_vs_electric = 200, bh = 3, mlf = 0.17, mrf = 0.17, mlb = 0.17, mrb = 0.17 }
+UpperArm = { d_type = 4, base_armor = 200, armor_vs_slash = 158, armor_vs_pierce = 158, armor_vs_bludgeon = 160, armor_vs_cold = 200, armor_vs_fire = 200, armor_vs_acid = 200, armor_vs_electric = 200, bh = 1, hlf = 0.23, mlf = 0.03, hrf = 0.23, mrf = 0.03, hlb = 0.23, mlb = 0.03, hrb = 0.23, mrb = 0.03 }
+LowerArm = { d_type = 4, base_armor = 200, armor_vs_slash = 158, armor_vs_pierce = 158, armor_vs_bludgeon = 160, armor_vs_cold = 200, armor_vs_fire = 200, armor_vs_acid = 200, armor_vs_electric = 200, bh = 2, mlf = 0.3, mrf = 0.3, mlb = 0.3, mrb = 0.3 }
+Hand = { d_type = 4, d_val = 90, d_var = 0.75, base_armor = 200, armor_vs_slash = 158, armor_vs_pierce = 158, armor_vs_bludgeon = 160, armor_vs_cold = 200, armor_vs_fire = 200, armor_vs_acid = 200, armor_vs_electric = 200, bh = 2, mlf = 0.2, mrf = 0.2, mlb = 0.2, mrb = 0.2 }
+UpperLeg = { d_type = 4, base_armor = 200, armor_vs_slash = 158, armor_vs_pierce = 158, armor_vs_bludgeon = 160, armor_vs_cold = 200, armor_vs_fire = 200, armor_vs_acid = 200, armor_vs_electric = 200, bh = 3, mlf = 0.13, llf = 0.18, mrf = 0.13, lrf = 0.18, mlb = 0.13, llb = 0.18, mrb = 0.13, lrb = 0.18 }
+LowerLeg = { d_type = 4, base_armor = 200, armor_vs_slash = 158, armor_vs_pierce = 158, armor_vs_bludgeon = 160, armor_vs_cold = 200, armor_vs_fire = 200, armor_vs_acid = 200, armor_vs_electric = 200, bh = 3, llf = 0.6, lrf = 0.6, llb = 0.6, lrb = 0.6 }
+Foot = { d_type = 4, d_val = 90, d_var = 0.75, base_armor = 200, armor_vs_slash = 158, armor_vs_pierce = 158, armor_vs_bludgeon = 160, armor_vs_cold = 200, armor_vs_fire = 200, armor_vs_acid = 200, armor_vs_electric = 200, bh = 3, llf = 0.22, lrf = 0.22, llb = 0.22, lrb = 0.22 }
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "InqSkillStat"
+extent = 1.0
+message = "pass_test"
+min = 380
+max = 5000
+stat = 23
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "pass_test"
+
+[[weenie.emote.action]]
+type = "CastSpellInstant"
+extent = 1.0
+spell_id = 2974
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+extent = 1.0
+message = "You've done well thus far--but now comes the test of cunning. There are two ways out of this next room: Death and out through the portal you can see across the length of this chamber. Good luck."
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 0.8
+quest = "lockpick_great"
+
+[[weenie.emote.action]]
+type = "CastSpellInstant"
+extent = 1.0
+spell_id = 2974
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+extent = 1.0
+message = "You've done well thus far--but now comes the test of cunning. There are two ways out of this next room: Death and out through the portal you can see across the length of this chamber. Good luck."
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "lockpick_great"
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "CastSpellInstant"
+order = 1
+extent = 1.0
+spell_id = 2070
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 2
+extent = 1.0
+message = "Nope not good enough, you'll need to try a lot harder than that."
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 0.6
+quest = "lockpick_good"
+
+[[weenie.emote.action]]
+type = "CastSpellInstant"
+extent = 1.0
+spell_id = 2974
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+extent = 1.0
+message = "You've done well thus far--but now comes the test of cunning. There are two ways out of this next room: Death and out through the portal you can see across the length of this chamber. Good luck."
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "lockpick_good"
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "CastSpellInstant"
+order = 1
+extent = 1.0
+spell_id = 2070
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 2
+extent = 1.0
+message = "You call that skill?"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 0.5
+quest = "lockpick_okay"
+
+[[weenie.emote.action]]
+type = "CastSpellInstant"
+extent = 1.0
+spell_id = 2974
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+extent = 1.0
+message = "You've done well thus far--but now comes the test of cunning. There are two ways out of this next room: Death and out through the portal you can see across the length of this chamber. Good luck."
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 0.9
+quest = "lockpick_okay"
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "CastSpellInstant"
+order = 1
+extent = 1.0
+spell_id = 2070
+
+[[weenie.emote.action]]
+type = "CastSpellInstant"
+order = 2
+delay = 0.25
+extent = 1.0
+spell_id = 2070
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 3
+extent = 1.0
+message = "Things aren't looking good for you friend. You really might want to train a little more at your skills."
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "lockpick_okay"
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "CastSpellInstant"
+order = 1
+extent = 1.0
+spell_id = 2070
+
+[[weenie.emote.action]]
+type = "CastSpellInstant"
+order = 2
+delay = 0.25
+extent = 1.0
+spell_id = 2070
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 3
+extent = 1.0
+message = "I am ashamed that you would call yourself a vagabond. What skills do you possess, sub par equipment and a wit to match. I hope you fail at this point."
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 0.3
+quest = "lockpick_fair"
+
+[[weenie.emote.action]]
+type = "CastSpellInstant"
+extent = 1.0
+spell_id = 2974
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+extent = 1.0
+message = "You've done well thus far--but now comes the test of cunning. There are two ways out of this next room: Death and out through the portal you can see across the length of this chamber. Good luck."
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 0.8
+quest = "lockpick_fair"
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "CastSpellInstant"
+order = 1
+extent = 1.0
+spell_id = 2070
+
+[[weenie.emote.action]]
+type = "CastSpellInstant"
+order = 2
+delay = 0.25
+extent = 1.0
+spell_id = 2070
+
+[[weenie.emote.action]]
+type = "CastSpellInstant"
+order = 3
+delay = 0.25
+extent = 1.0
+spell_id = 2070
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 4
+extent = 1.0
+message = "This is pathetic. You really shouldn't even be here."
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "lockpick_fair"
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "CastSpellInstant"
+order = 1
+extent = 1.0
+spell_id = 2070
+
+[[weenie.emote.action]]
+type = "CastSpellInstant"
+order = 2
+delay = 0.25
+extent = 1.0
+spell_id = 2070
+
+[[weenie.emote.action]]
+type = "CastSpellInstant"
+order = 3
+delay = 0.25
+extent = 1.0
+spell_id = 2070
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 4
+extent = 1.0
+message = "Mages that dabble outside of casting spells really should not apply."
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 0.1
+quest = "lockpick_dismal"
+
+[[weenie.emote.action]]
+type = "CastSpellInstant"
+extent = 1.0
+spell_id = 2974
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+extent = 1.0
+message = "You've done well thus far--but now comes the test of cunning. There are two ways out of this next room: Death and out through the portal you can see across the length of this chamber. Good luck."
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 0.6
+quest = "lockpick_dismal"
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "CastSpellInstant"
+order = 1
+extent = 1.0
+spell_id = 2070
+
+[[weenie.emote.action]]
+type = "CastSpellInstant"
+order = 2
+delay = 0.25
+extent = 1.0
+spell_id = 2070
+
+[[weenie.emote.action]]
+type = "CastSpellInstant"
+order = 3
+delay = 0.25
+extent = 1.0
+spell_id = 2070
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 4
+extent = 1.0
+message = "This is actually painful to watch. Your struggling with the rudiments of what a lock is. Even the most unskilled and unlearned vagabond knows more than you. What were you thinking coming here?"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 0.8
+quest = "lockpick_dismal"
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "CastSpellInstant"
+order = 1
+extent = 1.0
+spell_id = 2070
+
+[[weenie.emote.action]]
+type = "CastSpellInstant"
+order = 2
+delay = 0.25
+extent = 1.0
+spell_id = 2070
+
+[[weenie.emote.action]]
+type = "CastSpellInstant"
+order = 3
+delay = 0.25
+extent = 1.0
+spell_id = 2070
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 4
+extent = 1.0
+message = "Another mistake like that and you could be in for quite the rude awakening. I hear that the lifestones actually scream when some people hit them as hard as you are going to."
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "lockpick_dismal"
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "CastSpellInstant"
+order = 1
+extent = 1.0
+spell_id = 2070
+
+[[weenie.emote.action]]
+type = "CastSpellInstant"
+order = 2
+delay = 0.25
+extent = 1.0
+spell_id = 2070
+
+[[weenie.emote.action]]
+type = "CastSpellInstant"
+order = 3
+delay = 0.25
+extent = 1.0
+spell_id = 2070
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 4
+extent = 1.0
+message = "I want you out of here. You're worthless. You're a pathetic waste of my tests. How you ever figured out how to get into my lair in the first place is beyond me."
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 0.05
+quest = "lockpick_horrendous"
+
+[[weenie.emote.action]]
+type = "CastSpellInstant"
+extent = 1.0
+spell_id = 2974
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+extent = 1.0
+message = "You've done well thus far--but now comes the test of cunning. There are two ways out of this next room: Death and out through the portal you can see across the length of this chamber. Good luck."
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 0.6
+quest = "lockpick_horrendous"
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "CastSpellInstant"
+order = 1
+extent = 1.0
+spell_id = 2070
+
+[[weenie.emote.action]]
+type = "CastSpellInstant"
+order = 2
+delay = 0.25
+extent = 1.0
+spell_id = 2070
+
+[[weenie.emote.action]]
+type = "CastSpellInstant"
+order = 3
+delay = 0.25
+extent = 1.0
+spell_id = 2070
+
+[[weenie.emote.action]]
+type = "CastSpellInstant"
+order = 4
+delay = 0.25
+extent = 1.0
+spell_id = 2070
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 5
+extent = 1.0
+message = "This is actually painful to watch. Your struggling with the rudiments of what a lock is. Even the most unskilled and unlearned vagabond knows more than you. What were you thinking coming here?"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 0.8
+quest = "lockpick_horrendous"
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "CastSpellInstant"
+order = 1
+extent = 1.0
+spell_id = 2070
+
+[[weenie.emote.action]]
+type = "CastSpellInstant"
+order = 2
+delay = 0.25
+extent = 1.0
+spell_id = 2070
+
+[[weenie.emote.action]]
+type = "CastSpellInstant"
+order = 3
+delay = 0.25
+extent = 1.0
+spell_id = 2070
+
+[[weenie.emote.action]]
+type = "CastSpellInstant"
+order = 4
+delay = 0.25
+extent = 1.0
+spell_id = 2070
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 5
+extent = 1.0
+message = "Another mistake like that and you could be in for quite the rude awakening. I hear that the lifestones actually scream when some people hit them as hard as you are going to."
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "lockpick_horrendous"
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "CastSpellInstant"
+order = 1
+extent = 1.0
+spell_id = 2070
+
+[[weenie.emote.action]]
+type = "CastSpellInstant"
+order = 2
+delay = 0.25
+extent = 1.0
+spell_id = 2070
+
+[[weenie.emote.action]]
+type = "CastSpellInstant"
+order = 3
+delay = 0.25
+extent = 1.0
+spell_id = 2070
+
+[[weenie.emote.action]]
+type = "CastSpellInstant"
+order = 4
+delay = 0.25
+extent = 1.0
+spell_id = 2070
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 5
+extent = 1.0
+message = "I want you out of here. You're worthless. You're a pathetic waste of my tests. How you ever figured out how to get into my lair in the first place is beyond me."
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 0.02
+quest = "lockpick_abysmal"
+
+[[weenie.emote.action]]
+type = "CastSpellInstant"
+extent = 1.0
+spell_id = 2974
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+extent = 1.0
+message = "You've done well thus far--but now comes the test of cunning. There are two ways out of this next room: Death and out through the portal you can see across the length of this chamber. Good luck."
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 0.6
+quest = "lockpick_abysmal"
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "CastSpellInstant"
+order = 1
+extent = 1.0
+spell_id = 2070
+
+[[weenie.emote.action]]
+type = "CastSpellInstant"
+order = 2
+delay = 0.25
+extent = 1.0
+spell_id = 2070
+
+[[weenie.emote.action]]
+type = "CastSpellInstant"
+order = 3
+delay = 0.25
+extent = 1.0
+spell_id = 2070
+
+[[weenie.emote.action]]
+type = "CastSpellInstant"
+order = 4
+delay = 0.25
+extent = 1.0
+spell_id = 2070
+
+[[weenie.emote.action]]
+type = "CastSpellInstant"
+order = 5
+delay = 0.25
+extent = 1.0
+spell_id = 2070
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 6
+extent = 1.0
+message = "This is actually painful to watch. Your struggling with the rudiments of what a lock is. Even the most unskilled and unlearned vagabond knows more than you. What were you thinking coming here?"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 0.8
+quest = "lockpick_abysmal"
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "CastSpellInstant"
+order = 1
+extent = 1.0
+spell_id = 2070
+
+[[weenie.emote.action]]
+type = "CastSpellInstant"
+order = 2
+delay = 0.25
+extent = 1.0
+spell_id = 2070
+
+[[weenie.emote.action]]
+type = "CastSpellInstant"
+order = 3
+delay = 0.25
+extent = 1.0
+spell_id = 2070
+
+[[weenie.emote.action]]
+type = "CastSpellInstant"
+order = 4
+delay = 0.25
+extent = 1.0
+spell_id = 2070
+
+[[weenie.emote.action]]
+type = "CastSpellInstant"
+order = 5
+delay = 0.25
+extent = 1.0
+spell_id = 2070
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 6
+extent = 1.0
+message = "Another mistake like that and you could be in for quite the rude awakening. I hear that the lifestones actually scream when some people hit them as hard as you are going to."
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "lockpick_abysmal"
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "CastSpellInstant"
+order = 1
+extent = 1.0
+spell_id = 2070
+
+[[weenie.emote.action]]
+type = "CastSpellInstant"
+order = 2
+delay = 0.25
+extent = 1.0
+spell_id = 2070
+
+[[weenie.emote.action]]
+type = "CastSpellInstant"
+order = 3
+delay = 0.25
+extent = 1.0
+spell_id = 2070
+
+[[weenie.emote.action]]
+type = "CastSpellInstant"
+order = 4
+delay = 0.25
+extent = 1.0
+spell_id = 2070
+
+[[weenie.emote.action]]
+type = "CastSpellInstant"
+order = 5
+delay = 0.25
+extent = 1.0
+spell_id = 2070
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 6
+extent = 1.0
+message = "I want you out of here. You're worthless. You're a pathetic waste of my tests. How you ever figured out how to get into my lair in the first place is beyond me."
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "lockpick_toolow"
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "CastSpellInstant"
+order = 1
+extent = 1.0
+spell_id = 2070
+
+[[weenie.emote.action]]
+type = "CastSpellInstant"
+order = 2
+delay = 0.25
+extent = 1.0
+spell_id = 2070
+
+[[weenie.emote.action]]
+type = "CastSpellInstant"
+order = 3
+delay = 0.25
+extent = 1.0
+spell_id = 2070
+
+[[weenie.emote.action]]
+type = "CastSpellInstant"
+order = 4
+delay = 0.25
+extent = 1.0
+spell_id = 2070
+
+[[weenie.emote.action]]
+type = "CastSpellInstant"
+order = 5
+delay = 0.25
+extent = 1.0
+spell_id = 2070
+
+[[weenie.emote.action]]
+type = "CastSpellInstant"
+order = 6
+delay = 0.25
+extent = 1.0
+spell_id = 2070
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "pass_test"
+
+[[weenie.emote.action]]
+type = "InqSkillStat"
+extent = 1.0
+message = "lockpick_great"
+min = 360
+max = 379
+stat = 23
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "lockpick_great"
+
+[[weenie.emote.action]]
+type = "InqSkillStat"
+extent = 1.0
+message = "lockpick_good"
+min = 340
+max = 359
+stat = 23
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "lockpick_good"
+
+[[weenie.emote.action]]
+type = "InqSkillStat"
+extent = 1.0
+message = "lockpick_okay"
+min = 300
+max = 339
+stat = 23
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "lockpick_okay"
+
+[[weenie.emote.action]]
+type = "InqSkillStat"
+extent = 1.0
+message = "lockpick_fair"
+min = 200
+max = 299
+stat = 23
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "lockpick_fair"
+
+[[weenie.emote.action]]
+type = "InqSkillStat"
+extent = 1.0
+message = "lockpick_dismal"
+min = 100
+max = 199
+stat = 23
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "lockpick_dismal"
+
+[[weenie.emote.action]]
+type = "InqSkillStat"
+extent = 1.0
+message = "lockpick_horrendous"
+min = 50
+max = 99
+stat = 23
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "lockpick_horrendous"
+
+[[weenie.emote.action]]
+type = "InqSkillStat"
+extent = 1.0
+message = "lockpick_abysmal"
+min = 1
+max = 49
+stat = 23
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "lockpick_abysmal"
+
+[[weenie.emote.action]]
+type = "InqSkillStat"
+extent = 1.0
+message = "lockpick_toolow"
+min = 0
+max = 0
+stat = 23
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "lockpick_toolow"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "It shouldn't even be possible to fail this test."

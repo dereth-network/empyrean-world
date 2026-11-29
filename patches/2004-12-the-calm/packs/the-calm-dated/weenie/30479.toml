@@ -1,0 +1,497 @@
+[[weenie]]
+class = 30479
+class_name = "holtburgalfrin"
+type = "Creature"
+prov = { from = "source", source = "ACE-World-16PY", revision = "v0.8.8", note = "named in the notes of 2004-12-the-calm (listed as new)" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 31
+ItemsCapacity = -1
+ContainersCapacity = -1
+Mass = 120
+ItemUseable = 32
+Level = 10
+ArmorType = 0
+PhysicsState = 6292504
+RadarBlipColor = 8
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+XpOverride = 154
+
+[weenie.bool]
+Stuck = true
+AllowGive = true
+ReportCollisions = true
+Ethereal = false
+Attackable = false
+ReportCollisionsAsEnvironment = true
+AllowEdgeSlide = true
+AiImmobile = true
+
+[weenie.float]
+HeartbeatInterval = 5.0
+HeartbeatTimestamp = 0.0
+HealthRate = 0.16
+StaminaRate = 5.0
+ManaRate = 1.0
+ArmorModVsSlash = 0.9
+ArmorModVsPierce = 1.0
+ArmorModVsBludgeon = 1.1
+ArmorModVsCold = 0.4
+ArmorModVsFire = 0.4
+ArmorModVsAcid = 1.0
+ArmorModVsElectric = 0.6
+UseRadius = 3.0
+ResistSlash = 1.0
+ResistPierce = 1.0
+ResistBludgeon = 1.0
+ResistFire = 1.0
+ResistCold = 1.0
+ResistAcid = 1.0
+ResistElectric = 1.0
+ResistHealthBoost = 1.0
+ResistStaminaDrain = 1.0
+ResistStaminaBoost = 1.0
+ResistManaDrain = 1.0
+ResistManaBoost = 1.0
+ObviousRadarRange = 10.0
+ResistHealthDrain = 1.0
+
+[weenie.string]
+Name = "Alfrin"
+Sex = "Male"
+HeritageGroup = "Aluvian"
+Template = "Aspiring Farmer"
+
+[weenie.did]
+Setup = 0x02000001
+MotionTable = 0x09000001
+SoundTable = 0x20000001
+CombatTable = 0x30000000
+Icon = 0x06001036
+
+[weenie.attribute]
+Strength = { init_level = 70 }
+Endurance = { init_level = 70 }
+Quickness = { init_level = 60 }
+Coordination = { init_level = 65 }
+Focus = { init_level = 50 }
+Self = { init_level = 50 }
+
+[weenie.vital]
+MaxHealth = { init_level = 75, current_level = 110 }
+MaxStamina = { init_level = 110, current_level = 180 }
+MaxMana = { init_level = 55, current_level = 105 }
+
+[weenie.skill]
+MeleeDefense = { sac = 2, init_level = 1, last_used_time = 2263.584785085372 }
+MissileDefense = { sac = 2, init_level = 1, last_used_time = 2263.584785085372 }
+UnarmedCombat = { sac = 2, init_level = 1, last_used_time = 2263.584785085372 }
+
+[weenie.body_part]
+Head = { d_type = 4, bh = 1, hlf = 0.33, hrf = 0.33, hlb = 0.33, hrb = 0.33 }
+Chest = { d_type = 4, bh = 2, hlf = 0.44, mlf = 0.17, hrf = 0.44, mrf = 0.17, hlb = 0.44, mlb = 0.17, hrb = 0.44, mrb = 0.17 }
+Abdomen = { d_type = 4, bh = 3, mlf = 0.17, mrf = 0.17, mlb = 0.17, mrb = 0.17 }
+UpperArm = { d_type = 4, bh = 1, hlf = 0.23, mlf = 0.03, hrf = 0.23, mrf = 0.03, hlb = 0.23, mlb = 0.03, hrb = 0.23, mrb = 0.03 }
+LowerArm = { d_type = 4, bh = 2, mlf = 0.3, mrf = 0.3, mlb = 0.3, mrb = 0.3 }
+Hand = { d_type = 4, d_val = 2, d_var = 0.75, bh = 2, mlf = 0.2, mrf = 0.2, mlb = 0.2, mrb = 0.2 }
+UpperLeg = { d_type = 4, bh = 3, mlf = 0.13, llf = 0.18, mrf = 0.13, lrf = 0.18, mlb = 0.13, llb = 0.18, mrb = 0.13, lrb = 0.18 }
+LowerLeg = { d_type = 4, bh = 3, llf = 0.6, lrf = 0.6, llb = 0.6, lrb = 0.6 }
+Foot = { d_type = 4, d_val = 2, d_var = 0.75, bh = 3, llf = 0.22, lrf = 0.22, llb = 0.22, lrb = 0.22 }
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 2590
+palette = 4
+shade = 0.8
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 2604
+palette = 9
+shade = 1.0
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 115
+palette = 4
+shade = 0.8
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 30492
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "FlinralaItems"
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 5027
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "FlinralaItems"
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 5026
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "WorcerItems"
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 30480
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "WorcerItems"
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 30482
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "WorcerItems"
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 30481
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "WorcerItems"
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 5032
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "WorcerItems"
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 30484
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "WorcerItems"
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 30485
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "WorcerItems"
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 30483
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "WorcerItems"
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 8702
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "ExplorerSocietyText"
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 8701
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "ExplorerSocietyText"
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 8735
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "ExplorerSocietyText"
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 8738
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "ExplorerSocietyText"
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 8736
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "ExplorerSocietyText"
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 8740
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "ExplorerSocietyText"
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 8737
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "ExplorerSocietyText"
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 8741
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "ExplorerSocietyText"
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 8742
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "ExplorerSocietyText"
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 8716
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "ExplorerSocietyText"
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 8739
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "ExplorerSocietyText"
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 30488
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "My rye! Thank you!"
+
+[[weenie.emote.action]]
+type = "AwardXP"
+order = 2
+extent = 1.0
+amount_64 = 5000
+hero_xp_64 = 0
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 30489
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "My wheat! Thank you!"
+
+[[weenie.emote.action]]
+type = "AwardXP"
+order = 2
+extent = 1.0
+amount_64 = 5000
+hero_xp_64 = 0
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 30487
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "My corn! Thank you!"
+
+[[weenie.emote.action]]
+type = "AwardXP"
+order = 2
+extent = 1.0
+amount_64 = 5000
+hero_xp_64 = 0
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 30486
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "You killed that brute that stole my seed! Thank you so much! You are truly a hero worthy of the name."
+
+[[weenie.emote.action]]
+type = "AwardXP"
+order = 2
+extent = 1.0
+amount_64 = 10000
+hero_xp_64 = 0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+delay = 1.0
+extent = 1.0
+message = "If you are looking for more adventure friend - and you certainly seem to be good at it - you might want to peruse the rumors that Wilomine has at the bar. Or perhaps you should journey to Shoushi. I hear that there are many good people there who may need your help!"
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Hello, hello! May I buy you a drink? Oh ... no, I am out of pyreal again. I had forgotten. That is the danger of drowning your troubles, I suppose - you may forget the troubles in the drink, but you forget everything else as well!"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "My troubles? How kind of you to ask. I would be happy to tell you my troubles! You see, I am a farmer ... well, all right ... an aspiring farmer. I just know that I could be a good farmer if I could but get the seed in the ground. But drudges keep stealing my seed!"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+delay = 1.0
+extent = 1.0
+message = "If you could retrieve my seed bags for me - all three of them - and perhaps bring me the head of the dastardly drudge who is behind the theft, I will reward you well. You can find the drudges in their nearby Hideout; Wilomine at the bar has directions."
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "FlinralaItems"
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Hmmm? No, this isn't mine. Why don't you try asking Flinrala about it?"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "WorcerItems"
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "I believe that Worcer was looking for this! Why don't you try taking it to him?"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "ExplorerSocietyText"
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Flinrala is always talking about this type of thing. Why don't you show this to her?"

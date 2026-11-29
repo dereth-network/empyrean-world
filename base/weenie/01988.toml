@@ -1,0 +1,128 @@
+[[weenie]]
+class = 1988
+class_name = "wispdark"
+type = "Creature"
+
+[weenie.int]
+ItemType = 16
+CreatureType = 20
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 1
+Level = 17
+ArmorType = 0
+CombatMode = 2
+TargetingTactic = 3
+PhysicsState = 1032
+ShowableOnRadar = 4
+
+[weenie.bool]
+Stuck = true
+AiUsesMana = true
+IgnoreCollisions = false
+ReportCollisions = true
+Ethereal = false
+NoCorpse = true
+NeverFailCasting = true
+
+[weenie.float]
+HeartbeatInterval = 5.0
+HeartbeatTimestamp = 0.0
+HealthRate = 0.4
+StaminaRate = 5.0
+ManaRate = 1.0
+ArmorModVsSlash = 1.0
+ArmorModVsPierce = 1.0
+ArmorModVsBludgeon = 1.0
+ArmorModVsCold = 10.0
+ArmorModVsFire = 10.0
+ArmorModVsAcid = 10.0
+ArmorModVsElectric = 1.0
+VisualAwarenessRange = 25.0
+PowerupTime = 1.0
+ChargeSpeed = 1.0
+DefaultScale = 1.0
+ResistSlash = 1.0
+ResistPierce = 1.0
+ResistBludgeon = 1.0
+ResistFire = 0.3
+ResistCold = 0.0
+ResistAcid = 0.3
+ResistElectric = 0.8
+ResistHealthBoost = 1.0
+ResistStaminaDrain = 1.0
+ResistStaminaBoost = 1.0
+ResistManaDrain = 1.0
+ResistManaBoost = 1.0
+AiUseMagicDelay = 3.0
+ObviousRadarRange = 10.0
+FocusedProbability = 0.6
+ResistHealthDrain = 1.0
+
+[weenie.string]
+Name = "Dark Wisp"
+
+[weenie.did]
+Setup = 0x0200059D
+MotionTable = 0x09000031
+SoundTable = 0x20000049
+CombatTable = 0x3000001E
+Icon = 0x0600141A
+PhysicsEffectTable = 0x3400002A
+DeathTreasureType = 0x00002ED4
+
+[weenie.attribute]
+Strength = { init_level = 70 }
+Endurance = { init_level = 100 }
+Quickness = { init_level = 120 }
+Coordination = { init_level = 120 }
+Focus = { init_level = 100 }
+Self = { init_level = 100 }
+
+[weenie.vital]
+MaxHealth = { init_level = 20, current_level = 70 }
+MaxStamina = { init_level = 150, current_level = 250 }
+MaxMana = { init_level = 250, current_level = 350 }
+
+[weenie.skill]
+MeleeDefense = { sac = 3, init_level = 50, last_used_time = 320.02891607955837 }
+MissileDefense = { sac = 3, init_level = 122, last_used_time = 320.02891607955837 }
+UnarmedCombat = { sac = 3, init_level = 80, last_used_time = 320.02891607955837 }
+ArcaneLore = { sac = 2, init_level = 250, last_used_time = 320.02891607955837 }
+MagicDefense = { sac = 3, init_level = 93, last_used_time = 320.02891607955837 }
+Deception = { sac = 2, init_level = 100, last_used_time = 320.02891607955837 }
+Run = { sac = 2, last_used_time = 320.02891607955837 }
+CreatureEnchantment = { sac = 3, init_level = 233, last_used_time = 320.02891607955837 }
+ItemEnchantment = { sac = 3, init_level = 233, last_used_time = 320.02891607955837 }
+LifeMagic = { sac = 3, init_level = 233, last_used_time = 320.02891607955837 }
+WarMagic = { sac = 3, init_level = 233, last_used_time = 320.02891607955837 }
+
+[weenie.body_part]
+Head = { d_type = 8, d_val = 10, d_var = 0.5, base_armor = 20, bh = 1, hlf = 0.2, mlf = 0.2, llf = 0.2, hrf = 0.2, mrf = 0.2, lrf = 0.2, hlb = 0.2, mlb = 0.2, llb = 0.2, hrb = 0.2, mrb = 0.2, lrb = 0.2 }
+Torso = { d_type = 64, base_armor = 20, bh = 2, hlf = 0.4, mlf = 0.4, llf = 0.4, hrf = 0.4, mrf = 0.4, lrf = 0.4, hlb = 0.4, mlb = 0.4, llb = 0.4, hrb = 0.4, mrb = 0.4, lrb = 0.4 }
+Tail = { d_type = 64, d_val = 10, d_var = 0.75, base_armor = 20, bh = 2, hlf = 0.2, mlf = 0.2, llf = 0.2, hrf = 0.2, mrf = 0.2, lrf = 0.2, hlb = 0.2, mlb = 0.2, llb = 0.2, hrb = 0.2, mrb = 0.2, lrb = 0.2 }
+Wings = { d_type = 64, base_armor = 10, bh = 2, hlf = 0.2, mlf = 0.2, llf = 0.2, hrf = 0.2, mrf = 0.2, lrf = 0.2, hlb = 0.2, mlb = 0.2, llb = 0.2, hrb = 0.2, mrb = 0.2, lrb = 0.2 }
+
+[weenie.spell_book]
+72 = 2.3
+78 = 2.3
+174 = 2.017
+197 = 2.017
+221 = 2.017
+1159 = 2.1
+1174 = 2.017
+1198 = 2.017
+1222 = 2.017
+1240 = 2.067
+1252 = 2.067
+1263 = 2.067
+
+[[weenie.create_list]]
+destination_type = 9
+shade = 0.97
+
+[[weenie.event_filter]]
+event = 414
+
+[[weenie.event_filter]]
+event = 94

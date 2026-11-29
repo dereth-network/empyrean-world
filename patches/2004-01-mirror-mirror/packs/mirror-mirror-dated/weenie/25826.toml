@@ -1,0 +1,440 @@
+[[weenie]]
+class = 25826
+class_name = "honshutekada"
+type = "Creature"
+prov = { from = "source", source = "ACE-World-16PY", revision = "v0.8.8", note = "named in the notes of 2004-01-mirror-mirror (listed as new)" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 31
+ItemsCapacity = -1
+ContainersCapacity = -1
+Mass = 120
+ItemUseable = 32
+Level = 101
+ArmorType = 0
+PhysicsState = 6292504
+RadarBlipColor = 8
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+XpOverride = 7815
+
+[weenie.bool]
+Stuck = true
+AllowGive = true
+ReportCollisions = true
+Ethereal = false
+Attackable = false
+ReportCollisionsAsEnvironment = true
+AllowEdgeSlide = true
+AiImmobile = true
+
+[weenie.float]
+HeartbeatInterval = 5.0
+HeartbeatTimestamp = 0.0
+HealthRate = 0.16
+StaminaRate = 5.0
+ManaRate = 1.0
+ArmorModVsSlash = 0.9
+ArmorModVsPierce = 1.0
+ArmorModVsBludgeon = 1.1
+ArmorModVsCold = 0.4
+ArmorModVsFire = 0.4
+ArmorModVsAcid = 1.0
+ArmorModVsElectric = 0.6
+UseRadius = 3.0
+ResistSlash = 1.0
+ResistPierce = 1.0
+ResistBludgeon = 1.0
+ResistFire = 1.0
+ResistCold = 1.0
+ResistAcid = 1.0
+ResistElectric = 1.0
+ResistHealthBoost = 1.0
+ResistStaminaDrain = 1.0
+ResistStaminaBoost = 1.0
+ResistManaDrain = 1.0
+ResistManaBoost = 1.0
+ObviousRadarRange = 10.0
+ResistHealthDrain = 1.0
+
+[weenie.string]
+Name = "Honshu Takeda"
+Sex = "Male"
+HeritageGroup = "Sho"
+Template = "Adherent"
+
+[weenie.did]
+Setup = 0x02000001
+MotionTable = 0x09000001
+SoundTable = 0x20000001
+CombatTable = 0x30000000
+Icon = 0x06001036
+
+[weenie.attribute]
+Strength = { init_level = 260 }
+Endurance = { init_level = 200 }
+Quickness = { init_level = 240 }
+Coordination = { init_level = 260 }
+Focus = { init_level = 160 }
+Self = { init_level = 160 }
+
+[weenie.vital]
+MaxHealth = { init_level = 180, current_level = 280 }
+MaxStamina = { init_level = 200, current_level = 400 }
+MaxMana = { init_level = 140, current_level = 300 }
+
+[weenie.skill]
+MeleeDefense = { sac = 3, init_level = 200, last_used_time = 1670.4131674523287 }
+MissileDefense = { sac = 3, init_level = 200, last_used_time = 1670.4131674523287 }
+UnarmedCombat = { sac = 3, init_level = 220, last_used_time = 1670.4131674523287 }
+
+[weenie.body_part]
+Head = { d_type = 4, bh = 1, hlf = 0.33, hrf = 0.33, hlb = 0.33, hrb = 0.33 }
+Chest = { d_type = 4, bh = 2, hlf = 0.44, mlf = 0.17, hrf = 0.44, mrf = 0.17, hlb = 0.44, mlb = 0.17, hrb = 0.44, mrb = 0.17 }
+Abdomen = { d_type = 4, bh = 3, mlf = 0.17, mrf = 0.17, mlb = 0.17, mrb = 0.17 }
+UpperArm = { d_type = 4, bh = 1, hlf = 0.23, mlf = 0.03, hrf = 0.23, mrf = 0.03, hlb = 0.23, mlb = 0.03, hrb = 0.23, mrb = 0.03 }
+LowerArm = { d_type = 4, bh = 2, mlf = 0.3, mrf = 0.3, mlb = 0.3, mrb = 0.3 }
+Hand = { d_type = 4, d_val = 2, d_var = 0.75, bh = 2, mlf = 0.2, mrf = 0.2, mlb = 0.2, mrb = 0.2 }
+UpperLeg = { d_type = 4, bh = 3, mlf = 0.13, llf = 0.18, mrf = 0.13, lrf = 0.18, mlb = 0.13, llb = 0.18, mrb = 0.13, lrb = 0.18 }
+LowerLeg = { d_type = 4, bh = 3, llf = 0.6, lrf = 0.6, llb = 0.6, lrb = 0.6 }
+Foot = { d_type = 4, d_val = 2, d_var = 0.75, bh = 3, llf = 0.22, lrf = 0.22, llb = 0.22, lrb = 0.22 }
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 130
+palette = 2
+shade = 0.67
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 2604
+palette = 9
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 115
+palette = 4
+shade = 0.8
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 25814
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "These crystals must be laid into the Dragon's protective arms. Place them within the brazier. If you choose to use them alone, you can anoint them with the water I have given you, but you will not find completeness."
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 25821
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "This should placed atop the crystals that have been laid into the brazier that represents the Dragon's power. Place it atop the crystals and brazier. You can choose to anoint this stone with the water I have given you, but you will not find completeness."
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 25813
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "The brazier represents the power of the Dragon a shield and defense for the Unicorn and Firebird. You can place the crystals within the Brazier. If you so choose, you may alter this with the water I have given you, but you will not find completeness."
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 25822
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Anoint the combines pieces that represent the Dragon, Firebird and Unicorn to find a center for yourself. If you choose to anoint a single item you may release the magical properties within the item but you will still find yourself empty."
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 1
+extent = 1.0
+message = "EmptySoulComplete"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "EmptySoulComplete"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You have completed your journey. Allow time for the teachings to be set within your being. If within one month you are still without direction, follow my path again, and I shall teach the steps anew."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "EmptySoulShield"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You have done well to find the power of the Dragon."
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 1
+extent = 1.0
+message = "EmptySoulOrb"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "EmptySoulOrb"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You have done well to find the power of the Firebird."
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 1
+extent = 1.0
+message = "EmptySoulCrystal"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "EmptySoulCrystal"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You have traveled the same path as I, and learned the lessons of the great spirits. Now you must know how they fit together."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 2.0
+extent = 1.0
+message = "The base is the Dragon's power. The grace of the Unicorn must be spread within. The splendor of the Firebird can be placed atop the combination of strength and grace but...only with pure water that represents the four stones and the path of Jojii can you bring the object to life."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 2.0
+extent = 1.0
+message = "Here, take this."
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 3
+extent = 1.0
+motion = 0x430000F0
+
+[[weenie.emote.action]]
+type = "ForceMotion"
+order = 4
+extent = 1.0
+motion = 0x430000FC
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 5
+delay = 1.0
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "ForceMotion"
+order = 6
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "Give"
+order = 7
+delay = 2.0
+extent = 1.0
+destination_type = 0
+weenie_class_id = 25822
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 8
+delay = 2.0
+extent = 1.0
+message = "The water can be used to waken the combined spirit of the three, or to awaken the strength of just one. I would advise against waking just one. There is little that can be finished that is not complete."
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 9
+extent = 1.0
+message = "EmptySoulComplete"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 10
+extent = 1.0
+message = "EmptySoulZen"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "EmptySoulOrb@01"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You have done well to find the splendor of the Firebird."
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 1
+extent = 1.0
+message = "EmptySoulCrystal@01"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "EmptySoulCrystal@01"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You have done well to find the grace of the Unicorn. You need only find the Dragon's power."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "EmptySoulCrystal@02"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You have found the grace of the Unicorn. But you lack the splendor of the Firebird."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "EmptySoul"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You have not found your way upon the path. You must first find the grace of the Unicorn, the splendor of the Firebird and the power of the Dragon."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "EmptySoulCrystal@03"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You have found the grace of the Unicorn. But you lack the splendor of the Firebird or the power of the Dragon."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "EmptySoulComplete"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "EmptySoulShield"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "EmptySoulShield"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "EmptySoulOrb@01"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "EmptySoulCrystal@01"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You need to find the Dragon's power and the Firebird's Splendor."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "EmptySoulOrb"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "EmptySoulCrystal@02"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "EmptySoulCrystal@02"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You must now find the grace of the Unicorn and the splendor of the Firebird."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "EmptySoul"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "I have traveled far to reach this point, and still my journey only begins. Visit the adherent to Jojii in Tou-Tou to learn my tale."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "EmptySoulOrb@01"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "EmptySoulCrystal@03"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "EmptySoulCrystal@03"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "EmptySoul"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "EmptySoulCrystal"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You must now find the grace of the Unicorn and the splendor of the Firebird."

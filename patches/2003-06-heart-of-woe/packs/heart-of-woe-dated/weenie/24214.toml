@@ -1,0 +1,1595 @@
+[[weenie]]
+class = 24214
+class_name = "strongholdcollectortumerok"
+type = "Creature"
+prov = { from = "source", source = "ACE-World-16PY", revision = "v0.8.8", note = "named in the notes of 2003-06-heart-of-woe (listed as new)" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 57
+PaletteTemplate = 2
+ItemsCapacity = -1
+ContainersCapacity = -1
+Mass = 120
+ItemUseable = 32
+Level = 72
+ArmorType = 0
+PhysicsState = 6292504
+RadarBlipColor = 8
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+XpOverride = 4280
+
+[weenie.bool]
+Stuck = true
+AllowGive = true
+ReportCollisions = true
+Ethereal = false
+Attackable = false
+ReportCollisionsAsEnvironment = true
+AllowEdgeSlide = true
+AiImmobile = true
+
+[weenie.float]
+HeartbeatInterval = 5.0
+HeartbeatTimestamp = 0.0
+HealthRate = 0.16
+StaminaRate = 5.0
+ManaRate = 1.0
+Shade = 0.5
+ArmorModVsSlash = 0.9
+ArmorModVsPierce = 1.0
+ArmorModVsBludgeon = 1.1
+ArmorModVsCold = 0.4
+ArmorModVsFire = 0.4
+ArmorModVsAcid = 1.0
+ArmorModVsElectric = 0.6
+UseRadius = 3.0
+ResistSlash = 1.0
+ResistPierce = 1.0
+ResistBludgeon = 1.0
+ResistFire = 1.0
+ResistCold = 1.0
+ResistAcid = 1.0
+ResistElectric = 1.0
+ResistHealthBoost = 1.0
+ResistStaminaDrain = 1.0
+ResistStaminaBoost = 1.0
+ResistManaDrain = 1.0
+ResistManaBoost = 1.0
+ObviousRadarRange = 10.0
+ResistHealthDrain = 1.0
+
+[weenie.string]
+Name = "Aun Teverea"
+Template = "Trapper"
+
+[weenie.did]
+Setup = 0x02000A7D
+MotionTable = 0x09000001
+SoundTable = 0x20000013
+CombatTable = 0x3000000C
+PaletteBase = 0x04001140
+ClothingBase = 0x10000479
+Icon = 0x0600210C
+
+[weenie.attribute]
+Strength = { init_level = 150 }
+Endurance = { init_level = 200 }
+Quickness = { init_level = 150 }
+Coordination = { init_level = 120 }
+Focus = { init_level = 230 }
+Self = { init_level = 230 }
+
+[weenie.vital]
+MaxHealth = { init_level = 210, current_level = 310 }
+MaxStamina = { init_level = 350, current_level = 550 }
+MaxMana = { init_level = 300, current_level = 530 }
+
+[weenie.skill]
+MeleeDefense = { sac = 2, init_level = 1, last_used_time = 1532.9858384346385 }
+MissileDefense = { sac = 2, init_level = 1, last_used_time = 1532.9858384346385 }
+UnarmedCombat = { sac = 2, init_level = 1, last_used_time = 1532.9858384346385 }
+
+[weenie.body_part]
+Head = { d_type = 4, bh = 1, hlf = 0.33, hrf = 0.33, hlb = 0.33, hrb = 0.33 }
+Chest = { d_type = 4, bh = 2, hlf = 0.44, mlf = 0.17, hrf = 0.44, mrf = 0.17, hlb = 0.44, mlb = 0.17, hrb = 0.44, mrb = 0.17 }
+Abdomen = { d_type = 4, bh = 3, mlf = 0.17, mrf = 0.17, mlb = 0.17, mrb = 0.17 }
+UpperArm = { d_type = 4, bh = 1, hlf = 0.23, mlf = 0.03, hrf = 0.23, mrf = 0.03, hlb = 0.23, mlb = 0.03, hrb = 0.23, mrb = 0.03 }
+LowerArm = { d_type = 4, bh = 2, mlf = 0.3, mrf = 0.3, mlb = 0.3, mrb = 0.3 }
+Hand = { d_type = 4, d_val = 2, d_var = 0.75, bh = 2, mlf = 0.2, mrf = 0.2, mlb = 0.2, mrb = 0.2 }
+UpperLeg = { d_type = 4, bh = 3, mlf = 0.13, llf = 0.18, mrf = 0.13, lrf = 0.18, mlb = 0.13, llb = 0.18, mrb = 0.13, lrb = 0.18 }
+LowerLeg = { d_type = 4, bh = 3, llf = 0.6, lrf = 0.6, llb = 0.6, lrb = 0.6 }
+Foot = { d_type = 4, d_val = 2, d_var = 0.75, bh = 3, llf = 0.22, lrf = 0.22, llb = 0.22, lrb = 0.22 }
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 24210
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Try giving that to the Human my friend."
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 24209
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Try giving that to the Lugian my friend."
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 21034
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "I'm sorry, I'm not in charge of collecting that type of material. Try seeing if the other collectors, Kreavon or Caelis Renning, need any of that."
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 21035
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "I'm sorry, I'm not in charge of collecting that type of material. Try seeing if the other collectors, Kreavon or Caelis Renning, need any of that."
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 21036
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "I'm sorry, I'm not in charge of collecting that type of material. Try seeing if the other collectors, Kreavon or Caelis Renning, need any of that."
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 21037
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "I'm sorry, I'm not in charge of collecting that type of material. Try seeing if the other collectors, Kreavon or Caelis Renning, need any of that."
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 21038
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "I'm sorry, I'm not in charge of collecting that type of material. Try seeing if the other collectors, Kreavon or Caelis Renning, need any of that."
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 21039
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "I'm sorry, I'm not in charge of collecting that type of material. Try seeing if the other collectors, Kreavon or Caelis Renning, need any of that."
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 21040
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "I'm sorry, I'm not in charge of collecting that type of material. Try seeing if the other collectors, Kreavon or Caelis Renning, need any of that."
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 21041
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "I'm sorry, I'm not in charge of collecting that type of material. Try seeing if the other collectors, Kreavon or Caelis Renning, need any of that."
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 21043
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "I'm sorry, I'm not in charge of collecting that type of material. Try seeing if the other collectors, Kreavon or Caelis Renning, need any of that."
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 21044
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "I'm sorry, I'm not in charge of collecting that type of material. Try seeing if the other collectors, Kreavon or Caelis Renning, need any of that."
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 21046
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "I'm sorry, I'm not in charge of collecting that type of material. Try seeing if the other collectors, Kreavon or Caelis Renning, need any of that."
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 21048
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "I'm sorry, I'm not in charge of collecting that type of material. Try seeing if the other collectors, Kreavon or Caelis Renning, need any of that."
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 21049
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "I'm sorry, I'm not in charge of collecting that type of material. Try seeing if the other collectors, Kreavon or Caelis Renning, need any of that."
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 21050
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "I'm sorry, I'm not in charge of collecting that type of material. Try seeing if the other collectors, Kreavon or Caelis Renning, need any of that."
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 21051
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "I'm sorry, I'm not in charge of collecting that type of material. Try seeing if the other collectors, Kreavon or Caelis Renning, need any of that."
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 21053
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "I'm sorry, I'm not in charge of collecting that type of material. Try seeing if the other collectors, Kreavon or Caelis Renning, need any of that."
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 21054
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "I'm sorry, I'm not in charge of collecting that type of material. Try seeing if the other collectors, Kreavon or Caelis Renning, need any of that."
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 21056
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "I'm sorry, I'm not in charge of collecting that type of material. Try seeing if the other collectors, Kreavon or Caelis Renning, need any of that."
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 21057
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "I'm sorry, I'm not in charge of collecting that type of material. Try seeing if the other collectors, Kreavon or Caelis Renning, need any of that."
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 21058
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "I'm sorry, I'm not in charge of collecting that type of material. Try seeing if the other collectors, Kreavon or Caelis Renning, need any of that."
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 21065
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "I'm sorry, I'm not in charge of collecting that type of material. Try seeing if the other collectors, Kreavon or Caelis Renning, need any of that."
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 21066
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "I'm sorry, I'm not in charge of collecting that type of material. Try seeing if the other collectors, Kreavon or Caelis Renning, need any of that."
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 21069
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "I'm sorry, I'm not in charge of collecting that type of material. Try seeing if the other collectors, Kreavon or Caelis Renning, need any of that."
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 21070
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "I'm sorry, I'm not in charge of collecting that type of material. Try seeing if the other collectors, Kreavon or Caelis Renning, need any of that."
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 21071
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "I'm sorry, I'm not in charge of collecting that type of material. Try seeing if the other collectors, Kreavon or Caelis Renning, need any of that."
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 21072
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "I'm sorry, I'm not in charge of collecting that type of material. Try seeing if the other collectors, Kreavon or Caelis Renning, need any of that."
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 21074
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "I'm sorry, I'm not in charge of collecting that type of material. Try seeing if the other collectors, Kreavon or Caelis Renning, need any of that."
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 21075
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "I'm sorry, I'm not in charge of collecting that type of material. Try seeing if the other collectors, Kreavon or Caelis Renning, need any of that."
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 21079
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "I'm sorry, I'm not in charge of collecting that type of material. Try seeing if the other collectors, Kreavon or Caelis Renning, need any of that."
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 21081
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "I'm sorry, I'm not in charge of collecting that type of material. Try seeing if the other collectors, Kreavon or Caelis Renning, need any of that."
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 21082
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "I'm sorry, I'm not in charge of collecting that type of material. Try seeing if the other collectors, Kreavon or Caelis Renning, need any of that."
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 21083
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "I'm sorry, I'm not in charge of collecting that type of material. Try seeing if the other collectors, Kreavon or Caelis Renning, need any of that."
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 21084
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "I'm sorry, I'm not in charge of collecting that type of material. Try seeing if the other collectors, Kreavon or Caelis Renning, need any of that."
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 21085
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "I'm sorry, I'm not in charge of collecting that type of material. Try seeing if the other collectors, Kreavon or Caelis Renning, need any of that."
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 21086
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "I'm sorry, I'm not in charge of collecting that type of material. Try seeing if the other collectors, Kreavon or Caelis Renning, need any of that."
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 21087
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "I'm sorry, I'm not in charge of collecting that type of material. Try seeing if the other collectors, Kreavon or Caelis Renning, need any of that."
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 21088
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "I'm sorry, I'm not in charge of collecting that type of material. Try seeing if the other collectors, Kreavon or Caelis Renning, need any of that."
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 21089
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "I'm sorry, I'm not in charge of collecting that type of material. Try seeing if the other collectors, Kreavon or Caelis Renning, need any of that."
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 20980
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "I'm sorry, I'm not in charge of collecting that type of material. Try seeing if the other collectors, Kreavon or Caelis Renning, need any of that."
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 20983
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "I'm sorry, I'm not in charge of collecting that type of material. Try seeing if the other collectors, Kreavon or Caelis Renning, need any of that."
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 20985
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "I'm sorry, I'm not in charge of collecting that type of material. Try seeing if the other collectors, Kreavon or Caelis Renning, need any of that."
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 21047
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "I'm sorry, I'm not in charge of collecting that type of material. Try seeing if the other collectors, Kreavon or Caelis Renning, need any of that."
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 21055
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "I'm sorry, I'm not in charge of collecting that type of material. Try seeing if the other collectors, Kreavon or Caelis Renning, need any of that."
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 21060
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "I'm sorry, I'm not in charge of collecting that type of material. Try seeing if the other collectors, Kreavon or Caelis Renning, need any of that."
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 21061
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "I'm sorry, I'm not in charge of collecting that type of material. Try seeing if the other collectors, Kreavon or Caelis Renning, need any of that."
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 21062
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "I'm sorry, I'm not in charge of collecting that type of material. Try seeing if the other collectors, Kreavon or Caelis Renning, need any of that."
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 21063
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "I'm sorry, I'm not in charge of collecting that type of material. Try seeing if the other collectors, Kreavon or Caelis Renning, need any of that."
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 21064
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "I'm sorry, I'm not in charge of collecting that type of material. Try seeing if the other collectors, Kreavon or Caelis Renning, need any of that."
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 21067
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "I'm sorry, I'm not in charge of collecting that type of material. Try seeing if the other collectors, Kreavon or Caelis Renning, need any of that."
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 21073
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "I'm sorry, I'm not in charge of collecting that type of material. Try seeing if the other collectors, Kreavon or Caelis Renning, need any of that."
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 21078
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "I'm sorry, I'm not in charge of collecting that type of material. Try seeing if the other collectors, Kreavon or Caelis Renning, need any of that."
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 21042
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "I'm sorry, I'm not in charge of collecting that type of material. Try seeing if the other collectors, Kreavon or Caelis Renning, need any of that."
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 20982
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "I'm sorry, I'm not in charge of collecting that type of material. Try seeing if the other collectors, Kreavon or Caelis Renning, need any of that."
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 21045
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "I'm sorry, I'm not in charge of collecting that type of material. Try seeing if the other collectors, Kreavon or Caelis Renning, need any of that."
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 20984
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "I'm sorry, I'm not in charge of collecting that type of material. Try seeing if the other collectors, Kreavon or Caelis Renning, need any of that."
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 20986
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "I'm sorry, I'm not in charge of collecting that type of material. Try seeing if the other collectors, Kreavon or Caelis Renning, need any of that."
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 21068
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "I'm sorry, I'm not in charge of collecting that type of material. Try seeing if the other collectors, Kreavon or Caelis Renning, need any of that."
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 20993
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "I'm sorry, I'm not in charge of collecting that type of material. Try seeing if the other collectors, Kreavon or Caelis Renning, need any of that."
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 21077
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "I'm sorry, I'm not in charge of collecting that type of material. Try seeing if the other collectors, Kreavon or Caelis Renning, need any of that."
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 20990
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "I'm sorry, I'm not in charge of collecting that type of material. Try seeing if the other collectors, Kreavon or Caelis Renning, need any of that."
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 21080
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "I'm sorry, I'm not in charge of collecting that type of material. Try seeing if the other collectors, Kreavon or Caelis Renning, need any of that."
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 20989
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "I'm sorry, I'm not in charge of collecting that type of material. Try seeing if the other collectors, Kreavon or Caelis Renning, need any of that."
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 24211
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "You should be proud not so many are skilled Trappers like you."
+
+[[weenie.emote.action]]
+type = "AddCharacterTitle"
+order = 2
+extent = 1.0
+amount = 0
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 20981
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 1
+extent = 1.0
+message = "StrongholdBuilderComplete"
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 21052
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 1
+extent = 1.0
+message = "StrongholdBuilderComplete"
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 20991
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 1
+extent = 1.0
+message = "StrongholdBuilderComplete"
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 21059
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 1
+extent = 1.0
+message = "StrongholdBuilderComplete"
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 20987
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 1
+extent = 1.0
+message = "StrongholdBuilderComplete"
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 20992
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 1
+extent = 1.0
+message = "StrongholdBuilderComplete"
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 21076
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 1
+extent = 1.0
+message = "StrongholdBuilderComplete"
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 20994
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 1
+extent = 1.0
+message = "StrongholdBuilderComplete"
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 20995
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 1
+extent = 1.0
+message = "StrongholdBuilderComplete"
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+order = 1
+extent = 1.0
+message = "StrongholdTumerokBuilder@FirstTime"
+min = 0
+max = 0
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "StrongholdTumerokBuilder@FirstTime"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Hello Isparian, my name is Aun Teverea.  All Tumeroks in the xuta of Aun Hareltah have been invited to join the new alliance."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 3.0
+extent = 1.0
+message = "We are assigned to this outpost near Wai Jhou, to collect building materials for the continued upkeep of Candeth Keep, the South Direlands stronghold. I will accept all types of cloth and hide that you can afford to donate to the cause.  Large or small, your donations will be treated equally."
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 2
+extent = 1.0
+message = "TalkedToBuilder"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TalkedToBuilder"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "StrongholdBuilder@Use1"
+min = 0
+max = 49
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "StrongholdBuilder@Use1"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Would you care to provide us with more materials? I accept all types of salvaged hide and cloth that you can afford to donate to the cause."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "StrongholdBuilder@Use2"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Welcome back, your continued help is most welcome! Any salvaged hide and cloth you can donate is greatly appreciated."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "StrongholdBuilderComplete"
+
+[[weenie.emote.action]]
+type = "IncrementQuest"
+extent = 1.0
+message = "StrongholdTumerokBuilder"
+amount = 1
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+order = 1
+extent = 1.0
+message = "StrongholdTumerokBuilder@1"
+min = 0
+max = 49
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "StrongholdTumerokBuilder@1"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Thank you friend.  It takes many skins to build the tents and lean-to's we Tumeroks use in Candeth Keep."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "StrongholdTumerokBuilder@2"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You are off to a very good start. Yet, building materials are still in short supply. Please continue to bring me what you can.  If only Wharu had a salvageable hide..."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "StrongholdTumerokBuilder@3"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Ah, more materials for the stronghold.  The reedshark, the armoredillo, and even the auroch have provided us the resources needed to survive in these harsh lands."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "StrongholdTumerokBuilder@4"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You have given me one-half the hide and cloth materials that I would ask of you. The residents of Candeth Keep shall know you by your name and your deeds."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "StrongholdTumerokBuilder@5"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Tell Many of the hide and cloth materials you have donated are now being cut and prepared for transport to Candeth Keep. With the harsh conditions and powerful creatures in the South Dires they can always use the new material supplies.  Your efforts shall be rewarded."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "StrongholdTumerokBuilder@6"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You have given much to help the alliance.  More materials are still needed, but rest assured you have donated the bulk of the quota set forth by the alliance council."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "StrongholdTumerokBuilder@7"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "The storehouses are beginning to fill with the materials you and the others have generously given to the cause.  We now have enough materials to make another delivery to Candeth Keep, but we will surely need more to maintain our stronghold."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "StrongholdBuilder@Reward"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+extent = 1.0
+message = "StrongholdBuilderComplete"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "You have given one-half the resources of which the alliance is seeking from each member.  It is people like you who will be considered the true founders of Candeth Keep.  The alliance has allocated a symbolic gift for all of those who show dedication to the project."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 2
+delay = 3.0
+extent = 1.0
+destination_type = 0
+weenie_class_id = 24208
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "StrongholdTumerokBuilder@FirstTime"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "TalkedToBuilder"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "TalkedToBuilder"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Hello Isparian, my name is Aun Teverea.  All Tumeroks in the xuta of Aun Hareltah have been invited to join the new alliance."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 3.0
+extent = 1.0
+message = "We are assigned to this outpost near Wai Jhou, to collect building materials for the continued upkeep of Candeth Keep, the South Direlands stronghold. I will accept all types of cloth and hide that you can afford to donate to the cause.  Large or small, your donations will be treated equally."
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 2
+extent = 1.0
+message = "TalkedToBuilder"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "StrongholdBuilder@Use1"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "StrongholdBuilder@Use2"
+min = 50
+max = 99
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "StrongholdBuilder@Use2"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You have helped us greatly. You can be sure that your efforts in continuing to provide materials for Candeth Keep will not go unrewarded."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "StrongholdBuilderComplete"
+
+[[weenie.emote.action]]
+type = "IncrementQuest"
+extent = 1.0
+message = "StrongholdBuilder"
+amount = 1
+
+[[weenie.emote.action]]
+type = "IncrementQuest"
+order = 1
+extent = 1.0
+message = "StrongholdTumerokBuilder"
+amount = 1
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+order = 2
+extent = 1.0
+message = "StrongholdBuilder@Reward"
+min = 100
+max = 100
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "StrongholdTumerokBuilder@1"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "StrongholdTumerokBuilder@2"
+min = 50
+max = 50
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "StrongholdTumerokBuilder@2"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "StrongholdTumerokBuilder@3"
+min = 51
+max = 99
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "StrongholdTumerokBuilder@3"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "StrongholdTumerokBuilder@4"
+min = 100
+max = 100
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "StrongholdTumerokBuilder@4"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "StrongholdTumerokBuilder@5"
+min = 101
+max = 149
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "StrongholdTumerokBuilder@5"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "StrongholdTumerokBuilder@6"
+min = 150
+max = 150
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "StrongholdTumerokBuilder@6"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "StrongholdTumerokBuilder@7"
+min = 151
+max = 199
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "StrongholdTumerokBuilder@7"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "StrongholdTumerokBuilder@8"
+min = 200
+max = 200
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "StrongholdTumerokBuilder@8"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You have given more than enough materials my friend. Perhaps the other collectors still require other materials."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "StrongholdBuilder@Reward"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "StrongholdTumerokBuilder@1"
+min = 0
+max = 49

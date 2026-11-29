@@ -1,0 +1,706 @@
+[[weenie]]
+class = 9544
+class_name = "bestowercollectoralu"
+type = "Creature"
+prov = { from = "source", source = "ACE-World-16PY", revision = "v0.8.8", note = "dated by wcid, window 2001-05-the-changing-of-the-ways: confidence one-patch" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 31
+ItemsCapacity = -1
+ContainersCapacity = -1
+Mass = 120
+ItemUseable = 32
+Level = 5
+ArmorType = 0
+PhysicsState = 6292504
+RadarBlipColor = 8
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+XpOverride = 154
+
+[weenie.bool]
+Stuck = true
+AllowGive = true
+ReportCollisions = true
+Ethereal = false
+Attackable = false
+ReportCollisionsAsEnvironment = true
+AllowEdgeSlide = true
+AiImmobile = true
+
+[weenie.float]
+HeartbeatInterval = 5.0
+HeartbeatTimestamp = 0.0
+HealthRate = 0.16
+StaminaRate = 5.0
+ManaRate = 1.0
+ArmorModVsSlash = 0.9
+ArmorModVsPierce = 1.0
+ArmorModVsBludgeon = 1.1
+ArmorModVsCold = 0.4
+ArmorModVsFire = 0.4
+ArmorModVsAcid = 1.0
+ArmorModVsElectric = 0.6
+UseRadius = 3.0
+ResistSlash = 1.0
+ResistPierce = 1.0
+ResistBludgeon = 1.0
+ResistFire = 1.0
+ResistCold = 1.0
+ResistAcid = 1.0
+ResistElectric = 1.0
+ResistHealthBoost = 1.0
+ResistStaminaDrain = 1.0
+ResistStaminaBoost = 1.0
+ResistManaDrain = 1.0
+ResistManaBoost = 1.0
+ObviousRadarRange = 10.0
+ResistHealthDrain = 1.0
+
+[weenie.string]
+Name = "Eluard the Namer"
+Sex = "Female"
+HeritageGroup = "Aluvian"
+Template = "Bestower Examiner"
+
+[weenie.did]
+Setup = 0x0200004E
+MotionTable = 0x09000001
+SoundTable = 0x20000002
+CombatTable = 0x30000000
+Icon = 0x06001036
+
+[weenie.attribute]
+Strength = { init_level = 70 }
+Endurance = { init_level = 70 }
+Quickness = { init_level = 60 }
+Coordination = { init_level = 65 }
+Focus = { init_level = 50 }
+Self = { init_level = 50 }
+
+[weenie.vital]
+MaxHealth = { init_level = 75, current_level = 110 }
+MaxStamina = { init_level = 110, current_level = 180 }
+MaxMana = { init_level = 55, current_level = 105 }
+
+[weenie.skill]
+MeleeDefense = { sac = 2, init_level = 1, last_used_time = 647.2884168236769 }
+MissileDefense = { sac = 2, init_level = 1, last_used_time = 647.2884168236769 }
+UnarmedCombat = { sac = 2, init_level = 1, last_used_time = 647.2884168236769 }
+
+[weenie.body_part]
+Head = { d_type = 4, bh = 1, hlf = 0.33, hrf = 0.33, hlb = 0.33, hrb = 0.33 }
+Chest = { d_type = 4, bh = 2, hlf = 0.44, mlf = 0.17, hrf = 0.44, mrf = 0.17, hlb = 0.44, mlb = 0.17, hrb = 0.44, mrb = 0.17 }
+Abdomen = { d_type = 4, bh = 3, mlf = 0.17, mrf = 0.17, mlb = 0.17, mrb = 0.17 }
+UpperArm = { d_type = 4, bh = 1, hlf = 0.23, mlf = 0.03, hrf = 0.23, mrf = 0.03, hlb = 0.23, mlb = 0.03, hrb = 0.23, mrb = 0.03 }
+LowerArm = { d_type = 4, bh = 2, mlf = 0.3, mrf = 0.3, mlb = 0.3, mrb = 0.3 }
+Hand = { d_type = 4, d_val = 2, d_var = 0.75, bh = 2, mlf = 0.2, mrf = 0.2, mlb = 0.2, mrb = 0.2 }
+UpperLeg = { d_type = 4, bh = 3, mlf = 0.13, llf = 0.18, mrf = 0.13, lrf = 0.18, mlb = 0.13, llb = 0.18, mrb = 0.13, lrb = 0.18 }
+LowerLeg = { d_type = 4, bh = 3, llf = 0.6, lrf = 0.6, llb = 0.6, lrb = 0.6 }
+Foot = { d_type = 4, d_val = 2, d_var = 0.75, bh = 3, llf = 0.22, lrf = 0.22, llb = 0.22, lrb = 0.22 }
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 130
+palette = 2
+shade = 0.8
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 127
+palette = 9
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 7897
+palette = 9
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 118
+palette = 13
+shade = 0.6
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.001
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Say"
+extent = 20.0
+message = "What is in a name other than the significance we give it?"
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 9567
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Congratulations!"
+
+[[weenie.emote.action]]
+type = "LocalBroadcast"
+order = 2
+message = "Hear ye, hear ye!  %s has proven worthy of the appellation, Sharpshooter!"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 3
+extent = 1.0
+message = "BestowerBow1"
+
+[[weenie.emote.action]]
+type = "AddCharacterTitle"
+order = 4
+extent = 1.0
+amount = 0
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 9580
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Congratulations!"
+
+[[weenie.emote.action]]
+type = "LocalBroadcast"
+order = 2
+message = "Hear ye, hear ye!  %s has proven worthy of the appellation, Sniper!"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 3
+extent = 1.0
+message = "BestowerXBow1"
+
+[[weenie.emote.action]]
+type = "AddCharacterTitle"
+order = 4
+extent = 1.0
+amount = 0
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 9577
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Congratulations!"
+
+[[weenie.emote.action]]
+type = "LocalBroadcast"
+order = 2
+message = "Hear ye, hear ye!  %s has proven worthy of the appellation, Ballisteer!"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 3
+extent = 1.0
+message = "BestowerThrownWeapons1"
+
+[[weenie.emote.action]]
+type = "AddCharacterTitle"
+order = 4
+extent = 1.0
+amount = 0
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 9566
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Congratulations!"
+
+[[weenie.emote.action]]
+type = "LocalBroadcast"
+order = 2
+message = "Hear ye, hear ye!  %s has proven worthy of the appellation, Axe Warrior!"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 3
+extent = 1.0
+message = "BestowerAxe1"
+
+[[weenie.emote.action]]
+type = "AddCharacterTitle"
+order = 4
+extent = 1.0
+amount = 0
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 9618
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Congratulations!"
+
+[[weenie.emote.action]]
+type = "LocalBroadcast"
+order = 2
+message = "Hear ye, hear ye!  %s has proven worthy of the appellation, Dagger Fighter!"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 3
+extent = 1.0
+message = "BestowerDagger1"
+
+[[weenie.emote.action]]
+type = "AddCharacterTitle"
+order = 4
+extent = 1.0
+amount = 0
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 9573
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Congratulations!"
+
+[[weenie.emote.action]]
+type = "LocalBroadcast"
+order = 2
+message = "Hear ye, hear ye!  %s has proven worthy of the appellation, Mace Warrior!"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 3
+extent = 1.0
+message = "BestowerMace1"
+
+[[weenie.emote.action]]
+type = "AddCharacterTitle"
+order = 4
+extent = 1.0
+amount = 0
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 9574
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Congratulations!"
+
+[[weenie.emote.action]]
+type = "LocalBroadcast"
+order = 2
+message = "Hear ye, hear ye!  %s has proven worthy of the appellation, Spear Warrior!"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 3
+extent = 1.0
+message = "BestowerSpear1"
+
+[[weenie.emote.action]]
+type = "AddCharacterTitle"
+order = 4
+extent = 1.0
+amount = 0
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 9575
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Congratulations!"
+
+[[weenie.emote.action]]
+type = "LocalBroadcast"
+order = 2
+message = "Hear ye, hear ye!  %s has proven worthy of the appellation, Staff Warrior!"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 3
+extent = 1.0
+message = "BestowerStaff1"
+
+[[weenie.emote.action]]
+type = "AddCharacterTitle"
+order = 4
+extent = 1.0
+amount = 0
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 9576
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Congratulations!"
+
+[[weenie.emote.action]]
+type = "LocalBroadcast"
+order = 2
+message = "Hear ye, hear ye!  %s has proven worthy of the appellation, Swordfighter!"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 3
+extent = 1.0
+message = "BestowerSword1"
+
+[[weenie.emote.action]]
+type = "AddCharacterTitle"
+order = 4
+extent = 1.0
+amount = 0
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 9578
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Congratulations!"
+
+[[weenie.emote.action]]
+type = "LocalBroadcast"
+order = 2
+message = "Hear ye, hear ye!  %s has proven worthy of the appellation, Unarmed Brawler!"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 3
+extent = 1.0
+message = "BestowerUnarmed1"
+
+[[weenie.emote.action]]
+type = "AddCharacterTitle"
+order = 4
+extent = 1.0
+amount = 0
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 9565
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Congratulations!"
+
+[[weenie.emote.action]]
+type = "LocalBroadcast"
+order = 2
+message = "Hear ye, hear ye!  %s has proven worthy of the appellation, Apothecary!"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 3
+extent = 1.0
+message = "BestowerAlchemy1"
+
+[[weenie.emote.action]]
+type = "AddCharacterTitle"
+order = 4
+extent = 1.0
+amount = 0
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 9568
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Congratulations!"
+
+[[weenie.emote.action]]
+type = "LocalBroadcast"
+order = 2
+message = "Hear ye, hear ye!  %s has proven worthy of the appellation, Chef!"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 3
+extent = 1.0
+message = "BestowerCooking1"
+
+[[weenie.emote.action]]
+type = "AddCharacterTitle"
+order = 4
+extent = 1.0
+amount = 0
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 9570
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Congratulations!"
+
+[[weenie.emote.action]]
+type = "LocalBroadcast"
+order = 2
+message = "Hear ye, hear ye!  %s has proven worthy of the appellation, Fletcher!"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 3
+extent = 1.0
+message = "BestowerFletching1"
+
+[[weenie.emote.action]]
+type = "AddCharacterTitle"
+order = 4
+extent = 1.0
+amount = 0
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 9579
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Congratulations!"
+
+[[weenie.emote.action]]
+type = "LocalBroadcast"
+order = 2
+message = "Hear ye, hear ye!  %s has proven worthy of the appellation, War Adept!"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 3
+extent = 1.0
+message = "BestowerWar1"
+
+[[weenie.emote.action]]
+type = "AddCharacterTitle"
+order = 4
+extent = 1.0
+amount = 0
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 9572
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Congratulations!"
+
+[[weenie.emote.action]]
+type = "LocalBroadcast"
+order = 2
+message = "Hear ye, hear ye!  %s has proven worthy of the appellation, Life Adept!"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 3
+extent = 1.0
+message = "BestowerLife1"
+
+[[weenie.emote.action]]
+type = "AddCharacterTitle"
+order = 4
+extent = 1.0
+amount = 0
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 9571
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Congratulations!"
+
+[[weenie.emote.action]]
+type = "LocalBroadcast"
+order = 2
+message = "Hear ye, hear ye!  %s has proven worthy of the appellation, Item Adept!"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 3
+extent = 1.0
+message = "BestowerItem1"
+
+[[weenie.emote.action]]
+type = "AddCharacterTitle"
+order = 4
+extent = 1.0
+amount = 0
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 9569
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Congratulations!"
+
+[[weenie.emote.action]]
+type = "LocalBroadcast"
+order = 2
+message = "Hear ye, hear ye!  %s has proven worthy of the appellation, Creature Adept!"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 3
+extent = 1.0
+message = "BestowerCreature1"
+
+[[weenie.emote.action]]
+type = "AddCharacterTitle"
+order = 4
+extent = 1.0
+amount = 0
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 2
+delay = 1.0
+extent = 1.0
+motion = 0x1300008A
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+delay = 1.0
+extent = 1.0
+message = "Welcome to the Aluvian branch of the Bestowers' Guild.  We have chartered ourselves to bestow titles upon worthy applicants.  My assistant Caranis sells instructions and skill puzzle pieces.  On the other side of the room, you can find the base piece for the skill puzzle.  But you may only attempt the test once per day, and you may only hold one title at a time."

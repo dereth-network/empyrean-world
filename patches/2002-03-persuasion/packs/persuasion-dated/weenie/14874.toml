@@ -1,0 +1,209 @@
+[[weenie]]
+class = 14874
+class_name = "olthoiaugmentedhollow"
+type = "Creature"
+prov = { from = "source", source = "ACE-World-16PY", revision = "v0.8.8", note = "named in the notes of 2002-03-persuasion (listed as new)" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 1
+PaletteTemplate = 20
+ItemsCapacity = -1
+ContainersCapacity = -1
+Mass = 8000
+ItemUseable = 1
+Level = 95
+ArmorType = 0
+CombatMode = 2
+TargetingTactic = 13
+FriendType = 19
+PhysicsState = 1032
+ShowableOnRadar = 2
+AiOptions = 1
+XpOverride = 29843
+
+[weenie.bool]
+Stuck = true
+IgnoreCollisions = false
+ReportCollisions = true
+Ethereal = false
+IgnoreMagicResist = true
+IgnoreMagicArmor = true
+
+[weenie.float]
+HeartbeatInterval = 5.0
+HeartbeatTimestamp = 0.0
+HealthRate = 10.0
+StaminaRate = 4.0
+ManaRate = 2.0
+Shade = 0.5
+ArmorModVsSlash = 0.9
+ArmorModVsPierce = 0.9
+ArmorModVsBludgeon = 0.9
+ArmorModVsCold = 0.9
+ArmorModVsFire = 1.1
+ArmorModVsAcid = 1.1
+ArmorModVsElectric = 1.2
+VisualAwarenessRange = 24.0
+PowerupTime = 1.0
+ChargeSpeed = 1.0
+ResistSlash = 0.7
+ResistPierce = 0.75
+ResistBludgeon = 1.0
+ResistFire = 0.55
+ResistCold = 0.75
+ResistAcid = 0.55
+ResistElectric = 0.4
+ResistHealthBoost = 1.0
+ResistStaminaDrain = 0.05
+ResistStaminaBoost = 1.0
+ResistManaDrain = 0.05
+ResistManaBoost = 1.0
+Translucency = 0.25
+ObviousRadarRange = 10.0
+FocusedProbability = 0.6
+ResistHealthDrain = 0.05
+
+[weenie.string]
+Name = "Augmented Olthoi"
+
+[weenie.did]
+Setup = 0x02000C53
+MotionTable = 0x09000002
+SoundTable = 0x2000000D
+CombatTable = 0x3000001B
+PaletteBase = 0x04001114
+ClothingBase = 0x10000313
+Icon = 0x060010E7
+PhysicsEffectTable = 0x34000021
+PhysicsScript = 0x00000057
+DeathTreasureType = 0x000001C0
+
+[weenie.attribute]
+Strength = { init_level = 320 }
+Endurance = { init_level = 320 }
+Quickness = { init_level = 220 }
+Coordination = { init_level = 240 }
+Focus = { init_level = 10 }
+Self = { init_level = 10 }
+
+[weenie.vital]
+MaxHealth = { init_level = 220, current_level = 380 }
+MaxStamina = { init_level = 240, current_level = 560 }
+MaxMana = { init_level = 10, current_level = 20 }
+
+[weenie.skill]
+MeleeDefense = { sac = 3, init_level = 305, last_used_time = 912.1733331378342 }
+MissileDefense = { sac = 3, init_level = 370, last_used_time = 912.1733331378342 }
+UnarmedCombat = { sac = 3, init_level = 230, last_used_time = 912.1733331378342 }
+MagicDefense = { sac = 3, init_level = 340, last_used_time = 912.1733331378342 }
+Deception = { sac = 3, init_level = 100, last_used_time = 912.1733331378342 }
+Jump = { sac = 2, init_level = 200, last_used_time = 912.1733331378342 }
+Run = { sac = 3, init_level = 50, last_used_time = 912.1733331378342 }
+
+[weenie.body_part]
+Head = { d_type = 2, d_val = 5, base_armor = 50, armor_vs_slash = 45, armor_vs_pierce = 45, armor_vs_bludgeon = 45, armor_vs_cold = 45, armor_vs_fire = 55, armor_vs_acid = 55, armor_vs_electric = 60, bh = 2, hlf = 0.5, mlf = 0.4, llf = 0.45, hrf = 0.5, mrf = 0.4, lrf = 0.45, hlb = 0.5, mlb = 0.4, llb = 0.45, hrb = 0.5, mrb = 0.4, lrb = 0.45 }
+Arm = { d_type = 2, d_val = 20, d_var = 0.5, base_armor = 50, armor_vs_slash = 45, armor_vs_pierce = 45, armor_vs_bludgeon = 45, armor_vs_cold = 45, armor_vs_fire = 55, armor_vs_acid = 55, armor_vs_electric = 60, bh = 2, mlf = 0.2, llf = 0.1, mrf = 0.2, lrf = 0.1, mlb = 0.2, llb = 0.1, mrb = 0.2, lrb = 0.1 }
+Leg = { d_type = 2, d_val = 20, base_armor = 50, armor_vs_slash = 45, armor_vs_pierce = 45, armor_vs_bludgeon = 45, armor_vs_cold = 45, armor_vs_fire = 55, armor_vs_acid = 55, armor_vs_electric = 60, bh = 3, mlf = 0.2, llf = 0.45, mrf = 0.2, lrf = 0.45, mlb = 0.2, llb = 0.45, mrb = 0.2, lrb = 0.45 }
+Claw = { d_type = 2, d_val = 20, d_var = 0.75, base_armor = 50, armor_vs_slash = 45, armor_vs_pierce = 45, armor_vs_bludgeon = 45, armor_vs_cold = 45, armor_vs_fire = 55, armor_vs_acid = 55, armor_vs_electric = 60, bh = 2, hlf = 0.5, mlf = 0.2, hrf = 0.5, mrf = 0.2, hlb = 0.5, mlb = 0.2, hrb = 0.5, mrb = 0.2 }
+Breath = { d_type = 64, d_val = 20, d_var = 0.5 }
+
+[[weenie.create_list]]
+destination_type = 9
+weenie_class_id = 9292
+shade = 0.01
+
+[[weenie.create_list]]
+destination_type = 9
+shade = 0.99
+
+[[weenie.create_list]]
+destination_type = 9
+weenie_class_id = 6876
+shade = 0.03
+
+[[weenie.create_list]]
+destination_type = 9
+shade = 0.97
+
+[[weenie.emote]]
+category = "Death"
+probability = 0.05
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "Pain explodes in your mind as the Olthoi falls to the ground, its carapace glistening in the dim light."
+
+[[weenie.emote]]
+category = "Death"
+probability = 0.08
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "As the olthoi crumbles onto the floor, a voice speaks softly in your mind, 'It is hopeless to resist.'"
+
+[[weenie.emote]]
+category = "Death"
+probability = 0.09
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "A flash of light pulls you from your body. Lush trees grace a peaceful valley and you find yourself holding your child in your arms, with your wife by your side. The vision fades into a blood red haze as quickly as it had begun."
+
+[[weenie.emote]]
+category = "Death"
+probability = 0.14
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "Silence floods into your mind, but is quickly replaced by a maddening laughter."
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.15
+style = 0x8000003C
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000051
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.15
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000051
+
+[[weenie.emote]]
+category = "Taunt"
+probability = 0.01
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "A laughter somewhere between human and virindi echoes from within the olthoi's chitinous shell."
+
+[[weenie.emote]]
+category = "KillTaunt"
+probability = 0.05
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "A voice echoes through your mind as the darkness takes you. 'The Old Man will suffer, I will see it done.'"
+
+[[weenie.event_filter]]
+event = 94
+
+[[weenie.event_filter]]
+event = 414

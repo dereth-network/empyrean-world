@@ -1,0 +1,257 @@
+[[weenie]]
+class = 23318
+class_name = "fishingholemid"
+type = "Creature"
+prov = { from = "source", source = "ACE-World-16PY", revision = "v0.8.8", note = "dated by wcid, window 2003-02-that-which-is-ours: confidence one-patch" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 31
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+Level = 5
+ArmorType = 0
+PhysicsState = 2098200
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+XpOverride = 24
+
+[weenie.bool]
+Stuck = true
+ReportCollisions = true
+Ethereal = false
+Visibility = true
+Attackable = false
+ReportCollisionsAsEnvironment = true
+AiImmobile = true
+DontTurnOrMoveWhenGiving = true
+NpcLooksLikeObject = true
+
+[weenie.float]
+HeartbeatInterval = 5.0
+HeartbeatTimestamp = 0.0
+HealthRate = 0.16
+StaminaRate = 5.0
+ManaRate = 1.0
+ArmorModVsSlash = 0.9
+ArmorModVsPierce = 1.0
+ArmorModVsBludgeon = 1.1
+ArmorModVsCold = 0.4
+ArmorModVsFire = 0.4
+ArmorModVsAcid = 1.0
+ArmorModVsElectric = 0.6
+UseRadius = 8.0
+ResistSlash = 1.0
+ResistPierce = 1.0
+ResistBludgeon = 1.0
+ResistFire = 1.0
+ResistCold = 1.0
+ResistAcid = 1.0
+ResistElectric = 1.0
+ResistHealthBoost = 1.0
+ResistStaminaDrain = 1.0
+ResistStaminaBoost = 1.0
+ResistManaDrain = 1.0
+ResistManaBoost = 1.0
+ObviousRadarRange = 10.0
+ResistHealthDrain = 1.0
+
+[weenie.string]
+Name = "Fishing Hole"
+Use = "Use the fishing hole while weilding a fishing rod in order to catch fish."
+ShortDesc = "Some water that looks like it might have fish in it."
+
+[weenie.did]
+Setup = 0x02000F0D
+MotionTable = 0x09000122
+SoundTable = 0x20000001
+Icon = 0x06002ABC
+
+[weenie.attribute]
+Strength = { init_level = 200 }
+Endurance = { init_level = 10 }
+Quickness = { init_level = 10 }
+Coordination = { init_level = 10 }
+Focus = { init_level = 10 }
+Self = { init_level = 10 }
+
+[weenie.vital]
+MaxHealth = { init_level = 10, current_level = 15 }
+MaxStamina = { init_level = 10, current_level = 20 }
+MaxMana = { init_level = 10, current_level = 20 }
+
+[weenie.body_part]
+Head = { d_type = 4, bh = 1, hlf = 0.33, hrf = 0.33, hlb = 0.33, hrb = 0.33 }
+Chest = { d_type = 4, bh = 2, hlf = 0.44, mlf = 0.17, hrf = 0.44, mrf = 0.17, hlb = 0.44, mlb = 0.17, hrb = 0.44, mrb = 0.17 }
+Abdomen = { d_type = 4, bh = 3, mlf = 0.17, mrf = 0.17, mlb = 0.17, mrb = 0.17 }
+UpperArm = { d_type = 4, bh = 1, hlf = 0.23, mlf = 0.03, hrf = 0.23, mrf = 0.03, hlb = 0.23, mlb = 0.03, hrb = 0.23, mrb = 0.03 }
+LowerArm = { d_type = 4, bh = 2, mlf = 0.3, mrf = 0.3, mlb = 0.3, mrb = 0.3 }
+Hand = { d_type = 4, d_val = 2, d_var = 0.75, bh = 2, mlf = 0.2, mrf = 0.2, mlb = 0.2, mrb = 0.2 }
+UpperLeg = { d_type = 4, bh = 3, mlf = 0.13, llf = 0.18, mrf = 0.13, lrf = 0.18, mlb = 0.13, llb = 0.18, mrb = 0.13, lrb = 0.18 }
+LowerLeg = { d_type = 4, bh = 3, llf = 0.6, lrf = 0.6, llb = 0.6, lrb = 0.6 }
+Foot = { d_type = 4, d_val = 2, d_var = 0.75, bh = 3, llf = 0.22, lrf = 0.22, llb = 0.22, lrb = 0.22 }
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "WieldingFishingPole"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 0.1
+quest = "WieldingFishingPole"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+delay = 3.0
+extent = 1.0
+message = "You fail to catch anything."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 0.2
+quest = "WieldingFishingPole"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+delay = 3.0
+extent = 1.0
+message = "Nope, not a thing."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 0.3
+quest = "WieldingFishingPole"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+delay = 3.0
+extent = 1.0
+message = "Where the heck are all the fish?!"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 0.4
+quest = "WieldingFishingPole"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+delay = 3.0
+extent = 1.0
+message = "You caught something!"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "Arghh! The line broke!"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 0.5
+quest = "WieldingFishingPole"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+delay = 3.0
+extent = 1.0
+message = "You thought you felt a nibble..."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "The baits gone."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 0.6
+quest = "WieldingFishingPole"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+delay = 3.0
+extent = 1.0
+message = "This is so peaceful."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 0.7
+quest = "WieldingFishingPole"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+delay = 3.0
+extent = 1.0
+message = "There's nothing like the fresh air and fishing."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 0.8
+quest = "WieldingFishingPole"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+delay = 3.0
+extent = 1.0
+message = "You caught something!"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "Give CapFez"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 0.9
+quest = "WieldingFishingPole"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+delay = 3.0
+extent = 1.0
+message = "You caught something!"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "Give BootsLeather"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "WieldingFishingPole"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+delay = 3.0
+extent = 1.0
+message = "You caught something!"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "Give Fish"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "WieldingFishingPole"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You cannot use the Fishing Hole unless you are weilding a fishing rod."

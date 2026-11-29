@@ -1,0 +1,739 @@
+[[weenie]]
+class = 2540
+class_name = "licharchmage"
+type = "Vendor"
+
+[weenie.int]
+ItemType = 16
+CreatureType = 14
+PaletteTemplate = 67
+ItemsCapacity = -1
+ContainersCapacity = -1
+Mass = 200
+ItemUseable = 32
+Level = 9
+ArmorType = 0
+CombatMode = 2
+Tolerance = 40
+TargetingTactic = 3
+MerchandiseItemTypes = 831488
+MerchandiseMinValue = 0
+MerchandiseMaxValue = 100000
+PhysicsState = 1032
+VendorHappyMean = 2000
+VendorHappyVariance = 1000
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+XpOverride = 494
+
+[weenie.bool]
+Stuck = true
+IgnoreCollisions = false
+ReportCollisions = true
+Ethereal = false
+Attackable = false
+DealMagicalItems = true
+IsDynamic = true
+
+[weenie.float]
+HeartbeatInterval = 5.0
+HeartbeatTimestamp = 0.0
+HealthRate = 0.16
+StaminaRate = 5.0
+ManaRate = 2.0
+ResetInterval = 300.0
+Shade = 0.5
+ArmorModVsSlash = 0.9
+ArmorModVsPierce = 1.0
+ArmorModVsBludgeon = 1.1
+ArmorModVsCold = 0.9
+ArmorModVsFire = 0.7
+ArmorModVsAcid = 1.0
+ArmorModVsElectric = 0.6
+VisualAwarenessRange = 20.0
+PowerupTime = 1.0
+ChargeSpeed = 1.0
+BuyPrice = 0.6
+SellPrice = 1.1
+DefaultScale = 1.3
+UseRadius = 3.0
+ResistSlash = 1.0
+ResistPierce = 1.0
+ResistBludgeon = 1.0
+ResistFire = 1.0
+ResistCold = 1.0
+ResistAcid = 1.0
+ResistElectric = 1.0
+ResistHealthBoost = 1.0
+ResistStaminaDrain = 1.0
+ResistStaminaBoost = 1.0
+ResistManaDrain = 1.0
+ResistManaBoost = 1.0
+ObviousRadarRange = 10.0
+ResistHealthDrain = 1.0
+
+[weenie.string]
+Name = "Lich Archmage"
+
+[weenie.did]
+Setup = 0x02000197
+MotionTable = 0x09000017
+SoundTable = 0x20000016
+CombatTable = 0x30000000
+PaletteBase = 0x04000742
+ClothingBase = 0x10000066
+Icon = 0x06001226
+PhysicsEffectTable = 0x34000028
+
+[weenie.attribute]
+Strength = { init_level = 120 }
+Endurance = { init_level = 125 }
+Quickness = { init_level = 90 }
+Coordination = { init_level = 100 }
+Focus = { init_level = 120 }
+Self = { init_level = 120 }
+
+[weenie.vital]
+MaxHealth = { init_level = 10, current_level = 73 }
+MaxStamina = { init_level = 150, current_level = 275 }
+MaxMana = { init_level = 270, current_level = 390 }
+
+[weenie.skill]
+MeleeDefense = { sac = 2, init_level = 45, last_used_time = 334.8540618608095 }
+MissileDefense = { sac = 2, init_level = 40, last_used_time = 334.8540618608095 }
+Spear = { sac = 2, init_level = 20, last_used_time = 334.8540618608095 }
+Staff = { sac = 2, init_level = 20, last_used_time = 334.8540618608095 }
+ThrownWeapon = { sac = 2, init_level = 25, last_used_time = 334.8540618608095 }
+UnarmedCombat = { sac = 2, init_level = 60, last_used_time = 334.8540618608095 }
+MagicDefense = { sac = 2, init_level = 20, last_used_time = 334.8540618608095 }
+Jump = { sac = 3, init_level = 60, last_used_time = 334.8540618608095 }
+Run = { sac = 2, init_level = 70, last_used_time = 334.8540618608095 }
+
+[weenie.body_part]
+Head = { d_type = 4, base_armor = 30, bh = 1, hlf = 0.33, hrf = 0.33, hlb = 0.33, hrb = 0.33 }
+Chest = { d_type = 4, base_armor = 40, bh = 2, hlf = 0.44, mlf = 0.17, hrf = 0.44, mrf = 0.17, hlb = 0.44, mlb = 0.17, hrb = 0.44, mrb = 0.17 }
+Abdomen = { d_type = 4, base_armor = 40, bh = 3, mlf = 0.17, mrf = 0.17, mlb = 0.17, mrb = 0.17 }
+UpperArm = { d_type = 4, base_armor = 30, bh = 1, hlf = 0.23, mlf = 0.03, hrf = 0.23, mrf = 0.03, hlb = 0.23, mlb = 0.03, hrb = 0.23, mrb = 0.03 }
+LowerArm = { d_type = 4, base_armor = 30, bh = 2, mlf = 0.3, mrf = 0.3, mlb = 0.3, mrb = 0.3 }
+Hand = { d_type = 4, d_val = 5, d_var = 0.75, base_armor = 30, bh = 2, mlf = 0.2, mrf = 0.2, mlb = 0.2, mrb = 0.2 }
+UpperLeg = { d_type = 4, base_armor = 30, bh = 3, mlf = 0.13, llf = 0.18, mrf = 0.13, lrf = 0.18, mlb = 0.13, llb = 0.18, mrb = 0.13, lrb = 0.18 }
+LowerLeg = { d_type = 4, base_armor = 30, bh = 3, llf = 0.6, lrf = 0.6, llb = 0.6, lrb = 0.6 }
+Foot = { d_type = 4, d_val = 5, d_var = 0.75, base_armor = 30, bh = 3, llf = 0.22, lrf = 0.22, llb = 0.22, lrb = 0.22 }
+
+[[weenie.create_list]]
+destination_type = 4
+weenie_class_id = 691
+stack_size = -1
+
+[[weenie.create_list]]
+destination_type = 4
+weenie_class_id = 689
+stack_size = -1
+
+[[weenie.create_list]]
+destination_type = 4
+weenie_class_id = 686
+stack_size = -1
+
+[[weenie.create_list]]
+destination_type = 4
+weenie_class_id = 688
+stack_size = -1
+
+[[weenie.create_list]]
+destination_type = 4
+weenie_class_id = 687
+stack_size = -1
+
+[[weenie.create_list]]
+destination_type = 4
+weenie_class_id = 690
+stack_size = -1
+
+[[weenie.create_list]]
+destination_type = 4
+weenie_class_id = 774
+stack_size = -1
+
+[[weenie.create_list]]
+destination_type = 4
+weenie_class_id = 775
+stack_size = -1
+
+[[weenie.create_list]]
+destination_type = 4
+weenie_class_id = 778
+stack_size = -1
+
+[[weenie.create_list]]
+destination_type = 4
+weenie_class_id = 768
+stack_size = -1
+
+[[weenie.create_list]]
+destination_type = 4
+weenie_class_id = 776
+stack_size = -1
+
+[[weenie.create_list]]
+destination_type = 4
+weenie_class_id = 766
+stack_size = -1
+
+[[weenie.create_list]]
+destination_type = 4
+weenie_class_id = 780
+stack_size = -1
+
+[[weenie.create_list]]
+destination_type = 4
+weenie_class_id = 765
+stack_size = -1
+
+[[weenie.create_list]]
+destination_type = 4
+weenie_class_id = 625
+stack_size = -1
+
+[[weenie.create_list]]
+destination_type = 4
+weenie_class_id = 772
+stack_size = -1
+
+[[weenie.create_list]]
+destination_type = 4
+weenie_class_id = 770
+stack_size = -1
+
+[[weenie.create_list]]
+destination_type = 4
+weenie_class_id = 771
+stack_size = -1
+
+[[weenie.create_list]]
+destination_type = 4
+weenie_class_id = 769
+stack_size = -1
+
+[[weenie.create_list]]
+destination_type = 4
+weenie_class_id = 773
+stack_size = -1
+
+[[weenie.create_list]]
+destination_type = 4
+weenie_class_id = 767
+stack_size = -1
+
+[[weenie.create_list]]
+destination_type = 4
+weenie_class_id = 781
+stack_size = -1
+
+[[weenie.create_list]]
+destination_type = 4
+weenie_class_id = 779
+stack_size = -1
+
+[[weenie.create_list]]
+destination_type = 4
+weenie_class_id = 777
+stack_size = -1
+
+[[weenie.create_list]]
+destination_type = 4
+weenie_class_id = 782
+stack_size = -1
+
+[[weenie.create_list]]
+destination_type = 4
+weenie_class_id = 783
+stack_size = -1
+
+[[weenie.create_list]]
+destination_type = 4
+weenie_class_id = 784
+stack_size = -1
+
+[[weenie.create_list]]
+destination_type = 4
+weenie_class_id = 785
+stack_size = -1
+
+[[weenie.create_list]]
+destination_type = 4
+weenie_class_id = 786
+stack_size = -1
+
+[[weenie.create_list]]
+destination_type = 4
+weenie_class_id = 626
+stack_size = -1
+
+[[weenie.create_list]]
+destination_type = 4
+weenie_class_id = 787
+stack_size = -1
+
+[[weenie.create_list]]
+destination_type = 4
+weenie_class_id = 788
+stack_size = -1
+
+[[weenie.create_list]]
+destination_type = 4
+weenie_class_id = 789
+stack_size = -1
+
+[[weenie.create_list]]
+destination_type = 4
+weenie_class_id = 790
+stack_size = -1
+
+[[weenie.create_list]]
+destination_type = 4
+weenie_class_id = 791
+stack_size = -1
+
+[[weenie.create_list]]
+destination_type = 4
+weenie_class_id = 792
+stack_size = -1
+
+[[weenie.create_list]]
+destination_type = 4
+weenie_class_id = 753
+stack_size = -1
+
+[[weenie.create_list]]
+destination_type = 4
+weenie_class_id = 754
+stack_size = -1
+
+[[weenie.create_list]]
+destination_type = 4
+weenie_class_id = 755
+stack_size = -1
+
+[[weenie.create_list]]
+destination_type = 4
+weenie_class_id = 756
+stack_size = -1
+
+[[weenie.create_list]]
+destination_type = 4
+weenie_class_id = 757
+stack_size = -1
+
+[[weenie.create_list]]
+destination_type = 4
+weenie_class_id = 758
+stack_size = -1
+
+[[weenie.create_list]]
+destination_type = 4
+weenie_class_id = 758
+stack_size = -1
+
+[[weenie.create_list]]
+destination_type = 4
+weenie_class_id = 759
+stack_size = -1
+
+[[weenie.create_list]]
+destination_type = 4
+weenie_class_id = 760
+stack_size = -1
+
+[[weenie.create_list]]
+destination_type = 4
+weenie_class_id = 761
+stack_size = -1
+
+[[weenie.create_list]]
+destination_type = 4
+weenie_class_id = 762
+stack_size = -1
+
+[[weenie.create_list]]
+destination_type = 4
+weenie_class_id = 763
+stack_size = -1
+
+[[weenie.create_list]]
+destination_type = 4
+weenie_class_id = 764
+stack_size = -1
+
+[[weenie.create_list]]
+destination_type = 4
+weenie_class_id = 749
+stack_size = -1
+
+[[weenie.create_list]]
+destination_type = 4
+weenie_class_id = 742
+stack_size = -1
+
+[[weenie.create_list]]
+destination_type = 4
+weenie_class_id = 752
+stack_size = -1
+
+[[weenie.create_list]]
+destination_type = 4
+weenie_class_id = 747
+stack_size = -1
+
+[[weenie.create_list]]
+destination_type = 4
+weenie_class_id = 627
+stack_size = -1
+
+[[weenie.create_list]]
+destination_type = 4
+weenie_class_id = 744
+stack_size = -1
+
+[[weenie.create_list]]
+destination_type = 4
+weenie_class_id = 741
+stack_size = -1
+
+[[weenie.create_list]]
+destination_type = 4
+weenie_class_id = 740
+stack_size = -1
+
+[[weenie.create_list]]
+destination_type = 4
+weenie_class_id = 745
+stack_size = -1
+
+[[weenie.create_list]]
+destination_type = 4
+weenie_class_id = 750
+stack_size = -1
+
+[[weenie.create_list]]
+destination_type = 4
+weenie_class_id = 751
+stack_size = -1
+
+[[weenie.create_list]]
+destination_type = 4
+weenie_class_id = 743
+stack_size = -1
+
+[[weenie.create_list]]
+destination_type = 4
+weenie_class_id = 748
+stack_size = -1
+
+[[weenie.create_list]]
+destination_type = 4
+weenie_class_id = 746
+stack_size = -1
+
+[[weenie.create_list]]
+destination_type = 4
+weenie_class_id = 1650
+stack_size = -1
+
+[[weenie.create_list]]
+destination_type = 4
+weenie_class_id = 1649
+stack_size = -1
+
+[[weenie.create_list]]
+destination_type = 4
+weenie_class_id = 1648
+stack_size = -1
+
+[[weenie.create_list]]
+destination_type = 4
+weenie_class_id = 1653
+stack_size = -1
+
+[[weenie.create_list]]
+destination_type = 4
+weenie_class_id = 1645
+stack_size = -1
+
+[[weenie.create_list]]
+destination_type = 4
+weenie_class_id = 1654
+stack_size = -1
+
+[[weenie.create_list]]
+destination_type = 4
+weenie_class_id = 1643
+stack_size = -1
+
+[[weenie.create_list]]
+destination_type = 4
+weenie_class_id = 1647
+stack_size = -1
+
+[[weenie.create_list]]
+destination_type = 4
+weenie_class_id = 1651
+stack_size = -1
+
+[[weenie.create_list]]
+destination_type = 4
+weenie_class_id = 1644
+stack_size = -1
+
+[[weenie.create_list]]
+destination_type = 4
+weenie_class_id = 1652
+stack_size = -1
+
+[[weenie.create_list]]
+destination_type = 4
+weenie_class_id = 1646
+stack_size = -1
+
+[[weenie.create_list]]
+destination_type = 4
+weenie_class_id = 2434
+stack_size = -1
+
+[[weenie.create_list]]
+destination_type = 4
+weenie_class_id = 2435
+stack_size = -1
+
+[[weenie.create_list]]
+destination_type = 4
+weenie_class_id = 2436
+stack_size = -1
+
+[[weenie.create_list]]
+destination_type = 4
+weenie_class_id = 4615
+stack_size = -1
+
+[[weenie.create_list]]
+destination_type = 4
+weenie_class_id = 4616
+stack_size = -1
+
+[[weenie.create_list]]
+destination_type = 4
+weenie_class_id = 4747
+stack_size = -1
+
+[[weenie.create_list]]
+destination_type = 4
+weenie_class_id = 4748
+stack_size = -1
+
+[[weenie.create_list]]
+destination_type = 4
+weenie_class_id = 4751
+stack_size = -1
+
+[[weenie.create_list]]
+destination_type = 4
+weenie_class_id = 5338
+stack_size = -1
+
+[[weenie.create_list]]
+destination_type = 4
+weenie_class_id = 2434
+stack_size = -1
+
+[[weenie.create_list]]
+destination_type = 4
+weenie_class_id = 2435
+stack_size = -1
+
+[[weenie.create_list]]
+destination_type = 4
+weenie_class_id = 2436
+stack_size = -1
+
+[[weenie.create_list]]
+destination_type = 4
+weenie_class_id = 4612
+stack_size = -1
+
+[[weenie.create_list]]
+destination_type = 4
+weenie_class_id = 4613
+stack_size = -1
+
+[[weenie.create_list]]
+destination_type = 4
+weenie_class_id = 4614
+stack_size = -1
+
+[[weenie.create_list]]
+destination_type = 4
+weenie_class_id = 4615
+stack_size = -1
+
+[[weenie.create_list]]
+destination_type = 4
+weenie_class_id = 4616
+stack_size = -1
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.1
+style = 0x8000003E
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000051
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.005
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Say"
+extent = 20.0
+message = "...dim...memories..."
+
+[[weenie.emote.action]]
+type = "Say"
+order = 1
+delay = 2.0
+extent = 20.0
+message = "...remember...faint...light..."
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 2
+delay = 1.0
+extent = 1.0
+motion = 0x13000091
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.01
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Say"
+extent = 20.0
+message = "...fled...light...mistake..."
+
+[[weenie.emote.action]]
+type = "Say"
+order = 1
+delay = 2.0
+extent = 20.0
+message = "...dim..."
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 2
+delay = 1.0
+extent = 1.0
+motion = 0x13000085
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.015
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "...? ..."
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.02
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "..."
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.03
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x1300009A
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.035
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Turn"
+extent = 1.0
+origin_x = 0.0
+origin_y = 0.0
+origin_z = 0.0
+angles_w = 0.923879
+angles_x = 0.0
+angles_y = 0.0
+angles_z = -0.382684
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 1
+delay = 0.9
+extent = 1.0
+motion = 0x13000085
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.04
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x13000092
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 1
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "Turn"
+order = 2
+delay = 1.0
+extent = 1.0
+origin_x = 0.0
+origin_y = 0.0
+origin_z = 0.0
+angles_w = 0.707107
+angles_x = 0.0
+angles_y = 0.0
+angles_z = -0.707107
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 3
+delay = 2.0
+extent = 1.0
+motion = 0x13000091
+
+[[weenie.event_filter]]
+event = 414

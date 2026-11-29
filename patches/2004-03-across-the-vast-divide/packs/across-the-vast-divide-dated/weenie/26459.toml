@@ -1,0 +1,445 @@
+[[weenie]]
+class = 26459
+class_name = "ulgrimcopylytelthorpe"
+type = "Creature"
+prov = { from = "source", source = "ACE-World-16PY", revision = "v0.8.8", note = "named in the notes of 2004-03-across-the-vast-divide (listed as new)" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 31
+PaletteTemplate = 9
+ItemsCapacity = -1
+ContainersCapacity = -1
+Mass = 120
+ItemUseable = 32
+Level = 50
+ArmorType = 0
+PhysicsState = 6292504
+RadarBlipColor = 8
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+XpOverride = 3709
+
+[weenie.bool]
+Stuck = true
+AllowGive = true
+ReportCollisions = true
+Ethereal = false
+Attackable = false
+ReportCollisionsAsEnvironment = true
+AllowEdgeSlide = true
+AiImmobile = true
+
+[weenie.float]
+HeartbeatInterval = 5.0
+HeartbeatTimestamp = 0.0
+HealthRate = 0.16
+StaminaRate = 5.0
+ManaRate = 1.0
+ResetInterval = 300.0
+Shade = 1.0
+ArmorModVsSlash = 0.9
+ArmorModVsPierce = 1.0
+ArmorModVsBludgeon = 1.1
+ArmorModVsCold = 0.4
+ArmorModVsFire = 0.4
+ArmorModVsAcid = 1.0
+ArmorModVsElectric = 0.6
+UseRadius = 3.0
+ResistSlash = 1.0
+ResistPierce = 1.0
+ResistBludgeon = 1.0
+ResistFire = 1.0
+ResistCold = 1.0
+ResistAcid = 1.0
+ResistElectric = 1.0
+ResistHealthBoost = 1.0
+ResistStaminaDrain = 1.0
+ResistStaminaBoost = 1.0
+ResistManaDrain = 1.0
+ResistManaBoost = 1.0
+ObviousRadarRange = 10.0
+ResistHealthDrain = 1.0
+
+[weenie.string]
+Name = "Ulgrim the Uncertain"
+Sex = "Male"
+HeritageGroup = "Aluvian"
+Template = "Royal Advisor"
+
+[weenie.did]
+Setup = 0x02000001
+MotionTable = 0x09000001
+SoundTable = 0x20000001
+CombatTable = 0x30000000
+PaletteBase = 0x0400007E
+ClothingBase = 0x10000059
+Icon = 0x06001036
+
+[weenie.attribute]
+Strength = { init_level = 160 }
+Endurance = { init_level = 120 }
+Quickness = { init_level = 120 }
+Coordination = { init_level = 110 }
+Focus = { init_level = 180 }
+Self = { init_level = 165 }
+
+[weenie.vital]
+MaxHealth = { init_level = 100, current_level = 160 }
+MaxStamina = { init_level = 110, current_level = 230 }
+MaxMana = { init_level = 100, current_level = 265 }
+
+[weenie.skill]
+MeleeDefense = { sac = 2, init_level = 2, last_used_time = 1778.1216272369377 }
+MissileDefense = { sac = 2, init_level = 2, last_used_time = 1778.1216272369377 }
+UnarmedCombat = { sac = 2, init_level = 2, last_used_time = 1778.1216272369377 }
+CreatureEnchantment = { sac = 2, init_level = 2, last_used_time = 1778.1216272369377 }
+ItemEnchantment = { sac = 3, init_level = 400, last_used_time = 1778.1216272369377 }
+
+[weenie.body_part]
+Head = { d_type = 4, bh = 1, hlf = 0.33, hrf = 0.33, hlb = 0.33, hrb = 0.33 }
+Chest = { d_type = 4, bh = 2, hlf = 0.44, mlf = 0.17, hrf = 0.44, mrf = 0.17, hlb = 0.44, mlb = 0.17, hrb = 0.44, mrb = 0.17 }
+Abdomen = { d_type = 4, bh = 3, mlf = 0.17, mrf = 0.17, mlb = 0.17, mrb = 0.17 }
+UpperArm = { d_type = 4, bh = 1, hlf = 0.23, mlf = 0.03, hrf = 0.23, mrf = 0.03, hlb = 0.23, mlb = 0.03, hrb = 0.23, mrb = 0.03 }
+LowerArm = { d_type = 4, bh = 2, mlf = 0.3, mrf = 0.3, mlb = 0.3, mrb = 0.3 }
+Hand = { d_type = 4, d_val = 2, d_var = 0.75, bh = 2, mlf = 0.2, mrf = 0.2, mlb = 0.2, mrb = 0.2 }
+UpperLeg = { d_type = 4, bh = 3, mlf = 0.13, llf = 0.18, mrf = 0.13, lrf = 0.18, mlb = 0.13, llb = 0.18, mrb = 0.13, lrb = 0.18 }
+LowerLeg = { d_type = 4, bh = 3, llf = 0.6, lrf = 0.6, llb = 0.6, lrb = 0.6 }
+Foot = { d_type = 4, d_val = 2, d_var = 0.75, bh = 3, llf = 0.22, lrf = 0.22, llb = 0.22, lrb = 0.22 }
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 2588
+palette = 9
+shade = 1.0
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 2597
+palette = 9
+shade = 1.0
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 5850
+palette = 4
+shade = 0.5
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 161
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 1.0
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x4300013E
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 2471
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "SplinterUlgrimLytelthorpe"
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 2451
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "SplinterUlgrimLytelthorpe"
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 2462
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "SplinterUlgrimLytelthorpe"
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 23126
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "SplinterUlgrimLytelthorpe"
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 2467
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "SplinterUlgrimLytelthorpe"
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 2465
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "SplinterUlgrimLytelthorpe"
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 2468
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "SplinterUlgrimLytelthorpe"
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 8391
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "SplinterUlgrimLytelthorpe"
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 2469
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "SplinterUlgrimLytelthorpe"
+
+[[weenie.emote]]
+category = "Use"
+probability = 0.9
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "I think I'de like something to drink. Do you think I should drink something? Maybe I shouldn't... how this whole mess got started... never learn."
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "I should go back, but I don't want to. If I go back I might not get to go anywhere. What'll I do?"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 0.3
+quest = "SplinterUlgrimLytelthorpe"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "I already gave you what you were looking for."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 2.0
+extent = 1.0
+message = "I did... didn't I?"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 1.5
+extent = 1.0
+message = "Ummm, thanks for the drink."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "SplinterUlgrimLytelthorpe"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "Drink"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 0.1
+quest = "SplinterUlgrimLytelthorpe"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "I think you should have this."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+delay = 0.5
+extent = 1.0
+destination_type = 0
+weenie_class_id = 26467
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 2
+extent = 1.0
+message = "SplinterUlgrimLytelthorpe"
+
+[[weenie.emote.action]]
+type = "Turn"
+order = 3
+extent = 1.0
+origin_x = 0.0
+origin_y = 0.0
+origin_z = 0.0
+angles_w = -0.97437
+angles_x = 0.0
+angles_y = 0.0
+angles_z = -0.224951
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 4
+extent = 1.0
+motion = 0x4300013E
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "SplinterUlgrimLytelthorpe"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "Drink"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.2
+quest = "Drink"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Yes, I agree."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 2.0
+extent = 1.0
+message = "Wait, no I don't."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "On second thought."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+delay = 1.0
+extent = 1.0
+message = "Well, maybe."
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.4
+quest = "Drink"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Should I stay or should I go?"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.6
+quest = "Drink"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Thanks."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "What would you do if you were a duplicate of someone else?"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 3.0
+extent = 1.0
+message = "Really? But..."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+delay = 1.5
+extent = 1.0
+message = "Where would I get a pair of oven mitts that large?"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.8
+quest = "Drink"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You go and talk to him. He's in Dryreach. Tell him that I'm sorry and I'm not coming back."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 3.0
+extent = 1.0
+message = "Well, maybe I will, but not right away... probably."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 2.0
+extent = 1.0
+message = "Don't tell him where I am."
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "Drink"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You shouldn't never not remove those labels from mattresses. I don't... wait, yes I do."

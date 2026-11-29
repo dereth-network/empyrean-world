@@ -1,0 +1,145 @@
+[[weenie]]
+class = 25452
+class_name = "olthoicrawlerkeeper"
+type = "Creature"
+prov = { from = "source", source = "ACE-World-16PY", revision = "v0.8.8", note = "named in the notes of 2003-10-reign-of-terror (listed as new)" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 1
+PaletteTemplate = 13
+ItemsCapacity = -1
+ContainersCapacity = -1
+Mass = 8000
+ItemUseable = 1
+Level = 120
+ArmorType = 0
+CombatMode = 2
+TargetingTactic = 13
+FriendType = 35
+PhysicsState = 1032
+ShowableOnRadar = 2
+AiOptions = 1
+XpOverride = 62118
+
+[weenie.bool]
+Stuck = true
+IgnoreCollisions = false
+ReportCollisions = true
+Ethereal = false
+
+[weenie.float]
+HeartbeatInterval = 5.0
+HeartbeatTimestamp = 0.0
+HealthRate = 0.7
+StaminaRate = 4.0
+ManaRate = 2.0
+Shade = 0.5
+ArmorModVsSlash = 0.69
+ArmorModVsPierce = 0.8
+ArmorModVsBludgeon = 0.6
+ArmorModVsCold = 1.0
+ArmorModVsFire = 1.0
+ArmorModVsAcid = 1.1
+ArmorModVsElectric = 1.0
+VisualAwarenessRange = 18.0
+PowerupTime = 0.5
+ChargeSpeed = 1.0
+DefaultScale = 0.8
+ResistSlash = 0.75
+ResistPierce = 1.0
+ResistBludgeon = 1.0
+ResistFire = 0.75
+ResistCold = 0.75
+ResistAcid = 0.42
+ResistElectric = 0.25
+ResistHealthBoost = 1.0
+ResistStaminaDrain = 1.0
+ResistStaminaBoost = 1.0
+ResistManaDrain = 1.0
+ResistManaBoost = 1.0
+ObviousRadarRange = 10.0
+FocusedProbability = 0.6
+ResistHealthDrain = 1.0
+
+[weenie.string]
+Name = "Olthoi Keeper"
+
+[weenie.did]
+Setup = 0x02000FB3
+MotionTable = 0x09000135
+SoundTable = 0x200000A1
+CombatTable = 0x30000039
+PaletteBase = 0x04001606
+ClothingBase = 0x100004C7
+Icon = 0x06002D3E
+PhysicsEffectTable = 0x340000A8
+PhysicsScript = 0x00000056
+DeathTreasureType = 0x000001C4
+
+[weenie.attribute]
+Strength = { init_level = 360 }
+Endurance = { init_level = 460 }
+Quickness = { init_level = 220 }
+Coordination = { init_level = 260 }
+Focus = { init_level = 140 }
+Self = { init_level = 140 }
+
+[weenie.vital]
+MaxHealth = { init_level = 120, current_level = 350 }
+MaxStamina = { init_level = 140, current_level = 600 }
+MaxMana = { current_level = 140 }
+
+[weenie.skill]
+MeleeDefense = { sac = 3, init_level = 350, last_used_time = 1629.9545306188281 }
+MissileDefense = { sac = 3, init_level = 429, last_used_time = 1629.9545306188281 }
+UnarmedCombat = { sac = 3, init_level = 315, last_used_time = 1629.9545306188281 }
+MagicDefense = { sac = 3, init_level = 317, last_used_time = 1629.9545306188281 }
+Deception = { sac = 3, init_level = 150, last_used_time = 1629.9545306188281 }
+Jump = { sac = 3, init_level = 200, last_used_time = 1629.9545306188281 }
+Run = { sac = 3, init_level = 90, last_used_time = 1629.9545306188281 }
+
+[weenie.body_part]
+Head = { d_type = 4, base_armor = 290, armor_vs_slash = 200, armor_vs_pierce = 232, armor_vs_bludgeon = 174, armor_vs_cold = 290, armor_vs_fire = 290, armor_vs_acid = 319, armor_vs_electric = 290, bh = 1, hlf = 0.1, hrf = 0.1, hlb = 0.1, hrb = 0.1 }
+Torso = { d_type = 4, base_armor = 290, armor_vs_slash = 200, armor_vs_pierce = 232, armor_vs_bludgeon = 174, armor_vs_cold = 290, armor_vs_fire = 290, armor_vs_acid = 319, armor_vs_electric = 290, bh = 2, hlf = 0.45, mlf = 0.4, llf = 0.45, hrf = 0.45, mrf = 0.4, lrf = 0.45, hlb = 0.45, mlb = 0.4, llb = 0.45, hrb = 0.45, mrb = 0.4, lrb = 0.45 }
+Arm = { d_type = 4, d_val = 140, d_var = 0.5, base_armor = 290, armor_vs_slash = 200, armor_vs_pierce = 232, armor_vs_bludgeon = 174, armor_vs_cold = 290, armor_vs_fire = 290, armor_vs_acid = 319, armor_vs_electric = 290, bh = 2, mlf = 0.2, llf = 0.1, mrf = 0.2, lrf = 0.1, mlb = 0.2, llb = 0.1, mrb = 0.2, lrb = 0.1 }
+Leg = { d_type = 4, base_armor = 290, armor_vs_slash = 200, armor_vs_pierce = 232, armor_vs_bludgeon = 174, armor_vs_cold = 290, armor_vs_fire = 290, armor_vs_acid = 319, armor_vs_electric = 290, bh = 3, mlf = 0.2, llf = 0.45, mrf = 0.2, lrf = 0.45, mlb = 0.2, llb = 0.45, mrb = 0.2, lrb = 0.45 }
+Claw = { d_type = 2, d_val = 140, d_var = 0.75, base_armor = 290, armor_vs_slash = 200, armor_vs_pierce = 232, armor_vs_bludgeon = 174, armor_vs_cold = 290, armor_vs_fire = 290, armor_vs_acid = 319, armor_vs_electric = 290, bh = 2, hlf = 0.45, mlf = 0.2, hrf = 0.45, mrf = 0.2, hlb = 0.45, mlb = 0.2, hrb = 0.45, mrb = 0.2 }
+Breath = { d_type = 32, d_val = 140, d_var = 0.5 }
+
+[[weenie.create_list]]
+destination_type = 9
+weenie_class_id = 24477
+shade = 0.02
+
+[[weenie.create_list]]
+destination_type = 9
+shade = 0.98
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.15
+style = 0x8000003C
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000051
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.15
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000051
+
+[[weenie.event_filter]]
+event = 94
+
+[[weenie.event_filter]]
+event = 414

@@ -1,0 +1,149 @@
+[[weenie]]
+class = 12699
+class_name = "golemsparringguidenewbieacademy"
+type = "Creature"
+prov = { from = "source", source = "ACE-World-16PY", revision = "v0.8.8", note = "dated by wcid in Dark Majesty's stretch, window 2001-11-the-gathering-storm..2001-12-the-first-strike: confidence two-patch" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 13
+PaletteTemplate = 45
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 1
+Level = 1
+ArmorType = 0
+CombatMode = 2
+Tolerance = 64
+TargetingTactic = 9
+PhysicsState = 1032
+ShowableOnRadar = 2
+XpOverride = 0
+
+[weenie.bool]
+Stuck = true
+IgnoreCollisions = false
+ReportCollisions = true
+Ethereal = false
+
+[weenie.float]
+HeartbeatInterval = 5.0
+HeartbeatTimestamp = 0.0
+HealthRate = 0.15
+StaminaRate = 5.0
+ManaRate = 2.0
+Shade = 0.5
+ArmorModVsSlash = 1.1
+ArmorModVsPierce = 1.1
+ArmorModVsBludgeon = 1.1
+ArmorModVsCold = 1.1
+ArmorModVsFire = 1.1
+ArmorModVsAcid = 1.1
+ArmorModVsElectric = 1.1
+VisualAwarenessRange = 0.1
+PowerupTime = 3.0
+ChargeSpeed = 1.0
+DefaultScale = 0.9
+ResistSlash = 0.9
+ResistPierce = 0.9
+ResistBludgeon = 0.9
+ResistFire = 0.9
+ResistCold = 0.9
+ResistAcid = 0.9
+ResistElectric = 0.9
+ResistHealthBoost = 1.0
+ResistStaminaDrain = 1.0
+ResistStaminaBoost = 1.0
+ResistManaDrain = 1.0
+ResistManaBoost = 1.0
+ObviousRadarRange = 10.0
+ResistHealthDrain = 1.0
+
+[weenie.string]
+Name = "Sparring Golem"
+
+[weenie.did]
+Setup = 0x020007CC
+MotionTable = 0x09000081
+SoundTable = 0x20000015
+CombatTable = 0x30000008
+PaletteBase = 0x04000F48
+ClothingBase = 0x10000317
+Icon = 0x06001224
+PhysicsEffectTable = 0x3400005E
+
+[weenie.attribute]
+Strength = { init_level = 10 }
+Endurance = { init_level = 10 }
+Quickness = { init_level = 10 }
+Coordination = { init_level = 10 }
+Focus = { init_level = 10 }
+Self = { init_level = 10 }
+
+[weenie.vital]
+MaxHealth = { init_level = 25, current_level = 30 }
+MaxStamina = { init_level = 50, current_level = 60 }
+MaxMana = { current_level = 10 }
+
+[weenie.skill]
+MeleeDefense = { sac = 2, init_level = 10, last_used_time = 814.1970082769441 }
+MissileDefense = { sac = 2, init_level = 10, last_used_time = 814.1970082769441 }
+UnarmedCombat = { sac = 2, init_level = 10, last_used_time = 814.1970082769441 }
+MagicDefense = { sac = 2, init_level = 10, last_used_time = 814.1970082769441 }
+Run = { sac = 2, init_level = 10, last_used_time = 814.1970082769441 }
+
+[weenie.body_part]
+Head = { d_type = 4, base_armor = 15, armor_vs_slash = 17, armor_vs_pierce = 17, armor_vs_bludgeon = 17, armor_vs_cold = 17, armor_vs_fire = 17, armor_vs_acid = 17, armor_vs_electric = 17, bh = 1, hlf = 0.33, hrf = 0.33, hlb = 0.33, hrb = 0.33 }
+Chest = { d_type = 4, base_armor = 15, armor_vs_slash = 17, armor_vs_pierce = 17, armor_vs_bludgeon = 17, armor_vs_cold = 17, armor_vs_fire = 17, armor_vs_acid = 17, armor_vs_electric = 17, bh = 2, hlf = 0.44, mlf = 0.17, hrf = 0.44, mrf = 0.17, hlb = 0.44, mlb = 0.17, hrb = 0.44, mrb = 0.17 }
+Abdomen = { d_type = 4, base_armor = 15, armor_vs_slash = 17, armor_vs_pierce = 17, armor_vs_bludgeon = 17, armor_vs_cold = 17, armor_vs_fire = 17, armor_vs_acid = 17, armor_vs_electric = 17, bh = 3, mlf = 0.17, mrf = 0.17, mlb = 0.17, mrb = 0.17 }
+UpperArm = { d_type = 4, base_armor = 15, armor_vs_slash = 17, armor_vs_pierce = 17, armor_vs_bludgeon = 17, armor_vs_cold = 17, armor_vs_fire = 17, armor_vs_acid = 17, armor_vs_electric = 17, bh = 1, hlf = 0.23, mlf = 0.03, hrf = 0.23, mrf = 0.03, hlb = 0.23, mlb = 0.03, hrb = 0.23, mrb = 0.03 }
+LowerArm = { d_type = 4, base_armor = 15, armor_vs_slash = 17, armor_vs_pierce = 17, armor_vs_bludgeon = 17, armor_vs_cold = 17, armor_vs_fire = 17, armor_vs_acid = 17, armor_vs_electric = 17, bh = 2, mlf = 0.3, mrf = 0.3, mlb = 0.3, mrb = 0.3 }
+Hand = { d_type = 4, d_val = 2, d_var = 0.75, base_armor = 8, armor_vs_slash = 9, armor_vs_pierce = 9, armor_vs_bludgeon = 9, armor_vs_cold = 9, armor_vs_fire = 9, armor_vs_acid = 9, armor_vs_electric = 9, bh = 2, mlf = 0.2, mrf = 0.2, mlb = 0.2, mrb = 0.2 }
+UpperLeg = { d_type = 4, base_armor = 15, armor_vs_slash = 17, armor_vs_pierce = 17, armor_vs_bludgeon = 17, armor_vs_cold = 17, armor_vs_fire = 17, armor_vs_acid = 17, armor_vs_electric = 17, bh = 3, mlf = 0.13, llf = 0.18, mrf = 0.13, lrf = 0.18, mlb = 0.13, llb = 0.18, mrb = 0.13, lrb = 0.18 }
+LowerLeg = { d_type = 4, base_armor = 15, armor_vs_slash = 17, armor_vs_pierce = 17, armor_vs_bludgeon = 17, armor_vs_cold = 17, armor_vs_fire = 17, armor_vs_acid = 17, armor_vs_electric = 17, bh = 3, llf = 0.6, lrf = 0.6, llb = 0.6, lrb = 0.6 }
+Foot = { d_type = 4, d_val = 2, d_var = 0.75, base_armor = 15, armor_vs_slash = 17, armor_vs_pierce = 17, armor_vs_bludgeon = 17, armor_vs_cold = 17, armor_vs_fire = 17, armor_vs_acid = 17, armor_vs_electric = 17, bh = 3, llf = 0.22, lrf = 0.22, llb = 0.22, lrb = 0.22 }
+
+[[weenie.create_list]]
+destination_type = 9
+shade = 0.5
+
+[[weenie.emote]]
+category = "Death"
+probability = 0.9
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "A monster's health is displayed below its name in the bottom-right corner of the screen. For more information about a target, select it and then click on the magnifying glass icon."
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.075
+style = 0x8000003C
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000051
+
+[[weenie.emote]]
+category = "Taunt"
+probability = 0.08
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Ouch!"
+
+[[weenie.emote]]
+category = "Taunt"
+probability = 0.16
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Press the [Backspace] key to select your closest attacker. You can also use the [-] and [+] keys to cycle through nearby targets."
+
+[[weenie.event_filter]]
+event = 414

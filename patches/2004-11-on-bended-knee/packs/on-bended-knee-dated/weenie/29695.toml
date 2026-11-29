@@ -1,0 +1,213 @@
+[[weenie]]
+class = 29695
+class_name = "clutchkingsprimarystopgap"
+type = "Creature"
+prov = { from = "source", source = "ACE-World-16PY", revision = "v0.8.8", note = "dated by wcid, window 2004-11-on-bended-knee: confidence one-patch" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 31
+ItemsCapacity = -1
+ContainersCapacity = -1
+Mass = 120
+ItemUseable = 32
+Level = 15
+ArmorType = 0
+PhysicsState = 6292508
+RadarBlipColor = 8
+ShowableOnRadar = 0
+PlayerKillerStatus = 16
+XpOverride = 307
+
+[weenie.bool]
+Stuck = true
+AllowGive = true
+ReportCollisions = true
+Ethereal = true
+Visibility = true
+Attackable = false
+ReportCollisionsAsEnvironment = true
+AllowEdgeSlide = true
+AiImmobile = true
+
+[weenie.float]
+HeartbeatInterval = 5.0
+HeartbeatTimestamp = 0.0
+HealthRate = 0.16
+StaminaRate = 5.0
+ManaRate = 1.0
+ArmorModVsSlash = 0.9
+ArmorModVsPierce = 1.0
+ArmorModVsBludgeon = 1.1
+ArmorModVsCold = 0.4
+ArmorModVsFire = 0.4
+ArmorModVsAcid = 1.0
+ArmorModVsElectric = 0.6
+UseRadius = 3.0
+ResistSlash = 1.0
+ResistPierce = 1.0
+ResistBludgeon = 1.0
+ResistFire = 1.0
+ResistCold = 1.0
+ResistAcid = 1.0
+ResistElectric = 1.0
+ResistHealthBoost = 1.0
+ResistStaminaDrain = 1.0
+ResistStaminaBoost = 1.0
+ResistManaDrain = 1.0
+ResistManaBoost = 1.0
+ObviousRadarRange = 10.0
+ResistHealthDrain = 1.0
+EmotePriority = 1.0
+
+[weenie.string]
+Name = "Clutch of Kings Primary Stopgap!"
+Sex = "Male"
+HeritageGroup = "Sho"
+Template = "Stopgap"
+
+[weenie.did]
+Setup = 0x02000001
+MotionTable = 0x09000001
+SoundTable = 0x20000001
+CombatTable = 0x30000000
+Icon = 0x06001036
+
+[weenie.attribute]
+Strength = { init_level = 90 }
+Endurance = { init_level = 100 }
+Quickness = { init_level = 75 }
+Coordination = { init_level = 120 }
+Focus = { init_level = 140 }
+Self = { init_level = 130 }
+
+[weenie.vital]
+MaxHealth = { init_level = 10, current_level = 60 }
+MaxStamina = { init_level = 10, current_level = 110 }
+MaxMana = { init_level = 10, current_level = 140 }
+
+[weenie.skill]
+MeleeDefense = { sac = 2, init_level = 1, last_used_time = 2164.5617143317963 }
+MissileDefense = { sac = 2, init_level = 1, last_used_time = 2164.5617143317963 }
+UnarmedCombat = { sac = 2, init_level = 1, last_used_time = 2164.5617143317963 }
+
+[weenie.body_part]
+Head = { d_type = 4, bh = 1, hlf = 0.33, hrf = 0.33, hlb = 0.33, hrb = 0.33 }
+Chest = { d_type = 4, bh = 2, hlf = 0.44, mlf = 0.17, hrf = 0.44, mrf = 0.17, hlb = 0.44, mlb = 0.17, hrb = 0.44, mrb = 0.17 }
+Abdomen = { d_type = 4, bh = 3, mlf = 0.17, mrf = 0.17, mlb = 0.17, mrb = 0.17 }
+UpperArm = { d_type = 4, bh = 1, hlf = 0.23, mlf = 0.03, hrf = 0.23, mrf = 0.03, hlb = 0.23, mlb = 0.03, hrb = 0.23, mrb = 0.03 }
+LowerArm = { d_type = 4, bh = 2, mlf = 0.3, mrf = 0.3, mlb = 0.3, mrb = 0.3 }
+Hand = { d_type = 4, d_val = 2, d_var = 0.75, bh = 2, mlf = 0.2, mrf = 0.2, mlb = 0.2, mrb = 0.2 }
+UpperLeg = { d_type = 4, bh = 3, mlf = 0.13, llf = 0.18, mrf = 0.13, lrf = 0.18, mlb = 0.13, llb = 0.18, mrb = 0.13, lrb = 0.18 }
+LowerLeg = { d_type = 4, bh = 3, llf = 0.6, lrf = 0.6, llb = 0.6, lrb = 0.6 }
+Foot = { d_type = 4, d_val = 2, d_var = 0.75, bh = 3, llf = 0.22, lrf = 0.22, llb = 0.22, lrb = 0.22 }
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 1.0
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+delay = 2.0
+extent = 1.0
+motion = 0x13000087
+
+[[weenie.emote.action]]
+type = "WorldBroadcast"
+order = 1
+delay = 600.0
+extent = 1.0
+message = "The Burun Kukuur, Reeshan, has found a way to transfer his girth to an undiscovered area of Izji Qo's temple. His presence can be felt within the temple, but his whereabouts are unknown."
+
+[[weenie.emote.action]]
+type = "WorldBroadcast"
+order = 2
+delay = 432000.0
+extent = 1.0
+message = "A massive wave of magic swells from beneath the surface of the world in the vicinity of Izji Qo's temple. The Burun King, Reeshan, has surfaced once again!"
+
+[[weenie.emote.action]]
+type = "StartEvent"
+order = 3
+delay = 1.0
+extent = 1.0
+message = "EventClutchReeshan"
+
+[[weenie.emote.action]]
+type = "WorldBroadcast"
+order = 4
+delay = 172800.0
+extent = 1.0
+message = "A massive wave of magic pulses out from Ixir Zi's  temple in the Blackmire Swamp. A second Burun King has found his way to Dereth!"
+
+[[weenie.emote.action]]
+type = "StartEvent"
+order = 5
+delay = 1.0
+extent = 1.0
+message = "EventClutchKiree"
+
+[[weenie.emote.action]]
+type = "WorldBroadcast"
+order = 6
+delay = 172800.0
+extent = 1.0
+message = "A chain of magical explosions seer the desert sands near Fadsahil's shop. Somewhere in the depths of Liazk Itzi's temple another Burun King has forced his way through the portal and arrived on Dereth!"
+
+[[weenie.emote.action]]
+type = "StartEvent"
+order = 7
+delay = 1.0
+extent = 1.0
+message = "EventClutchBroodu"
+
+[[weenie.emote.action]]
+type = "WorldBroadcast"
+order = 8
+delay = 172800.0
+extent = 1.0
+message = "In the depths of Hizk Ri's temple, a great magic is unleashed. Waves of mana pound the surrounding area, as another Burun King has forced his way onto Dereth!"
+
+[[weenie.emote.action]]
+type = "StartEvent"
+order = 9
+delay = 1.0
+extent = 1.0
+message = "EventClutchKeerik"
+
+[[weenie.emote.action]]
+type = "WorldBroadcast"
+order = 10
+delay = 172800.0
+extent = 1.0
+message = "Kivik Lir's temple is briefly surrounded in a corona of magical energy. Deep within the temple another Burun King has crossed the vast divide!"
+
+[[weenie.emote.action]]
+type = "StartEvent"
+order = 11
+delay = 1.0
+extent = 1.0
+message = "EventClutchRehir"
+
+[[weenie.emote.action]]
+type = "WorldBroadcast"
+order = 12
+delay = 259200.0
+extent = 1.0
+message = "Off the western shore of the Direlands a soft pulse of energy forms. The energy steadily grows until it crashes into the ocean waters and reveals a partially exhumed temple in the sands. An assault of mana pounds the western surf and then becomes silent. Residents at Ayan Baqur are taken aback at the appearance of a spectral being."
+
+[[weenie.emote.action]]
+type = "StartEvent"
+order = 13
+delay = 1.0
+extent = 1.0
+message = "EventClutchBrowerk"
+
+[[weenie.emote.action]]
+type = "StopEvent"
+order = 14
+delay = 20.0
+extent = 1.0
+message = "EventClutchKingsPrimary"

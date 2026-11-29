@@ -1,0 +1,171 @@
+[[weenie]]
+class = 6788
+class_name = "soulcrystalnexus"
+type = "Creature"
+prov = { from = "source", source = "ACE-World-16PY", revision = "v0.8.8", note = "named in the notes of 2000-04-thorns-of-the-hopeslayer (listed as new)" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 47
+PaletteTemplate = 2
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 1
+Level = 126
+ArmorType = 0
+CombatMode = 2
+TargetingTactic = 5
+CombatTactic = 4
+PhysicsState = 3080
+ShowableOnRadar = 4
+XpOverride = 54180
+
+[weenie.bool]
+Stuck = true
+AiUsesMana = true
+IgnoreCollisions = false
+ReportCollisions = true
+Ethereal = false
+LightsStatus = true
+
+[weenie.float]
+HeartbeatInterval = 5.0
+HeartbeatTimestamp = 0.0
+HealthRate = 1.0
+StaminaRate = 5.0
+ManaRate = 2.0
+Shade = 0.5
+ArmorModVsSlash = 1.0
+ArmorModVsPierce = 1.0
+ArmorModVsBludgeon = 1.0
+ArmorModVsCold = 1.0
+ArmorModVsFire = 1.2
+ArmorModVsAcid = 1.08
+ArmorModVsElectric = 100.0
+VisualAwarenessRange = 12.0
+PowerupTime = 1.0
+ChargeSpeed = 1.0
+DefaultScale = 1.5
+ResistSlash = 1.0
+ResistPierce = 1.0
+ResistBludgeon = 1.0
+ResistFire = 0.9
+ResistCold = 0.65
+ResistAcid = 0.3
+ResistElectric = 1.0
+ResistHealthBoost = 1.0
+ResistStaminaDrain = 1.0
+ResistStaminaBoost = 1.0
+ResistManaDrain = 1.0
+ResistManaBoost = 1.0
+AiUseMagicDelay = 2.0
+ObviousRadarRange = 10.0
+ResistHealthDrain = 1.0
+
+[weenie.string]
+Name = "Nexus Crystal"
+
+[weenie.did]
+Setup = 0x02000700
+MotionTable = 0x09000097
+SoundTable = 0x20000059
+CombatTable = 0x30000027
+PaletteBase = 0x04000BEF
+ClothingBase = 0x10000193
+Icon = 0x06001B4B
+PhysicsEffectTable = 0x34000073
+
+[weenie.attribute]
+Strength = { init_level = 300 }
+Endurance = { init_level = 300 }
+Quickness = { init_level = 150 }
+Coordination = { init_level = 300 }
+Focus = { init_level = 350 }
+Self = { init_level = 350 }
+
+[weenie.vital]
+MaxHealth = { init_level = 600, current_level = 750 }
+MaxStamina = { init_level = 500, current_level = 800 }
+MaxMana = { init_level = 2000, current_level = 2350 }
+
+[weenie.skill]
+MeleeDefense = { sac = 3, init_level = 200, last_used_time = 495.5393793391641 }
+MissileDefense = { sac = 3, init_level = 350, last_used_time = 495.5393793391641 }
+UnarmedCombat = { sac = 3, init_level = 200, last_used_time = 495.5393793391641 }
+MagicDefense = { sac = 3, init_level = 400, last_used_time = 495.5393793391641 }
+Deception = { sac = 3, init_level = 100, last_used_time = 495.5393793391641 }
+Run = { sac = 2, init_level = 10, last_used_time = 495.5393793391641 }
+CreatureEnchantment = { sac = 3, init_level = 400, last_used_time = 495.5393793391641 }
+LifeMagic = { sac = 3, init_level = 400, last_used_time = 495.5393793391641 }
+WarMagic = { sac = 3, init_level = 400, last_used_time = 495.5393793391641 }
+
+[weenie.body_part]
+Head = { d_type = 4, d_val = 50, d_var = 0.75, base_armor = 200, armor_vs_slash = 200, armor_vs_pierce = 200, armor_vs_bludgeon = 200, armor_vs_cold = 200, armor_vs_fire = 240, armor_vs_acid = 216, armor_vs_electric = 20000, bh = 1, hlf = 0.5, mlf = 0.2, hrf = 0.5, mrf = 0.2 }
+FrontLeg = { d_type = 4, base_armor = 220, armor_vs_slash = 220, armor_vs_pierce = 220, armor_vs_bludgeon = 220, armor_vs_cold = 220, armor_vs_fire = 264, armor_vs_acid = 238, armor_vs_electric = 22000, bh = 2, hlf = 0.2, mlf = 0.4, llf = 0.5, hrf = 0.2, mrf = 0.4, lrf = 0.5 }
+FrontFoot = { d_type = 4, d_val = 50, d_var = 0.75, base_armor = 200, armor_vs_slash = 200, armor_vs_pierce = 200, armor_vs_bludgeon = 200, armor_vs_cold = 200, armor_vs_fire = 240, armor_vs_acid = 216, armor_vs_electric = 20000, bh = 3, llf = 0.25, lrf = 0.25 }
+RearLeg = { d_type = 4, base_armor = 220, armor_vs_slash = 220, armor_vs_pierce = 220, armor_vs_bludgeon = 220, armor_vs_cold = 220, armor_vs_fire = 264, armor_vs_acid = 238, armor_vs_electric = 22000, bh = 2, hlb = 0.3, mlb = 0.4, llb = 0.5, hrb = 0.3, mrb = 0.4, lrb = 0.5 }
+RearFoot = { d_type = 4, d_val = 50, d_var = 0.75, base_armor = 200, armor_vs_slash = 200, armor_vs_pierce = 200, armor_vs_bludgeon = 200, armor_vs_cold = 200, armor_vs_fire = 240, armor_vs_acid = 216, armor_vs_electric = 20000, bh = 3, llb = 0.25, lrb = 0.25 }
+Torso = { d_type = 4, base_armor = 220, armor_vs_slash = 220, armor_vs_pierce = 220, armor_vs_bludgeon = 220, armor_vs_cold = 220, armor_vs_fire = 264, armor_vs_acid = 238, armor_vs_electric = 22000, bh = 2, hlf = 0.3, mlf = 0.4, llf = 0.25, hrf = 0.3, mrf = 0.4, lrf = 0.25, hlb = 0.6, mlb = 0.5, llb = 0.25, hrb = 0.6, mrb = 0.5, lrb = 0.25 }
+Tail = { d_type = 4, d_val = 50, d_var = 0.75, base_armor = 200, armor_vs_slash = 200, armor_vs_pierce = 200, armor_vs_bludgeon = 200, armor_vs_cold = 200, armor_vs_fire = 240, armor_vs_acid = 216, armor_vs_electric = 20000, bh = 2, hlb = 0.1, mlb = 0.1, hrb = 0.1, mrb = 0.1 }
+
+[weenie.spell_book]
+80 = 2.083
+170 = 2.083
+279 = 2.083
+628 = 2.083
+652 = 2.083
+1089 = 2.083
+1161 = 2.083
+1176 = 2.083
+1242 = 2.083
+1312 = 2.083
+1420 = 2.083
+
+[[weenie.create_list]]
+destination_type = 1
+weenie_class_id = 6807
+stack_size = 1
+
+[[weenie.create_list]]
+destination_type = 1
+weenie_class_id = 6621
+stack_size = 1
+
+[[weenie.create_list]]
+destination_type = 1
+weenie_class_id = 6621
+stack_size = 1
+
+[[weenie.create_list]]
+destination_type = 1
+weenie_class_id = 6621
+stack_size = 1
+
+[[weenie.create_list]]
+destination_type = 1
+weenie_class_id = 6621
+stack_size = 1
+
+[[weenie.create_list]]
+destination_type = 9
+shade = 0.98
+
+[[weenie.emote]]
+category = "Death"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "WorldBroadcast"
+extent = 1.0
+message = "The wind brings important tidings: with the destruction of the great Nexus Crystal by %s, the shadows suddenly withdraw!  From all across the land, the shadows seem to leap away, returning to their dark corners to hide.  It seems that Dereth is safe...for now."
+
+[[weenie.emote.action]]
+type = "LocalBroadcast"
+order = 1
+message = "The destruction of the Nexus Crystal brings a burst of heat through the area, followed by a cool, chill wind.  Shadows seem to leap up and fall away...in the distance, a faint voice seems to cry: \"Retreat, in his name!\" and then there is nothing more\""
+
+[[weenie.event_filter]]
+event = 94
+
+[[weenie.event_filter]]
+event = 414

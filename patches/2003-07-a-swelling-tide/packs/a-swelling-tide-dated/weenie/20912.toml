@@ -1,0 +1,181 @@
+[[weenie]]
+class = 20912
+prov = { from = "source", source = "ACE-World-16PY", revision = "v0.8.8", note = "emote as the classes they name come: named in the notes of 2002-07-repercussions (listed as new)" }
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.02
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Say"
+message = "If you have a moment to spare, please come talk to me."
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 24470
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "Well, it looks like you've done pretty well down there. I've got a reward for your efforts--it's only fair that we give you something. You have, after all, returned the productivity to the farm for the time being."
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+order = 3
+extent = 1.0
+message = "level_test1"
+min = 60
+max = 9999
+stat = 25
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 2
+extent = 1.0
+message = "HarkerKilled"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "HarkerKilled"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "While I appreciate your enthusiasm, we've been experiencing less trouble. Try back in a few weeks--maybe things will have changed by then."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 2.0
+extent = 1.0
+message = "Of course, if you've brought me proof of your efforts in the deep, hand it to me so I may reward you."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "HarkerKilled"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "Hello friend. We've fallen on some hard times here in Martine's Retreat. With Martine being gone for so long, we can only surmise that he is indeed dead. But that is the least of our problems."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 3.0
+extent = 1.0
+message = "About two weeks ago Remmick, our head farmer, came up from the subterranean farm and said that it was madness down there. It seems that a farm hand named Harker had become... touched."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 3.0
+extent = 1.0
+message = "If you wouldn't mind helping us out with getting some of the food and maybe killing Harker, we'd be in your debt. I'd pay you handsomely."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+delay = 2.0
+extent = 1.0
+message = "Before you go, you might want to speak to Remmick. He might have some pointers for you."
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "level_test1"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+destination_type = 0
+weenie_class_id = 24467
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "If you show these to Leandra she might be able to explain the special properties of these gauntlets."
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "level_test2"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+destination_type = 0
+weenie_class_id = 24463
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "While these aren't as potent as the other gauntlets, they have the distinction of three cantrips."
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "level_test1"
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+extent = 1.0
+message = "level_test2"
+min = 1
+max = 59
+stat = 25
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "level_test2"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "This should not be possible."

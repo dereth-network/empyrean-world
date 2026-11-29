@@ -1,0 +1,498 @@
+[[weenie]]
+class = 25794
+class_name = "snowmanmom"
+type = "Creature"
+prov = { from = "source", source = "ACE-World-16PY", revision = "v0.8.8", note = "named in the notes of 2003-12-waking-from-the-abyss (listed as new)" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 39
+ItemsCapacity = -1
+ContainersCapacity = -1
+Mass = 120
+ItemUseable = 32
+Level = 21
+ArmorType = 0
+PhysicsState = 6292488
+RadarBlipColor = 8
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+XpOverride = 15
+
+[weenie.bool]
+Stuck = true
+AllowGive = true
+IgnoreCollisions = false
+ReportCollisions = true
+Ethereal = false
+Attackable = false
+ReportCollisionsAsEnvironment = true
+AllowEdgeSlide = true
+
+[weenie.float]
+HeartbeatInterval = 3.0
+HeartbeatTimestamp = 0.0
+HealthRate = 0.16
+StaminaRate = 5.0
+ManaRate = 1.0
+ArmorModVsSlash = 1.0
+ArmorModVsPierce = 1.4
+ArmorModVsBludgeon = 1.0
+ArmorModVsCold = 0.1
+ArmorModVsFire = 0.3
+ArmorModVsAcid = 1.0
+ArmorModVsElectric = 1.0
+DefaultScale = 0.8
+UseRadius = 3.0
+ResistSlash = 1.0
+ResistPierce = 1.0
+ResistBludgeon = 1.0
+ResistFire = 1.0
+ResistCold = 0.0
+ResistAcid = 1.0
+ResistElectric = 1.0
+ResistHealthBoost = 1.0
+ResistStaminaDrain = 1.0
+ResistStaminaBoost = 1.0
+ResistManaDrain = 1.0
+ResistManaBoost = 1.0
+ObviousRadarRange = 10.0
+ResistHealthDrain = 1.0
+
+[weenie.string]
+Name = "Emma"
+Template = "Mother"
+
+[weenie.did]
+Setup = 0x02000FF8
+MotionTable = 0x09000090
+SoundTable = 0x20000058
+CombatTable = 0x30000026
+Icon = 0x060016C5
+
+[weenie.attribute]
+Strength = { init_level = 25 }
+Endurance = { init_level = 1 }
+Quickness = { init_level = 5 }
+Coordination = { init_level = 1 }
+Focus = { init_level = 50 }
+Self = { init_level = 50 }
+
+[weenie.vital]
+MaxHealth = { init_level = 9, current_level = 10 }
+MaxStamina = { init_level = 70, current_level = 71 }
+MaxMana = { init_level = 10, current_level = 60 }
+
+[weenie.skill]
+Run = { sac = 2, init_level = 100, last_used_time = 1666.2697553572868 }
+
+[weenie.body_part]
+Head = { d_type = 4, base_armor = 3, armor_vs_slash = 3, armor_vs_pierce = 4, armor_vs_bludgeon = 3, armor_vs_fire = 1, armor_vs_acid = 3, armor_vs_electric = 3, bh = 1, hlf = 0.33, hrf = 0.33, hlb = 0.33, hrb = 0.33 }
+Chest = { d_type = 4, base_armor = 5, armor_vs_slash = 5, armor_vs_pierce = 7, armor_vs_bludgeon = 5, armor_vs_cold = 1, armor_vs_fire = 2, armor_vs_acid = 5, armor_vs_electric = 5, bh = 2, hlf = 0.44, mlf = 0.17, hrf = 0.44, mrf = 0.17, hlb = 0.44, mlb = 0.17, hrb = 0.44, mrb = 0.17 }
+Abdomen = { d_type = 4, base_armor = 7, armor_vs_slash = 7, armor_vs_pierce = 10, armor_vs_bludgeon = 7, armor_vs_cold = 1, armor_vs_fire = 2, armor_vs_acid = 7, armor_vs_electric = 7, bh = 3, mlf = 0.17, mrf = 0.17, mlb = 0.17, mrb = 0.17 }
+UpperArm = { d_type = 4, base_armor = 5, armor_vs_slash = 5, armor_vs_pierce = 7, armor_vs_bludgeon = 5, armor_vs_cold = 1, armor_vs_fire = 2, armor_vs_acid = 5, armor_vs_electric = 5, bh = 1, hlf = 0.23, mlf = 0.03, hrf = 0.23, mrf = 0.03, hlb = 0.23, mlb = 0.03, hrb = 0.23, mrb = 0.03 }
+LowerArm = { d_type = 4, base_armor = 5, armor_vs_slash = 5, armor_vs_pierce = 7, armor_vs_bludgeon = 5, armor_vs_cold = 1, armor_vs_fire = 2, armor_vs_acid = 5, armor_vs_electric = 5, bh = 2, mlf = 0.3, mrf = 0.3, mlb = 0.3, mrb = 0.3 }
+Hand = { d_type = 4, d_val = 3, d_var = 0.75, base_armor = 10, armor_vs_slash = 10, armor_vs_pierce = 14, armor_vs_bludgeon = 10, armor_vs_cold = 1, armor_vs_fire = 3, armor_vs_acid = 10, armor_vs_electric = 10, bh = 2, mlf = 0.2, mrf = 0.2, mlb = 0.2, mrb = 0.2 }
+UpperLeg = { d_type = 4, base_armor = 7, armor_vs_slash = 7, armor_vs_pierce = 10, armor_vs_bludgeon = 7, armor_vs_cold = 1, armor_vs_fire = 2, armor_vs_acid = 7, armor_vs_electric = 7, bh = 3, mlf = 0.13, llf = 0.18, mrf = 0.13, lrf = 0.18, mlb = 0.13, llb = 0.18, mrb = 0.13, lrb = 0.18 }
+LowerLeg = { d_type = 4, base_armor = 7, armor_vs_slash = 7, armor_vs_pierce = 10, armor_vs_bludgeon = 7, armor_vs_cold = 1, armor_vs_fire = 2, armor_vs_acid = 7, armor_vs_electric = 7, bh = 3, llf = 0.6, lrf = 0.6, llb = 0.6, lrb = 0.6 }
+Foot = { d_type = 4, d_val = 3, d_var = 0.75, base_armor = 7, armor_vs_slash = 7, armor_vs_pierce = 10, armor_vs_bludgeon = 7, armor_vs_cold = 1, armor_vs_fire = 2, armor_vs_acid = 7, armor_vs_electric = 7, bh = 3, llf = 0.22, lrf = 0.22, llb = 0.22, lrb = 0.22 }
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.05
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000052
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.06
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000051
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.07
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Say"
+message = "You kids should come in soon! It's getting too warm out!"
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.08
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Say"
+message = "Oh, I hope that nasty golem doesn't come back."
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 25798
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "Oh! You made it back alright! I'm so very happy! And you brought proof of Scold's demise. I can't thank you enough! Here's a little something I froze for you while you were gone."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 3
+delay = 3.0
+extent = 1.0
+destination_type = 0
+weenie_class_id = 25783
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 4
+delay = 1.0
+extent = 1.0
+message = "It's magically resistant to heat so it won't melt. It hope it will helps to remind you not to chop up people just because they are made of snow."
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 2456
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "Hot! Hot! Too hot!"
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 3
+extent = 1.0
+motion = 0x10000051
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 4
+extent = 1.0
+motion = 0x10000051
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 5
+delay = 0.5
+extent = 1.0
+message = "I can't drink hot tea deary, it goes right through me."
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 2466
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "Hot! Hot! Too hot!"
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 3
+extent = 1.0
+motion = 0x10000051
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 4
+extent = 1.0
+motion = 0x10000051
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 5
+delay = 0.5
+extent = 1.0
+message = "I can't drink hot tea deary, it goes right through me."
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 5672
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "Hot! Hot! Too hot!"
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 3
+extent = 1.0
+motion = 0x10000051
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 4
+extent = 1.0
+motion = 0x10000051
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 5
+delay = 0.5
+extent = 1.0
+message = "I can't drink hot tea deary, it goes right through me."
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 7844
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "A nice cold cup of tea and a good friend to chat with. This is nice now isn't it? Time was when I could have a nice tea without worrying about some homicidal lump of animated lava coming in here and killing us all!"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+delay = 5.0
+extent = 1.0
+message = "Oh my, I'm so sorry dear, I've been a little jumpy ever since Frank was melted."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 4
+delay = 2.0
+extent = 1.0
+message = "%mn wipes a few icicles away and stares out the igloo door."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 5
+delay = 3.0
+extent = 1.0
+message = "He was such a good snowman and he was so good with the children. We all miss him terribly."
+
+[[weenie.emote]]
+category = "Use"
+probability = 0.33
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "Hello dear! I'm quite busy, but I love guests -- so just sit anywhere you like and we can have some tea and a nice chat."
+
+[[weenie.emote]]
+category = "Use"
+probability = 0.65
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "Nip and Numb are such good boys. I worry how this whole Scold thing is affecting them though. I think Nip is getting a bit angry. Have you ever seen an angry snowman? I don't want that for my son."
+
+[[weenie.emote]]
+category = "Use"
+probability = 0.98
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "That big brute of a golem! Scold actually enjoys destroying our little town. He must have had a bad childhood, but that's no excuse to take it out on us!"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+extent = 1.0
+message = "You look like a kind human. Please help us."
+
+[[weenie.emote]]
+category = "Use"
+probability = 0.99
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "Did the Mayor ask about me?"
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqStringStat"
+order = 2
+extent = 1.0
+message = "is_male"
+test_string = "Male"
+stat = 3
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "is_male"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "%mn looks you up and down."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "You know, if you were covered in snow, you wouldn't make a half bad snowman."
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "is_female"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "I need to find myself a real Snowman."
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "is_male"
+
+[[weenie.emote.action]]
+type = "InqStringStat"
+extent = 1.0
+message = "is_female"
+test_string = "Female"
+stat = 3
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "is_female"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Oh, isn't that nice -- a human!"

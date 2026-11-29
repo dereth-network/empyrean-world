@@ -1,0 +1,50 @@
+[[weenie]]
+class = 10893
+class_name = "boygrubcisterninfested-xp"
+type = "Switch"
+prov = { from = "source", source = "ACE-World-16PY", revision = "v0.8.8", note = "dated by wcid, window 2001-10-dark-majesty: confidence one-patch" }
+
+[weenie.int]
+ItemType = 2048
+ItemUseable = 48
+Value = 0
+ActivationResponse = 2048
+PhysicsState = 16
+Active = 1
+
+[weenie.bool]
+Stuck = true
+Ethereal = false
+GravityStatus = false
+
+[weenie.float]
+DefaultScale = 1.1
+UseRadius = 1.0
+
+[weenie.string]
+Name = "Olthoi Cistern"
+Use = "There is an opening in the top of the cistern that you might be able to reach into."
+
+[weenie.did]
+Setup = 0x02000B26
+MotionTable = 0x09000128
+Icon = 0x06002B00
+PhysicsEffectTable = 0x3400002B
+
+[weenie.iid]
+ActivationTarget = 0x00000000
+
+[[weenie.emote]]
+category = "Activation"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "As you reach into the cistern, your hand begins to itch. The sensation dies down after a moment."
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 1
+extent = 1.0
+message = "BoyGrubInfested"

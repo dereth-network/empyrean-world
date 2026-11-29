@@ -1,0 +1,360 @@
+[[weenie]]
+class = 21274
+class_name = "follyinvisiblenpc"
+type = "Creature"
+prov = { from = "source", source = "ACE-World-16PY", revision = "v0.8.8", note = "dated by wcid, window 2002-08-atonement: confidence one-patch" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 31
+ItemsCapacity = -1
+ContainersCapacity = -1
+Mass = 120
+ItemUseable = 32
+Level = 15
+ArmorType = 0
+PhysicsState = 6292508
+RadarBlipColor = 8
+ShowableOnRadar = 0
+PlayerKillerStatus = 16
+XpOverride = 307
+
+[weenie.bool]
+Stuck = true
+AllowGive = true
+ReportCollisions = true
+Ethereal = true
+Visibility = true
+Attackable = false
+ReportCollisionsAsEnvironment = true
+AllowEdgeSlide = true
+AiImmobile = true
+
+[weenie.float]
+HeartbeatInterval = 5.0
+HeartbeatTimestamp = 0.0
+HealthRate = 0.16
+StaminaRate = 5.0
+ManaRate = 1.0
+ArmorModVsSlash = 0.9
+ArmorModVsPierce = 1.0
+ArmorModVsBludgeon = 1.1
+ArmorModVsCold = 0.4
+ArmorModVsFire = 0.4
+ArmorModVsAcid = 1.0
+ArmorModVsElectric = 0.6
+UseRadius = 3.0
+ResistSlash = 1.0
+ResistPierce = 1.0
+ResistBludgeon = 1.0
+ResistFire = 1.0
+ResistCold = 1.0
+ResistAcid = 1.0
+ResistElectric = 1.0
+ResistHealthBoost = 1.0
+ResistStaminaDrain = 1.0
+ResistStaminaBoost = 1.0
+ResistManaDrain = 1.0
+ResistManaBoost = 1.0
+ObviousRadarRange = 10.0
+ResistHealthDrain = 1.0
+EmotePriority = 1.0
+
+[weenie.string]
+Name = "Invisible Folly NPC"
+Sex = "Male"
+HeritageGroup = "Sho"
+Template = "Stopgap"
+
+[weenie.did]
+Setup = 0x02000001
+MotionTable = 0x09000001
+SoundTable = 0x20000001
+CombatTable = 0x30000000
+Icon = 0x06001036
+
+[weenie.attribute]
+Strength = { init_level = 90 }
+Endurance = { init_level = 100 }
+Quickness = { init_level = 75 }
+Coordination = { init_level = 120 }
+Focus = { init_level = 140 }
+Self = { init_level = 130 }
+
+[weenie.vital]
+MaxHealth = { init_level = 10, current_level = 60 }
+MaxStamina = { init_level = 10, current_level = 110 }
+MaxMana = { init_level = 10, current_level = 140 }
+
+[weenie.skill]
+MeleeDefense = { sac = 2, init_level = 1, last_used_time = 1294.1754583110342 }
+MissileDefense = { sac = 2, init_level = 1, last_used_time = 1294.1754583110342 }
+UnarmedCombat = { sac = 2, init_level = 1, last_used_time = 1294.1754583110342 }
+
+[weenie.body_part]
+Head = { d_type = 4, bh = 1, hlf = 0.33, hrf = 0.33, hlb = 0.33, hrb = 0.33 }
+Chest = { d_type = 4, bh = 2, hlf = 0.44, mlf = 0.17, hrf = 0.44, mrf = 0.17, hlb = 0.44, mlb = 0.17, hrb = 0.44, mrb = 0.17 }
+Abdomen = { d_type = 4, bh = 3, mlf = 0.17, mrf = 0.17, mlb = 0.17, mrb = 0.17 }
+UpperArm = { d_type = 4, bh = 1, hlf = 0.23, mlf = 0.03, hrf = 0.23, mrf = 0.03, hlb = 0.23, mlb = 0.03, hrb = 0.23, mrb = 0.03 }
+LowerArm = { d_type = 4, bh = 2, mlf = 0.3, mrf = 0.3, mlb = 0.3, mrb = 0.3 }
+Hand = { d_type = 4, d_val = 2, d_var = 0.75, bh = 2, mlf = 0.2, mrf = 0.2, mlb = 0.2, mrb = 0.2 }
+UpperLeg = { d_type = 4, bh = 3, mlf = 0.13, llf = 0.18, mrf = 0.13, lrf = 0.18, mlb = 0.13, llb = 0.18, mrb = 0.13, lrb = 0.18 }
+LowerLeg = { d_type = 4, bh = 3, llf = 0.6, lrf = 0.6, llb = 0.6, lrb = 0.6 }
+Foot = { d_type = 4, d_val = 2, d_var = 0.75, bh = 3, llf = 0.22, lrf = 0.22, llb = 0.22, lrb = 0.22 }
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 1.0
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+delay = 2.0
+extent = 1.0
+motion = 0x13000087
+
+[[weenie.emote.action]]
+type = "WorldBroadcast"
+order = 1
+delay = 10.0
+extent = 1.0
+message = "The sky is split by the sound of thunder. Gaerlan's Citadel rocks under the force of a great assault. As the fury subsides, two voices are carried across the world."
+
+[[weenie.emote.action]]
+type = "WorldBroadcast"
+order = 2
+delay = 10.0
+extent = 1.0
+message = "Gaerlan says, \"Insolence. How dare you enter my citadel?\""
+
+[[weenie.emote.action]]
+type = "WorldBroadcast"
+order = 3
+delay = 10.0
+extent = 1.0
+message = "Martine says, \"I am here to exact my vengeance, and make amends for what I have done.\""
+
+[[weenie.emote.action]]
+type = "WorldBroadcast"
+order = 4
+delay = 25.0
+extent = 1.0
+message = "The sounds of powerful magic tear through valleys, and threaten to shake buildings to their foundations. As the sounds subside the voices return."
+
+[[weenie.emote.action]]
+type = "WorldBroadcast"
+order = 5
+delay = 10.0
+extent = 1.0
+message = "Gaerlan says, \"There is no magic you can call upon that I cannot match. There is nothing in this world that you know, that I have not already stolen from your mind. You were a clever tool, nothing more. We are your greater in every way. Why rise against what you cannot hope to stand against.\""
+
+[[weenie.emote.action]]
+type = "WorldBroadcast"
+order = 6
+delay = 10.0
+extent = 1.0
+message = "Martine says, \"I am not going to let you eradicate our people. We have fought too long and struggled to survive here.\""
+
+[[weenie.emote.action]]
+type = "WorldBroadcast"
+order = 7
+delay = 10.0
+extent = 1.0
+message = "A thunderous clash of magical energies is unleashed across the skyline above Gaerlan's Citadel and the voices fall silent."
+
+[[weenie.emote.action]]
+type = "WorldBroadcast"
+order = 8
+delay = 10800.0
+extent = 1.0
+message = "Voices sunder the air as Gaerlan and Martine continue the struggle on the citadel."
+
+[[weenie.emote.action]]
+type = "WorldBroadcast"
+order = 9
+delay = 10.0
+extent = 1.0
+message = "Gaerlan says, \"You grow weaker. You have yet to breach the citadel proper, yet still you think you will survive. Can you not see the power that I now possess?\""
+
+[[weenie.emote.action]]
+type = "WorldBroadcast"
+order = 10
+delay = 10.0
+extent = 1.0
+message = "Martine says, \"Power is relative, Gaerlan. Yours will wane, and I will not fail. I owe too much to these people to fail.\""
+
+[[weenie.emote.action]]
+type = "WorldBroadcast"
+order = 11
+delay = 30.0
+extent = 1.0
+message = "The mountains in northern Osteth shake under a great force. Around Gaerlan's Citadel a halo of frost erupts and disspates."
+
+[[weenie.emote.action]]
+type = "WorldBroadcast"
+order = 12
+delay = 10.0
+extent = 1.0
+message = "Martine says, \"So you are weakening...\""
+
+[[weenie.emote.action]]
+type = "WorldBroadcast"
+order = 13
+delay = 10.0
+extent = 1.0
+message = "Gaerlan says, \"Come for me childling, vermin...human.\""
+
+[[weenie.emote.action]]
+type = "WorldBroadcast"
+order = 14
+delay = 10800.0
+extent = 1.0
+message = "At Gaerlan's citadel a violent explosion brightens the sky for a moment. Flames erupt from the western side of the citadel as Martine tears through more of Gaerlan's forces."
+
+[[weenie.emote.action]]
+type = "WorldBroadcast"
+order = 15
+delay = 10.0
+extent = 1.0
+message = "Martine says, \"Nothing can hinder me now Gaerlan. I have routed two of your commanders thus far, and then I shall destroy you.\""
+
+[[weenie.emote.action]]
+type = "WorldBroadcast"
+order = 16
+delay = 10.0
+extent = 1.0
+message = "Gaerlan says, \"I have watched you Martine. You have sloughed your true form away, returning to what you once were. Why? Tell me Martine...have you seen the portal that I have created for you? I have given you the way home.\""
+
+[[weenie.emote.action]]
+type = "WorldBroadcast"
+order = 17
+delay = 10.0
+extent = 1.0
+message = "Martine says, \"No! Asheron told me that it cannot be done, the research was destroyed.\""
+
+[[weenie.emote.action]]
+type = "WorldBroadcast"
+order = 18
+delay = 10.0
+extent = 1.0
+message = "WorldBroadcast Gaerlan says, \"Destroyed? He never found his way there again, and then there were his greater failures to attend to. But even he forgot the other, the one who went native and lived there. Not all minds are so strong.\""
+
+[[weenie.emote.action]]
+type = "WorldBroadcast"
+order = 19
+delay = 10.0
+extent = 1.0
+message = "A maniacal laughter fills the air. Martine's voice cracks and a scream of rage explodes into a sound of metal scraping on metal."
+
+[[weenie.emote.action]]
+type = "WorldBroadcast"
+order = 20
+delay = 10.0
+extent = 1.0
+message = "WorldBroadcast Gaerlan says, \"The Old Man is a fool, and will be as dead as you shall be, should you continue this foolish crusade.\""
+
+[[weenie.emote.action]]
+type = "WorldBroadcast"
+order = 21
+delay = 10800.0
+extent = 1.0
+message = "Acid rains from the citadel as Martine reaches the base of the tower."
+
+[[weenie.emote.action]]
+type = "WorldBroadcast"
+order = 22
+delay = 10.0
+extent = 1.0
+message = "Gaerlan says, \"At last. Well then vermin, let us see what you have brought me.\""
+
+[[weenie.emote.action]]
+type = "WorldBroadcast"
+order = 23
+delay = 10.0
+extent = 1.0
+message = "Martine says, \"I have brought you the end, Gaerlan. I have brought you death.\""
+
+[[weenie.emote.action]]
+type = "WorldBroadcast"
+order = 24
+delay = 10.0
+extent = 1.0
+message = "Gaerlan laughs. \"You have once again forsaken your human form. A pity. I should have liked crushing you as I will the lifestones that defend your precious race. You have come to exact your vengeance...come then rodent, let me weigh you and give you the death you crave.\""
+
+[[weenie.emote.action]]
+type = "WorldBroadcast"
+order = 25
+delay = 10.0
+extent = 1.0
+message = "The battle rises through the tower, as the combatants unleash arcane power that threatens to sunder the world. The world trembles. The wizards ascend to the pinnacle of the citadel's tower."
+
+[[weenie.emote.action]]
+type = "WorldBroadcast"
+order = 26
+delay = 10800.0
+extent = 1.0
+message = "Gaerlan says, \"And so I have proven the victor. You have lost...Isparian.\""
+
+[[weenie.emote.action]]
+type = "WorldBroadcast"
+order = 27
+delay = 10.0
+extent = 1.0
+message = "Martine says, \"I have yet to lose Gaerlan.\""
+
+[[weenie.emote.action]]
+type = "WorldBroadcast"
+order = 28
+delay = 10.0
+extent = 1.0
+message = "At the crest of the tower a vibrant purple glow begins. An electric hum floods the world. At the citadel a windstorm rushes toward the apex of the tower as Martine prepares to unleash his greatest spell."
+
+[[weenie.emote.action]]
+type = "WorldBroadcast"
+order = 29
+delay = 10.0
+extent = 1.0
+message = "Gaerlan shouts above the hum and the rush of wind, \"You are no more!\""
+
+[[weenie.emote.action]]
+type = "WorldBroadcast"
+order = 30
+delay = 10.0
+extent = 1.0
+message = "A twist of elemental energy is released from Gaerlan's hands as he leaps from the top of his tower, the elemental energy surrounds Martine."
+
+[[weenie.emote.action]]
+type = "WorldBroadcast"
+order = 31
+delay = 10.0
+extent = 1.0
+message = "As Martine unleashes the magic within him the sky flashes purple. The elemental prison about him holds the blast within for a long moment, and the world falls silent."
+
+[[weenie.emote.action]]
+type = "WorldBroadcast"
+order = 32
+delay = 50.0
+extent = 1.0
+message = "Gaerlan says, \"Insignificant. Martine is no more, run to your hovels, run to Asheron! Though not even he can protect you!\""
+
+[[weenie.emote.action]]
+type = "WorldBroadcast"
+order = 33
+delay = 300.0
+extent = 1.0
+message = "The clouds above the citadel clear. The portal that once beckoned at the zenith of the tower is no more. The citadel begins to shake, and grows unstable. It falls toward the earth slowly at first, and then accelerates."
+
+[[weenie.emote.action]]
+type = "WorldBroadcast"
+order = 34
+delay = 10.0
+extent = 1.0
+message = "Gaerlan howls with rage as he realizes what has transpired and what is happening."
+
+[[weenie.emote.action]]
+type = "WorldBroadcast"
+order = 35
+delay = 30.0
+extent = 1.0
+message = "Asheron bellows, \"Yes Gaerlan. I am very much alive, you have no Throne to protect you now. The time for reckoning is at hand.\""

@@ -1,0 +1,498 @@
+[[weenie]]
+class = 27263
+class_name = "golemhunterhigh"
+type = "Creature"
+prov = { from = "source", source = "ACE-World-16PY", revision = "v0.8.8", note = "named in the notes of 2004-05-mired-hearts (listed as new)" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 57
+PaletteTemplate = 2
+ItemsCapacity = -1
+ContainersCapacity = -1
+Mass = 120
+ItemUseable = 32
+Level = 89
+ArmorType = 0
+PhysicsState = 6292504
+RadarBlipColor = 8
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+XpOverride = 9792
+
+[weenie.bool]
+Stuck = true
+AllowGive = true
+ReportCollisions = true
+Ethereal = false
+Attackable = false
+ReportCollisionsAsEnvironment = true
+AllowEdgeSlide = true
+AiImmobile = true
+
+[weenie.float]
+HeartbeatInterval = 5.0
+HeartbeatTimestamp = 0.0
+HealthRate = 0.16
+StaminaRate = 5.0
+ManaRate = 1.0
+ResetInterval = 300.0
+Shade = 0.5
+ArmorModVsSlash = 0.9
+ArmorModVsPierce = 1.0
+ArmorModVsBludgeon = 1.1
+ArmorModVsCold = 0.4
+ArmorModVsFire = 0.4
+ArmorModVsAcid = 1.0
+ArmorModVsElectric = 0.6
+DefaultScale = 1.3
+UseRadius = 30.0
+ResistSlash = 1.0
+ResistPierce = 1.0
+ResistBludgeon = 1.0
+ResistFire = 1.0
+ResistCold = 1.0
+ResistAcid = 1.0
+ResistElectric = 1.0
+ResistHealthBoost = 1.0
+ResistStaminaDrain = 1.0
+ResistStaminaBoost = 1.0
+ResistManaDrain = 1.0
+ResistManaBoost = 1.0
+ObviousRadarRange = 10.0
+ResistHealthDrain = 1.0
+
+[weenie.string]
+Name = "Aun Autuorea"
+Template = "Magma Golem Hunter"
+
+[weenie.did]
+Setup = 0x02000A7D
+MotionTable = 0x09000001
+SoundTable = 0x20000013
+CombatTable = 0x3000000C
+PaletteBase = 0x04001140
+ClothingBase = 0x100002E1
+Icon = 0x0600210C
+
+[weenie.attribute]
+Strength = { init_level = 250 }
+Endurance = { init_level = 240 }
+Quickness = { init_level = 250 }
+Coordination = { init_level = 275 }
+Focus = { init_level = 240 }
+Self = { init_level = 300 }
+
+[weenie.vital]
+MaxHealth = { init_level = 300, current_level = 420 }
+MaxStamina = { init_level = 100, current_level = 340 }
+MaxMana = { init_level = 100, current_level = 400 }
+
+[weenie.skill]
+MeleeDefense = { sac = 2, init_level = 1, last_used_time = 1885.9769826176844 }
+MissileDefense = { sac = 2, init_level = 1, last_used_time = 1885.9769826176844 }
+UnarmedCombat = { sac = 2, init_level = 1, last_used_time = 1885.9769826176844 }
+
+[weenie.body_part]
+Head = { d_type = 4, bh = 1, hlf = 0.33, hrf = 0.33, hlb = 0.33, hrb = 0.33 }
+Chest = { d_type = 4, bh = 2, hlf = 0.44, mlf = 0.17, hrf = 0.44, mrf = 0.17, hlb = 0.44, mlb = 0.17, hrb = 0.44, mrb = 0.17 }
+Abdomen = { d_type = 4, bh = 3, mlf = 0.17, mrf = 0.17, mlb = 0.17, mrb = 0.17 }
+UpperArm = { d_type = 4, bh = 1, hlf = 0.23, mlf = 0.03, hrf = 0.23, mrf = 0.03, hlb = 0.23, mlb = 0.03, hrb = 0.23, mrb = 0.03 }
+LowerArm = { d_type = 4, bh = 2, mlf = 0.3, mrf = 0.3, mlb = 0.3, mrb = 0.3 }
+Hand = { d_type = 4, d_val = 2, d_var = 0.75, bh = 2, mlf = 0.2, mrf = 0.2, mlb = 0.2, mrb = 0.2 }
+UpperLeg = { d_type = 4, bh = 3, mlf = 0.13, llf = 0.18, mrf = 0.13, lrf = 0.18, mlb = 0.13, llb = 0.18, mrb = 0.13, lrb = 0.18 }
+LowerLeg = { d_type = 4, bh = 3, llf = 0.6, lrf = 0.6, llb = 0.6, lrb = 0.6 }
+Foot = { d_type = 4, d_val = 2, d_var = 0.75, bh = 3, llf = 0.22, lrf = 0.22, llb = 0.22, lrb = 0.22 }
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.05
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x13000150
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 27272
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Welcome back, Buhdi! Have you come to get your title? Excellent!"
+
+[[weenie.emote.action]]
+type = "AddCharacterTitle"
+order = 2
+delay = 1.0
+extent = 1.0
+amount = 0
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+order = 1
+extent = 1.0
+message = "TotalGolemMagmaExarchDead"
+min = 10
+max = 9999
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TotalGolemMagmaExarchDead"
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Excellent! Your keh burns brightly with victory! Here is something to recognize your efforts in hunting the Magma Golem Exarchs!"
+
+[[weenie.emote.action]]
+type = "Give"
+order = 2
+delay = 1.0
+extent = 1.0
+destination_type = 0
+weenie_class_id = 27272
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "AwardXP"
+order = 3
+delay = 1.0
+extent = 1.0
+amount_64 = 5000000
+hero_xp_64 = 0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 4
+delay = 1.0
+extent = 1.0
+message = "Return the token to me and I will bestow an appropriate title upon you, buhdi!"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 5
+extent = 1.0
+message = "TotalGolemMagmaExarchDead"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 6
+extent = 1.0
+message = "OnGolemMagmaExarchSlayerQuest"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "OnGolemMagmaExarchSlayerQuest"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "GolemMagmaExarchSlayerQuest@1"
+min = 5
+max = 9999
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "GolemMagmaExarchSlayerQuest@1"
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "Excellent! Your keh burns brightly with victory! As I promised, a reward for you! It isn't much, simply some fixings I brought with me from Timaru! Here, feast with me as we celebrate your achievement!"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 3
+extent = 1.0
+message = "GolemMagmaExarchSlayerQuest"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 4
+extent = 1.0
+message = "OnGolemMagmaExarchSlayerQuest"
+
+[[weenie.emote.action]]
+type = "Give"
+order = 5
+delay = 1.0
+extent = 1.0
+destination_type = 0
+weenie_class_id = 27256
+stack_size = 6
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "GolemMagmaExarchSlayerQuest@2"
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "The spirits tell me you have defeated four of the Magma Exarchs! Good! You are well on your way as a warrior!"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "GolemMagmaExarchSlayerQuest@3"
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "The spirits tell me you have defeated three of the Magma Exarchs! Good! You are well on your way as a warrior!"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "GolemMagmaExarchSlayerQuest@4"
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "The spirits tell me you have defeated two of the Magma Exarchs! Good! You are well on your way as a warrior!"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "GolemMagmaExarchSlayerQuest@5"
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "The spirits tell me you have defeated one of the Magma Exarchs! Good! You are well on your way as a warrior!"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "GolemMagmaExarchSlayerQuest@6"
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "Good luck to you, hunter! Return to me to see your progress in your efforts against the Magma Golem Exarchs. The spirits will speak and tell me of your victories!"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "TotalGolemMagmaExarchDead"
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 1
+extent = 1.0
+message = "OnGolemMagmaExarchSlayerQuest"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "OnGolemMagmaExarchSlayerQuest"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "Greetings. I am Aun Autuorea. My brothers and I have left Palenqual to hunt! I have chosen to challenge myself by hunting the Magma Golem Exarch as my prey. They are powerful in their own right, but tend to employ the use of underlings in their battles as well."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "Would you like to hunt them as well? Very well, scour this region and others like it and I am sure you will find the golem. Kill five of these golems, return to me and I will see that your battles are rewarded!"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 2
+extent = 1.0
+message = "GolemMagmaExarchSlayerQuest"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 3
+extent = 1.0
+message = "OnGolemMagmaExarchSlayerQuest"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "GolemMagmaExarchSlayerQuest@1"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "GolemMagmaExarchSlayerQuest@2"
+min = 4
+max = 4
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "GolemMagmaExarchSlayerQuest@2"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "GolemMagmaExarchSlayerQuest@3"
+min = 3
+max = 3
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "GolemMagmaExarchSlayerQuest@3"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "GolemMagmaExarchSlayerQuest@4"
+min = 2
+max = 2
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "GolemMagmaExarchSlayerQuest@4"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "GolemMagmaExarchSlayerQuest@5"
+min = 1
+max = 1
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "GolemMagmaExarchSlayerQuest@5"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "GolemMagmaExarchSlayerQuest@6"
+min = 0
+max = 0
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "GolemMagmaExarchSlayerQuest@6"
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "Good luck to you, hunter! Return to me to see your progress in your efforts against the Magma Golem Exarchs. The spirits will speak and tell me of your victories!"

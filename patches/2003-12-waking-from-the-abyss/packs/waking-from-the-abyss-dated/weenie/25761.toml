@@ -1,0 +1,50 @@
+[[weenie]]
+class = 25761
+class_name = "doorbell"
+type = "Hooker"
+prov = { from = "source", source = "ACE-World-16PY", revision = "v0.8.8", note = "named in the notes of 2003-12-waking-from-the-abyss (listed as new)" }
+
+[weenie.int]
+ItemType = 128
+EncumbranceVal = 15
+Mass = 15
+ItemUseable = 32
+Value = 20000
+Bonded = 1
+PhysicsState = 1044
+HookPlacement = 103
+HookType = 2
+HookGroup = 1
+
+[weenie.bool]
+Inscribable = true
+
+[weenie.float]
+DefaultScale = 0.3
+UseRadius = 1.0
+
+[weenie.string]
+Name = "Doorbell"
+Use = "Use this item to ring the doorbell."
+LongDesc = "A useful device to notify you of visitors at your door."
+
+[weenie.did]
+Setup = 0x0200011A
+SoundTable = 0x200000A3
+Icon = 0x06002FEA
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "ForceMotion"
+extent = 1.0
+motion = 0x13000084
+
+[[weenie.emote.action]]
+type = "Sound"
+order = 1
+delay = 0.7
+extent = 1.0
+sound = 1

@@ -1,0 +1,416 @@
+[[weenie]]
+class = 5096
+class_name = "trainergharundim"
+type = "Creature"
+
+[weenie.int]
+ItemType = 16
+CreatureType = 31
+ItemsCapacity = -1
+ContainersCapacity = -1
+Mass = 120
+ItemUseable = 32
+Level = 23
+ArmorType = 0
+PhysicsState = 6292504
+RadarBlipColor = 8
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+
+[weenie.bool]
+Stuck = true
+AllowGive = true
+ReportCollisions = true
+Ethereal = false
+Attackable = false
+ReportCollisionsAsEnvironment = true
+AllowEdgeSlide = true
+AiImmobile = true
+
+[weenie.float]
+HeartbeatInterval = 5.0
+HeartbeatTimestamp = 0.0
+HealthRate = 0.16
+StaminaRate = 5.0
+ManaRate = 1.0
+ArmorModVsSlash = 0.9
+ArmorModVsPierce = 1.0
+ArmorModVsBludgeon = 1.1
+ArmorModVsCold = 0.4
+ArmorModVsFire = 0.4
+ArmorModVsAcid = 1.0
+ArmorModVsElectric = 0.6
+UseRadius = 3.0
+ResistSlash = 1.0
+ResistPierce = 1.0
+ResistBludgeon = 1.0
+ResistFire = 1.0
+ResistCold = 1.0
+ResistAcid = 1.0
+ResistElectric = 1.0
+ResistHealthBoost = 1.0
+ResistStaminaDrain = 1.0
+ResistStaminaBoost = 1.0
+ResistManaDrain = 1.0
+ResistManaBoost = 1.0
+ObviousRadarRange = 10.0
+ResistHealthDrain = 1.0
+
+[weenie.string]
+Name = "Training Master"
+Sex = "Male"
+HeritageGroup = "Gharu'ndim"
+Template = "Trainer"
+
+[weenie.did]
+Setup = 0x02000001
+MotionTable = 0x09000001
+SoundTable = 0x20000001
+CombatTable = 0x30000000
+Icon = 0x06001036
+
+[weenie.attribute]
+Strength = { init_level = 170 }
+Endurance = { init_level = 180 }
+Quickness = { init_level = 120 }
+Coordination = { init_level = 130 }
+Focus = { init_level = 130 }
+Self = { init_level = 150 }
+
+[weenie.vital]
+MaxHealth = { current_level = 90 }
+MaxStamina = { current_level = 180 }
+MaxMana = { current_level = 150 }
+
+[weenie.body_part]
+Head = { d_type = 4, bh = 1, hlf = 0.33, hrf = 0.33, hlb = 0.33, hrb = 0.33 }
+Chest = { d_type = 4, bh = 2, hlf = 0.44, mlf = 0.17, hrf = 0.44, mrf = 0.17, hlb = 0.44, mlb = 0.17, hrb = 0.44, mrb = 0.17 }
+Abdomen = { d_type = 4, bh = 3, mlf = 0.17, mrf = 0.17, mlb = 0.17, mrb = 0.17 }
+UpperArm = { d_type = 4, bh = 1, hlf = 0.23, mlf = 0.03, hrf = 0.23, mrf = 0.03, hlb = 0.23, mlb = 0.03, hrb = 0.23, mrb = 0.03 }
+LowerArm = { d_type = 4, bh = 2, mlf = 0.3, mrf = 0.3, mlb = 0.3, mrb = 0.3 }
+Hand = { d_type = 4, d_val = 2, d_var = 0.75, bh = 2, mlf = 0.2, mrf = 0.2, mlb = 0.2, mrb = 0.2 }
+UpperLeg = { d_type = 4, bh = 3, mlf = 0.13, llf = 0.18, mrf = 0.13, lrf = 0.18, mlb = 0.13, llb = 0.18, mrb = 0.13, lrb = 0.18 }
+LowerLeg = { d_type = 4, bh = 3, llf = 0.6, lrf = 0.6, llb = 0.6, lrb = 0.6 }
+Foot = { d_type = 4, d_val = 2, d_var = 0.75, bh = 3, llf = 0.22, lrf = 0.22, llb = 0.22, lrb = 0.22 }
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 130
+palette = 2
+shade = 0.8
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 2604
+palette = 9
+shade = 1.0
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 132
+palette = 4
+shade = 0.8
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.04
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Say"
+extent = 20.0
+message = "Many newcomers forget to improve their skills.  Once you are in the world and have battled real monsters, click on the triangle with the symbol of an arm.  Then you can improve your attributes and skills."
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.08
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Say"
+extent = 20.0
+message = "Barkeeps in the main towns usually sell information about where to find adventure.  Be sure to seek them out!"
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.12
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Say"
+extent = 20.0
+message = "Much of the advice I can give you is already provided via magical Help.  Click the question mark at the top right of your screen for much more information."
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.16
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Say"
+extent = 20.0
+message = "Traveling with friends is the safest way to travel."
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.2
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Say"
+extent = 20.0
+message = "Be sure to use the Lifestone in towns and outposts."
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.24
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Say"
+extent = 20.0
+message = "Other dungeons in Dereth are often dangerous and difficult.  Proceed slowly, and try not to get lost.  The monsters often get tougher the deeper into the dungeon you go."
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.28
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Say"
+extent = 20.0
+message = "If you come across a new monster or item, use the magnifying glass to try to learn more information.  Since your assessment or appraisal skills are used, you may not learn very much if those skills are low."
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.32
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Say"
+extent = 20.0
+message = "Do not fear: the monsters in the Training Halls are not real monsters.  They cannot hurt you, and they also do not feel pain."
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.36
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Say"
+extent = 20.0
+message = "I must warn you that you cannot return to the Training Halls after you progress beyond Level 1."
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.44
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x13000090
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.52
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x1300008B
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.6
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x13000083
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.7
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "MoveHome"
+extent = 1.0
+origin_x = 0.0
+origin_y = 0.0
+origin_z = 0.0
+angles_w = 1.0
+angles_x = 0.0
+angles_y = 0.0
+angles_z = 0.0
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 1077
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "No, that is not of interest to me, and I think you will need it later.  I seek the Calling Stone, which is given to all newcomers."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 2
+extent = 1.0
+destination_type = 0
+weenie_class_id = 1077
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 5084
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 1
+extent = 1.0
+message = "CallingStoneGiven@give"
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 2
+extent = 1.0
+message = "CallingStoneGiven"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "CallingStoneGiven"
+
+[[weenie.emote.action]]
+type = "Motion"
+delay = 1.0
+extent = 1.0
+motion = 0x1300008A
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "You have already given me your Calling Stone, and I have given you your reward.  Make your way to the exit when you are ready to see the world beyond.  Remember, you cannot return to the Training Halls once you progress beyond Level 1."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "CallingStoneGiven@give"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "You have already given me a Calling Stone and received your reward.  Keep this one, and make your way to the exit when you are ready."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+delay = 1.0
+extent = 1.0
+destination_type = 0
+weenie_class_id = 5084
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "CallingStoneGiven"
+
+[[weenie.emote.action]]
+type = "Motion"
+delay = 1.0
+extent = 1.0
+motion = 0x1300008A
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "If you have a Calling Stone, please give it to me by DRAGGING it from your inventory onto me.  Stand near me when you give me the Stone so that I can give you your reward."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "CallingStoneGiven@give"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "Well done! Here is a healing tonic for you, as well as some experience points that you can spend to increase a skill. Once you're outside, double-click on the inhabitants of the outpost. They might have a need for your services."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 5491
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "AwardXP"
+order = 2
+extent = 1.0
+amount_64 = 75
+hero_xp_64 = 0
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 3
+extent = 1.0
+message = "CallingStoneGiven"

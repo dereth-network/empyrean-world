@@ -1,0 +1,724 @@
+[[weenie]]
+class = 20925
+class_name = "retreatcollector"
+type = "Creature"
+prov = { from = "source", source = "ACE-World-16PY", revision = "v0.8.8", note = "named in the notes of 2002-07-repercussions (listed as new)" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 19
+PaletteTemplate = 61
+ItemsCapacity = -1
+ContainersCapacity = -1
+Mass = 120
+ItemUseable = 32
+Level = 40
+ArmorType = 0
+PhysicsState = 6292504
+RadarBlipColor = 8
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+XpOverride = 2213
+
+[weenie.bool]
+Stuck = true
+AllowGive = true
+ReportCollisions = true
+Ethereal = false
+Attackable = false
+ReportCollisionsAsEnvironment = true
+AllowEdgeSlide = true
+AiImmobile = true
+
+[weenie.float]
+HeartbeatInterval = 5.0
+HeartbeatTimestamp = 0.0
+HealthRate = 0.16
+StaminaRate = 5.0
+ManaRate = 1.0
+Shade = 0.5
+ArmorModVsSlash = 0.9
+ArmorModVsPierce = 1.0
+ArmorModVsBludgeon = 1.1
+ArmorModVsCold = 0.4
+ArmorModVsFire = 0.4
+ArmorModVsAcid = 1.0
+ArmorModVsElectric = 0.6
+UseRadius = 3.0
+ResistSlash = 1.0
+ResistPierce = 1.0
+ResistBludgeon = 1.0
+ResistFire = 1.0
+ResistCold = 1.0
+ResistAcid = 1.0
+ResistElectric = 1.0
+ResistHealthBoost = 1.0
+ResistStaminaDrain = 1.0
+ResistStaminaBoost = 1.0
+ResistManaDrain = 1.0
+ResistManaBoost = 1.0
+ObviousRadarRange = 10.0
+ResistHealthDrain = 1.0
+
+[weenie.string]
+Name = "Timon Rae"
+
+[weenie.did]
+Setup = 0x02000041
+MotionTable = 0x09000028
+SoundTable = 0x20000012
+CombatTable = 0x3000000D
+PaletteBase = 0x040009B2
+ClothingBase = 0x100000C1
+Icon = 0x06001227
+
+[weenie.attribute]
+Strength = { init_level = 40 }
+Endurance = { init_level = 150 }
+Quickness = { init_level = 220 }
+Coordination = { init_level = 190 }
+Focus = { init_level = 250 }
+Self = { init_level = 250 }
+
+[weenie.vital]
+MaxHealth = { init_level = 70, current_level = 145 }
+MaxStamina = { init_level = 150, current_level = 300 }
+MaxMana = { init_level = 300, current_level = 550 }
+
+[weenie.skill]
+MeleeDefense = { sac = 2, init_level = 1, last_used_time = 1267.9946133149565 }
+MissileDefense = { sac = 2, init_level = 1, last_used_time = 1267.9946133149565 }
+UnarmedCombat = { sac = 2, init_level = 1, last_used_time = 1267.9946133149565 }
+
+[weenie.body_part]
+Head = { d_type = 4, bh = 1, hlf = 0.33, hrf = 0.33, hlb = 0.33, hrb = 0.33 }
+Chest = { d_type = 4, bh = 2, hlf = 0.44, mlf = 0.17, hrf = 0.44, mrf = 0.17, hlb = 0.44, mlb = 0.17, hrb = 0.44, mrb = 0.17 }
+Abdomen = { d_type = 4, bh = 3, mlf = 0.17, mrf = 0.17, mlb = 0.17, mrb = 0.17 }
+UpperArm = { d_type = 4, bh = 1, hlf = 0.23, mlf = 0.03, hrf = 0.23, mrf = 0.03, hlb = 0.23, mlb = 0.03, hrb = 0.23, mrb = 0.03 }
+LowerArm = { d_type = 4, bh = 2, mlf = 0.3, mrf = 0.3, mlb = 0.3, mrb = 0.3 }
+Hand = { d_type = 4, d_val = 2, d_var = 0.75, bh = 2, mlf = 0.2, mrf = 0.2, mlb = 0.2, mrb = 0.2 }
+UpperLeg = { d_type = 4, bh = 3, mlf = 0.13, llf = 0.18, mrf = 0.13, lrf = 0.18, mlb = 0.13, llb = 0.18, mrb = 0.13, lrb = 0.18 }
+LowerLeg = { d_type = 4, bh = 3, llf = 0.6, lrf = 0.6, llb = 0.6, lrb = 0.6 }
+Foot = { d_type = 4, d_val = 2, d_var = 0.75, bh = 3, llf = 0.22, lrf = 0.22, llb = 0.22, lrb = 0.22 }
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 8154
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Taken off the corpse of a Virindi Master, no doubt. These masks are used as a way for the Virindi to hide their true forms, which are...well...um, Okay I've never seen one, but I hear that they have tentacles. The masks, Virindi believe, are a passable human face. Can you believe they think themselves intelligent."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 2
+extent = 1.0
+destination_type = 0
+weenie_class_id = 8154
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 8153
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "A completed version of the mask. You can see that the eyes are open almost as wide as someone would open their eyes under normal circumstances. There is no nose, but the mouth is turned up at the ends to display an unnerving smile etched forever. These masks are worn by Master's, assisting them in evading melee attacks."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 2
+extent = 1.0
+destination_type = 0
+weenie_class_id = 8153
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 11999
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Wow. I...um...yeah. So this is from an inquisitor. They came here a while back as a way to enforce the singularity back onto the renegades that put their loyalty behind Levistras and the estranged Ecorto."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 2
+extent = 1.0
+destination_type = 0
+weenie_class_id = 11999
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 11998
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "You're a tough one. These masks are worn by the imposing and frightening Inquistors. They were sent to Dereth in an effort to quell the resistance of the renegade virindi that stood with Ecorto and Levistras. They remain here now to enforce the will of the singularity over the loyalist virindi that are still here on Dereth. Cunning, violent, powerful magicians and warriors, Inquisitors are the strongest virindi on Dereth."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 2
+extent = 1.0
+destination_type = 0
+weenie_class_id = 11998
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 9289
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "While Martine has yet to decipher, or impart just what these keys are truly for, he has speculated that in the singularity they have some function to signify rank or some such..."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 3.0
+extent = 1.0
+message = "Okay, I made that up. I really don't know much about them other than they unlock Directive chests which are a direct conduit into the singularity, or something."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 3
+extent = 1.0
+destination_type = 0
+weenie_class_id = 9289
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 9293
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "While Martine has yet to decipher, or impart just what these keys are truly for, he has speculated that in the singularity they have some function to signify rank or some such..."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 3.0
+extent = 1.0
+message = "Okay, I made that up. I really don't know much about them other than they unlock Master chests which are a direct conduit into the singularity, or something."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 3
+extent = 1.0
+destination_type = 0
+weenie_class_id = 9293
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 9294
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "While Martine has yet to decipher, or impart just what these keys are truly for, he has speculated that in the singularity they have some function to signify rank or some such..."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 3.0
+extent = 1.0
+message = "Okay, I made that up. I really don't know much about them other than they unlock Singularity chests which are a direct conduit into the singularity, or something. I do know that they are worth a great fortune. As typically the best items can be found in the chests."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 3
+extent = 1.0
+destination_type = 0
+weenie_class_id = 9294
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 11626
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Now before you go handing me any of the weapons that these things can make just listen. During the battle against Levistras and the Virindi that were trying to create the New Singularity these ingots started popping up on raiding parties across Dereth."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 3.0
+extent = 1.0
+message = "Martine made it a point to find as many of these as he could. He told us that they were created as a weapon for the Tumerok's that had given their souls over to the Virindi, I think that you know them now as the Hea."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+delay = 3.0
+extent = 1.0
+message = "At any rate, the Virindi that carried these were supposed to be meeting their Tumerok allies and somehow were \"thrown off course\" in portal space and ended up in the middle of hordes of people. Fortunate for us, not so fortunate for them."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 4
+delay = 3.0
+extent = 1.0
+message = "There has been much speculation amongst many here as to whether Martine had anything to do with it, but I have heard that Aerbax himself may have had a hand in the betrayal, but who knows? That is the real question."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 5
+extent = 1.0
+destination_type = 0
+weenie_class_id = 11626
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 7604
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Only the most powerful members of the Singularity carry these. As to what their real purpose is, I'm not sure. But it has something to do with their bodies and their rank, and how they are able to stay whole on Dereth."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 2
+extent = 1.0
+destination_type = 0
+weenie_class_id = 7604
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 3696
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Members of the Singularity carry these. As to what their real purpose is, I'm not sure. But it has something to do with their bodies and their rank, and how they are able to stay whole on Dereth."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 2
+extent = 1.0
+destination_type = 0
+weenie_class_id = 3696
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 3698
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Members of the Singularity carry these. As to what their real purpose is, I'm not sure. But it has something to do with their bodies and their rank, and how they are able to stay whole on Dereth."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 2
+extent = 1.0
+destination_type = 0
+weenie_class_id = 3698
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 3697
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Members of the Singularity carry these. As to what their real purpose is, I'm not sure. But it has something to do with their bodies and their rank, and how they are able to stay whole on Dereth."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 2
+extent = 1.0
+destination_type = 0
+weenie_class_id = 3697
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 12271
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Crafted from pieces of chorizite, pyreal and obsidian these pieces of solidified magic would have been crafted into an object that would have brought the Singularity to Dereth. How this would have been achieved will always remain a mystery, as the renegade faction was thwarted, thankfully."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 3.0
+extent = 1.0
+message = "Martine was actually sad when this occurred. He was looking forward to ripping his torturers apart. Ecorto, a Virindi once aligned with the renegades, turned against his cohorts and collected fragments to destroy them and the hopes of creating the new singularity."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 3
+extent = 1.0
+destination_type = 0
+weenie_class_id = 12271
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 8779
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "When Bael'zharon, walked on the world this object was found in the chakron flux, and without it the new prison for the Hopeslayer would never have been built."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 2
+extent = 1.0
+destination_type = 0
+weenie_class_id = 8779
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 12252
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "This is a trophy mask, wearable of course. It was taken from an obsidian director. The leaders of the renegade faction that defended the obsidian. They were and still are a powerful breed. The cunning, intelligence and advanced understanding of the Virindi combined with the avarice of mankind. Wear this with pride."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 2
+extent = 1.0
+destination_type = 0
+weenie_class_id = 12252
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 9178
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Aren't they cute? I love them."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 3.0
+extent = 1.0
+message = "What?"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+delay = 3.0
+extent = 1.0
+message = "You want it back?"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 4
+delay = 3.0
+extent = 1.0
+message = "But you gave it to me..."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 5
+delay = 5.0
+extent = 1.0
+message = "Just kidding. Here you go."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 6
+extent = 1.0
+destination_type = 0
+weenie_class_id = 9178
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 10803
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Communication devices, though how anyone can decipher this is beyond me. I have heard that Diyas-al Yat knows how to figure these out."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 2
+extent = 1.0
+destination_type = 0
+weenie_class_id = 10803
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 10804
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Communication devices...nothing more. Somehow the Virindi etch their thoughts onto these shards and can absorb the information that is written upon them. Diyas-al Yat can help you with these, but I certainly can't."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 2
+extent = 1.0
+destination_type = 0
+weenie_class_id = 10804
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "Use"
+probability = 0.5
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "Hello! You are a human, I can tell by your canter. Yes I am Virindi, but I am loyal to Martine, what my fellows did. Horrible."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 3
+delay = 1.0
+extent = 1.0
+message = "%n snickers."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 4
+delay = 1.0
+extent = 1.0
+message = "Okay, it's really one of Martine's tricks. A cunning disguise, No?"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 5
+delay = 1.0
+extent = 1.0
+message = "I'm a scholar. Martine asked me to tell anyone that kills the darned things what their leavings mean. I don't translate though. Can't read a book for nothing."
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "Hello Fellow human, might I interest you in some insight into we who live beyond the world?"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 3
+delay = 1.0
+extent = 1.0
+message = "%n snickers."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 4
+delay = 1.0
+extent = 1.0
+message = "If you would hand over any objects of Virindi nature I will divine the truth behind them."

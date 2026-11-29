@@ -1,0 +1,291 @@
+[[weenie]]
+class = 12018
+class_name = "reedsharkbossmonster"
+type = "Creature"
+prov = { from = "source", source = "ACE-World-16PY", revision = "v0.8.8", note = "named in the notes of 2001-09-keep-your-enemies-closer (listed as new)" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 16
+PaletteTemplate = 14
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 1
+Level = 18
+CombatMode = 2
+TargetingTactic = 13
+MaxGeneratedObjects = 4
+InitGeneratedObjects = 4
+PhysicsState = 1032
+GeneratorDestructionType = 1
+ShowableOnRadar = 2
+XpOverride = 2463
+
+[weenie.bool]
+Stuck = true
+IgnoreCollisions = false
+ReportCollisions = true
+Ethereal = false
+
+[weenie.float]
+HeartbeatInterval = 5.0
+HeartbeatTimestamp = 0.0
+HealthRate = 6.067
+StaminaRate = 5.0
+ManaRate = 2.0
+Shade = 0.5
+ArmorModVsSlash = 0.42
+ArmorModVsPierce = 0.49
+ArmorModVsBludgeon = 0.7
+ArmorModVsCold = 0.37
+ArmorModVsFire = 0.7
+ArmorModVsAcid = 0.6
+ArmorModVsElectric = 0.49
+VisualAwarenessRange = 24.0
+PowerupTime = 1.0
+ChargeSpeed = 1.0
+DefaultScale = 1.4
+RegenerationInterval = 600.0
+GeneratorRadius = 5.0
+ResistSlash = 0.6
+ResistPierce = 0.75
+ResistBludgeon = 1.0
+ResistFire = 1.0
+ResistCold = 0.66
+ResistAcid = 1.0
+ResistElectric = 0.75
+ResistHealthBoost = 1.0
+ResistStaminaDrain = 1.0
+ResistStaminaBoost = 1.0
+ResistManaDrain = 1.0
+ResistManaBoost = 1.0
+ObviousRadarRange = 10.0
+ResistHealthDrain = 1.0
+
+[weenie.string]
+Name = "Master of the Pack"
+
+[weenie.did]
+Setup = 0x02000039
+MotionTable = 0x0900001A
+SoundTable = 0x20000010
+CombatTable = 0x3000000A
+PaletteBase = 0x040001C1
+ClothingBase = 0x10000064
+Icon = 0x06001223
+PhysicsEffectTable = 0x34000024
+
+[weenie.attribute]
+Strength = { init_level = 105 }
+Endurance = { init_level = 120 }
+Quickness = { init_level = 120 }
+Coordination = { init_level = 105 }
+Focus = { init_level = 75 }
+Self = { init_level = 70 }
+
+[weenie.vital]
+MaxHealth = { init_level = 65, current_level = 125 }
+MaxStamina = { init_level = 200, current_level = 320 }
+MaxMana = { current_level = 70 }
+
+[weenie.skill]
+MeleeDefense = { sac = 3, init_level = 26, last_used_time = 779.8671076149352 }
+MissileDefense = { sac = 3, init_level = 92, last_used_time = 779.8671076149352 }
+UnarmedCombat = { sac = 3, init_level = 35, last_used_time = 779.8671076149352 }
+MagicDefense = { sac = 3, init_level = 54, last_used_time = 779.8671076149352 }
+Deception = { sac = 2, init_level = 50, last_used_time = 779.8671076149352 }
+Jump = { sac = 2, init_level = 60, last_used_time = 779.8671076149352 }
+Run = { sac = 2, init_level = 60, last_used_time = 779.8671076149352 }
+
+[weenie.body_part]
+Head = { d_type = 2, d_val = 22, d_var = 0.75, base_armor = 80, armor_vs_slash = 34, armor_vs_pierce = 39, armor_vs_bludgeon = 56, armor_vs_cold = 30, armor_vs_fire = 56, armor_vs_acid = 48, armor_vs_electric = 39, bh = 2, hlf = 0.4, mlf = 0.1, hrf = 0.4, mrf = 0.1 }
+FrontLeg = { d_type = 2, d_val = 16, d_var = 0.5, base_armor = 60, armor_vs_slash = 25, armor_vs_pierce = 29, armor_vs_bludgeon = 42, armor_vs_cold = 22, armor_vs_fire = 42, armor_vs_acid = 36, armor_vs_electric = 29, bh = 3, mlf = 0.2, llf = 0.8, mrf = 0.2, lrf = 0.8 }
+RearLeg = { d_type = 2, d_val = 16, d_var = 0.5, base_armor = 60, armor_vs_slash = 25, armor_vs_pierce = 29, armor_vs_bludgeon = 42, armor_vs_cold = 22, armor_vs_fire = 42, armor_vs_acid = 36, armor_vs_electric = 29, bh = 3, hlb = 0.1, mlb = 0.3, llb = 0.7, hrb = 0.1, mrb = 0.3, lrb = 0.7 }
+Torso = { d_type = 4, base_armor = 80, armor_vs_slash = 34, armor_vs_pierce = 39, armor_vs_bludgeon = 56, armor_vs_cold = 30, armor_vs_fire = 56, armor_vs_acid = 48, armor_vs_electric = 39, bh = 2, hlf = 0.6, mlf = 0.7, llf = 0.2, hrf = 0.6, mrf = 0.7, lrf = 0.2, hlb = 0.9, mlb = 0.7, llb = 0.3, hrb = 0.9, mrb = 0.7, lrb = 0.3 }
+
+[[weenie.create_list]]
+destination_type = 9
+weenie_class_id = 4239
+shade = 0.25
+
+[[weenie.create_list]]
+destination_type = 9
+shade = 0.75
+
+[[weenie.create_list]]
+destination_type = 9
+shade = 0.7
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.05
+style = 0x8000003C
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000051
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.075
+style = 0x8000003C
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000052
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.125
+style = 0x8000003C
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000053
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.15
+style = 0x8000003C
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000054
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.05
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000051
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.075
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000052
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.125
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000053
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.15
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000054
+
+[[weenie.event_filter]]
+event = 94
+
+[[weenie.event_filter]]
+event = 414
+
+[[weenie.generator]]
+probability = 0.25
+weenie_class_id = 18
+delay = 20.0
+init_create = 1
+max_create = 1
+when_create = 1
+where_create = 2
+stack_size = -1
+palette_id = 0
+shade = 0.0
+obj_cell_id = 0x00000000
+origin_x = 0.0
+origin_y = 0.0
+origin_z = 0.0
+angles_w = 1.0
+angles_x = 0.0
+angles_y = 0.0
+angles_z = 0.0
+
+[[weenie.generator]]
+probability = 0.5
+weenie_class_id = 222
+delay = 20.0
+init_create = 1
+max_create = 1
+when_create = 1
+where_create = 2
+stack_size = -1
+palette_id = 0
+shade = 0.0
+obj_cell_id = 0x00000000
+origin_x = 0.0
+origin_y = 0.0
+origin_z = 0.0
+angles_w = 1.0
+angles_x = 0.0
+angles_y = 0.0
+angles_z = 0.0
+
+[[weenie.generator]]
+probability = 0.75
+weenie_class_id = 222
+delay = 20.0
+init_create = 1
+max_create = 1
+when_create = 1
+where_create = 2
+stack_size = -1
+palette_id = 0
+shade = 0.0
+obj_cell_id = 0x00000000
+origin_x = 0.0
+origin_y = 0.0
+origin_z = 0.0
+angles_w = 1.0
+angles_x = 0.0
+angles_y = 0.0
+angles_z = 0.0
+
+[[weenie.generator]]
+probability = 1.0
+weenie_class_id = 221
+delay = 20.0
+init_create = 1
+max_create = 1
+when_create = 1
+where_create = 2
+stack_size = -1
+palette_id = 0
+shade = 0.0
+obj_cell_id = 0x00000000
+origin_x = 0.0
+origin_y = 0.0
+origin_z = 0.0
+angles_w = 1.0
+angles_x = 0.0
+angles_y = 0.0
+angles_z = 0.0

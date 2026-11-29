@@ -1,0 +1,3156 @@
+# Every layer of this world, in lineage order, with where to read about it and what is known of its
+# data files. Generated from the wiki's patch list (https://wiki.dereth.network/wiki/Patches) and the
+# catalog of retail data file captures; see PROGRESS.md.
+#
+# status:      base | empty (no rows yet) | drafted (rows drafted from the dating of class and
+#              placement ids, not yet reviewed) | checkpoint-planned (to be pinned to `checkpoint`)
+# window:      a layer stands from its date until the next layer's date; the last until the shutdown.
+# observed:    each captured data file whose capture date falls in the window, with its own header
+#              iteration. A capture date is when someone saved the file, not a patch date.
+# <dat>:       confidence "exact" (a capture inside the window; `iteration` is the highest seen there),
+#              "bracketed" (`iteration_min` from the last capture before the window, `iteration_max`
+#              from the first after it) or "unknown" (with whichever bound exists). Iterations count
+#              up within one numbering; Throne of Destiny's new file format starts a second one.
+# confidence:  the weaker of portal's and cell's.
+# game_of:     the day a layer stands for when it isn't the next layer's eve (the last: the shutdown).
+# hotfixes:    the later fixes a layer takes in, with their wiki pages and client builds.
+
+format_version = 1
+source = "https://wiki.dereth.network/wiki/Patches"
+shutdown = "2017-01-31"
+
+[[patch]]
+id = "base"
+name = "Launch"
+date = "1999-11-23"
+window_end = "1999-12-16"
+status = "base"
+wiki = "https://wiki.dereth.network/wiki/Release"
+announcements = "https://wiki.dereth.network/wiki/Announcements_-_1999/11_-_Release"
+release_notes = "https://wiki.dereth.network/wiki/Announcements_-_1999/11_-_Release#Release_Notes"
+release_notes_original = "http://www.zone.com/asheronscall/news/ASHEnewsupdate1.asp"
+confidence = "bracketed"
+portal = { confidence = "bracketed", iteration_min = 105, iteration_max = 124 }
+cell = { confidence = "bracketed", iteration_min = 70, iteration_max = 91 }
+observed = []
+
+[[patch]]
+id = "1999-12-sudden-season"
+name = "Sudden Season"
+date = "1999-12-16"
+window_end = "2000-01-20"
+status = "drafted"
+wiki = "https://wiki.dereth.network/wiki/Sudden_Season"
+announcements = "https://wiki.dereth.network/wiki/Announcements_-_1999/12_-_Sudden_Season"
+release_notes = "https://wiki.dereth.network/wiki/Announcements_-_1999/12_-_Sudden_Season#Release_Notes"
+release_notes_original = "http://www.zone.com/asheronscall/news/ashenewsDec16build.asp"
+portal_dat_images = "https://wiki.dereth.network/wiki/Sudden_Season#Portal.dat"
+confidence = "bracketed"
+portal = { confidence = "bracketed", iteration_min = 105, iteration_max = 124 }
+cell = { confidence = "bracketed", iteration_min = 70, iteration_max = 91 }
+observed = []
+
+[[patch]]
+id = "2000-01-dark-thaw"
+name = "Dark Thaw"
+date = "2000-01-20"
+window_end = "2000-02-17"
+status = "drafted"
+wiki = "https://wiki.dereth.network/wiki/Dark_Thaw"
+announcements = "https://wiki.dereth.network/wiki/Announcements_-_2000/01_-_Dark_Thaw"
+release_notes = "https://wiki.dereth.network/wiki/Announcements_-_2000/01_-_Dark_Thaw#Release_Notes"
+release_notes_original = "http://www.zone.com/asheronscall/news/ashenewsjan20build.asp"
+portal_dat_images = "https://wiki.dereth.network/wiki/Dark_Thaw#Portal.dat"
+confidence = "bracketed"
+portal = { confidence = "bracketed", iteration_min = 105, iteration_max = 124 }
+cell = { confidence = "bracketed", iteration_min = 70, iteration_max = 91 }
+observed = []
+
+[[patch]]
+id = "2000-02-shadows-of-the-past"
+name = "Shadows of the Past"
+date = "2000-02-17"
+window_end = "2000-03-07"
+status = "drafted"
+wiki = "https://wiki.dereth.network/wiki/Shadows_of_the_Past"
+announcements = "https://wiki.dereth.network/wiki/Announcements_-_2000/02_-_Shadows_of_the_Past"
+release_notes = "https://wiki.dereth.network/wiki/Announcements_-_2000/02_-_Shadows_of_the_Past#Release_Notes"
+release_notes_original = "http://www.zone.com/asheronscall/news/ashenewsFeb17build.asp"
+portal_dat_images = "https://wiki.dereth.network/wiki/Shadows_of_the_Past#Portal.dat"
+confidence = "bracketed"
+portal = { confidence = "bracketed", iteration_min = 105, iteration_max = 124 }
+cell = { confidence = "bracketed", iteration_min = 70, iteration_max = 91 }
+observed = [
+  { dat = "cell", iteration = 118, captured = "2000-02-29", source = "accpp cell.dat/2000-02-29 (48128kb) (Iteration 118 - Complete) (French-German Retail Disc)", complete = 100, excluded = "a French-German disc, numbered apart from the English files (118, where the English July and August 2000 files have 91 and 108); out of the bounds" },
+  { dat = "portal", iteration = 160, captured = "2000-02-29", source = "accpp portal.dat/2000-02-29 (104448kb) (German Retail CD) (Iteration 160 - Iteration Out Of Order)", excluded = "a German disc, numbered apart from the English files; out of the bounds" },
+]
+
+[[patch]]
+id = "2000-03-darkness-ascendant"
+name = "Darkness Ascendant"
+date = "2000-03-07"
+window_end = "2000-04-04"
+status = "drafted"
+wiki = "https://wiki.dereth.network/wiki/Darkness_Ascendant"
+announcements = "https://wiki.dereth.network/wiki/Announcements_-_2000/03_-_Darkness_Ascendant"
+release_notes = "https://wiki.dereth.network/wiki/Announcements_-_2000/03_-_Darkness_Ascendant#Release_Notes"
+release_notes_original = "http://www.zone.com/asheronscall/news/ashenewsMarch7build.asp"
+portal_dat_images = "https://wiki.dereth.network/wiki/Darkness_Ascendant#Portal.dat"
+confidence = "bracketed"
+portal = { confidence = "bracketed", iteration_min = 105, iteration_max = 124 }
+cell = { confidence = "bracketed", iteration_min = 70, iteration_max = 91 }
+observed = []
+
+[[patch]]
+id = "2000-04-thorns-of-the-hopeslayer"
+name = "Thorns of the Hopeslayer"
+date = "2000-04-04"
+window_end = "2000-05-02"
+status = "drafted"
+wiki_table_date = "2004-04-04"
+wiki = "https://wiki.dereth.network/wiki/Thorns_of_the_Hopeslayer"
+announcements = "https://wiki.dereth.network/wiki/Announcements_-_2000/04_-_Thorns_of_the_Hopeslayer"
+release_notes = "https://wiki.dereth.network/wiki/Announcements_-_2000/04_-_Thorns_of_the_Hopeslayer#Release_Notes"
+release_notes_original = "http://classic.zone.msn.com/asheronscall/news/ashenewsApril4build.asp"
+portal_dat_images = "https://wiki.dereth.network/wiki/Thorns_of_the_Hopeslayer#Portal.dat"
+confidence = "bracketed"
+portal = { confidence = "bracketed", iteration_min = 105, iteration_max = 124 }
+cell = { confidence = "bracketed", iteration_min = 70, iteration_max = 91 }
+observed = []
+notes = [
+  "The wiki's patch table dates it 2004-04-04, a typo for 2000-04-04.",
+]
+
+[[patch]]
+id = "2000-05-heroes-respite"
+name = "Heroes' Respite"
+date = "2000-05-02"
+window_end = "2000-06-06"
+status = "drafted"
+wiki = "https://wiki.dereth.network/wiki/Heroes'_Respite"
+announcements = "https://wiki.dereth.network/wiki/Announcements_-_2000/05_-_Heroes'_Respite"
+release_notes = "https://wiki.dereth.network/wiki/Announcements_-_2000/05_-_Heroes'_Respite#Release_Notes"
+release_notes_original = "http://classic.zone.msn.com/asheronscall/news/ashenewsmay2build.asp"
+portal_dat_images = "https://wiki.dereth.network/wiki/Heroes'_Respite#Portal.dat"
+confidence = "bracketed"
+portal = { confidence = "bracketed", iteration_min = 105, iteration_max = 124 }
+cell = { confidence = "bracketed", iteration_min = 70, iteration_max = 91 }
+observed = []
+
+[[patch]]
+id = "2000-06-the-paths-of-destruction"
+name = "The Paths of Destruction"
+date = "2000-06-06"
+window_end = "2000-07-11"
+status = "drafted"
+wiki = "https://wiki.dereth.network/wiki/The_Paths_of_Destruction"
+announcements = "https://wiki.dereth.network/wiki/Announcements_-_2000/06_-_The_Paths_of_Destruction"
+release_notes = "https://wiki.dereth.network/wiki/Announcements_-_2000/06_-_The_Paths_of_Destruction#Release_Notes"
+release_notes_original = "http://classic.zone.msn.com/asheronscall/news/ashenewsJune6build.asp"
+portal_dat_images = "https://wiki.dereth.network/wiki/The_Paths_of_Destruction#Portal.dat"
+confidence = "bracketed"
+portal = { confidence = "bracketed", iteration_min = 105, iteration_max = 124 }
+cell = { confidence = "bracketed", iteration_min = 70, iteration_max = 91 }
+observed = []
+
+[[patch]]
+id = "2000-07-to-raise-a-banner-of-flame"
+name = "To Raise a Banner of Flame"
+date = "2000-07-11"
+window_end = "2000-08-08"
+status = "drafted"
+wiki = "https://wiki.dereth.network/wiki/To_Raise_a_Banner_of_Flame"
+announcements = "https://wiki.dereth.network/wiki/Announcements_-_2000/07_-_To_Raise_a_Banner_of_Flame"
+release_notes = "https://wiki.dereth.network/wiki/Announcements_-_2000/07_-_To_Raise_a_Banner_of_Flame#Release_Notes"
+release_notes_original = "http://classic.zone.msn.com/asheronscall/news/ASHEnewsJulybuild.asp"
+portal_dat_images = "https://wiki.dereth.network/wiki/To_Raise_a_Banner_of_Flame#Portal.dat"
+confidence = "bracketed"
+portal = { confidence = "bracketed", iteration_min = 105, iteration_max = 124 }
+cell = { confidence = "exact", iteration = 91 }
+observed = [
+  { dat = "cell", iteration = 91, captured = "2000-07-26", source = "accpp cell.dat/2000-07-26 (47104kb) (Iteration 91 - 98.57%)", complete = 98.57 },
+  { dat = "portal", iteration = 102, captured = "2000-07-26", source = "accpp portal.dat/2000-07-26 (112640kb) (Iteration 102 - VG)", excluded = "iteration 102, below the 105 of 1999-10-31: out of order, out of the bounds" },
+]
+
+[[patch]]
+id = "2000-08-taste-of-twilight"
+name = "Taste of Twilight"
+date = "2000-08-08"
+window_end = "2000-09-12"
+status = "drafted"
+wiki = "https://wiki.dereth.network/wiki/Taste_of_Twilight"
+announcements = "https://wiki.dereth.network/wiki/Announcements_-_2000/08_-_Taste_of_Twilight"
+release_notes = "https://wiki.dereth.network/wiki/Announcements_-_2000/08_-_Taste_of_Twilight#Release_Notes"
+release_notes_original = "http://classic.zone.msn.com/asheronscall/news/augustbuild.asp"
+portal_dat_images = "https://wiki.dereth.network/wiki/Taste_of_Twilight#Portal.dat"
+confidence = "exact"
+portal = { confidence = "exact", iteration = 124 }
+cell = { confidence = "exact", iteration = 108 }
+observed = [
+  { dat = "cell", iteration = 108, captured = "2000-08-22", source = "accpp cell.dat/2000-08-22 (58368kb) (Complete,Ice Island, Shadow Spires)", complete = 100 },
+  { dat = "portal", iteration = 124, captured = "2000-08-22", source = "accpp portal.dat/2000-08-22 (114688kb)" },
+]
+
+[[patch]]
+id = "2000-09-twilights-gleaming"
+name = "Twilight's Gleaming"
+date = "2000-09-12"
+window_end = "2000-10-10"
+status = "drafted"
+wiki = "https://wiki.dereth.network/wiki/Twilight's_Gleaming"
+announcements = "https://wiki.dereth.network/wiki/Announcements_-_2000/09_-_Twilight's_Gleaming"
+release_notes = "https://wiki.dereth.network/wiki/Announcements_-_2000/09_-_Twilight's_Gleaming#Release_Notes"
+release_notes_original = "http://classic.zone.msn.com/asheronscall/news/septbuild.asp"
+portal_dat_images = "https://wiki.dereth.network/wiki/Twilight's_Gleaming#Portal.dat"
+confidence = "exact"
+portal = { confidence = "exact", iteration = 311 }
+cell = { confidence = "exact", iteration = 242 }
+observed = [
+  { dat = "cell", iteration = 242, captured = "2000-10-01", source = "accpp cell.dat/2000-10-01 (58368kb)" },
+  { dat = "cell", iteration = 239, captured = "2000-10-08", source = "accpp cell.dat/2000-10-08 (44032kb) (Newic) (Iteration 239 - 97.30%)", complete = 97.3 },
+  { dat = "portal", iteration = 311, captured = "2000-10-08", source = "accpp portal.dat/2000-10-08 (118784kb)" },
+]
+notes = [
+  "Its two partial cell captures disagree: iteration 242 on 2000-10-01, 239 on 2000-10-08.",
+]
+
+[[patch]]
+id = "2000-10-hollow-victory"
+name = "Hollow Victory"
+date = "2000-10-10"
+window_end = "2000-11-14"
+status = "drafted"
+wiki = "https://wiki.dereth.network/wiki/Hollow_Victory"
+announcements = "https://wiki.dereth.network/wiki/Announcements_-_2000/10_-_Hollow_Victory"
+release_notes = "https://wiki.dereth.network/wiki/Announcements_-_2000/10_-_Hollow_Victory#Release_Notes"
+release_notes_original = "http://www.zone.com/asheronscall/news/ASHEnewscodestate1.asp"
+portal_dat_images = "https://wiki.dereth.network/wiki/Hollow_Victory#Portal.dat"
+confidence = "bracketed"
+portal = { confidence = "bracketed", iteration_min = 311, iteration_max = 382 }
+cell = { confidence = "bracketed", iteration_min = 242, iteration_max = 277 }
+observed = []
+
+[[patch]]
+id = "2000-11-should-the-stars-fall"
+name = "Should the Stars Fall"
+date = "2000-11-14"
+window_end = "2000-12-12"
+status = "drafted"
+wiki = "https://wiki.dereth.network/wiki/Should_the_Stars_Fall"
+announcements = "https://wiki.dereth.network/wiki/Announcements_-_2000/11_-_Should_the_Stars_Fall"
+release_notes = "https://wiki.dereth.network/wiki/Announcements_-_2000/11_-_Should_the_Stars_Fall#Release_Notes"
+release_notes_original = "http://classic.zone.msn.com/asheronscall/news/novbuild.asp"
+portal_dat_images = "https://wiki.dereth.network/wiki/Should_the_Stars_Fall#Portal.dat"
+confidence = "bracketed"
+portal = { confidence = "bracketed", iteration_min = 311, iteration_max = 382 }
+cell = { confidence = "bracketed", iteration_min = 242, iteration_max = 277 }
+observed = []
+
+[[patch]]
+id = "2000-12-the-child-of-daralet"
+name = "The Child of Daralet"
+date = "2000-12-12"
+window_end = "2001-01-09"
+status = "drafted"
+wiki = "https://wiki.dereth.network/wiki/The_Child_of_Daralet"
+announcements = "https://wiki.dereth.network/wiki/Announcements_-_2000/12_-_The_Child_of_Daralet"
+release_notes = "https://wiki.dereth.network/wiki/Announcements_-_2000/12_-_The_Child_of_Daralet#Release_Notes"
+release_notes_original = "http://classic.zone.msn.com/asheronscall/news/decbuild.asp"
+portal_dat_images = "https://wiki.dereth.network/wiki/The_Child_of_Daralet#Portal.dat"
+confidence = "exact"
+portal = { confidence = "exact", iteration = 384 }
+cell = { confidence = "exact", iteration = 279 }
+observed = [
+  { dat = "cell", iteration = 277, captured = "2000-12-12", source = "accpp cell.dat/2000-12-12 (44032kb) (Iteration 277 - 95.56%)", complete = 95.56 },
+  { dat = "portal", iteration = 382, captured = "2000-12-12", source = "accpp portal.dat/2000-12-12 (136192kb)" },
+  { dat = "cell", iteration = 279, captured = "2000-12-31", source = "accpp cell.dat/2000-12-31 (63488kb) (Complete)", complete = 100 },
+  { dat = "portal", iteration = 384, captured = "2000-12-31", source = "accpp portal.dat/2000-12-31 (136192kb) (Iteration 384)" },
+]
+
+[[patch]]
+id = "2001-01-now-in-this-hush"
+name = "Now In This Hush"
+date = "2001-01-09"
+window_end = "2001-02-15"
+status = "drafted"
+wiki = "https://wiki.dereth.network/wiki/Now_In_This_Hush"
+announcements = "https://wiki.dereth.network/wiki/Announcements_-_2001/01_-_Now_In_This_Hush"
+release_notes = "https://wiki.dereth.network/wiki/Announcements_-_2001/01_-_Now_In_This_Hush#Release_Notes"
+release_notes_original = "http://classic.zone.msn.com/asheronscall/news/janbuild.asp"
+portal_dat_images = "https://wiki.dereth.network/wiki/Now_In_This_Hush#Portal.dat"
+confidence = "bracketed"
+portal = { confidence = "bracketed", iteration_min = 384, iteration_max = 423 }
+cell = { confidence = "bracketed", iteration_min = 279, iteration_max = 311 }
+observed = [
+  { dat = "cell", iteration = 266, captured = "2001-02-11", source = "accpp cell.dat/2001-02-11 (12288kb) (Kelderam's Ward)", excluded = "iteration 266, below the 279 of 2000-12-31: a stale or partial copy, out of the bounds" },
+]
+
+[[patch]]
+id = "2001-02-lonely-in-the-world"
+name = "Lonely In The World"
+date = "2001-02-15"
+window_end = "2001-03-21"
+status = "drafted"
+wiki = "https://wiki.dereth.network/wiki/Lonely_In_The_World"
+announcements = "https://wiki.dereth.network/wiki/Announcements_-_2001/02_-_Lonely_In_The_World"
+release_notes = "https://wiki.dereth.network/wiki/Announcements_-_2001/02_-_Lonely_In_The_World#Release_Notes"
+release_notes_original = "http://classic.zone.msn.com/asheronscall/news/febbuild.asp"
+portal_dat_images = "https://wiki.dereth.network/wiki/Lonely_In_The_World#Portal.dat"
+confidence = "bracketed"
+portal = { confidence = "bracketed", iteration_min = 384, iteration_max = 423 }
+cell = { confidence = "bracketed", iteration_min = 279, iteration_max = 311 }
+observed = []
+
+[[patch]]
+id = "2001-03-springs-sorrows"
+name = "Spring's Sorrows"
+date = "2001-03-21"
+window_end = "2001-04-17"
+status = "drafted"
+wiki = "https://wiki.dereth.network/wiki/Spring's_Sorrows"
+announcements = "https://wiki.dereth.network/wiki/Announcements_-_2001/03_-_Spring's_Sorrows"
+release_notes = "https://wiki.dereth.network/wiki/Announcements_-_2001/03_-_Spring's_Sorrows#Release_Notes"
+release_notes_original = "http://classic.zone.msn.com/asheronscall/news/marchbuild.asp"
+portal_dat_images = "https://wiki.dereth.network/wiki/Spring's_Sorrows#Portal.dat"
+confidence = "exact"
+portal = { confidence = "exact", iteration = 423 }
+cell = { confidence = "exact", iteration = 311 }
+observed = [
+  { dat = "cell", iteration = 311, captured = "2001-03-26", source = "accpp cell.dat/2001-03-26 (66550kb) (Complete)", complete = 100 },
+  { dat = "portal", iteration = 423, captured = "2001-03-26", source = "accpp portal.dat/2001-03-26 (139264kb)" },
+]
+
+[[patch]]
+id = "2001-04-a-reign-of-stone"
+name = "A Reign of Stone"
+date = "2001-04-17"
+window_end = "2001-05-16"
+status = "drafted"
+wiki = "https://wiki.dereth.network/wiki/A_Reign_of_Stone"
+announcements = "https://wiki.dereth.network/wiki/Announcements_-_2001/04_-_A_Reign_of_Stone"
+release_notes = "https://wiki.dereth.network/wiki/Announcements_-_2001/04_-_A_Reign_of_Stone#Release_Notes"
+release_notes_original = "http://classic.zone.msn.com/asheronscall/news/aprilbuild.asp"
+portal_dat_images = "https://wiki.dereth.network/wiki/A_Reign_of_Stone#Portal.dat"
+confidence = "bracketed"
+portal = { confidence = "bracketed", iteration_min = 423, iteration_max = 464 }
+cell = { confidence = "bracketed", iteration_min = 311, iteration_max = 323 }
+observed = []
+
+[[patch]]
+id = "2001-05-the-changing-of-the-ways"
+name = "The Changing of the Ways"
+date = "2001-05-16"
+window_end = "2001-06-14"
+status = "drafted"
+wiki = "https://wiki.dereth.network/wiki/The_Changing_of_the_Ways"
+announcements = "https://wiki.dereth.network/wiki/Announcements_-_2001/05_-_The_Changing_of_the_Ways"
+release_notes = "https://wiki.dereth.network/wiki/Announcements_-_2001/05_-_The_Changing_of_the_Ways#Release_Notes"
+release_notes_original = "http://classic.zone.msn.com/asheronscall/news/maybuild.asp"
+portal_dat_images = "https://wiki.dereth.network/wiki/The_Changing_of_the_Ways#Portal.dat"
+confidence = "bracketed"
+portal = { confidence = "bracketed", iteration_min = 423, iteration_max = 464 }
+cell = { confidence = "bracketed", iteration_min = 311, iteration_max = 323 }
+observed = []
+
+[[patch]]
+id = "2001-06-chains-of-command"
+name = "Chains of Command"
+date = "2001-06-14"
+window_end = "2001-07-11"
+status = "drafted"
+wiki = "https://wiki.dereth.network/wiki/Chains_of_Command"
+announcements = "https://wiki.dereth.network/wiki/Announcements_-_2001/06_-_Chains_of_Command"
+release_notes = "https://wiki.dereth.network/wiki/Announcements_-_2001/06_-_Chains_of_Command#Release_Notes"
+release_notes_original = "http://classic.zone.msn.com/asheronscall/news/junebuild.asp"
+portal_dat_images = "https://wiki.dereth.network/wiki/Chains_of_Command#Portal.dat"
+confidence = "exact"
+portal = { confidence = "exact", iteration = 464 }
+cell = { confidence = "exact", iteration = 341 }
+observed = [
+  { dat = "cell", iteration = 323, captured = "2001-06-15", source = "accpp cell.dat/2001-06-15 (44032kb) (Iteration 323 - 92.88%)", complete = 92.88 },
+  { dat = "portal", iteration = 442, captured = "2001-06-15", source = "accpp portal.dat/2001-06-15 (158720kb) (Iteration 442)", excluded = "holds the Dark Majesty CD's records, months early: likely a preview copy, out of the bounds" },
+  { dat = "cell", iteration = 341, captured = "2001-07-05", source = "accpp cell.dat/2001-07-05 (44032kb)" },
+  { dat = "portal", iteration = 464, captured = "2001-07-05", source = "accpp portal.dat/2001-07-05 (144308kb)" },
+]
+
+[[patch]]
+id = "2001-07-lost-in-the-new-horizon"
+name = "Lost in the New Horizon"
+date = "2001-07-11"
+window_end = "2001-08-14"
+status = "drafted"
+wiki = "https://wiki.dereth.network/wiki/Lost_in_the_New_Horizon"
+announcements = "https://wiki.dereth.network/wiki/Announcements_-_2001/07_-_Lost_in_the_New_Horizon"
+release_notes = "https://wiki.dereth.network/wiki/Announcements_-_2001/07_-_Lost_in_the_New_Horizon#Release_Notes"
+release_notes_original = "http://classic.zone.msn.com/asheronscall/news/julybuild.asp"
+portal_dat_images = "https://wiki.dereth.network/wiki/Lost_in_the_New_Horizon#Portal.dat"
+confidence = "bracketed"
+portal = { confidence = "bracketed", iteration_min = 464, iteration_max = 541 }
+cell = { confidence = "bracketed", iteration_min = 341, iteration_max = 375 }
+observed = []
+
+[[patch]]
+id = "2001-08-crests-of-a-turbulent-sea"
+name = "Crests of a Turbulent Sea"
+date = "2001-08-14"
+window_end = "2001-09-12"
+status = "drafted"
+wiki = "https://wiki.dereth.network/wiki/Crests_of_a_Turbulent_Sea"
+announcements = "https://wiki.dereth.network/wiki/Announcements_-_2001/08_-_Crests_of_a_Turbulent_Sea"
+release_notes = "https://wiki.dereth.network/wiki/Announcements_-_2001/08_-_Crests_of_a_Turbulent_Sea#Release_Notes"
+release_notes_original = "http://classic.zone.msn.com/asheronscall/news/augustbuild2.asp"
+portal_dat_images = "https://wiki.dereth.network/wiki/Crests_of_a_Turbulent_Sea#Portal.dat"
+confidence = "bracketed"
+portal = { confidence = "bracketed", iteration_min = 464, iteration_max = 541 }
+cell = { confidence = "bracketed", iteration_min = 341, iteration_max = 375 }
+observed = []
+
+[[patch]]
+id = "2001-09-keep-your-enemies-closer"
+name = "Keep Your Enemies Closer"
+date = "2001-09-12"
+window_end = "2001-10-09"
+status = "drafted"
+wiki = "https://wiki.dereth.network/wiki/Keep_Your_Enemies_Closer"
+announcements = "https://wiki.dereth.network/wiki/Announcements_-_2001/09_-_Keep_Your_Enemies_Closer"
+release_notes = "https://wiki.dereth.network/wiki/Announcements_-_2001/09_-_Keep_Your_Enemies_Closer#Release_Notes"
+release_notes_original = "http://classic.zone.msn.com/asheronscall/news/septemberbuild.asp"
+portal_dat_images = "https://wiki.dereth.network/wiki/Keep_Your_Enemies_Closer#Portal.dat"
+confidence = "exact"
+portal = { confidence = "exact", iteration = 541 }
+cell = { confidence = "exact", iteration = 375 }
+observed = [
+  { dat = "cell", iteration = 375, captured = "2001-09-12", source = "accpp cell.dat/2001-09-12 (86016kb)  (Dark Majesty CD, Complete)", complete = 100 },
+  { dat = "portal", iteration = 541, captured = "2001-09-12", source = "accpp portal.dat/2001-09-12 (166912kb)" },
+]
+
+[[patch]]
+id = "2001-10-the-widening-gyre"
+name = "The Widening Gyre"
+date = "2001-10-09"
+window_end = "2001-10-23"
+status = "drafted"
+wiki = "https://wiki.dereth.network/wiki/The_Widening_Gyre"
+announcements = "https://wiki.dereth.network/wiki/Announcements_-_2001/10_-_The_Widening_Gyre"
+release_notes = "https://wiki.dereth.network/wiki/Announcements_-_2001/10_-_The_Widening_Gyre#Release_Notes"
+release_notes_original = "http://classic.zone.msn.com/asheronscall/news/octoberbuild.asp"
+portal_dat_images = "https://wiki.dereth.network/wiki/The_Widening_Gyre#Portal.dat"
+confidence = "bracketed"
+portal = { confidence = "bracketed", iteration_min = 541, iteration_max = 1581 }
+cell = { confidence = "bracketed", iteration_min = 375, iteration_max = 1255 }
+observed = []
+notes = [
+  "Two entries in October 2001: The Widening Gyre on 2001-10-09 and the Dark Majesty expansion on 2001-10-23.",
+]
+
+[[patch]]
+id = "2001-10-dark-majesty"
+name = "Dark Majesty"
+date = "2001-10-23"
+window_end = "2001-11-09"
+status = "drafted"
+wiki = "https://wiki.dereth.network/wiki/Dark_Majesty_(expansion)"
+announcements = "https://wiki.dereth.network/wiki/Announcements_-_2001/10_-_Dark_Majesty_(expansion)"
+confidence = "bracketed"
+portal = { confidence = "bracketed", iteration_min = 541, iteration_max = 1581 }
+cell = { confidence = "bracketed", iteration_min = 375, iteration_max = 1255 }
+observed = []
+notes = [
+  "Two entries in October 2001: The Widening Gyre on 2001-10-09 and the Dark Majesty expansion on 2001-10-23.",
+]
+
+[[patch]]
+id = "2001-11-the-gathering-storm"
+name = "The Gathering Storm"
+date = "2001-11-09"
+window_end = "2001-12-18"
+status = "drafted"
+wiki = "https://wiki.dereth.network/wiki/The_Gathering_Storm"
+announcements = "https://wiki.dereth.network/wiki/Announcements_-_2001/11_-_The_Gathering_Storm"
+release_notes = "https://wiki.dereth.network/wiki/Announcements_-_2001/11_-_The_Gathering_Storm#Release_Notes"
+release_notes_original = "http://www.zone.com/asheronscall/news/ASHEnov01build.asp"
+portal_dat_images = "https://wiki.dereth.network/wiki/The_Gathering_Storm#Portal.dat"
+confidence = "bracketed"
+portal = { confidence = "bracketed", iteration_min = 541, iteration_max = 1581 }
+cell = { confidence = "bracketed", iteration_min = 375, iteration_max = 1255 }
+observed = []
+
+[[patch]]
+id = "2001-12-the-first-strike"
+name = "The First Strike"
+date = "2001-12-18"
+window_end = "2002-01-22"
+status = "drafted"
+wiki = "https://wiki.dereth.network/wiki/The_First_Strike"
+announcements = "https://wiki.dereth.network/wiki/Announcements_-_2001/12_-_The_First_Strike"
+release_notes = "https://wiki.dereth.network/wiki/Announcements_-_2001/12_-_The_First_Strike#Release_Notes"
+release_notes_original = "http://www.zone.com/asheronscall/news/ASHEdec01build.asp"
+portal_dat_images = "https://wiki.dereth.network/wiki/The_First_Strike#Portal.dat"
+confidence = "exact"
+portal = { confidence = "exact", iteration = 1581 }
+cell = { confidence = "exact", iteration = 1270 }
+observed = [
+  { dat = "cell", iteration = 1255, captured = "2002-01-03", source = "accpp cell.dat/2002-01-03 (44032kb) (Iteration 1255 - 91.57%)", complete = 91.57 },
+  { dat = "portal", iteration = 1581, captured = "2002-01-03", source = "accpp portal.dat/2002-01-03 (173056kb) (Snow) (Iteration 1581)" },
+  { dat = "cell", iteration = 1270, captured = "2002-01-15", source = "accpp cell.dat/2002-01-15 (101376kb) (Iteration 1270 - Complete)", complete = 100 },
+]
+
+[[patch]]
+id = "2002-01-flesh-and-blood"
+name = "Flesh and Blood"
+date = "2002-01-22"
+window_end = "2002-02-14"
+status = "drafted"
+wiki = "https://wiki.dereth.network/wiki/Flesh_and_Blood"
+announcements = "https://wiki.dereth.network/wiki/Announcements_-_2002/01_-_Flesh_and_Blood"
+release_notes = "https://wiki.dereth.network/wiki/Announcements_-_2002/01_-_Flesh_and_Blood#Release_Notes"
+release_notes_original = "http://www.zone.com/asheronscall/news/ASHEjan02build.asp"
+portal_dat_images = "https://wiki.dereth.network/wiki/Flesh_and_Blood#Portal.dat"
+confidence = "exact"
+portal = { confidence = "exact", iteration = 1598 }
+cell = { confidence = "exact", iteration = 1270 }
+observed = [
+  { dat = "cell", iteration = 1270, captured = "2002-01-30", source = "accpp cell.dat/2002-01-30 (44032kb)" },
+  { dat = "portal", iteration = 1598, captured = "2002-01-30", source = "accpp portal.dat/2002-01-30 (174080kb)" },
+]
+
+[[patch]]
+id = "2002-02-fever-dreams"
+name = "Fever Dreams"
+date = "2002-02-14"
+window_end = "2002-03-13"
+status = "drafted"
+wiki = "https://wiki.dereth.network/wiki/Fever_Dreams"
+announcements = "https://wiki.dereth.network/wiki/Announcements_-_2002/02_-_Fever_Dreams"
+release_notes = "https://wiki.dereth.network/wiki/Announcements_-_2002/02_-_Fever_Dreams#Release_Notes"
+release_notes_original = "http://www.zone.com/asheronscall/news/ASHEfeb02build.asp"
+portal_dat_images = "https://wiki.dereth.network/wiki/Fever_Dreams#Portal.dat"
+confidence = "exact"
+portal = { confidence = "exact", iteration = 1636 }
+cell = { confidence = "exact", iteration = 1303 }
+observed = [
+  { dat = "cell", iteration = 1289, captured = "2002-02-14", source = "accpp cell.dat/2002-02-14 (44032kb) (Iteration 1289 - 92.46%)", complete = 92.46 },
+  { dat = "portal", iteration = 1620, captured = "2002-02-14", source = "accpp portal.dat/2002-02-14 (177152kb) (Iteration 1620)" },
+  { dat = "cell", iteration = 1303, captured = "2002-03-08", source = "accpp cell.dat/2002-03-08 (109568kb) (Iteration 1303 - Complete)", complete = 100 },
+  { dat = "portal", iteration = 1636, captured = "2002-03-08", source = "accpp portal.dat/2002-03-08 (177152kb) (Iteration 1636)" },
+]
+
+[[patch]]
+id = "2002-03-persuasion"
+name = "Persuasion"
+date = "2002-03-13"
+window_end = "2002-04-09"
+status = "drafted"
+wiki = "https://wiki.dereth.network/wiki/Persuasion"
+announcements = "https://wiki.dereth.network/wiki/Announcements_-_2002/03_-_Persuasion"
+release_notes = "https://wiki.dereth.network/wiki/Announcements_-_2002/03_-_Persuasion#Release_Notes"
+release_notes_original = "http://www.zone.com/asheronscall/news/ASHEeventbuild.asp"
+portal_dat_images = "https://wiki.dereth.network/wiki/Persuasion#Portal.dat"
+confidence = "bracketed"
+portal = { confidence = "bracketed", iteration_min = 1636, iteration_max = 1680 }
+cell = { confidence = "bracketed", iteration_min = 1303, iteration_max = 1335 }
+observed = []
+
+[[patch]]
+id = "2002-04-betrayal"
+name = "Betrayal"
+date = "2002-04-09"
+window_end = "2002-05-15"
+status = "drafted"
+wiki = "https://wiki.dereth.network/wiki/Betrayal"
+announcements = "https://wiki.dereth.network/wiki/Announcements_-_2002/04_-_Betrayal"
+release_notes = "https://wiki.dereth.network/wiki/Announcements_-_2002/04_-_Betrayal#Release_Notes"
+release_notes_original = "http://www.zone.com/asheronscall/news/ASHEeventbuild0402.asp"
+portal_dat_images = "https://wiki.dereth.network/wiki/Betrayal#Portal.dat"
+confidence = "bracketed"
+portal = { confidence = "bracketed", iteration_min = 1636, iteration_max = 1680 }
+cell = { confidence = "bracketed", iteration_min = 1303, iteration_max = 1335 }
+observed = []
+
+[[patch]]
+id = "2002-05-hidden-vein"
+name = "Hidden Vein"
+date = "2002-05-15"
+window_end = "2002-06-13"
+status = "drafted"
+wiki = "https://wiki.dereth.network/wiki/Hidden_Vein"
+announcements = "https://wiki.dereth.network/wiki/Announcements_-_2002/05_-_Hidden_Vein"
+release_notes = "https://wiki.dereth.network/wiki/Announcements_-_2002/05_-_Hidden_Vein#Release_Notes"
+release_notes_original = "http://www.zone.com/asheronscall/news/ASHEeventbuild.asp"
+portal_dat_images = "https://wiki.dereth.network/wiki/Hidden_Vein#Portal.dat"
+confidence = "bracketed"
+portal = { confidence = "bracketed", iteration_min = 1636, iteration_max = 1680 }
+cell = { confidence = "exact", iteration = 1335 }
+observed = [
+  { dat = "cell", iteration = 1335, captured = "2002-06-07", source = "accpp cell.dat/2002-06-07 (121856kb) (Complete)", complete = 100 },
+]
+
+[[patch]]
+id = "2002-06-castling"
+name = "Castling"
+date = "2002-06-13"
+window_end = "2002-07-18"
+status = "drafted"
+wiki = "https://wiki.dereth.network/wiki/Castling"
+announcements = "https://wiki.dereth.network/wiki/Announcements_-_2002/06_-_Castling"
+release_notes = "https://wiki.dereth.network/wiki/Announcements_-_2002/06_-_Castling#Release_Notes"
+release_notes_original = "http://www.zone.com/asheronscall/news/ASHEeventbuild.asp"
+portal_dat_images = "https://wiki.dereth.network/wiki/Castling#Portal.dat"
+confidence = "bracketed"
+portal = { confidence = "exact", iteration = 1680 }
+cell = { confidence = "bracketed", iteration_min = 1335, iteration_max = 1391 }
+observed = [
+  { dat = "portal", iteration = 1680, captured = "2002-06-28", source = "accpp portal.dat/2002-06-28 (184320kb) (Iteration 1680)" },
+]
+
+[[patch]]
+id = "2002-07-repercussions"
+name = "Repercussions"
+date = "2002-07-18"
+window_end = "2002-08-15"
+status = "drafted"
+wiki = "https://wiki.dereth.network/wiki/Repercussions"
+announcements = "https://wiki.dereth.network/wiki/Announcements_-_2002/07_-_Repercussions"
+release_notes = "https://wiki.dereth.network/wiki/Announcements_-_2002/07_-_Repercussions#Release_Notes"
+release_notes_original = "http://www.zone.com/asheronscall/news/ASHEeventbuild.asp"
+portal_dat_images = "https://wiki.dereth.network/wiki/Repercussions#Portal.dat"
+confidence = "bracketed"
+portal = { confidence = "bracketed", iteration_min = 1680, iteration_max = 1715 }
+cell = { confidence = "bracketed", iteration_min = 1335, iteration_max = 1391 }
+observed = []
+
+[[patch]]
+id = "2002-08-atonement"
+name = "Atonement"
+date = "2002-08-15"
+window_end = "2002-09-19"
+status = "drafted"
+wiki = "https://wiki.dereth.network/wiki/Atonement"
+announcements = "https://wiki.dereth.network/wiki/Announcements_-_2002/08_-_Atonement"
+release_notes = "https://wiki.dereth.network/wiki/Announcements_-_2002/08_-_Atonement#Release_Notes"
+release_notes_original = "http://www.zone.com/asheronscall/news/asheeventbuild0802.asp"
+portal_dat_images = "https://wiki.dereth.network/wiki/Atonement#Portal.dat"
+confidence = "bracketed"
+portal = { confidence = "exact", iteration = 1715 }
+cell = { confidence = "bracketed", iteration_min = 1335, iteration_max = 1391 }
+observed = [
+  { dat = "portal", iteration = 1715, captured = "2002-08-15", source = "accpp portal.dat/2002-08-15 (189440kb) (Iteration 1715)" },
+]
+
+[[patch]]
+id = "2002-09-verdict"
+name = "Verdict"
+date = "2002-09-19"
+window_end = "2002-10-11"
+status = "drafted"
+wiki = "https://wiki.dereth.network/wiki/Verdict"
+announcements = "https://wiki.dereth.network/wiki/Announcements_-_2002/09_-_Verdict"
+release_notes = "https://wiki.dereth.network/wiki/Announcements_-_2002/09_-_Verdict#Release_Notes"
+release_notes_original = "http://www.zone.com/asheronscall/news/ASHEeventbuild.asp"
+portal_dat_images = "https://wiki.dereth.network/wiki/Verdict#Portal.dat"
+confidence = "bracketed"
+portal = { confidence = "bracketed", iteration_min = 1715, iteration_max = 1748 }
+cell = { confidence = "bracketed", iteration_min = 1335, iteration_max = 1391 }
+observed = []
+
+[[patch]]
+id = "2002-10-festivus"
+name = "Festivus"
+date = "2002-10-11"
+window_end = "2002-11-12"
+status = "drafted"
+wiki = "https://wiki.dereth.network/wiki/Festivus"
+announcements = "https://wiki.dereth.network/wiki/Announcements_-_2002/10_-_Festivus"
+release_notes = "https://wiki.dereth.network/wiki/Announcements_-_2002/10_-_Festivus#Release_Notes"
+release_notes_original = "http://microsoftgamesinsider.com/AC1/devnotes1002.htm?nc=1"
+portal_dat_images = "https://wiki.dereth.network/wiki/Festivus#Portal.dat"
+confidence = "bracketed"
+portal = { confidence = "exact", iteration = 1748 }
+cell = { confidence = "bracketed", iteration_min = 1335, iteration_max = 1391 }
+observed = [
+  { dat = "portal", iteration = 1748, captured = "2002-10-21", source = "accpp portal.dat/2002-10-21 (195584kb)" },
+]
+
+[[patch]]
+id = "2002-11-the-iron-coast"
+name = "The Iron Coast"
+date = "2002-11-12"
+window_end = "2002-12-17"
+status = "drafted"
+wiki = "https://wiki.dereth.network/wiki/The_Iron_Coast"
+announcements = "https://wiki.dereth.network/wiki/Announcements_-_2002/11_-_The_Iron_Coast"
+release_notes = "https://wiki.dereth.network/wiki/Announcements_-_2002/11_-_The_Iron_Coast#Release_Notes"
+release_notes_original = "http://microsoftgamesinsider.com/AC1/Devnotes-Nov02.htm"
+portal_dat_images = "https://wiki.dereth.network/wiki/The_Iron_Coast#Portal.dat"
+confidence = "exact"
+portal = { confidence = "exact", iteration = 1755 }
+cell = { confidence = "exact", iteration = 1391 }
+observed = [
+  { dat = "portal", iteration = 1755, captured = "2002-11-12", source = "accpp portal.dat/2002-11-12 (197632kb) (Iteration 1755)" },
+  { dat = "cell", iteration = 1391, captured = "2002-11-24", source = "accpp cell.dat/2002-12-24 (119346kb) (Iteration 1391 - 97.50%) (merged from 95% + 96.81%)/2002-11-24 (109568kb) (Iteration 1391 - 96.81%)", complete = 96.81 },
+]
+
+[[patch]]
+id = "2002-12-the-hall-of-the-tusker-king"
+name = "The Hall of the Tusker King"
+date = "2002-12-17"
+window_end = "2003-01-23"
+status = "drafted"
+wiki = "https://wiki.dereth.network/wiki/The_Hall_of_the_Tusker_King"
+announcements = "https://wiki.dereth.network/wiki/Announcements_-_2002/12_-_The_Hall_of_the_Tusker_King"
+release_notes = "https://wiki.dereth.network/wiki/Announcements_-_2002/12_-_The_Hall_of_the_Tusker_King#Release_Notes"
+release_notes_original = "http://microsoftgamesinsider.com/AC1/devnotes-12-02.htm"
+portal_dat_images = "https://wiki.dereth.network/wiki/The_Hall_of_the_Tusker_King#Portal.dat"
+confidence = "exact"
+portal = { confidence = "exact", iteration = 1764 }
+cell = { confidence = "exact", iteration = 1399 }
+observed = [
+  { dat = "cell", iteration = 1391, captured = "2002-12-24", source = "accpp cell.dat/2002-12-24 (119346kb) (Iteration 1391 - 97.50%) (merged from 95% + 96.81%)", complete = 97.5, note = "a merge of the two captures in its folder" },
+  { dat = "cell", iteration = 1391, captured = "2002-12-24", source = "accpp cell.dat/2002-12-24 (119346kb) (Iteration 1391 - 97.50%) (merged from 95% + 96.81%)/2002-12-24 (121856kb) (Iteration 1391 - 95%)", complete = 95 },
+  { dat = "cell", iteration = 1399, captured = "2002-12-29", source = "accpp cell.dat/2002-12-29 (68311kb) (Iteration 1399 - 93.31%) (merged from 91.39% + 93.30%)", complete = 93.31, note = "a merge of the two captures in its folder" },
+  { dat = "cell", iteration = 1399, captured = "2002-12-29", source = "accpp cell.dat/2002-12-29 (68311kb) (Iteration 1399 - 93.31%) (merged from 91.39% + 93.30%)/2002-12-29 (86016kb) (Iteration 1399 - 91.39%)", complete = 91.39 },
+  { dat = "cell", iteration = 1399, captured = "2002-12-29", source = "accpp cell.dat/2002-12-29 (86016kb)  (More Complete)", complete = 100 },
+  { dat = "portal", iteration = 1764, captured = "2002-12-29", source = "accpp portal.dat/2002-12-29 (198656kb) (Iteration 1764 - 37773 Files)" },
+  { dat = "portal", iteration = 1764, captured = "2002-12-29", source = "accpp portal.dat/2002-12-29 (198656kb) (More Complete)" },
+]
+
+[[patch]]
+id = "2003-01-the-slumbering-giant"
+name = "The Slumbering Giant"
+date = "2003-01-23"
+window_end = "2003-02-20"
+status = "drafted"
+wiki = "https://wiki.dereth.network/wiki/The_Slumbering_Giant"
+announcements = "https://wiki.dereth.network/wiki/Announcements_-_2003/01_-_The_Slumbering_Giant"
+release_notes = "https://wiki.dereth.network/wiki/Announcements_-_2003/01_-_The_Slumbering_Giant#Release_Notes"
+release_notes_original = "http://microsoftgamesinsider.com/AC1/devnotes_01-03.htm"
+portal_dat_images = "https://wiki.dereth.network/wiki/The_Slumbering_Giant#Portal.dat"
+confidence = "bracketed"
+portal = { confidence = "bracketed", iteration_min = 1764, iteration_max = 1779 }
+cell = { confidence = "bracketed", iteration_min = 1399, iteration_max = 1411 }
+observed = []
+
+[[patch]]
+id = "2003-02-that-which-is-ours"
+name = "That Which Is Ours"
+date = "2003-02-20"
+window_end = "2003-03-27"
+status = "drafted"
+wiki = "https://wiki.dereth.network/wiki/That_Which_Is_Ours"
+announcements = "https://wiki.dereth.network/wiki/Announcements_-_2003/02_-_That_Which_Is_Ours"
+release_notes = "https://wiki.dereth.network/wiki/Announcements_-_2003/02_-_That_Which_Is_Ours#Release_Notes"
+release_notes_original = "http://microsoftgamesinsider.com/AC1/devnotes_02-03.htm"
+portal_dat_images = "https://wiki.dereth.network/wiki/That_Which_Is_Ours#Portal.dat"
+confidence = "bracketed"
+portal = { confidence = "bracketed", iteration_min = 1764, iteration_max = 1779 }
+cell = { confidence = "bracketed", iteration_min = 1399, iteration_max = 1411 }
+observed = []
+
+[[patch]]
+id = "2003-03-a-perfect-paradox"
+name = "A Perfect Paradox"
+date = "2003-03-27"
+window_end = "2003-04-23"
+status = "drafted"
+wiki = "https://wiki.dereth.network/wiki/A_Perfect_Paradox"
+announcements = "https://wiki.dereth.network/wiki/Announcements_-_2003/03_-_A_Perfect_Paradox"
+release_notes = "https://wiki.dereth.network/wiki/Announcements_-_2003/03_-_A_Perfect_Paradox#Release_Notes"
+release_notes_original = "http://microsoftgamesinsider.com/AC1/devnotes_03-03.htm"
+portal_dat_images = "https://wiki.dereth.network/wiki/A_Perfect_Paradox#Portal.dat"
+confidence = "exact"
+portal = { confidence = "exact", iteration = 1779 }
+cell = { confidence = "exact", iteration = 1411 }
+observed = [
+  { dat = "cell", iteration = 1411, captured = "2003-04-10", source = "accpp cell.dat/2003-04-10 (86016kb) (Iteration 1411 - 93.93%)", complete = 93.93 },
+  { dat = "portal", iteration = 1779, captured = "2003-04-10", source = "accpp portal.dat/2003-04-10 (199680kb) (Iteration 1779)" },
+]
+
+[[patch]]
+id = "2003-04-a-gathering-of-colors"
+name = "A Gathering of Colors"
+date = "2003-04-23"
+window_end = "2003-05-18"
+status = "drafted"
+wiki = "https://wiki.dereth.network/wiki/A_Gathering_of_Colors"
+announcements = "https://wiki.dereth.network/wiki/Announcements_-_2003/04_-_A_Gathering_of_Colors"
+release_notes = "https://wiki.dereth.network/wiki/Announcements_-_2003/04_-_A_Gathering_of_Colors#Release_Notes"
+release_notes_original = "http://microsoftgamesinsider.com/AC1/devnotes_04-03.htm"
+portal_dat_images = "https://wiki.dereth.network/wiki/A_Gathering_of_Colors#Portal.dat"
+confidence = "bracketed"
+portal = { confidence = "bracketed", iteration_min = 1779, iteration_max = 1793 }
+cell = { confidence = "bracketed", iteration_min = 1411, iteration_max = 1419 }
+observed = []
+
+[[patch]]
+id = "2003-05-discoveries"
+name = "Discoveries"
+date = "2003-05-18"
+window_end = "2003-06-19"
+status = "drafted"
+wiki = "https://wiki.dereth.network/wiki/Discoveries"
+announcements = "https://wiki.dereth.network/wiki/Announcements_-_2003/05_-_Discoveries"
+release_notes = "https://wiki.dereth.network/wiki/Announcements_-_2003/05_-_Discoveries#Release_Notes"
+release_notes_original = "http://www.microsoftgameinsider.com/AC1/MayAC1DevNotes.htm"
+portal_dat_images = "https://wiki.dereth.network/wiki/Discoveries#Portal.dat"
+confidence = "exact"
+portal = { confidence = "exact", iteration = 1793 }
+cell = { confidence = "exact", iteration = 1419 }
+observed = [
+  { dat = "cell", iteration = 1419, captured = "2003-06-11", source = "accpp cell.dat/2003-06-11 (131072kb) (Iteration 1419 - 97.43%)", complete = 97.43 },
+  { dat = "portal", iteration = 1793, captured = "2003-06-11", source = "accpp portal.dat/2003-06-11 (204800kb) (iteration 1793)" },
+]
+
+[[patch]]
+id = "2003-06-heart-of-woe"
+name = "Heart of Woe"
+date = "2003-06-19"
+window_end = "2003-07-17"
+status = "drafted"
+wiki = "https://wiki.dereth.network/wiki/Heart_of_Woe"
+announcements = "https://wiki.dereth.network/wiki/Announcements_-_2003/06_-_Heart_of_Woe"
+release_notes = "https://wiki.dereth.network/wiki/Announcements_-_2003/06_-_Heart_of_Woe#Release_Notes"
+release_notes_original = "http://microsoftgamesinsider.com/AC1/devnotes_06-03.htm"
+portal_dat_images = "https://wiki.dereth.network/wiki/Heart_of_Woe#Portal.dat"
+confidence = "bracketed"
+portal = { confidence = "bracketed", iteration_min = 1793, iteration_max = 1821 }
+cell = { confidence = "bracketed", iteration_min = 1419, iteration_max = 1429 }
+observed = []
+
+[[patch]]
+id = "2003-07-a-swelling-tide"
+name = "A Swelling Tide"
+date = "2003-07-17"
+window_end = "2003-08-21"
+status = "drafted"
+wiki = "https://wiki.dereth.network/wiki/A_Swelling_Tide"
+announcements = "https://wiki.dereth.network/wiki/Announcements_-_2003/07_-_A_Swelling_Tide"
+release_notes = "https://wiki.dereth.network/wiki/Announcements_-_2003/07_-_A_Swelling_Tide#Release_Notes"
+release_notes_original = "http://microsoftgamesinsider.com/AC1/devnotes_07-03.htm"
+portal_dat_images = "https://wiki.dereth.network/wiki/A_Swelling_Tide#Portal.dat"
+confidence = "bracketed"
+portal = { confidence = "bracketed", iteration_min = 1793, iteration_max = 1821 }
+cell = { confidence = "exact", iteration = 1429 }
+observed = [
+  { dat = "cell", iteration = 1429, captured = "2003-08-15", source = "accpp cell.dat/2003-08-15 (113664kb)" },
+]
+
+[[patch]]
+id = "2003-08-into-the-darkness"
+name = "Into the Darkness"
+date = "2003-08-21"
+window_end = "2003-09-18"
+status = "drafted"
+wiki = "https://wiki.dereth.network/wiki/Into_the_Darkness"
+announcements = "https://wiki.dereth.network/wiki/Announcements_-_2003/08_-_Into_the_Darkness"
+release_notes = "https://wiki.dereth.network/wiki/Announcements_-_2003/08_-_Into_the_Darkness#Release_Notes"
+release_notes_original = "http://microsoftgamesinsider.com/AC1/devnotes_august03.htm"
+portal_dat_images = "https://wiki.dereth.network/wiki/Into_the_Darkness#Portal.dat"
+confidence = "exact"
+portal = { confidence = "exact", iteration = 1821 }
+cell = { confidence = "exact", iteration = 1433 }
+observed = [
+  { dat = "cell", iteration = 1433, captured = "2003-09-15", source = "accpp cell.dat/2003-09-15 (131072kb) (Iteration 1433 - 97.21%)", complete = 97.21 },
+  { dat = "portal", iteration = 1821, captured = "2003-09-15", source = "accpp portal.dat/2003-09-15 (212992kb) (Iteration 1821)" },
+]
+
+[[patch]]
+id = "2003-09-groundswell"
+name = "Groundswell"
+date = "2003-09-18"
+window_end = "2003-10-29"
+status = "drafted"
+wiki = "https://wiki.dereth.network/wiki/Groundswell"
+announcements = "https://wiki.dereth.network/wiki/Announcements_-_2003/09_-_Groundswell"
+release_notes = "https://wiki.dereth.network/wiki/Announcements_-_2003/09_-_Groundswell#Release_Notes"
+release_notes_original = "http://microsoftgamesinsider.com/AC1/sept_devnotes.htm"
+portal_dat_images = "https://wiki.dereth.network/wiki/Groundswell#Portal.dat"
+confidence = "exact"
+portal = { confidence = "exact", iteration = 1835 }
+cell = { confidence = "exact", iteration = 1436 }
+observed = [
+  { dat = "cell", iteration = 1436, captured = "2003-09-25", source = "accpp cell.dat/2003-09-25 (131072kb) (Iteration 1436 - 97.14%)", complete = 97.14 },
+  { dat = "portal", iteration = 1835, captured = "2003-09-25", source = "accpp portal.dat/2003-09-25 (217088kb) (Iteration 1835)" },
+]
+
+[[patch]]
+id = "2003-10-reign-of-terror"
+name = "Reign of Terror"
+date = "2003-10-29"
+window_end = "2003-11-20"
+status = "drafted"
+wiki = "https://wiki.dereth.network/wiki/Reign_of_Terror"
+announcements = "https://wiki.dereth.network/wiki/Announcements_-_2003/10_-_Reign_of_Terror"
+release_notes = "https://wiki.dereth.network/wiki/Announcements_-_2003/10_-_Reign_of_Terror#Release_Notes"
+release_notes_original = "http://acdm.turbinegames.com/monthlyevents/?action=view&article_id=250"
+portal_dat_images = "https://wiki.dereth.network/wiki/Reign_of_Terror#Portal.dat"
+confidence = "exact"
+portal = { confidence = "exact", iteration = 1851 }
+cell = { confidence = "exact", iteration = 1443 }
+observed = [
+  { dat = "cell", iteration = 1443, captured = "2003-11-10", source = "accpp cell.dat/2003-11-10 (131072kb) (Iteration 1443 - 97.17%)", complete = 97.17 },
+  { dat = "portal", iteration = 1851, captured = "2003-11-10", source = "accpp portal.dat/2003-11-10 (224256kb) (Iteration 1851)" },
+]
+
+[[patch]]
+id = "2003-11-visions-in-the-darkness"
+name = "Visions in the Darkness"
+date = "2003-11-20"
+window_end = "2003-12-18"
+status = "drafted"
+wiki = "https://wiki.dereth.network/wiki/Visions_in_the_Darkness"
+announcements = "https://wiki.dereth.network/wiki/Announcements_-_2003/11_-_Visions_in_the_Darkness"
+release_notes = "https://wiki.dereth.network/wiki/Announcements_-_2003/11_-_Visions_in_the_Darkness#Release_Notes"
+release_notes_original = "http://microsoftgamesinsider.com/AC1/nov_devnotes.htm"
+portal_dat_images = "https://wiki.dereth.network/wiki/Visions_in_the_Darkness#Portal.dat"
+confidence = "bracketed"
+portal = { confidence = "bracketed", iteration_min = 1851, iteration_max = 1896 }
+cell = { confidence = "exact", iteration = 1446 }
+observed = [
+  { dat = "cell", iteration = 1446, captured = "2003-12-07", source = "accpp cell.dat/2003-12-07 (113664kb) (Iteration 1446 - 56.69%)", complete = 56.69 },
+]
+
+[[patch]]
+id = "2003-12-waking-from-the-abyss"
+name = "Waking From the Abyss"
+date = "2003-12-18"
+window_end = "2004-01-27"
+status = "drafted"
+wiki = "https://wiki.dereth.network/wiki/Waking_From_the_Abyss"
+announcements = "https://wiki.dereth.network/wiki/Announcements_-_2003/12_-_Waking_From_the_Abyss"
+release_notes = "https://wiki.dereth.network/wiki/Announcements_-_2003/12_-_Waking_From_the_Abyss#Release_Notes"
+release_notes_original = "http://microsoftgamesinsider.com/AC1/dec_devnotes.htm"
+portal_dat_images = "https://wiki.dereth.network/wiki/Waking_From_the_Abyss#Portal.dat"
+confidence = "bracketed"
+portal = { confidence = "bracketed", iteration_min = 1851, iteration_max = 1896 }
+cell = { confidence = "bracketed", iteration_min = 1446, iteration_max = 1467 }
+observed = []
+
+[[patch]]
+id = "2004-01-mirror-mirror"
+name = "Mirror, Mirror"
+date = "2004-01-27"
+window_end = "2004-02-24"
+status = "drafted"
+wiki = "https://wiki.dereth.network/wiki/Mirror,_Mirror"
+announcements = "https://wiki.dereth.network/wiki/Announcements_-_2004/01_-_Mirror,_Mirror"
+release_notes = "https://wiki.dereth.network/wiki/Announcements_-_2004/01_-_Mirror,_Mirror#Release_Notes"
+release_notes_original = "http://microsoftgamesinsider.com/AC1/jan04_devnotes.htm"
+portal_dat_images = "https://wiki.dereth.network/wiki/Mirror,_Mirror#Portal.dat"
+confidence = "exact"
+portal = { confidence = "exact", iteration = 1896 }
+cell = { confidence = "exact", iteration = 1469 }
+observed = [
+  { dat = "cell", iteration = 1467, captured = "2004-01-28", source = "accpp cell.dat/2004-01-28 (140288kb)" },
+  { dat = "portal", iteration = 1896, captured = "2004-01-28", source = "accpp portal.dat/2004-01-28 (232448kb)" },
+  { dat = "cell", iteration = 1469, captured = "2004-02-16", source = "accpp cell.dat/2004-02-16 (164864kb) (Iteration 1469 - 100%)", complete = 100 },
+]
+
+[[patch]]
+id = "2004-02-the-madness-of-men"
+name = "The Madness of Men"
+date = "2004-02-24"
+window_end = "2004-03-10"
+status = "drafted"
+wiki = "https://wiki.dereth.network/wiki/The_Madness_of_Men"
+announcements = "https://wiki.dereth.network/wiki/Announcements_-_2004/02_-_The_Madness_of_Men"
+release_notes = "https://wiki.dereth.network/wiki/Announcements_-_2004/02_-_The_Madness_of_Men#Release_Notes"
+release_notes_original = "http://microsoftgamesinsider.com/AC1/feb04_devnotes.htm"
+portal_dat_images = "https://wiki.dereth.network/wiki/The_Madness_of_Men#Portal.dat"
+confidence = "bracketed"
+portal = { confidence = "bracketed", iteration_min = 1896, iteration_max = 1926 }
+cell = { confidence = "bracketed", iteration_min = 1469, iteration_max = 1484 }
+observed = []
+
+[[patch]]
+id = "2004-03-across-the-vast-divide"
+name = "Across the Vast Divide"
+date = "2004-03-10"
+window_end = "2004-04-13"
+status = "drafted"
+wiki = "https://wiki.dereth.network/wiki/Across_the_Vast_Divide"
+announcements = "https://wiki.dereth.network/wiki/Announcements_-_2004/03_-_Across_the_Vast_Divide"
+release_notes = "https://wiki.dereth.network/wiki/Announcements_-_2004/03_-_Across_the_Vast_Divide#Release_Notes"
+release_notes_original = "http://ac.turbine.com/index.php?page_id=215"
+portal_dat_images = "https://wiki.dereth.network/wiki/Across_the_Vast_Divide#Portal.dat"
+confidence = "exact"
+portal = { confidence = "exact", iteration = 1926 }
+cell = { confidence = "exact", iteration = 1484 }
+observed = [
+  { dat = "cell", iteration = 1484, captured = "2004-03-22", source = "accpp cell.dat/2004-03-22 (133120kb) (Iteration 1484 - 97.55%)", complete = 97.55 },
+  { dat = "portal", iteration = 1926, captured = "2004-03-22", source = "accpp portal.dat/2004-03-22 (238592kb) (Iteration 1926)" },
+]
+
+[[patch]]
+id = "2004-04-a-new-threat"
+name = "A New Threat"
+date = "2004-04-13"
+window_end = "2004-05-12"
+status = "drafted"
+wiki = "https://wiki.dereth.network/wiki/A_New_Threat"
+announcements = "https://wiki.dereth.network/wiki/Announcements_-_2004/04_-_A_New_Threat"
+release_notes = "https://wiki.dereth.network/wiki/Announcements_-_2004/04_-_A_New_Threat#Release_Notes"
+release_notes_original = "http://ac.turbinegames.com/index.php?page_id=225"
+portal_dat_images = "https://wiki.dereth.network/wiki/A_New_Threat#Portal.dat"
+confidence = "exact"
+portal = { confidence = "exact", iteration = 1935 }
+cell = { confidence = "exact", iteration = 1486 }
+observed = [
+  { dat = "cell", iteration = 1486, captured = "2004-05-10", source = "accpp cell.dat/2004-05-10 (133120kb) (Iteration 1486 - 97.57%)", complete = 97.57 },
+  { dat = "portal", iteration = 1935, captured = "2004-05-10", source = "accpp portal.dat/2004-05-10 (242688kb) (Iteration 1935)" },
+]
+
+[[patch]]
+id = "2004-05-mired-hearts"
+name = "Mired Hearts"
+date = "2004-05-12"
+window_end = "2004-06-09"
+status = "drafted"
+wiki = "https://wiki.dereth.network/wiki/Mired_Hearts"
+announcements = "https://wiki.dereth.network/wiki/Announcements_-_2004/05_-_Mired_Hearts"
+release_notes = "https://wiki.dereth.network/wiki/Announcements_-_2004/05_-_Mired_Hearts#Release_Notes"
+release_notes_original = "http://ac.turbinegames.com/index.php?page_id=241"
+portal_dat_images = "https://wiki.dereth.network/wiki/Mired_Hearts#Portal.dat"
+confidence = "bracketed"
+portal = { confidence = "bracketed", iteration_min = 1935, iteration_max = 1967 }
+cell = { confidence = "bracketed", iteration_min = 1486, iteration_max = 1508 }
+observed = []
+
+[[patch]]
+id = "2004-06-pillars-made-of-sand"
+name = "Pillars Made of Sand"
+date = "2004-06-09"
+window_end = "2004-07-14"
+status = "drafted"
+wiki = "https://wiki.dereth.network/wiki/Pillars_Made_of_Sand"
+announcements = "https://wiki.dereth.network/wiki/Announcements_-_2004/06_-_Pillars_Made_of_Sand"
+release_notes = "https://wiki.dereth.network/wiki/Announcements_-_2004/06_-_Pillars_Made_of_Sand#Release_Notes"
+release_notes_original = "http://ac.turbinegames.com/index.php?page_id=248"
+portal_dat_images = "https://wiki.dereth.network/wiki/Pillars_Made_of_Sand#Portal.dat"
+confidence = "exact"
+portal = { confidence = "exact", iteration = 1967 }
+cell = { confidence = "exact", iteration = 1508 }
+observed = [
+  { dat = "cell", iteration = 1508, captured = "2004-06-16", source = "accpp cell.dat/2004-06-16 (86016kb)" },
+  { dat = "cell", iteration = 1508, captured = "2004-06-27", source = "accpp cell.dat/2004-06-27 (168960kb) (Iteration 1508 - 99.94%)", complete = 99.94 },
+  { dat = "cell", iteration = 1508, captured = "2004-06-27", source = "accpp cell.dat/2004-06-27 (86016kb) (Iteration 1508 - 90.98%)", complete = 90.98 },
+  { dat = "portal", iteration = 1967, captured = "2004-06-27", source = "accpp portal.dat/2004-06-27 (247808kb)" },
+]
+
+[[patch]]
+id = "2004-07-treaties-in-stone"
+name = "Treaties in Stone"
+date = "2004-07-14"
+window_end = "2004-08-11"
+status = "drafted"
+wiki = "https://wiki.dereth.network/wiki/Treaties_in_Stone"
+announcements = "https://wiki.dereth.network/wiki/Announcements_-_2004/07_-_Treaties_in_Stone"
+release_notes = "https://wiki.dereth.network/wiki/Announcements_-_2004/07_-_Treaties_in_Stone#Release_Notes"
+release_notes_original = "http://ac.turbinegames.com/index.php?page_id=37"
+portal_dat_images = "https://wiki.dereth.network/wiki/Treaties_in_Stone#Portal.dat"
+confidence = "exact"
+portal = { confidence = "exact", iteration = 1985 }
+cell = { confidence = "exact", iteration = 1516 }
+observed = [
+  { dat = "cell", iteration = 1516, captured = "2004-08-06", source = "accpp cell.dat/2004-08-06 (136192kb) (Iteration 1516 - 97.52%)", complete = 97.52 },
+  { dat = "portal", iteration = 1985, captured = "2004-08-06", source = "accpp portal.dat/2004-08-06 (252928kb) (Iteration 1985)" },
+]
+
+[[patch]]
+id = "2004-08-from-the-darkness-born"
+name = "From the Darkness Born"
+date = "2004-08-11"
+window_end = "2004-09-09"
+status = "drafted"
+wiki = "https://wiki.dereth.network/wiki/From_the_Darkness_Born"
+announcements = "https://wiki.dereth.network/wiki/Announcements_-_2004/08_-_From_the_Darkness_Born"
+release_notes = "https://wiki.dereth.network/wiki/Announcements_-_2004/08_-_From_the_Darkness_Born#Release_Notes"
+release_notes_original = "http://ac.turbinegames.com/index.php?page_id=264"
+portal_dat_images = "https://wiki.dereth.network/wiki/From_the_Darkness_Born#Portal.dat"
+confidence = "exact"
+portal = { confidence = "exact", iteration = 2020 }
+cell = { confidence = "exact", iteration = 1536 }
+observed = [
+  { dat = "cell", iteration = 1524, captured = "2004-08-13", source = "accpp cell.dat/2004-08-13 (164864kb)" },
+  { dat = "portal", iteration = 2004, captured = "2004-08-25", source = "accpp portal.dat/2004-08-25 (260096kb) (Iteration 2004)" },
+  { dat = "cell", iteration = 1536, captured = "2004-09-01", source = "accpp cell.dat/2004-09-01 (179200kb) (Complete, Installer)", complete = 100 },
+  { dat = "portal", iteration = 2020, captured = "2004-09-01", source = "accpp portal.dat/2004-09-01 (262144kb) (Installer)" },
+]
+
+[[patch]]
+id = "2004-09-a-small-victory"
+name = "A Small Victory"
+date = "2004-09-09"
+window_end = "2004-10-13"
+status = "drafted"
+wiki = "https://wiki.dereth.network/wiki/A_Small_Victory"
+announcements = "https://wiki.dereth.network/wiki/Announcements_-_2004/09_-_A_Small_Victory"
+release_notes = "https://wiki.dereth.network/wiki/Announcements_-_2004/09_-_A_Small_Victory#Release_Notes"
+release_notes_original = "http://ac.turbinegames.com/index.php?page_id=273"
+portal_dat_images = "https://wiki.dereth.network/wiki/A_Small_Victory#Portal.dat"
+confidence = "bracketed"
+portal = { confidence = "bracketed", iteration_min = 2020, iteration_max = 2095 }
+cell = { confidence = "bracketed", iteration_min = 1536, iteration_max = 1547 }
+observed = []
+
+[[patch]]
+id = "2004-10-all-that-they-survey"
+name = "All That They Survey"
+date = "2004-10-13"
+window_end = "2004-11-11"
+status = "drafted"
+wiki = "https://wiki.dereth.network/wiki/All_That_They_Survey"
+announcements = "https://wiki.dereth.network/wiki/Announcements_-_2004/10_-_All_That_They_Survey"
+release_notes = "https://wiki.dereth.network/wiki/Announcements_-_2004/10_-_All_That_They_Survey#Release_Notes"
+release_notes_original = "http://ac.turbinegames.com/index.php?page_id=287"
+portal_dat_images = "https://wiki.dereth.network/wiki/All_That_They_Survey#Portal.dat"
+confidence = "bracketed"
+portal = { confidence = "bracketed", iteration_min = 2020, iteration_max = 2095 }
+cell = { confidence = "exact", iteration = 1547 }
+observed = [
+  { dat = "cell", iteration = 1547, captured = "2004-10-14", source = "accpp cell.dat/2004-10-14 (180224kb) (Iteration 1547 - Complete)", complete = 100 },
+]
+
+[[patch]]
+id = "2004-11-on-bended-knee"
+name = "On Bended Knee"
+date = "2004-11-11"
+window_end = "2004-12-08"
+status = "drafted"
+wiki = "https://wiki.dereth.network/wiki/On_Bended_Knee"
+announcements = "https://wiki.dereth.network/wiki/Announcements_-_2004/11_-_On_Bended_Knee"
+release_notes = "https://wiki.dereth.network/wiki/Announcements_-_2004/11_-_On_Bended_Knee#Release_Notes"
+release_notes_original = "http://ac.turbinegames.com/index.php?page_id=318"
+portal_dat_images = "https://wiki.dereth.network/wiki/On_Bended_Knee#Portal.dat"
+confidence = "bracketed"
+portal = { confidence = "bracketed", iteration_min = 2020, iteration_max = 2095 }
+cell = { confidence = "bracketed", iteration_min = 1547, iteration_max = 1583 }
+observed = []
+
+[[patch]]
+id = "2004-12-the-calm"
+name = "The Calm"
+date = "2004-12-08"
+window_end = "2005-01-12"
+status = "drafted"
+wiki = "https://wiki.dereth.network/wiki/The_Calm"
+announcements = "https://wiki.dereth.network/wiki/Announcements_-_2004/12_-_The_Calm"
+release_notes = "https://wiki.dereth.network/wiki/Announcements_-_2004/12_-_The_Calm#Release_Notes"
+release_notes_original = "http://ac.turbinegames.com/index.php?page_id=326"
+portal_dat_images = "https://wiki.dereth.network/wiki/The_Calm#Portal.dat"
+confidence = "exact"
+portal = { confidence = "exact", iteration = 2095 }
+cell = { confidence = "exact", iteration = 1583 }
+observed = [
+  { dat = "cell", iteration = 1583, captured = "2005-01-05", source = "accpp cell.dat/2005-01-05 (198656kb) (Admin) (Iteration 1583 - Complete)", complete = 100 },
+  { dat = "portal", iteration = 2095, captured = "2005-01-05", source = "accpp portal.dat/2005-01-05 (274432kb) (Admin) (Iteration 2095)" },
+]
+
+[[patch]]
+id = "2005-01-assault"
+name = "Assault"
+date = "2005-01-12"
+window_end = "2005-02-09"
+status = "drafted"
+wiki = "https://wiki.dereth.network/wiki/Assault"
+announcements = "https://wiki.dereth.network/wiki/Announcements_-_2005/01_-_Assault"
+release_notes = "https://wiki.dereth.network/wiki/Announcements_-_2005/01_-_Assault#Release_Notes"
+release_notes_original = "http://ac.turbinegames.com/index.php?page_id=342"
+portal_dat_images = "https://wiki.dereth.network/wiki/Assault#Portal.dat"
+confidence = "bracketed"
+portal = { confidence = "bracketed", iteration_min = 2095, iteration_max = 2115 }
+cell = { confidence = "bracketed", iteration_min = 1583, iteration_max = 1596 }
+observed = [
+  { dat = "cell", iteration = 1593, captured = "2005-02", source = "accpp cell.dat/2005-02-XX (202752kb) (Complete, Admin)", complete = 100, note = "day unknown: in this window or one beside it" },
+  { dat = "portal", iteration = 2112, captured = "2005-02", source = "accpp portal.dat/2005-02-XX (278528kb) (Admin)", note = "day unknown: in this window or one beside it" },
+]
+
+[[patch]]
+id = "2005-02-infiltration"
+name = "Infiltration"
+date = "2005-02-09"
+window_end = "2005-07-17"
+status = "checkpoint-planned"
+checkpoint = "ACE-World-16PY"
+wiki = "https://wiki.dereth.network/wiki/Infiltration"
+announcements = "https://wiki.dereth.network/wiki/Announcements_-_2005/02_-_Infiltration"
+release_notes = "https://wiki.dereth.network/wiki/Announcements_-_2005/02_-_Infiltration#Release_Notes"
+release_notes_original = "http://ac.turbine.com/?page_id=350"
+portal_dat_images = "https://wiki.dereth.network/wiki/Infiltration#Portal.dat"
+confidence = "exact"
+portal = { confidence = "exact", iteration = 2115 }
+cell = { confidence = "exact", iteration = 1596 }
+observed = [
+  { dat = "cell", iteration = 1593, captured = "2005-02", source = "accpp cell.dat/2005-02-XX (202752kb) (Complete, Admin)", complete = 100, note = "day unknown: in this window or one beside it" },
+  { dat = "portal", iteration = 2112, captured = "2005-02", source = "accpp portal.dat/2005-02-XX (278528kb) (Admin)", note = "day unknown: in this window or one beside it" },
+  { dat = "cell", iteration = 1596, captured = "2005-04-19", source = "accpp cell.dat/2005-04-19 (86016kb) (Iteration 1596 - 89.01%)", complete = 89.01 },
+  { dat = "portal", iteration = 2115, captured = "2005-04-19", source = "accpp portal.dat/2005-04-19 (278528kb) (Iteration 2115)" },
+]
+notes = [
+  "No patches from March to June 2005: this layer runs to Throne of Destiny.",
+]
+
+[[patch]]
+id = "2005-07-throne-of-destiny"
+name = "Throne of Destiny"
+date = "2005-07-17"
+window_end = "2005-08-17"
+status = "empty"
+wiki = "https://wiki.dereth.network/wiki/Throne_of_Destiny_(expansion)"
+announcements = "https://wiki.dereth.network/wiki/Announcements_-_2005/07_-_Throne_of_Destiny_(expansion)"
+portal_dat_images = "https://wiki.dereth.network/wiki/Throne_of_Destiny_(expansion)#Portal.dat"
+confidence = "bracketed"
+portal = { confidence = "bracketed", iteration_min = 4, iteration_max = 132 }
+cell = { confidence = "bracketed", iteration_min = 4, iteration_max = 60 }
+local_English = { confidence = "unknown", iteration_max = 331 }
+highres = { confidence = "bracketed", iteration_min = 4, iteration_max = 425 }
+observed = []
+notes = [
+  "The wiki gives a preview on 2005-07-06 and the release on 2005-07-17; the date is the release.",
+  "The data files change format here and their iterations start again from 1.",
+]
+
+[[patch]]
+id = "2005-08-friend-and-foe"
+name = "Friend and Foe"
+date = "2005-08-17"
+window_end = "2005-09-21"
+status = "empty"
+wiki = "https://wiki.dereth.network/wiki/Friend_and_Foe"
+announcements = "https://wiki.dereth.network/wiki/Announcements_-_2005/08_-_Friend_and_Foe"
+release_notes = "https://wiki.dereth.network/wiki/Announcements_-_2005/08_-_Friend_and_Foe#Release_Notes"
+release_notes_original = "http://ac.turbine.com/index.php?page_id=388"
+portal_dat_images = "https://wiki.dereth.network/wiki/Friend_and_Foe#Portal.dat"
+confidence = "bracketed"
+portal = { confidence = "bracketed", iteration_min = 4, iteration_max = 132 }
+cell = { confidence = "bracketed", iteration_min = 4, iteration_max = 60 }
+local_English = { confidence = "unknown", iteration_max = 331 }
+highres = { confidence = "bracketed", iteration_min = 4, iteration_max = 425 }
+observed = []
+
+[[patch]]
+id = "2005-09-under-cover-of-night"
+name = "Under Cover of Night"
+date = "2005-09-21"
+window_end = "2005-10-26"
+status = "empty"
+wiki = "https://wiki.dereth.network/wiki/Under_Cover_of_Night"
+announcements = "https://wiki.dereth.network/wiki/Announcements_-_2005/09_-_Under_Cover_of_Night"
+release_notes = "https://wiki.dereth.network/wiki/Announcements_-_2005/09_-_Under_Cover_of_Night#Release_Notes"
+release_notes_original = "http://ac.turbine.com/?page_id=400"
+portal_dat_images = "https://wiki.dereth.network/wiki/Under_Cover_of_Night#Portal.dat"
+confidence = "bracketed"
+portal = { confidence = "bracketed", iteration_min = 4, iteration_max = 132 }
+cell = { confidence = "bracketed", iteration_min = 4, iteration_max = 60 }
+local_English = { confidence = "unknown", iteration_max = 331 }
+highres = { confidence = "bracketed", iteration_min = 4, iteration_max = 425 }
+observed = []
+
+[[patch]]
+id = "2005-10-tricks-and-treats"
+name = "Tricks and Treats"
+date = "2005-10-26"
+window_end = "2005-11-16"
+status = "empty"
+wiki = "https://wiki.dereth.network/wiki/Tricks_and_Treats"
+announcements = "https://wiki.dereth.network/wiki/Announcements_-_2005/10_-_Tricks_and_Treats"
+release_notes = "https://wiki.dereth.network/wiki/Announcements_-_2005/10_-_Tricks_and_Treats#Release_Notes"
+release_notes_original = "http://ac.turbine.com/?page_id=416"
+portal_dat_images = "https://wiki.dereth.network/wiki/Tricks_and_Treats#Portal.dat"
+confidence = "bracketed"
+portal = { confidence = "bracketed", iteration_min = 4, iteration_max = 132 }
+cell = { confidence = "bracketed", iteration_min = 4, iteration_max = 60 }
+local_English = { confidence = "unknown", iteration_max = 331 }
+highres = { confidence = "bracketed", iteration_min = 4, iteration_max = 425 }
+observed = []
+
+[[patch]]
+id = "2005-11-ashes-and-dust"
+name = "Ashes and Dust"
+date = "2005-11-16"
+window_end = "2005-12-20"
+status = "empty"
+wiki = "https://wiki.dereth.network/wiki/Ashes_and_Dust"
+announcements = "https://wiki.dereth.network/wiki/Announcements_-_2005/11_-_Ashes_and_Dust"
+release_notes = "https://wiki.dereth.network/wiki/Announcements_-_2005/11_-_Ashes_and_Dust#Release_Notes"
+release_notes_original = "http://ac.turbine.com/?page_id=424"
+portal_dat_images = "https://wiki.dereth.network/wiki/Ashes_and_Dust#Portal.dat"
+confidence = "bracketed"
+portal = { confidence = "bracketed", iteration_min = 4, iteration_max = 132 }
+cell = { confidence = "bracketed", iteration_min = 4, iteration_max = 60 }
+local_English = { confidence = "unknown", iteration_max = 331 }
+highres = { confidence = "bracketed", iteration_min = 4, iteration_max = 425 }
+observed = []
+
+[[patch]]
+id = "2005-12-through-sacrifice-strength"
+name = "Through Sacrifice, Strength"
+date = "2005-12-20"
+window_end = "2006-01-18"
+status = "empty"
+wiki = "https://wiki.dereth.network/wiki/Through_Sacrifice,_Strength"
+announcements = "https://wiki.dereth.network/wiki/Announcements_-_2005/12_-_Through_Sacrifice,_Strength"
+release_notes = "https://wiki.dereth.network/wiki/Announcements_-_2005/12_-_Through_Sacrifice,_Strength#Release_Notes"
+release_notes_original = "http://ac.turbine.com/?page_id=429"
+portal_dat_images = "https://wiki.dereth.network/wiki/Through_Sacrifice,_Strength#Portal.dat"
+confidence = "exact"
+portal = { confidence = "exact", iteration = 132 }
+cell = { confidence = "exact", iteration = 60 }
+local_English = { confidence = "unknown", iteration_max = 331 }
+highres = { confidence = "bracketed", iteration_min = 4, iteration_max = 425 }
+observed = [
+  { dat = "cell", iteration = 60, captured = "2006-01-12", source = "accpp client_cell_1.dat/2006-01-12 (259072kb)" },
+  { dat = "portal", iteration = 132, captured = "2006-01-12", source = "accpp client_portal.dat/2006-01-12 (514048kb)" },
+]
+
+[[patch]]
+id = "2006-01-reprisals"
+name = "Reprisals"
+date = "2006-01-18"
+window_end = "2006-02-15"
+status = "empty"
+wiki = "https://wiki.dereth.network/wiki/Reprisals"
+announcements = "https://wiki.dereth.network/wiki/Announcements_-_2006/01_-_Reprisals"
+release_notes = "https://wiki.dereth.network/wiki/Announcements_-_2006/01_-_Reprisals#Release_Notes"
+release_notes_original = "http://ac.turbine.com/?page_id=439"
+portal_dat_images = "https://wiki.dereth.network/wiki/Reprisals#Portal.dat"
+confidence = "bracketed"
+portal = { confidence = "bracketed", iteration_min = 132, iteration_max = 672 }
+cell = { confidence = "bracketed", iteration_min = 60, iteration_max = 127 }
+local_English = { confidence = "unknown", iteration_max = 331 }
+highres = { confidence = "bracketed", iteration_min = 4, iteration_max = 425 }
+observed = []
+
+[[patch]]
+id = "2006-02-a-change-in-tactics"
+name = "A Change in Tactics"
+date = "2006-02-15"
+window_end = "2006-03-15"
+status = "empty"
+wiki = "https://wiki.dereth.network/wiki/A_Change_in_Tactics"
+announcements = "https://wiki.dereth.network/wiki/Announcements_-_2006/02_-_A_Change_in_Tactics"
+release_notes = "https://wiki.dereth.network/wiki/Announcements_-_2006/02_-_A_Change_in_Tactics#Release_Notes"
+release_notes_original = "http://ac.turbine.com/?page_id=444"
+portal_dat_images = "https://wiki.dereth.network/wiki/A_Change_in_Tactics#Portal.dat"
+confidence = "bracketed"
+portal = { confidence = "bracketed", iteration_min = 132, iteration_max = 672 }
+cell = { confidence = "bracketed", iteration_min = 60, iteration_max = 127 }
+local_English = { confidence = "unknown", iteration_max = 331 }
+highres = { confidence = "bracketed", iteration_min = 4, iteration_max = 425 }
+observed = []
+
+[[patch]]
+id = "2006-03-down-twisting-paths"
+name = "Down Twisting Paths"
+date = "2006-03-15"
+window_end = "2006-04-13"
+status = "empty"
+wiki = "https://wiki.dereth.network/wiki/Down_Twisting_Paths"
+announcements = "https://wiki.dereth.network/wiki/Announcements_-_2006/03_-_Down_Twisting_Paths"
+release_notes = "https://wiki.dereth.network/wiki/Announcements_-_2006/03_-_Down_Twisting_Paths#Release_Notes"
+release_notes_original = "http://ac.turbine.com/?page_id=451"
+portal_dat_images = "https://wiki.dereth.network/wiki/Down_Twisting_Paths#Portal.dat"
+confidence = "bracketed"
+portal = { confidence = "bracketed", iteration_min = 132, iteration_max = 672 }
+cell = { confidence = "bracketed", iteration_min = 60, iteration_max = 127 }
+local_English = { confidence = "unknown", iteration_max = 331 }
+highres = { confidence = "bracketed", iteration_min = 4, iteration_max = 425 }
+observed = []
+
+[[patch]]
+id = "2006-04-shining-runes-and-shadowed-hands"
+name = "Shining Runes and Shadowed Hands"
+date = "2006-04-13"
+window_end = "2006-05-17"
+status = "empty"
+wiki = "https://wiki.dereth.network/wiki/Shining_Runes_and_Shadowed_Hands"
+announcements = "https://wiki.dereth.network/wiki/Announcements_-_2006/04_-_Shining_Runes_and_Shadowed_Hands"
+release_notes = "https://wiki.dereth.network/wiki/Announcements_-_2006/04_-_Shining_Runes_and_Shadowed_Hands#Release_Notes"
+release_notes_original = "http://ac.turbine.com/?page_id=456"
+portal_dat_images = "https://wiki.dereth.network/wiki/Shining_Runes_and_Shadowed_Hands#Portal.dat"
+confidence = "bracketed"
+portal = { confidence = "bracketed", iteration_min = 132, iteration_max = 672 }
+cell = { confidence = "bracketed", iteration_min = 60, iteration_max = 127 }
+local_English = { confidence = "unknown", iteration_max = 331 }
+highres = { confidence = "bracketed", iteration_min = 4, iteration_max = 425 }
+observed = []
+
+[[patch]]
+id = "2006-05-the-price-of-loyalty"
+name = "The Price of Loyalty"
+date = "2006-05-17"
+window_end = "2006-06-16"
+status = "empty"
+wiki = "https://wiki.dereth.network/wiki/The_Price_of_Loyalty"
+announcements = "https://wiki.dereth.network/wiki/Announcements_-_2006/05_-_The_Price_of_Loyalty"
+release_notes = "https://wiki.dereth.network/wiki/Announcements_-_2006/05_-_The_Price_of_Loyalty#Release_Notes"
+release_notes_original = "http://ac.turbine.com/?page_id=463"
+portal_dat_images = "https://wiki.dereth.network/wiki/The_Price_of_Loyalty#Portal.dat"
+confidence = "bracketed"
+portal = { confidence = "bracketed", iteration_min = 132, iteration_max = 672 }
+cell = { confidence = "bracketed", iteration_min = 60, iteration_max = 127 }
+local_English = { confidence = "unknown", iteration_max = 331 }
+highres = { confidence = "bracketed", iteration_min = 4, iteration_max = 425 }
+observed = []
+
+[[patch]]
+id = "2006-06-from-the-darkest-depths"
+name = "From the Darkest Depths"
+date = "2006-06-16"
+window_end = "2006-07-25"
+status = "empty"
+wiki = "https://wiki.dereth.network/wiki/From_the_Darkest_Depths"
+announcements = "https://wiki.dereth.network/wiki/Announcements_-_2006/06_-_From_the_Darkest_Depths"
+release_notes = "https://wiki.dereth.network/wiki/Announcements_-_2006/06_-_From_the_Darkest_Depths#Release_Notes"
+release_notes_original = "http://ac.turbine.com/?page_id=468"
+portal_dat_images = "https://wiki.dereth.network/wiki/From_the_Darkest_Depths#Portal.dat"
+confidence = "bracketed"
+portal = { confidence = "bracketed", iteration_min = 132, iteration_max = 672 }
+cell = { confidence = "bracketed", iteration_min = 60, iteration_max = 127 }
+local_English = { confidence = "unknown", iteration_max = 331 }
+highres = { confidence = "bracketed", iteration_min = 4, iteration_max = 425 }
+observed = []
+
+[[patch]]
+id = "2006-07-toward-ancient-shores"
+name = "Toward Ancient Shores"
+date = "2006-07-25"
+window_end = "2006-08-17"
+status = "empty"
+wiki = "https://wiki.dereth.network/wiki/Toward_Ancient_Shores"
+announcements = "https://wiki.dereth.network/wiki/Announcements_-_2006/07_-_Toward_Ancient_Shores"
+release_notes = "https://wiki.dereth.network/wiki/Announcements_-_2006/07_-_Toward_Ancient_Shores#Release_Notes"
+release_notes_original = "http://ac.turbine.com/?page_id=473"
+portal_dat_images = "https://wiki.dereth.network/wiki/Toward_Ancient_Shores#Portal.dat"
+confidence = "bracketed"
+portal = { confidence = "bracketed", iteration_min = 132, iteration_max = 672 }
+cell = { confidence = "bracketed", iteration_min = 60, iteration_max = 127 }
+local_English = { confidence = "unknown", iteration_max = 331 }
+highres = { confidence = "bracketed", iteration_min = 4, iteration_max = 425 }
+observed = []
+
+[[patch]]
+id = "2006-08-shattering-the-dark"
+name = "Shattering the Dark"
+date = "2006-08-17"
+window_end = "2006-09-12"
+status = "empty"
+wiki = "https://wiki.dereth.network/wiki/Shattering_the_Dark"
+announcements = "https://wiki.dereth.network/wiki/Announcements_-_2006/08_-_Shattering_the_Dark"
+release_notes = "https://wiki.dereth.network/wiki/Announcements_-_2006/08_-_Shattering_the_Dark#Release_Notes"
+release_notes_original = "http://ac.turbine.com/?page_id=479"
+portal_dat_images = "https://wiki.dereth.network/wiki/Shattering_the_Dark#Portal.dat"
+confidence = "bracketed"
+portal = { confidence = "bracketed", iteration_min = 132, iteration_max = 672 }
+cell = { confidence = "bracketed", iteration_min = 60, iteration_max = 127 }
+local_English = { confidence = "unknown", iteration_max = 331 }
+highres = { confidence = "bracketed", iteration_min = 4, iteration_max = 425 }
+observed = []
+
+[[patch]]
+id = "2006-09-come-what-follows"
+name = "Come What Follows"
+date = "2006-09-12"
+window_end = "2006-10-10"
+status = "empty"
+wiki = "https://wiki.dereth.network/wiki/Come_What_Follows"
+announcements = "https://wiki.dereth.network/wiki/Announcements_-_2006/09_-_Come_What_Follows"
+release_notes = "https://wiki.dereth.network/wiki/Announcements_-_2006/09_-_Come_What_Follows#Release_Notes"
+release_notes_original = "http://ac.turbine.com/?page_id=485"
+portal_dat_images = "https://wiki.dereth.network/wiki/Come_What_Follows#Portal.dat"
+confidence = "bracketed"
+portal = { confidence = "bracketed", iteration_min = 132, iteration_max = 672 }
+cell = { confidence = "bracketed", iteration_min = 60, iteration_max = 127 }
+local_English = { confidence = "unknown", iteration_max = 331 }
+highres = { confidence = "bracketed", iteration_min = 4, iteration_max = 425 }
+observed = []
+
+[[patch]]
+id = "2006-10-dance-of-the-dead"
+name = "Dance of the Dead"
+date = "2006-10-10"
+window_end = "2006-11-12"
+status = "empty"
+wiki = "https://wiki.dereth.network/wiki/Dance_of_the_Dead"
+announcements = "https://wiki.dereth.network/wiki/Announcements_-_2006/10_-_Dance_of_the_Dead"
+release_notes = "https://wiki.dereth.network/wiki/Announcements_-_2006/10_-_Dance_of_the_Dead#Release_Notes"
+release_notes_original = "http://ac.turbine.com/?page_id=491"
+portal_dat_images = "https://wiki.dereth.network/wiki/Dance_of_the_Dead#Portal.dat"
+confidence = "bracketed"
+portal = { confidence = "bracketed", iteration_min = 132, iteration_max = 672 }
+cell = { confidence = "bracketed", iteration_min = 60, iteration_max = 127 }
+local_English = { confidence = "unknown", iteration_max = 331 }
+highres = { confidence = "bracketed", iteration_min = 4, iteration_max = 425 }
+observed = []
+
+[[patch]]
+id = "2006-11-remembering-the-past"
+name = "Remembering the Past"
+date = "2006-11-12"
+window_end = "2006-12-19"
+status = "empty"
+wiki = "https://wiki.dereth.network/wiki/Remembering_the_Past"
+announcements = "https://wiki.dereth.network/wiki/Announcements_-_2006/11_-_Remembering_the_Past"
+release_notes = "https://wiki.dereth.network/wiki/Announcements_-_2006/11_-_Remembering_the_Past#Release_Notes"
+release_notes_original = "http://ac.turbine.com/?page_id=499"
+portal_dat_images = "https://wiki.dereth.network/wiki/Remembering_the_Past#Portal.dat"
+confidence = "bracketed"
+portal = { confidence = "bracketed", iteration_min = 132, iteration_max = 672 }
+cell = { confidence = "bracketed", iteration_min = 60, iteration_max = 127 }
+local_English = { confidence = "unknown", iteration_max = 331 }
+highres = { confidence = "bracketed", iteration_min = 4, iteration_max = 425 }
+observed = []
+
+[[patch]]
+id = "2006-12-cold-tracks"
+name = "Cold Tracks"
+date = "2006-12-19"
+window_end = "2007-01-16"
+status = "empty"
+wiki = "https://wiki.dereth.network/wiki/Cold_Tracks"
+announcements = "https://wiki.dereth.network/wiki/Announcements_-_2006/12_-_Cold_Tracks"
+release_notes = "https://wiki.dereth.network/wiki/Announcements_-_2006/12_-_Cold_Tracks#Release_Notes"
+release_notes_original = "http://ac.turbine.com/?page_id=504"
+portal_dat_images = "https://wiki.dereth.network/wiki/Cold_Tracks#Portal.dat"
+confidence = "bracketed"
+portal = { confidence = "bracketed", iteration_min = 132, iteration_max = 672 }
+cell = { confidence = "bracketed", iteration_min = 60, iteration_max = 127 }
+local_English = { confidence = "unknown", iteration_max = 331 }
+highres = { confidence = "bracketed", iteration_min = 4, iteration_max = 425 }
+observed = []
+
+[[patch]]
+id = "2007-01-bridging-the-vast-divide"
+name = "Bridging the Vast Divide"
+date = "2007-01-16"
+window_end = "2007-02-20"
+status = "empty"
+wiki = "https://wiki.dereth.network/wiki/Bridging_the_Vast_Divide"
+announcements = "https://wiki.dereth.network/wiki/Announcements_-_2007/01_-_Bridging_the_Vast_Divide"
+release_notes = "https://wiki.dereth.network/wiki/Announcements_-_2007/01_-_Bridging_the_Vast_Divide#Release_Notes"
+release_notes_original = "http://ac.turbine.com/?page_id=510"
+portal_dat_images = "https://wiki.dereth.network/wiki/Bridging_the_Vast_Divide#Portal.dat"
+confidence = "bracketed"
+portal = { confidence = "bracketed", iteration_min = 132, iteration_max = 672 }
+cell = { confidence = "bracketed", iteration_min = 60, iteration_max = 127 }
+local_English = { confidence = "unknown", iteration_max = 331 }
+highres = { confidence = "bracketed", iteration_min = 4, iteration_max = 425 }
+observed = []
+
+[[patch]]
+id = "2007-02-rekindling-the-light"
+name = "Rekindling the Light"
+date = "2007-02-20"
+window_end = "2007-03-20"
+status = "empty"
+wiki = "https://wiki.dereth.network/wiki/Rekindling_the_Light"
+announcements = "https://wiki.dereth.network/wiki/Announcements_-_2007/02_-_Rekindling_the_Light"
+release_notes = "https://wiki.dereth.network/wiki/Announcements_-_2007/02_-_Rekindling_the_Light#Release_Notes"
+release_notes_original = "http://ac.turbine.com/?page_id=516"
+portal_dat_images = "https://wiki.dereth.network/wiki/Rekindling_the_Light#Portal.dat"
+confidence = "bracketed"
+portal = { confidence = "bracketed", iteration_min = 132, iteration_max = 672 }
+cell = { confidence = "bracketed", iteration_min = 60, iteration_max = 127 }
+local_English = { confidence = "unknown", iteration_max = 331 }
+highres = { confidence = "bracketed", iteration_min = 4, iteration_max = 425 }
+observed = []
+
+[[patch]]
+id = "2007-03-ancient-enemies"
+name = "Ancient Enemies"
+date = "2007-03-20"
+window_end = "2007-04-17"
+status = "empty"
+wiki = "https://wiki.dereth.network/wiki/Ancient_Enemies"
+announcements = "https://wiki.dereth.network/wiki/Announcements_-_2007/03_-_Ancient_Enemies"
+release_notes = "https://wiki.dereth.network/wiki/Announcements_-_2007/03_-_Ancient_Enemies#Release_Notes"
+release_notes_original = "http://ac.turbine.com/?page_id=522"
+portal_dat_images = "https://wiki.dereth.network/wiki/Ancient_Enemies#Portal.dat"
+confidence = "bracketed"
+portal = { confidence = "bracketed", iteration_min = 132, iteration_max = 672 }
+cell = { confidence = "bracketed", iteration_min = 60, iteration_max = 127 }
+local_English = { confidence = "unknown", iteration_max = 331 }
+highres = { confidence = "bracketed", iteration_min = 4, iteration_max = 425 }
+observed = []
+
+[[patch]]
+id = "2007-04-strange-sightings"
+name = "Strange Sightings"
+date = "2007-04-17"
+window_end = "2007-05-22"
+status = "empty"
+wiki = "https://wiki.dereth.network/wiki/Strange_Sightings"
+announcements = "https://wiki.dereth.network/wiki/Announcements_-_2007/04_-_Strange_Sightings"
+release_notes = "https://wiki.dereth.network/wiki/Announcements_-_2007/04_-_Strange_Sightings#Release_Notes"
+release_notes_original = "http://ac.turbine.com/?page_id=525"
+portal_dat_images = "https://wiki.dereth.network/wiki/Strange_Sightings#Portal.dat"
+confidence = "bracketed"
+portal = { confidence = "bracketed", iteration_min = 132, iteration_max = 672 }
+cell = { confidence = "bracketed", iteration_min = 60, iteration_max = 127 }
+local_English = { confidence = "unknown", iteration_max = 331 }
+highres = { confidence = "bracketed", iteration_min = 4, iteration_max = 425 }
+observed = []
+
+[[patch]]
+id = "2007-05-prodigal-sons"
+name = "Prodigal Sons"
+date = "2007-05-22"
+window_end = "2007-06-19"
+status = "empty"
+wiki = "https://wiki.dereth.network/wiki/Prodigal_Sons"
+announcements = "https://wiki.dereth.network/wiki/Announcements_-_2007/05_-_Prodigal_Sons"
+release_notes = "https://wiki.dereth.network/wiki/Announcements_-_2007/05_-_Prodigal_Sons#Release_Notes"
+release_notes_original = "http://ac.turbine.com/?page_id=530"
+confidence = "bracketed"
+portal = { confidence = "bracketed", iteration_min = 132, iteration_max = 672 }
+cell = { confidence = "bracketed", iteration_min = 60, iteration_max = 127 }
+local_English = { confidence = "unknown", iteration_max = 331 }
+highres = { confidence = "bracketed", iteration_min = 4, iteration_max = 425 }
+observed = []
+
+[[patch]]
+id = "2007-06-evolution"
+name = "Evolution"
+date = "2007-06-19"
+window_end = "2007-07-24"
+status = "empty"
+wiki = "https://wiki.dereth.network/wiki/Evolution"
+announcements = "https://wiki.dereth.network/wiki/Announcements_-_2007/06_-_Evolution"
+release_notes = "https://wiki.dereth.network/wiki/Announcements_-_2007/06_-_Evolution#Release_Notes"
+release_notes_original = "http://ac.turbine.com/?page_id=535"
+portal_dat_images = "https://wiki.dereth.network/wiki/Evolution#Portal.dat"
+confidence = "bracketed"
+portal = { confidence = "bracketed", iteration_min = 132, iteration_max = 672 }
+cell = { confidence = "bracketed", iteration_min = 60, iteration_max = 127 }
+local_English = { confidence = "unknown", iteration_max = 331 }
+highres = { confidence = "bracketed", iteration_min = 4, iteration_max = 425 }
+observed = []
+
+[[patch]]
+id = "2007-07-intelligent-designs"
+name = "Intelligent Designs"
+date = "2007-07-24"
+window_end = "2007-08-21"
+status = "empty"
+wiki = "https://wiki.dereth.network/wiki/Intelligent_Designs"
+announcements = "https://wiki.dereth.network/wiki/Announcements_-_2007/07_-_Intelligent_Designs"
+release_notes = "https://wiki.dereth.network/wiki/Announcements_-_2007/07_-_Intelligent_Designs#Release_Notes"
+release_notes_original = "http://ac.turbine.com/?page_id=539"
+confidence = "bracketed"
+portal = { confidence = "bracketed", iteration_min = 132, iteration_max = 672 }
+cell = { confidence = "bracketed", iteration_min = 60, iteration_max = 127 }
+local_English = { confidence = "unknown", iteration_max = 331 }
+highres = { confidence = "bracketed", iteration_min = 4, iteration_max = 425 }
+observed = []
+
+[[patch]]
+id = "2007-08-corrupted-sovereigns"
+name = "Corrupted Sovereigns"
+date = "2007-08-21"
+window_end = "2007-09-20"
+status = "empty"
+wiki = "https://wiki.dereth.network/wiki/Corrupted_Sovereigns"
+announcements = "https://wiki.dereth.network/wiki/Announcements_-_2007/08_-_Corrupted_Sovereigns"
+release_notes = "https://wiki.dereth.network/wiki/Announcements_-_2007/08_-_Corrupted_Sovereigns#Release_Notes"
+release_notes_original = "http://ac.turbine.com/?page_id=545"
+portal_dat_images = "https://wiki.dereth.network/wiki/Corrupted_Sovereigns#Portal.dat"
+confidence = "bracketed"
+portal = { confidence = "bracketed", iteration_min = 132, iteration_max = 672 }
+cell = { confidence = "bracketed", iteration_min = 60, iteration_max = 127 }
+local_English = { confidence = "unknown", iteration_max = 331 }
+highres = { confidence = "bracketed", iteration_min = 4, iteration_max = 425 }
+observed = []
+
+[[patch]]
+id = "2007-09-dark-materials"
+name = "Dark Materials"
+date = "2007-09-20"
+window_end = "2007-10-17"
+status = "empty"
+wiki = "https://wiki.dereth.network/wiki/Dark_Materials"
+announcements = "https://wiki.dereth.network/wiki/Announcements_-_2007/09_-_Dark_Materials"
+release_notes = "https://wiki.dereth.network/wiki/Announcements_-_2007/09_-_Dark_Materials#Release_Notes"
+release_notes_original = "http://ac.turbine.com/?page_id=549"
+portal_dat_images = "https://wiki.dereth.network/wiki/Dark_Materials#Portal.dat"
+confidence = "bracketed"
+portal = { confidence = "bracketed", iteration_min = 132, iteration_max = 672 }
+cell = { confidence = "bracketed", iteration_min = 60, iteration_max = 127 }
+local_English = { confidence = "unknown", iteration_max = 331 }
+highres = { confidence = "bracketed", iteration_min = 4, iteration_max = 425 }
+observed = []
+
+[[patch]]
+id = "2007-10-masked-memories"
+name = "Masked Memories"
+date = "2007-10-17"
+window_end = "2007-11-28"
+status = "empty"
+wiki = "https://wiki.dereth.network/wiki/Masked_Memories"
+announcements = "https://wiki.dereth.network/wiki/Announcements_-_2007/10_-_Masked_Memories"
+release_notes = "https://wiki.dereth.network/wiki/Announcements_-_2007/10_-_Masked_Memories#Release_Notes"
+release_notes_original = "http://ac.turbine.com/?page_id=553"
+portal_dat_images = "https://wiki.dereth.network/wiki/Masked_Memories#Portal.dat"
+confidence = "bracketed"
+portal = { confidence = "bracketed", iteration_min = 132, iteration_max = 672 }
+cell = { confidence = "bracketed", iteration_min = 60, iteration_max = 127 }
+local_English = { confidence = "unknown", iteration_max = 331 }
+highres = { confidence = "bracketed", iteration_min = 4, iteration_max = 425 }
+observed = []
+
+[[patch]]
+id = "2007-11-children-of-the-prodigal-lord"
+name = "Children of the Prodigal Lord"
+date = "2007-11-28"
+window_end = "2008-01-24"
+status = "empty"
+wiki = "https://wiki.dereth.network/wiki/Children_of_the_Prodigal_Lord"
+announcements = "https://wiki.dereth.network/wiki/Announcements_-_2007/11_-_Children_of_the_Prodigal_Lord"
+release_notes = "https://wiki.dereth.network/wiki/Announcements_-_2007/11_-_Children_of_the_Prodigal_Lord#Release_Notes"
+release_notes_original = "http://ac.turbine.com/?page_id=558"
+portal_dat_images = "https://wiki.dereth.network/wiki/Children_of_the_Prodigal_Lord#Portal.dat"
+confidence = "bracketed"
+portal = { confidence = "bracketed", iteration_min = 132, iteration_max = 672 }
+cell = { confidence = "bracketed", iteration_min = 60, iteration_max = 127 }
+local_English = { confidence = "unknown", iteration_max = 331 }
+highres = { confidence = "bracketed", iteration_min = 4, iteration_max = 425 }
+observed = []
+
+[[patch]]
+id = "2008-01-recollections"
+name = "Recollections"
+date = "2008-01-24"
+window_end = "2008-02-20"
+status = "empty"
+wiki = "https://wiki.dereth.network/wiki/Recollections"
+announcements = "https://wiki.dereth.network/wiki/Announcements_-_2008/01_-_Recollections"
+release_notes = "https://wiki.dereth.network/wiki/Announcements_-_2008/01_-_Recollections#Release_Notes"
+release_notes_original = "http://ac.turbine.com/?page_id=563"
+portal_dat_images = "https://wiki.dereth.network/wiki/Recollections#Portal.dat"
+confidence = "bracketed"
+portal = { confidence = "bracketed", iteration_min = 132, iteration_max = 672 }
+cell = { confidence = "bracketed", iteration_min = 60, iteration_max = 127 }
+local_English = { confidence = "unknown", iteration_max = 331 }
+highres = { confidence = "bracketed", iteration_min = 4, iteration_max = 425 }
+observed = []
+
+[[patch]]
+id = "2008-02-the-beast-with-many-heads"
+name = "The Beast With Many Heads"
+date = "2008-02-20"
+window_end = "2008-03-25"
+status = "empty"
+wiki = "https://wiki.dereth.network/wiki/The_Beast_With_Many_Heads"
+announcements = "https://wiki.dereth.network/wiki/Announcements_-_2008/02_-_The_Beast_With_Many_Heads"
+release_notes = "https://wiki.dereth.network/wiki/Announcements_-_2008/02_-_The_Beast_With_Many_Heads#Release_Notes"
+release_notes_original = "http://ac.turbine.com/?page_id=567"
+portal_dat_images = "https://wiki.dereth.network/wiki/The_Beast_With_Many_Heads#Portal.dat"
+confidence = "bracketed"
+portal = { confidence = "bracketed", iteration_min = 132, iteration_max = 672 }
+cell = { confidence = "bracketed", iteration_min = 60, iteration_max = 127 }
+local_English = { confidence = "unknown", iteration_max = 331 }
+highres = { confidence = "bracketed", iteration_min = 4, iteration_max = 425 }
+observed = []
+
+[[patch]]
+id = "2008-03-foolish-ambition"
+name = "Foolish Ambition"
+date = "2008-03-25"
+window_end = "2008-04-14"
+status = "empty"
+wiki = "https://wiki.dereth.network/wiki/Foolish_Ambition"
+announcements = "https://wiki.dereth.network/wiki/Announcements_-_2008/03_-_Foolish_Ambition"
+release_notes = "https://wiki.dereth.network/wiki/Announcements_-_2008/03_-_Foolish_Ambition#Release_Notes"
+release_notes_original = "http://ac.turbine.com/?page_id=571"
+portal_dat_images = "https://wiki.dereth.network/wiki/Foolish_Ambition#Portal.dat"
+confidence = "bracketed"
+portal = { confidence = "bracketed", iteration_min = 132, iteration_max = 672 }
+cell = { confidence = "bracketed", iteration_min = 60, iteration_max = 127 }
+local_English = { confidence = "unknown", iteration_max = 331 }
+highres = { confidence = "bracketed", iteration_min = 4, iteration_max = 425 }
+observed = []
+
+[[patch]]
+id = "2008-04-upping-the-ante"
+name = "Upping the Ante"
+date = "2008-04-14"
+window_end = "2008-05-15"
+status = "empty"
+wiki = "https://wiki.dereth.network/wiki/Upping_the_Ante"
+announcements = "https://wiki.dereth.network/wiki/Announcements_-_2008/04_-_Upping_the_Ante"
+release_notes = "https://wiki.dereth.network/wiki/Announcements_-_2008/04_-_Upping_the_Ante#Release_Notes"
+release_notes_original = "http://ac.turbine.com/?page_id=575"
+portal_dat_images = "https://wiki.dereth.network/wiki/Upping_the_Ante#Portal.dat"
+confidence = "bracketed"
+portal = { confidence = "bracketed", iteration_min = 132, iteration_max = 672 }
+cell = { confidence = "bracketed", iteration_min = 60, iteration_max = 127 }
+local_English = { confidence = "unknown", iteration_max = 331 }
+highres = { confidence = "bracketed", iteration_min = 4, iteration_max = 425 }
+observed = []
+
+[[patch]]
+id = "2008-05-introductions"
+name = "Introductions"
+date = "2008-05-15"
+window_end = "2008-06-19"
+status = "empty"
+wiki = "https://wiki.dereth.network/wiki/Introductions"
+announcements = "https://wiki.dereth.network/wiki/Announcements_-_2008/05_-_Introductions"
+release_notes = "https://wiki.dereth.network/wiki/Announcements_-_2008/05_-_Introductions#Release_Notes"
+release_notes_original = "http://ac.turbine.com/?page_id=580"
+portal_dat_images = "https://wiki.dereth.network/wiki/Introductions#Portal.dat"
+confidence = "bracketed"
+portal = { confidence = "bracketed", iteration_min = 132, iteration_max = 672 }
+cell = { confidence = "bracketed", iteration_min = 60, iteration_max = 127 }
+local_English = { confidence = "unknown", iteration_max = 331 }
+highres = { confidence = "bracketed", iteration_min = 4, iteration_max = 425 }
+observed = []
+
+[[patch]]
+id = "2008-06-dispatch"
+name = "Dispatch"
+date = "2008-06-19"
+window_end = "2008-07-23"
+status = "empty"
+wiki = "https://wiki.dereth.network/wiki/Dispatch"
+announcements = "https://wiki.dereth.network/wiki/Announcements_-_2008/06_-_Dispatch"
+release_notes = "https://wiki.dereth.network/wiki/Announcements_-_2008/06_-_Dispatch#Release_Notes"
+release_notes_original = "http://ac.turbine.com/?page_id=583"
+portal_dat_images = "https://wiki.dereth.network/wiki/Dispatch#Portal.dat"
+confidence = "bracketed"
+portal = { confidence = "bracketed", iteration_min = 132, iteration_max = 672 }
+cell = { confidence = "bracketed", iteration_min = 60, iteration_max = 127 }
+local_English = { confidence = "unknown", iteration_max = 331 }
+highres = { confidence = "bracketed", iteration_min = 4, iteration_max = 425 }
+observed = []
+
+[[patch]]
+id = "2008-07-shattered-lines"
+name = "Shattered Lines"
+date = "2008-07-23"
+window_end = "2008-08-26"
+status = "empty"
+wiki = "https://wiki.dereth.network/wiki/Shattered_Lines"
+announcements = "https://wiki.dereth.network/wiki/Announcements_-_2008/07_-_Shattered_Lines"
+release_notes = "https://wiki.dereth.network/wiki/Announcements_-_2008/07_-_Shattered_Lines#Release_Notes"
+release_notes_original = "http://ac.turbine.com/?page_id=589"
+portal_dat_images = "https://wiki.dereth.network/wiki/Shattered_Lines#Portal.dat"
+confidence = "bracketed"
+portal = { confidence = "bracketed", iteration_min = 132, iteration_max = 672 }
+cell = { confidence = "bracketed", iteration_min = 60, iteration_max = 127 }
+local_English = { confidence = "unknown", iteration_max = 331 }
+highres = { confidence = "bracketed", iteration_min = 4, iteration_max = 425 }
+observed = []
+
+[[patch]]
+id = "2008-08-ancient-powers"
+name = "Ancient Powers"
+date = "2008-08-26"
+window_end = "2008-09-23"
+status = "empty"
+wiki = "https://wiki.dereth.network/wiki/Ancient_Powers"
+announcements = "https://wiki.dereth.network/wiki/Announcements_-_2008/08_-_Ancient_Powers"
+release_notes = "https://wiki.dereth.network/wiki/Announcements_-_2008/08_-_Ancient_Powers#Release_Notes"
+release_notes_original = "http://ac.turbine.com/index.php?option=com_content&view=article&id=405-august-2008-release-notes&catid=74-2008&Itemid=68"
+portal_dat_images = "https://wiki.dereth.network/wiki/Ancient_Powers#Portal.dat"
+confidence = "bracketed"
+portal = { confidence = "bracketed", iteration_min = 132, iteration_max = 672 }
+cell = { confidence = "bracketed", iteration_min = 60, iteration_max = 127 }
+local_English = { confidence = "unknown", iteration_max = 331 }
+highres = { confidence = "bracketed", iteration_min = 4, iteration_max = 425 }
+observed = []
+
+[[patch]]
+id = "2008-09-risks-and-rewards"
+name = "Risks and Rewards"
+date = "2008-09-23"
+window_end = "2008-10-28"
+status = "empty"
+wiki = "https://wiki.dereth.network/wiki/Risks_and_Rewards"
+announcements = "https://wiki.dereth.network/wiki/Announcements_-_2008/09_-_Risks_and_Rewards"
+release_notes = "https://wiki.dereth.network/wiki/Announcements_-_2008/09_-_Risks_and_Rewards#Release_Notes"
+release_notes_original = "http://ac.turbine.com/index.php?option=com_content&view=article&id=413-september-2008-release-notes&catid=74-2008&Itemid=68"
+portal_dat_images = "https://wiki.dereth.network/wiki/Risks_and_Rewards#Portal.dat"
+confidence = "bracketed"
+portal = { confidence = "bracketed", iteration_min = 132, iteration_max = 672 }
+cell = { confidence = "exact", iteration = 127 }
+local_English = { confidence = "unknown", iteration_max = 331 }
+highres = { confidence = "bracketed", iteration_min = 4, iteration_max = 425 }
+observed = [
+  { dat = "cell", iteration = 127, captured = "2008-10-10", source = "accpp client_cell_1.dat/2008-10-10 (259072kb)" },
+]
+
+[[patch]]
+id = "2008-10-seeds-of-corruption"
+name = "Seeds of Corruption"
+date = "2008-10-28"
+window_end = "2008-12-09"
+status = "empty"
+wiki = "https://wiki.dereth.network/wiki/Seeds_of_Corruption"
+announcements = "https://wiki.dereth.network/wiki/Announcements_-_2008/10_-_Seeds_of_Corruption"
+release_notes = "https://wiki.dereth.network/wiki/Announcements_-_2008/10_-_Seeds_of_Corruption#Release_Notes"
+release_notes_original = "http://ac.turbine.com/index.php?option=com_content&view=article&id=419-october-2008-release-notes&catid=74-2008&Itemid=68"
+portal_dat_images = "https://wiki.dereth.network/wiki/Seeds_of_Corruption#Portal.dat"
+confidence = "bracketed"
+portal = { confidence = "bracketed", iteration_min = 132, iteration_max = 672 }
+cell = { confidence = "bracketed", iteration_min = 127, iteration_max = 326 }
+local_English = { confidence = "unknown", iteration_max = 331 }
+highres = { confidence = "bracketed", iteration_min = 4, iteration_max = 425 }
+observed = []
+
+[[patch]]
+id = "2008-12-sins-of-the-fathers"
+name = "Sins of the Fathers"
+date = "2008-12-09"
+window_end = "2009-01-13"
+status = "empty"
+wiki = "https://wiki.dereth.network/wiki/Sins_of_the_Fathers"
+announcements = "https://wiki.dereth.network/wiki/Announcements_-_2008/12_-_Sins_of_the_Fathers"
+release_notes = "https://wiki.dereth.network/wiki/Announcements_-_2008/12_-_Sins_of_the_Fathers#Release_Notes"
+release_notes_original = "http://ac.turbine.com/index.php?option=com_content&view=article&id=424-december-2008-release-notes&catid=74-2008&Itemid=68"
+portal_dat_images = "https://wiki.dereth.network/wiki/Sins_of_the_Fathers#Portal.dat"
+confidence = "bracketed"
+portal = { confidence = "bracketed", iteration_min = 132, iteration_max = 672 }
+cell = { confidence = "bracketed", iteration_min = 127, iteration_max = 326 }
+local_English = { confidence = "unknown", iteration_max = 331 }
+highres = { confidence = "bracketed", iteration_min = 4, iteration_max = 425 }
+observed = []
+
+[[patch]]
+id = "2009-01-shifting-tactics"
+name = "Shifting Tactics"
+date = "2009-01-13"
+window_end = "2009-02-10"
+status = "empty"
+wiki = "https://wiki.dereth.network/wiki/Shifting_Tactics"
+announcements = "https://wiki.dereth.network/wiki/Announcements_-_2009/01_-_Shifting_Tactics"
+release_notes = "https://wiki.dereth.network/wiki/Announcements_-_2009/01_-_Shifting_Tactics#Release_Notes"
+release_notes_original = "http://ac.turbine.com/index.php?option=com_content&view=article&id=429"
+portal_dat_images = "https://wiki.dereth.network/wiki/Shifting_Tactics#Portal.dat"
+confidence = "bracketed"
+portal = { confidence = "bracketed", iteration_min = 132, iteration_max = 672 }
+cell = { confidence = "bracketed", iteration_min = 127, iteration_max = 326 }
+local_English = { confidence = "unknown", iteration_max = 331 }
+highres = { confidence = "bracketed", iteration_min = 4, iteration_max = 425 }
+observed = []
+
+[[patch]]
+id = "2009-02-unfinished-business"
+name = "Unfinished Business"
+date = "2009-02-10"
+window_end = "2009-03-10"
+status = "empty"
+wiki = "https://wiki.dereth.network/wiki/Unfinished_Business"
+announcements = "https://wiki.dereth.network/wiki/Announcements_-_2009/02_-_Unfinished_Business"
+release_notes = "https://wiki.dereth.network/wiki/Announcements_-_2009/02_-_Unfinished_Business#Release_Notes"
+release_notes_original = "http://ac.turbine.com/index.php?option=com_content&view=article&id=436-february-2009-release-notes&catid=75-2009&Itemid=68"
+portal_dat_images = "https://wiki.dereth.network/wiki/Unfinished_Business#Portal.dat"
+confidence = "bracketed"
+portal = { confidence = "bracketed", iteration_min = 132, iteration_max = 672 }
+cell = { confidence = "bracketed", iteration_min = 127, iteration_max = 326 }
+local_English = { confidence = "unknown", iteration_max = 331 }
+highres = { confidence = "bracketed", iteration_min = 4, iteration_max = 425 }
+observed = []
+
+[[patch]]
+id = "2009-03-who-watches-the-virindi"
+name = "Who Watches the Virindi?"
+date = "2009-03-10"
+window_end = "2009-04-28"
+status = "empty"
+wiki = "https://wiki.dereth.network/wiki/Who_Watches_the_Virindi%3F"
+announcements = "https://wiki.dereth.network/wiki/Announcements_-_2009/03_-_Who_Watches_the_Virindi%3F"
+release_notes = "https://wiki.dereth.network/wiki/Announcements_-_2009/03_-_Who_Watches_the_Virindi%3F#Release_Notes"
+release_notes_original = "http://ac.turbine.com/index.php?option=com_content&view=article&id=442-march-2009-release-notes&catid=75-2009&Itemid=68"
+confidence = "exact"
+portal = { confidence = "exact", iteration = 672 }
+cell = { confidence = "exact", iteration = 326 }
+local_English = { confidence = "exact", iteration = 331 }
+highres = { confidence = "bracketed", iteration_min = 4, iteration_max = 425 }
+observed = [
+  { dat = "cell", iteration = 326, captured = "2009-04-22", source = "accpp client_cell_1.dat/2009-04-22 (247808kb)" },
+  { dat = "local_English", iteration = 331, captured = "2009-04-22", source = "accpp client_local_English.dat/2009-04-22 (1024kb)" },
+  { dat = "portal", iteration = 672, captured = "2009-04-22", source = "accpp client_portal.dat/2009-04-22 (627712kb)" },
+]
+
+[[patch]]
+id = "2009-04-what-once-was-lost"
+name = "What Once was Lost"
+date = "2009-04-28"
+window_end = "2009-05-19"
+status = "empty"
+wiki = "https://wiki.dereth.network/wiki/What_Once_was_Lost"
+announcements = "https://wiki.dereth.network/wiki/Announcements_-_2009/04_-_What_Once_was_Lost"
+release_notes = "https://wiki.dereth.network/wiki/Announcements_-_2009/04_-_What_Once_was_Lost#Release_Notes"
+release_notes_original = "http://ac.turbine.com/index.php?option=com_content&view=article&id=468-april-2009-release-notes&catid=75-2009&Itemid=68"
+confidence = "bracketed"
+portal = { confidence = "bracketed", iteration_min = 672, iteration_max = 699 }
+cell = { confidence = "bracketed", iteration_min = 326, iteration_max = 331 }
+local_English = { confidence = "bracketed", iteration_min = 331, iteration_max = 336 }
+highres = { confidence = "bracketed", iteration_min = 4, iteration_max = 425 }
+observed = []
+
+[[patch]]
+id = "2009-05-secrets-of-the-apostates"
+name = "Secrets of the Apostates"
+date = "2009-05-19"
+window_end = "2009-06-30"
+status = "empty"
+wiki = "https://wiki.dereth.network/wiki/Secrets_of_the_Apostates"
+announcements = "https://wiki.dereth.network/wiki/Announcements_-_2009/05_-_Secrets_of_the_Apostates"
+release_notes = "https://wiki.dereth.network/wiki/Announcements_-_2009/05_-_Secrets_of_the_Apostates#Release_Notes"
+release_notes_original = "http://ac.turbine.com/index.php?option=com_content&view=article&id=474"
+portal_dat_images = "https://wiki.dereth.network/wiki/Secrets_of_the_Apostates#Portal.dat"
+confidence = "bracketed"
+portal = { confidence = "bracketed", iteration_min = 672, iteration_max = 699 }
+cell = { confidence = "exact", iteration = 331 }
+local_English = { confidence = "exact", iteration = 336 }
+highres = { confidence = "bracketed", iteration_min = 4, iteration_max = 425 }
+observed = [
+  { dat = "cell", iteration = 331, captured = "2009-06-10", source = "accpp client_cell_1.dat/2009-06-10 (259072kb)" },
+  { dat = "local_English", iteration = 336, captured = "2009-06-10", source = "accpp client_local_English.dat/2009-06-10 (1014kb)" },
+]
+
+[[patch]]
+id = "2009-06-old-ghosts"
+name = "Old Ghosts"
+date = "2009-06-30"
+window_end = "2009-07-23"
+status = "empty"
+wiki = "https://wiki.dereth.network/wiki/Old_Ghosts"
+announcements = "https://wiki.dereth.network/wiki/Announcements_-_2009/06_-_Old_Ghosts"
+release_notes = "https://wiki.dereth.network/wiki/Announcements_-_2009/06_-_Old_Ghosts#Release_Notes"
+release_notes_original = "http://ac.turbine.com/index.php?option=com_content&view=article&id=479"
+confidence = "bracketed"
+portal = { confidence = "bracketed", iteration_min = 672, iteration_max = 699 }
+cell = { confidence = "bracketed", iteration_min = 331, iteration_max = 369 }
+local_English = { confidence = "bracketed", iteration_min = 336, iteration_max = 376 }
+highres = { confidence = "bracketed", iteration_min = 4, iteration_max = 425 }
+observed = []
+
+[[patch]]
+id = "2009-07-picking-up-the-pieces"
+name = "Picking up the Pieces"
+date = "2009-07-23"
+window_end = "2009-08-20"
+status = "empty"
+wiki = "https://wiki.dereth.network/wiki/Picking_up_the_Pieces"
+announcements = "https://wiki.dereth.network/wiki/Announcements_-_2009/07_-_Picking_up_the_Pieces"
+release_notes = "https://wiki.dereth.network/wiki/Announcements_-_2009/07_-_Picking_up_the_Pieces#Release_Notes"
+release_notes_original = "http://ac.turbine.com/index.php?option=com_content&view=article&id=485-july-2009-release-notes"
+portal_dat_images = "https://wiki.dereth.network/wiki/Picking_up_the_Pieces#Portal.dat"
+confidence = "bracketed"
+portal = { confidence = "exact", iteration = 699 }
+cell = { confidence = "bracketed", iteration_min = 331, iteration_max = 369 }
+local_English = { confidence = "bracketed", iteration_min = 336, iteration_max = 376 }
+highres = { confidence = "bracketed", iteration_min = 4, iteration_max = 425 }
+observed = [
+  { dat = "portal", iteration = 699, captured = "2009-08-01", source = "accpp client_portal.dat/2009-08-01 (632832kb)" },
+]
+
+[[patch]]
+id = "2009-08-reclamation"
+name = "Reclamation"
+date = "2009-08-20"
+window_end = "2009-09-22"
+status = "empty"
+wiki = "https://wiki.dereth.network/wiki/Reclamation"
+announcements = "https://wiki.dereth.network/wiki/Announcements_-_2009/08_-_Reclamation"
+release_notes = "https://wiki.dereth.network/wiki/Announcements_-_2009/08_-_Reclamation#Release_Notes"
+release_notes_original = "http://ac.turbine.com/index.php?option=com_content&view=article&id=490-august-2009-release-notes&catid=75-2009&Itemid=68"
+portal_dat_images = "https://wiki.dereth.network/wiki/Reclamation#Portal.dat"
+confidence = "bracketed"
+portal = { confidence = "bracketed", iteration_min = 699, iteration_max = 888 }
+cell = { confidence = "bracketed", iteration_min = 331, iteration_max = 369 }
+local_English = { confidence = "bracketed", iteration_min = 336, iteration_max = 376 }
+highres = { confidence = "bracketed", iteration_min = 4, iteration_max = 425 }
+observed = []
+
+[[patch]]
+id = "2009-09-cogs-in-the-machine"
+name = "Cogs in the Machine"
+date = "2009-09-22"
+window_end = "2009-10-27"
+status = "empty"
+wiki = "https://wiki.dereth.network/wiki/Cogs_in_the_Machine"
+announcements = "https://wiki.dereth.network/wiki/Announcements_-_2009/09_-_Cogs_in_the_Machine"
+release_notes = "https://wiki.dereth.network/wiki/Announcements_-_2009/09_-_Cogs_in_the_Machine#Release_Notes"
+release_notes_original = "http://ac.turbine.com/index.php?option=com_content&view=article&id=495-september-2009-release-notes"
+portal_dat_images = "https://wiki.dereth.network/wiki/Cogs_in_the_Machine#Portal.dat"
+confidence = "bracketed"
+portal = { confidence = "bracketed", iteration_min = 699, iteration_max = 888 }
+cell = { confidence = "bracketed", iteration_min = 331, iteration_max = 369 }
+local_English = { confidence = "bracketed", iteration_min = 336, iteration_max = 376 }
+highres = { confidence = "bracketed", iteration_min = 4, iteration_max = 425 }
+observed = []
+
+[[patch]]
+id = "2009-10-gears-of-change"
+name = "Gears of Change"
+date = "2009-10-27"
+window_end = "2009-12-17"
+status = "empty"
+wiki = "https://wiki.dereth.network/wiki/Gears_of_Change"
+announcements = "https://wiki.dereth.network/wiki/Announcements_-_2009/10_-_Gears_of_Change"
+previews = ["https://wiki.dereth.network/wiki/Announcements_-_Asheron's_Call_10th_Anniversary_Event_Preview"]
+release_notes = "https://wiki.dereth.network/wiki/Announcements_-_2009/10_-_Gears_of_Change#Release_Notes"
+release_notes_original = "http://ac.turbine.com/index.php?option=com_content&view=article&id=514-october-2009-release-notes"
+portal_dat_images = "https://wiki.dereth.network/wiki/Gears_of_Change#Portal.dat"
+confidence = "bracketed"
+portal = { confidence = "bracketed", iteration_min = 699, iteration_max = 888 }
+cell = { confidence = "bracketed", iteration_min = 331, iteration_max = 369 }
+local_English = { confidence = "bracketed", iteration_min = 336, iteration_max = 376 }
+highres = { confidence = "bracketed", iteration_min = 4, iteration_max = 425 }
+observed = []
+
+[[patch]]
+id = "2009-12-gaining-ground"
+name = "Gaining Ground"
+date = "2009-12-17"
+window_end = "2010-01-12"
+status = "empty"
+wiki = "https://wiki.dereth.network/wiki/Gaining_Ground"
+announcements = "https://wiki.dereth.network/wiki/Announcements_-_2009/12_-_Gaining_Ground"
+release_notes = "https://wiki.dereth.network/wiki/Announcements_-_2009/12_-_Gaining_Ground#Release_Notes"
+release_notes_original = "http://ac.turbine.com/index.php?option=com_content&view=article&id=527-december-2009-release-notes&catid=75-2009"
+portal_dat_images = "https://wiki.dereth.network/wiki/Gaining_Ground#Portal.dat"
+confidence = "bracketed"
+portal = { confidence = "bracketed", iteration_min = 699, iteration_max = 888 }
+cell = { confidence = "bracketed", iteration_min = 331, iteration_max = 369 }
+local_English = { confidence = "bracketed", iteration_min = 336, iteration_max = 376 }
+highres = { confidence = "bracketed", iteration_min = 4, iteration_max = 425 }
+observed = []
+
+[[patch]]
+id = "2010-01-reforging-the-past"
+name = "Reforging the Past"
+date = "2010-01-12"
+window_end = "2010-02-09"
+status = "empty"
+wiki = "https://wiki.dereth.network/wiki/Reforging_the_Past"
+announcements = "https://wiki.dereth.network/wiki/Announcements_-_2010/01_-_Reforging_the_Past"
+release_notes = "https://wiki.dereth.network/wiki/Announcements_-_2010/01_-_Reforging_the_Past#Release_Notes"
+release_notes_original = "http://ac.turbine.com/index.php?option=com_content&view=article&id=532-january-2010-release-notes&catid=81-2010&Itemid=68"
+portal_dat_images = "https://wiki.dereth.network/wiki/Reforging_the_Past#Portal.dat"
+confidence = "bracketed"
+portal = { confidence = "bracketed", iteration_min = 699, iteration_max = 888 }
+cell = { confidence = "bracketed", iteration_min = 331, iteration_max = 369 }
+local_English = { confidence = "bracketed", iteration_min = 336, iteration_max = 376 }
+highres = { confidence = "bracketed", iteration_min = 4, iteration_max = 425 }
+observed = []
+
+[[patch]]
+id = "2010-02-winters-knight"
+name = "Winter's Knight"
+date = "2010-02-09"
+window_end = "2010-03-09"
+status = "empty"
+wiki = "https://wiki.dereth.network/wiki/Winter's_Knight"
+announcements = "https://wiki.dereth.network/wiki/Announcements_-_2010/02_-_Winter's_Knight"
+release_notes = "https://wiki.dereth.network/wiki/Announcements_-_2010/02_-_Winter's_Knight#Release_Notes"
+release_notes_original = "http://ac.turbine.com/index.php?option=com_content&view=article&id=537-february-2010-release-notes&catid=81-2010&Itemid=68"
+portal_dat_images = "https://wiki.dereth.network/wiki/Winter's_Knight#Portal.dat"
+confidence = "bracketed"
+portal = { confidence = "bracketed", iteration_min = 699, iteration_max = 888 }
+cell = { confidence = "bracketed", iteration_min = 331, iteration_max = 369 }
+local_English = { confidence = "bracketed", iteration_min = 336, iteration_max = 376 }
+highres = { confidence = "bracketed", iteration_min = 4, iteration_max = 425 }
+observed = []
+
+[[patch]]
+id = "2010-03-lay-of-the-land"
+name = "Lay of the Land"
+date = "2010-03-09"
+window_end = "2010-04-13"
+status = "empty"
+wiki = "https://wiki.dereth.network/wiki/Lay_of_the_Land"
+announcements = "https://wiki.dereth.network/wiki/Announcements_-_2010/03_-_Lay_of_the_Land"
+release_notes = "https://wiki.dereth.network/wiki/Announcements_-_2010/03_-_Lay_of_the_Land#Release_Notes"
+release_notes_original = "http://ac.turbinegames.com/index.php?option=com_content&view=article&id=546-march-release-notes&catid=81-2010&Itemid=68"
+portal_dat_images = "https://wiki.dereth.network/wiki/Lay_of_the_Land#Portal.dat"
+confidence = "bracketed"
+portal = { confidence = "bracketed", iteration_min = 699, iteration_max = 888 }
+cell = { confidence = "bracketed", iteration_min = 331, iteration_max = 369 }
+local_English = { confidence = "bracketed", iteration_min = 336, iteration_max = 376 }
+highres = { confidence = "bracketed", iteration_min = 4, iteration_max = 425 }
+observed = []
+
+[[patch]]
+id = "2010-04-shedding-skin"
+name = "Shedding Skin"
+date = "2010-04-13"
+window_end = "2010-05-11"
+status = "empty"
+wiki = "https://wiki.dereth.network/wiki/Shedding_Skin"
+announcements = "https://wiki.dereth.network/wiki/Announcements_-_2010/04_-_Shedding_Skin"
+previews = ["https://wiki.dereth.network/wiki/Announcements_-_Asheron's_Call_Big_Spring_Patch"]
+release_notes = "https://wiki.dereth.network/wiki/Announcements_-_2010/04_-_Shedding_Skin#Release_Notes"
+release_notes_original = "http://ac.turbine.com/index.php?option=com_content&view=article&id=554-april-release-notes&catid=81-2010&Itemid=68"
+portal_dat_images = "https://wiki.dereth.network/wiki/Shedding_Skin#Portal.dat"
+confidence = "bracketed"
+portal = { confidence = "bracketed", iteration_min = 699, iteration_max = 888 }
+cell = { confidence = "bracketed", iteration_min = 331, iteration_max = 369 }
+local_English = { confidence = "bracketed", iteration_min = 336, iteration_max = 376 }
+highres = { confidence = "bracketed", iteration_min = 4, iteration_max = 425 }
+observed = []
+
+[[patch]]
+id = "2010-05-celebration"
+name = "Celebration"
+date = "2010-05-11"
+window_end = "2010-06-15"
+status = "empty"
+wiki = "https://wiki.dereth.network/wiki/Celebration"
+announcements = "https://wiki.dereth.network/wiki/Announcements_-_2010/05_-_Celebration"
+release_notes = "https://wiki.dereth.network/wiki/Announcements_-_2010/05_-_Celebration#Release_Notes"
+release_notes_original = "http://ac.turbine.com/index.php?option=com_content&view=article&id=566-may-release-notes&catid=81-2010&Itemid=68"
+portal_dat_images = "https://wiki.dereth.network/wiki/Celebration#Portal.dat"
+confidence = "exact"
+portal = { confidence = "exact", iteration = 888 }
+cell = { confidence = "exact", iteration = 369 }
+local_English = { confidence = "exact", iteration = 376 }
+highres = { confidence = "bracketed", iteration_min = 4, iteration_max = 425 }
+observed = [
+  { dat = "cell", iteration = 369, captured = "2010-06-09", source = "accpp client_cell_1.dat/2010-06-09 (317440kb) (Complete)", complete = 100 },
+  { dat = "local_English", iteration = 376, captured = "2010-06-09", source = "accpp client_local_English.dat/2010-06-09 (1024kb)" },
+  { dat = "portal", iteration = 888, captured = "2010-06-09", source = "accpp client_portal.dat/2010-06-09 (702464kb)" },
+]
+
+[[patch]]
+id = "2010-06-shifting-gears"
+name = "Shifting Gears"
+date = "2010-06-15"
+window_end = "2010-07-13"
+status = "empty"
+wiki = "https://wiki.dereth.network/wiki/Shifting_Gears"
+announcements = "https://wiki.dereth.network/wiki/Announcements_-_2010/06_-_Shifting_Gears"
+release_notes = "https://wiki.dereth.network/wiki/Announcements_-_2010/06_-_Shifting_Gears#Release_Notes"
+release_notes_original = "http://ac.turbinegames.com/index.php?option=com_content&view=article&id=579-june-release-notes&catid=81-2010&Itemid=68"
+portal_dat_images = "https://wiki.dereth.network/wiki/Shifting_Gears#Portal.dat"
+confidence = "bracketed"
+portal = { confidence = "bracketed", iteration_min = 888, iteration_max = 901 }
+cell = { confidence = "bracketed", iteration_min = 369, iteration_max = 371 }
+local_English = { confidence = "bracketed", iteration_min = 376, iteration_max = 378 }
+highres = { confidence = "bracketed", iteration_min = 4, iteration_max = 425 }
+observed = []
+
+[[patch]]
+id = "2010-07-filling-in-the-blanks"
+name = "Filling in the Blanks"
+date = "2010-07-13"
+window_end = "2010-08-10"
+status = "empty"
+wiki = "https://wiki.dereth.network/wiki/Filling_in_the_Blanks"
+announcements = "https://wiki.dereth.network/wiki/Announcements_-_2010/07_-_Filling_in_the_Blanks"
+release_notes = "https://wiki.dereth.network/wiki/Announcements_-_2010/07_-_Filling_in_the_Blanks#Release_Notes"
+release_notes_original = "http://ac.turbine.com/index.php?option=com_content&view=article&id=584-july-release-notes&catid=81-2010&Itemid=68"
+portal_dat_images = "https://wiki.dereth.network/wiki/Filling_in_the_Blanks#Portal.dat"
+confidence = "bracketed"
+portal = { confidence = "bracketed", iteration_min = 888, iteration_max = 901 }
+cell = { confidence = "bracketed", iteration_min = 369, iteration_max = 371 }
+local_English = { confidence = "bracketed", iteration_min = 376, iteration_max = 378 }
+highres = { confidence = "bracketed", iteration_min = 4, iteration_max = 425 }
+observed = []
+
+[[patch]]
+id = "2010-08-quiet-before-the-storm"
+name = "Quiet Before the Storm"
+date = "2010-08-10"
+window_end = "2010-09-21"
+status = "empty"
+wiki = "https://wiki.dereth.network/wiki/Quiet_Before_the_Storm"
+announcements = "https://wiki.dereth.network/wiki/Announcements_-_2010/08_-_Quiet_Before_the_Storm"
+release_notes = "https://wiki.dereth.network/wiki/Announcements_-_2010/08_-_Quiet_Before_the_Storm#Release_Notes"
+release_notes_original = "http://asheronscall.com/index.php?option=com_content&view=article&id=590-august-2010-release-notes&catid=81-2010&Itemid=6"
+portal_dat_images = "https://wiki.dereth.network/wiki/Quiet_Before_the_Storm#Portal.dat"
+confidence = "exact"
+portal = { confidence = "exact", iteration = 901 }
+cell = { confidence = "exact", iteration = 371 }
+local_English = { confidence = "exact", iteration = 378 }
+highres = { confidence = "bracketed", iteration_min = 4, iteration_max = 425 }
+observed = [
+  { dat = "cell", iteration = 371, captured = "2010-08-15", source = "accpp client_cell_1.dat/2010-08-15 (266240kb)" },
+  { dat = "local_English", iteration = 378, captured = "2010-09-05", source = "accpp client_local_English.dat/2010-09-05 (1024kb)" },
+  { dat = "portal", iteration = 901, captured = "2010-09-05", source = "accpp client_portal.dat/2010-09-05 (706560kb)" },
+]
+
+[[patch]]
+id = "2010-09-plans-within-plans"
+name = "Plans Within Plans"
+date = "2010-09-21"
+window_end = "2010-10-12"
+status = "empty"
+wiki = "https://wiki.dereth.network/wiki/Plans_Within_Plans"
+announcements = "https://wiki.dereth.network/wiki/Announcements_-_2010/09_-_Plans_Within_Plans"
+release_notes = "https://wiki.dereth.network/wiki/Announcements_-_2010/09_-_Plans_Within_Plans#Release_Notes"
+release_notes_original = "http://ac.turbine.com/index.php?option=com_content&view=article&id=596-september-release-notes"
+portal_dat_images = "https://wiki.dereth.network/wiki/Plans_Within_Plans#Portal.dat"
+confidence = "bracketed"
+portal = { confidence = "bracketed", iteration_min = 901, iteration_max = 1212 }
+cell = { confidence = "bracketed", iteration_min = 371, iteration_max = 418 }
+local_English = { confidence = "bracketed", iteration_min = 378, iteration_max = 429 }
+highres = { confidence = "bracketed", iteration_min = 4, iteration_max = 425 }
+observed = []
+
+[[patch]]
+id = "2010-10-hopes-and-fears"
+name = "Hopes and Fears"
+date = "2010-10-12"
+window_end = "2010-11-30"
+status = "empty"
+wiki = "https://wiki.dereth.network/wiki/Hopes_and_Fears"
+announcements = "https://wiki.dereth.network/wiki/Announcements_-_2010/10_-_Hopes_and_Fears"
+release_notes = "https://wiki.dereth.network/wiki/Announcements_-_2010/10_-_Hopes_and_Fears#Release_Notes"
+release_notes_original = "http://ac.turbine.com/index.php?option=com_content&view=article&id=604-october-release-notes&catid=81-2010&Itemid=68"
+portal_dat_images = "https://wiki.dereth.network/wiki/Hopes_and_Fears#Portal.dat"
+confidence = "bracketed"
+portal = { confidence = "bracketed", iteration_min = 901, iteration_max = 1212 }
+cell = { confidence = "bracketed", iteration_min = 371, iteration_max = 418 }
+local_English = { confidence = "bracketed", iteration_min = 378, iteration_max = 429 }
+highres = { confidence = "bracketed", iteration_min = 4, iteration_max = 425 }
+observed = []
+
+[[patch]]
+id = "2010-11-from-darkness-light"
+name = "From Darkness, Light"
+date = "2010-11-30"
+window_end = "2010-12-14"
+status = "empty"
+wiki = "https://wiki.dereth.network/wiki/From_Darkness,_Light"
+announcements = "https://wiki.dereth.network/wiki/Announcements_-_2010/11_-_From_Darkness,_Light"
+previews = ["https://wiki.dereth.network/wiki/Announcements_-_11th_Anniversary_Preview"]
+release_notes = "https://wiki.dereth.network/wiki/Announcements_-_2010/11_-_From_Darkness,_Light#Release_Notes"
+release_notes_original = "http://asheronscall.com/index.php?option=com_content&view=article&id=613-november-release-notes&catid=81-2010&Itemid=68"
+portal_dat_images = "https://wiki.dereth.network/wiki/From_Darkness,_Light#Portal.dat"
+confidence = "bracketed"
+portal = { confidence = "bracketed", iteration_min = 901, iteration_max = 1212 }
+cell = { confidence = "bracketed", iteration_min = 371, iteration_max = 418 }
+local_English = { confidence = "bracketed", iteration_min = 378, iteration_max = 429 }
+highres = { confidence = "bracketed", iteration_min = 4, iteration_max = 425 }
+observed = []
+notes = [
+  "The wiki dates it 2010-11-30, with an 11th anniversary preview before it.",
+]
+
+[[patch]]
+id = "2010-12-dead-of-winter"
+name = "Dead of Winter"
+date = "2010-12-14"
+window_end = "2011-01-11"
+status = "empty"
+wiki = "https://wiki.dereth.network/wiki/Dead_of_Winter"
+announcements = "https://wiki.dereth.network/wiki/Announcements_-_2010/12_-_Dead_of_Winter"
+release_notes = "https://wiki.dereth.network/wiki/Dead_of_Winter#Release_Notes"
+confidence = "bracketed"
+portal = { confidence = "bracketed", iteration_min = 901, iteration_max = 1212 }
+cell = { confidence = "bracketed", iteration_min = 371, iteration_max = 418 }
+local_English = { confidence = "bracketed", iteration_min = 378, iteration_max = 429 }
+highres = { confidence = "bracketed", iteration_min = 4, iteration_max = 425 }
+observed = []
+
+[[patch]]
+id = "2011-01-learning-from-experience"
+name = "Learning From Experience"
+date = "2011-01-11"
+window_end = "2011-02-08"
+status = "empty"
+wiki = "https://wiki.dereth.network/wiki/Learning_From_Experience"
+announcements = "https://wiki.dereth.network/wiki/Announcements_-_2011/01_-_Learning_From_Experience"
+release_notes = "https://wiki.dereth.network/wiki/Announcements_-_2011/01_-_Learning_From_Experience#Release_Notes"
+release_notes_original = "http://ac.turbine.com/index.php?option=com_content&view=article&id=621-january-release-notes&catid=85-2011&Itemid=68"
+confidence = "bracketed"
+portal = { confidence = "bracketed", iteration_min = 901, iteration_max = 1212 }
+cell = { confidence = "bracketed", iteration_min = 371, iteration_max = 418 }
+local_English = { confidence = "bracketed", iteration_min = 378, iteration_max = 429 }
+highres = { confidence = "bracketed", iteration_min = 4, iteration_max = 425 }
+observed = []
+
+[[patch]]
+id = "2011-02-blood-from-stone"
+name = "Blood From Stone"
+date = "2011-02-08"
+window_end = "2011-03-08"
+status = "empty"
+wiki = "https://wiki.dereth.network/wiki/Blood_From_Stone"
+announcements = "https://wiki.dereth.network/wiki/Announcements_-_2011/02_-_Blood_From_Stone"
+release_notes = "https://wiki.dereth.network/wiki/Announcements_-_2011/02_-_Blood_From_Stone#Release_Notes"
+release_notes_original = "http://ac.turbine.com/index.php?option=com_content&view=article&id=626-february-2011-release-notes&catid=85-2011&Itemid=68"
+portal_dat_images = "https://wiki.dereth.network/wiki/Blood_From_Stone#Portal.dat"
+confidence = "bracketed"
+portal = { confidence = "bracketed", iteration_min = 901, iteration_max = 1212 }
+cell = { confidence = "bracketed", iteration_min = 371, iteration_max = 418 }
+local_English = { confidence = "bracketed", iteration_min = 378, iteration_max = 429 }
+highres = { confidence = "bracketed", iteration_min = 4, iteration_max = 425 }
+observed = []
+
+[[patch]]
+id = "2011-03-hidden-in-shadows"
+name = "Hidden In Shadows"
+date = "2011-03-08"
+window_end = "2011-04-12"
+status = "empty"
+wiki = "https://wiki.dereth.network/wiki/Hidden_In_Shadows"
+announcements = "https://wiki.dereth.network/wiki/Announcements_-_2011/03_-_Hidden_In_Shadows"
+release_notes = "https://wiki.dereth.network/wiki/Announcements_-_2011/03_-_Hidden_In_Shadows#Release_Notes"
+release_notes_original = "http://ac.turbine.com/index.php?option=com_content&view=article&id=633-march-2011-release-notes&catid=85-2011&Itemid=68"
+portal_dat_images = "https://wiki.dereth.network/wiki/Hidden_In_Shadows#Portal.dat"
+confidence = "bracketed"
+portal = { confidence = "bracketed", iteration_min = 901, iteration_max = 1212 }
+cell = { confidence = "bracketed", iteration_min = 371, iteration_max = 418 }
+local_English = { confidence = "bracketed", iteration_min = 378, iteration_max = 429 }
+highres = { confidence = "bracketed", iteration_min = 4, iteration_max = 425 }
+observed = []
+
+[[patch]]
+id = "2011-04-dark-deliveries"
+name = "Dark Deliveries"
+date = "2011-04-12"
+window_end = "2011-05-17"
+status = "empty"
+wiki = "https://wiki.dereth.network/wiki/Dark_Deliveries"
+announcements = "https://wiki.dereth.network/wiki/Announcements_-_2011/04_-_Dark_Deliveries"
+release_notes = "https://wiki.dereth.network/wiki/Announcements_-_2011/04_-_Dark_Deliveries#Release_Notes"
+release_notes_original = "http://ac.turbine.com/index.php?option=com_content&view=article&id=638-april-2011-release-notes&catid=85-2011&Itemid=68"
+portal_dat_images = "https://wiki.dereth.network/wiki/Dark_Deliveries#Portal.dat"
+confidence = "bracketed"
+portal = { confidence = "bracketed", iteration_min = 901, iteration_max = 1212 }
+cell = { confidence = "bracketed", iteration_min = 371, iteration_max = 418 }
+local_English = { confidence = "bracketed", iteration_min = 378, iteration_max = 429 }
+highres = { confidence = "bracketed", iteration_min = 4, iteration_max = 425 }
+observed = []
+
+[[patch]]
+id = "2011-05-lost-city-of-neftet"
+name = "Lost City of Neftet"
+date = "2011-05-17"
+window_end = "2011-06-14"
+status = "empty"
+wiki = "https://wiki.dereth.network/wiki/Lost_City_of_Neftet"
+announcements = "https://wiki.dereth.network/wiki/Announcements_-_2011/05_-_Lost_City_of_Neftet"
+release_notes = "https://wiki.dereth.network/wiki/Announcements_-_2011/05_-_Lost_City_of_Neftet#Release_Notes"
+release_notes_original = "http://ac.turbine.com/index.php?option=com_content&view=article&id=647-may-release-notes&catid=85-2011&Itemid=68"
+portal_dat_images = "https://wiki.dereth.network/wiki/Lost_City_of_Neftet#Portal.dat"
+confidence = "bracketed"
+portal = { confidence = "bracketed", iteration_min = 901, iteration_max = 1212 }
+cell = { confidence = "bracketed", iteration_min = 371, iteration_max = 418 }
+local_English = { confidence = "bracketed", iteration_min = 378, iteration_max = 429 }
+highres = { confidence = "bracketed", iteration_min = 4, iteration_max = 425 }
+observed = []
+
+[[patch]]
+id = "2011-06-stirrings-in-the-dark"
+name = "Stirrings in the Dark"
+date = "2011-06-14"
+window_end = "2011-07-12"
+status = "empty"
+wiki = "https://wiki.dereth.network/wiki/Stirrings_in_the_Dark"
+announcements = "https://wiki.dereth.network/wiki/Announcements_-_2011/06_-_Stirrings_in_the_Dark"
+release_notes = "https://wiki.dereth.network/wiki/Announcements_-_2011/06_-_Stirrings_in_the_Dark#Release_Notes"
+release_notes_original = "http://ac.turbine.com/index.php?option=com_content&view=article&id=649-june-release-notes&catid=85-2011&Itemid=68"
+portal_dat_images = "https://wiki.dereth.network/wiki/Stirrings_in_the_Dark#Portal.dat"
+confidence = "bracketed"
+portal = { confidence = "bracketed", iteration_min = 901, iteration_max = 1212 }
+cell = { confidence = "bracketed", iteration_min = 371, iteration_max = 418 }
+local_English = { confidence = "bracketed", iteration_min = 378, iteration_max = 429 }
+highres = { confidence = "bracketed", iteration_min = 4, iteration_max = 425 }
+observed = []
+
+[[patch]]
+id = "2011-07-shifting-shadows"
+name = "Shifting Shadows"
+date = "2011-07-12"
+window_end = "2011-08-09"
+status = "empty"
+wiki = "https://wiki.dereth.network/wiki/Shifting_Shadows"
+announcements = "https://wiki.dereth.network/wiki/Announcements_-_2011/07_-_Shifting_Shadows"
+release_notes = "https://wiki.dereth.network/wiki/Announcements_-_2011/07_-_Shifting_Shadows#Release_Notes"
+release_notes_original = "http://ac.turbine.com/index.php?option=com_content&view=article&id=656-july-2001-release-notes&catid=85-2011&Itemid=68"
+portal_dat_images = "https://wiki.dereth.network/wiki/Shifting_Shadows#Portal.dat"
+confidence = "bracketed"
+portal = { confidence = "bracketed", iteration_min = 901, iteration_max = 1212 }
+cell = { confidence = "bracketed", iteration_min = 371, iteration_max = 418 }
+local_English = { confidence = "bracketed", iteration_min = 378, iteration_max = 429 }
+highres = { confidence = "bracketed", iteration_min = 4, iteration_max = 425 }
+observed = []
+
+[[patch]]
+id = "2011-08-a-rising-darkness"
+name = "A Rising Darkness"
+date = "2011-08-09"
+window_end = "2011-09-13"
+status = "empty"
+wiki = "https://wiki.dereth.network/wiki/A_Rising_Darkness"
+announcements = "https://wiki.dereth.network/wiki/Announcements_-_2011/08_-_A_Rising_Darkness"
+release_notes = "https://wiki.dereth.network/wiki/A_Rising_Darkness#Release_Notes"
+portal_dat_images = "https://wiki.dereth.network/wiki/A_Rising_Darkness#Portal.dat"
+confidence = "bracketed"
+portal = { confidence = "bracketed", iteration_min = 901, iteration_max = 1212 }
+cell = { confidence = "bracketed", iteration_min = 371, iteration_max = 418 }
+local_English = { confidence = "bracketed", iteration_min = 378, iteration_max = 429 }
+highres = { confidence = "bracketed", iteration_min = 4, iteration_max = 425 }
+observed = []
+
+[[patch]]
+id = "2011-09-loss"
+name = "Loss"
+date = "2011-09-13"
+window_end = "2011-10-11"
+status = "empty"
+wiki = "https://wiki.dereth.network/wiki/Loss"
+announcements = "https://wiki.dereth.network/wiki/Announcements_-_2011/09_-_Loss"
+release_notes = "https://wiki.dereth.network/wiki/Announcements_-_2011/09_-_Loss#Release_Notes"
+release_notes_original = "http://ac.turbine.com/index.php?option=com_content&view=article&id=664-september-2011-release-notes&catid=85-2011&Itemid=68"
+confidence = "bracketed"
+portal = { confidence = "bracketed", iteration_min = 901, iteration_max = 1212 }
+cell = { confidence = "bracketed", iteration_min = 371, iteration_max = 418 }
+local_English = { confidence = "bracketed", iteration_min = 378, iteration_max = 429 }
+highres = { confidence = "bracketed", iteration_min = 4, iteration_max = 425 }
+observed = []
+
+[[patch]]
+id = "2011-10-cloak-of-darkness"
+name = "Cloak of Darkness"
+date = "2011-10-11"
+window_end = "2011-11-08"
+status = "empty"
+wiki = "https://wiki.dereth.network/wiki/Cloak_of_Darkness"
+announcements = "https://wiki.dereth.network/wiki/Announcements_-_2011/10_-_Cloak_of_Darkness"
+release_notes = "https://wiki.dereth.network/wiki/Cloak_of_Darkness#Release_Notes"
+portal_dat_images = "https://wiki.dereth.network/wiki/Cloak_of_Darkness#Portal.dat"
+confidence = "bracketed"
+portal = { confidence = "exact", iteration = 1212 }
+cell = { confidence = "bracketed", iteration_min = 371, iteration_max = 418 }
+local_English = { confidence = "bracketed", iteration_min = 378, iteration_max = 429 }
+highres = { confidence = "bracketed", iteration_min = 4, iteration_max = 425 }
+observed = [
+  { dat = "portal", iteration = 1212, captured = "2011-11-03", source = "accpp client_portal.dat/2011-11-03 (805888kb)" },
+]
+
+[[patch]]
+id = "2011-11-master-of-design"
+name = "Master of Design"
+date = "2011-11-08"
+window_end = "2011-12-12"
+status = "empty"
+wiki = "https://wiki.dereth.network/wiki/Master_of_Design"
+announcements = "https://wiki.dereth.network/wiki/Announcements_-_2011/11_-_Master_of_Design"
+release_notes = "https://wiki.dereth.network/wiki/Master_of_Design#Release_Notes"
+portal_dat_images = "https://wiki.dereth.network/wiki/Master_of_Design#Portal.dat"
+confidence = "bracketed"
+portal = { confidence = "bracketed", iteration_min = 1212, iteration_max = 1227 }
+cell = { confidence = "bracketed", iteration_min = 371, iteration_max = 418 }
+local_English = { confidence = "bracketed", iteration_min = 378, iteration_max = 429 }
+highres = { confidence = "bracketed", iteration_min = 4, iteration_max = 425 }
+observed = []
+
+[[patch]]
+id = "2011-12-present-dilemma"
+name = "Present Dilemma"
+date = "2011-12-12"
+window_end = "2012-01-18"
+status = "empty"
+wiki = "https://wiki.dereth.network/wiki/Present_Dilemma"
+announcements = "https://wiki.dereth.network/wiki/Announcements_-_2011/12_-_Present_Dilemma"
+release_notes = "https://wiki.dereth.network/wiki/Announcements_-_2011/12_-_Present_Dilemma#Release_Notes"
+release_notes_original = "http://ac.turbine.com/index.php?option=com_content&view=article&id=683-december-2011-release-notes&catid=85-2011&Itemid=68"
+portal_dat_images = "https://wiki.dereth.network/wiki/Present_Dilemma#Portal.dat"
+confidence = "bracketed"
+portal = { confidence = "bracketed", iteration_min = 1212, iteration_max = 1227 }
+cell = { confidence = "bracketed", iteration_min = 371, iteration_max = 418 }
+local_English = { confidence = "bracketed", iteration_min = 378, iteration_max = 429 }
+highres = { confidence = "bracketed", iteration_min = 4, iteration_max = 425 }
+observed = []
+
+[[patch]]
+id = "2012-01-depths-of-the-dead"
+name = "Depths of the Dead"
+date = "2012-01-18"
+window_end = "2012-02-21"
+status = "empty"
+wiki = "https://wiki.dereth.network/wiki/Depths_of_the_Dead"
+announcements = "https://wiki.dereth.network/wiki/Announcements_-_2012/01_-_Depths_of_the_Dead"
+release_notes = "https://wiki.dereth.network/wiki/Announcements_-_2012/01_-_Depths_of_the_Dead#Release_Notes"
+release_notes_original = "http://ac.turbine.com/index.php?option=com_content&view=article&id=688-january-2012-release-notes&catid=86-2012&Itemid=68"
+confidence = "exact"
+portal = { confidence = "exact", iteration = 1227 }
+cell = { confidence = "exact", iteration = 418 }
+local_English = { confidence = "exact", iteration = 429 }
+highres = { confidence = "exact", iteration = 425 }
+observed = [
+  { dat = "cell", iteration = 418, captured = "2012-02-01", source = "install 00.00.11.4079" },
+  { dat = "highres", iteration = 425, captured = "2012-02-01", source = "install 00.00.11.4079" },
+  { dat = "local_English", iteration = 429, captured = "2012-02-01", source = "install 00.00.11.4079" },
+  { dat = "portal", iteration = 1227, captured = "2012-02-01", source = "install 00.00.11.4079" },
+]
+
+[[patch]]
+id = "2012-02-master-of-arms"
+name = "Master of Arms"
+date = "2012-02-21"
+window_end = "2012-03-20"
+status = "empty"
+wiki = "https://wiki.dereth.network/wiki/Master_of_Arms"
+announcements = "https://wiki.dereth.network/wiki/Announcements_-_2012/02_-_Master_of_Arms"
+release_notes = "https://wiki.dereth.network/wiki/Announcements_-_2012/02_-_Master_of_Arms#Release_Notes"
+release_notes_original = "http://ac.turbine.com/index.php?option=com_content&view=article&id=691-february-2012-release-notes&catid=86-2012&Itemid=68"
+portal_dat_images = "https://wiki.dereth.network/wiki/Master_of_Arms#Portal.dat"
+confidence = "bracketed"
+portal = { confidence = "bracketed", iteration_min = 1227, iteration_max = 1327 }
+cell = { confidence = "bracketed", iteration_min = 418, iteration_max = 438 }
+local_English = { confidence = "bracketed", iteration_min = 429, iteration_max = 449 }
+highres = { confidence = "bracketed", iteration_min = 425, iteration_max = 497 }
+observed = []
+
+[[patch]]
+id = "2012-03-road-to-revenge"
+name = "Road to Revenge"
+date = "2012-03-20"
+window_end = "2012-04-12"
+status = "empty"
+wiki = "https://wiki.dereth.network/wiki/Road_to_Revenge"
+announcements = "https://wiki.dereth.network/wiki/Announcements_-_2012/03_-_Road_to_Revenge"
+release_notes = "https://wiki.dereth.network/wiki/Announcements_-_2012/03_-_Road_to_Revenge#Release_Notes"
+release_notes_original = "http://ac.turbine.com/index.php?option=com_content&view=article&id=700-march-2012-release-notes&catid=86-2012&Itemid=68"
+portal_dat_images = "https://wiki.dereth.network/wiki/Road_to_Revenge#Portal.dat"
+confidence = "bracketed"
+portal = { confidence = "bracketed", iteration_min = 1227, iteration_max = 1327 }
+cell = { confidence = "bracketed", iteration_min = 418, iteration_max = 438 }
+local_English = { confidence = "bracketed", iteration_min = 429, iteration_max = 449 }
+highres = { confidence = "bracketed", iteration_min = 425, iteration_max = 497 }
+observed = []
+
+[[patch]]
+id = "2012-04-retributions"
+name = "Retributions"
+date = "2012-04-12"
+window_end = "2012-05-08"
+status = "empty"
+wiki = "https://wiki.dereth.network/wiki/Retributions"
+announcements = "https://wiki.dereth.network/wiki/Announcements_-_2012/04_-_Retributions"
+release_notes = "https://wiki.dereth.network/wiki/Announcements_-_2012/04_-_Retributions#Release_Notes"
+release_notes_original = "http://ac.turbine.com/index.php?option=com_content&view=article&id=703-april-2012-release-notes&catid=86-2012&Itemid=68"
+portal_dat_images = "https://wiki.dereth.network/wiki/Retributions#Portal.dat"
+confidence = "bracketed"
+portal = { confidence = "exact", iteration = 1327 }
+cell = { confidence = "bracketed", iteration_min = 418, iteration_max = 438 }
+local_English = { confidence = "bracketed", iteration_min = 429, iteration_max = 449 }
+highres = { confidence = "bracketed", iteration_min = 425, iteration_max = 497 }
+observed = [
+  { dat = "portal", iteration = 1327, captured = "2012-04-28", source = "accpp client_portal.dat/2012-04-28 (836608kb)" },
+]
+
+[[patch]]
+id = "2012-05-wayward-prince"
+name = "Wayward Prince"
+date = "2012-05-08"
+window_end = "2012-06-12"
+status = "empty"
+wiki = "https://wiki.dereth.network/wiki/Wayward_Prince"
+announcements = "https://wiki.dereth.network/wiki/Announcements_-_2012/05_-_Wayward_Prince"
+release_notes = "https://wiki.dereth.network/wiki/Announcements_-_2012/05_-_Wayward_Prince#Release_Notes"
+release_notes_original = "http://ac.turbine.com/index.php?option=com_content&view=article&id=709-may-2012-release-notes&catid=86-2012&Itemid=68"
+portal_dat_images = "https://wiki.dereth.network/wiki/Wayward_Prince#Portal.dat"
+confidence = "bracketed"
+portal = { confidence = "bracketed", iteration_min = 1327, iteration_max = 1360 }
+cell = { confidence = "bracketed", iteration_min = 418, iteration_max = 438 }
+local_English = { confidence = "bracketed", iteration_min = 429, iteration_max = 449 }
+highres = { confidence = "bracketed", iteration_min = 425, iteration_max = 497 }
+observed = []
+
+[[patch]]
+id = "2012-06-noble-sacrifice"
+name = "Noble Sacrifice"
+date = "2012-06-12"
+window_end = "2012-07-18"
+status = "empty"
+wiki = "https://wiki.dereth.network/wiki/Noble_Sacrifice"
+announcements = "https://wiki.dereth.network/wiki/Announcements_-_2012/06_-_Noble_Sacrifice"
+release_notes = "https://wiki.dereth.network/wiki/Announcements_-_2012/06_-_Noble_Sacrifice#Release_Notes"
+release_notes_original = "http://ac.turbine.com/index.php?option=com_content&view=article&id=714-june-2012-release-notes&catid=86-2012&Itemid=68"
+portal_dat_images = "https://wiki.dereth.network/wiki/Noble_Sacrifice#Portal.dat"
+confidence = "bracketed"
+portal = { confidence = "bracketed", iteration_min = 1327, iteration_max = 1360 }
+cell = { confidence = "bracketed", iteration_min = 418, iteration_max = 438 }
+local_English = { confidence = "bracketed", iteration_min = 429, iteration_max = 449 }
+highres = { confidence = "bracketed", iteration_min = 425, iteration_max = 497 }
+observed = []
+
+[[patch]]
+id = "2012-07-soulless-sisters"
+name = "Soulless Sisters"
+date = "2012-07-18"
+window_end = "2012-08-14"
+status = "empty"
+wiki = "https://wiki.dereth.network/wiki/Soulless_Sisters"
+announcements = "https://wiki.dereth.network/wiki/Announcements_-_2012/07_-_Soulless_Sisters"
+release_notes = "https://wiki.dereth.network/wiki/Announcements_-_2012/07_-_Soulless_Sisters#Release_Notes"
+release_notes_original = "http://ac.turbine.com/index.php?option=com_content&view=article&id=721-july-2012-release-notes&catid=86-2012&Itemid=68"
+portal_dat_images = "https://wiki.dereth.network/wiki/Soulless_Sisters#Portal.dat"
+confidence = "exact"
+portal = { confidence = "exact", iteration = 1360 }
+cell = { confidence = "exact", iteration = 438 }
+local_English = { confidence = "exact", iteration = 449 }
+highres = { confidence = "bracketed", iteration_min = 425, iteration_max = 497 }
+observed = [
+  { dat = "cell", iteration = 438, captured = "2012-07-27", source = "accpp client_cell_1.dat/2012-07-27 (137216kb)" },
+  { dat = "local_English", iteration = 449, captured = "2012-07-27", source = "accpp client_local_English.dat/2012-07-27 (1024kb)" },
+  { dat = "portal", iteration = 1360, captured = "2012-07-27", source = "accpp client_portal.dat/2012-07-27 (845824kb)" },
+]
+
+[[patch]]
+id = "2012-08-the-risen-princess"
+name = "The Risen Princess"
+date = "2012-08-14"
+window_end = "2012-09-11"
+status = "empty"
+wiki = "https://wiki.dereth.network/wiki/The_Risen_Princess"
+announcements = "https://wiki.dereth.network/wiki/Announcements_-_2012/08_-_The_Risen_Princess"
+release_notes = "https://wiki.dereth.network/wiki/Announcements_-_2012/08_-_The_Risen_Princess#Release_Notes"
+release_notes_original = "http://ac.turbine.com/index.php?option=com_content&view=article&id=725-august-2012-release-notes&catid=86-2012&Itemid=68"
+portal_dat_images = "https://wiki.dereth.network/wiki/The_Risen_Princess#Portal.dat"
+confidence = "bracketed"
+portal = { confidence = "exact", iteration = 1396 }
+cell = { confidence = "bracketed", iteration_min = 438, iteration_max = 480 }
+local_English = { confidence = "bracketed", iteration_min = 449, iteration_max = 493 }
+highres = { confidence = "bracketed", iteration_min = 425, iteration_max = 497 }
+observed = [
+  { dat = "portal", iteration = 1396, captured = "2012-08-19", source = "accpp client_portal.dat/2012-08-19 (864256kb)" },
+]
+
+[[patch]]
+id = "2012-09-lessons-from-the-past"
+name = "Lessons from the Past"
+date = "2012-09-11"
+window_end = "2012-10-11"
+status = "empty"
+wiki = "https://wiki.dereth.network/wiki/Lessons_from_the_Past"
+announcements = "https://wiki.dereth.network/wiki/Announcements_-_2012/09_-_Lessons_from_the_Past"
+release_notes = "https://wiki.dereth.network/wiki/Announcements_-_2012/09_-_Lessons_from_the_Past#Release_Notes"
+release_notes_original = "http://ac.turbine.com/index.php?option=com_content&view=article&id=729-september-2012-release-notes&catid=86-2012&Itemid=68"
+portal_dat_images = "https://wiki.dereth.network/wiki/Lessons_from_the_Past#Portal.dat"
+confidence = "bracketed"
+portal = { confidence = "bracketed", iteration_min = 1396, iteration_max = 1498 }
+cell = { confidence = "bracketed", iteration_min = 438, iteration_max = 480 }
+local_English = { confidence = "bracketed", iteration_min = 449, iteration_max = 493 }
+highres = { confidence = "bracketed", iteration_min = 425, iteration_max = 497 }
+observed = []
+
+[[patch]]
+id = "2012-10-seeds-of-hope"
+name = "Seeds of Hope"
+date = "2012-10-11"
+window_end = "2012-11-13"
+status = "empty"
+wiki = "https://wiki.dereth.network/wiki/Seeds_of_Hope"
+announcements = "https://wiki.dereth.network/wiki/Announcements_-_2012/10_-_Seeds_of_Hope"
+release_notes = "https://wiki.dereth.network/wiki/Announcements_-_2012/10_-_Seeds_of_Hope#Release_Notes"
+release_notes_original = "http://ac.turbine.com/index.php?option=com_content&view=article&id=735-october-2012-release-notes&catid=86-2012&Itemid=68"
+portal_dat_images = "https://wiki.dereth.network/wiki/Seeds_of_Hope#Portal.dat"
+confidence = "bracketed"
+portal = { confidence = "bracketed", iteration_min = 1396, iteration_max = 1498 }
+cell = { confidence = "bracketed", iteration_min = 438, iteration_max = 480 }
+local_English = { confidence = "bracketed", iteration_min = 449, iteration_max = 493 }
+highres = { confidence = "bracketed", iteration_min = 425, iteration_max = 497 }
+observed = []
+
+[[patch]]
+id = "2012-11-the-reaping"
+name = "The Reaping"
+date = "2012-11-13"
+window_end = "2012-12-18"
+status = "empty"
+wiki = "https://wiki.dereth.network/wiki/The_Reaping"
+announcements = "https://wiki.dereth.network/wiki/Announcements_-_2012/11_-_The_Reaping"
+release_notes = "https://wiki.dereth.network/wiki/Announcements_-_2012/11_-_The_Reaping#Release_Notes"
+release_notes_original = "http://ac.turbine.com/index.php?option=com_content&view=article&id=742-november-2012-release-notes&catid=86-2012&Itemid=68"
+portal_dat_images = "https://wiki.dereth.network/wiki/The_Reaping#Portal.dat"
+confidence = "bracketed"
+portal = { confidence = "bracketed", iteration_min = 1396, iteration_max = 1498 }
+cell = { confidence = "bracketed", iteration_min = 438, iteration_max = 480 }
+local_English = { confidence = "bracketed", iteration_min = 449, iteration_max = 493 }
+highres = { confidence = "bracketed", iteration_min = 425, iteration_max = 497 }
+observed = []
+
+[[patch]]
+id = "2012-12-a-growing-twilight"
+name = "A Growing Twilight"
+date = "2012-12-18"
+window_end = "2013-01-15"
+status = "empty"
+wiki = "https://wiki.dereth.network/wiki/A_Growing_Twilight"
+announcements = "https://wiki.dereth.network/wiki/Announcements_-_2012/12_-_A_Growing_Twilight"
+release_notes = "https://wiki.dereth.network/wiki/Announcements_-_2012/12_-_A_Growing_Twilight#Release_Notes"
+release_notes_original = "http://ac.turbine.com/index.php?option=com_content&view=article&id=747-december-2012-release-notes&catid=86-2012&Itemid=68"
+portal_dat_images = "https://wiki.dereth.network/wiki/A_Growing_Twilight#Portal.dat"
+confidence = "bracketed"
+portal = { confidence = "bracketed", iteration_min = 1396, iteration_max = 1498 }
+cell = { confidence = "bracketed", iteration_min = 438, iteration_max = 480 }
+local_English = { confidence = "bracketed", iteration_min = 449, iteration_max = 493 }
+highres = { confidence = "bracketed", iteration_min = 425, iteration_max = 497 }
+observed = []
+
+[[patch]]
+id = "2013-01-darkest-night"
+name = "Darkest Night"
+date = "2013-01-15"
+window_end = "2013-02-20"
+status = "empty"
+wiki = "https://wiki.dereth.network/wiki/Darkest_Night"
+announcements = "https://wiki.dereth.network/wiki/Announcements_-_2013/01_-_Darkest_Night"
+release_notes = "https://wiki.dereth.network/wiki/Announcements_-_2013/01_-_Darkest_Night#Release_Notes"
+release_notes_original = "http://ac.turbine.com/index.php?option=com_content&view=article&id=752-january-2013-release-notes&catid=89-2013&Itemid=68"
+portal_dat_images = "https://wiki.dereth.network/wiki/Darkest_Night#Portal.dat"
+confidence = "bracketed"
+portal = { confidence = "bracketed", iteration_min = 1396, iteration_max = 1498 }
+cell = { confidence = "bracketed", iteration_min = 438, iteration_max = 480 }
+local_English = { confidence = "bracketed", iteration_min = 449, iteration_max = 493 }
+highres = { confidence = "bracketed", iteration_min = 425, iteration_max = 497 }
+observed = []
+
+[[patch]]
+id = "2013-02-balance-of-power"
+name = "Balance of Power"
+date = "2013-02-20"
+window_end = "2013-03-12"
+status = "empty"
+wiki = "https://wiki.dereth.network/wiki/Balance_of_Power"
+announcements = "https://wiki.dereth.network/wiki/Announcements_-_2013/02_-_Balance_of_Power"
+release_notes = "https://wiki.dereth.network/wiki/Announcements_-_2013/02_-_Balance_of_Power#Release_Notes"
+release_notes_original = "https://www.asheronscall.com/en/content/february-2013-release-notes"
+portal_dat_images = "https://wiki.dereth.network/wiki/Balance_of_Power#Portal.dat"
+confidence = "bracketed"
+portal = { confidence = "bracketed", iteration_min = 1396, iteration_max = 1498 }
+cell = { confidence = "bracketed", iteration_min = 438, iteration_max = 480 }
+local_English = { confidence = "bracketed", iteration_min = 449, iteration_max = 493 }
+highres = { confidence = "bracketed", iteration_min = 425, iteration_max = 497 }
+observed = []
+
+[[patch]]
+id = "2013-03-disturbance-in-the-desert"
+name = "Disturbance in the Desert"
+date = "2013-03-12"
+window_end = "2013-04-10"
+status = "empty"
+wiki_table_date = "2013-03-13"
+wiki = "https://wiki.dereth.network/wiki/Disturbance_in_the_Desert"
+announcements = "https://wiki.dereth.network/wiki/Announcements_-_2013/03_-_Disturbance_in_the_Desert"
+release_notes = "https://wiki.dereth.network/wiki/Announcements_-_2013/03_-_Disturbance_in_the_Desert#Release_Notes"
+release_notes_original = "https://www.asheronscall.com/en/content/march-2013-release-notes"
+confidence = "bracketed"
+portal = { confidence = "bracketed", iteration_min = 1396, iteration_max = 1498 }
+cell = { confidence = "bracketed", iteration_min = 438, iteration_max = 480 }
+local_English = { confidence = "bracketed", iteration_min = 449, iteration_max = 493 }
+highres = { confidence = "bracketed", iteration_min = 425, iteration_max = 497 }
+observed = []
+notes = [
+  "The wiki's patch table says 2013-03-13; the patch page's own patch date, 2013-03-12, is used.",
+]
+
+[[patch]]
+id = "2013-04-engineered-ascendance"
+name = "Engineered Ascendance"
+date = "2013-04-10"
+window_end = "2013-05-14"
+status = "empty"
+wiki = "https://wiki.dereth.network/wiki/Engineered_Ascendance"
+announcements = "https://wiki.dereth.network/wiki/Announcements_-_2013/04_-_Engineered_Ascendance"
+release_notes = "https://wiki.dereth.network/wiki/Announcements_-_2013/04_-_Engineered_Ascendance#Release_Notes"
+release_notes_original = "https://www.asheronscall.com/en/content/april-2013-release-notes"
+portal_dat_images = "https://wiki.dereth.network/wiki/Engineered_Ascendance#Portal.dat"
+confidence = "bracketed"
+portal = { confidence = "bracketed", iteration_min = 1396, iteration_max = 1498 }
+cell = { confidence = "bracketed", iteration_min = 438, iteration_max = 480 }
+local_English = { confidence = "bracketed", iteration_min = 449, iteration_max = 493 }
+highres = { confidence = "bracketed", iteration_min = 425, iteration_max = 497 }
+observed = []
+
+[[patch]]
+id = "2013-05-curating-corruption"
+name = "Curating Corruption"
+date = "2013-05-14"
+window_end = "2013-06-11"
+status = "empty"
+wiki = "https://wiki.dereth.network/wiki/Curating_Corruption"
+announcements = "https://wiki.dereth.network/wiki/Announcements_-_2013/05_-_Curating_Corruption"
+release_notes = "https://wiki.dereth.network/wiki/Announcements_-_2013/05_-_Curating_Corruption#Release_Notes"
+release_notes_original = "https://www.asheronscall.com/en/content/may-2013-release-notes"
+portal_dat_images = "https://wiki.dereth.network/wiki/Curating_Corruption#Portal.dat"
+confidence = "bracketed"
+portal = { confidence = "bracketed", iteration_min = 1396, iteration_max = 1498 }
+cell = { confidence = "bracketed", iteration_min = 438, iteration_max = 480 }
+local_English = { confidence = "bracketed", iteration_min = 449, iteration_max = 493 }
+highres = { confidence = "bracketed", iteration_min = 425, iteration_max = 497 }
+observed = []
+
+[[patch]]
+id = "2013-06-dreams-of-torment"
+name = "Dreams of Torment"
+date = "2013-06-11"
+window_end = "2013-07-09"
+status = "empty"
+wiki = "https://wiki.dereth.network/wiki/Dreams_of_Torment"
+announcements = "https://wiki.dereth.network/wiki/Announcements_-_2013/06_-_Dreams_of_Torment"
+release_notes = "https://wiki.dereth.network/wiki/Announcements_-_2013/06_-_Dreams_of_Torment#Release_Notes"
+release_notes_original = "https://www.asheronscall.com/en/content/june-2013-release-notes"
+portal_dat_images = "https://wiki.dereth.network/wiki/Dreams_of_Torment#Portal.dat"
+confidence = "bracketed"
+portal = { confidence = "bracketed", iteration_min = 1396, iteration_max = 1498 }
+cell = { confidence = "bracketed", iteration_min = 438, iteration_max = 480 }
+local_English = { confidence = "bracketed", iteration_min = 449, iteration_max = 493 }
+highres = { confidence = "bracketed", iteration_min = 425, iteration_max = 497 }
+observed = []
+
+[[patch]]
+id = "2013-07-feelings-of-dread"
+name = "Feelings of Dread"
+date = "2013-07-09"
+window_end = "2013-08-13"
+status = "empty"
+wiki = "https://wiki.dereth.network/wiki/Feelings_of_Dread"
+announcements = "https://wiki.dereth.network/wiki/Announcements_-_2013/07_-_Feelings_of_Dread"
+release_notes = "https://wiki.dereth.network/wiki/Announcements_-_2013/07_-_Feelings_of_Dread#Release_Notes"
+release_notes_original = "https://www.asheronscall.com/en/content/july-2013-release-notes"
+portal_dat_images = "https://wiki.dereth.network/wiki/Feelings_of_Dread#Portal.dat"
+confidence = "bracketed"
+portal = { confidence = "bracketed", iteration_min = 1396, iteration_max = 1498 }
+cell = { confidence = "bracketed", iteration_min = 438, iteration_max = 480 }
+local_English = { confidence = "bracketed", iteration_min = 449, iteration_max = 493 }
+highres = { confidence = "bracketed", iteration_min = 425, iteration_max = 497 }
+observed = []
+
+[[patch]]
+id = "2013-08-emotions-unbound"
+name = "Emotions Unbound"
+date = "2013-08-13"
+window_end = "2013-09-10"
+status = "empty"
+wiki = "https://wiki.dereth.network/wiki/Emotions_Unbound"
+announcements = "https://wiki.dereth.network/wiki/Announcements_-_2013/08_-_Emotions_Unbound"
+release_notes = "https://wiki.dereth.network/wiki/Announcements_-_2013/08_-_Emotions_Unbound#Release_Notes"
+release_notes_original = "https://www.asheronscall.com/en/content/august-2013-release-notes"
+portal_dat_images = "https://wiki.dereth.network/wiki/Emotions_Unbound#Portal.dat"
+confidence = "exact"
+portal = { confidence = "exact", iteration = 1498 }
+cell = { confidence = "exact", iteration = 482 }
+local_English = { confidence = "exact", iteration = 493 }
+highres = { confidence = "bracketed", iteration_min = 425, iteration_max = 497 }
+observed = [
+  { dat = "cell", iteration = 480, captured = "2013-08-25", source = "accpp client_cell_1.dat/2013-08-25 (317440kb)" },
+  { dat = "cell", iteration = 482, captured = "2013-09-06", source = "accpp client_cell_1.dat/2013-09-06 (336896kb) (Complete)", complete = 100 },
+  { dat = "local_English", iteration = 493, captured = "2013-09-06", source = "accpp client_local_English.dat/2013-09-06 (1024kb)" },
+  { dat = "portal", iteration = 1498, captured = "2013-09-06", source = "accpp client_portal.dat/2013-09-06 (881664kb)" },
+]
+
+[[patch]]
+id = "2013-09-the-quest-for-freedom"
+name = "The Quest for Freedom"
+date = "2013-09-10"
+window_end = "2013-10-08"
+status = "empty"
+wiki = "https://wiki.dereth.network/wiki/The_Quest_for_Freedom"
+announcements = "https://wiki.dereth.network/wiki/Announcements_-_2013/09_-_The_Quest_for_Freedom"
+release_notes = "https://wiki.dereth.network/wiki/Announcements_-_2013/09_-_The_Quest_for_Freedom#Release_Notes"
+release_notes_original = "https://www.asheronscall.com/en/content/september-2013-release-notes"
+portal_dat_images = "https://wiki.dereth.network/wiki/The_Quest_for_Freedom#Portal.dat"
+confidence = "bracketed"
+portal = { confidence = "bracketed", iteration_min = 1498, iteration_max = 1539 }
+cell = { confidence = "bracketed", iteration_min = 482, iteration_max = 488 }
+local_English = { confidence = "bracketed", iteration_min = 493, iteration_max = 499 }
+highres = { confidence = "bracketed", iteration_min = 425, iteration_max = 497 }
+observed = []
+
+[[patch]]
+id = "2013-10-shattered-masks"
+name = "Shattered Masks"
+date = "2013-10-08"
+window_end = "2013-11-12"
+status = "empty"
+wiki_table_date = "2013-10-13"
+wiki = "https://wiki.dereth.network/wiki/Shattered_Masks"
+announcements = "https://wiki.dereth.network/wiki/Announcements_-_2013/10_-_Shattered_Masks"
+release_notes = "https://wiki.dereth.network/wiki/Announcements_-_2013/10_-_Shattered_Masks#Release_Notes"
+release_notes_original = "https://www.asheronscall.com/en/content/october-2013-release-notes"
+portal_dat_images = "https://wiki.dereth.network/wiki/Shattered_Masks#Portal.dat"
+confidence = "bracketed"
+portal = { confidence = "bracketed", iteration_min = 1498, iteration_max = 1539 }
+cell = { confidence = "bracketed", iteration_min = 482, iteration_max = 488 }
+local_English = { confidence = "bracketed", iteration_min = 493, iteration_max = 499 }
+highres = { confidence = "bracketed", iteration_min = 425, iteration_max = 497 }
+observed = []
+notes = [
+  "The wiki's patch table says 2013-10-13; the patch page's own patch date, 2013-10-08, is used.",
+  "The patch page writes the year as 2103.",
+]
+
+[[patch]]
+id = "2013-11-fowl-play"
+name = "Fowl Play"
+date = "2013-11-12"
+window_end = "2013-12-10"
+status = "empty"
+wiki = "https://wiki.dereth.network/wiki/Fowl_Play"
+announcements = "https://wiki.dereth.network/wiki/Announcements_-_2013/11_-_Fowl_Play"
+release_notes = "https://wiki.dereth.network/wiki/Announcements_-_2013/11_-_Fowl_Play#Release_Notes"
+release_notes_original = "https://www.asheronscall.com/en/content/november-2013-release-notes"
+portal_dat_images = "https://wiki.dereth.network/wiki/Fowl_Play#Portal.dat"
+confidence = "bracketed"
+portal = { confidence = "exact", iteration = 1539 }
+cell = { confidence = "bracketed", iteration_min = 482, iteration_max = 488 }
+local_English = { confidence = "bracketed", iteration_min = 493, iteration_max = 499 }
+highres = { confidence = "bracketed", iteration_min = 425, iteration_max = 497 }
+observed = [
+  { dat = "portal", iteration = 1539, captured = "2013-12-01", source = "accpp client_portal.dat/2013-12-01 (893952kb)" },
+]
+
+[[patch]]
+id = "2013-12-the-holiday-rush"
+name = "The Holiday Rush"
+date = "2013-12-10"
+window_end = "2014-01-21"
+status = "empty"
+wiki = "https://wiki.dereth.network/wiki/The_Holiday_Rush"
+announcements = "https://wiki.dereth.network/wiki/Announcements_-_2013/12_-_The_Holiday_Rush"
+release_notes = "https://wiki.dereth.network/wiki/Announcements_-_2013/12_-_The_Holiday_Rush#Release_Notes"
+release_notes_original = "https://www.asheronscall.com/en/content/december-2013-release-notes"
+portal_dat_images = "https://wiki.dereth.network/wiki/The_Holiday_Rush#Portal.dat"
+confidence = "bracketed"
+portal = { confidence = "bracketed", iteration_min = 1539, iteration_max = 2072 }
+cell = { confidence = "exact", iteration = 488 }
+local_English = { confidence = "exact", iteration = 499 }
+highres = { confidence = "bracketed", iteration_min = 425, iteration_max = 497 }
+observed = [
+  { dat = "cell", iteration = 488, captured = "2014-01-09", source = "accpp client_cell_1.dat/2014-01-09 (371440)" },
+  { dat = "local_English", iteration = 499, captured = "2014-01-09", source = "accpp client_local_English.dat/2014-01-09 (1024kb)" },
+]
+
+[[patch]]
+id = "2014-01-forces-of-nature"
+name = "Forces of Nature"
+date = "2014-01-21"
+window_end = "2014-03-04"
+status = "empty"
+wiki = "https://wiki.dereth.network/wiki/Forces_of_Nature"
+announcements = "https://wiki.dereth.network/wiki/Announcements_-_2014/01_-_Forces_of_Nature"
+release_notes = "https://wiki.dereth.network/wiki/Announcements_-_2014/01_-_Forces_of_Nature#Release_Notes"
+release_notes_original = "https://www.asheronscall.com/en/content/january-2014-update-forces-nature-release-notes"
+portal_dat_images = "https://wiki.dereth.network/wiki/Forces_of_Nature#Portal.dat"
+confidence = "bracketed"
+portal = { confidence = "bracketed", iteration_min = 1539, iteration_max = 2072 }
+cell = { confidence = "bracketed", iteration_min = 488, iteration_max = 982 }
+local_English = { confidence = "bracketed", iteration_min = 499, iteration_max = 994 }
+highres = { confidence = "bracketed", iteration_min = 425, iteration_max = 497 }
+observed = []
+
+[[patch]]
+id = "2014-03-spring-2014"
+name = "Spring 2014"
+date = "2014-03-04"
+window_end = "2014-05-08"
+status = "empty"
+wiki_table_date = "2014-04-04"
+wiki = "https://wiki.dereth.network/wiki/Spring_2014"
+announcements = "https://wiki.dereth.network/wiki/Announcements_-_2014/02_-_Spring_2014"
+release_notes = "https://wiki.dereth.network/wiki/Announcements_-_2014/02_-_Spring_2014#Release_Notes"
+release_notes_original = "https://asheronscall.com/en/content/sprin-2014-update-release-notes"
+portal_dat_images = "https://wiki.dereth.network/wiki/Spring_2014#Portal.dat"
+confidence = "bracketed"
+portal = { confidence = "bracketed", iteration_min = 1539, iteration_max = 2072 }
+cell = { confidence = "bracketed", iteration_min = 488, iteration_max = 982 }
+local_English = { confidence = "bracketed", iteration_min = 499, iteration_max = 994 }
+highres = { confidence = "bracketed", iteration_min = 425, iteration_max = 497 }
+observed = []
+notes = [
+  "The wiki's patch table says 2014-04-04; the patch page's own patch date, 2014-03-04, is used.",
+  "The March Patch of 2014-03-26 is in this layer: the wiki lists it as a patch page but not in its table.",
+]
+
+[[patch]]
+id = "2014-05-may-patch"
+name = "May Patch"
+date = "2014-05-08"
+window_end = "2017-01-31"
+status = "checkpoint-planned"
+checkpoint = "ACE-World-16PY-Patches"
+wiki = "https://wiki.dereth.network/wiki/May_Patch"
+release_notes = "https://wiki.dereth.network/wiki/May_Patch#Release_Notes"
+game_of = "2017-01-31"
+hotfixes = [
+  { date = "2015-05-14", wiki = "https://wiki.dereth.network/wiki/May_2015_Hotfix", client = "00.00.11.6067" },
+  { date = "2015-06-12", wiki = "https://wiki.dereth.network/wiki/June_2015_Hotfix", client = "00.00.11.6096" },
+]
+confidence = "exact"
+portal = { confidence = "exact", iteration = 2072 }
+cell = { confidence = "exact", iteration = 982 }
+local_English = { confidence = "exact", iteration = 994 }
+highres = { confidence = "exact", iteration = 497 }
+observed = [
+  { dat = "cell", iteration = 982, captured = "2017-01-27", source = "accpp client_cell_1.dat/2017-01-27 (338944kb)" },
+  { dat = "cell", iteration = 982, captured = "2017-01-31", source = "install 00.00.11.6096", note = "the final install, in use until the shutdown" },
+  { dat = "highres", iteration = 497, captured = "2017-01-31", source = "install 00.00.11.6096", note = "the final install, in use until the shutdown" },
+  { dat = "local_English", iteration = 994, captured = "2017-01-31", source = "install 00.00.11.6096", note = "the final install, in use until the shutdown" },
+  { dat = "portal", iteration = 2072, captured = "2017-01-31", source = "install 00.00.11.6096", note = "the final install, in use until the shutdown" },
+  { dat = "portal", iteration = 2043, captured = "2017-02-18", source = "accpp client_portal.dat/2017-02-18 (905216kb) (Winter Enabled)", excluded = "taken after the shutdown with iteration 2043, behind the closing 2072: a copy left unpatched, so its date says nothing" },
+  { dat = "portal", iteration = 2072, captured = "2017-12-27", source = "accpp client_portal.dat/2017-12-27 (905216kb) (Winter Islands)", note = "taken after the shutdown; the closing state" },
+]
+notes = [
+  "The game at the shutdown on 2017-01-31: the May 2014 content plus the hotfixes of 2015-05-14 and 2015-06-12. No content patch shipped after May 2014.",
+  "The wiki's page for the 2015-05-14 hotfix gives its year as 2014; its downtime notice (Thursday, May 14th), the 2015 news archive and its client build, 00.00.11.6067 of 2015-05-14, date it 2015.",
+  "Its iterations here are the final ones, and patch.toml sets portal 2072 and cell 982.",
+]
+
+# Captures no window holds: from before launch, or with no date.
+[[unplaced]]
+dat = "cell"
+iteration = 67
+captured = "1999-10-09"
+source = "accpp cell.dat/1999-10-09 (44032kb) (Retail CD)"
+note = "before the base's day: a lower bound for it"
+
+[[unplaced]]
+dat = "portal"
+iteration = 102
+captured = "1999-10-09"
+source = "accpp portal.dat/1999-10-09 (97280kb) (Retail CD)"
+note = "before the base's day: a lower bound for it"
+
+[[unplaced]]
+dat = "cell"
+iteration = 70
+captured = "1999-10-31"
+source = "accpp cell.dat/1999-10-31 (39936kb) (End of Beta - Fire In The Sky) (Iteration 70 - 91.52%)"
+complete = 91.52
+note = "before the base's day: a lower bound for it"
+
+[[unplaced]]
+dat = "portal"
+iteration = 105
+captured = "1999-10-31"
+source = "accpp portal.dat/1999-10-31 (97280kb)"
+note = "before the base's day: a lower bound for it"
+
+[[unplaced]]
+dat = "cell"
+iteration = 4
+captured = "2005-06-02"
+source = "accpp client_cell_1.dat/2005-06-02 (247808kb) (Complete)"
+complete = 100
+note = "the new file format, before Throne of Destiny went live: a lower bound for it"
+
+[[unplaced]]
+dat = "highres"
+iteration = 4
+captured = "2005-06-02"
+source = "accpp client_highres.dat/2005-06-02 (119808kb)"
+note = "the new file format, before Throne of Destiny went live: a lower bound for it"
+
+[[unplaced]]
+dat = "portal"
+iteration = 4
+captured = "2005-06-02"
+source = "accpp client_portal.dat/2005-06-02 (474112kb)"
+note = "the new file format, before Throne of Destiny went live: a lower bound for it"
+
+[[unplaced]]
+dat = "cell"
+iteration = 411
+captured = ""
+source = "unlabeled cell file"
+note = "no capture date"

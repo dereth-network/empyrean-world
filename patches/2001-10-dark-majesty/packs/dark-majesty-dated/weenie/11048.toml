@@ -1,0 +1,538 @@
+[[weenie]]
+class = 11048
+class_name = "olthoiqueenmaraedynamic-xp"
+type = "Creature"
+prov = { from = "source", source = "ACE-World-16PY", revision = "v0.8.8", note = "dated by wcid, window 2001-10-dark-majesty: confidence one-patch" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 1
+ItemsCapacity = -1
+ContainersCapacity = -1
+Mass = 8000
+ItemUseable = 1
+Level = 200
+ArmorType = 0
+CombatMode = 2
+TargetingTactic = 13
+FriendType = 35
+MaxGeneratedObjects = 1
+InitGeneratedObjects = 1
+PhysicsState = 1032
+GeneratorDestructionType = 3
+ShowableOnRadar = 2
+AiOptions = 1
+XpOverride = 750000
+
+[weenie.bool]
+Stuck = true
+IgnoreCollisions = false
+ReportCollisions = true
+Ethereal = false
+
+[weenie.float]
+HeartbeatInterval = 5.0
+HeartbeatTimestamp = 0.0
+HealthRate = 25.0
+StaminaRate = 100.0
+ManaRate = 2.0
+ArmorModVsSlash = 1.1
+ArmorModVsPierce = 0.8
+ArmorModVsBludgeon = 0.8
+ArmorModVsCold = 1.0
+ArmorModVsFire = 1.1
+ArmorModVsAcid = 1.1
+ArmorModVsElectric = 1.0
+VisualAwarenessRange = 24.0
+PowerupTime = 1.0
+ChargeSpeed = 1.0
+DefaultScale = 1.5
+RegenerationInterval = 300.0
+GeneratorRadius = 5.0
+ResistSlash = 0.5
+ResistPierce = 0.7
+ResistBludgeon = 0.7
+ResistFire = 0.5
+ResistCold = 0.7
+ResistAcid = 0.3
+ResistElectric = 0.45
+ResistHealthBoost = 1.0
+ResistStaminaDrain = 0.0
+ResistStaminaBoost = 1.0
+ResistManaDrain = 0.0
+ResistManaBoost = 1.0
+ObviousRadarRange = 10.0
+FocusedProbability = 0.6
+ResistHealthDrain = 0.0
+IgnoreShield = 1.0
+
+[weenie.string]
+Name = "Olthoi Queen"
+
+[weenie.did]
+Setup = 0x02000AAD
+MotionTable = 0x090000BF
+SoundTable = 0x2000007D
+CombatTable = 0x30000033
+Icon = 0x060010E7
+PhysicsEffectTable = 0x34000093
+PhysicsScript = 0x00000056
+
+[weenie.attribute]
+Strength = { init_level = 1000 }
+Endurance = { init_level = 1000 }
+Quickness = { init_level = 600 }
+Coordination = { init_level = 600 }
+Focus = { init_level = 1000 }
+Self = { init_level = 1000 }
+
+[weenie.vital]
+MaxHealth = { init_level = 14500, current_level = 15000 }
+MaxStamina = { init_level = 3000, current_level = 4000 }
+MaxMana = { init_level = 10, current_level = 1010 }
+
+[weenie.skill]
+MeleeDefense = { sac = 3, init_level = 120, last_used_time = 714.6238833456742 }
+MissileDefense = { sac = 3, init_level = 280, last_used_time = 714.6238833456742 }
+UnarmedCombat = { sac = 3, init_level = 50, last_used_time = 714.6238833456742 }
+MagicDefense = { sac = 3, init_level = 120, last_used_time = 714.6238833456742 }
+Deception = { sac = 3, init_level = 20, last_used_time = 714.6238833456742 }
+Jump = { sac = 3, init_level = 200, last_used_time = 714.6238833456742 }
+Run = { sac = 3, init_level = 50, last_used_time = 714.6238833456742 }
+
+[weenie.body_part]
+Head = { d_type = 2, d_val = 300, d_var = 0.75, base_armor = 700, armor_vs_slash = 770, armor_vs_pierce = 560, armor_vs_bludgeon = 560, armor_vs_cold = 700, armor_vs_fire = 770, armor_vs_acid = 770, armor_vs_electric = 700, bh = 1, hlf = 0.1, hrf = 0.1, hlb = 0.1, hrb = 0.1 }
+Torso = { d_type = 4, d_val = 5, base_armor = 700, armor_vs_slash = 770, armor_vs_pierce = 560, armor_vs_bludgeon = 560, armor_vs_cold = 700, armor_vs_fire = 770, armor_vs_acid = 770, armor_vs_electric = 700, bh = 2, hlf = 0.45, mlf = 0.2, llf = 0.35, hrf = 0.45, mrf = 0.2, lrf = 0.35, hlb = 0.45, mlb = 0.2, llb = 0.35, hrb = 0.45, mrb = 0.2, lrb = 0.35 }
+Tail = { d_type = 4, d_val = 300, d_var = 0.75, base_armor = 700, armor_vs_slash = 770, armor_vs_pierce = 560, armor_vs_bludgeon = 560, armor_vs_cold = 700, armor_vs_fire = 770, armor_vs_acid = 770, armor_vs_electric = 700, bh = 3, mlf = 0.2, llf = 0.2, mrf = 0.2, lrf = 0.2, mlb = 0.2, llb = 0.2, mrb = 0.2, lrb = 0.2 }
+Arm = { d_type = 1, d_val = 300, d_var = 0.75, base_armor = 700, armor_vs_slash = 770, armor_vs_pierce = 560, armor_vs_bludgeon = 560, armor_vs_cold = 700, armor_vs_fire = 770, armor_vs_acid = 770, armor_vs_electric = 700, bh = 2, mlf = 0.2, llf = 0.1, mrf = 0.2, lrf = 0.1, mlb = 0.2, llb = 0.1, mrb = 0.2, lrb = 0.1 }
+Leg = { d_type = 1, d_val = 15, base_armor = 700, armor_vs_slash = 770, armor_vs_pierce = 560, armor_vs_bludgeon = 560, armor_vs_cold = 700, armor_vs_fire = 770, armor_vs_acid = 770, armor_vs_electric = 700, bh = 3, mlf = 0.2, llf = 0.35, mrf = 0.2, lrf = 0.35, mlb = 0.2, llb = 0.35, mrb = 0.2, lrb = 0.35 }
+Claw = { d_type = 1, d_val = 300, d_var = 0.75, base_armor = 700, armor_vs_slash = 770, armor_vs_pierce = 560, armor_vs_bludgeon = 560, armor_vs_cold = 700, armor_vs_fire = 770, armor_vs_acid = 770, armor_vs_electric = 700, bh = 2, hlf = 0.45, mlf = 0.2, hrf = 0.45, mrf = 0.2, hlb = 0.45, mlb = 0.2, hrb = 0.45, mrb = 0.2 }
+Breath = { d_type = 32, d_val = 200, d_var = 0.5 }
+
+[[weenie.create_list]]
+destination_type = 1
+weenie_class_id = 11150
+stack_size = 1
+
+[[weenie.create_list]]
+destination_type = 8
+weenie_class_id = 11140
+stack_size = 8
+shade = 0.87
+
+[[weenie.emote]]
+category = "Death"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "StampQuest"
+extent = 1.0
+message = "InvasionQuest08"
+
+[[weenie.emote.action]]
+type = "WorldBroadcast"
+order = 1
+extent = 1.0
+message = "In the darkest depths of Marescent Plateau on far Marae Lassel, the party of the bold %s has slain the young queen of the island's Olthoi brood! As one, the Olthoi swarms recoil from her final burst of terror, and slowly begin to withdraw back into their hives."
+
+[[weenie.emote.action]]
+type = "StartEvent"
+order = 2
+extent = 1.0
+message = "MenhirDrummerN"
+
+[[weenie.emote.action]]
+type = "StopEvent"
+order = 3
+extent = 1.0
+message = "TumerokLeaderWar"
+
+[[weenie.emote.action]]
+type = "StartEvent"
+order = 4
+extent = 1.0
+message = "TumerokLeaderPeace"
+
+[[weenie.emote.action]]
+type = "StopEvent"
+order = 5
+extent = 1.0
+message = "MenhirBrokenN"
+
+[[weenie.emote.action]]
+type = "StartEvent"
+order = 6
+extent = 1.0
+message = "MenhirIntactN"
+
+[[weenie.emote.action]]
+type = "StopEvent"
+order = 7
+extent = 1.0
+message = "MenhirBrokenNE"
+
+[[weenie.emote.action]]
+type = "StartEvent"
+order = 8
+extent = 1.0
+message = "MenhirIntactNE"
+
+[[weenie.emote.action]]
+type = "StopEvent"
+order = 9
+extent = 1.0
+message = "MenhirBrokenSE"
+
+[[weenie.emote.action]]
+type = "StartEvent"
+order = 10
+extent = 1.0
+message = "MenhirIntactSE"
+
+[[weenie.emote.action]]
+type = "StopEvent"
+order = 11
+extent = 1.0
+message = "MenhirBrokenSW"
+
+[[weenie.emote.action]]
+type = "StartEvent"
+order = 12
+extent = 1.0
+message = "MenhirIntactSW"
+
+[[weenie.emote.action]]
+type = "StopEvent"
+order = 13
+extent = 1.0
+message = "MenhirBrokenNW"
+
+[[weenie.emote.action]]
+type = "StartEvent"
+order = 14
+extent = 1.0
+message = "MenhirIntactNW"
+
+[[weenie.emote.action]]
+type = "StopEvent"
+order = 15
+extent = 1.0
+message = "RoyalGuard"
+
+[[weenie.emote.action]]
+type = "StopEvent"
+order = 16
+extent = 1.0
+message = "BroodNobleHive"
+
+[[weenie.emote.action]]
+type = "StopEvent"
+order = 17
+extent = 1.0
+message = "NorthLocalInvasion"
+
+[[weenie.emote.action]]
+type = "StopEvent"
+order = 18
+extent = 1.0
+message = "NorthFullInvasion"
+
+[[weenie.emote.action]]
+type = "StopEvent"
+order = 19
+extent = 1.0
+message = "NorthSwarmA"
+
+[[weenie.emote.action]]
+type = "StopEvent"
+order = 20
+extent = 1.0
+message = "NorthSwarmB"
+
+[[weenie.emote.action]]
+type = "StopEvent"
+order = 21
+extent = 1.0
+message = "NorthSwarmC"
+
+[[weenie.emote.action]]
+type = "StartEvent"
+order = 22
+extent = 1.0
+message = "NorthPeace"
+
+[[weenie.emote.action]]
+type = "StopEvent"
+order = 23
+extent = 1.0
+message = "NorthEastLocalInvasion"
+
+[[weenie.emote.action]]
+type = "StopEvent"
+order = 24
+extent = 1.0
+message = "NorthEastFullInvasion"
+
+[[weenie.emote.action]]
+type = "StopEvent"
+order = 25
+extent = 1.0
+message = "NorthEastSwarmA"
+
+[[weenie.emote.action]]
+type = "StopEvent"
+order = 26
+extent = 1.0
+message = "NorthEastSwarmB"
+
+[[weenie.emote.action]]
+type = "StopEvent"
+order = 27
+extent = 1.0
+message = "NorthEastSwarmC"
+
+[[weenie.emote.action]]
+type = "StartEvent"
+order = 28
+extent = 1.0
+message = "NorthEastPeace"
+
+[[weenie.emote.action]]
+type = "StopEvent"
+order = 29
+extent = 1.0
+message = "SouthEastLocalInvasion"
+
+[[weenie.emote.action]]
+type = "StopEvent"
+order = 30
+extent = 1.0
+message = "SouthEastFullInvasion"
+
+[[weenie.emote.action]]
+type = "StopEvent"
+order = 31
+extent = 1.0
+message = "SouthEastSwarmA"
+
+[[weenie.emote.action]]
+type = "StopEvent"
+order = 32
+extent = 1.0
+message = "SouthEastSwarmB"
+
+[[weenie.emote.action]]
+type = "StopEvent"
+order = 33
+extent = 1.0
+message = "SouthEastSwarmC"
+
+[[weenie.emote.action]]
+type = "StartEvent"
+order = 34
+extent = 1.0
+message = "SouthEastPeace"
+
+[[weenie.emote.action]]
+type = "StopEvent"
+order = 35
+extent = 1.0
+message = "SouthWestLocalInvasion"
+
+[[weenie.emote.action]]
+type = "StopEvent"
+order = 36
+extent = 1.0
+message = "SouthWestFullInvasion"
+
+[[weenie.emote.action]]
+type = "StopEvent"
+order = 37
+extent = 1.0
+message = "SouthWestSwarmA"
+
+[[weenie.emote.action]]
+type = "StopEvent"
+order = 38
+extent = 1.0
+message = "SouthWestSwarmB"
+
+[[weenie.emote.action]]
+type = "StopEvent"
+order = 39
+extent = 1.0
+message = "SouthWestSwarmC"
+
+[[weenie.emote.action]]
+type = "StartEvent"
+order = 40
+extent = 1.0
+message = "SouthWestPeace"
+
+[[weenie.emote.action]]
+type = "StopEvent"
+order = 41
+extent = 1.0
+message = "NorthWestLocalInvasion"
+
+[[weenie.emote.action]]
+type = "StopEvent"
+order = 42
+extent = 1.0
+message = "NorthWestFullInvasion"
+
+[[weenie.emote.action]]
+type = "StopEvent"
+order = 43
+extent = 1.0
+message = "NorthWestSwarmA"
+
+[[weenie.emote.action]]
+type = "StopEvent"
+order = 44
+extent = 1.0
+message = "NorthWestSwarmB"
+
+[[weenie.emote.action]]
+type = "StopEvent"
+order = 45
+extent = 1.0
+message = "NorthWestSwarmC"
+
+[[weenie.emote.action]]
+type = "StartEvent"
+order = 46
+extent = 1.0
+message = "NorthWestPeace"
+
+[[weenie.emote.action]]
+type = "StopEvent"
+order = 47
+extent = 1.0
+message = "Dires1FullInvasion"
+
+[[weenie.emote.action]]
+type = "StopEvent"
+order = 48
+extent = 1.0
+message = "Dires1SwarmA"
+
+[[weenie.emote.action]]
+type = "StopEvent"
+order = 49
+extent = 1.0
+message = "Dires1SwarmB"
+
+[[weenie.emote.action]]
+type = "StopEvent"
+order = 50
+extent = 1.0
+message = "Dires1SwarmC"
+
+[[weenie.emote.action]]
+type = "StopEvent"
+order = 51
+extent = 1.0
+message = "Dires2FullInvasion"
+
+[[weenie.emote.action]]
+type = "StopEvent"
+order = 52
+extent = 1.0
+message = "Dires2SwarmA"
+
+[[weenie.emote.action]]
+type = "StopEvent"
+order = 53
+extent = 1.0
+message = "Dires2SwarmB"
+
+[[weenie.emote.action]]
+type = "StopEvent"
+order = 54
+extent = 1.0
+message = "Dires2SwarmC"
+
+[[weenie.emote.action]]
+type = "StopEvent"
+order = 55
+extent = 1.0
+message = "Dires3FullInvasion"
+
+[[weenie.emote.action]]
+type = "StopEvent"
+order = 56
+extent = 1.0
+message = "Dires3SwarmA"
+
+[[weenie.emote.action]]
+type = "StopEvent"
+order = 57
+extent = 1.0
+message = "Dires3SwarmB"
+
+[[weenie.emote.action]]
+type = "StopEvent"
+order = 58
+extent = 1.0
+message = "Dires3SwarmC"
+
+[[weenie.emote.action]]
+type = "StopEvent"
+order = 59
+extent = 1.0
+message = "EvisceratorSprayer"
+
+[[weenie.emote.action]]
+type = "StopEvent"
+order = 60
+extent = 1.0
+message = "QueenMaraeDynamic"
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.15
+style = 0x8000003C
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000051
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.15
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000051
+
+[[weenie.event_filter]]
+event = 94
+
+[[weenie.event_filter]]
+event = 414
+
+[[weenie.generator]]
+probability = -1.0
+weenie_class_id = 11156
+delay = 450.0
+init_create = 1
+max_create = 1
+when_create = 1
+where_create = 4
+stack_size = -1
+palette_id = 0
+shade = 0.0
+obj_cell_id = 0x00000000
+origin_x = 0.0
+origin_y = -4.0
+origin_z = 0.0
+angles_w = -0.707107
+angles_x = 0.0
+angles_y = 0.0
+angles_z = -0.707107

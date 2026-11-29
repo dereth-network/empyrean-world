@@ -1,0 +1,155 @@
+[[weenie]]
+class = 1626
+class_name = "ratsilver"
+type = "Creature"
+
+[weenie.int]
+ItemType = 16
+CreatureType = 10
+PaletteTemplate = 53
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 1
+Level = 26
+ArmorType = 0
+CombatMode = 2
+TargetingTactic = 3
+PhysicsState = 1032
+ShowableOnRadar = 2
+
+[weenie.bool]
+Stuck = true
+IgnoreCollisions = false
+ReportCollisions = true
+Ethereal = false
+
+[weenie.float]
+HeartbeatInterval = 5.0
+HeartbeatTimestamp = 0.0
+HealthRate = 0.4
+StaminaRate = 5.0
+ManaRate = 2.0
+Shade = 0.5
+ArmorModVsSlash = 0.4
+ArmorModVsPierce = 0.4
+ArmorModVsBludgeon = 0.8
+ArmorModVsCold = 0.12
+ArmorModVsFire = 0.7
+ArmorModVsAcid = 0.12
+ArmorModVsElectric = 0.8
+VisualAwarenessRange = 22.0
+PowerupTime = 2.0
+ChargeSpeed = 1.0
+DefaultScale = 3.0
+ResistSlash = 0.75
+ResistPierce = 0.75
+ResistBludgeon = 1.0
+ResistFire = 1.0
+ResistCold = 0.58
+ResistAcid = 0.58
+ResistElectric = 1.0
+ResistHealthBoost = 1.0
+ResistStaminaDrain = 1.0
+ResistStaminaBoost = 1.0
+ResistManaDrain = 1.0
+ResistManaBoost = 1.0
+ObviousRadarRange = 10.0
+FocusedProbability = 0.6
+ResistHealthDrain = 1.0
+
+[weenie.string]
+Name = "Silver Rat"
+
+[weenie.did]
+Setup = 0x0200003D
+MotionTable = 0x0900000E
+SoundTable = 0x2000000F
+CombatTable = 0x30000013
+PaletteBase = 0x040001B4
+ClothingBase = 0x10000063
+Icon = 0x0600103B
+PhysicsEffectTable = 0x34000023
+PhysicsScript = 0x00000056
+DeathTreasureType = 0x00002D6A
+
+[weenie.attribute]
+Strength = { init_level = 100 }
+Endurance = { init_level = 120 }
+Quickness = { init_level = 190 }
+Coordination = { init_level = 250 }
+Focus = { init_level = 100 }
+Self = { init_level = 100 }
+
+[weenie.vital]
+MaxHealth = { init_level = 30, current_level = 90 }
+MaxStamina = { current_level = 120 }
+MaxMana = { current_level = 100 }
+
+[weenie.skill]
+MeleeDefense = { sac = 3, init_level = 100, last_used_time = 310.043539804843 }
+MissileDefense = { sac = 3, init_level = 179, last_used_time = 310.043539804843 }
+UnarmedCombat = { sac = 3, init_level = 110, last_used_time = 310.043539804843 }
+MagicDefense = { sac = 3, init_level = 143, last_used_time = 310.043539804843 }
+Deception = { sac = 2, init_level = 100, last_used_time = 310.043539804843 }
+Jump = { sac = 2, init_level = 45, last_used_time = 310.043539804843 }
+Run = { sac = 2, init_level = 300, last_used_time = 310.043539804843 }
+
+[weenie.body_part]
+Head = { d_type = 2, d_val = 2, d_var = 0.75, base_armor = 45, bh = 1, hlf = 0.33, mlf = 0.4, hrf = 0.33, mrf = 0.4, hlb = 0.33, mlb = 0.4, hrb = 0.33, mrb = 0.4 }
+Torso = { d_type = 4, d_val = 4, d_var = 0.75, base_armor = 40, bh = 2, hlf = 0.67, mlf = 0.4, llf = 0.75, hrf = 0.67, mrf = 0.4, lrf = 0.75, hlb = 0.67, mlb = 0.4, llb = 0.75, hrb = 0.67, mrb = 0.4, lrb = 0.75 }
+Tail = { d_type = 4, base_armor = 20, bh = 3, mlf = 0.2, llf = 0.25, mrf = 0.2, lrf = 0.25, mlb = 0.2, llb = 0.25, mrb = 0.2, lrb = 0.25 }
+Breath = { d_type = 32, d_val = 25, d_var = 0.5 }
+
+[[weenie.create_list]]
+destination_type = 9
+shade = 0.99
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.1
+style = 0x8000003C
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000051
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.175
+style = 0x8000003C
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000052
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.1
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000051
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.175
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000052
+
+[[weenie.event_filter]]
+event = 414
+
+[[weenie.event_filter]]
+event = 94

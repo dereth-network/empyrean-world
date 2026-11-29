@@ -1,0 +1,706 @@
+[[weenie]]
+class = 25493
+class_name = "renegadegarrisonguard"
+type = "Creature"
+prov = { from = "source", source = "ACE-World-16PY", revision = "v0.8.8", note = "named in the notes of 2003-10-reign-of-terror (listed as new)" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 70
+PaletteTemplate = 21
+ItemsCapacity = -1
+ContainersCapacity = -1
+Mass = 120
+ItemUseable = 32
+Level = 50
+ArmorType = 0
+PhysicsState = 6292504
+RadarBlipColor = 8
+Active = 1
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+XpOverride = 2394
+
+[weenie.bool]
+Stuck = true
+AllowGive = true
+ReportCollisions = true
+Ethereal = false
+Attackable = false
+ReportCollisionsAsEnvironment = true
+AllowEdgeSlide = true
+AiImmobile = true
+
+[weenie.float]
+HeartbeatInterval = 5.0
+HeartbeatTimestamp = 0.0
+HealthRate = 0.7
+StaminaRate = 4.0
+ManaRate = 2.0
+ResetInterval = 300.0
+Shade = 0.2
+ArmorModVsSlash = 0.57
+ArmorModVsPierce = 0.57
+ArmorModVsBludgeon = 0.57
+ArmorModVsCold = 0.36
+ArmorModVsFire = 0.17
+ArmorModVsAcid = 0.86
+ArmorModVsElectric = 0.8
+DefaultScale = 0.9
+UseRadius = 3.0
+ResistSlash = 1.0
+ResistPierce = 1.0
+ResistBludgeon = 1.0
+ResistFire = 1.0
+ResistCold = 1.0
+ResistAcid = 1.0
+ResistElectric = 1.0
+ResistHealthBoost = 1.0
+ResistStaminaDrain = 1.0
+ResistStaminaBoost = 1.0
+ResistManaDrain = 1.0
+ResistManaBoost = 1.0
+ObviousRadarRange = 10.0
+ResistHealthDrain = 1.0
+
+[weenie.string]
+Name = "Sergeant Maloth"
+Template = "Gotrok Sergeant"
+
+[weenie.did]
+Setup = 0x02000A0B
+MotionTable = 0x09000006
+SoundTable = 0x2000000A
+CombatTable = 0x30000003
+PaletteBase = 0x040010C6
+ClothingBase = 0x100002B9
+Icon = 0x06001037
+PhysicsEffectTable = 0x3400001E
+
+[weenie.iid]
+ActivationTarget = 0x7604902E
+
+[weenie.attribute]
+Strength = { init_level = 260 }
+Endurance = { init_level = 210 }
+Quickness = { init_level = 130 }
+Coordination = { init_level = 125 }
+Focus = { init_level = 110 }
+Self = { init_level = 150 }
+
+[weenie.vital]
+MaxHealth = { init_level = 110, current_level = 215 }
+MaxStamina = { init_level = 160, current_level = 370 }
+MaxMana = { current_level = 150 }
+
+[weenie.skill]
+Axe = { sac = 3, init_level = 1, last_used_time = 1632.9871340073166 }
+Mace = { sac = 3, init_level = 1, last_used_time = 1632.9871340073166 }
+UnarmedCombat = { sac = 3, init_level = 1, last_used_time = 1632.9871340073166 }
+
+[weenie.body_part]
+Head = { d_type = 4, d_val = 2, d_var = 0.3, base_armor = 145, armor_vs_slash = 83, armor_vs_pierce = 83, armor_vs_bludgeon = 83, armor_vs_cold = 52, armor_vs_fire = 25, armor_vs_acid = 125, armor_vs_electric = 116, bh = 1, hlf = 0.33, hrf = 0.33, hlb = 0.33, hrb = 0.33 }
+Chest = { d_type = 4, d_val = 40, d_var = 0.3, base_armor = 155, armor_vs_slash = 88, armor_vs_pierce = 88, armor_vs_bludgeon = 88, armor_vs_cold = 56, armor_vs_fire = 26, armor_vs_acid = 133, armor_vs_electric = 124, bh = 2, hlf = 0.44, mlf = 0.17, hrf = 0.44, mrf = 0.17, hlb = 0.44, mlb = 0.17, hrb = 0.44, mrb = 0.17 }
+Abdomen = { d_type = 4, d_val = 2, d_var = 0.3, base_armor = 155, armor_vs_slash = 88, armor_vs_pierce = 88, armor_vs_bludgeon = 88, armor_vs_cold = 56, armor_vs_fire = 26, armor_vs_acid = 133, armor_vs_electric = 124, bh = 3, mlf = 0.17, mrf = 0.17, mlb = 0.17, mrb = 0.17 }
+UpperArm = { d_type = 4, d_val = 2, d_var = 0.3, base_armor = 140, armor_vs_slash = 80, armor_vs_pierce = 80, armor_vs_bludgeon = 80, armor_vs_cold = 50, armor_vs_fire = 24, armor_vs_acid = 120, armor_vs_electric = 112, bh = 1, hlf = 0.23, mlf = 0.03, hrf = 0.23, mrf = 0.03, hlb = 0.23, mlb = 0.03, hrb = 0.23, mrb = 0.03 }
+LowerArm = { d_type = 4, d_val = 2, d_var = 0.3, base_armor = 155, armor_vs_slash = 88, armor_vs_pierce = 88, armor_vs_bludgeon = 88, armor_vs_cold = 56, armor_vs_fire = 26, armor_vs_acid = 133, armor_vs_electric = 124, bh = 2, mlf = 0.3, mrf = 0.3, mlb = 0.3, mrb = 0.3 }
+Hand = { d_type = 4, d_val = 20, d_var = 0.75, base_armor = 140, armor_vs_slash = 80, armor_vs_pierce = 80, armor_vs_bludgeon = 80, armor_vs_cold = 50, armor_vs_fire = 24, armor_vs_acid = 120, armor_vs_electric = 112, bh = 2, mlf = 0.2, mrf = 0.2, mlb = 0.2, mrb = 0.2 }
+UpperLeg = { d_type = 4, d_val = 2, d_var = 0.3, base_armor = 150, armor_vs_slash = 86, armor_vs_pierce = 86, armor_vs_bludgeon = 86, armor_vs_cold = 54, armor_vs_fire = 26, armor_vs_acid = 129, armor_vs_electric = 120, bh = 3, mlf = 0.13, llf = 0.18, mrf = 0.13, lrf = 0.18, mlb = 0.13, llb = 0.18, mrb = 0.13, lrb = 0.18 }
+LowerLeg = { d_type = 4, d_val = 25, d_var = 0.3, base_armor = 150, armor_vs_slash = 86, armor_vs_pierce = 86, armor_vs_bludgeon = 86, armor_vs_cold = 54, armor_vs_fire = 26, armor_vs_acid = 129, armor_vs_electric = 120, bh = 3, llf = 0.6, lrf = 0.6, llb = 0.6, lrb = 0.6 }
+Foot = { d_type = 4, d_val = 20, d_var = 0.75, base_armor = 150, armor_vs_slash = 86, armor_vs_pierce = 86, armor_vs_bludgeon = 86, armor_vs_cold = 54, armor_vs_fire = 26, armor_vs_acid = 129, armor_vs_electric = 120, bh = 3, llf = 0.22, lrf = 0.22, llb = 0.22, lrb = 0.22 }
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 25468
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+extent = 1.0
+message = "%mn flinches back at the smell coming from the jar."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "Disgusting! Keep your evil ichors to yourself!"
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 25482
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Is this your proof of having rid our garrison of the olthoi? I'm sorry that just isn't good enough."
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 25504
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Ah, so they didn't survive the journey... Put it away."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 2.0
+extent = 1.0
+message = "Remember, I never saw that letter."
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 25520
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Hah, the fool, writing down directions to our secret garrison. I'm glad he's gone, less competition for me, hahaha."
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.01
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000051
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.02
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000052
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.03
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000053
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.035
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "LocalBroadcast"
+message = "%mn's eyes glaze over and a soft snoring sound reverberates around the room."
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.085
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Turn"
+extent = 1.0
+origin_x = 0.0
+origin_y = 0.0
+origin_z = 0.0
+angles_w = -0.309017
+angles_x = 0.0
+angles_y = 0.0
+angles_z = -0.951057
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 25498
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+extent = 1.0
+message = "%mn mashes his fists in celebration."
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 2
+extent = 1.0
+motion = 0x10000051
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+delay = 2.0
+extent = 1.0
+message = "Well done! With this as proof of my defeating the Olthoi below I will garner much respect in our army. You should be rewarded for your assistance."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 4
+delay = 3.0
+extent = 1.0
+destination_type = 0
+weenie_class_id = 25477
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Give"
+order = 5
+delay = 0.5
+extent = 1.0
+destination_type = 0
+weenie_class_id = 25501
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "AwardLevelProportionalXP"
+order = 6
+delay = 0.5
+extent = 1.0
+min_64 = 0
+max_64 = 0
+display = false
+percent = 0.05
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 7
+delay = 1.0
+extent = 1.0
+message = "There, and since I'm feeling so magnanimous I will also grant you access to the garrison whenever I see you wearing your pendant. It's the only way I will recognize you."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 8
+extent = 1.0
+message = "Olthoi have a way of coming right back unless you kill them all so you may want to return to insure they have been exterminated."
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 273
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Thank you, but I prefer paper. Here, take it back."
+
+[[weenie.emote.action]]
+type = "LocalBroadcast"
+order = 2
+message = "%mn looks astonishingly like someone trying to look innocent."
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 365
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Oh, HaHa!"
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 2621
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "That might buy me some day old rice, I suppose. Thanks."
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 2622
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Say"
+order = 1
+message = "What! Are you trying to bribe me!? Well, I'll have none of that!"
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 2623
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "LocalBroadcast"
+order = 1
+message = "%mn crumples the X-note up and stuffs it into his mouth."
+
+[[weenie.emote.action]]
+type = "Say"
+order = 2
+message = "Surprisingly unsatisfying."
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 2624
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Closer..."
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 2625
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Your getting warmer..."
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 2626
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "That's almost enough to make me care."
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 2627
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "%mn swiftly reaches out and the tradenote disappears."
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 1
+extent = 1.0
+message = "Bribe"
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 20628
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "%mn swiftly reaches out and the tradenote disappears."
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 1
+extent = 1.0
+message = "Bribe"
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 20629
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "%mn swiftly reaches out and the tradenote disappears."
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 1
+extent = 1.0
+message = "Bribe"
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 20630
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "%mn swiftly reaches out and the tradenote disappears."
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 1
+extent = 1.0
+message = "Bribe"
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 22614
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "%mn whips out a sack and scoops all of the treasure into it."
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 1
+extent = 1.0
+message = "Bribe"
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 24518
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "%mn whips out a sack and scoops all of the treasure into it."
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 1
+extent = 1.0
+message = "Bribe"
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 1
+extent = 1.0
+message = "PendantRenegade"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "PendantRenegade"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "%mn glances at your pendant, looks around for witnesses and turns to the door."
+
+[[weenie.emote.action]]
+type = "Turn"
+order = 1
+extent = 1.0
+origin_x = 0.0
+origin_y = 0.0
+origin_z = 0.0
+angles_w = -0.984808
+angles_x = 0.0
+angles_y = 0.0
+angles_z = -0.173648
+
+[[weenie.emote.action]]
+type = "Activate"
+order = 2
+delay = 0.8
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 3
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 4
+extent = 1.0
+message = "Tell no one of this."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "PendantRenegade"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You shake %mn's shoulder. He seemed to be sleeping with his eyes open."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Wha! Humans! Leave now and you may yet live!"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 2
+delay = 2.0
+extent = 1.0
+message = "%mn looks you over. His eyes focus on your weapons and jewelry. He glances about the room for a moment."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+delay = 3.0
+extent = 1.0
+message = "Perhaps I was too hasty my friend."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 4
+delay = 2.0
+extent = 1.0
+message = "Many days ago, our engineers broke into an olthoi tunnel while excavating the lower sections of this garrison. We fought them, and lost all but the top level beyond this door, which I was ordered to guard until reinforcements arrive."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 5
+delay = 4.0
+extent = 1.0
+message = "Unfortunately, I have fallen on hard times and could not possibly consider jeopardizing my career by ignoring my ranking officer's orders. If only I could somehow be assured of your intentions..."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 6
+delay = 3.0
+extent = 1.0
+message = "I suppose you could bring me proof of your defeat of the olthoi below... if I had proof of their defeat, I could assure a promotion... But no, I cannot make a deal so risky without a little something to fall back on in case it were to fail."
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "Bribe"
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Say"
+order = 1
+delay = 1.0
+message = "Ah, I see that you intend to help us and that I, a loyal Gotrok, would be lax in my duties did I not allow creatures of such obvious honor to assist us in our hour of need."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 3.0
+extent = 1.0
+message = "You must not forget that I am taking a risk in allowing you entrance. Bring me back proof that you removed the olthoi menace from our garrison and I may have a small reward for you."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+delay = 3.0
+extent = 1.0
+message = "Also, my fellows within may not recognize you for the heroes that you are so be prepare to defend yourselves. If you can't handle them then you surely cannot handle the olthoi deeper down. If caught, remember to say that you got into the dungeon through portal magic."
+
+[[weenie.emote.action]]
+type = "Turn"
+order = 4
+delay = 4.0
+extent = 1.0
+origin_x = 0.0
+origin_y = 0.0
+origin_z = 0.0
+angles_w = -0.984808
+angles_x = 0.0
+angles_y = 0.0
+angles_z = -0.173648
+
+[[weenie.emote.action]]
+type = "Activate"
+order = 5
+delay = 0.8
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 6
+delay = 1.0
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 7
+extent = 1.0
+message = "Oh, If I see you again I am sure I will not recognize you. You humans all look alike to me with your pointy noses and huge ears, haha! Thus, if you require entrance you will have to pay m... I mean donate towards our rebuilding efforts again."

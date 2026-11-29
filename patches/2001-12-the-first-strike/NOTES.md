@@ -1,0 +1,11 @@
+# The First Strike
+
+The update of December 2001. It went live on 2001-12-18.
+New quests, as the wiki lists them: Bunny Slippers Quest; Sculpting a Snowman; Training Academy Quest.
+New places: Training Academy.
+
+The patch notes themselves are the original game's text, so they are linked here, not copied:
+
+- [The wiki's page for The First Strike](https://wiki.dereth.network/wiki/The_First_Strike)
+- [Announcements](https://wiki.dereth.network/wiki/Announcements_-_2001/12_-_The_First_Strike)
+- [Release notes](https://wiki.dereth.network/wiki/Announcements_-_2001/12_-_The_First_Strike#Release_Notes)

@@ -1,0 +1,134 @@
+[[weenie]]
+class = 6638
+class_name = "olthoinymphnofall"
+type = "Creature"
+prov = { from = "source", source = "ACE-World-16PY", revision = "v0.8.8", note = "dated by wcid, window 2000-03-darkness-ascendant..2000-04-thorns-of-the-hopeslayer: confidence two-patch" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 1
+PaletteTemplate = 82
+ItemsCapacity = -1
+ContainersCapacity = -1
+Mass = 8000
+ItemUseable = 1
+Level = 32
+ArmorType = 0
+CombatMode = 2
+TargetingTactic = 13
+FriendType = 35
+PhysicsState = 4195336
+ShowableOnRadar = 2
+AiOptions = 1
+XpOverride = 3525
+
+[weenie.bool]
+Stuck = true
+IgnoreCollisions = false
+ReportCollisions = true
+Ethereal = false
+AllowEdgeSlide = true
+
+[weenie.float]
+HeartbeatInterval = 5.0
+HeartbeatTimestamp = 0.0
+HealthRate = 0.35
+StaminaRate = 4.0
+ManaRate = 2.0
+Shade = 0.5
+ArmorModVsSlash = 0.9
+ArmorModVsPierce = 0.8
+ArmorModVsBludgeon = 0.7
+ArmorModVsCold = 1.0
+ArmorModVsFire = 1.0
+ArmorModVsAcid = 1.2
+ArmorModVsElectric = 1.0
+VisualAwarenessRange = 18.0
+PowerupTime = 1.0
+ChargeSpeed = 1.0
+DefaultScale = 0.8
+ResistSlash = 0.75
+ResistPierce = 1.0
+ResistBludgeon = 1.0
+ResistFire = 0.75
+ResistCold = 0.75
+ResistAcid = 0.42
+ResistElectric = 0.25
+ResistHealthBoost = 1.0
+ResistStaminaDrain = 1.0
+ResistStaminaBoost = 1.0
+ResistManaDrain = 1.0
+ResistManaBoost = 1.0
+ObviousRadarRange = 10.0
+FocusedProbability = 0.6
+ResistHealthDrain = 1.0
+
+[weenie.string]
+Name = "Olthoi Nymph"
+
+[weenie.did]
+Setup = 0x02000AAB
+MotionTable = 0x09000002
+SoundTable = 0x2000000D
+CombatTable = 0x30000001
+PaletteBase = 0x04001114
+ClothingBase = 0x100002E4
+Icon = 0x060010E7
+PhysicsEffectTable = 0x34000021
+
+[weenie.attribute]
+Strength = { init_level = 150 }
+Endurance = { init_level = 180 }
+Quickness = { init_level = 110 }
+Coordination = { init_level = 90 }
+Focus = { init_level = 80 }
+Self = { init_level = 30 }
+
+[weenie.vital]
+MaxHealth = { init_level = 25, current_level = 115 }
+MaxStamina = { init_level = 100, current_level = 280 }
+MaxMana = { current_level = 30 }
+
+[weenie.skill]
+MeleeDefense = { sac = 3, init_level = 115, last_used_time = 482.9742929407711 }
+MissileDefense = { sac = 3, init_level = 100, last_used_time = 482.9742929407711 }
+UnarmedCombat = { sac = 3, init_level = 120, last_used_time = 482.9742929407711 }
+MagicDefense = { sac = 3, init_level = 160, last_used_time = 482.9742929407711 }
+Deception = { sac = 2, init_level = 50, last_used_time = 482.9742929407711 }
+Jump = { sac = 2, init_level = 100, last_used_time = 482.9742929407711 }
+Run = { sac = 2, init_level = 45, last_used_time = 482.9742929407711 }
+
+[weenie.body_part]
+Head = { d_type = 4, base_armor = 100, armor_vs_slash = 90, armor_vs_pierce = 80, armor_vs_bludgeon = 70, armor_vs_cold = 100, armor_vs_fire = 100, armor_vs_acid = 120, armor_vs_electric = 100, bh = 1, hlf = 0.1, hrf = 0.1, hlb = 0.1, hrb = 0.1 }
+Torso = { d_type = 4, base_armor = 120, armor_vs_slash = 108, armor_vs_pierce = 96, armor_vs_bludgeon = 84, armor_vs_cold = 120, armor_vs_fire = 120, armor_vs_acid = 144, armor_vs_electric = 120, bh = 2, hlf = 0.45, mlf = 0.4, llf = 0.45, hrf = 0.45, mrf = 0.4, lrf = 0.45, hlb = 0.45, mlb = 0.4, llb = 0.45, hrb = 0.45, mrb = 0.4, lrb = 0.45 }
+Arm = { d_type = 4, d_val = 40, d_var = 0.5, base_armor = 110, armor_vs_slash = 99, armor_vs_pierce = 88, armor_vs_bludgeon = 77, armor_vs_cold = 110, armor_vs_fire = 110, armor_vs_acid = 132, armor_vs_electric = 110, bh = 2, mlf = 0.2, llf = 0.1, mrf = 0.2, lrf = 0.1, mlb = 0.2, llb = 0.1, mrb = 0.2, lrb = 0.1 }
+Leg = { d_type = 4, base_armor = 110, armor_vs_slash = 99, armor_vs_pierce = 88, armor_vs_bludgeon = 77, armor_vs_cold = 110, armor_vs_fire = 110, armor_vs_acid = 132, armor_vs_electric = 110, bh = 3, mlf = 0.2, llf = 0.45, mrf = 0.2, lrf = 0.45, mlb = 0.2, llb = 0.45, mrb = 0.2, lrb = 0.45 }
+Claw = { d_type = 2, d_val = 40, d_var = 0.12, base_armor = 90, armor_vs_slash = 81, armor_vs_pierce = 72, armor_vs_bludgeon = 63, armor_vs_cold = 90, armor_vs_fire = 90, armor_vs_acid = 108, armor_vs_electric = 90, bh = 2, hlf = 0.45, mlf = 0.2, hrf = 0.45, mrf = 0.2, hlb = 0.45, mlb = 0.2, hrb = 0.45, mrb = 0.2 }
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.15
+style = 0x8000003C
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000051
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.15
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000051
+
+[[weenie.event_filter]]
+event = 94
+
+[[weenie.event_filter]]
+event = 414

@@ -1,0 +1,70 @@
+[[weenie]]
+class = 27307
+class_name = "trapforbiddendefense7"
+type = "PressurePlate"
+prov = { from = "source", source = "ACE-World-16PY", revision = "v0.8.8", note = "dated by wcid, window 2004-05-mired-hearts: confidence one-patch" }
+
+[weenie.int]
+ItemType = 128
+EncumbranceVal = 500
+Mass = 250
+ValidLocations = 0
+ItemUseable = 1
+Value = 1000
+ActivationResponse = 2048
+PhysicsState = 1036
+ItemSpellcraft = 525
+Active = 1
+
+[weenie.bool]
+Stuck = true
+IgnoreCollisions = false
+ReportCollisions = true
+Ethereal = true
+Visibility = true
+
+[weenie.float]
+ResetInterval = 5.0
+
+[weenie.string]
+Name = "The Forbidden"
+ActivationFailure = "The stone beneath your feet moves, but nothing happens."
+
+[weenie.did]
+Setup = 0x02000450
+MotionTable = 0x09000021
+Icon = 0x060012D2
+UseSound = 0x00000095
+
+[weenie.iid]
+ActivationTarget = 0x00000000
+
+[weenie.skill]
+CreatureEnchantment = { sac = 3, init_level = 525, last_used_time = 1891.3724343306233 }
+
+[[weenie.emote]]
+category = "Activation"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "A voice booms in your mind, \"Your defenses are useless here.\""
+
+[[weenie.emote.action]]
+type = "CastSpellInstant"
+order = 1
+extent = 1.0
+spell_id = 2318
+
+[[weenie.emote.action]]
+type = "CastSpellInstant"
+order = 2
+extent = 1.0
+spell_id = 2282
+
+[[weenie.emote.action]]
+type = "CastSpellInstant"
+order = 3
+extent = 1.0
+spell_id = 2228

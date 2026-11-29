@@ -1,0 +1,247 @@
+[[weenie]]
+class = 10945
+class_name = "reedsharkhunter2-xp"
+type = "Creature"
+prov = { from = "source", source = "ACE-World-16PY", revision = "v0.8.8", note = "named in the notes of 2001-10-dark-majesty (listed as new)" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 16
+PaletteTemplate = 44
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 1
+Level = 85
+CombatMode = 2
+TargetingTactic = 13
+FriendType = 58
+PhysicsState = 1032
+ShowableOnRadar = 2
+XpOverride = 20297
+
+[weenie.bool]
+Stuck = true
+IgnoreCollisions = false
+ReportCollisions = true
+Ethereal = false
+
+[weenie.float]
+HeartbeatInterval = 5.0
+HeartbeatTimestamp = 0.0
+HealthRate = 5.0
+StaminaRate = 2.0
+ManaRate = 2.0
+Shade = 0.5
+ArmorModVsSlash = 1.0
+ArmorModVsPierce = 1.0
+ArmorModVsBludgeon = 1.0
+ArmorModVsCold = 0.9
+ArmorModVsFire = 1.0
+ArmorModVsAcid = 1.0
+ArmorModVsElectric = 1.0
+VisualAwarenessRange = 24.0
+PowerupTime = 1.0
+ChargeSpeed = 1.0
+DefaultScale = 2.0
+ResistSlash = 1.0
+ResistPierce = 0.7
+ResistBludgeon = 0.6
+ResistFire = 0.4
+ResistCold = 1.0
+ResistAcid = 0.7
+ResistElectric = 0.7
+ResistHealthBoost = 1.0
+ResistStaminaDrain = 1.0
+ResistStaminaBoost = 1.0
+ResistManaDrain = 1.0
+ResistManaBoost = 1.0
+ObviousRadarRange = 10.0
+ResistHealthDrain = 1.0
+
+[weenie.string]
+Name = "Reshalra"
+
+[weenie.did]
+Setup = 0x02000039
+MotionTable = 0x0900001A
+SoundTable = 0x20000010
+CombatTable = 0x3000000A
+PaletteBase = 0x040001C1
+ClothingBase = 0x10000064
+Icon = 0x06001223
+PhysicsEffectTable = 0x34000024
+
+[weenie.attribute]
+Strength = { init_level = 300 }
+Endurance = { init_level = 260 }
+Quickness = { init_level = 220 }
+Coordination = { init_level = 220 }
+Focus = { init_level = 80 }
+Self = { init_level = 80 }
+
+[weenie.vital]
+MaxHealth = { init_level = 230, current_level = 360 }
+MaxStamina = { init_level = 250, current_level = 510 }
+MaxMana = { current_level = 80 }
+
+[weenie.skill]
+MeleeDefense = { sac = 3, init_level = 220, last_used_time = 705.9988932794734 }
+MissileDefense = { sac = 3, init_level = 355, last_used_time = 705.9988932794734 }
+UnarmedCombat = { sac = 3, init_level = 240, last_used_time = 705.9988932794734 }
+MagicDefense = { sac = 3, init_level = 250, last_used_time = 705.9988932794734 }
+Deception = { sac = 3, init_level = 300, last_used_time = 705.9988932794734 }
+Jump = { sac = 2, init_level = 60, last_used_time = 705.9988932794734 }
+Run = { sac = 2, init_level = 45, last_used_time = 705.9988932794734 }
+
+[weenie.body_part]
+Head = { d_type = 2, d_val = 65, d_var = 0.75, base_armor = 220, armor_vs_slash = 220, armor_vs_pierce = 220, armor_vs_bludgeon = 220, armor_vs_cold = 198, armor_vs_fire = 220, armor_vs_acid = 220, armor_vs_electric = 220, bh = 2, hlf = 0.4, mlf = 0.1, hrf = 0.4, mrf = 0.1 }
+FrontLeg = { d_type = 2, d_val = 55, d_var = 0.5, base_armor = 240, armor_vs_slash = 240, armor_vs_pierce = 240, armor_vs_bludgeon = 240, armor_vs_cold = 216, armor_vs_fire = 240, armor_vs_acid = 240, armor_vs_electric = 240, bh = 3, mlf = 0.2, llf = 0.8, mrf = 0.2, lrf = 0.8 }
+RearLeg = { d_type = 2, d_val = 55, d_var = 0.5, base_armor = 240, armor_vs_slash = 240, armor_vs_pierce = 240, armor_vs_bludgeon = 240, armor_vs_cold = 216, armor_vs_fire = 240, armor_vs_acid = 240, armor_vs_electric = 240, bh = 3, hlb = 0.1, mlb = 0.3, llb = 0.7, hrb = 0.1, mrb = 0.3, lrb = 0.7 }
+Torso = { d_type = 4, base_armor = 240, armor_vs_slash = 240, armor_vs_pierce = 240, armor_vs_bludgeon = 240, armor_vs_cold = 216, armor_vs_fire = 240, armor_vs_acid = 240, armor_vs_electric = 240, bh = 2, hlf = 0.6, mlf = 0.7, llf = 0.2, hrf = 0.6, mrf = 0.7, lrf = 0.2, hlb = 0.9, mlb = 0.7, llb = 0.3, hrb = 0.9, mrb = 0.7, lrb = 0.3 }
+
+[[weenie.create_list]]
+destination_type = 9
+weenie_class_id = 10971
+shade = 1.0
+
+[[weenie.emote]]
+category = "Death"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "LocalBroadcast"
+message = "\"Reshalra! No!\" Tuperea cries as %s lands a killing blow on the brutish hunting reedshark."
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.05
+style = 0x8000003C
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000051
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.075
+style = 0x8000003C
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000052
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.125
+style = 0x8000003C
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000053
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.15
+style = 0x8000003C
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000054
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.05
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000051
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.075
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000052
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.125
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000053
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.15
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000054
+
+[[weenie.emote]]
+category = "KillTaunt"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "LocalBroadcast"
+message = "Reshalra tears a hunk of meat from %s's corpse, and his muscular form bounds away seeking new prey."
+
+[[weenie.emote]]
+category = "NewEnemy"
+probability = 0.2
+
+[[weenie.emote.action]]
+type = "LocalBroadcast"
+message = "Reshalra whirls to face %s, his lips curling back into a feral snarl."
+
+[[weenie.emote]]
+category = "Scream"
+probability = 0.2
+
+[[weenie.emote.action]]
+type = "LocalBroadcast"
+message = "Reshalra bays for assistance from the pack!"
+
+[[weenie.emote]]
+category = "Homesick"
+probability = 0.2
+
+[[weenie.emote.action]]
+type = "LocalBroadcast"
+message = "Tuperea whistles for Reshalra to heel."
+
+[[weenie.emote]]
+category = "ReceiveCritical"
+probability = 0.1
+
+[[weenie.emote.action]]
+type = "LocalBroadcast"
+message = "A shudder passes through Reshalra's massive form as %s's blow finds a weak point."
+
+[[weenie.event_filter]]
+event = 94
+
+[[weenie.event_filter]]
+event = 414

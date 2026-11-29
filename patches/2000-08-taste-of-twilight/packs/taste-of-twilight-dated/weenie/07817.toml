@@ -1,0 +1,46 @@
+[[weenie]]
+class = 7817
+class_name = "skullhighacolyte"
+type = "Generic"
+prov = { from = "source", source = "ACE-World-16PY", revision = "v0.8.8", note = "named in the notes of 2000-08-taste-of-twilight (listed as new)" }
+
+[weenie.int]
+ItemType = 128
+EncumbranceVal = 10
+Mass = 600
+ValidLocations = 0
+ItemUseable = 1
+Value = 0
+Bonded = 1
+PhysicsState = 1044
+Attuned = 1
+
+[weenie.bool]
+Inscribable = true
+DestroyOnSell = true
+
+[weenie.float]
+DefaultScale = 1.0
+
+[weenie.string]
+Name = "Skull of High Acolyte"
+Use = "You can trade this skull in for experience through Ivory Crafters and it will be shared within your fellowship."
+ShortDesc = "The skull of the High Acolyte is covered with moss and green slime. Even so, it looks pretty unique and is probably  worth something to someone."
+LongDesc = "The skull of the High Acolyte is covered with moss and green slime. Even so, it looks pretty unique and is probably  worth something to someone."
+Quest = "SoulFearingVestrySkull"
+
+[weenie.did]
+Setup = 0x02000959
+SoundTable = 0x20000014
+Icon = 0x06001E38
+PhysicsEffectTable = 0x3400002B
+MutateFilter = 0x0E000016
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "SoulFearingVestrySkull"
+
+[[weenie.emote.action]]
+type = "LocalBroadcast"
+message = "%s plucks the skull from the High Acolyte."

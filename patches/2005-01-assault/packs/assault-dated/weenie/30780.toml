@@ -1,0 +1,245 @@
+[[weenie]]
+class = 30780
+class_name = "pvphateeffigy20"
+type = "Creature"
+prov = { from = "source", source = "ACE-World-16PY", revision = "v0.8.8", note = "dated by wcid, window 2005-01-assault..2005-02-infiltration: confidence two-patch" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 63
+ItemsCapacity = -1
+ContainersCapacity = -1
+Mass = 120
+ItemUseable = 32
+Level = 10
+ArmorType = 0
+PhysicsState = 6292504
+RadarBlipColor = 8
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+XpOverride = 1230
+
+[weenie.bool]
+Stuck = true
+AllowGive = false
+ReportCollisions = true
+Ethereal = false
+Attackable = false
+ReportCollisionsAsEnvironment = true
+AllowEdgeSlide = true
+AiImmobile = true
+DontTurnOrMoveWhenGiving = true
+NpcLooksLikeObject = true
+
+[weenie.float]
+HealthRate = 0.16
+StaminaRate = 5.0
+ManaRate = 1.0
+Shade = 1.0
+ArmorModVsSlash = 0.9
+ArmorModVsPierce = 1.0
+ArmorModVsBludgeon = 1.1
+ArmorModVsCold = 0.4
+ArmorModVsFire = 0.4
+ArmorModVsAcid = 1.0
+ArmorModVsElectric = 0.6
+UseRadius = 3.0
+ResistSlash = 1.0
+ResistPierce = 1.0
+ResistBludgeon = 1.0
+ResistFire = 1.0
+ResistCold = 1.0
+ResistAcid = 1.0
+ResistElectric = 1.0
+ResistHealthBoost = 1.0
+ResistStaminaDrain = 1.0
+ResistStaminaBoost = 1.0
+ResistManaDrain = 1.0
+ResistManaBoost = 1.0
+ObviousRadarRange = 10.0
+ResistHealthDrain = 1.0
+
+[weenie.string]
+Name = "Effigy of Bitterness"
+ShortDesc = "Touch this Effigy once you have infused your soul with darkness at the Pillar."
+
+[weenie.did]
+Setup = 0x020012D1
+MotionTable = 0x09000183
+SoundTable = 0x20000014
+CombatTable = 0x30000000
+Icon = 0x06003756
+
+[weenie.attribute]
+Strength = { init_level = 60 }
+Endurance = { init_level = 70 }
+Quickness = { init_level = 80 }
+Coordination = { init_level = 50 }
+Focus = { init_level = 120 }
+Self = { init_level = 130 }
+
+[weenie.vital]
+MaxHealth = { init_level = 10, current_level = 45 }
+MaxStamina = { init_level = 10, current_level = 80 }
+MaxMana = { init_level = 10, current_level = 140 }
+
+[weenie.skill]
+ItemEnchantment = { sac = 3, init_level = 900, last_used_time = 2297.3670854746597 }
+LifeMagic = { sac = 3, init_level = 900, last_used_time = 2297.3670854746597 }
+
+[weenie.body_part]
+Head = { d_type = 4, bh = 1, hlf = 0.33, hrf = 0.33, hlb = 0.33, hrb = 0.33 }
+Chest = { d_type = 4, bh = 2, hlf = 0.44, mlf = 0.17, hrf = 0.44, mrf = 0.17, hlb = 0.44, mlb = 0.17, hrb = 0.44, mrb = 0.17 }
+Abdomen = { d_type = 4, bh = 3, mlf = 0.17, mrf = 0.17, mlb = 0.17, mrb = 0.17 }
+UpperArm = { d_type = 4, bh = 1, hlf = 0.23, mlf = 0.03, hrf = 0.23, mrf = 0.03, hlb = 0.23, mlb = 0.03, hrb = 0.23, mrb = 0.03 }
+LowerArm = { d_type = 4, bh = 2, mlf = 0.3, mrf = 0.3, mlb = 0.3, mrb = 0.3 }
+Hand = { d_type = 4, d_val = 2, d_var = 0.75, bh = 2, mlf = 0.2, mrf = 0.2, mlb = 0.2, mrb = 0.2 }
+UpperLeg = { d_type = 4, bh = 3, mlf = 0.13, llf = 0.18, mrf = 0.13, lrf = 0.18, mlb = 0.13, llb = 0.18, mrb = 0.13, lrb = 0.18 }
+LowerLeg = { d_type = 4, bh = 3, llf = 0.6, lrf = 0.6, llb = 0.6, lrb = 0.6 }
+Foot = { d_type = 4, d_val = 2, d_var = 0.75, bh = 3, llf = 0.22, lrf = 0.22, llb = 0.22, lrb = 0.22 }
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+extent = 1.0
+message = "IS_PK"
+min = 4
+max = 4
+stat = 134
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TouchedPvPHateEffigy200205"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "You may only be empowered by the Effigy once every 5 minutes."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TouchedPvPHatePillar200205"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+extent = 1.0
+message = "TouchedPvPHatePillar200205"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 1
+extent = 1.0
+message = "TouchedPvPHateEffigy200205"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "We recognize the darkness in your soul and we will grant you strength."
+
+[[weenie.emote.action]]
+type = "AwardLevelProportionalXP"
+order = 3
+extent = 1.0
+min_64 = 0
+max_64 = 1470646
+display = false
+percent = 0.3
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "TouchedPvPHateEffigy200205"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "TouchedPvPHatePillar200205"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "TouchedPvPHatePillar200205"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "You must infuse your soul with the darkness of the Pillar and return within 30 minutes."
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "IS_PK"
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+extent = 1.0
+message = "APPROPRIATE_LEVEL"
+min = 20
+max = 49
+stat = 25
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "APPROPRIATE_LEVEL"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "TouchedPvPHateEffigy200205"
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "IS_PK"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "Punishment"
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "APPROPRIATE_LEVEL"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "Punishment"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "Punishment"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You are unworthy to be in this Mausoleum!"
+
+[[weenie.emote.action]]
+type = "CastSpellInstant"
+order = 1
+extent = 1.0
+spell_id = 2978
+
+[[weenie.emote.action]]
+type = "CastSpellInstant"
+order = 2
+extent = 1.0
+spell_id = 2166
+
+[[weenie.emote.action]]
+type = "CastSpellInstant"
+order = 3
+extent = 1.0
+spell_id = 3768

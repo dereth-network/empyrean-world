@@ -1,0 +1,956 @@
+[[weenie]]
+class = 20204
+class_name = "slithetradittor"
+type = "Creature"
+prov = { from = "source", source = "ACE-World-16PY", revision = "v0.8.8", note = "named in the notes of 2002-06-castling (listed as new)" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 31
+ItemsCapacity = -1
+ContainersCapacity = -1
+Mass = 120
+ItemUseable = 32
+Level = 5
+ArmorType = 0
+PhysicsState = 6292504
+RadarBlipColor = 8
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+XpOverride = 152
+
+[weenie.bool]
+Stuck = true
+AllowGive = true
+ReportCollisions = true
+Ethereal = false
+Attackable = false
+ReportCollisionsAsEnvironment = true
+AllowEdgeSlide = true
+AiImmobile = true
+
+[weenie.float]
+HeartbeatInterval = 5.0
+HeartbeatTimestamp = 0.0
+HealthRate = 0.16
+StaminaRate = 5.0
+ManaRate = 1.0
+ArmorModVsSlash = 0.9
+ArmorModVsPierce = 1.0
+ArmorModVsBludgeon = 1.1
+ArmorModVsCold = 0.4
+ArmorModVsFire = 0.4
+ArmorModVsAcid = 1.0
+ArmorModVsElectric = 0.6
+UseRadius = 3.0
+ResistSlash = 1.0
+ResistPierce = 1.0
+ResistBludgeon = 1.0
+ResistFire = 1.0
+ResistCold = 1.0
+ResistAcid = 1.0
+ResistElectric = 1.0
+ResistHealthBoost = 1.0
+ResistStaminaDrain = 1.0
+ResistStaminaBoost = 1.0
+ResistManaDrain = 1.0
+ResistManaBoost = 1.0
+ObviousRadarRange = 10.0
+ResistHealthDrain = 1.0
+
+[weenie.string]
+Name = "Slithe Tradittor"
+Sex = "Male"
+HeritageGroup = "Aluvian"
+Template = "Explorer"
+
+[weenie.did]
+Setup = 0x02000001
+MotionTable = 0x09000001
+SoundTable = 0x20000001
+CombatTable = 0x30000000
+Icon = 0x06001036
+
+[weenie.attribute]
+Strength = { init_level = 50 }
+Endurance = { init_level = 70 }
+Quickness = { init_level = 75 }
+Coordination = { init_level = 70 }
+Focus = { init_level = 50 }
+Self = { init_level = 65 }
+
+[weenie.vital]
+MaxHealth = { init_level = 60, current_level = 95 }
+MaxStamina = { init_level = 120, current_level = 190 }
+MaxMana = { init_level = 60, current_level = 125 }
+
+[weenie.skill]
+MeleeDefense = { sac = 2, init_level = 1, last_used_time = 1227.5893577120737 }
+MissileDefense = { sac = 2, init_level = 1, last_used_time = 1227.5893577120737 }
+UnarmedCombat = { sac = 2, init_level = 1, last_used_time = 1227.5893577120737 }
+
+[weenie.body_part]
+Head = { d_type = 4, bh = 1, hlf = 0.33, hrf = 0.33, hlb = 0.33, hrb = 0.33 }
+Chest = { d_type = 4, bh = 2, hlf = 0.44, mlf = 0.17, hrf = 0.44, mrf = 0.17, hlb = 0.44, mlb = 0.17, hrb = 0.44, mrb = 0.17 }
+Abdomen = { d_type = 4, bh = 3, mlf = 0.17, mrf = 0.17, mlb = 0.17, mrb = 0.17 }
+UpperArm = { d_type = 4, bh = 1, hlf = 0.23, mlf = 0.03, hrf = 0.23, mrf = 0.03, hlb = 0.23, mlb = 0.03, hrb = 0.23, mrb = 0.03 }
+LowerArm = { d_type = 4, bh = 2, mlf = 0.3, mrf = 0.3, mlb = 0.3, mrb = 0.3 }
+Hand = { d_type = 4, d_val = 2, d_var = 0.75, bh = 2, mlf = 0.2, mrf = 0.2, mlb = 0.2, mrb = 0.2 }
+UpperLeg = { d_type = 4, bh = 3, mlf = 0.13, llf = 0.18, mrf = 0.13, lrf = 0.18, mlb = 0.13, llb = 0.18, mrb = 0.13, lrb = 0.18 }
+LowerLeg = { d_type = 4, bh = 3, llf = 0.6, lrf = 0.6, llb = 0.6, lrb = 0.6 }
+Foot = { d_type = 4, d_val = 2, d_var = 0.75, bh = 3, llf = 0.22, lrf = 0.22, llb = 0.22, lrb = 0.22 }
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 134
+palette = 9
+shade = 1.0
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 2604
+palette = 17
+shade = 1.0
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 132
+palette = 17
+shade = 1.0
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.01
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Turn"
+extent = 1.0
+origin_x = 0.0
+origin_y = 0.0
+origin_z = 0.0
+angles_w = 0.92388
+angles_x = 0.0
+angles_y = 0.0
+angles_z = -0.382684
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.11
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "MoveHome"
+extent = 1.0
+origin_x = 0.0
+origin_y = 0.0
+origin_z = 0.0
+angles_w = 1.0
+angles_x = 0.0
+angles_y = 0.0
+angles_z = 0.0
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 20184
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "You were able to do it! Let me see what kind of image you captured of the Arcane Pedestal."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 3
+extent = 1.0
+message = "Slithe Tradittor examines the images within the crystal intently..."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 4
+delay = 2.0
+extent = 1.0
+message = "Ah, yes I can see what its components may be.  They are similar to..."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 5
+extent = 1.0
+message = "Slithe Tradittor turns the crystal every which way, peering within it..."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 6
+delay = 1.0
+extent = 1.0
+message = "Thus far I can only say for certain that a Gelidite Dais is required for me to build this device.  Once I have all the components, I should be able to build a scaled down version of the Arcane Pedestal. Go get one now and bring it to me. One may be found in the Gelidite Library."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 7
+delay = 1.0
+extent = 1.0
+message = "I still cannot discern the purpose of the Arcane Pedestal, but with a functioning version I may understand it. It must be a thing of great power! Go quickly. Tell no one of the Arcanum about this. This is no affair of theirs."
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 8
+extent = 1.0
+message = "TURNEDINIMAGINGCRYSTAL"
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 15855
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 2
+extent = 1.0
+message = "RECEIVEDARCANEPEDESTAL@05"
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 19218
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 2
+extent = 1.0
+message = "RECEIVEDARCANEPEDESTAL"
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 19211
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 2
+extent = 1.0
+message = "RECEIVEDARCANEPEDESTAL@01"
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 19254
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 2
+extent = 1.0
+message = "RECEIVEDARCANEPEDESTAL@02"
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+order = 2
+extent = 1.0
+message = "level_test"
+min = 30
+max = 9999
+stat = 25
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "RECEIVEDARCANEPEDESTAL@04"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "I made you an Arcane Pedestal recently.  Go away!"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "RECEIVEDARCANEPEDESTAL@05"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "I remember making an Arcane Pedestal for you not too long ago. Take this back, and begone!"
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 15855
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TURNEDINIMAGINGCRYSTAL@4"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "TURNEDINDAIS@04"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TURNEDINDAIS@04"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You have already given me the Dais I need, I do not need another! Why aren't you out collecting those statue parts in the list I gave you?"
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 15855
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "RECEIVEDARCANEPEDESTAL"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "I made one of those for you recently. I will keep this for my own use. Away with you!"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TURNEDINIMAGINGCRYSTAL"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "TURNEDINDAIS"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TURNEDINDAIS"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+extent = 1.0
+message = "TURNEDINGEAR"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "You have the Gear."
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 2
+extent = 1.0
+message = "TURNEDINGEAR"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TURNEDINGEAR"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "TURNEDINCOIL"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TURNEDINCOIL"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "TURNEDINSPRING"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TURNEDINSPRING"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "Slithe Tradittor quickly constructs an Arcane Pedestal!"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 1
+extent = 1.0
+message = "RECEIVEDARCANEPEDESTAL"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "This device appears to do nothing. I suppose you want your version. Here it is. Do not speak of this to others. Be gone."
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 3
+extent = 1.0
+message = "SPOKEWITHSLITHE"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 4
+extent = 1.0
+message = "TURNEDINIMAGINGCRYSTAL"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 5
+extent = 1.0
+message = "TURNEDINDAIS"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 6
+extent = 1.0
+message = "TURNEDINCOIL"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 7
+extent = 1.0
+message = "TURNEDINSPRING"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 8
+extent = 1.0
+message = "TURNEDINGEAR"
+
+[[weenie.emote.action]]
+type = "Give"
+order = 9
+delay = 1.0
+extent = 1.0
+destination_type = 0
+weenie_class_id = 11930
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 10
+extent = 1.0
+message = "Slithe Tradittor mutters to himself about now being to make many more for his master."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "RECEIVEDARCANEPEDESTAL@01"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "I made one of those for you recently. I will keep this for my own use. Away with you!"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TURNEDINIMAGINGCRYSTAL@01"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "TURNEDINDAIS@01"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TURNEDINDAIS@01"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+extent = 1.0
+message = "TURNEDINCOIL"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "You have found the Coil."
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 2
+extent = 1.0
+message = "TURNEDINGEAR"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "RECEIVEDARCANEPEDESTAL@02"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "I made one of those for you recently. I will keep this for my own use. Away with you!"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TURNEDINIMAGINGCRYSTAL@02"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "TURNEDINDAIS@02"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TURNEDINDAIS@02"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+extent = 1.0
+message = "TURNEDINSPRING"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "You have obtained the Spring."
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 2
+extent = 1.0
+message = "TURNEDINGEAR"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "RECEIVEDARCANEPEDESTAL@04"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "Traveler. I have a tale to tell and a task I would put upon you. Were you to take this task on yourself, you will bear witness to things I have seen and a wondrous device I glimpsed but could not fathom or grasp."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "For you see, there is an artifact in a place unlike any that exists in Dereth."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "I am an explorer for the Explorer Society. In a desert region, I came upon a suspended walkway hung out from the edge of a cliff.  The other end of the walkway was attached not to solid ground but was lost in the spinning light of a portal.  I held my breath and stepped upon the walkway, half expecting it to collapse and throw me to the ground so far below. Yet, the walkway held my weight!  I crept forward and stepped through the portal.  I arrived on another walkway, or perhaps the same one somehow extended through the portal.  There was a platform at its far end, then another walkway... Well, it is something you must see for yourself.  Suffice it to say that I journeyed through this structure, all the while being assailed by vile creatures. Near the top of this construction I spied an artifact- a tall pedestal it was, with arcane shapes gyrating in the air above it. I know not its function but it was clear to me that this artifact, this device, is of some import. There are many things it could be and none, I believe, of small consequence! Before I was able to reach it, a wretched monster sent me back to my Lifestone!  Later, I attempted to return, yet the portal would not permit me to pass. I know not why."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+delay = 1.0
+extent = 1.0
+message = "I must study this device. I call it the \"Arcane Pedestal.\" I even believe I have the means to create a version of it, but first I require an imprint of its morphology."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 4
+delay = 1.0
+extent = 1.0
+message = "I shall give you a copy of my notes and an Imaging Crystal. The notes show you the way to that place. The Imaging Crystal can be imprinted with the composition and design of this device.  Return to me with the imprint embedded within the Crystal and I will study it and determine how to create it."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 5
+delay = 1.0
+extent = 1.0
+message = "The Arcane Pedestal!  We shall have the Arcane Pedestal!"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 6
+extent = 1.0
+message = "SPOKEWITHSLITHE"
+
+[[weenie.emote.action]]
+type = "Give"
+order = 7
+delay = 1.0
+extent = 1.0
+destination_type = 0
+weenie_class_id = 20185
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Give"
+order = 8
+delay = 1.0
+extent = 1.0
+destination_type = 0
+weenie_class_id = 20228
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "RECEIVEDARCANEPEDESTAL@05"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "TURNEDINIMAGINGCRYSTAL@4"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "TURNEDINDAIS@04"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "Yes, this is the first component. I have been studying the imaging crystal and now know what the other components are."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "They are the same parts which are within the living bronze statues. Here is a list of the components. Bring them to me and I will construct this device. Remember, tell no one of this."
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 2
+extent = 1.0
+message = "TURNEDINDAIS"
+
+[[weenie.emote.action]]
+type = "Give"
+order = 3
+extent = 1.0
+destination_type = 0
+weenie_class_id = 20627
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "TURNEDINIMAGINGCRYSTAL@4"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "I do not need this item right now."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 15855
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "RECEIVEDARCANEPEDESTAL"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "TURNEDINIMAGINGCRYSTAL"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "TURNEDINIMAGINGCRYSTAL"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "I do not need this right now."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 19218
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "TURNEDINDAIS"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "I do not need this right now."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 19218
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "TURNEDINSPRING"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "The Spring is still required."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "TURNEDINCOIL"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Where is the Coil?"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "TURNEDINGEAR"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "I still need the Gear item."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "RECEIVEDARCANEPEDESTAL@01"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "TURNEDINIMAGINGCRYSTAL@01"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "TURNEDINIMAGINGCRYSTAL@01"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "I do not need this right now."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 19211
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "TURNEDINDAIS@01"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "I do not need this now."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 19211
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "RECEIVEDARCANEPEDESTAL@02"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "TURNEDINIMAGINGCRYSTAL@02"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "TURNEDINIMAGINGCRYSTAL@02"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "I do not need this right now."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 19254
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "TURNEDINDAIS@02"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "I do not need this now."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 19254
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "level_test"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "RECEIVEDARCANEPEDESTAL@04"
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "level_test"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "You are not powerful enough to help me. Come back when you have reached Level Thirty. Then you may at least attempt the task, though maybe not alone."

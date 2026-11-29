@@ -1,0 +1,421 @@
+[[weenie]]
+class = 19461
+class_name = "guardetienne"
+type = "Creature"
+prov = { from = "source", source = "ACE-World-16PY", revision = "v0.8.8", note = "dated by wcid, window 2002-04-betrayal..2002-05-hidden-vein: confidence two-patch" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 31
+ItemsCapacity = -1
+ContainersCapacity = -1
+Mass = 120
+ItemUseable = 32
+Level = 55
+ArmorType = 0
+PhysicsState = 6292504
+RadarBlipColor = 8
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+XpOverride = 3674
+
+[weenie.bool]
+Stuck = true
+AllowGive = true
+ReportCollisions = true
+Ethereal = false
+Attackable = false
+ReportCollisionsAsEnvironment = true
+AllowEdgeSlide = true
+AiImmobile = true
+
+[weenie.float]
+HeartbeatInterval = 5.0
+HeartbeatTimestamp = 0.0
+HealthRate = 0.16
+StaminaRate = 5.0
+ManaRate = 1.0
+ArmorModVsSlash = 0.9
+ArmorModVsPierce = 1.0
+ArmorModVsBludgeon = 1.1
+ArmorModVsCold = 0.4
+ArmorModVsFire = 0.4
+ArmorModVsAcid = 1.0
+ArmorModVsElectric = 0.6
+UseRadius = 3.0
+ResistSlash = 1.0
+ResistPierce = 1.0
+ResistBludgeon = 1.0
+ResistFire = 1.0
+ResistCold = 1.0
+ResistAcid = 1.0
+ResistElectric = 1.0
+ResistHealthBoost = 1.0
+ResistStaminaDrain = 1.0
+ResistStaminaBoost = 1.0
+ResistManaDrain = 1.0
+ResistManaBoost = 1.0
+ObviousRadarRange = 10.0
+ResistHealthDrain = 1.0
+
+[weenie.string]
+Name = "Etienne, Royal Guardian"
+Sex = "Male"
+HeritageGroup = "Aluvian"
+Template = "Guard"
+
+[weenie.did]
+Setup = 0x02000001
+MotionTable = 0x09000001
+SoundTable = 0x20000001
+CombatTable = 0x30000000
+Icon = 0x06001036
+
+[weenie.attribute]
+Strength = { init_level = 255 }
+Endurance = { init_level = 220 }
+Quickness = { init_level = 240 }
+Coordination = { init_level = 240 }
+Focus = { init_level = 90 }
+Self = { init_level = 90 }
+
+[weenie.vital]
+MaxHealth = { init_level = 125, current_level = 235 }
+MaxStamina = { init_level = 110, current_level = 330 }
+MaxMana = { init_level = 55, current_level = 145 }
+
+[weenie.skill]
+MeleeDefense = { sac = 2, init_level = 1, last_used_time = 1121.880169790987 }
+MissileDefense = { sac = 2, init_level = 1, last_used_time = 1121.880169790987 }
+UnarmedCombat = { sac = 2, init_level = 1, last_used_time = 1121.880169790987 }
+
+[weenie.body_part]
+Head = { d_type = 4, bh = 1, hlf = 0.33, hrf = 0.33, hlb = 0.33, hrb = 0.33 }
+Chest = { d_type = 4, bh = 2, hlf = 0.44, mlf = 0.17, hrf = 0.44, mrf = 0.17, hlb = 0.44, mlb = 0.17, hrb = 0.44, mrb = 0.17 }
+Abdomen = { d_type = 4, bh = 3, mlf = 0.17, mrf = 0.17, mlb = 0.17, mrb = 0.17 }
+UpperArm = { d_type = 4, bh = 1, hlf = 0.23, mlf = 0.03, hrf = 0.23, mrf = 0.03, hlb = 0.23, mlb = 0.03, hrb = 0.23, mrb = 0.03 }
+LowerArm = { d_type = 4, bh = 2, mlf = 0.3, mrf = 0.3, mlb = 0.3, mrb = 0.3 }
+Hand = { d_type = 4, d_val = 2, d_var = 0.75, bh = 2, mlf = 0.2, mrf = 0.2, mlb = 0.2, mrb = 0.2 }
+UpperLeg = { d_type = 4, bh = 3, mlf = 0.13, llf = 0.18, mrf = 0.13, lrf = 0.18, mlb = 0.13, llb = 0.18, mrb = 0.13, lrb = 0.18 }
+LowerLeg = { d_type = 4, bh = 3, llf = 0.6, lrf = 0.6, llb = 0.6, lrb = 0.6 }
+Foot = { d_type = 4, d_val = 2, d_var = 0.75, bh = 3, llf = 0.22, lrf = 0.22, llb = 0.22, lrb = 0.22 }
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 10870
+palette = 17
+shade = 0.7
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 118
+palette = 14
+shade = 1.0
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.01
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x1300008B
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.03
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x1300008A
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.035
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x13000090
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 2
+extent = 1.0
+message = "NoteNuhmudiraLabyrinth1PickUp"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 3
+extent = 1.0
+message = "NoteNuhmudiraLabyrinth2PickUp"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 4
+extent = 1.0
+message = "NoteNuhmudiraLabyrinth3PickUp"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 5
+extent = 1.0
+message = "NoteNuhmudiraLabyrinth4PickUp"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 6
+extent = 1.0
+message = "NoteNuhmudiraLabyrinth5PickUp"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 7
+extent = 1.0
+message = "NoteNuhmudiraLabyrinth6PickUp"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 8
+extent = 1.0
+message = "NoteNuhmudiraLabyrinth7PickUp"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 9
+extent = 1.0
+message = "NoteNuhmudiraLabyrinth8PickUp"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 10
+extent = 1.0
+message = "SacrificedNuhmudiraHunter"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 11
+extent = 1.0
+message = "LabyrinthComplete"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 12
+extent = 1.0
+message = "PortalOublietteBypass"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 13
+extent = 1.0
+message = "StorehouseLowEntry"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 14
+extent = 1.0
+message = "StorehouseMidEntry"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 15
+extent = 1.0
+message = "StorehouseHiEntry"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 16
+extent = 1.0
+message = "StorehouseLowWait"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 17
+extent = 1.0
+message = "StorehouseMidWait"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 18
+extent = 1.0
+message = "StorehouseHiWait"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 19
+extent = 1.0
+message = "StorehouseBypass"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 20
+extent = 1.0
+message = "GorgetNuhmudiraFound"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 21
+extent = 1.0
+message = "BestowmentNuhmudiraGiven"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 22
+extent = 1.0
+message = "BenefactionNuhmudiraGiven"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 23
+extent = 1.0
+message = "EndowmentNuhmudiraGiven"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 24
+extent = 1.0
+message = "AbandonedNuhmudira"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "AbandonedNuhmudira"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+extent = 1.0
+message = "SacrificedNuhmudira"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 1
+extent = 1.0
+message = "SacrificedNuhmudiraAgent"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 2
+extent = 1.0
+message = "%n spits at your feet."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+delay = 1.0
+extent = 1.0
+message = "You abandoned Nuhmudira? Get out of my sight!"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "SacrificedNuhmudiraAgent"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+extent = 1.0
+message = "SacrificedNuhmudira"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 1
+extent = 1.0
+message = "SacrificedNuhmudiraAgent"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 2
+extent = 1.0
+message = "SacrificedNuhmudira"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "SacrificedNuhmudira"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You helped Nuhmudira! You are a very noble person."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+extent = 1.0
+message = "%n snaps to attention, and salutes you."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "You are most welcome within this place. We need your help. There are sclavus beyond this portal that are as strong as a Banderling Captain. If you feel that you can handle fighting these creatures you are welcome to enter."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+extent = 1.0
+message = "Everyone should have the opportunity to strike a blow against these defiling creatures."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 4
+extent = 1.0
+message = "You may also, if you are lucky, find a gorget inside. Balthazar can explain a little bit more about this item to you. Good luck, friend!"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "AbandonedNuhmudira"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "SacrificedNuhmudiraAgent"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "SacrificedNuhmudiraAgent"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "SacrificedNuhmudira"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "SacrificedNuhmudira"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "%n looks you over with a wary eye."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "I do not know you, stranger. You are not supposed to be here. You should speak to Balthazar, outside."

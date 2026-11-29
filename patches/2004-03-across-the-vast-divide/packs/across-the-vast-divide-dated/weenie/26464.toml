@@ -1,0 +1,682 @@
+[[weenie]]
+class = 26464
+class_name = "ulgrimcopytoutou"
+type = "Creature"
+prov = { from = "source", source = "ACE-World-16PY", revision = "v0.8.8", note = "named in the notes of 2004-03-across-the-vast-divide (listed as new)" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 31
+ItemsCapacity = -1
+ContainersCapacity = -1
+Mass = 120
+ItemUseable = 32
+Level = 50
+ArmorType = 0
+PhysicsState = 6292508
+RadarBlipColor = 8
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+XpOverride = 3709
+
+[weenie.bool]
+Stuck = true
+AllowGive = true
+ReportCollisions = true
+Ethereal = true
+Attackable = false
+ReportCollisionsAsEnvironment = true
+AllowEdgeSlide = true
+AiImmobile = true
+
+[weenie.float]
+HeartbeatInterval = 5.0
+HeartbeatTimestamp = 0.0
+HealthRate = 0.16
+StaminaRate = 5.0
+ManaRate = 1.0
+ResetInterval = 300.0
+ArmorModVsSlash = 0.9
+ArmorModVsPierce = 1.0
+ArmorModVsBludgeon = 1.1
+ArmorModVsCold = 0.4
+ArmorModVsFire = 0.4
+ArmorModVsAcid = 1.0
+ArmorModVsElectric = 0.6
+UseRadius = 3.0
+ResistSlash = 1.0
+ResistPierce = 1.0
+ResistBludgeon = 1.0
+ResistFire = 1.0
+ResistCold = 1.0
+ResistAcid = 1.0
+ResistElectric = 1.0
+ResistHealthBoost = 1.0
+ResistStaminaDrain = 1.0
+ResistStaminaBoost = 1.0
+ResistManaDrain = 1.0
+ResistManaBoost = 1.0
+Translucency = 0.5
+ObviousRadarRange = 10.0
+ResistHealthDrain = 1.0
+
+[weenie.string]
+Name = "Ulgrim the Unreal"
+Sex = "Male"
+HeritageGroup = "Aluvian"
+Template = "---------"
+
+[weenie.did]
+Setup = 0x02000001
+MotionTable = 0x09000001
+SoundTable = 0x20000001
+CombatTable = 0x30000000
+Icon = 0x06001036
+
+[weenie.attribute]
+Strength = { init_level = 160 }
+Endurance = { init_level = 120 }
+Quickness = { init_level = 120 }
+Coordination = { init_level = 110 }
+Focus = { init_level = 180 }
+Self = { init_level = 165 }
+
+[weenie.vital]
+MaxHealth = { init_level = 100, current_level = 160 }
+MaxStamina = { init_level = 110, current_level = 230 }
+MaxMana = { init_level = 100, current_level = 265 }
+
+[weenie.skill]
+MeleeDefense = { sac = 2, init_level = 2, last_used_time = 1778.8898780818604 }
+MissileDefense = { sac = 2, init_level = 2, last_used_time = 1778.8898780818604 }
+UnarmedCombat = { sac = 2, init_level = 2, last_used_time = 1778.8898780818604 }
+CreatureEnchantment = { sac = 2, init_level = 2, last_used_time = 1778.8898780818604 }
+ItemEnchantment = { sac = 3, init_level = 400, last_used_time = 1778.8898780818604 }
+
+[weenie.body_part]
+Head = { d_type = 4, bh = 1, hlf = 0.33, hrf = 0.33, hlb = 0.33, hrb = 0.33 }
+Chest = { d_type = 4, bh = 2, hlf = 0.44, mlf = 0.17, hrf = 0.44, mrf = 0.17, hlb = 0.44, mlb = 0.17, hrb = 0.44, mrb = 0.17 }
+Abdomen = { d_type = 4, bh = 3, mlf = 0.17, mrf = 0.17, mlb = 0.17, mrb = 0.17 }
+UpperArm = { d_type = 4, bh = 1, hlf = 0.23, mlf = 0.03, hrf = 0.23, mrf = 0.03, hlb = 0.23, mlb = 0.03, hrb = 0.23, mrb = 0.03 }
+LowerArm = { d_type = 4, bh = 2, mlf = 0.3, mrf = 0.3, mlb = 0.3, mrb = 0.3 }
+Hand = { d_type = 4, d_val = 2, d_var = 0.75, bh = 2, mlf = 0.2, mrf = 0.2, mlb = 0.2, mrb = 0.2 }
+UpperLeg = { d_type = 4, bh = 3, mlf = 0.13, llf = 0.18, mrf = 0.13, lrf = 0.18, mlb = 0.13, llb = 0.18, mrb = 0.13, lrb = 0.18 }
+LowerLeg = { d_type = 4, bh = 3, llf = 0.6, lrf = 0.6, llb = 0.6, lrb = 0.6 }
+Foot = { d_type = 4, d_val = 2, d_var = 0.75, bh = 3, llf = 0.22, lrf = 0.22, llb = 0.22, lrb = 0.22 }
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 2588
+palette = 9
+shade = 1.0
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 2597
+palette = 9
+shade = 1.0
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 5850
+palette = 4
+shade = 0.5
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 161
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.1
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x13000082
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.15
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x1300008E
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.2
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x1300008F
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.22
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x1300007B
+
+[[weenie.emote]]
+category = "Give"
+probability = 0.9
+weenie_class_id = 2471
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 1
+extent = 1.0
+motion = 0x13000082
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 2
+extent = 1.0
+message = "The stout pours right through poor Ulgrim."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+delay = 2.0
+extent = 1.0
+message = "Maybe I can drink something lighter."
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 2471
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "The mugs hard to hold. Ok, I think I have it."
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 2
+delay = 2.0
+extent = 1.0
+motion = 0x13000082
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 3
+extent = 1.0
+message = "The stout spills all over the floor where Ulgrim stands."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 4
+delay = 1.5
+extent = 1.0
+message = "I wish I could taste it."
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 5
+extent = 1.0
+motion = 0x1300007F
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 2451
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 1
+extent = 1.0
+message = "SplinterUlgrimTouTou"
+
+[[weenie.emote]]
+category = "Use"
+probability = 0.9
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "Just nod if you can see me."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+delay = 2.0
+extent = 1.0
+message = "Good, I thought I'd faded out all together."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 4
+delay = 2.0
+extent = 1.0
+message = "I could really use a drink."
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "I remember trying to lifestone tie somewhere and then boom, everything went dark."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+delay = 3.0
+extent = 1.0
+message = "Something must have gone wrong. I'm not quite here."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 4
+delay = 2.0
+extent = 1.0
+message = "I - I can see things... horrible things. They're everywhere. Swimming around and through everything like it's not there."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 5
+delay = 3.0
+extent = 1.0
+message = "I don't think they've noticed me... You have to figure out what happened. Go to Dryreach where I tried to lifestone and see if there are any clues."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 6
+delay = 3.0
+extent = 1.0
+message = "Hurry!"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 0.3
+quest = "SplinterUlgrimTouTou"
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 1
+extent = 1.0
+motion = 0x13000082
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "Thanks, have you found out anything?"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+delay = 1.0
+extent = 1.0
+message = "Have you even been to Dryreach? Look, I don't have much time left. You have to help me!"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 4
+delay = 2.0
+extent = 1.0
+message = "What about that splinter I gave you? I think it's part of the wand I used to cast my lifestone tie. That could be important."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "SplinterUlgrimTouTou"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "Drink"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 0.1
+quest = "SplinterUlgrimTouTou"
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x13000082
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Oh, thank you!"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 2.0
+extent = 1.0
+message = "I don't know how much more of this I can handle. You have to help me."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+delay = 2.0
+extent = 1.0
+message = "Here, take this, it's the only thing I have that seems to still be solid. Maybe it has something to do with what happened to me."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 4
+delay = 0.5
+extent = 1.0
+destination_type = 0
+weenie_class_id = 26467
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 5
+extent = 1.0
+message = "SplinterUlgrimTouTou"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 6
+delay = 1.0
+extent = 1.0
+message = "Please hurry, those things seem to be looking for me. They're getting closer!"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "SplinterUlgrimTouTou"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "Drink"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.3
+quest = "Drink"
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 1
+extent = 1.0
+motion = 0x430000F0
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 2
+extent = 1.0
+message = "Ulgrim seems to be yelling something, but you only hear a faint whisper."
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 3
+delay = 2.0
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.5
+quest = "Drink"
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 1
+extent = 1.0
+motion = 0x13000082
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "The floor feels like sand almost."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+delay = 1.0
+extent = 1.0
+message = "I almost fell through a little while ago. I'm afraid to think where I might end up if that happens."
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.7
+quest = "Drink"
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 1
+extent = 1.0
+motion = 0x13000082
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "Ah, I could taste that one."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+delay = 1.0
+extent = 1.0
+message = "I just want you to know that I'm thankful for everything you've done."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 4
+delay = 2.0
+extent = 1.0
+message = "Whatever happens, it wasn't your fault."
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.9
+quest = "Drink"
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 1
+extent = 1.0
+motion = 0x13000082
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 2
+extent = 1.0
+motion = 0x430000FD
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+extent = 1.0
+message = "Not long now."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 4
+delay = 1.0
+extent = 1.0
+message = "They... can definitely see something."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 5
+delay = 2.0
+extent = 1.0
+message = "It's when they brush against me that I want to scream."
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 6
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.95
+quest = "Drink"
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 1
+extent = 1.0
+motion = 0x13000082
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "My friends seem to like you."
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 3
+delay = 1.0
+extent = 1.0
+motion = 0x13000080
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 4
+extent = 1.0
+motion = 0x13000089
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 5
+extent = 1.0
+motion = 0x130000CB
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "Drink"
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 1
+extent = 1.0
+motion = 0x13000085
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "Gah! Oh nooooo. Please, no!"
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 3
+extent = 1.0
+motion = 0x13000085
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 4
+extent = 1.0
+message = "It's..."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 5
+extent = 1.0
+message = "Ulgrim's voice fades out, but his face is contorted in a crazed scream."
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 6
+extent = 1.0
+motion = 0x13000085
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 7
+extent = 1.0
+motion = 0x13000085
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 8
+extent = 1.0
+motion = 0x13000091

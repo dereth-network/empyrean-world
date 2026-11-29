@@ -1,0 +1,456 @@
+[[weenie]]
+class = 22643
+class_name = "towncrieroolutanga"
+type = "Creature"
+prov = { from = "source", source = "ACE-World-16PY", revision = "v0.8.8", note = "dated by wcid, window 2002-11-the-iron-coast: confidence one-patch" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 8
+PaletteTemplate = 76
+ItemsCapacity = -1
+ContainersCapacity = -1
+Mass = 120
+ItemUseable = 32
+Level = 16
+ArmorType = 0
+PhysicsState = 6292504
+RadarBlipColor = 8
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+XpOverride = 946
+
+[weenie.bool]
+Stuck = true
+AllowGive = true
+ReportCollisions = true
+Ethereal = false
+Attackable = false
+NoCorpse = true
+ReportCollisionsAsEnvironment = true
+AllowEdgeSlide = true
+AiImmobile = true
+AiAcceptEverything = true
+
+[weenie.float]
+HeartbeatInterval = 5.0
+HeartbeatTimestamp = 0.0
+HealthRate = 0.16
+StaminaRate = 5.0
+ManaRate = 1.0
+ArmorModVsSlash = 0.1
+ArmorModVsPierce = 0.8
+ArmorModVsBludgeon = 0.53
+ArmorModVsCold = 0.53
+ArmorModVsFire = 0.7
+ArmorModVsAcid = 0.53
+ArmorModVsElectric = 0.26
+DefaultScale = 0.9
+UseRadius = 3.0
+ResistSlash = 1.0
+ResistPierce = 1.0
+ResistBludgeon = 1.0
+ResistFire = 1.0
+ResistCold = 1.0
+ResistAcid = 1.0
+ResistElectric = 1.0
+ResistHealthBoost = 1.0
+ResistStaminaDrain = 1.0
+ResistStaminaBoost = 1.0
+ResistManaDrain = 1.0
+ResistManaBoost = 1.0
+ObviousRadarRange = 10.0
+ResistHealthDrain = 1.0
+
+[weenie.string]
+Name = "Town Crier"
+Template = "Ooo oo aaa"
+
+[weenie.did]
+Setup = 0x02000964
+MotionTable = 0x0900000C
+SoundTable = 0x20000011
+CombatTable = 0x3000000B
+PaletteBase = 0x0400102F
+ClothingBase = 0x1000025B
+Icon = 0x06001033
+PhysicsEffectTable = 0x34000027
+
+[weenie.attribute]
+Strength = { init_level = 200 }
+Endurance = { init_level = 160 }
+Quickness = { init_level = 60 }
+Coordination = { init_level = 40 }
+Focus = { init_level = 20 }
+Self = { init_level = 30 }
+
+[weenie.vital]
+MaxHealth = { init_level = 20, current_level = 100 }
+MaxStamina = { init_level = 150, current_level = 310 }
+MaxMana = { current_level = 30 }
+
+[weenie.skill]
+MeleeDefense = { sac = 2, init_level = 50, last_used_time = 1370.6922202590852 }
+MissileDefense = { sac = 2, init_level = 40, last_used_time = 1370.6922202590852 }
+UnarmedCombat = { sac = 2, init_level = 80, last_used_time = 1370.6922202590852 }
+MagicDefense = { sac = 2, init_level = 48, last_used_time = 1370.6922202590852 }
+Deception = { sac = 2, init_level = 25, last_used_time = 1370.6922202590852 }
+Jump = { sac = 2, init_level = 115, last_used_time = 1370.6922202590852 }
+Run = { sac = 2, init_level = 65, last_used_time = 1370.6922202590852 }
+
+[weenie.body_part]
+Head = { d_type = 4, base_armor = 80, armor_vs_slash = 8, armor_vs_pierce = 64, armor_vs_bludgeon = 42, armor_vs_cold = 42, armor_vs_fire = 56, armor_vs_acid = 42, armor_vs_electric = 21, bh = 1, hlf = 0.33, hrf = 0.33, hlb = 0.33, hrb = 0.33 }
+Chest = { d_type = 4, base_armor = 80, armor_vs_slash = 8, armor_vs_pierce = 64, armor_vs_bludgeon = 42, armor_vs_cold = 42, armor_vs_fire = 56, armor_vs_acid = 42, armor_vs_electric = 21, bh = 2, hlf = 0.44, mlf = 0.17, hrf = 0.44, mrf = 0.17, hlb = 0.44, mlb = 0.17, hrb = 0.44, mrb = 0.17 }
+Abdomen = { d_type = 4, base_armor = 60, armor_vs_slash = 6, armor_vs_pierce = 48, armor_vs_bludgeon = 32, armor_vs_cold = 32, armor_vs_fire = 42, armor_vs_acid = 32, armor_vs_electric = 16, bh = 3, mlf = 0.17, mrf = 0.17, mlb = 0.17, mrb = 0.17 }
+UpperArm = { d_type = 4, base_armor = 80, armor_vs_slash = 8, armor_vs_pierce = 64, armor_vs_bludgeon = 42, armor_vs_cold = 42, armor_vs_fire = 56, armor_vs_acid = 42, armor_vs_electric = 21, bh = 1, hlf = 0.23, mlf = 0.03, hrf = 0.23, mrf = 0.03, hlb = 0.23, mlb = 0.03, hrb = 0.23, mrb = 0.03 }
+LowerArm = { d_type = 4, base_armor = 60, armor_vs_slash = 6, armor_vs_pierce = 48, armor_vs_bludgeon = 32, armor_vs_cold = 32, armor_vs_fire = 42, armor_vs_acid = 32, armor_vs_electric = 16, bh = 2, mlf = 0.3, mrf = 0.3, mlb = 0.3, mrb = 0.3 }
+Hand = { d_type = 4, d_val = 25, d_var = 0.75, base_armor = 40, armor_vs_slash = 4, armor_vs_pierce = 32, armor_vs_bludgeon = 21, armor_vs_cold = 21, armor_vs_fire = 28, armor_vs_acid = 21, armor_vs_electric = 10, bh = 2, mlf = 0.2, mrf = 0.2, mlb = 0.2, mrb = 0.2 }
+UpperLeg = { d_type = 4, base_armor = 60, armor_vs_slash = 6, armor_vs_pierce = 48, armor_vs_bludgeon = 32, armor_vs_cold = 32, armor_vs_fire = 42, armor_vs_acid = 32, armor_vs_electric = 16, bh = 3, mlf = 0.13, llf = 0.18, mrf = 0.13, lrf = 0.18, mlb = 0.13, llb = 0.18, mrb = 0.13, lrb = 0.18 }
+LowerLeg = { d_type = 4, base_armor = 60, armor_vs_slash = 6, armor_vs_pierce = 48, armor_vs_bludgeon = 32, armor_vs_cold = 32, armor_vs_fire = 42, armor_vs_acid = 32, armor_vs_electric = 16, bh = 3, llf = 0.6, lrf = 0.6, llb = 0.6, lrb = 0.6 }
+Foot = { d_type = 4, d_val = 20, d_var = 0.75, base_armor = 55, armor_vs_slash = 6, armor_vs_pierce = 44, armor_vs_bludgeon = 29, armor_vs_cold = 29, armor_vs_fire = 39, armor_vs_acid = 29, armor_vs_electric = 14, bh = 3, llf = 0.22, lrf = 0.22, llb = 0.22, lrb = 0.22 }
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.02
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x1300004C
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.04
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x1000004D
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.06
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000051
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.08
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000052
+
+[[weenie.emote]]
+category = "Give"
+probability = 0.1
+weenie_class_id = 273
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Ooo hoo oo oo."
+
+[[weenie.emote]]
+category = "Give"
+probability = 0.2
+weenie_class_id = 273
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Oo hoo oo aa."
+
+[[weenie.emote]]
+category = "Give"
+probability = 0.3
+weenie_class_id = 273
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+extent = 1.0
+message = "%n chortles, then scratches its behind."
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 2
+extent = 1.0
+motion = 0x10000051
+
+[[weenie.emote]]
+category = "Give"
+probability = 0.4
+weenie_class_id = 273
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Aaa aa oo."
+
+[[weenie.emote]]
+category = "Give"
+probability = 0.5
+weenie_class_id = 273
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Oo aaa oo hoo hoo hoo hoo."
+
+[[weenie.emote]]
+category = "Give"
+probability = 0.6
+weenie_class_id = 273
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Bobo."
+
+[[weenie.emote]]
+category = "Give"
+probability = 0.7
+weenie_class_id = 273
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Ooo oo aaa aaa aaa. Hoo."
+
+[[weenie.emote]]
+category = "Give"
+probability = 0.8
+weenie_class_id = 273
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Ooo?"
+
+[[weenie.emote]]
+category = "Give"
+probability = 0.9
+weenie_class_id = 273
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Ooo oo, aaa, ooo ooo hoo hoo haa haa!"
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 273
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Haa haa ooo."
+
+[[weenie.emote]]
+category = "Use"
+probability = 0.1
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Ooo hoo oo oo."
+
+[[weenie.emote]]
+category = "Use"
+probability = 0.2
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Oo hoo oo aa."
+
+[[weenie.emote]]
+category = "Use"
+probability = 0.3
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+extent = 1.0
+message = "%n chortles, then scratches its behind."
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 2
+extent = 1.0
+motion = 0x10000051
+
+[[weenie.emote]]
+category = "Use"
+probability = 0.4
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Aaa aa oo."
+
+[[weenie.emote]]
+category = "Use"
+probability = 0.5
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Oo aaa oo hoo hoo hoo hoo."
+
+[[weenie.emote]]
+category = "Use"
+probability = 0.6
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Bobo."
+
+[[weenie.emote]]
+category = "Use"
+probability = 0.7
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Ooo oo aaa aaa aaa. Hoo."
+
+[[weenie.emote]]
+category = "Use"
+probability = 0.8
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Ooo?"
+
+[[weenie.emote]]
+category = "Use"
+probability = 0.9
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Ooo oo, aaa, ooo ooo hoo hoo haa haa!"
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Haa haa ooo."

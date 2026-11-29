@@ -1,0 +1,539 @@
+[[weenie]]
+class = 24153
+class_name = "ayanbaquraaminah"
+type = "Creature"
+prov = { from = "source", source = "ACE-World-16PY", revision = "v0.8.8", note = "named in the notes of 2003-06-heart-of-woe (listed as new)" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 31
+ItemsCapacity = -1
+ContainersCapacity = -1
+Mass = 120
+ItemUseable = 32
+Level = 85
+ArmorType = 0
+PhysicsState = 6292504
+RadarBlipColor = 8
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+XpOverride = 2651
+
+[weenie.bool]
+Stuck = true
+AllowGive = true
+ReportCollisions = true
+Ethereal = false
+Attackable = false
+ReportCollisionsAsEnvironment = true
+AllowEdgeSlide = true
+AiImmobile = true
+
+[weenie.float]
+HeartbeatInterval = 5.0
+HeartbeatTimestamp = 0.0
+HealthRate = 0.16
+StaminaRate = 5.0
+ManaRate = 1.0
+ArmorModVsSlash = 0.9
+ArmorModVsPierce = 1.0
+ArmorModVsBludgeon = 1.1
+ArmorModVsCold = 0.4
+ArmorModVsFire = 0.4
+ArmorModVsAcid = 1.0
+ArmorModVsElectric = 0.6
+UseRadius = 3.0
+ResistSlash = 1.0
+ResistPierce = 1.0
+ResistBludgeon = 1.0
+ResistFire = 1.0
+ResistCold = 1.0
+ResistAcid = 1.0
+ResistElectric = 1.0
+ResistHealthBoost = 1.0
+ResistStaminaDrain = 1.0
+ResistStaminaBoost = 1.0
+ResistManaDrain = 1.0
+ResistManaBoost = 1.0
+ObviousRadarRange = 10.0
+ResistHealthDrain = 1.0
+
+[weenie.string]
+Name = "Aaminah"
+Sex = "Female"
+HeritageGroup = "Gharu'ndim"
+Template = "Grieving Wife"
+
+[weenie.did]
+Setup = 0x0200004E
+MotionTable = 0x09000001
+SoundTable = 0x20000002
+CombatTable = 0x30000000
+Icon = 0x06001036
+
+[weenie.attribute]
+Strength = { init_level = 160 }
+Endurance = { init_level = 150 }
+Quickness = { init_level = 90 }
+Coordination = { init_level = 90 }
+Focus = { init_level = 225 }
+Self = { init_level = 225 }
+
+[weenie.vital]
+MaxHealth = { init_level = 150, current_level = 225 }
+MaxStamina = { init_level = 150, current_level = 300 }
+MaxMana = { init_level = 110, current_level = 335 }
+
+[weenie.skill]
+MeleeDefense = { sac = 2, init_level = 1, last_used_time = 1525.785075694816 }
+MissileDefense = { sac = 2, init_level = 1, last_used_time = 1525.785075694816 }
+UnarmedCombat = { sac = 2, init_level = 1, last_used_time = 1525.785075694816 }
+
+[weenie.body_part]
+Head = { d_type = 4, bh = 1, hlf = 0.33, hrf = 0.33, hlb = 0.33, hrb = 0.33 }
+Chest = { d_type = 4, bh = 2, hlf = 0.44, mlf = 0.17, hrf = 0.44, mrf = 0.17, hlb = 0.44, mlb = 0.17, hrb = 0.44, mrb = 0.17 }
+Abdomen = { d_type = 4, bh = 3, mlf = 0.17, mrf = 0.17, mlb = 0.17, mrb = 0.17 }
+UpperArm = { d_type = 4, bh = 1, hlf = 0.23, mlf = 0.03, hrf = 0.23, mrf = 0.03, hlb = 0.23, mlb = 0.03, hrb = 0.23, mrb = 0.03 }
+LowerArm = { d_type = 4, bh = 2, mlf = 0.3, mrf = 0.3, mlb = 0.3, mrb = 0.3 }
+Hand = { d_type = 4, d_val = 2, d_var = 0.75, bh = 2, mlf = 0.2, mrf = 0.2, mlb = 0.2, mrb = 0.2 }
+UpperLeg = { d_type = 4, bh = 3, mlf = 0.13, llf = 0.18, mrf = 0.13, lrf = 0.18, mlb = 0.13, llb = 0.18, mrb = 0.13, lrb = 0.18 }
+LowerLeg = { d_type = 4, bh = 3, llf = 0.6, lrf = 0.6, llb = 0.6, lrb = 0.6 }
+Foot = { d_type = 4, d_val = 2, d_var = 0.75, bh = 3, llf = 0.22, lrf = 0.22, llb = 0.22, lrb = 0.22 }
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 2587
+palette = 9
+shade = 1.0
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 2601
+palette = 9
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 133
+palette = 4
+shade = 0.68
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 128
+palette = 9
+shade = 1.0
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 24173
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 1
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 2
+extent = 1.0
+motion = 0x1300007F
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+delay = 1.0
+extent = 1.0
+message = "I am sorry, thank you for your efforts. Take these, they will better serve you now, I have no need of them. They will only serve as painful memories of happy times that are now gone."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 4
+delay = 1.0
+extent = 1.0
+message = "You should also be rewarded for your efforts."
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 24183
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 1
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "Jaleh's necklace."
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 3
+extent = 1.0
+motion = 0x1300007F
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 4
+delay = 1.0
+extent = 1.0
+message = "It was a gift from his mother. He always wore it, he'd never taken it off around me. Even when he slept. It was the only thing that he had to remind himself of home. Here."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 5
+delay = 1.0
+extent = 1.0
+message = "I have no need of it anymore. But you might find the same comfort that he did within its embrace."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 6
+delay = 1.0
+extent = 1.0
+message = "I am grateful for your efforts."
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 24174
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 1
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 2
+extent = 1.0
+motion = 0x1300007F
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+delay = 1.0
+extent = 1.0
+message = "His chain shirt crafted by the hands of the finest Aluvian metal smith on Dereth. This is all the proof I need to know that my husband is no longer among the living. For him to part ways with this finery ensures that his life is over."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 4
+delay = 3.0
+extent = 1.0
+message = "How I wish that you had not found this item. But you have."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 5
+delay = 1.0
+extent = 1.0
+message = "Take this as payment for services well done and please, I beg you leave me to grieve for my lost husband."
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.005
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x1300007F
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 24177
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "This was his favorite shirt. He had it made by To-ping Ra. Though To-ping Ra allowed an apprentice to create it."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 2.0
+extent = 1.0
+message = "Jaleh was more than impressed, he was astounded but true to form he berated the apprentice and had the cost of the shirt lowered.I felt bad for the apprentice but there was little that I could do."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+delay = 2.0
+extent = 1.0
+message = "Do me one final favor, please.Take this note to the apprentice so that they might know the truth."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 4
+delay = 1.0
+extent = 1.0
+destination_type = 0
+weenie_class_id = 24194
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 5
+delay = 1.0
+extent = 1.0
+message = "I am very thankful for what you have done."
+
+[[weenie.emote.action]]
+type = "AwardXP"
+order = 6
+extent = 1.0
+amount_64 = 500000
+hero_xp_64 = 0
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 24176
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 1
+extent = 1.0
+motion = 0x1300007F
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 2
+extent = 1.0
+motion = 0x1300007F
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 3
+extent = 1.0
+motion = 0x1300007F
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 4
+extent = 1.0
+motion = 0x1300007F
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 5
+extent = 1.0
+motion = 0x1300007F
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 6
+extent = 1.0
+message = "If only you had known his kindness. Though he was gruff at times and often selfish there was a part of him that was truly and deeply generous and kind."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 7
+delay = 2.0
+extent = 1.0
+message = "I knew that part of his life and now that has been taken. Where is the law in this land that will punish his murderer?"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 8
+delay = 2.0
+extent = 1.0
+message = "Would that there was someone that could bring this criminal to justice. Alas, I must be thankful that you have found this ring, the symbol of our love."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 9
+delay = 2.0
+extent = 1.0
+message = "You have done more then ever I would have expected any to achieve. Thank you for setting my mind at ease. It is horrible what has happened but never knowing what had happened to Jaleh, my love, would have been far worse."
+
+[[weenie.emote.action]]
+type = "AwardXP"
+order = 10
+delay = 2.0
+extent = 1.0
+amount_64 = 500000
+hero_xp_64 = 0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 11
+delay = 1.0
+extent = 1.0
+message = "I know that this is not much of a reward for what you have done but it is all I can manage."
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 24180
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 1
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "Though he preferred the open air that a Qafiya afforded him he would often use his turban as a belt or sash. I thank you for returning this to me."
+
+[[weenie.emote.action]]
+type = "AwardXP"
+order = 3
+delay = 2.0
+extent = 1.0
+amount_64 = 375000
+hero_xp_64 = 0
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 24178
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 1
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "Soft as the desert sand. Much like his touch. I shall miss it deeply. Why must such things happen?"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+delay = 2.0
+extent = 1.0
+message = "Were they not supposed to have disappeared with the creation of the Lifestones. But now so many are learning ways to circumvent Asheron's potent magic."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 4
+delay = 3.0
+extent = 1.0
+message = "Here it is meager I know but it is all I can muster."
+
+[[weenie.emote.action]]
+type = "AwardXP"
+order = 5
+extent = 1.0
+amount_64 = 375000
+hero_xp_64 = 0
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 6
+extent = 1.0
+motion = 0x1300007F
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 7
+delay = 1.0
+extent = 1.0
+message = "What defender allows this to happen to their people?"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 8
+delay = 1.0
+extent = 1.0
+message = "I want Jaleh back."
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 9
+extent = 1.0
+motion = 0x1300007F
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 10
+extent = 1.0
+message = "Aaminah breaks down in a fit of tears."
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 11
+extent = 1.0
+motion = 0x1300007F
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 12
+extent = 1.0
+motion = 0x1300007F
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "Now that I know what happened to my husband there is much that must be done. I want to thank all those that helped find him. I will not go to his final resting place, along the road from the Obsidian Span toward Glendon Wood, for there is nothing there for me."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+delay = 3.0
+extent = 1.0
+message = "If you find his things within that place I will still reward you for finding them."

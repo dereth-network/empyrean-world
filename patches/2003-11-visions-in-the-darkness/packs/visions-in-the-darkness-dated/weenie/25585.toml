@@ -1,0 +1,579 @@
+[[weenie]]
+class = 25585
+class_name = "daliuskendmar"
+type = "Creature"
+prov = { from = "source", source = "ACE-World-16PY", revision = "v0.8.8", note = "named in the notes of 2003-11-visions-in-the-darkness (listed as new)" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 31
+ItemsCapacity = -1
+ContainersCapacity = -1
+Mass = 120
+ItemUseable = 32
+Level = 83
+ArmorType = 0
+PhysicsState = 6292504
+RadarBlipColor = 8
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+XpOverride = 10769
+
+[weenie.bool]
+Stuck = true
+AllowGive = true
+ReportCollisions = true
+Ethereal = false
+Attackable = false
+ReportCollisionsAsEnvironment = true
+AllowEdgeSlide = true
+NeverFailCasting = true
+AiImmobile = true
+
+[weenie.float]
+HeartbeatInterval = 5.0
+HeartbeatTimestamp = 0.0
+HealthRate = 0.16
+StaminaRate = 5.0
+ManaRate = 1.0
+ArmorModVsSlash = 0.9
+ArmorModVsPierce = 1.0
+ArmorModVsBludgeon = 1.1
+ArmorModVsCold = 0.4
+ArmorModVsFire = 0.4
+ArmorModVsAcid = 1.0
+ArmorModVsElectric = 0.6
+UseRadius = 3.0
+ResistSlash = 1.0
+ResistPierce = 1.0
+ResistBludgeon = 1.0
+ResistFire = 1.0
+ResistCold = 1.0
+ResistAcid = 1.0
+ResistElectric = 1.0
+ResistHealthBoost = 1.0
+ResistStaminaDrain = 1.0
+ResistStaminaBoost = 1.0
+ResistManaDrain = 1.0
+ResistManaBoost = 1.0
+ObviousRadarRange = 10.0
+ResistHealthDrain = 1.0
+
+[weenie.string]
+Name = "Dalius Kendmar"
+Sex = "Male"
+HeritageGroup = "Aluvian"
+Template = "Warrior"
+
+[weenie.did]
+Setup = 0x02000001
+MotionTable = 0x09000001
+SoundTable = 0x20000001
+CombatTable = 0x30000000
+Icon = 0x06001036
+
+[weenie.attribute]
+Strength = { init_level = 186 }
+Endurance = { init_level = 201 }
+Quickness = { init_level = 169 }
+Coordination = { init_level = 146 }
+Focus = { init_level = 275 }
+Self = { init_level = 280 }
+
+[weenie.vital]
+MaxHealth = { init_level = 200, current_level = 301 }
+MaxStamina = { init_level = 200, current_level = 401 }
+MaxMana = { init_level = 250, current_level = 530 }
+
+[weenie.skill]
+MeleeDefense = { sac = 2, init_level = 1, last_used_time = 1642.540428582949 }
+MissileDefense = { sac = 2, init_level = 1, last_used_time = 1642.540428582949 }
+UnarmedCombat = { sac = 2, init_level = 400, last_used_time = 1642.540428582949 }
+
+[weenie.body_part]
+Head = { d_type = 4, bh = 1, hlf = 0.33, hrf = 0.33, hlb = 0.33, hrb = 0.33 }
+Chest = { d_type = 4, bh = 2, hlf = 0.44, mlf = 0.17, hrf = 0.44, mrf = 0.17, hlb = 0.44, mlb = 0.17, hrb = 0.44, mrb = 0.17 }
+Abdomen = { d_type = 4, bh = 3, mlf = 0.17, mrf = 0.17, mlb = 0.17, mrb = 0.17 }
+UpperArm = { d_type = 4, bh = 1, hlf = 0.23, mlf = 0.03, hrf = 0.23, mrf = 0.03, hlb = 0.23, mlb = 0.03, hrb = 0.23, mrb = 0.03 }
+LowerArm = { d_type = 4, bh = 2, mlf = 0.3, mrf = 0.3, mlb = 0.3, mrb = 0.3 }
+Hand = { d_type = 4, d_val = 2, d_var = 0.75, bh = 2, mlf = 0.2, mrf = 0.2, mlb = 0.2, mrb = 0.2 }
+UpperLeg = { d_type = 4, bh = 3, mlf = 0.13, llf = 0.18, mrf = 0.13, lrf = 0.18, mlb = 0.13, llb = 0.18, mrb = 0.13, lrb = 0.18 }
+LowerLeg = { d_type = 4, bh = 3, llf = 0.6, lrf = 0.6, llb = 0.6, lrb = 0.6 }
+Foot = { d_type = 4, d_val = 2, d_var = 0.75, bh = 3, llf = 0.22, lrf = 0.22, llb = 0.22, lrb = 0.22 }
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 23797
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 23845
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 23789
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 21150
+palette = 20
+shade = 0.1
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 21153
+palette = 20
+shade = 0.1
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 25557
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 25594
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "I cannot read this. It looks like a clue though. Did you find anything else?"
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 25593
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Why give this to me? I cannot read Falatacot... if that is what this strange language is."
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 2
+delay = 2.0
+extent = 1.0
+motion = 0x1300008B
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.01
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x13000085
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.02
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x13000083
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.03
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x1300008D
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.04
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x13000097
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.041
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x1300007C
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 25592
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "DainAlive@Give"
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 25591
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "These are lies fabricated by some confused creature. My dear friend Gareth is dead and we must prove that to our Lady there. I will keep this so that she does not get confused."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 3.0
+extent = 1.0
+message = "Did you find nothing to prove what we already know?"
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "DainAlive"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "DainAlive"
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 1
+extent = 1.0
+motion = 0x430000F5
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 2
+extent = 1.0
+message = "%mn glares at you with distaste."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+delay = 2.0
+extent = 1.0
+message = "You had to tell her."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 4
+delay = 1.5
+extent = 1.0
+message = "What good did you do her by telling her that her husband is now some hideous freak? I asked you to do a simple task and put my Lady's mind at peace, but you just had to go and ruin everything!"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 5
+delay = 4.0
+extent = 1.0
+message = "%mn's eyes suddenly loose their ferocity and he straightens up."
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 6
+delay = 2.0
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 7
+extent = 1.0
+message = "Well, what's done is done. Take your little magic staff and leave us. I have to comfort Talira. I'll make it all right."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 8
+delay = 3.0
+extent = 1.0
+message = "You think you see a slight smile on his face."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "DainDead"
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 1
+extent = 1.0
+motion = 0x1300007D
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "I owe you a great debt my friend. You have helped my Lady put her late husband behind her. With my help she will learn to be happy once more."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TalkedToDaliusKendmar"
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "I have told you of the temple to the west. Search for a great sandstorm and find it's eye."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "Lady Dain may be able to tell you something of use, but I warn you not to cause her undo stress."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "DainAlive@Give"
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 1
+extent = 1.0
+motion = 0x430000F5
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 2
+extent = 1.0
+message = "%mn glares at you in disgust."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+delay = 1.0
+extent = 1.0
+message = "You can't fix the damage you've done now."
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 4
+delay = 1.0
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 5
+delay = 0.5
+extent = 1.0
+message = "Leave us! I'll dispose of this myself."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "DainDead@Give"
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 1
+extent = 1.0
+motion = 0x1300007D
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "You already gave me a copy of this. The deed has been done and I have rewarded you for your services. You aren't trying to trick me are you?"
+
+[[weenie.emote.action]]
+type = "Give"
+order = 3
+delay = 2.0
+extent = 1.0
+destination_type = 0
+weenie_class_id = 25592
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "DainAlive"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "DainDead"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "DainDead"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "TalkedToDaliusKendmar"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "TalkedToDaliusKendmar"
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Hello friend, did Lady Dain ask you to speak with me?"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 2.0
+extent = 1.0
+message = "I must ask a favor of you. I recently discovered something while searching for my long lost friend Gareth Dain."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+delay = 3.0
+extent = 1.0
+message = "I was exploring the wastelands west of here when a giant sandstorm blew in out of nowhere. It stung my face and made it almost impossible to breathe, but I forced my way onward. I eventually came to a calm at the center of the storm where I found an ancient temple. When I approached the structure a great number of Sclavus sprung from the sands and attacked, forcing me to retreat."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 4
+delay = 6.0
+extent = 1.0
+message = "I have told Lady Dain what I discovered and we believe that this is the very Sclavus Temple that Gareth was last seen at. I do not however hold her belief that her husband still lives. She has obsessed over his disappearance for three years now and I dearly wish to see her mourning end."
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 5
+delay = 5.5
+extent = 1.0
+motion = 0x13000083
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 6
+extent = 1.0
+message = "Do her a noble deed and find proof of her husband's death. I am sure that my friend Gareth would have come back if humanly possible, so I know him to be dead. I ask of you to be sure that you bring only proof of his death, she has suffered enough and I could not bear to see her suffering continue. Do this for me and I will reward you."
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 7
+extent = 1.0
+message = "TalkedToDaliusKendmar"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "DainAlive@Give"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "DainDead@Give"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "DainDead@Give"
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 1
+extent = 1.0
+motion = 0x1300007D
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "You have done my Lady and myself a great service. You are truly worthy of my friendship."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+delay = 2.0
+extent = 1.0
+message = "Take this staff as a small token of my appreciation."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 4
+delay = 1.0
+extent = 1.0
+destination_type = 0
+weenie_class_id = 25590
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 5
+extent = 1.0
+message = "DainDead"
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 6
+extent = 1.0
+motion = 0x13000083

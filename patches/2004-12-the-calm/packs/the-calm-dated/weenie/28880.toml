@@ -1,0 +1,535 @@
+[[weenie]]
+class = 28880
+class_name = "scarecrowvicious"
+type = "Creature"
+prov = { from = "source", source = "ACE-World-16PY", revision = "v0.8.8", note = "named in the notes of 2004-12-the-calm (listed as new)" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 49
+PaletteTemplate = 76
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 1
+Level = 79
+ArmorType = 0
+Tolerance = 2
+TargetingTactic = 3
+MaxGeneratedObjects = 4
+InitGeneratedObjects = 2
+PhysicsState = 1032
+GeneratorDestructionType = 1
+ShowableOnRadar = 3
+AiOptions = 1
+XpOverride = 13332
+
+[weenie.bool]
+Stuck = true
+AiUsesMana = false
+IgnoreCollisions = false
+ReportCollisions = true
+Ethereal = false
+
+[weenie.float]
+HeartbeatInterval = 5.0
+HeartbeatTimestamp = 0.0
+HealthRate = 0.3
+StaminaRate = 0.5
+ManaRate = 2.0
+Shade = 1.0
+ArmorModVsSlash = 0.67
+ArmorModVsPierce = 0.1
+ArmorModVsBludgeon = 0.1
+ArmorModVsCold = 0.1
+ArmorModVsFire = 0.7
+ArmorModVsAcid = 0.1
+ArmorModVsElectric = 0.67
+VisualAwarenessRange = 18.0
+PowerupTime = 1.0
+ChargeSpeed = 1.0
+RegenerationInterval = 300.0
+GeneratorRadius = 1.0
+ResistSlash = 0.9
+ResistPierce = 0.52
+ResistBludgeon = 0.52
+ResistFire = 1.0
+ResistCold = 0.52
+ResistAcid = 0.52
+ResistElectric = 0.9
+ResistHealthBoost = 1.0
+ResistStaminaDrain = 1.0
+ResistStaminaBoost = 1.0
+ResistManaDrain = 1.0
+ResistManaBoost = 1.0
+AiUseMagicDelay = 3.0
+ObviousRadarRange = 10.0
+AiAcquireHealth = 2.0
+ResistHealthDrain = 1.0
+
+[weenie.string]
+Name = "Vicious Scarecrow"
+
+[weenie.did]
+Setup = 0x02000984
+MotionTable = 0x0900009D
+SoundTable = 0x20000066
+CombatTable = 0x3000002C
+PaletteBase = 0x04001007
+ClothingBase = 0x10000274
+Icon = 0x06001EA5
+PhysicsEffectTable = 0x34000088
+DeathTreasureType = 0x000001D1
+
+[weenie.attribute]
+Strength = { init_level = 240 }
+Endurance = { init_level = 280 }
+Quickness = { init_level = 230 }
+Coordination = { init_level = 250 }
+Focus = { init_level = 285 }
+Self = { init_level = 285 }
+
+[weenie.vital]
+MaxHealth = { init_level = 149, current_level = 289 }
+MaxStamina = { init_level = 100, current_level = 380 }
+MaxMana = { current_level = 285 }
+
+[weenie.skill]
+MeleeDefense = { sac = 3, init_level = 105, last_used_time = 2073.576579987244 }
+MissileDefense = { sac = 3, init_level = 150, last_used_time = 2073.576579987244 }
+UnarmedCombat = { sac = 3, init_level = 140, last_used_time = 2073.576579987244 }
+ArcaneLore = { sac = 3, init_level = 60, last_used_time = 2073.576579987244 }
+MagicDefense = { sac = 3, init_level = 160, last_used_time = 2073.576579987244 }
+Deception = { sac = 3, init_level = 30, last_used_time = 2073.576579987244 }
+Run = { sac = 3, init_level = 90, last_used_time = 2073.576579987244 }
+CreatureEnchantment = { sac = 3, init_level = 80, last_used_time = 2073.576579987244 }
+LifeMagic = { sac = 3, init_level = 80, last_used_time = 2073.576579987244 }
+WarMagic = { sac = 3, init_level = 80, last_used_time = 2073.576579987244 }
+
+[weenie.body_part]
+Head = { d_type = 4, base_armor = 210, armor_vs_slash = 141, armor_vs_pierce = 21, armor_vs_bludgeon = 21, armor_vs_cold = 21, armor_vs_fire = 147, armor_vs_acid = 21, armor_vs_electric = 141, bh = 1, hlf = 0.33, hrf = 0.33, hlb = 0.33, hrb = 0.33 }
+Chest = { d_type = 4, base_armor = 200, armor_vs_slash = 134, armor_vs_pierce = 20, armor_vs_bludgeon = 20, armor_vs_cold = 20, armor_vs_fire = 140, armor_vs_acid = 20, armor_vs_electric = 134, bh = 2, hlf = 0.44, mlf = 0.17, hrf = 0.44, mrf = 0.17, hlb = 0.44, mlb = 0.17, hrb = 0.44, mrb = 0.17 }
+Abdomen = { d_type = 4, base_armor = 210, armor_vs_slash = 141, armor_vs_pierce = 21, armor_vs_bludgeon = 21, armor_vs_cold = 21, armor_vs_fire = 147, armor_vs_acid = 21, armor_vs_electric = 141, bh = 3, mlf = 0.17, mrf = 0.17, mlb = 0.17, mrb = 0.17 }
+UpperArm = { d_type = 4, base_armor = 210, armor_vs_slash = 141, armor_vs_pierce = 21, armor_vs_bludgeon = 21, armor_vs_cold = 21, armor_vs_fire = 147, armor_vs_acid = 21, armor_vs_electric = 141, bh = 1, hlf = 0.23, mlf = 0.03, hrf = 0.23, mrf = 0.03, hlb = 0.23, mlb = 0.03, hrb = 0.23, mrb = 0.03 }
+LowerArm = { d_type = 4, base_armor = 210, armor_vs_slash = 141, armor_vs_pierce = 21, armor_vs_bludgeon = 21, armor_vs_cold = 21, armor_vs_fire = 147, armor_vs_acid = 21, armor_vs_electric = 141, bh = 2, mlf = 0.3, mrf = 0.3, mlb = 0.3, mrb = 0.3 }
+Hand = { d_type = 4, d_val = 55, d_var = 0.75, base_armor = 210, armor_vs_slash = 141, armor_vs_pierce = 21, armor_vs_bludgeon = 21, armor_vs_cold = 21, armor_vs_fire = 147, armor_vs_acid = 21, armor_vs_electric = 141, bh = 2, mlf = 0.2, mrf = 0.2, mlb = 0.2, mrb = 0.2 }
+UpperLeg = { d_type = 4, base_armor = 210, armor_vs_slash = 141, armor_vs_pierce = 21, armor_vs_bludgeon = 21, armor_vs_cold = 21, armor_vs_fire = 147, armor_vs_acid = 21, armor_vs_electric = 141, bh = 3, mlf = 0.13, llf = 0.18, mrf = 0.13, lrf = 0.18, mlb = 0.13, llb = 0.18, mrb = 0.13, lrb = 0.18 }
+LowerLeg = { d_type = 4, base_armor = 210, armor_vs_slash = 141, armor_vs_pierce = 21, armor_vs_bludgeon = 21, armor_vs_cold = 21, armor_vs_fire = 147, armor_vs_acid = 21, armor_vs_electric = 141, bh = 3, llf = 0.6, lrf = 0.6, llb = 0.6, lrb = 0.6 }
+Foot = { d_type = 4, d_val = 55, d_var = 0.75, base_armor = 210, armor_vs_slash = 141, armor_vs_pierce = 21, armor_vs_bludgeon = 21, armor_vs_cold = 21, armor_vs_fire = 147, armor_vs_acid = 21, armor_vs_electric = 141, bh = 3, llf = 0.22, lrf = 0.22, llb = 0.22, lrb = 0.22 }
+
+[weenie.spell_book]
+174 = 2.009
+197 = 2.009
+247 = 2.008
+1092 = 2.008
+1158 = 2.019
+1174 = 2.053
+1198 = 2.009
+1240 = 2.0
+1263 = 2.009
+1310 = 2.008
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 8395
+stack_size = 12
+
+[[weenie.create_list]]
+destination_type = 9
+weenie_class_id = 8232
+shade = 0.1
+
+[[weenie.create_list]]
+destination_type = 9
+shade = 0.9
+
+[[weenie.create_list]]
+destination_type = 9
+weenie_class_id = 8232
+shade = 0.2
+
+[[weenie.create_list]]
+destination_type = 9
+shade = 0.8
+
+[[weenie.create_list]]
+destination_type = 9
+weenie_class_id = 28876
+shade = 0.05
+
+[[weenie.create_list]]
+destination_type = 9
+shade = 0.95
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.075
+style = 0x8000003C
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000051
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 1.0
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 1
+extent = 1.0
+motion = 0x41000014
+
+[[weenie.event_filter]]
+event = 94
+
+[[weenie.event_filter]]
+event = 414
+
+[[weenie.generator]]
+probability = 0.06
+weenie_class_id = 8232
+delay = 120.0
+init_create = 1
+max_create = 1
+when_create = 2
+where_create = 4
+stack_size = -1
+palette_id = 0
+shade = 0.0
+obj_cell_id = 0x00000000
+origin_x = 2.0
+origin_y = 0.0
+origin_z = 0.0
+angles_w = 1.0
+angles_x = 0.0
+angles_y = 0.0
+angles_z = 0.0
+
+[[weenie.generator]]
+probability = 0.12
+weenie_class_id = 8232
+delay = 120.0
+init_create = 1
+max_create = 1
+when_create = 2
+where_create = 4
+stack_size = -1
+palette_id = 0
+shade = 0.0
+obj_cell_id = 0x00000000
+origin_x = 1.4
+origin_y = 1.4
+origin_z = 0.0
+angles_w = 1.0
+angles_x = 0.0
+angles_y = 0.0
+angles_z = 0.0
+
+[[weenie.generator]]
+probability = 0.18
+weenie_class_id = 8232
+delay = 120.0
+init_create = 1
+max_create = 1
+when_create = 2
+where_create = 4
+stack_size = -1
+palette_id = 0
+shade = 0.0
+obj_cell_id = 0x00000000
+origin_x = 0.0
+origin_y = 2.0
+origin_z = 0.0
+angles_w = 1.0
+angles_x = 0.0
+angles_y = 0.0
+angles_z = 0.0
+
+[[weenie.generator]]
+probability = 0.24
+weenie_class_id = 8232
+delay = 120.0
+init_create = 1
+max_create = 1
+when_create = 2
+where_create = 4
+stack_size = -1
+palette_id = 0
+shade = 0.0
+obj_cell_id = 0x00000000
+origin_x = -1.4
+origin_y = 1.4
+origin_z = 0.0
+angles_w = 1.0
+angles_x = 0.0
+angles_y = 0.0
+angles_z = 0.0
+
+[[weenie.generator]]
+probability = 0.3
+weenie_class_id = 8232
+delay = 120.0
+init_create = 1
+max_create = 1
+when_create = 2
+where_create = 4
+stack_size = -1
+palette_id = 0
+shade = 0.0
+obj_cell_id = 0x00000000
+origin_x = -2.0
+origin_y = 0.0
+origin_z = 0.0
+angles_w = 1.0
+angles_x = 0.0
+angles_y = 0.0
+angles_z = 0.0
+
+[[weenie.generator]]
+probability = 0.36
+weenie_class_id = 8232
+delay = 120.0
+init_create = 1
+max_create = 1
+when_create = 2
+where_create = 4
+stack_size = -1
+palette_id = 0
+shade = 0.0
+obj_cell_id = 0x00000000
+origin_x = -1.4
+origin_y = -1.4
+origin_z = 0.0
+angles_w = 1.0
+angles_x = 0.0
+angles_y = 0.0
+angles_z = 0.0
+
+[[weenie.generator]]
+probability = 0.42
+weenie_class_id = 8232
+delay = 120.0
+init_create = 1
+max_create = 1
+when_create = 2
+where_create = 4
+stack_size = -1
+palette_id = 0
+shade = 0.0
+obj_cell_id = 0x00000000
+origin_x = 0.0
+origin_y = -2.0
+origin_z = 0.0
+angles_w = 1.0
+angles_x = 0.0
+angles_y = 0.0
+angles_z = 0.0
+
+[[weenie.generator]]
+probability = 0.48
+weenie_class_id = 8232
+delay = 120.0
+init_create = 1
+max_create = 1
+when_create = 2
+where_create = 4
+stack_size = -1
+palette_id = 0
+shade = 0.0
+obj_cell_id = 0x00000000
+origin_x = 1.4
+origin_y = -1.4
+origin_z = 0.0
+angles_w = 1.0
+angles_x = 0.0
+angles_y = 0.0
+angles_z = 0.0
+
+[[weenie.generator]]
+probability = 0.54
+weenie_class_id = 8232
+delay = 120.0
+init_create = 1
+max_create = 1
+when_create = 2
+where_create = 4
+stack_size = -1
+palette_id = 0
+shade = 0.0
+obj_cell_id = 0x00000000
+origin_x = 2.0
+origin_y = 0.0
+origin_z = 0.0
+angles_w = 1.0
+angles_x = 0.0
+angles_y = 0.0
+angles_z = 0.0
+
+[[weenie.generator]]
+probability = 0.6
+weenie_class_id = 8232
+delay = 120.0
+init_create = 1
+max_create = 1
+when_create = 2
+where_create = 4
+stack_size = -1
+palette_id = 0
+shade = 0.0
+obj_cell_id = 0x00000000
+origin_x = 1.4
+origin_y = 1.4
+origin_z = 0.0
+angles_w = 1.0
+angles_x = 0.0
+angles_y = 0.0
+angles_z = 0.0
+
+[[weenie.generator]]
+probability = 0.66
+weenie_class_id = 8232
+delay = 120.0
+init_create = 1
+max_create = 1
+when_create = 2
+where_create = 4
+stack_size = -1
+palette_id = 0
+shade = 0.0
+obj_cell_id = 0x00000000
+origin_x = 0.0
+origin_y = 2.0
+origin_z = 0.0
+angles_w = 1.0
+angles_x = 0.0
+angles_y = 0.0
+angles_z = 0.0
+
+[[weenie.generator]]
+probability = 0.72
+weenie_class_id = 8232
+delay = 120.0
+init_create = 1
+max_create = 1
+when_create = 2
+where_create = 4
+stack_size = -1
+palette_id = 0
+shade = 0.0
+obj_cell_id = 0x00000000
+origin_x = -1.4
+origin_y = 1.4
+origin_z = 0.0
+angles_w = 1.0
+angles_x = 0.0
+angles_y = 0.0
+angles_z = 0.0
+
+[[weenie.generator]]
+probability = 0.78
+weenie_class_id = 8232
+delay = 120.0
+init_create = 1
+max_create = 1
+when_create = 2
+where_create = 4
+stack_size = -1
+palette_id = 0
+shade = 0.0
+obj_cell_id = 0x00000000
+origin_x = -2.0
+origin_y = 0.0
+origin_z = 0.0
+angles_w = 1.0
+angles_x = 0.0
+angles_y = 0.0
+angles_z = 0.0
+
+[[weenie.generator]]
+probability = 0.84
+weenie_class_id = 8232
+delay = 120.0
+init_create = 1
+max_create = 1
+when_create = 2
+where_create = 4
+stack_size = -1
+palette_id = 0
+shade = 0.0
+obj_cell_id = 0x00000000
+origin_x = -1.4
+origin_y = -1.4
+origin_z = 0.0
+angles_w = 1.0
+angles_x = 0.0
+angles_y = 0.0
+angles_z = 0.0
+
+[[weenie.generator]]
+probability = 0.9
+weenie_class_id = 8232
+delay = 120.0
+init_create = 1
+max_create = 1
+when_create = 2
+where_create = 4
+stack_size = -1
+palette_id = 0
+shade = 0.0
+obj_cell_id = 0x00000000
+origin_x = 0.0
+origin_y = -2.0
+origin_z = 0.0
+angles_w = 1.0
+angles_x = 0.0
+angles_y = 0.0
+angles_z = 0.0
+
+[[weenie.generator]]
+probability = 0.96
+weenie_class_id = 8232
+delay = 120.0
+init_create = 1
+max_create = 1
+when_create = 2
+where_create = 4
+stack_size = -1
+palette_id = 0
+shade = 0.0
+obj_cell_id = 0x00000000
+origin_x = 1.4
+origin_y = -1.4
+origin_z = 0.0
+angles_w = 1.0
+angles_x = 0.0
+angles_y = 0.0
+angles_z = 0.0
+
+[[weenie.generator]]
+probability = 1.0
+weenie_class_id = 22247
+delay = 120.0
+init_create = 1
+max_create = 1
+when_create = 2
+where_create = 4
+stack_size = -1
+palette_id = 0
+shade = 0.0
+obj_cell_id = 0x00000000
+origin_x = 2.0
+origin_y = -2.0
+origin_z = 0.0
+angles_w = 1.0
+angles_x = 0.0
+angles_y = 0.0
+angles_z = 0.0

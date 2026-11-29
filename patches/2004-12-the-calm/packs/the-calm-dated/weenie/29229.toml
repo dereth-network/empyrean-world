@@ -1,0 +1,380 @@
+[[weenie]]
+class = 29229
+class_name = "philosopherishaq"
+type = "Creature"
+prov = { from = "source", source = "ACE-World-16PY", revision = "v0.8.8", note = "named in the notes of 2004-12-the-calm (listed as new)" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 31
+PaletteTemplate = 9
+ItemsCapacity = -1
+ContainersCapacity = -1
+Mass = 120
+ItemUseable = 32
+Level = 111
+ArmorType = 0
+PhysicsState = 6292504
+RadarBlipColor = 8
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+XpOverride = 161
+
+[weenie.bool]
+Stuck = true
+AllowGive = true
+ReportCollisions = true
+Ethereal = false
+Attackable = false
+ReportCollisionsAsEnvironment = true
+AllowEdgeSlide = true
+NeverFailCasting = true
+AiImmobile = true
+
+[weenie.float]
+HealthRate = 0.16
+StaminaRate = 5.0
+ManaRate = 1.0
+Shade = 1.0
+ArmorModVsSlash = 0.9
+ArmorModVsPierce = 1.0
+ArmorModVsBludgeon = 1.1
+ArmorModVsCold = 0.4
+ArmorModVsFire = 0.4
+ArmorModVsAcid = 1.0
+ArmorModVsElectric = 0.6
+UseRadius = 3.0
+ResistSlash = 1.0
+ResistPierce = 1.0
+ResistBludgeon = 1.0
+ResistFire = 1.0
+ResistCold = 1.0
+ResistAcid = 1.0
+ResistElectric = 1.0
+ResistHealthBoost = 1.0
+ResistStaminaDrain = 1.0
+ResistStaminaBoost = 1.0
+ResistManaDrain = 1.0
+ResistManaBoost = 1.0
+ObviousRadarRange = 10.0
+ResistHealthDrain = 1.0
+
+[weenie.string]
+Name = "Ishaq the Philosopher"
+Sex = "Male"
+HeritageGroup = "Gharu'ndim"
+Template = "Natural Philosopher"
+
+[weenie.did]
+Setup = 0x02000001
+MotionTable = 0x09000001
+SoundTable = 0x20000001
+CombatTable = 0x30000000
+PaletteBase = 0x0400007E
+ClothingBase = 0x10000059
+Icon = 0x06001036
+
+[weenie.attribute]
+Strength = { init_level = 60 }
+Endurance = { init_level = 70 }
+Quickness = { init_level = 80 }
+Coordination = { init_level = 50 }
+Focus = { init_level = 120 }
+Self = { init_level = 130 }
+
+[weenie.vital]
+MaxHealth = { init_level = 10, current_level = 45 }
+MaxStamina = { init_level = 10, current_level = 80 }
+MaxMana = { init_level = 10, current_level = 140 }
+
+[weenie.body_part]
+Head = { d_type = 4, bh = 1, hlf = 0.33, hrf = 0.33, hlb = 0.33, hrb = 0.33 }
+Chest = { d_type = 4, bh = 2, hlf = 0.44, mlf = 0.17, hrf = 0.44, mrf = 0.17, hlb = 0.44, mlb = 0.17, hrb = 0.44, mrb = 0.17 }
+Abdomen = { d_type = 4, bh = 3, mlf = 0.17, mrf = 0.17, mlb = 0.17, mrb = 0.17 }
+UpperArm = { d_type = 4, bh = 1, hlf = 0.23, mlf = 0.03, hrf = 0.23, mrf = 0.03, hlb = 0.23, mlb = 0.03, hrb = 0.23, mrb = 0.03 }
+LowerArm = { d_type = 4, bh = 2, mlf = 0.3, mrf = 0.3, mlb = 0.3, mrb = 0.3 }
+Hand = { d_type = 4, d_val = 2, d_var = 0.75, bh = 2, mlf = 0.2, mrf = 0.2, mlb = 0.2, mrb = 0.2 }
+UpperLeg = { d_type = 4, bh = 3, mlf = 0.13, llf = 0.18, mrf = 0.13, lrf = 0.18, mlb = 0.13, llb = 0.18, mrb = 0.13, lrb = 0.18 }
+LowerLeg = { d_type = 4, bh = 3, llf = 0.6, lrf = 0.6, llb = 0.6, lrb = 0.6 }
+Foot = { d_type = 4, d_val = 2, d_var = 0.75, bh = 3, llf = 0.22, lrf = 0.22, llb = 0.22, lrb = 0.22 }
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 2587
+palette = 9
+shade = 0.6
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 2601
+palette = 4
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 115
+palette = 4
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 29234
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "My notes! My notes! What have you done to my notes?"
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 2
+extent = 1.0
+motion = 0x13000079
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+delay = 1.0
+extent = 1.0
+message = "Not only have you betrayed my trust, but you ruined my work! My great manuscript! Ahhh!"
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 4
+delay = 1.0
+extent = 1.0
+motion = 0x13000095
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 5
+extent = 1.0
+message = "Begone! Get out of my sight! And never return! I will remember your infamy until the end of my days!"
+
+[[weenie.emote.action]]
+type = "CastSpellInstant"
+order = 6
+extent = 1.0
+spell_id = 1634
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 29231
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "What's this? Tanami's Crossbow ... Oh! That clever young man in Ayan Baqur! Nice enough fellow, although perhaps not much of a scholar."
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.001
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Say"
+message = "Now where did I put that book ... ?"
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.002
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Say"
+message = "Did you know that the Phyntos Wasp is strictly matriarchal? Oh ... wait, that may have been Monougas. Or maybe Mites.  ... I can't quite remember."
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.003
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Say"
+message = "Was it 'red sky at night, reedshark's delight'? Or 'black sky at night'? Black makes rather more sense, but ... I know I wrote it down somewhere."
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 29233
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "There it is! The key to my storage chest! Thank you so much! Now I can continue my great work!"
+
+[[weenie.emote.action]]
+type = "Give"
+order = 2
+delay = 1.0
+extent = 1.0
+destination_type = 0
+weenie_class_id = 29230
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "AwardXP"
+order = 3
+extent = 1.0
+amount_64 = 10000000
+hero_xp_64 = 0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 4
+extent = 1.0
+message = "Here, as I promised, is your reward. Are you sure you wouldn't like to hear some of my manuscript? I could just run and get my notes ... ? No? Well, no worries."
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 5
+extent = 1.0
+motion = 0x13000087
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 6
+delay = 1.0
+extent = 1.0
+message = "Thank you again. Be sure to drop by again sometime! You may need to remind me of our meeting, however - my memory isn't so good these days, I'm afraid."
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 2
+extent = 1.0
+message = "IshaqsLostKeyPickedUpNotes1204"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "IshaqsLostKeyPickedUpNotes1204"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "What? What?! You were in my chest? And after I asked you specifically not to pry into my things?!"
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 1
+extent = 1.0
+motion = 0x13000079
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "Well! I don't know how you were raised, but in my family we call that thieving! Get out! Get out of my house now! I won't have anything more to do with you!"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "IshaqsLostKeyPickedUpKey1204"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "It's you! Well, did you find my lost key? Come on, hand it over! Or ... wait ... did you already give it to me? Damn my frail old memory!"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "IshaqsLostKeyPickedUpNotes1204"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "IshaqsLostKeyPickedUpKey1204"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "IshaqsLostKeyPickedUpKey1204"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Well, hello there, stranger! What brings you to this forsaken corner of Osteth? I myself came for some peace and quiet!"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "Oh, no, I didn't mean it that way! You are welcome here! In fact, I could use your help ..."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "Ishaq sighs loudly."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+delay = 1.0
+extent = 1.0
+message = "I'm having some trouble remembering where I left the key to my storage chest. My memory isn't so good these days, I'm afraid. And all my notes are in that chest!"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 4
+extent = 1.0
+message = "Until I find the key, I can't continue on my great work, Volume 12 of \"The Peculiar Nature and Behavior of Derethian Fauna with Especial Emphasis on Cross-World Speciation\"."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 5
+extent = 1.0
+message = "Ishaq looks at you hopefully."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 6
+delay = 1.0
+extent = 1.0
+message = "Tell you what! If you can find the key for me, I'll let you read my manuscript! How about that? ... No? ... Well, I understand - not everyone is a scholar, I suppose. Hmm ... I do have a nice mace I would be happy to give you. I don't have much use for it myself anymore."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 7
+delay = 1.0
+extent = 1.0
+message = "Do we have a deal? Good! I believe I left the key in my cellar - you can find it behind my house. But please - don't go prying into my belongings. I am trusting you in my house; I trust that you will repay me with your good behavior."

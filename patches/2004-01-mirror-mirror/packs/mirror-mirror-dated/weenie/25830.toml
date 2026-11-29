@@ -1,0 +1,553 @@
+[[weenie]]
+class = 25830
+class_name = "shrinejojiisawato"
+type = "Creature"
+prov = { from = "source", source = "ACE-World-16PY", revision = "v0.8.8", note = "dated by wcid, window 2004-01-mirror-mirror: confidence one-patch" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 31
+ItemsCapacity = -1
+ContainersCapacity = -1
+Mass = 120
+ItemUseable = 32
+Level = 1570
+ArmorType = 0
+PhysicsState = 6292504
+RadarBlipColor = 8
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+XpOverride = 155310
+
+[weenie.bool]
+Stuck = true
+AllowGive = true
+ReportCollisions = true
+Ethereal = false
+Attackable = false
+ReportCollisionsAsEnvironment = true
+AllowEdgeSlide = true
+AiImmobile = true
+DontTurnOrMoveWhenGiving = true
+NpcLooksLikeObject = true
+NpcInteractsSilently = true
+
+[weenie.float]
+HeartbeatInterval = 5.0
+HeartbeatTimestamp = 0.0
+HealthRate = 0.16
+StaminaRate = 5.0
+ManaRate = 1.0
+ArmorModVsSlash = 0.9
+ArmorModVsPierce = 1.0
+ArmorModVsBludgeon = 1.1
+ArmorModVsCold = 0.4
+ArmorModVsFire = 0.4
+ArmorModVsAcid = 1.0
+ArmorModVsElectric = 0.6
+UseRadius = 3.0
+ResistSlash = 1.0
+ResistPierce = 1.0
+ResistBludgeon = 1.0
+ResistFire = 1.0
+ResistCold = 1.0
+ResistAcid = 1.0
+ResistElectric = 1.0
+ResistHealthBoost = 1.0
+ResistStaminaDrain = 1.0
+ResistStaminaBoost = 1.0
+ResistManaDrain = 1.0
+ResistManaBoost = 1.0
+ObviousRadarRange = 10.0
+ResistHealthDrain = 1.0
+
+[weenie.string]
+Name = "Jojii Shrine"
+
+[weenie.did]
+Setup = 0x02000F48
+MotionTable = 0x090000FC
+SoundTable = 0x20000014
+Icon = 0x06002B14
+
+[weenie.attribute]
+Strength = { init_level = 220 }
+Endurance = { init_level = 200 }
+Quickness = { init_level = 170 }
+Coordination = { init_level = 220 }
+Focus = { init_level = 150 }
+Self = { init_level = 150 }
+
+[weenie.vital]
+MaxHealth = { init_level = 150, current_level = 250 }
+MaxStamina = { init_level = 235, current_level = 435 }
+MaxMana = { init_level = 150, current_level = 300 }
+
+[weenie.skill]
+MeleeDefense = { sac = 2, init_level = 1, last_used_time = 1670.9803092307354 }
+MissileDefense = { sac = 2, init_level = 1, last_used_time = 1670.9803092307354 }
+UnarmedCombat = { sac = 2, init_level = 1, last_used_time = 1670.9803092307354 }
+Deception = { sac = 3, init_level = 9999, last_used_time = 1670.9803092307354 }
+
+[weenie.body_part]
+Head = { d_type = 4, bh = 1, hlf = 0.33, hrf = 0.33, hlb = 0.33, hrb = 0.33 }
+Chest = { d_type = 4, bh = 2, hlf = 0.44, mlf = 0.17, hrf = 0.44, mrf = 0.17, hlb = 0.44, mlb = 0.17, hrb = 0.44, mrb = 0.17 }
+Abdomen = { d_type = 4, bh = 3, mlf = 0.17, mrf = 0.17, mlb = 0.17, mrb = 0.17 }
+UpperArm = { d_type = 4, bh = 1, hlf = 0.23, mlf = 0.03, hrf = 0.23, mrf = 0.03, hlb = 0.23, mlb = 0.03, hrb = 0.23, mrb = 0.03 }
+LowerArm = { d_type = 4, bh = 2, mlf = 0.3, mrf = 0.3, mlb = 0.3, mrb = 0.3 }
+Hand = { d_type = 4, d_val = 2, d_var = 0.75, bh = 2, mlf = 0.2, mrf = 0.2, mlb = 0.2, mrb = 0.2 }
+UpperLeg = { d_type = 4, bh = 3, mlf = 0.13, llf = 0.18, mrf = 0.13, lrf = 0.18, mlb = 0.13, llb = 0.18, mrb = 0.13, lrb = 0.18 }
+LowerLeg = { d_type = 4, bh = 3, llf = 0.6, lrf = 0.6, llb = 0.6, lrb = 0.6 }
+Foot = { d_type = 4, d_val = 2, d_var = 0.75, bh = 3, llf = 0.22, lrf = 0.22, llb = 0.22, lrb = 0.22 }
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "EmptySoulUnicorn"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 0.05
+quest = "EmptySoulUnicorn"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Every knot was once straight."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 0.1
+quest = "EmptySoulUnicorn"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "No knot unties itself."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 0.15
+quest = "EmptySoulUnicorn"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Slotted spoons cannot hold soup."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 0.2
+quest = "EmptySoulUnicorn"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Slotted spoons can catch carrots."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 0.25
+quest = "EmptySoulUnicorn"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "The harder to obtain, the better to have."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 0.3
+quest = "EmptySoulUnicorn"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "The greater the good, the more difficult the task."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 0.35
+quest = "EmptySoulUnicorn"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Children listen to the wisdom of parents."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 0.4
+quest = "EmptySoulUnicorn"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Children's minds are parchments and ink-filled quills."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 0.45
+quest = "EmptySoulUnicorn"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Want is not need."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 0.5
+quest = "EmptySoulUnicorn"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Necessity is a force of motivation."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 0.55
+quest = "EmptySoulUnicorn"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Wisdom is knowledge that is understood."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 0.6
+quest = "EmptySoulUnicorn"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "The frog inside a well sees the sky as a lid."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 0.65
+quest = "EmptySoulUnicorn"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Drink water, remember the source."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 0.7
+quest = "EmptySoulUnicorn"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "All that you have is the earning of others."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 0.75
+quest = "EmptySoulUnicorn"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "There is no gift so great as gratitude."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 0.8
+quest = "EmptySoulUnicorn"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Steel is edged and sharp, but it cannot wound pride as can words."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 0.85
+quest = "EmptySoulUnicorn"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Save today what you would spend tomorrow."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 0.9
+quest = "EmptySoulUnicorn"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Refrain from dishonoring the source of your wealth."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 0.95
+quest = "EmptySoulUnicorn"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Recall the teachings of the past in all that you do."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "EmptySoulUnicorn"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "The gravest danger is ignorance."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "EmptySoul"
+
+[[weenie.emote.action]]
+type = "ForceMotion"
+extent = 1.0
+motion = 0x4300011C
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 1
+extent = 1.0
+message = "EmptySoulUnicorn"
+
+[[weenie.emote.action]]
+type = "TextDirect"
+order = 2
+extent = 1.0
+message = "As you sit and pray at the small shrine you see a small note resting on the top.  You take the note."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 3
+extent = 1.0
+destination_type = 0
+weenie_class_id = 25941
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "EmptySoulUnicorn"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "EmptySoul"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 0.05
+quest = "EmptySoul"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Every knot was once straight."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 0.1
+quest = "EmptySoul"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "No knot unties itself."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 0.15
+quest = "EmptySoul"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Slotted spoons cannot hold soup."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 0.2
+quest = "EmptySoul"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Slotted spoons can catch carrots."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 0.25
+quest = "EmptySoul"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "The harder to obtain, the better to have."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 0.3
+quest = "EmptySoul"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "The greater the good, the more difficult the task."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 0.35
+quest = "EmptySoul"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Children listen to the wisdom of parents."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 0.4
+quest = "EmptySoul"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Children's minds are parchments and ink-filled quills."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 0.45
+quest = "EmptySoul"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Want is not need."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 0.5
+quest = "EmptySoul"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Necessity is a force of motivation."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 0.55
+quest = "EmptySoul"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Wisdom is knowledge that is understood."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 0.6
+quest = "EmptySoul"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "The frog inside a well sees the sky as a lid."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 0.65
+quest = "EmptySoul"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Drink water, remember the source."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 0.7
+quest = "EmptySoul"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "All that you have is the earning of others."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 0.75
+quest = "EmptySoul"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "There is no gift so great as gratitude."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 0.8
+quest = "EmptySoul"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Steel is edged and sharp, but it cannot wound pride as can words."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 0.85
+quest = "EmptySoul"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Save today what you would spend tomorrow."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 0.9
+quest = "EmptySoul"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Refrain from dishonoring the source of your wealth."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 0.95
+quest = "EmptySoul"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Recall the teachings of the past in all that you do."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "EmptySoul"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "The gravest danger is ignorance."

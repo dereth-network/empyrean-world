@@ -1,0 +1,473 @@
+[[weenie]]
+class = 30464
+class_name = "amarothcraftingforges"
+type = "Creature"
+prov = { from = "source", source = "ACE-World-16PY", revision = "v0.8.8", note = "dated by wcid, window 2004-12-the-calm: confidence one-patch" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 5
+PaletteTemplate = 21
+ItemsCapacity = -1
+ContainersCapacity = -1
+Mass = 120
+ItemUseable = 32
+Level = 72
+ArmorType = 0
+PhysicsState = 6292504
+RadarBlipColor = 8
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+XpOverride = 1220
+
+[weenie.bool]
+Stuck = true
+AllowGive = true
+ReportCollisions = true
+Ethereal = false
+Attackable = false
+ReportCollisionsAsEnvironment = true
+AllowEdgeSlide = true
+AiImmobile = true
+
+[weenie.float]
+HeartbeatInterval = 5.0
+HeartbeatTimestamp = 0.0
+HealthRate = 0.16
+StaminaRate = 5.0
+ManaRate = 1.0
+Shade = 0.5
+ArmorModVsSlash = 0.9
+ArmorModVsPierce = 1.0
+ArmorModVsBludgeon = 1.1
+ArmorModVsCold = 0.4
+ArmorModVsFire = 0.4
+ArmorModVsAcid = 1.0
+ArmorModVsElectric = 0.6
+UseRadius = 3.0
+ResistSlash = 1.0
+ResistPierce = 1.0
+ResistBludgeon = 1.0
+ResistFire = 1.0
+ResistCold = 1.0
+ResistAcid = 1.0
+ResistElectric = 1.0
+ResistHealthBoost = 1.0
+ResistStaminaDrain = 1.0
+ResistStaminaBoost = 1.0
+ResistManaDrain = 1.0
+ResistManaBoost = 1.0
+ObviousRadarRange = 10.0
+ResistHealthDrain = 1.0
+
+[weenie.string]
+Name = "Amaroth"
+Template = "Lugian Emissary"
+
+[weenie.did]
+Setup = 0x02000A0B
+MotionTable = 0x09000006
+SoundTable = 0x2000000A
+CombatTable = 0x30000003
+PaletteBase = 0x040010C6
+ClothingBase = 0x1000047A
+Icon = 0x06001037
+
+[weenie.attribute]
+Strength = { init_level = 212 }
+Endurance = { init_level = 170 }
+Quickness = { init_level = 120 }
+Coordination = { init_level = 195 }
+Focus = { init_level = 220 }
+Self = { init_level = 230 }
+
+[weenie.vital]
+MaxHealth = { current_level = 85 }
+MaxStamina = { init_level = 10, current_level = 180 }
+MaxMana = { current_level = 230 }
+
+[weenie.body_part]
+Head = { d_type = 4, bh = 1, hlf = 0.33, hrf = 0.33, hlb = 0.33, hrb = 0.33 }
+Chest = { d_type = 4, bh = 2, hlf = 0.44, mlf = 0.17, hrf = 0.44, mrf = 0.17, hlb = 0.44, mlb = 0.17, hrb = 0.44, mrb = 0.17 }
+Abdomen = { d_type = 4, bh = 3, mlf = 0.17, mrf = 0.17, mlb = 0.17, mrb = 0.17 }
+UpperArm = { d_type = 4, bh = 1, hlf = 0.23, mlf = 0.03, hrf = 0.23, mrf = 0.03, hlb = 0.23, mlb = 0.03, hrb = 0.23, mrb = 0.03 }
+LowerArm = { d_type = 4, bh = 2, mlf = 0.3, mrf = 0.3, mlb = 0.3, mrb = 0.3 }
+Hand = { d_type = 4, d_val = 2, d_var = 0.75, bh = 2, mlf = 0.2, mrf = 0.2, mlb = 0.2, mrb = 0.2 }
+UpperLeg = { d_type = 4, bh = 3, mlf = 0.13, llf = 0.18, mrf = 0.13, lrf = 0.18, mlb = 0.13, llb = 0.18, mrb = 0.13, lrb = 0.18 }
+LowerLeg = { d_type = 4, bh = 3, llf = 0.6, lrf = 0.6, llb = 0.6, lrb = 0.6 }
+Foot = { d_type = 4, d_val = 2, d_var = 0.75, bh = 3, llf = 0.22, lrf = 0.22, llb = 0.22, lrb = 0.22 }
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 30459
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "RefuseRingSet"
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 30457
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "RefuseRingSet"
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 30458
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "RefuseRingSet"
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 30477
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "I have no need of such reconnaissance. But you would do well to heed the words within it. It appears the Virindi have some plan for you Isparians."
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 30476
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "This is not the Forge Essence which I require. Perhaps you should visit my kinsman, Kerrak. He may be found in Shoushi at the moment. But you must not tarry. We shall not remain on your shores for long."
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 30475
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "This is not the Forge Essence which I require. Perhaps you should visit my kinsman, Urleg. He may be found in Yaraq at the moment. But you must not tarry. We shall not remain on your shores for long."
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 30474
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqEvent"
+order = 2
+extent = 1.0
+message = "EventCraftingForgesHoltburg"
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+order = 2
+extent = 1.0
+message = "MidCheck"
+min = 1
+max = 69
+stat = 25
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "MidCheck"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "You are a young Isparian, aren't you? I fear that you lack the power to aid me in this endeavor."
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "HighCheck"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "Isparian, hear my offer."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "Working with my citadel brothers, I discovered a way to construct forges which will bestow crafting boons to those that use it. We desire to place these forges within our citadels that we might better equip our warriors with the supplies which are so necessary in combat."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "However, we require the assistance of one brave enough to delve the depths of the Virindi Power Forges. The Overseers of those Forges carry a Forge Essence which I need if I am to construct these crafting boons."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+delay = 1.0
+extent = 1.0
+message = "If you can venture into one of these pits and retrieve a Forge Essence, I will reward you handsomely. In addition, in my appreciation I will place five crafting forges for all of your people to use."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 4
+delay = 1.0
+extent = 1.0
+message = "The Southern Power Forge lies upon the southern shore of the Inner Sea. Be safe, young Isparian, and be quick. My time here is short. I shall leave your lands before the snow recedes."
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "MidCheck"
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+extent = 1.0
+message = "HighCheck"
+min = 70
+max = 99
+stat = 25
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "HighCheck"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "You are quite the powerful Isparian. Too powerful, I fear, for such a quest as I have to bestow."
+
+[[weenie.emote]]
+category = "EventSuccess"
+probability = 1.0
+quest = "EventCraftingForgesHoltburg"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "Isparian, you have done both our races a great service."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "%mn smiles broadly."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "If you were not so small, I would invite you to join our citadel as a fellow in arms."
+
+[[weenie.emote.action]]
+type = "AwardLevelProportionalXP"
+order = 3
+extent = 1.0
+min_64 = 0
+max_64 = 33225617
+display = false
+percent = 0.2
+
+[[weenie.emote]]
+category = "EventFailure"
+probability = 1.0
+quest = "EventCraftingForgesHoltburg"
+
+[[weenie.emote.action]]
+type = "StartEvent"
+extent = 1.0
+message = "EventCraftingForgesHoltburg"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "Isparian, you have done both our races a great service."
+
+[[weenie.emote.action]]
+type = "AwardLevelProportionalXP"
+order = 2
+extent = 1.0
+min_64 = 0
+max_64 = 33225617
+display = false
+percent = 0.2
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 3
+delay = 3.0
+extent = 1.0
+message = "%mn smiles broadly."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 4
+delay = 3.0
+extent = 1.0
+message = "If you were not so small, I would invite you to join our citadel as a fellow in arms."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 5
+delay = 3.0
+extent = 1.0
+message = "I shall not forget my promise. As a gesture of appreciation, I shall erect a series of crafting forges in the town of Holtburg."
+
+[[weenie.emote.action]]
+type = "WorldBroadcast"
+order = 6
+delay = 5.0
+extent = 1.0
+message = "%tn has defeated the Southern Overseer and delivered its Forge Essence to the Lugian Amaroth. In exchange, Amaroth has assembled and activated the crafting forges in the town of Holtburg. Crafters the world over owe a debt of gratitude to the mighty %tn!"
+
+[[weenie.emote.action]]
+type = "LocalBroadcast"
+order = 7
+delay = 5.0
+message = "The incantations necessary to create these forges are arcane indeed! Please wait a moment, I suddenly feel the need to meditate upon them."
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 8
+delay = 1.0
+extent = 1.0
+motion = 0x10000052
+
+[[weenie.emote.action]]
+type = "LocalBroadcast"
+order = 9
+delay = 10.0
+message = "Half a moment, as I contemplate the infinite crafting mysteries of the universe!"
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 10
+delay = 1.0
+extent = 1.0
+motion = 0x10000052
+
+[[weenie.emote.action]]
+type = "LocalBroadcast"
+order = 11
+delay = 10.0
+message = "Ah! The beauty of my crafting forges! I am so fortunate that such a brave adventurer was able to bring me the forge essence that I required."
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 12
+delay = 1.0
+extent = 1.0
+motion = 0x10000052
+
+[[weenie.emote.action]]
+type = "LocalBroadcast"
+order = 13
+delay = 10.0
+message = "Such a lovely day we're having, don't you agree?"
+
+[[weenie.emote.action]]
+type = "LocalBroadcast"
+order = 14
+delay = 8.0
+message = "Voila! I have finished my meditations. Alright, who's next?"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "RefuseRingsSet"
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "This is your reward by rights, Isparian. I would not deprive you of such a boon, though I thank you for your kindness."

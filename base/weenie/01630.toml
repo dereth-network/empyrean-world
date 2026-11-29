@@ -1,0 +1,193 @@
+[[weenie]]
+class = 1630
+class_name = "zombielichlord"
+type = "Creature"
+
+[weenie.int]
+ItemType = 16
+CreatureType = 14
+PaletteTemplate = 69
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 1
+Level = 35
+ArmorType = 0
+CombatMode = 1
+TargetingTactic = 3
+PhysicsState = 1032
+AiAllowedCombatStyle = 183
+ShowableOnRadar = 2
+AiOptions = 1
+
+[weenie.bool]
+Stuck = true
+AiUsesMana = true
+IgnoreCollisions = false
+ReportCollisions = true
+Ethereal = false
+NeverFailCasting = true
+
+[weenie.float]
+HeartbeatInterval = 5.0
+HeartbeatTimestamp = 0.0
+HealthRate = 0.45
+StaminaRate = 0.5
+ManaRate = 2.0
+Shade = 0.5
+ArmorModVsSlash = 0.8
+ArmorModVsPierce = 1.3
+ArmorModVsBludgeon = 1.0
+ArmorModVsCold = 4.0
+ArmorModVsFire = 0.5
+ArmorModVsAcid = 1.0
+ArmorModVsElectric = 0.9
+VisualAwarenessRange = 18.0
+PowerupTime = 1.1
+ChargeSpeed = 1.0
+ResistSlash = 1.0
+ResistPierce = 0.52
+ResistBludgeon = 0.75
+ResistFire = 1.0
+ResistCold = 0.2
+ResistAcid = 0.75
+ResistElectric = 0.86
+ResistHealthBoost = 1.0
+ResistStaminaDrain = 1.0
+ResistStaminaBoost = 1.0
+ResistManaDrain = 1.0
+ResistManaBoost = 1.0
+AiUseMagicDelay = 3.0
+ObviousRadarRange = 10.0
+FocusedProbability = 0.6
+AiAcquireHealth = 2.0
+ResistHealthDrain = 1.0
+
+[weenie.string]
+Name = "Lich Lord"
+
+[weenie.did]
+Setup = 0x02000197
+MotionTable = 0x09000017
+SoundTable = 0x20000016
+CombatTable = 0x30000000
+PaletteBase = 0x04000742
+ClothingBase = 0x10000066
+Icon = 0x06001226
+PhysicsEffectTable = 0x34000028
+WieldedTreasureType = 0x000000F9
+DeathTreasureType = 0x00002D6E
+
+[weenie.attribute]
+Strength = { init_level = 150 }
+Endurance = { init_level = 175 }
+Quickness = { init_level = 130 }
+Coordination = { init_level = 135 }
+Focus = { init_level = 150 }
+Self = { init_level = 155 }
+
+[weenie.vital]
+MaxHealth = { init_level = 90, current_level = 178 }
+MaxStamina = { init_level = 150, current_level = 325 }
+MaxMana = { init_level = 150, current_level = 305 }
+
+[weenie.skill]
+Axe = { sac = 3, init_level = 125, last_used_time = 310.24207678716743 }
+Bow = { sac = 3, init_level = 100, last_used_time = 310.24207678716743 }
+Crossbow = { sac = 3, init_level = 100, last_used_time = 310.24207678716743 }
+Mace = { sac = 3, init_level = 125, last_used_time = 310.24207678716743 }
+MeleeDefense = { sac = 3, init_level = 125, last_used_time = 310.24207678716743 }
+MissileDefense = { sac = 3, init_level = 135, last_used_time = 310.24207678716743 }
+Spear = { sac = 3, init_level = 125, last_used_time = 310.24207678716743 }
+Staff = { sac = 3, init_level = 125, last_used_time = 310.24207678716743 }
+Sword = { sac = 3, init_level = 125, last_used_time = 310.24207678716743 }
+UnarmedCombat = { sac = 3, init_level = 125, last_used_time = 310.24207678716743 }
+ArcaneLore = { sac = 2, init_level = 200, last_used_time = 310.24207678716743 }
+MagicDefense = { sac = 3, init_level = 170, last_used_time = 310.24207678716743 }
+Deception = { sac = 2, init_level = 50, last_used_time = 310.24207678716743 }
+CreatureEnchantment = { sac = 3, init_level = 175, last_used_time = 310.24207678716743 }
+LifeMagic = { sac = 3, init_level = 175, last_used_time = 310.24207678716743 }
+WarMagic = { sac = 3, init_level = 175, last_used_time = 310.24207678716743 }
+
+[weenie.body_part]
+Head = { d_type = 4, base_armor = 110, bh = 1, hlf = 0.33, hrf = 0.33, hlb = 0.33, hrb = 0.33 }
+Chest = { d_type = 4, base_armor = 120, bh = 2, hlf = 0.44, mlf = 0.17, hrf = 0.44, mrf = 0.17, hlb = 0.44, mlb = 0.17, hrb = 0.44, mrb = 0.17 }
+Abdomen = { d_type = 4, base_armor = 120, bh = 3, mlf = 0.17, mrf = 0.17, mlb = 0.17, mrb = 0.17 }
+UpperArm = { d_type = 4, base_armor = 110, bh = 1, hlf = 0.23, mlf = 0.03, hrf = 0.23, mrf = 0.03, hlb = 0.23, mlb = 0.03, hrb = 0.23, mrb = 0.03 }
+LowerArm = { d_type = 4, base_armor = 120, bh = 2, mlf = 0.3, mrf = 0.3, mlb = 0.3, mrb = 0.3 }
+Hand = { d_type = 4, d_val = 2, d_var = 0.75, base_armor = 130, bh = 2, mlf = 0.2, mrf = 0.2, mlb = 0.2, mrb = 0.2 }
+UpperLeg = { d_type = 4, base_armor = 130, bh = 3, mlf = 0.13, llf = 0.18, mrf = 0.13, lrf = 0.18, mlb = 0.13, llb = 0.18, mrb = 0.13, lrb = 0.18 }
+LowerLeg = { d_type = 4, base_armor = 130, bh = 3, llf = 0.6, lrf = 0.6, llb = 0.6, lrb = 0.6 }
+Foot = { d_type = 4, d_val = 3, d_var = 0.75, base_armor = 130, bh = 3, llf = 0.22, lrf = 0.22, llb = 0.22, lrb = 0.22 }
+
+[weenie.spell_book]
+61 = 2.015
+62 = 2.009
+67 = 2.015
+68 = 2.009
+72 = 2.015
+73 = 2.009
+78 = 2.015
+79 = 2.009
+83 = 2.015
+84 = 2.009
+89 = 2.015
+90 = 2.009
+95 = 2.015
+96 = 2.009
+128 = 2.015
+129 = 2.009
+136 = 2.015
+137 = 2.009
+140 = 2.015
+141 = 2.009
+144 = 2.015
+145 = 2.009
+168 = 2.02
+174 = 2.009
+1240 = 2.02
+1252 = 2.02
+1263 = 2.02
+1341 = 2.009
+1370 = 2.009
+1394 = 2.009
+1418 = 2.009
+1442 = 2.009
+1466 = 2.009
+
+[[weenie.create_list]]
+destination_type = 9
+shade = 0.98
+
+[[weenie.create_list]]
+destination_type = 9
+shade = 0.96
+
+[[weenie.create_list]]
+destination_type = 9
+shade = 0.98
+
+[[weenie.create_list]]
+destination_type = 9
+shade = 0.95
+
+[[weenie.create_list]]
+destination_type = 9
+shade = 0.95
+
+[[weenie.create_list]]
+destination_type = 9
+shade = 0.95
+
+[[weenie.create_list]]
+destination_type = 9
+shade = 0.95
+
+[[weenie.create_list]]
+destination_type = 9
+shade = 0.95
+
+[[weenie.event_filter]]
+event = 414
+
+[[weenie.event_filter]]
+event = 94

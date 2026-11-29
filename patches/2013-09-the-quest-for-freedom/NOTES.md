@@ -1,0 +1,10 @@
+# The Quest for Freedom
+
+The update of September 2013. It went live on 2013-09-10.
+New quests, as the wiki lists them: Legendary Quests; Presk's Bunker Quest; Graveyard Skeleton Kill Task; Graveyard Wight Kill Task; and 5 more.
+
+The patch notes themselves are the original game's text, so they are linked here, not copied:
+
+- [The wiki's page for The Quest for Freedom](https://wiki.dereth.network/wiki/The_Quest_for_Freedom)
+- [Announcements](https://wiki.dereth.network/wiki/Announcements_-_2013/09_-_The_Quest_for_Freedom)
+- [Release notes](https://wiki.dereth.network/wiki/Announcements_-_2013/09_-_The_Quest_for_Freedom#Release_Notes)

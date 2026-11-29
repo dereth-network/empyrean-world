@@ -1,0 +1,147 @@
+[[weenie]]
+class = 11489
+class_name = "siraluunstrand-xp"
+type = "Creature"
+prov = { from = "source", source = "ACE-World-16PY", revision = "v0.8.8", note = "named in the notes of 2001-10-dark-majesty (listed as new)" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 56
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 1
+Level = 61
+ArmorType = 0
+CombatMode = 2
+TargetingTactic = 9
+FriendType = 56
+PhysicsState = 1032
+ShowableOnRadar = 4
+XpOverride = 11566
+
+[weenie.bool]
+Stuck = true
+IgnoreCollisions = false
+ReportCollisions = true
+Ethereal = false
+
+[weenie.float]
+HeartbeatInterval = 5.0
+HeartbeatTimestamp = 0.0
+HealthRate = 2.0
+StaminaRate = 5.0
+ManaRate = 2.0
+ArmorModVsSlash = 1.0
+ArmorModVsPierce = 1.2
+ArmorModVsBludgeon = 0.8
+ArmorModVsCold = 1.0
+ArmorModVsFire = 1.0
+ArmorModVsAcid = 1.0
+ArmorModVsElectric = 1.0
+VisualAwarenessRange = 8.0
+PowerupTime = 3.0
+ChargeSpeed = 1.0
+DefaultScale = 1.4
+ResistSlash = 0.7
+ResistPierce = 0.5
+ResistBludgeon = 0.9
+ResistFire = 0.4
+ResistCold = 1.0
+ResistAcid = 1.0
+ResistElectric = 0.4
+ResistHealthBoost = 1.0
+ResistStaminaDrain = 1.0
+ResistStaminaBoost = 1.0
+ResistManaDrain = 1.0
+ResistManaBoost = 1.0
+ObviousRadarRange = 10.0
+ResistHealthDrain = 1.0
+
+[weenie.string]
+Name = "Strand Siraluun"
+
+[weenie.did]
+Setup = 0x02000A43
+MotionTable = 0x090000BB
+SoundTable = 0x2000007A
+CombatTable = 0x30000035
+Icon = 0x06002107
+PhysicsEffectTable = 0x34000090
+
+[weenie.attribute]
+Strength = { init_level = 280 }
+Endurance = { init_level = 250 }
+Quickness = { init_level = 200 }
+Coordination = { init_level = 200 }
+Focus = { init_level = 150 }
+Self = { init_level = 150 }
+
+[weenie.vital]
+MaxHealth = { init_level = 175, current_level = 300 }
+MaxStamina = { init_level = 100, current_level = 350 }
+MaxMana = { init_level = 10, current_level = 160 }
+
+[weenie.skill]
+MeleeDefense = { sac = 3, init_level = 180, last_used_time = 746.9939819505436 }
+MissileDefense = { sac = 3, init_level = 275, last_used_time = 746.9939819505436 }
+UnarmedCombat = { sac = 3, init_level = 150, last_used_time = 746.9939819505436 }
+MagicDefense = { sac = 3, init_level = 170, last_used_time = 746.9939819505436 }
+Jump = { sac = 2, init_level = 10, last_used_time = 746.9939819505436 }
+Run = { sac = 3, init_level = 80, last_used_time = 746.9939819505436 }
+
+[weenie.body_part]
+Head = { d_type = 2, d_val = 50, d_var = 0.75, base_armor = 200, armor_vs_slash = 200, armor_vs_pierce = 240, armor_vs_bludgeon = 160, armor_vs_cold = 200, armor_vs_fire = 200, armor_vs_acid = 200, armor_vs_electric = 200, bh = 1, hlf = 0.44, mlf = 0.3, hrf = 0.4, mrf = 0.1, hlb = 0.44, mlb = 0.3, hrb = 0.4, mrb = 0.1 }
+UpperLeg = { d_type = 4, base_armor = 200, armor_vs_slash = 200, armor_vs_pierce = 240, armor_vs_bludgeon = 160, armor_vs_cold = 200, armor_vs_fire = 200, armor_vs_acid = 200, armor_vs_electric = 200, bh = 2, hlf = 0.06, mlf = 0.22, llf = 0.3, hrf = 0.1, mrf = 0.2, lrf = 0.3, hlb = 0.06, mlb = 0.22, llb = 0.3, hrb = 0.1, mrb = 0.2, lrb = 0.22 }
+LowerLeg = { d_type = 1, d_val = 50, d_var = 0.75, base_armor = 200, armor_vs_slash = 200, armor_vs_pierce = 240, armor_vs_bludgeon = 160, armor_vs_cold = 200, armor_vs_fire = 200, armor_vs_acid = 200, armor_vs_electric = 200, bh = 3, llf = 0.3, mrf = 0.1, lrf = 0.3, llb = 0.3, mrb = 0.1, lrb = 0.28 }
+Torso = { d_type = 4, base_armor = 200, armor_vs_slash = 200, armor_vs_pierce = 240, armor_vs_bludgeon = 160, armor_vs_cold = 200, armor_vs_fire = 200, armor_vs_acid = 200, armor_vs_electric = 200, bh = 2, hlf = 0.5, mlf = 0.48, llf = 0.1, hrf = 0.5, mrf = 0.6, lrf = 0.1, hlb = 0.5, mlb = 0.48, llb = 0.1, hrb = 0.5, mrb = 0.6, lrb = 0.22 }
+Tail = { d_type = 4, base_armor = 200, armor_vs_slash = 200, armor_vs_pierce = 240, armor_vs_bludgeon = 160, armor_vs_cold = 200, armor_vs_fire = 200, armor_vs_acid = 200, armor_vs_electric = 200, bh = 2, llf = 0.3, lrf = 0.3, llb = 0.3, lrb = 0.28 }
+
+[[weenie.create_list]]
+destination_type = 9
+weenie_class_id = 11368
+shade = 0.05
+
+[[weenie.create_list]]
+destination_type = 9
+shade = 0.95
+
+[[weenie.create_list]]
+destination_type = 9
+shade = 0.95
+
+[[weenie.create_list]]
+destination_type = 9
+weenie_class_id = 6876
+shade = 0.01
+
+[[weenie.create_list]]
+destination_type = 9
+shade = 0.99
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.1
+style = 0x8000003C
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000051
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.1
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000051
+
+[[weenie.event_filter]]
+event = 94
+
+[[weenie.event_filter]]
+event = 414

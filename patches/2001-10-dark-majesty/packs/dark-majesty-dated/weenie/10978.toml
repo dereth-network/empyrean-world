@@ -1,0 +1,1277 @@
+[[weenie]]
+class = 10978
+class_name = "heatumerokleader-xp"
+type = "Creature"
+prov = { from = "source", source = "ACE-World-16PY", revision = "v0.8.8", note = "dated by wcid, window 2001-10-dark-majesty: confidence one-patch" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 6
+PaletteTemplate = 30
+ItemsCapacity = -1
+ContainersCapacity = -1
+Mass = 120
+ItemUseable = 32
+Level = 188
+ArmorType = 0
+PhysicsState = 6292504
+RadarBlipColor = 8
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+XpOverride = 15102
+
+[weenie.bool]
+Stuck = true
+AllowGive = true
+ReportCollisions = true
+Ethereal = false
+Attackable = false
+ReportCollisionsAsEnvironment = true
+AllowEdgeSlide = true
+AiImmobile = true
+
+[weenie.float]
+HeartbeatInterval = 5.0
+HeartbeatTimestamp = 0.0
+HealthRate = 0.16
+StaminaRate = 5.0
+ManaRate = 1.0
+Shade = 0.5
+ArmorModVsSlash = 0.9
+ArmorModVsPierce = 1.0
+ArmorModVsBludgeon = 1.1
+ArmorModVsCold = 0.4
+ArmorModVsFire = 0.4
+ArmorModVsAcid = 1.0
+ArmorModVsElectric = 0.6
+DefaultScale = 0.8
+UseRadius = 3.0
+ResistSlash = 1.0
+ResistPierce = 1.0
+ResistBludgeon = 1.0
+ResistFire = 1.0
+ResistCold = 1.0
+ResistAcid = 1.0
+ResistElectric = 1.0
+ResistHealthBoost = 1.0
+ResistStaminaDrain = 1.0
+ResistStaminaBoost = 1.0
+ResistManaDrain = 1.0
+ResistManaBoost = 1.0
+ObviousRadarRange = 10.0
+ResistHealthDrain = 1.0
+
+[weenie.string]
+Name = "Hea Arantah"
+
+[weenie.did]
+Setup = 0x02000040
+MotionTable = 0x09000001
+SoundTable = 0x20000013
+CombatTable = 0x3000000C
+PaletteBase = 0x040001C2
+ClothingBase = 0x100000BF
+Icon = 0x0600103C
+
+[weenie.attribute]
+Strength = { init_level = 400 }
+Endurance = { init_level = 150 }
+Quickness = { init_level = 220 }
+Coordination = { init_level = 190 }
+Focus = { init_level = 600 }
+Self = { init_level = 250 }
+
+[weenie.vital]
+MaxHealth = { init_level = 175, current_level = 250 }
+MaxStamina = { init_level = 110, current_level = 260 }
+MaxMana = { init_level = 300, current_level = 550 }
+
+[weenie.skill]
+MeleeDefense = { sac = 2, init_level = 180, last_used_time = 708.4517135253624 }
+MissileDefense = { sac = 2, init_level = 100, last_used_time = 708.4517135253624 }
+UnarmedCombat = { sac = 2, init_level = 150, last_used_time = 708.4517135253624 }
+ArcaneLore = { sac = 2, init_level = 230, last_used_time = 708.4517135253624 }
+MagicDefense = { sac = 2, init_level = 187, last_used_time = 708.4517135253624 }
+Deception = { sac = 2, init_level = 130, last_used_time = 708.4517135253624 }
+Run = { sac = 2, init_level = 80, last_used_time = 708.4517135253624 }
+CreatureEnchantment = { sac = 2, init_level = 230, last_used_time = 708.4517135253624 }
+LifeMagic = { sac = 2, init_level = 200, last_used_time = 708.4517135253624 }
+WarMagic = { sac = 2, init_level = 250, last_used_time = 708.4517135253624 }
+
+[weenie.body_part]
+Head = { d_type = 4, bh = 1, hlf = 0.33, hrf = 0.33, hlb = 0.33, hrb = 0.33 }
+Chest = { d_type = 4, bh = 2, hlf = 0.44, mlf = 0.17, hrf = 0.44, mrf = 0.17, hlb = 0.44, mlb = 0.17, hrb = 0.44, mrb = 0.17 }
+Abdomen = { d_type = 4, bh = 3, mlf = 0.17, mrf = 0.17, mlb = 0.17, mrb = 0.17 }
+UpperArm = { d_type = 4, bh = 1, hlf = 0.23, mlf = 0.03, hrf = 0.23, mrf = 0.03, hlb = 0.23, mlb = 0.03, hrb = 0.23, mrb = 0.03 }
+LowerArm = { d_type = 4, bh = 2, mlf = 0.3, mrf = 0.3, mlb = 0.3, mrb = 0.3 }
+Hand = { d_type = 4, d_val = 2, d_var = 0.75, bh = 2, mlf = 0.2, mrf = 0.2, mlb = 0.2, mrb = 0.2 }
+UpperLeg = { d_type = 4, bh = 3, mlf = 0.13, llf = 0.18, mrf = 0.13, lrf = 0.18, mlb = 0.13, llb = 0.18, mrb = 0.13, lrb = 0.18 }
+LowerLeg = { d_type = 4, bh = 3, llf = 0.6, lrf = 0.6, llb = 0.6, lrb = 0.6 }
+Foot = { d_type = 4, d_val = 2, d_var = 0.75, bh = 3, llf = 0.22, lrf = 0.22, llb = 0.22, lrb = 0.22 }
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 254
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.02
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "MoveHome"
+extent = 1.0
+origin_x = 0.0
+origin_y = 0.0
+origin_z = 0.0
+angles_w = 1.0
+angles_x = 0.0
+angles_y = 0.0
+angles_z = 0.0
+
+[[weenie.emote.action]]
+type = "Turn"
+order = 1
+delay = 2.0
+extent = 1.0
+origin_x = 0.0
+origin_y = 0.0
+origin_z = 0.0
+angles_w = 1.0
+angles_x = 0.0
+angles_y = 0.0
+angles_z = 0.0
+
+[[weenie.emote.action]]
+type = "Turn"
+order = 2
+delay = 2.0
+extent = 1.0
+origin_x = 0.0
+origin_y = 0.0
+origin_z = 0.0
+angles_w = 0.0
+angles_x = 0.0
+angles_y = 0.0
+angles_z = -1.0
+
+[[weenie.emote.action]]
+type = "LocalBroadcast"
+order = 3
+message = "Hea Arantah looks around his town brazenly."
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 4
+extent = 1.0
+motion = 0x430000EE
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.04
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "MoveHome"
+extent = 1.0
+origin_x = 0.0
+origin_y = 0.0
+origin_z = 0.0
+angles_w = 1.0
+angles_x = 0.0
+angles_y = 0.0
+angles_z = 0.0
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 1
+extent = 1.0
+motion = 0x13000082
+
+[[weenie.emote.action]]
+type = "LocalBroadcast"
+order = 2
+delay = 2.0
+message = "Hea Arantah belches softly."
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.05
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "MoveHome"
+extent = 1.0
+origin_x = 0.0
+origin_y = 0.0
+origin_z = 0.0
+angles_w = 1.0
+angles_x = 0.0
+angles_y = 0.0
+angles_z = 0.0
+
+[[weenie.emote.action]]
+type = "LocalBroadcast"
+order = 1
+message = "Hea Arantah's arm moves suddenly, too quickly to see, and snatches a small flying insect out of the air. He hums a merry child's tune, and methodically pulls its wings and legs off."
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.06
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "MoveHome"
+extent = 1.0
+origin_x = 0.0
+origin_y = 0.0
+origin_z = 0.0
+angles_w = 1.0
+angles_x = 0.0
+angles_y = 0.0
+angles_z = 0.0
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 1
+extent = 1.0
+motion = 0x430000EB
+
+[[weenie.emote.action]]
+type = "LocalBroadcast"
+order = 2
+message = "The youthful voice of Hea Arantah mutters, \"When, my friends? Soon? ...Very well, I understand.\" He seems to be talking to the fountain, though his eyes are glazed and glowing faintly."
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 3
+delay = 5.0
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.07
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "MoveHome"
+extent = 1.0
+origin_x = 0.0
+origin_y = 0.0
+origin_z = 0.0
+angles_w = 1.0
+angles_x = 0.0
+angles_y = 0.0
+angles_z = 0.0
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 1
+extent = 1.0
+motion = 0x13000082
+
+[[weenie.emote.action]]
+type = "LocalBroadcast"
+order = 2
+message = "Hea Arantah's youthful voice shouts, \"We have freedom, my friends! The islands are open to us!\" The residents of the town hoot a loud Tumerok cheer."
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 3
+delay = 5.0
+extent = 1.0
+motion = 0x13000082
+
+[[weenie.emote.action]]
+type = "LocalBroadcast"
+order = 4
+message = "Hea Arantah wipes spilled liquor from his lips. His voice cracks as he cries, \"Aren't we mighty? Don't the Aun cower in their beds in fear of us?\" The residents cheer again... somewhat uncertainly."
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.08
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "MoveHome"
+extent = 1.0
+origin_x = 0.0
+origin_y = 0.0
+origin_z = 0.0
+angles_w = 1.0
+angles_x = 0.0
+angles_y = 0.0
+angles_z = 0.0
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 1
+extent = 1.0
+motion = 0x430000EF
+
+[[weenie.emote.action]]
+type = "LocalBroadcast"
+order = 2
+message = "All at once, the youthful voice of Hea Arantah screams across the square. While the visiting Isparians look at him in confusion, the Hea bury themselves in their work."
+
+[[weenie.emote.action]]
+type = "LocalBroadcast"
+order = 3
+delay = 5.0
+message = "Arantah gasps, clutching at his head. His eyes are shut tight, but a painful violet light burns out from behind his eyelids."
+
+[[weenie.emote.action]]
+type = "LocalBroadcast"
+order = 4
+delay = 5.0
+message = "\"WHAT? What did I do? Yes... I understand. The upland patrols. Reinforced. At once, Collector. Please... my xuta is watching.\""
+
+[[weenie.emote.action]]
+type = "LocalBroadcast"
+order = 5
+delay = 5.0
+message = "The light ceases like a snuffed candle. The Tah of Hea staggers."
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 6
+delay = 1.0
+extent = 1.0
+motion = 0x430000FD
+
+[[weenie.emote.action]]
+type = "LocalBroadcast"
+order = 7
+delay = 5.0
+message = "\"Warriors!\" he calls, rather weakly. \"I want raiding parties on the plateau at once! Temenua isn't doing his task... our friends are angry!\""
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.16
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x13000090
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.24
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x13000082
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.32
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x13000079
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.4
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x430000F5
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.48
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x430000F2
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 10960
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 1
+extent = 1.0
+message = "ChampionKillQuest1@GiveFigurine"
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 11144
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "UpdateQuest"
+order = 1
+extent = 1.0
+message = "ArantahBoon1"
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 11145
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "UpdateQuest"
+order = 1
+extent = 1.0
+message = "ArantahBoon2"
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 11146
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "UpdateQuest"
+order = 1
+extent = 1.0
+message = "ArantahBoon3"
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 11147
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "UpdateQuest"
+order = 1
+extent = 1.0
+message = "ArantahBoon4"
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 11148
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "UpdateQuest"
+order = 1
+extent = 1.0
+message = "ArantahBoon5"
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 10876
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 1
+extent = 1.0
+motion = 0x4000001C
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 2
+extent = 1.0
+message = "Young Arantah's eyes narrow as he reads furiously."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+delay = 4.0
+extent = 1.0
+message = "...What? What is this? No! They said... they said I was the only one! This can't be true! What does this mean?"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 4
+delay = 3.0
+extent = 1.0
+message = "Arantah crushes the journal in his fist, then methodically begins to tear it to pieces."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 5
+delay = 3.0
+extent = 1.0
+message = "They lied to me."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 6
+delay = 3.0
+extent = 1.0
+message = "His eyes glower a dark, thunderhead purple."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 7
+delay = 3.0
+extent = 1.0
+message = "They lied to me."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 8
+delay = 3.0
+extent = 1.0
+message = "As the pieces of Martine's journal flutter towards the ground, they burst into flames."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 9
+delay = 3.0
+extent = 1.0
+message = "I'm more powerful than this stupid man-thing. The first. The best. I'll show them. Them and their man-puppet."
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 2
+extent = 1.0
+message = "ChampionKillQuest1@Use"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "ChampionKillQuest1@Use"
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x13000084
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+extent = 1.0
+message = "Hea Arantah tells you, \"You're %s! They told me what you did - you killed that poacher Ralirea! Give me his figurine. Quickly, quickly!\""
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 2
+delay = 1.0
+extent = 1.0
+motion = 0x1300007A
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 0.5
+quest = "RingQuest01@Use"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Ah! I can tell by the flickering of your keh that you have broken one of the Aun's precious rocks in the last few weeks."
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 1
+delay = 1.0
+extent = 1.0
+motion = 0x13000089
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 2.0
+extent = 1.0
+message = "My atual arutoa brothers like to see the wharu running free across this land."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "RingQuest01@Use"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "So, this is the face of one of the stonebreakers the Aun hate, eh? A drink to the enemy of my enemy."
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 1
+delay = 1.0
+extent = 1.0
+motion = 0x13000082
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 2.0
+extent = 1.0
+message = "My atual arutoa brothers like to see the wharu running free. They collect them, you know."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 3
+delay = 3.0
+extent = 1.0
+message = "Young Arantah belches softly, and you catch the fetid odor of a poor imitation of distilled Empyrean dew."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "ChampionKillQuest1@GiveFigurine"
+
+[[weenie.emote.action]]
+type = "UpdateQuest"
+extent = 1.0
+message = "ArantahKill1@GiveFigurine"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "ArantahKill1@GiveFigurine"
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x13000089
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 2.0
+extent = 1.0
+message = "Wow, great! Ha ha! I warned them not to send their hunters on to my plateau!"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 2
+delay = 2.0
+extent = 1.0
+message = "Young Arantah clutches his fist around the little figurine, so tightly the veins in his wrist stand in relief. His eyes flash violet, and after a muffled crunch, clay dust begins to trickle through his fingers. He looks up at you and grins boyishly."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+delay = 4.0
+extent = 1.0
+message = "That was a trick my friends taught me, way back when I was driven from Timaru. I could do the same to your head, you know."
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 4
+delay = 2.0
+extent = 1.0
+motion = 0x13000089
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 5
+delay = 2.0
+extent = 1.0
+message = "I'm kidding! You've been a friend the Hea, and I reward my friends. Here..."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 6
+delay = 2.0
+extent = 1.0
+message = "Arantah places his hand on your forehead and his eyes glow blue-white. You feel... enlightened..."
+
+[[weenie.emote.action]]
+type = "AwardTrainingCredits"
+order = 7
+delay = 1.0
+extent = 1.0
+amount = 1
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 8
+delay = 2.0
+extent = 1.0
+message = "You have gained a skill point!"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "ArantahBoon1"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "Ha! Yes, this was given to you by Aun Kahmaula, right? He threw stones at me. I was only ten... I needed that bread to live, damn it!"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "Arantah's eyes flare with inchoate rage, casting violet light upon the ground. Around you, the residents cringe and hold their breath... But a smile breaks across his face."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 2.0
+extent = 1.0
+message = "Well, I'm glad to see him set back, anyway. Here. A gift from my atual arutoa allies."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 3
+delay = 1.0
+extent = 1.0
+destination_type = 0
+weenie_class_id = 10986
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "ArantahBoon2"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "From the medicine pouch of Aun Gehaua, I see? Great! I got this from my atual arutoa friends. My warriors and I often raided this area in the early years of our alliance."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+delay = 1.0
+extent = 1.0
+destination_type = 0
+weenie_class_id = 10987
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 2
+delay = 1.0
+extent = 1.0
+motion = 0x13000089
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+delay = 1.0
+extent = 1.0
+message = "I wonder whatever happened to that damned portal mage of theirs? He cost me a nice wrap. Did you know human children make the softest leather?"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "ArantahBoon3"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Ah, this still resonates with the keh of Aun Tanaua, the old fool who talks to rocks."
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 1
+delay = 1.0
+extent = 1.0
+motion = 0x13000089
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "Anyway, here's a little something the atual arutoa gave me. I hear they use this a lot themselves, as a stop on their way to talk to those turtle-nosed freaks in the south."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 3
+delay = 1.0
+extent = 1.0
+destination_type = 0
+weenie_class_id = 10988
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "ArantahBoon4"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Aun Laiaua's mark is on this. He always seemed like a dull old worry-wart to me. Going on and on about the how the atual arutoa were soulless and all. Stupid."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 2.0
+extent = 1.0
+message = "The Aun never thought that the atual arutoa have no anima because they ARE the anima of the universe. At least, that's how I understood what they told me."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 2
+delay = 1.0
+extent = 1.0
+destination_type = 0
+weenie_class_id = 10989
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "ArantahBoon5"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "Young Arantah's eyes glitter with mad glee at the sight of the figurine."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "Aun Aanaua has cursed you! Wonderful! This means Wharu runs free, and Aun are pressed! Now is the time for me to release my raiders!"
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 2
+delay = 1.0
+extent = 1.0
+motion = 0x13000089
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+delay = 1.0
+extent = 1.0
+message = "Now THIS gift of the atual arutoa - you'll LIKE this one! Now go."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 4
+delay = 1.0
+extent = 1.0
+destination_type = 0
+weenie_class_id = 10990
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "ChampionKillQuest1@Use"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "RingQuest01@Use"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 0.5
+quest = "RingQuest01@Use"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "Young Arantah glowers at you."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "What do you want, man-thing? Be quick, and do not lie, for the atual arutoa have given me many eyes to see the truth with. Annoy me at your own risk, for my anger is quick and my power great... As the Aun have learned."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "RingQuest01@Use"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "Young Arantah looks annoyed - which seems to be his natural state."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 2.0
+extent = 1.0
+message = "What? Can't you see I'm busy? I have many responsibilities here!"
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 2
+delay = 1.0
+extent = 1.0
+motion = 0x13000082
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+delay = 2.0
+extent = 1.0
+message = "That Aun hunter, for one. What's his name?"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 4
+delay = 2.0
+extent = 1.0
+message = "Arantah belches loudly as Nyrinua calls over, \"Ralirea, my Tah.\""
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 5
+delay = 2.0
+extent = 1.0
+message = "Ralirea, yes. Don't CORRECT me, Nyri."
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 6
+delay = 1.0
+extent = 1.0
+motion = 0x13000082
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 7
+delay = 1.0
+extent = 1.0
+message = "Anyway, this old Aun dustongue - Ralirea - poaches the gromnies of my plateau! If someone would kill him, and bring me that figurine he wears within a day as proof..."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "ArantahKill1@GiveFigurine"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "A suspicious scowl lumbers across the young Tumerok chieftain's face."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "Hea Arantah tells you, \"Now wait. My memory isn't what it used to be since the atual arutoa... bettered me, but I do remember your face, %s.\""
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 2
+delay = 2.0
+extent = 1.0
+message = "Hea Arantah tells you, \"Yes... I rewarded you for Ralirea's death before. That means this figurine must be a fake! You dare try to fool the mighty friend of the atual? Go away before I use my Grip on you!\""
+
+[[weenie.emote.action]]
+type = "CastSpellInstant"
+order = 3
+extent = 1.0
+spell_id = 2422
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "ChampionKillQuest1@GiveFigurine"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Ha! Your keh is all wrong! You were not the one who slew Ralirea this day - someone else did, and gave you his totem. Tell your friend to come and collect my reward himself, I am too important to deal with errand-runners."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+delay = 1.0
+extent = 1.0
+destination_type = 0
+weenie_class_id = 10960
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "CastSpellInstant"
+order = 2
+extent = 1.0
+spell_id = 1174
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "ArantahBoon1"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "What? Are you KIDDING? I already rewarded you for breaking the stones of the north in the last three months. Flee from me now, beggar, or I'll use my Grip on you!"
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 1
+extent = 1.0
+motion = 0x13000079
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "Arantah throws the clay totem at you!"
+
+[[weenie.emote.action]]
+type = "Give"
+order = 3
+delay = 1.0
+extent = 1.0
+destination_type = 0
+weenie_class_id = 11144
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "CastSpellInstant"
+order = 4
+delay = 1.0
+extent = 1.0
+spell_id = 1174
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "ArantahBoon2"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "What? Are you KIDDING? I already rewarded you for breaking the stones of the northeast in the last three months. Flee from me now, beggar, or I'll use my Grip on you!"
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 1
+extent = 1.0
+motion = 0x13000079
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "Arantah throws the clay totem at you!"
+
+[[weenie.emote.action]]
+type = "Give"
+order = 3
+delay = 1.0
+extent = 1.0
+destination_type = 0
+weenie_class_id = 11145
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "CastSpellInstant"
+order = 4
+delay = 1.0
+extent = 1.0
+spell_id = 1174
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "ArantahBoon3"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "What? Are you KIDDING? I already rewarded you for breaking the stones of the southeast in the last three months. Flee from me now, beggar, or I'll use my Grip on you!"
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 1
+extent = 1.0
+motion = 0x13000079
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "Arantah throws the clay totem at you!"
+
+[[weenie.emote.action]]
+type = "Give"
+order = 3
+delay = 1.0
+extent = 1.0
+destination_type = 0
+weenie_class_id = 11146
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "CastSpellInstant"
+order = 4
+delay = 1.0
+extent = 1.0
+spell_id = 1174
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "ArantahBoon4"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "What? Are you KIDDING? I already rewarded you for breaking the stones of the southwest in the last three months. Flee from me now, beggar, or I'll use my Grip on you!"
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 1
+extent = 1.0
+motion = 0x13000079
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "Arantah throws the clay totem at you!"
+
+[[weenie.emote.action]]
+type = "Give"
+order = 3
+delay = 1.0
+extent = 1.0
+destination_type = 0
+weenie_class_id = 11147
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "CastSpellInstant"
+order = 4
+delay = 1.0
+extent = 1.0
+spell_id = 1174
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "ArantahBoon5"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "What? Are you KIDDING? I already rewarded you for breaking the stones of the northwest in the last three months. Flee from me now, beggar, or I'll use my Grip on you!"
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 1
+extent = 1.0
+motion = 0x13000079
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "Arantah throws the clay totem at you!"
+
+[[weenie.emote.action]]
+type = "Give"
+order = 3
+delay = 1.0
+extent = 1.0
+destination_type = 0
+weenie_class_id = 11148
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "CastSpellInstant"
+order = 4
+delay = 1.0
+extent = 1.0
+spell_id = 1174

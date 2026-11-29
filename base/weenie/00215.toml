@@ -1,0 +1,124 @@
+[[weenie]]
+class = 215
+class_name = "phyntoswaspblue"
+type = "Creature"
+
+[weenie.int]
+ItemType = 16
+CreatureType = 9
+PaletteTemplate = 5
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 1
+Level = 5
+CombatMode = 2
+TargetingTactic = 3
+PhysicsState = 1032
+ShowableOnRadar = 4
+AiOptions = 0
+
+[weenie.bool]
+Stuck = true
+AiUsesMana = true
+IgnoreCollisions = false
+ReportCollisions = true
+Ethereal = false
+NeverFailCasting = true
+
+[weenie.float]
+HeartbeatInterval = 5.0
+HeartbeatTimestamp = 0.0
+HealthRate = 0.067
+StaminaRate = 0.5
+ManaRate = 2.0
+Shade = 0.5
+ArmorModVsSlash = 0.8
+ArmorModVsPierce = 0.8
+ArmorModVsBludgeon = 0.5
+ArmorModVsCold = 1.0
+ArmorModVsFire = 2.0
+ArmorModVsAcid = 1.0
+ArmorModVsElectric = 1.0
+VisualAwarenessRange = 10.0
+PowerupTime = 1.8
+ChargeSpeed = 1.0
+DefaultScale = 1.2
+ResistSlash = 1.0
+ResistPierce = 1.0
+ResistBludgeon = 1.0
+ResistFire = 0.7
+ResistCold = 0.8
+ResistAcid = 0.8
+ResistElectric = 0.9
+ResistHealthBoost = 1.0
+ResistStaminaDrain = 1.0
+ResistStaminaBoost = 1.0
+ResistManaDrain = 1.0
+ResistManaBoost = 1.0
+AiUseMagicDelay = 3.0
+ObviousRadarRange = 10.0
+FocusedProbability = 0.6
+ResistHealthDrain = 1.0
+
+[weenie.string]
+Name = "Blue Phyntos Wasp"
+
+[weenie.did]
+Setup = 0x0200003B
+MotionTable = 0x0900008B
+SoundTable = 0x2000000E
+CombatTable = 0x30000011
+ClothingBase = 0x1000005A
+Icon = 0x0600103A
+PhysicsEffectTable = 0x34000022
+DeathTreasureType = 0x000027E7
+
+[weenie.attribute]
+Strength = { init_level = 25 }
+Endurance = { init_level = 50 }
+Quickness = { init_level = 80 }
+Coordination = { init_level = 80 }
+Focus = { init_level = 30 }
+Self = { init_level = 10 }
+
+[weenie.vital]
+MaxHealth = { init_level = 5, current_level = 30 }
+MaxStamina = { init_level = 100, current_level = 150 }
+MaxMana = { current_level = 10 }
+
+[weenie.skill]
+MeleeDefense = { sac = 3, init_level = 40, last_used_time = 272.5174214643373 }
+MissileDefense = { sac = 3, init_level = 71, last_used_time = 272.5174214643373 }
+UnarmedCombat = { sac = 3, init_level = 30, last_used_time = 272.5174214643373 }
+ArcaneLore = { sac = 2, init_level = 75, last_used_time = 272.5174214643373 }
+MagicDefense = { sac = 3, init_level = 28, last_used_time = 272.5174214643373 }
+Deception = { sac = 2, init_level = 5, last_used_time = 272.5174214643373 }
+Jump = { sac = 2, init_level = 100, last_used_time = 272.5174214643373 }
+Run = { sac = 2, last_used_time = 272.5174214643373 }
+WarMagic = { sac = 3, init_level = 147, last_used_time = 272.5174214643373 }
+
+[weenie.body_part]
+Head = { d_type = 2, d_val = 4, d_var = 0.5, base_armor = 20, bh = 1, hlf = 0.2, mlf = 0.2, llf = 0.2, hrf = 0.2, mrf = 0.2, lrf = 0.2, hlb = 0.2, mlb = 0.2, llb = 0.2, hrb = 0.2, mrb = 0.2, lrb = 0.2 }
+Torso = { d_type = 4, base_armor = 20, bh = 2, hlf = 0.4, mlf = 0.4, llf = 0.4, hrf = 0.4, mrf = 0.4, lrf = 0.4, hlb = 0.4, mlb = 0.4, llb = 0.4, hrb = 0.4, mrb = 0.4, lrb = 0.4 }
+Tail = { d_type = 1, d_val = 5, d_var = 0.75, base_armor = 20, bh = 2, hlf = 0.2, mlf = 0.2, llf = 0.2, hrf = 0.2, mrf = 0.2, lrf = 0.2, hlb = 0.2, mlb = 0.2, llb = 0.2, hrb = 0.2, mrb = 0.2, lrb = 0.2 }
+Wings = { d_type = 4, base_armor = 10, bh = 2, hlf = 0.2, mlf = 0.2, llf = 0.2, hrf = 0.2, mrf = 0.2, lrf = 0.2, hlb = 0.2, mlb = 0.2, llb = 0.2, hrb = 0.2, mrb = 0.2, lrb = 0.2 }
+
+[weenie.spell_book]
+27 = 2.36
+81 = 2.04
+
+[[weenie.create_list]]
+destination_type = 9
+weenie_class_id = 3699
+shade = 0.15
+
+[[weenie.create_list]]
+destination_type = 9
+shade = 0.85
+
+[[weenie.create_list]]
+destination_type = 9
+shade = 0.97
+
+[[weenie.event_filter]]
+event = 414

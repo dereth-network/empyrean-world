@@ -1,0 +1,63 @@
+[[weenie]]
+class = 25478
+class_name = "ringcrystal1rot2"
+type = "Generic"
+prov = { from = "source", source = "ACE-World-16PY", revision = "v0.8.8", note = "named in the notes of 2003-10-reign-of-terror (listed as new)" }
+
+[weenie.int]
+ItemType = 8
+PaletteTemplate = 2
+EncumbranceVal = 30
+Mass = 20
+ValidLocations = 786432
+ItemUseable = 1
+UiEffects = 1
+Value = 50
+Bonded = 1
+PhysicsState = 1044
+ItemSpellcraft = 150
+ItemCurMana = 500
+ItemMaxMana = 500
+ItemDifficulty = 10
+Attuned = 1
+
+[weenie.bool]
+Inscribable = true
+DestroyOnSell = true
+Ivoryable = true
+
+[weenie.float]
+ManaRate = -0.033
+DefaultScale = 0.5
+
+[weenie.string]
+Name = "Crystal Ring of Protection"
+LongDesc = "A ring carved of Whispering Venom crystal. When worn, it allows portal passage down to the Lair of the Ancient Queen."
+
+[weenie.did]
+Setup = 0x02000102
+SoundTable = 0x20000014
+PaletteBase = 0x04000BEF
+Icon = 0x06002CF0
+PhysicsEffectTable = 0x3400002B
+
+[weenie.spell_book]
+512 = 2.0
+
+[[weenie.emote]]
+category = "Wield"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "StampQuest"
+extent = 1.0
+message = "CanAccessQueenLairROT2"
+
+[[weenie.emote]]
+category = "UnWield"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+extent = 1.0
+message = "CanAccessQueenLairROT2"

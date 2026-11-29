@@ -1,0 +1,138 @@
+[[weenie]]
+class = 4243
+class_name = "chittickhorned"
+type = "Creature"
+prov = { from = "source", source = "ACE-World-16PY", revision = "v0.8.8", note = "named in the notes of 2002-11-the-iron-coast (listed as new)" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 33
+PaletteTemplate = 76
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 1
+Level = 53
+CombatMode = 2
+TargetingTactic = 9
+FriendType = 33
+PhysicsState = 1032
+ShowableOnRadar = 2
+XpOverride = 7871
+
+[weenie.bool]
+Stuck = true
+IgnoreCollisions = false
+ReportCollisions = true
+Ethereal = false
+
+[weenie.float]
+HeartbeatInterval = 5.0
+HeartbeatTimestamp = 0.0
+HealthRate = 0.15
+StaminaRate = 0.5
+ManaRate = 2.0
+ArmorModVsSlash = 0.22
+ArmorModVsPierce = 0.7
+ArmorModVsBludgeon = 0.28
+ArmorModVsCold = 0.3
+ArmorModVsFire = 0.45
+ArmorModVsAcid = 0.26
+ArmorModVsElectric = 0.45
+VisualAwarenessRange = 22.0
+PowerupTime = 1.5
+ChargeSpeed = 1.0
+DefaultScale = 1.2
+ResistSlash = 0.53
+ResistPierce = 1.0
+ResistBludgeon = 0.5
+ResistFire = 0.7
+ResistCold = 0.5
+ResistAcid = 0.4
+ResistElectric = 0.7
+ResistHealthBoost = 1.0
+ResistStaminaDrain = 1.0
+ResistStaminaBoost = 1.0
+ResistManaDrain = 1.0
+ResistManaBoost = 1.0
+ObviousRadarRange = 10.0
+ResistHealthDrain = 1.0
+
+[weenie.string]
+Name = "Horned Chittick"
+
+[weenie.did]
+Setup = 0x02000E66
+MotionTable = 0x09000079
+SoundTable = 0x20000046
+CombatTable = 0x30000022
+PaletteBase = 0x04001442
+ClothingBase = 0x10000423
+Icon = 0x060016BB
+PhysicsEffectTable = 0x34000068
+DeathTreasureType = 0x000001C9
+
+[weenie.attribute]
+Strength = { init_level = 185 }
+Endurance = { init_level = 160 }
+Quickness = { init_level = 140 }
+Coordination = { init_level = 120 }
+Focus = { init_level = 70 }
+Self = { init_level = 70 }
+
+[weenie.vital]
+MaxHealth = { init_level = 40, current_level = 120 }
+MaxStamina = { init_level = 150, current_level = 310 }
+MaxMana = { current_level = 70 }
+
+[weenie.skill]
+MeleeDefense = { sac = 3, init_level = 140, last_used_time = 384.7254353643248 }
+MissileDefense = { sac = 3, init_level = 236, last_used_time = 384.7254353643248 }
+ThrownWeapon = { sac = 3, init_level = 180, last_used_time = 384.7254353643248 }
+UnarmedCombat = { sac = 3, init_level = 130, last_used_time = 384.7254353643248 }
+MagicDefense = { sac = 3, init_level = 165, last_used_time = 384.7254353643248 }
+Deception = { sac = 3, init_level = 20, last_used_time = 384.7254353643248 }
+Jump = { sac = 3, init_level = 80, last_used_time = 384.7254353643248 }
+Run = { sac = 3, init_level = 30, last_used_time = 384.7254353643248 }
+
+[weenie.body_part]
+Head = { d_type = 1, d_val = 55, d_var = 0.75, base_armor = 190, armor_vs_slash = 42, armor_vs_pierce = 133, armor_vs_bludgeon = 53, armor_vs_cold = 57, armor_vs_fire = 86, armor_vs_acid = 49, armor_vs_electric = 86, bh = 1, hlf = 0.7, mlf = 0.34, hrf = 0.7, mrf = 0.34 }
+Horn = { d_type = 1, d_val = 55, d_var = 0.75, base_armor = 190, armor_vs_slash = 42, armor_vs_pierce = 133, armor_vs_bludgeon = 53, armor_vs_cold = 57, armor_vs_fire = 86, armor_vs_acid = 49, armor_vs_electric = 86, bh = 1, hlf = 0.3, mlf = 0.33, hrf = 0.3, mrf = 0.33 }
+Torso = { d_type = 1, d_val = 55, d_var = 0.5, base_armor = 190, armor_vs_slash = 42, armor_vs_pierce = 133, armor_vs_bludgeon = 53, armor_vs_cold = 57, armor_vs_fire = 86, armor_vs_acid = 49, armor_vs_electric = 86, bh = 2, mlf = 0.33, llf = 0.3, mrf = 0.33, lrf = 0.3, hlb = 0.5, mlb = 0.34, llb = 0.3, hrb = 0.5, mrb = 0.34, lrb = 0.3 }
+Tail = { d_type = 2, d_val = 55, d_var = 0.75, base_armor = 190, armor_vs_slash = 42, armor_vs_pierce = 133, armor_vs_bludgeon = 53, armor_vs_cold = 57, armor_vs_fire = 86, armor_vs_acid = 49, armor_vs_electric = 86, bh = 2, hlb = 0.5, mlb = 0.33, hrb = 0.5, mrb = 0.33 }
+Leg = { d_type = 4, base_armor = 190, armor_vs_slash = 42, armor_vs_pierce = 133, armor_vs_bludgeon = 53, armor_vs_cold = 57, armor_vs_fire = 86, armor_vs_acid = 49, armor_vs_electric = 86, bh = 3, llf = 0.7, lrf = 0.7, mlb = 0.33, llb = 0.7, mrb = 0.33, lrb = 0.7 }
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 22542
+
+[[weenie.create_list]]
+destination_type = 9
+shade = 0.95
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.1
+style = 0x8000003C
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000051
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.1
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000051
+
+[[weenie.event_filter]]
+event = 94
+
+[[weenie.event_filter]]
+event = 414

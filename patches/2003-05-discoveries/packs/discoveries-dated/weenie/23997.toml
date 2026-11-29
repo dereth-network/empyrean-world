@@ -1,0 +1,1609 @@
+[[weenie]]
+class = 23997
+class_name = "lugianolcris"
+type = "Creature"
+prov = { from = "source", source = "ACE-World-16PY", revision = "v0.8.8", note = "named in the notes of 2003-05-discoveries (listed as new)" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 31
+PaletteTemplate = 21
+ItemsCapacity = -1
+ContainersCapacity = -1
+Mass = 120
+ItemUseable = 32
+Level = 46
+ArmorType = 0
+PhysicsState = 6292504
+RadarBlipColor = 8
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+XpOverride = 2562
+
+[weenie.bool]
+Stuck = true
+AllowGive = true
+ReportCollisions = true
+Ethereal = false
+Attackable = false
+ReportCollisionsAsEnvironment = true
+AllowEdgeSlide = true
+AiImmobile = true
+
+[weenie.float]
+HeartbeatInterval = 5.0
+HeartbeatTimestamp = 0.0
+HealthRate = 0.16
+StaminaRate = 5.0
+ManaRate = 1.0
+ResetInterval = 300.0
+Shade = 0.5
+ArmorModVsSlash = 0.9
+ArmorModVsPierce = 1.0
+ArmorModVsBludgeon = 1.1
+ArmorModVsCold = 0.4
+ArmorModVsFire = 0.4
+ArmorModVsAcid = 1.0
+ArmorModVsElectric = 0.6
+UseRadius = 3.0
+ResistSlash = 1.0
+ResistPierce = 1.0
+ResistBludgeon = 1.0
+ResistFire = 1.0
+ResistCold = 1.0
+ResistAcid = 1.0
+ResistElectric = 1.0
+ResistHealthBoost = 1.0
+ResistStaminaDrain = 1.0
+ResistStaminaBoost = 1.0
+ResistManaDrain = 1.0
+ResistManaBoost = 1.0
+ObviousRadarRange = 10.0
+ResistHealthDrain = 1.0
+
+[weenie.string]
+Name = "Olcris, Nuhmudira's Student"
+Template = "Noble"
+
+[weenie.did]
+Setup = 0x02000A0B
+MotionTable = 0x09000006
+SoundTable = 0x2000000A
+CombatTable = 0x30000003
+PaletteBase = 0x040010C6
+ClothingBase = 0x100002BA
+Icon = 0x06001037
+
+[weenie.attribute]
+Strength = { init_level = 200 }
+Endurance = { init_level = 200 }
+Quickness = { init_level = 180 }
+Coordination = { init_level = 170 }
+Focus = { init_level = 200 }
+Self = { init_level = 200 }
+
+[weenie.vital]
+MaxHealth = { init_level = 100, current_level = 200 }
+MaxStamina = { init_level = 112, current_level = 312 }
+MaxMana = { init_level = 50, current_level = 250 }
+
+[weenie.skill]
+MeleeDefense = { sac = 2, init_level = 2, last_used_time = 1515.5550877913242 }
+MissileDefense = { sac = 2, init_level = 2, last_used_time = 1515.5550877913242 }
+UnarmedCombat = { sac = 2, init_level = 2, last_used_time = 1515.5550877913242 }
+
+[weenie.body_part]
+Head = { d_type = 4, bh = 1, hlf = 0.33, hrf = 0.33, hlb = 0.33, hrb = 0.33 }
+Chest = { d_type = 4, bh = 2, hlf = 0.44, mlf = 0.17, hrf = 0.44, mrf = 0.17, hlb = 0.44, mlb = 0.17, hrb = 0.44, mrb = 0.17 }
+Abdomen = { d_type = 4, bh = 3, mlf = 0.17, mrf = 0.17, mlb = 0.17, mrb = 0.17 }
+UpperArm = { d_type = 4, bh = 1, hlf = 0.23, mlf = 0.03, hrf = 0.23, mrf = 0.03, hlb = 0.23, mlb = 0.03, hrb = 0.23, mrb = 0.03 }
+LowerArm = { d_type = 4, bh = 2, mlf = 0.3, mrf = 0.3, mlb = 0.3, mrb = 0.3 }
+Hand = { d_type = 4, d_val = 2, d_var = 0.75, bh = 2, mlf = 0.2, mrf = 0.2, mlb = 0.2, mrb = 0.2 }
+UpperLeg = { d_type = 4, bh = 3, mlf = 0.13, llf = 0.18, mrf = 0.13, lrf = 0.18, mlb = 0.13, llb = 0.18, mrb = 0.13, lrb = 0.18 }
+LowerLeg = { d_type = 4, bh = 3, llf = 0.6, lrf = 0.6, llb = 0.6, lrb = 0.6 }
+Foot = { d_type = 4, d_val = 2, d_var = 0.75, bh = 3, llf = 0.22, lrf = 0.22, llb = 0.22, lrb = 0.22 }
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.1
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "MoveHome"
+extent = 1.0
+origin_x = 0.0
+origin_y = 0.0
+origin_z = 0.0
+angles_w = 1.0
+angles_x = 0.0
+angles_y = 0.0
+angles_z = 0.0
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 2627
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 2
+extent = 1.0
+message = "StartKnorr@01"
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 20630
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 2
+extent = 1.0
+message = "ArikasSpoken@01"
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 24113
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 2
+extent = 1.0
+message = "BookTurnedIn"
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 24117
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 2
+extent = 1.0
+message = "BookTurnedIn@01"
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 24121
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 2
+extent = 1.0
+message = "BookTurnedIn@02"
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 24115
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 2
+extent = 1.0
+message = "BookTurnedIn@03"
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 24111
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 2
+extent = 1.0
+message = "BookTurnedIn@04"
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 24109
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 2
+extent = 1.0
+message = "BookTurnedIn@05"
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 24107
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 2
+extent = 1.0
+message = "BookTurnedIn@06"
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 24119
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 2
+extent = 1.0
+message = "BookTurnedIn@07"
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 24123
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 2
+extent = 1.0
+message = "BookTurnedIn@08"
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 24125
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 2
+extent = 1.0
+message = "BookTurnedIn@09"
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+order = 2
+extent = 1.0
+message = "level_test"
+min = 60
+max = 9999
+stat = 25
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "StartKnorr"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "What are you doing here? Why don't you give me an M note and get started on your mission? Nuhmudira and her students won't wait forever you know."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "ArikasSpoken"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "I see that you have reached the Seat of Knorr. If you pay me an MMD note I'll weave up a gem that will take you back to that very spot. Just make sure to speak to the golem there, if you want to back there quick again."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "KnorrWait"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "I am sorry, but I think that you lack the cognitive capacity to ascertain the memorandums and literature that we seek. Please take some time to think about your failure, perhaps 3 days."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "KnorrGem1"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "If you've lost something of worth to you at the Lyceum or you simply wish to return to it, I can assist you but, it cost you an M note for the return trip."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "StartKnorr@01"
+
+[[weenie.emote.action]]
+type = "Give"
+delay = 1.0
+extent = 1.0
+destination_type = 0
+weenie_class_id = 23991
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 1
+delay = 0.5
+extent = 1.0
+message = "StartKnorr"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 2
+delay = 0.5
+extent = 1.0
+message = "KnorrGem1"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+delay = 0.5
+extent = 1.0
+message = "Once you use this gem you will be on your own. Knorr has no portals, we assume for fear that the Olthoi that have not completely been removed would find a way through to Dereth. You will need to have your own transportation home. You have been warned."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "KnorrGem1@01"
+
+[[weenie.emote.action]]
+type = "Give"
+delay = 0.5
+extent = 1.0
+destination_type = 0
+weenie_class_id = 23991
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 1
+delay = 0.5
+extent = 1.0
+message = "KnorrGem1"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "This is all you'll get from me. I need results. If you don't bring me something this time then no more gems for you."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "KnorrWait@01"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "I am afraid that there is no more for you until you've thought about your failures for a little while shall we say... 3 days. Begone."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "ArikasSpoken@01"
+
+[[weenie.emote.action]]
+type = "Give"
+delay = 0.5
+extent = 1.0
+destination_type = 0
+weenie_class_id = 23992
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 1
+delay = 0.5
+extent = 1.0
+message = "ArikasSpoken"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 0.2
+extent = 1.0
+message = "Speak to the Golem again and maybe I'll be able to craft another one of these for you."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "BookTurnedIn"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Hey! You're trying to pull one over on me eh?"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+extent = 1.0
+message = "Olcris looks at you angrily."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "I'll keep this, cause Nuhmudira might like it, but you're note getting anything else from me moneywise. Begone."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "KnorrWait@02"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Ah, good work. Nuhmudira will be pleased that you held up your end of the bargain. Now let me take care of my end."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+delay = 1.0
+extent = 1.0
+destination_type = 0
+weenie_class_id = 2627
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 2
+extent = 1.0
+message = "BookTurnedIn"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+extent = 1.0
+message = "It has been a pleasure working with you."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "BookTurnedIn@01"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Hey! You're trying to pull one over on me eh?"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+extent = 1.0
+message = "Olcris looks at you angrily."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "I'll keep this, cause Nuhmudira might like it, but you're note getting anything else from me moneywise. Begone."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "KnorrWait@03"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Ah, good work. Nuhmudira will be pleased that you held up your end of the bargain. Now let me take care of my end."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+delay = 1.0
+extent = 1.0
+destination_type = 0
+weenie_class_id = 2627
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 2
+extent = 1.0
+message = "BookTurnedIn"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+extent = 1.0
+message = "It has been a pleasure working with you."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "BookTurnedIn@02"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Hey! You're trying to pull one over on me eh?"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+extent = 1.0
+message = "Olcris looks at you angrily."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "I'll keep this, cause Nuhmudira might like it, but you're note getting anything else from me moneywise. Begone."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "KnorrWait@04"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Ah, good work. Nuhmudira will be pleased that you held up your end of the bargain. Now let me take care of my end."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+delay = 1.0
+extent = 1.0
+destination_type = 0
+weenie_class_id = 2627
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 2
+extent = 1.0
+message = "BookTurnedIn"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+extent = 1.0
+message = "It has been a pleasure working with you."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "BookTurnedIn@03"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Hey! You're trying to pull one over on me eh?"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+extent = 1.0
+message = "Olcris looks at you angrily."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "I'll keep this, cause Nuhmudira might like it, but you're note getting anything else from me moneywise. Begone."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "KnorrWait@05"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Ah, good work. Nuhmudira will be pleased that you held up your end of the bargain. Now let me take care of my end."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+delay = 1.0
+extent = 1.0
+destination_type = 0
+weenie_class_id = 2627
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 2
+extent = 1.0
+message = "BookTurnedIn"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+extent = 1.0
+message = "It has been a pleasure working with you."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "BookTurnedIn@04"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Hey! You're trying to pull one over on me eh?"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+extent = 1.0
+message = "Olcris looks at you angrily."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "I'll keep this, cause Nuhmudira might like it, but you're note getting anything else from me moneywise. Begone."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "KnorrWait@06"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Ah, good work. Nuhmudira will be pleased that you held up your end of the bargain. Now let me take care of my end."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+delay = 1.0
+extent = 1.0
+destination_type = 0
+weenie_class_id = 2627
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 2
+extent = 1.0
+message = "BookTurnedIn"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+extent = 1.0
+message = "It has been a pleasure working with you."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "BookTurnedIn@05"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Hey! You're trying to pull one over on me eh?"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+extent = 1.0
+message = "Olcris looks at you angrily."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "I'll keep this, cause Nuhmudira might like it, but you're note getting anything else from me moneywise. Begone."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "KnorrWait@07"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Ah, good work. Nuhmudira will be pleased that you held up your end of the bargain. Now let me take care of my end."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+delay = 1.0
+extent = 1.0
+destination_type = 0
+weenie_class_id = 2627
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 2
+extent = 1.0
+message = "BookTurnedIn"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+extent = 1.0
+message = "It has been a pleasure working with you."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "BookTurnedIn@06"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Hey! You're trying to pull one over on me eh?"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+extent = 1.0
+message = "Olcris looks at you angrily."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "I'll keep this, cause Nuhmudira might like it, but you're note getting anything else from me moneywise. Begone."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "KnorrWait@08"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Ah, good work. Nuhmudira will be pleased that you held up your end of the bargain. Now let me take care of my end."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+delay = 1.0
+extent = 1.0
+destination_type = 0
+weenie_class_id = 2627
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 2
+extent = 1.0
+message = "BookTurnedIn"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+extent = 1.0
+message = "It has been a pleasure working with you."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "BookTurnedIn@07"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Hey! You're trying to pull one over on me eh?"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+extent = 1.0
+message = "Olcris looks at you angrily."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "I'll keep this, cause Nuhmudira might like it, but you're note getting anything else from me moneywise. Begone."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "KnorrWait@09"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Ah, good work. Nuhmudira will be pleased that you held up your end of the bargain. Now let me take care of my end."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+delay = 1.0
+extent = 1.0
+destination_type = 0
+weenie_class_id = 2627
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 2
+extent = 1.0
+message = "BookTurnedIn"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+extent = 1.0
+message = "It has been a pleasure working with you."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "BookTurnedIn@08"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Hey! You're trying to pull one over on me eh?"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+extent = 1.0
+message = "Olcris looks at you angrily."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "I'll keep this, cause Nuhmudira might like it, but you're note getting anything else from me moneywise. Begone."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "KnorrWait@10"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Ah, good work. Nuhmudira will be pleased that you held up your end of the bargain. Now let me take care of my end."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+delay = 1.0
+extent = 1.0
+destination_type = 0
+weenie_class_id = 2627
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 2
+extent = 1.0
+message = "BookTurnedIn"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+extent = 1.0
+message = "It has been a pleasure working with you."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "BookTurnedIn@09"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Hey! You're trying to pull one over on me eh?"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+extent = 1.0
+message = "Olcris looks at you angrily."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "I'll keep this, cause Nuhmudira might like it, but you're note getting anything else from me moneywise. Begone."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "KnorrWait@11"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Ah, good work. Nuhmudira will be pleased that you held up your end of the bargain. Now let me take care of my end."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+delay = 1.0
+extent = 1.0
+destination_type = 0
+weenie_class_id = 2627
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 2
+extent = 1.0
+message = "BookTurnedIn"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+extent = 1.0
+message = "It has been a pleasure working with you."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "StartKnorr"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "ArikasSpoken"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "ArikasSpoken"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "KnorrWait"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "KnorrWait"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "KnorrGem1"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "KnorrGem1"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "Hail! It has come to my attention, through means at my disposal, that Asheron has recently visited his old school somewhere far from Dereth. I'd be willing to assist you in getting there if you promise to do something for me."
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 1
+delay = 0.25
+extent = 1.0
+message = "StartKnorr"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 2
+delay = 0.25
+extent = 1.0
+message = "KnorrWait"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+delay = 3.5
+extent = 1.0
+message = "I am sure that the structure contains a great many books that pertain to the history of this world. We are looking for any information that you may be able to gather there. Return the books to me  so that Nuhmudira's school might thrive."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 4
+delay = 4.0
+extent = 1.0
+message = "If you would agree to such an exchange I will only ask for a small gesture of good will, shall we say an M note?"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 5
+delay = 2.0
+extent = 1.0
+message = "Should you return the books to me I will ensure that you are given this expenditure upon your return."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "StartKnorr@01"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "KnorrGem1@01"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "KnorrGem1@01"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "KnorrWait@01"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "KnorrWait@01"
+
+[[weenie.emote.action]]
+type = "Give"
+delay = 0.5
+extent = 1.0
+destination_type = 0
+weenie_class_id = 2627
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 0.5
+extent = 1.0
+message = "I'm sorry I am not willing to send someone along before I have explained all there is to know of this undertaking, besides you may find my offer... beneficial."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "ArikasSpoken@01"
+
+[[weenie.emote.action]]
+type = "Give"
+delay = 0.5
+extent = 1.0
+destination_type = 0
+weenie_class_id = 20630
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 0.5
+extent = 1.0
+message = "I'm sorry, I am not willing to send someone along before I have explained all there is to know of this undertaking; besides you haven't really ever been anywhere that interesting, from the looks of you."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "BookTurnedIn"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "KnorrWait@02"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "KnorrWait@02"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "So what do you think you are trying to pull, I don't remember your face. You should really just get out of here."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+extent = 1.0
+message = "Olcris looks at you incredulously."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 2.0
+extent = 1.0
+message = "What? You want this back. I have my orders and they clearly say that any and all information gathered from the Lyceum should be given to Nuhmudira. I'm not going to cross her."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "BookTurnedIn@01"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "KnorrWait@03"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "KnorrWait@03"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "So what do you think you are trying to pull, I don't remember your face. You should really just get out of here."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+extent = 1.0
+message = "Olcris looks at you incredulously."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 2.0
+extent = 1.0
+message = "What? You want this back. I have my orders and they clearly say that any and all information gathered from the Lyceum should be given to Nuhmudira. I'm not going to cross her."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "BookTurnedIn@02"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "KnorrWait@04"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "KnorrWait@04"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "So what do you think you are trying to pull, I don't remember your face. You should really just get out of here."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+extent = 1.0
+message = "Olcris looks at you incredulously."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 2.0
+extent = 1.0
+message = "What? You want this back. I have my orders and they clearly say that any and all information gathered from the Lyceum should be given to Nuhmudira. I'm not going to cross her."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "BookTurnedIn@03"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "KnorrWait@05"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "KnorrWait@05"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "So what do you think you are trying to pull, I don't remember your face. You should really just get out of here."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+extent = 1.0
+message = "Olcris looks at you incredulously."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 2.0
+extent = 1.0
+message = "What? You want this back. I have my orders and they clearly say that any and all information gathered from the Lyceum should be given to Nuhmudira. I'm not going to cross her."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "BookTurnedIn@04"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "KnorrWait@06"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "KnorrWait@06"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "So what do you think you are trying to pull, I don't remember your face. You should really just get out of here."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+extent = 1.0
+message = "Olcris looks at you incredulously."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 2.0
+extent = 1.0
+message = "What? You want this back. I have my orders and they clearly say that any and all information gathered from the Lyceum should be given to Nuhmudira. I'm not going to cross her."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "BookTurnedIn@05"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "KnorrWait@07"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "KnorrWait@07"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "So what do you think you are trying to pull, I don't remember your face. You should really just get out of here."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+extent = 1.0
+message = "Olcris looks at you incredulously."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 2.0
+extent = 1.0
+message = "What? You want this back. I have my orders and they clearly say that any and all information gathered from the Lyceum should be given to Nuhmudira. I'm not going to cross her."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "BookTurnedIn@06"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "KnorrWait@08"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "KnorrWait@08"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "So what do you think you are trying to pull, I don't remember your face. You should really just get out of here."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+extent = 1.0
+message = "Olcris looks at you incredulously."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 2.0
+extent = 1.0
+message = "What? You want this back. I have my orders and they clearly say that any and all information gathered from the Lyceum should be given to Nuhmudira. I'm not going to cross her."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "BookTurnedIn@07"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "KnorrWait@09"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "KnorrWait@09"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "So what do you think you are trying to pull, I don't remember your face. You should really just get out of here."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+extent = 1.0
+message = "Olcris looks at you incredulously."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 2.0
+extent = 1.0
+message = "What? You want this back. I have my orders and they clearly say that any and all information gathered from the Lyceum should be given to Nuhmudira. I'm not going to cross her."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "BookTurnedIn@08"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "KnorrWait@10"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "KnorrWait@10"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "So what do you think you are trying to pull, I don't remember your face. You should really just get out of here."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+extent = 1.0
+message = "Olcris looks at you incredulously."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 2.0
+extent = 1.0
+message = "What? You want this back. I have my orders and they clearly say that any and all information gathered from the Lyceum should be given to Nuhmudira. I'm not going to cross her."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "BookTurnedIn@09"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "KnorrWait@11"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "KnorrWait@11"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "So what do you think you are trying to pull, I don't remember your face. You should really just get out of here."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+extent = 1.0
+message = "Olcris looks at you incredulously."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 2.0
+extent = 1.0
+message = "What? You want this back. I have my orders and they clearly say that any and all information gathered from the Lyceum should be given to Nuhmudira. I'm not going to cross her."
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "level_test"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "StartKnorr"
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "level_test"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "I am sorry but your life would be over too quickly if you went where I would send you."

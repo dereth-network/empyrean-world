@@ -1,0 +1,140 @@
+[[weenie]]
+class = 16
+class_name = "zombieundead"
+type = "Creature"
+
+[weenie.int]
+ItemType = 16
+CreatureType = 14
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 1
+Level = 8
+ArmorType = 0
+CombatMode = 1
+TargetingTactic = 3
+PhysicsState = 1032
+AiAllowedCombatStyle = 183
+ShowableOnRadar = 2
+AiOptions = 1
+
+[weenie.bool]
+Stuck = true
+AiUsesMana = true
+IgnoreCollisions = false
+ReportCollisions = true
+Ethereal = false
+NeverFailCasting = true
+
+[weenie.float]
+HeartbeatInterval = 5.0
+HeartbeatTimestamp = 0.0
+HealthRate = 0.1
+StaminaRate = 5.0
+ManaRate = 2.0
+ArmorModVsSlash = 0.8
+ArmorModVsPierce = 1.3
+ArmorModVsBludgeon = 1.0
+ArmorModVsCold = 4.0
+ArmorModVsFire = 0.5
+ArmorModVsAcid = 1.0
+ArmorModVsElectric = 0.9
+VisualAwarenessRange = 18.0
+PowerupTime = 2.0
+ChargeSpeed = 1.0
+ResistSlash = 1.0
+ResistPierce = 0.7
+ResistBludgeon = 0.75
+ResistFire = 1.0
+ResistCold = 0.4
+ResistAcid = 0.75
+ResistElectric = 0.86
+ResistHealthBoost = 1.0
+ResistStaminaDrain = 1.0
+ResistStaminaBoost = 1.0
+ResistManaDrain = 1.0
+ResistManaBoost = 1.0
+AiUseMagicDelay = 3.0
+ObviousRadarRange = 10.0
+FocusedProbability = 0.6
+ResistHealthDrain = 1.0
+
+[weenie.string]
+Name = "Undead"
+
+[weenie.did]
+Setup = 0x02000197
+MotionTable = 0x09000017
+SoundTable = 0x20000016
+CombatTable = 0x30000000
+Icon = 0x06001226
+PhysicsEffectTable = 0x34000028
+WieldedTreasureType = 0x000000FB
+DeathTreasureType = 0x00002720
+
+[weenie.attribute]
+Strength = { init_level = 65 }
+Endurance = { init_level = 85 }
+Quickness = { init_level = 40 }
+Coordination = { init_level = 45 }
+Focus = { init_level = 80 }
+Self = { init_level = 85 }
+
+[weenie.vital]
+MaxHealth = { init_level = 10, current_level = 53 }
+MaxStamina = { init_level = 150, current_level = 235 }
+MaxMana = { current_level = 85 }
+
+[weenie.skill]
+Axe = { sac = 3, init_level = 50, last_used_time = 271.15731442856827 }
+Bow = { sac = 3, init_level = 40, last_used_time = 271.15731442856827 }
+Crossbow = { sac = 3, init_level = 40, last_used_time = 271.15731442856827 }
+Dagger = { sac = 3, init_level = 59, last_used_time = 271.15731442856827 }
+Mace = { sac = 3, init_level = 50, last_used_time = 271.15731442856827 }
+MeleeDefense = { sac = 3, init_level = 40, last_used_time = 271.15731442856827 }
+MissileDefense = { sac = 3, init_level = 61, last_used_time = 271.15731442856827 }
+Spear = { sac = 3, init_level = 50, last_used_time = 271.15731442856827 }
+Staff = { sac = 3, init_level = 50, last_used_time = 271.15731442856827 }
+Sword = { sac = 3, init_level = 50, last_used_time = 271.15731442856827 }
+UnarmedCombat = { sac = 3, init_level = 50, last_used_time = 271.15731442856827 }
+ArcaneLore = { sac = 3, init_level = 40, last_used_time = 271.15731442856827 }
+MagicDefense = { sac = 3, init_level = 81, last_used_time = 271.15731442856827 }
+Deception = { sac = 3, init_level = 30, last_used_time = 271.15731442856827 }
+CreatureEnchantment = { sac = 3, init_level = 27, last_used_time = 271.15731442856827 }
+LifeMagic = { sac = 3, init_level = 27, last_used_time = 271.15731442856827 }
+WarMagic = { sac = 3, init_level = 27, last_used_time = 271.15731442856827 }
+
+[weenie.body_part]
+Head = { d_type = 4, base_armor = 20, bh = 1, hlf = 0.33, hrf = 0.33, hlb = 0.33, hrb = 0.33 }
+Chest = { d_type = 4, base_armor = 30, bh = 2, hlf = 0.44, mlf = 0.17, hrf = 0.44, mrf = 0.17, hlb = 0.44, mlb = 0.17, hrb = 0.44, mrb = 0.17 }
+Abdomen = { d_type = 4, base_armor = 30, bh = 3, mlf = 0.17, mrf = 0.17, mlb = 0.17, mrb = 0.17 }
+UpperArm = { d_type = 4, base_armor = 20, bh = 1, hlf = 0.23, mlf = 0.03, hrf = 0.23, mrf = 0.03, hlb = 0.23, mlb = 0.03, hrb = 0.23, mrb = 0.03 }
+LowerArm = { d_type = 4, base_armor = 20, bh = 2, mlf = 0.3, mrf = 0.3, mlb = 0.3, mrb = 0.3 }
+Hand = { d_type = 4, d_val = 5, d_var = 0.75, base_armor = 20, bh = 2, mlf = 0.2, mrf = 0.2, mlb = 0.2, mrb = 0.2 }
+UpperLeg = { d_type = 4, base_armor = 30, bh = 3, mlf = 0.13, llf = 0.18, mrf = 0.13, lrf = 0.18, mlb = 0.13, llb = 0.18, mrb = 0.13, lrb = 0.18 }
+LowerLeg = { d_type = 4, base_armor = 30, bh = 3, llf = 0.6, lrf = 0.6, llb = 0.6, lrb = 0.6 }
+Foot = { d_type = 4, d_val = 5, d_var = 0.75, base_armor = 30, bh = 3, llf = 0.22, lrf = 0.22, llb = 0.22, lrb = 0.22 }
+
+[weenie.spell_book]
+27 = 2.021
+28 = 2.021
+58 = 2.021
+59 = 2.004
+64 = 2.021
+65 = 2.004
+70 = 2.004
+75 = 2.021
+76 = 2.004
+81 = 2.004
+86 = 2.021
+87 = 2.004
+92 = 2.021
+93 = 2.004
+171 = 2.025
+1237 = 2.05
+
+[[weenie.event_filter]]
+event = 414
+
+[[weenie.event_filter]]
+event = 94

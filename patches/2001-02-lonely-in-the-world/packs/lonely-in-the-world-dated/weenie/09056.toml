@@ -1,0 +1,876 @@
+[[weenie]]
+class = 9056
+class_name = "golemtrainereaushi"
+type = "Creature"
+prov = { from = "source", source = "ACE-World-16PY", revision = "v0.8.8", note = "named in the notes of 2001-02-lonely-in-the-world (listed as new)" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 13
+PaletteTemplate = 61
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+Level = 365
+ArmorType = 0
+CombatMode = 2
+PhysicsState = 2098200
+RadarBlipColor = 8
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+XpOverride = 32141
+
+[weenie.bool]
+Stuck = true
+AllowGive = true
+ReportCollisions = true
+Ethereal = false
+Attackable = false
+ReportCollisionsAsEnvironment = true
+NeverFailCasting = true
+AiImmobile = true
+
+[weenie.float]
+HeartbeatInterval = 5.0
+HeartbeatTimestamp = 0.0
+HealthRate = 0.9
+StaminaRate = 0.5
+ManaRate = 2.0
+Shade = 0.5
+ArmorModVsSlash = 0.79
+ArmorModVsPierce = 0.9
+ArmorModVsBludgeon = 1.0
+ArmorModVsCold = 0.84
+ArmorModVsFire = 0.84
+ArmorModVsAcid = 0.84
+ArmorModVsElectric = 0.84
+PowerupTime = 2.3
+ChargeSpeed = 1.0
+DefaultScale = 0.8
+ResistSlash = 0.33
+ResistPierce = 0.67
+ResistBludgeon = 1.0
+ResistFire = 0.5
+ResistCold = 0.5
+ResistAcid = 0.5
+ResistElectric = 0.5
+ResistHealthBoost = 1.0
+ResistStaminaDrain = 1.0
+ResistStaminaBoost = 1.0
+ResistManaDrain = 1.0
+ResistManaBoost = 1.0
+Translucency = 0.3
+ObviousRadarRange = 10.0
+ResistHealthDrain = 1.0
+
+[weenie.string]
+Name = "Eaushi the Trainer"
+
+[weenie.did]
+Setup = 0x020007D7
+MotionTable = 0x090000A5
+SoundTable = 0x20000015
+CombatTable = 0x30000008
+PaletteBase = 0x04000F68
+ClothingBase = 0x1000020F
+Icon = 0x06001224
+PhysicsEffectTable = 0x3400005A
+
+[weenie.attribute]
+Strength = { init_level = 360 }
+Endurance = { init_level = 350 }
+Quickness = { init_level = 250 }
+Coordination = { init_level = 250 }
+Focus = { init_level = 350 }
+Self = { init_level = 500 }
+
+[weenie.vital]
+MaxHealth = { init_level = 400, current_level = 575 }
+MaxStamina = { init_level = 151, current_level = 501 }
+MaxMana = { init_level = 201, current_level = 701 }
+
+[weenie.skill]
+MeleeDefense = { sac = 2, last_used_time = 620.4251932875377 }
+MissileDefense = { sac = 2, last_used_time = 620.4251932875377 }
+UnarmedCombat = { sac = 2, last_used_time = 620.4251932875377 }
+MagicDefense = { sac = 2, last_used_time = 620.4251932875377 }
+Deception = { sac = 2, init_level = 1, last_used_time = 620.4251932875377 }
+Run = { sac = 2, init_level = 10, last_used_time = 620.4251932875377 }
+
+[weenie.body_part]
+Head = { d_type = 4, base_armor = 350, armor_vs_slash = 277, armor_vs_pierce = 315, armor_vs_bludgeon = 350, armor_vs_cold = 294, armor_vs_fire = 294, armor_vs_acid = 294, armor_vs_electric = 294, bh = 1, hlf = 0.33, hrf = 0.33, hlb = 0.33, hrb = 0.33 }
+Chest = { d_type = 4, base_armor = 350, armor_vs_slash = 277, armor_vs_pierce = 315, armor_vs_bludgeon = 350, armor_vs_cold = 294, armor_vs_fire = 294, armor_vs_acid = 294, armor_vs_electric = 294, bh = 2, hlf = 0.44, mlf = 0.17, hrf = 0.44, mrf = 0.17, hlb = 0.44, mlb = 0.17, hrb = 0.44, mrb = 0.17 }
+Abdomen = { d_type = 4, base_armor = 350, armor_vs_slash = 277, armor_vs_pierce = 315, armor_vs_bludgeon = 350, armor_vs_cold = 294, armor_vs_fire = 294, armor_vs_acid = 294, armor_vs_electric = 294, bh = 3, mlf = 0.17, mrf = 0.17, mlb = 0.17, mrb = 0.17 }
+UpperArm = { d_type = 4, base_armor = 350, armor_vs_slash = 277, armor_vs_pierce = 315, armor_vs_bludgeon = 350, armor_vs_cold = 294, armor_vs_fire = 294, armor_vs_acid = 294, armor_vs_electric = 294, bh = 1, hlf = 0.23, mlf = 0.03, hrf = 0.23, mrf = 0.03, hlb = 0.23, mlb = 0.03, hrb = 0.23, mrb = 0.03 }
+LowerArm = { d_type = 4, base_armor = 350, armor_vs_slash = 277, armor_vs_pierce = 315, armor_vs_bludgeon = 350, armor_vs_cold = 294, armor_vs_fire = 294, armor_vs_acid = 294, armor_vs_electric = 294, bh = 2, mlf = 0.3, mrf = 0.3, mlb = 0.3, mrb = 0.3 }
+Hand = { d_type = 4, d_val = 90, d_var = 0.75, base_armor = 350, armor_vs_slash = 277, armor_vs_pierce = 315, armor_vs_bludgeon = 350, armor_vs_cold = 294, armor_vs_fire = 294, armor_vs_acid = 294, armor_vs_electric = 294, bh = 2, mlf = 0.2, mrf = 0.2, mlb = 0.2, mrb = 0.2 }
+UpperLeg = { d_type = 4, base_armor = 350, armor_vs_slash = 277, armor_vs_pierce = 315, armor_vs_bludgeon = 350, armor_vs_cold = 294, armor_vs_fire = 294, armor_vs_acid = 294, armor_vs_electric = 294, bh = 3, mlf = 0.13, llf = 0.18, mrf = 0.13, lrf = 0.18, mlb = 0.13, llb = 0.18, mrb = 0.13, lrb = 0.18 }
+LowerLeg = { d_type = 4, base_armor = 350, armor_vs_slash = 277, armor_vs_pierce = 315, armor_vs_bludgeon = 350, armor_vs_cold = 294, armor_vs_fire = 294, armor_vs_acid = 294, armor_vs_electric = 294, bh = 3, llf = 0.6, lrf = 0.6, llb = 0.6, lrb = 0.6 }
+Foot = { d_type = 4, d_val = 90, d_var = 0.75, base_armor = 350, armor_vs_slash = 277, armor_vs_pierce = 315, armor_vs_bludgeon = 350, armor_vs_cold = 294, armor_vs_fire = 294, armor_vs_acid = 294, armor_vs_electric = 294, bh = 3, llf = 0.22, lrf = 0.22, llb = 0.22, lrb = 0.22 }
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.0025
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Act"
+extent = 1.0
+message = "The ceaseless mountain winds whistle around Eaushi's facets."
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 9092
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "This book was crafted by Rurinah, a member of the last class of students here. She was quite skilled in the art of parchment-making."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+delay = 2.0
+extent = 1.0
+message = "The process had been passed through her family for generations. She was proud to note that her grandmother had made paper for the esteemed Maila of Knorr."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 4
+delay = 2.0
+extent = 1.0
+destination_type = 0
+weenie_class_id = 9092
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 5
+delay = 1.0
+extent = 1.0
+message = "This servant recalls her well - a terribly serious silver-haired girl, given to calling more lighthearted people 'fools.'"
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 9031
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "This was once worn by the mage Sasalia, who became one of our instructors. In addition to the combat arts, Sasalia was also a master of culinary magic."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+delay = 1.0
+extent = 1.0
+message = "An unusual combination for a Hieromancer. She often cooked for the students."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 4
+delay = 2.0
+extent = 1.0
+destination_type = 0
+weenie_class_id = 9031
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 5
+delay = 1.0
+extent = 1.0
+message = "She had a rather peculiar pet, too. When she was a girl attending this school, it would sit on her head during classes."
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 9021
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "These bring back memories. These boots were the property of Marr Areleo, one of the Exarchs of the Order."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+delay = 1.0
+extent = 1.0
+message = "He and his brother were responsible for patrolling certain... storehouses, ensuring they remained safely under lock and key."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 4
+delay = 2.0
+extent = 1.0
+destination_type = 0
+weenie_class_id = 9021
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 5
+delay = 1.0
+extent = 1.0
+message = "This task was given to them by Caerlin I, at the behest of the mage Asheron."
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 9046
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "It is rare to gain such a prize from the Nephol Golems, young master. This geode is said to indicate much favor. Perhaps you were born under Irihane ascendant?"
+
+[[weenie.emote.action]]
+type = "Give"
+order = 3
+delay = 2.0
+extent = 1.0
+destination_type = 0
+weenie_class_id = 9064
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 4
+delay = 2.0
+extent = 1.0
+message = "No... This golem does not feel the influence of any lights it knows upon you. How odd."
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 9062
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "This golem fears it does not recognize these letters, young master. It humbly apologizes. This golem was granted the capacity to impress its words upon the softly glowing mind, but not to read languages other than its own."
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 3
+delay = 1.0
+extent = 1.0
+motion = 0x10000051
+
+[[weenie.emote.action]]
+type = "Give"
+order = 4
+delay = 1.0
+extent = 1.0
+destination_type = 0
+weenie_class_id = 9062
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 9065
+
+[[weenie.emote.action]]
+type = "UpdateQuest"
+extent = 1.0
+message = "Feb01CLQuest8"
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 9047
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "Beautiful, is it not?"
+
+[[weenie.emote.action]]
+type = "Give"
+order = 3
+delay = 2.0
+extent = 1.0
+destination_type = 0
+weenie_class_id = 9047
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "Give"
+probability = 0.2
+weenie_class_id = 9063
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "This note appears to be valid... although the date seems to be... a bit off. This golem shall now teleport you to one of the five trial grounds. May light fall upon your shoulders, young apprentice."
+
+[[weenie.emote.action]]
+type = "CastSpell"
+order = 3
+delay = 3.0
+extent = 1.0
+spell_id = 2359
+
+[[weenie.emote]]
+category = "Give"
+probability = 0.4
+weenie_class_id = 9063
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "This note appears to be valid... although the date seems to be... a bit off. This golem shall now teleport you to one of the five trial grounds. May light fall upon your shoulders, young apprentice."
+
+[[weenie.emote.action]]
+type = "CastSpell"
+order = 3
+delay = 3.0
+extent = 1.0
+spell_id = 2360
+
+[[weenie.emote]]
+category = "Give"
+probability = 0.6
+weenie_class_id = 9063
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "This note appears to be valid... although the date seems to be... a bit off. This golem shall now teleport you to one of the five trial grounds. May light fall upon your shoulders, young apprentice."
+
+[[weenie.emote.action]]
+type = "CastSpell"
+order = 3
+delay = 3.0
+extent = 1.0
+spell_id = 2361
+
+[[weenie.emote]]
+category = "Give"
+probability = 0.8
+weenie_class_id = 9063
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "This note appears to be valid... although the date seems to be... a bit off. This golem shall now teleport you to one of the five trial grounds. May light fall upon your shoulders, young apprentice."
+
+[[weenie.emote.action]]
+type = "CastSpell"
+order = 3
+delay = 3.0
+extent = 1.0
+spell_id = 2362
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 9063
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "This note appears to be valid... although the date seems to be... a bit off. This golem shall now teleport you to one of the five trial grounds. May light fall upon your shoulders, young apprentice."
+
+[[weenie.emote.action]]
+type = "CastSpell"
+order = 3
+delay = 3.0
+extent = 1.0
+spell_id = 2363
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 9044
+
+[[weenie.emote.action]]
+type = "UpdateQuest"
+extent = 1.0
+message = "Feb01CLQuest1"
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 9045
+
+[[weenie.emote.action]]
+type = "UpdateQuest"
+extent = 1.0
+message = "Feb01CLQuest2"
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 9043
+
+[[weenie.emote.action]]
+type = "UpdateQuest"
+extent = 1.0
+message = "Feb01CLQuest3"
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "LocalBroadcast"
+order = 2
+message = "The golem stirs to life at your touch.  \"Kiya auranil...\" it grumbles, then pauses."
+
+[[weenie.emote.action]]
+type = "LocalBroadcast"
+order = 3
+delay = 2.0
+message = "In your mind, a mild voice says, \"Good day. It has been many turns of the stars since this servant has greeted visitors. Welcome to the Ishelai Lyceum, serving in good faith His Most Serene Majesty Kellin II.\""
+
+[[weenie.emote.action]]
+type = "LocalBroadcast"
+order = 4
+delay = 2.0
+message = "\"If you are a student, the written permission of the caloyer is required for me to send you to the trials.\""
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "Feb01CLQuest8"
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Ah. This bauble was created by the Imperial Talespinner Mistral Tersicor. For many years he wandered the world, recording the stories of all its' people."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 2.0
+extent = 1.0
+message = "He disappeared from the palace at Tentael one cold night, just after Caerlin II had taken the throne. He left a note, saying that the songs of other worlds needed to be written, and that he would return in 2300 years."
+
+[[weenie.emote.action]]
+type = "LocalBroadcast"
+order = 3
+delay = 2.0
+message = "Eaushi prods the orb gently. It blossoms, the blue surfaces spiraling open to reveal patches of green, brown, and white."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 4
+delay = 2.0
+extent = 1.0
+destination_type = 0
+weenie_class_id = 9047
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "Feb01CLQuest1"
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Well done, young master! You have defeated the first Nephol Golem. This is the first step on your path to becoming a Thaumaturge of the Order."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 2
+delay = 2.0
+extent = 1.0
+destination_type = 0
+weenie_class_id = 9095
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+delay = 2.0
+extent = 1.0
+message = "You must still Enkindle this girth before it may be worn."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "Feb01CLQuest2"
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Splendid, young master! You have defeated the second Nephol Golem. Only one remains before you may be eligible to become a Thaumaturge of the Order."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 2
+delay = 2.0
+extent = 1.0
+destination_type = 0
+weenie_class_id = 9096
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+delay = 2.0
+extent = 1.0
+message = "You must still Enkindle these leggings before they may be worn."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "Feb01CLQuest3"
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Exceptional, young master! You have defeated the final Nephol Golem. You are now eligible to become a Thaumaturge of the Order."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 2
+delay = 2.0
+extent = 1.0
+destination_type = 0
+weenie_class_id = 9094
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+delay = 2.0
+extent = 1.0
+message = "You must still Enkindle this coat before it may be worn, and the skill required to add the Kindling Stones to your personal battle armor is your final test before becoming a full Hieromancer."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 4
+delay = 3.0
+extent = 1.0
+message = "Seek the Halls of the Hieromancers, in the northwest of Werethas."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "Feb01CLQuest8"
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "This golem has already unlocked one of Mistral's spheres for you recently, young master. Come back in a week."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "This golem was provided with the essence of the old master, and remembers. Yes, it does. He would not leave the world bereft of story."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 3
+delay = 2.0
+extent = 1.0
+destination_type = 0
+weenie_class_id = 9065
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "LocalBroadcast"
+order = 4
+delay = 2.0
+message = "For a moment, Eaushi's fissure-eyes twinkle a merry sea blue."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "Feb01CLQuest1"
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Ah, young master, you have already bested the first Nephol Golem and gained its prize recently."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 2
+delay = 2.0
+extent = 1.0
+destination_type = 0
+weenie_class_id = 9044
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+delay = 2.0
+extent = 1.0
+message = "If you are truly worthy of this armor, you should not require a replacement set for at least a month."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "Feb01CLQuest2"
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Ah, young master, you have already bested the second Nephol Golem and gained its prize recently."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 2
+delay = 2.0
+extent = 1.0
+destination_type = 0
+weenie_class_id = 9045
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+delay = 2.0
+extent = 1.0
+message = "If you are truly worthy of this armor, you should not require a replacement set for at least a month."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "Feb01CLQuest3"
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Ah, young master, you have already bested the last Nephol Golem and gained its prize recently."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 2
+delay = 1.0
+extent = 1.0
+destination_type = 0
+weenie_class_id = 9043
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+delay = 1.0
+extent = 1.0
+message = "If you are truly worthy of this armor, you should not require a replacement set for at least a month."

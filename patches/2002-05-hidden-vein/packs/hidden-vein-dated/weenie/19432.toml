@@ -1,0 +1,140 @@
+[[weenie]]
+class = 19432
+class_name = "grievverscuttlingw-noattack"
+type = "Creature"
+prov = { from = "source", source = "ACE-World-16PY", revision = "v0.8.8", note = "dated by wcid, window 2002-05-hidden-vein: confidence one-patch" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 44
+ItemsCapacity = -1
+ContainersCapacity = -1
+Mass = 120
+ItemUseable = 1
+Level = 1
+ArmorType = 0
+PhysicsState = 6292508
+RadarBlipColor = 8
+ShowableOnRadar = 0
+PlayerKillerStatus = 16
+XpOverride = 0
+
+[weenie.bool]
+Stuck = true
+AllowGive = false
+ReportCollisions = true
+Ethereal = true
+Attackable = false
+ReportCollisionsAsEnvironment = true
+AllowEdgeSlide = true
+AiImmobile = false
+
+[weenie.float]
+HeartbeatInterval = 5.0
+HeartbeatTimestamp = 0.0
+HealthRate = 0.16
+StaminaRate = 5.0
+ManaRate = 1.0
+ArmorModVsSlash = 0.05
+ArmorModVsPierce = 0.05
+ArmorModVsBludgeon = 0.05
+ArmorModVsCold = 0.05
+ArmorModVsFire = 0.05
+ArmorModVsAcid = 0.05
+ArmorModVsElectric = 0.05
+DefaultScale = 0.2
+ResistSlash = 1.0
+ResistPierce = 1.0
+ResistBludgeon = 1.0
+ResistFire = 1.0
+ResistCold = 1.0
+ResistAcid = 1.0
+ResistElectric = 1.0
+ResistHealthBoost = 1.0
+ResistStaminaDrain = 1.0
+ResistStaminaBoost = 1.0
+ResistManaDrain = 1.0
+ResistManaBoost = 1.0
+ObviousRadarRange = 10.0
+ResistHealthDrain = 1.0
+
+[weenie.string]
+Name = "Scuttling Grievver"
+ShortDesc = "A busy little Grievver"
+
+[weenie.did]
+Setup = 0x020008DA
+MotionTable = 0x090000FB
+SoundTable = 0x2000008E
+CombatTable = 0x3000002B
+Icon = 0x06001DF0
+
+[weenie.attribute]
+Strength = { init_level = 25 }
+Endurance = { init_level = 30 }
+Quickness = { init_level = 30 }
+Coordination = { init_level = 25 }
+Focus = { init_level = 20 }
+Self = { init_level = 20 }
+
+[weenie.vital]
+MaxHealth = { init_level = 25, current_level = 40 }
+MaxStamina = { init_level = 20, current_level = 50 }
+MaxMana = { current_level = 20 }
+
+[weenie.skill]
+MeleeDefense = { sac = 3, init_level = 5, last_used_time = 1120.3583422651996 }
+MissileDefense = { sac = 3, init_level = 5, last_used_time = 1120.3583422651996 }
+UnarmedCombat = { sac = 3, init_level = 5, last_used_time = 1120.3583422651996 }
+MagicDefense = { sac = 3, init_level = 5, last_used_time = 1120.3583422651996 }
+Deception = { sac = 3, init_level = 100, last_used_time = 1120.3583422651996 }
+Run = { sac = 3, init_level = 300, last_used_time = 1120.3583422651996 }
+
+[weenie.body_part]
+Head = { d_type = 4, base_armor = 20, armor_vs_slash = 1, armor_vs_pierce = 1, armor_vs_bludgeon = 1, armor_vs_cold = 1, armor_vs_fire = 1, armor_vs_acid = 1, armor_vs_electric = 1, bh = 1, hlf = 0.33, mlf = 0.23, llf = 0.1, hrf = 0.1, mrf = 0.1, lrf = 0.1, hlb = 0.1, mrb = 0.1 }
+Torso = { d_type = 4, base_armor = 20, armor_vs_slash = 1, armor_vs_pierce = 1, armor_vs_bludgeon = 1, armor_vs_cold = 1, armor_vs_fire = 1, armor_vs_acid = 1, armor_vs_electric = 1, bh = 2, hlf = 0.34, mlf = 0.34, llf = 0.1, hrf = 0.1, mrf = 0.1, lrf = 0.1, hlb = 0.45, mlb = 0.5, llb = 0.45, hrb = 0.5, mrb = 0.5, lrb = 0.3 }
+Arm = { d_type = 2, d_val = 3, d_var = 0.25, base_armor = 20, armor_vs_slash = 1, armor_vs_pierce = 1, armor_vs_bludgeon = 1, armor_vs_cold = 1, armor_vs_fire = 1, armor_vs_acid = 1, armor_vs_electric = 1, bh = 2, hlf = 0.23, mlf = 0.33, llf = 0.35, hrf = 0.35, mrf = 0.35, lrf = 0.35, llb = 0.1, lrb = 0.1 }
+Leg = { d_type = 2, base_armor = 20, armor_vs_slash = 1, armor_vs_pierce = 1, armor_vs_bludgeon = 1, armor_vs_cold = 1, armor_vs_fire = 1, armor_vs_acid = 1, armor_vs_electric = 1, bh = 3, llf = 0.35, hrf = 0.35, mrf = 0.35, lrf = 0.35, hlb = 0.45, mlb = 0.5, llb = 0.45, hrb = 0.5, mrb = 0.4, lrb = 0.6 }
+Claw = { d_type = 2, d_val = 3, d_var = 0.25, base_armor = 20, armor_vs_slash = 1, armor_vs_pierce = 1, armor_vs_bludgeon = 1, armor_vs_cold = 1, armor_vs_fire = 1, armor_vs_acid = 1, armor_vs_electric = 1, bh = 2, hlf = 0.1, mlf = 0.1, llf = 0.1, hrf = 0.1, mrf = 0.1, lrf = 0.1 }
+Breath = { d_type = 42, d_val = 3, d_var = 0.5 }
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.5
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Move"
+extent = 1.0
+origin_x = 5.0
+origin_y = 0.0
+origin_z = 0.0
+angles_w = 1.0
+angles_x = 0.0
+angles_y = 0.0
+angles_z = 0.0
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 1
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "Move"
+order = 2
+extent = 1.0
+origin_x = -5.0
+origin_y = 0.0
+origin_z = 0.0
+angles_w = 1.0
+angles_x = 0.0
+angles_y = 0.0
+angles_z = 0.0
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 3
+extent = 1.0
+motion = 0x41000003

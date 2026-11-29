@@ -1,0 +1,149 @@
+[[weenie]]
+class = 5755
+class_name = "cowunattackable"
+type = "Cow"
+
+[weenie.int]
+ItemType = 16
+CreatureType = 12
+PaletteTemplate = 39
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+Level = 5
+ArmorType = 0
+CombatMode = 2
+Tolerance = 64
+TargetingTactic = 5
+PhysicsState = 2098200
+ShowableOnRadar = 4
+
+[weenie.bool]
+Stuck = true
+ReportCollisions = true
+Ethereal = false
+Attackable = false
+ReportCollisionsAsEnvironment = true
+
+[weenie.float]
+HeartbeatInterval = 5.0
+HeartbeatTimestamp = 0.0
+HealthRate = 0.067
+StaminaRate = 5.0
+ManaRate = 2.0
+Shade = 0.5
+ArmorModVsSlash = 0.34
+ArmorModVsPierce = 0.18
+ArmorModVsBludgeon = 0.26
+ArmorModVsCold = 0.34
+ArmorModVsFire = 0.6
+ArmorModVsAcid = 0.18
+ArmorModVsElectric = 0.6
+VisualAwarenessRange = 50.0
+PowerupTime = 4.0
+ChargeSpeed = 1.0
+DefaultScale = 0.95
+ResistSlash = 0.86
+ResistPierce = 0.8
+ResistBludgeon = 0.8
+ResistFire = 1.0
+ResistCold = 0.86
+ResistAcid = 0.8
+ResistElectric = 1.0
+ResistHealthBoost = 1.0
+ResistStaminaDrain = 1.0
+ResistStaminaBoost = 1.0
+ResistManaDrain = 1.0
+ResistManaBoost = 1.0
+ObviousRadarRange = 10.0
+ResistHealthDrain = 1.0
+
+[weenie.string]
+Name = "Cow"
+
+[weenie.did]
+Setup = 0x02000006
+MotionTable = 0x0900000D
+SoundTable = 0x20000006
+CombatTable = 0x30000006
+PaletteBase = 0x040001B8
+ClothingBase = 0x1000005E
+Icon = 0x06001034
+PhysicsEffectTable = 0x34000018
+
+[weenie.attribute]
+Strength = { init_level = 65 }
+Endurance = { init_level = 65 }
+Quickness = { init_level = 40 }
+Coordination = { init_level = 40 }
+Focus = { init_level = 20 }
+Self = { init_level = 20 }
+
+[weenie.vital]
+MaxHealth = { init_level = 10, current_level = 43 }
+MaxStamina = { init_level = 150, current_level = 215 }
+MaxMana = { current_level = 20 }
+
+[weenie.skill]
+MeleeDefense = { sac = 3, last_used_time = 438.60883323680565 }
+MissileDefense = { sac = 3, last_used_time = 438.60883323680565 }
+UnarmedCombat = { sac = 3, last_used_time = 438.60883323680565 }
+MagicDefense = { sac = 3, init_level = 25, last_used_time = 438.60883323680565 }
+Deception = { sac = 2, init_level = 1, last_used_time = 438.60883323680565 }
+Run = { sac = 2, init_level = 10, last_used_time = 438.60883323680565 }
+
+[weenie.body_part]
+Head = { d_type = 4, d_val = 6, d_var = 0.75, base_armor = 20, bh = 1, hlf = 0.5, mlf = 0.2, hrf = 0.5, mrf = 0.2 }
+FrontLeg = { d_type = 4, base_armor = 10, bh = 2, hlf = 0.2, mlf = 0.4, llf = 0.5, hrf = 0.2, mrf = 0.4, lrf = 0.5 }
+FrontFoot = { d_type = 4, d_val = 3, d_var = 0.3, base_armor = 10, bh = 3, llf = 0.25, lrf = 0.25 }
+RearLeg = { d_type = 4, base_armor = 10, bh = 2, hlb = 0.3, mlb = 0.4, llb = 0.5, hrb = 0.3, mrb = 0.4, lrb = 0.5 }
+RearFoot = { d_type = 4, d_val = 3, d_var = 0.3, base_armor = 10, bh = 3, llb = 0.25, lrb = 0.25 }
+Torso = { d_type = 4, base_armor = 12, bh = 2, hlf = 0.3, mlf = 0.4, llf = 0.25, hrf = 0.3, mrf = 0.4, lrf = 0.25, hlb = 0.6, mlb = 0.5, llb = 0.25, hrb = 0.6, mrb = 0.5, lrb = 0.25 }
+Tail = { d_type = 4, d_val = 1, d_var = 0.9, base_armor = 10, bh = 2, hlb = 0.1, mlb = 0.1, hrb = 0.1, mrb = 0.1 }
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.05
+style = 0x8000003C
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000051
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.1
+style = 0x8000003C
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000052
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.05
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000051
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.1
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000052
+
+[[weenie.event_filter]]
+event = 414

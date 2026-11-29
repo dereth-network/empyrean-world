@@ -1,0 +1,230 @@
+[[weenie]]
+class = 25755
+class_name = "golemmagmadfdsmall"
+type = "Creature"
+prov = { from = "source", source = "ACE-World-16PY", revision = "v0.8.8", note = "named in the notes of 2003-12-waking-from-the-abyss (listed as new)" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 13
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 1
+Level = 45
+ArmorType = 0
+CombatMode = 2
+TargetingTactic = 9
+PhysicsState = 4197384
+ShowableOnRadar = 2
+XpOverride = 5000
+
+[weenie.bool]
+Stuck = true
+AiUsesMana = true
+IgnoreCollisions = false
+ReportCollisions = true
+Ethereal = false
+LightsStatus = true
+AllowEdgeSlide = true
+NeverFailCasting = true
+
+[weenie.float]
+HeartbeatInterval = 5.0
+HeartbeatTimestamp = 0.0
+HealthRate = 0.8
+StaminaRate = 0.5
+ManaRate = 2.0
+HealthUponResurrection = 0.1
+StaminaUponResurrection = 0.25
+ManaUponResurrection = 0.3
+ArmorModVsSlash = 1.77
+ArmorModVsPierce = 0.79
+ArmorModVsBludgeon = 0.79
+ArmorModVsCold = 0.7
+ArmorModVsFire = 100.0
+ArmorModVsAcid = 0.75
+ArmorModVsElectric = 0.79
+VisualAwarenessRange = 17.0
+PowerupTime = 2.3
+DefaultScale = 0.5
+ResistSlash = 0.9
+ResistPierce = 0.33
+ResistBludgeon = 0.33
+ResistFire = 0.0
+ResistCold = 1.0
+ResistAcid = 0.2
+ResistElectric = 0.33
+ResistHealthBoost = 1.0
+ResistStaminaDrain = 1.0
+ResistStaminaBoost = 1.0
+ResistManaDrain = 1.0
+ResistManaBoost = 1.0
+AiUseMagicDelay = 3.0
+ObviousRadarRange = 10.0
+AiAcquireHealth = 2.0
+ResistHealthDrain = 1.0
+
+[weenie.string]
+Name = "Scold Lump"
+
+[weenie.did]
+Setup = 0x020007CB
+MotionTable = 0x09000081
+SoundTable = 0x20000015
+CombatTable = 0x30000008
+Icon = 0x06001224
+PhysicsEffectTable = 0x3400005D
+
+[weenie.attribute]
+Strength = { init_level = 250 }
+Endurance = { init_level = 200 }
+Quickness = { init_level = 150 }
+Coordination = { init_level = 150 }
+Focus = { init_level = 150 }
+Self = { init_level = 150 }
+
+[weenie.vital]
+MaxHealth = { init_level = 525, current_level = 625 }
+MaxStamina = { init_level = 150, current_level = 350 }
+MaxMana = { init_level = 200, current_level = 350 }
+
+[weenie.skill]
+MeleeDefense = { sac = 3, init_level = 275, last_used_time = 1663.2511947684436 }
+MissileDefense = { sac = 3, init_level = 375, last_used_time = 1663.2511947684436 }
+UnarmedCombat = { sac = 3, init_level = 170, last_used_time = 1663.2511947684436 }
+ArcaneLore = { sac = 2, init_level = 200, last_used_time = 1663.2511947684436 }
+MagicDefense = { sac = 3, init_level = 220, last_used_time = 1663.2511947684436 }
+Deception = { sac = 2, init_level = 100, last_used_time = 1663.2511947684436 }
+Jump = { sac = 2, init_level = 10, last_used_time = 1663.2511947684436 }
+Run = { sac = 2, init_level = 10, last_used_time = 1663.2511947684436 }
+CreatureEnchantment = { sac = 3, init_level = 140, last_used_time = 1663.2511947684436 }
+LifeMagic = { sac = 3, init_level = 140, last_used_time = 1663.2511947684436 }
+WarMagic = { sac = 3, init_level = 140, last_used_time = 1663.2511947684436 }
+
+[weenie.body_part]
+Head = { d_type = 4, base_armor = 150, armor_vs_slash = 266, armor_vs_pierce = 119, armor_vs_bludgeon = 119, armor_vs_cold = 105, armor_vs_fire = 15000, armor_vs_acid = 113, armor_vs_electric = 119, bh = 1, hlf = 0.33, hrf = 0.33, hlb = 0.33, hrb = 0.33 }
+Chest = { d_type = 4, base_armor = 150, armor_vs_slash = 266, armor_vs_pierce = 119, armor_vs_bludgeon = 119, armor_vs_cold = 105, armor_vs_fire = 15000, armor_vs_acid = 113, armor_vs_electric = 119, bh = 2, hlf = 0.44, mlf = 0.17, hrf = 0.44, mrf = 0.17, hlb = 0.44, mlb = 0.17, hrb = 0.44, mrb = 0.17 }
+Abdomen = { d_type = 4, base_armor = 150, armor_vs_slash = 266, armor_vs_pierce = 119, armor_vs_bludgeon = 119, armor_vs_cold = 105, armor_vs_fire = 15000, armor_vs_acid = 113, armor_vs_electric = 119, bh = 3, mlf = 0.17, mrf = 0.17, mlb = 0.17, mrb = 0.17 }
+UpperArm = { d_type = 4, base_armor = 150, armor_vs_slash = 266, armor_vs_pierce = 119, armor_vs_bludgeon = 119, armor_vs_cold = 105, armor_vs_fire = 15000, armor_vs_acid = 113, armor_vs_electric = 119, bh = 1, hlf = 0.23, mlf = 0.03, hrf = 0.23, mrf = 0.03, hlb = 0.23, mlb = 0.03, hrb = 0.23, mrb = 0.03 }
+LowerArm = { d_type = 4, base_armor = 150, armor_vs_slash = 266, armor_vs_pierce = 119, armor_vs_bludgeon = 119, armor_vs_cold = 105, armor_vs_fire = 15000, armor_vs_acid = 113, armor_vs_electric = 119, bh = 2, mlf = 0.3, mrf = 0.3, mlb = 0.3, mrb = 0.3 }
+Hand = { d_type = 4, d_val = 75, d_var = 0.75, base_armor = 150, armor_vs_slash = 266, armor_vs_pierce = 119, armor_vs_bludgeon = 119, armor_vs_cold = 105, armor_vs_fire = 15000, armor_vs_acid = 113, armor_vs_electric = 119, bh = 2, mlf = 0.2, mrf = 0.2, mlb = 0.2, mrb = 0.2 }
+UpperLeg = { d_type = 4, base_armor = 150, armor_vs_slash = 266, armor_vs_pierce = 119, armor_vs_bludgeon = 119, armor_vs_cold = 105, armor_vs_fire = 15000, armor_vs_acid = 113, armor_vs_electric = 119, bh = 3, mlf = 0.13, llf = 0.18, mrf = 0.13, lrf = 0.18, mlb = 0.13, llb = 0.18, mrb = 0.13, lrb = 0.18 }
+LowerLeg = { d_type = 4, base_armor = 150, armor_vs_slash = 266, armor_vs_pierce = 119, armor_vs_bludgeon = 119, armor_vs_cold = 105, armor_vs_fire = 15000, armor_vs_acid = 113, armor_vs_electric = 119, bh = 3, llf = 0.6, lrf = 0.6, llb = 0.6, lrb = 0.6 }
+Foot = { d_type = 4, d_val = 75, d_var = 0.75, base_armor = 150, armor_vs_slash = 266, armor_vs_pierce = 119, armor_vs_bludgeon = 119, armor_vs_cold = 105, armor_vs_fire = 15000, armor_vs_acid = 113, armor_vs_electric = 119, bh = 3, llf = 0.22, lrf = 0.22, llb = 0.22, lrb = 0.22 }
+
+[weenie.spell_book]
+67 = 2.05
+83 = 2.05
+1241 = 2.01
+1834 = 2.07
+
+[[weenie.create_list]]
+destination_type = 9
+weenie_class_id = 25798
+stack_size = 1
+shade = 1.0
+
+[[weenie.create_list]]
+destination_type = 9
+
+[[weenie.emote]]
+category = "Death"
+probability = 0.8
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "The little golem explodes in a gout of flame."
+
+[[weenie.emote]]
+category = "Death"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "Say"
+message = "No!!! I'll be back!"
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.075
+style = 0x8000003C
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000051
+
+[[weenie.emote]]
+category = "KillTaunt"
+probability = 0.5
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Here I am, falling to pieces and I can still cook you!"
+
+[[weenie.emote]]
+category = "KillTaunt"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Looks like those soggy jerks chose the wrong champion! Bwahaha!!!"
+
+[[weenie.emote]]
+category = "Scream"
+probability = 0.1
+
+[[weenie.emote.action]]
+type = "Say"
+message = "Burn 'em!"
+
+[[weenie.emote]]
+category = "Scream"
+probability = 0.2
+
+[[weenie.emote.action]]
+type = "Say"
+message = "Toast 'em!"
+
+[[weenie.emote]]
+category = "Scream"
+probability = 0.3
+
+[[weenie.emote.action]]
+type = "Say"
+message = "Roast 'em!"
+
+[[weenie.emote]]
+category = "Scream"
+probability = 0.4
+
+[[weenie.emote.action]]
+type = "Say"
+message = "Filet their souls!"
+
+[[weenie.emote]]
+category = "ReceiveCritical"
+probability = 0.15
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Knock me down! I'll just keep coming back!"
+
+[[weenie.emote]]
+category = "ResistSpell"
+probability = 0.2
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Looks like I'm harder to hit now, eh?"
+
+[[weenie.event_filter]]
+event = 94
+
+[[weenie.event_filter]]
+event = 414

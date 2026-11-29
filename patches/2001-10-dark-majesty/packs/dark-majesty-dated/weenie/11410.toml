@@ -1,0 +1,653 @@
+[[weenie]]
+class = 11410
+class_name = "palenqualshimauri-xp"
+type = "Creature"
+prov = { from = "source", source = "ACE-World-16PY", revision = "v0.8.8", note = "dated by wcid, window 2001-10-dark-majesty: confidence one-patch" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 57
+PaletteTemplate = 8
+ItemsCapacity = -1
+ContainersCapacity = -1
+Mass = 120
+ItemUseable = 32
+Level = 50
+ArmorType = 0
+PhysicsState = 6292504
+RadarBlipColor = 8
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+XpOverride = 2319
+
+[weenie.bool]
+Stuck = true
+AllowGive = true
+ReportCollisions = true
+Ethereal = false
+Attackable = false
+ReportCollisionsAsEnvironment = true
+AllowEdgeSlide = true
+AiImmobile = true
+
+[weenie.float]
+HeartbeatInterval = 5.0
+HeartbeatTimestamp = 0.0
+HealthRate = 0.16
+StaminaRate = 5.0
+ManaRate = 1.0
+Shade = 0.5
+ArmorModVsSlash = 0.9
+ArmorModVsPierce = 1.0
+ArmorModVsBludgeon = 1.1
+ArmorModVsCold = 0.4
+ArmorModVsFire = 0.4
+ArmorModVsAcid = 1.0
+ArmorModVsElectric = 0.6
+DefaultScale = 1.2
+UseRadius = 3.0
+ResistSlash = 1.0
+ResistPierce = 1.0
+ResistBludgeon = 1.0
+ResistFire = 1.0
+ResistCold = 1.0
+ResistAcid = 1.0
+ResistElectric = 1.0
+ResistHealthBoost = 1.0
+ResistStaminaDrain = 1.0
+ResistStaminaBoost = 1.0
+ResistManaDrain = 1.0
+ResistManaBoost = 1.0
+ObviousRadarRange = 10.0
+ResistHealthDrain = 1.0
+
+[weenie.string]
+Name = "Aun Shimauri"
+
+[weenie.did]
+Setup = 0x02000AB7
+MotionTable = 0x090000C0
+SoundTable = 0x20000076
+CombatTable = 0x3000000C
+PaletteBase = 0x04001140
+ClothingBase = 0x100002E1
+Icon = 0x0600210C
+WieldedTreasureType = 0x0000017C
+
+[weenie.attribute]
+Strength = { init_level = 230 }
+Endurance = { init_level = 245 }
+Quickness = { init_level = 200 }
+Coordination = { init_level = 270 }
+Focus = { init_level = 200 }
+Self = { init_level = 210 }
+
+[weenie.vital]
+MaxHealth = { current_level = 123 }
+MaxStamina = { current_level = 245 }
+MaxMana = { current_level = 210 }
+
+[weenie.skill]
+MeleeDefense = { sac = 2, init_level = 1, last_used_time = 737.9506488860216 }
+MissileDefense = { sac = 2, init_level = 1, last_used_time = 737.9506488860216 }
+UnarmedCombat = { sac = 2, init_level = 1, last_used_time = 737.9506488860216 }
+
+[weenie.body_part]
+Head = { d_type = 4, bh = 1, hlf = 0.33, hrf = 0.33, hlb = 0.33, hrb = 0.33 }
+Chest = { d_type = 4, bh = 2, hlf = 0.44, mlf = 0.17, hrf = 0.44, mrf = 0.17, hlb = 0.44, mlb = 0.17, hrb = 0.44, mrb = 0.17 }
+Abdomen = { d_type = 4, bh = 3, mlf = 0.17, mrf = 0.17, mlb = 0.17, mrb = 0.17 }
+UpperArm = { d_type = 4, bh = 1, hlf = 0.23, mlf = 0.03, hrf = 0.23, mrf = 0.03, hlb = 0.23, mlb = 0.03, hrb = 0.23, mrb = 0.03 }
+LowerArm = { d_type = 4, bh = 2, mlf = 0.3, mrf = 0.3, mlb = 0.3, mrb = 0.3 }
+Hand = { d_type = 4, d_val = 2, d_var = 0.75, bh = 2, mlf = 0.2, mrf = 0.2, mlb = 0.2, mrb = 0.2 }
+UpperLeg = { d_type = 4, bh = 3, mlf = 0.13, llf = 0.18, mrf = 0.13, lrf = 0.18, mlb = 0.13, llb = 0.18, mrb = 0.13, lrb = 0.18 }
+LowerLeg = { d_type = 4, bh = 3, llf = 0.6, lrf = 0.6, llb = 0.6, lrb = 0.6 }
+Foot = { d_type = 4, d_val = 2, d_var = 0.75, bh = 3, llf = 0.22, lrf = 0.22, llb = 0.22, lrb = 0.22 }
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 11328
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "I remember this spear well. Long ago, before Palenqual appeared to show us the true way to create the weapons of life, I carved this spear to be wed to a figurine of Tonk. Together, ths two would realize their vital potential, creating a living spear fit for the finest of our warriors."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "I gifted my dear friend Tanua with it, in the night before he left the safety of Timaru to persuade the Hea against their vile pact with the Virindi. I cannot know how he fared, for he never returned to us. If you now have only this part of his weapon, it can only mean that the Hea have betrayed us once more. Please take this back--the sight of it only stirs memories of pain."
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 11327
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "I remember this figurine well. Long ago, before Palenqual appeared to show us the true way to create the weapons of life, I molded this figurine to be wed to a spear carved with care. Together the two would realize their vital potential, creating a living spear fit for the finest of our warriors."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "I gifted my dear friend Tanua with it, in the night before he left the safety of Timaru to persuade the Hea against their vile pact with the Virindi. I cannot know how he fared, for he never returned to us. If you now have only this part of his weapon, it can only mean that the Hea have betrayed us once more. Please take this back--the sight of it only stirs memories of pain."
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 11329
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "I remember this taiaha well. Long ago, before Palenqual appeared to show us the true way to create the weapons of life, I carefully carved a spear to be wed to a figuine of Tonk. Together the two would realize their vital potential, creating a spear fit for the finest of our warriors."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "I gifted my dear friend Tanua with it, in the night before he left the safety of Timaru to persuade the Hea against their vile pact with the Virindi. I cannot know how he fared, for he never returned to us. If you now have possession of his weapon, it can only mean that the Hea have betrayed us once more. Please take this back--the sight of it only stirs memories of pain."
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 10962
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "I'm sorry, friend, but this totem is obviously of Hea craftmanship. See its inferior carving? The totems I am seeking to restore to my people are made of greenstone, opal, and obsidian. And further--even though the Hea have demeaned themselves by stealing from us, I cannot accept something that belongs to them. You should take this to Aun Hareltah--our Tah will know what to do with it."
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.08
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x1200009B
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.16
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x1300008B
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.24
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x13000083
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.34
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "MoveHome"
+extent = 1.0
+origin_x = 0.0
+origin_y = 0.0
+origin_z = 0.0
+angles_w = 1.0
+angles_x = 0.0
+angles_y = 0.0
+angles_z = 0.0
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 11455
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "TotemGiven@02"
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 11456
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "TotemGiven@03"
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 11454
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "TotemGiven@04"
+
+[[weenie.emote]]
+category = "Use"
+probability = 0.5
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 2
+extent = 1.0
+message = "TotemGiven"
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 2
+extent = 1.0
+message = "TotemGiven@1"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TotemGiven"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "Good to see you again! You and other adventurers have helped me regain a sufficient number of our totems. From now on, you may keep any more of our totems that you might find on the Hea."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TotemGiven@1"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "Good to see you again! You and other adventurers have helped me regain a sufficient number of our totems. From now on, you may keep any more of our totems that you might find on the Hea."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TotemGiven@02"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+delay = 1.0
+extent = 1.0
+message = "Aun Shimauri tells you, Thank you, %s, friend of the Aun. You are continually proving your loyalty to us. You may keep this for your own use, and of course, Aun Kerehanua would be happy to greet you in Palenqual's Caverns should you wish to purchase another weapon from him."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+delay = 1.0
+extent = 1.0
+destination_type = 0
+weenie_class_id = 11455
+stack_size = 1
+palette = 0
+shade = 1.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TotemGiven@03"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+delay = 1.0
+extent = 1.0
+message = "Aun Shimauri tells you, Thank you, %s, friend of the Aun. You are continually proving your loyalty to us. You may keep this for your own use, and of course, Aun Kerehanua would be happy to greet you in Palenqual's Caverns should you wish to purchase another weapon from him."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+delay = 1.0
+extent = 1.0
+destination_type = 0
+weenie_class_id = 11456
+stack_size = 1
+palette = 0
+shade = 1.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TotemGiven@04"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+delay = 1.0
+extent = 1.0
+message = "Aun Shimauri tells you, Thank you, %s, friend of the Aun. You are continually proving your loyalty to us. You may keep this for your own use, and of course, Aun Kerehanua would be happy to greet you in Palenqual's Caverns should you wish to purchase another weapon from him."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+delay = 1.0
+extent = 1.0
+destination_type = 0
+weenie_class_id = 11454
+stack_size = 1
+palette = 0
+shade = 1.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "TotemGiven"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "Wharu take the Hea! They have stolen our precious totems. If you come across any Hea, you may dispatch them with the Aun's blessings. And if you should find one of our totems on them, bring it to me and I shall confide some of our secrets to you."
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 1
+extent = 1.0
+message = "TanaeGiven"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 2
+extent = 1.0
+message = "VolkamaGiven"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 3
+extent = 1.0
+message = "AudetaungaGiven"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 4
+extent = 1.0
+message = "PalenqualCompleted"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 5
+extent = 1.0
+message = "PalenqualTewhateGiven"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 6
+extent = 1.0
+message = "PalenqualWaaikaGiven"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 7
+extent = 1.0
+message = "PalenqualTaiahaGiven"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 8
+extent = 1.0
+message = "PalenqualOkaneGiven"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 9
+extent = 1.0
+message = "PalenqualHoeroaGiven"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "TotemGiven@1"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "We alone among the Tonk have been blessed by Palenqual. In her wrath against Wharu, she has given us the weapons that live to fight against him. Find one of our totems on the Hea, and I will reward you with the friendship of the Aun."
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 1
+extent = 1.0
+message = "TanaeGiven"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 2
+extent = 1.0
+message = "VolkamaGiven"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 3
+extent = 1.0
+message = "AudetaungaGiven"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 4
+extent = 1.0
+message = "PalenqualCompleted"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 5
+extent = 1.0
+message = "PalenqualTewhateGiven"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 6
+extent = 1.0
+message = "PalenqualWaaikaGiven"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 7
+extent = 1.0
+message = "PalenqualTaiahaGiven"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 8
+extent = 1.0
+message = "PalenqualOkaneGiven"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 9
+extent = 1.0
+message = "PalenqualHoeroaGiven"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "TotemGiven@02"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Thank you, traveler. You have proven your friendship to the Aun. Now...Curses on the Hea and their thieving ways! If they had not stolen our totems, I would be able to reward you myself. But...I shall have to do second best. Here is a history I have written that explains Palenqual's gift of living weapons to us."
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 1
+extent = 1.0
+message = "PortalPalenqualPermissionGiven"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 2
+extent = 1.0
+message = "TotemGiven"
+
+[[weenie.emote.action]]
+type = "Give"
+order = 3
+delay = 1.0
+extent = 1.0
+destination_type = 0
+weenie_class_id = 11974
+stack_size = 1
+palette = 0
+shade = 1.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 4
+delay = 1.0
+extent = 1.0
+message = "Furthermore, I shall grant you permission to enter Palenqual's Caverns, where Kerehanua is waiting to help you create one of these weapons for yourself. Kerehanua's a chary old skinflint, so I wouldn't be surprised if he charged you a little bit for his weapons. Don't worry--his heart's in the right place. For now--seek out the visage of Tonkamu on the northern side of Wharu's Ridge, and you will find our hiding place."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "TotemGiven@03"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Thank you, traveler. You have proven your friendship to the Aun. Now...Curses on the Hea and their thieving ways! If they had not stolen our totems, I would be able to reward you myself. But...I shall have to do second best. Here is a history I have written that explains Palenqual's gift of living weapons to us."
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 1
+extent = 1.0
+message = "PortalPalenqualPermissionGiven"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 2
+extent = 1.0
+message = "TotemGiven"
+
+[[weenie.emote.action]]
+type = "Give"
+order = 3
+delay = 1.0
+extent = 1.0
+destination_type = 0
+weenie_class_id = 11974
+stack_size = 1
+palette = 0
+shade = 1.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 4
+delay = 1.0
+extent = 1.0
+message = "Furthermore, I shall grant you permission to enter Palenqual's Caverns, where Kerehanua is waiting to help you create one of these weapons for yourself. Kerehanua's a chary old skinflint, so I wouldn't be surprised if he charged you a little bit for his weapons. Don't worry--his heart's in the right place. For now--seek out the visage of Tonkamu on the northern side of Wharu's Ridge, and you will find our hiding place."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "TotemGiven@04"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Thank you, traveler. You have proven your friendship to the Aun. Now...Curses on the Hea and their thieving ways! If they had not stolen our totems, I would be able to reward you myself. But...I shall have to do second best. Here is a history I have written that explains Palenqual's gift of living weapons to us."
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 1
+extent = 1.0
+message = "PortalPalenqualPermissionGiven"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 2
+extent = 1.0
+message = "TotemGiven"
+
+[[weenie.emote.action]]
+type = "Give"
+order = 3
+delay = 1.0
+extent = 1.0
+destination_type = 0
+weenie_class_id = 11974
+stack_size = 1
+palette = 0
+shade = 1.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 4
+delay = 1.0
+extent = 1.0
+message = "Furthermore, I shall grant you permission to enter Palenqual's Caverns, where Kerehanua is waiting to help you create one of these weapons for yourself. Kerehanua's a chary old skinflint, so I wouldn't be surprised if he charged you a little bit for his weapons. Don't worry--his heart's in the right place. For now--seek out the visage of Tonkamu on the northern side of Wharu's Ridge, and you will find our hiding place."
