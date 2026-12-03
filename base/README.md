@@ -11,11 +11,11 @@ To write it again, from a dereth checkout at the rows writer's commit (`world.to
 
 ```text
 cargo build --release -p empyrean-import -p empyrean-world-db
-empyrean-import ac1999 --revision 7d85b756dc64903c5a30c6aebd1788c4918d1e28 --allow-incomplete --out <bundle>
-empyrean-world-db rows <bundle>/world.pack <empty folder> --source ac1999 --revision 7d85b756dc64903c5a30c6aebd1788c4918d1e28
+empyrean-import ac1999 --revision e1c1d67bf8f7bd705ba8306bc67d2be4c97d24c0 --allow-incomplete --out <bundle>
+empyrean-world-db rows <bundle>/world.pack <empty folder> --source ac1999 --revision e1c1d67bf8f7bd705ba8306bc67d2be4c97d24c0
 ```
 
-`world.pack` must be `4588d80bbedaaafb…` (`[base] pack_sha256`); then replace everything here but
+`world.pack` must be `7e8d1de8d6c96fe7…` (`[base] pack_sha256`); then replace everything here but
 this file with the new folder. The same pack always writes the same bytes.
 
 `empyrean-world-db check world.toml <bundle>/world.pack` folds the world and lists every record of the pack
