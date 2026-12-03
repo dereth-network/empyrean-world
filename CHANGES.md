@@ -4,7 +4,7 @@
 
 - Launch: Jittes and unarmed weapons with +4% defense, heavier maces, bludgeoning Morning Stars, 2001-era vendor prices.
 
-## 0.1.0
+## 0.1.0 (2026-11-29)
 
 - The base: Launch, the game of November 23, 1999, as rows.
 - The base takes ac1999's latest: livelier landscape spawns, gentler starter areas, pyreal loot at tier 4.
