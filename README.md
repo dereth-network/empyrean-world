@@ -1,67 +1,122 @@
 # Empyrean world: Dereth
 
-Retail's own lineage of Dereth, for [Empyrean](https://github.com/dereth-network/dereth) to serve and
-[Dereth](https://github.com/dereth-network/dereth) to play: the world of Asheron's Call as it stood
-at launch, and then patch by patch.
+The world of Asheron's Call as retail ran it, from launch to the end, for
+[Empyrean](https://github.com/dereth-network/dereth) to serve and [Dereth](https://github.com/dereth-network/dereth)
+to play.
 
-**Status: v0 in progress.** The base is written, and `empyrean-import world` checks and builds every
-layer; the format may still change until v0.
+It starts at **Launch**, the game of November 23, 1999, and adds every monthly patch after it, up to the May 2014
+patch. Three of its layers are whole worlds a server hosts today:
 
-## What it is
+- **Launch**, the base: the game just before the first monthly patch, Sudden Season.
+- **Infiltration**, February 2005.
+- **The end of retail**, the May 2014 patch: the game as it stood at the shutdown.
 
-- **The base is the game just before the first monthly patch, Sudden Season.** It is the Launch world,
-  [empyrean-world-launch](https://github.com/dereth-network/empyrean-world-launch), converted from
-  [ac1999](https://gitlab.com/adamplumb/ac1999), whose target is the game of November 23, 1999.
-- **Each later patch is the game just before the next monthly patch.** Sudden Season's layer is the game
-  just before Dark Thaw, and so on. A layer takes in what that month brought, its quality-of-life changes
-  and its hotfixes, without recreating every patch and slip of the original game.
-- **The land** is retail's own files of the time (`world.toml`, `[land]`), which this repository never
-  carries.
-- **The calendar** is AC1's, as retail ran it.
-- **The rules** are AC1's, as Empyrean serves them for the era.
+The patches in between are being filled in (PROGRESS.md says how far). Each is the game just before the next
+monthly patch: what that month brought, fixes included, rather than every patch and slip along the way. The
+land is retail's own data files of the time, which this repository never carries. The calendar is AC1's, as
+retail ran it, and the rules are each era's, as Empyrean serves them.
+
+## Playing and hosting it
+
+**With the Dereth Network launcher.** Make a world on the Empyrean page and choose its era (Launch, Infiltration
+or End of Retail) in its Settings; **Get world database** downloads that era's world from this repository's
+releases. From then on the world follows the releases:
+
+- It takes its layer from the newest release. A world that updates by itself (the default) counts down for its
+  players and restarts into it; otherwise the update waits for you to take it. **Undo** puts the world back.
+- A release whose world needs a newer Empyrean (its pack's `min_empyrean`) waits until the world's Empyrean
+  updates.
+- A world that plays your own edits, or a world database of its own, is never overwritten.
+- A world on another world database (ACE's, or the Launch world published before this one) is offered a
+  one-time move instead. The move first checks that saved houses keep their places, and can be undone.
+
+**By hand.** `empyrean-import` downloads an era's world and writes `world.pack`:
+
+```text
+empyrean-import fetch --era launch --pack
+empyrean-import fetch --era infiltration --pack
+empyrean-import fetch --era eor --pack
+```
+
+Put `world.pack` beside `empyrean.toml`, and set `[era] profile` there to the same era (`eor` is the default).
+Each pack names the oldest Empyrean that serves it (`min_empyrean` in the release's `manifest.json`):
+update Empyrean first when yours is older. Empyrean's
+[SETUP.md](https://github.com/dereth-network/dereth/blob/main/empyrean/SETUP.md) covers the rest of running a
+server.
+
+## What you need
+
+Your own Asheron's Call data files for the era. None of them are in this repository or its releases.
+
+| Era | Data files |
+|---|---|
+| Launch | The 1999 `portal.dat` and `cell.dat` (`world.toml` `[land]` names them by iteration and SHA-256) |
+| Infiltration | A classic `portal.dat` and `cell.dat` from before Throne of Destiny |
+| End of retail | acclient 00.00.11.6096's `client_portal.dat`, `client_cell_1.dat`, `client_local_English.dat` and `client_highres.dat` |
 
 ## How it's laid out
 
 | Path | What |
 |---|---|
-| `world.toml` | The era, its calendar, the land's files and hashes, the base's pins, the world's own ids, and the lineage: the patches, in order |
-| `base/` | Layer 0, written by a tool and never edited by hand: the base's rows, one file per key |
-| `patches/<yyyy-mm>-<name>/` | One patch, from 1999-12, Sudden Season, to 2014-05, the May Patch: its `patch.toml`, its `NOTES.md` (a summary and links to its patch notes) and its packs of rows |
-| `PATCHES.toml` | Every layer in order, for tools: its dates, status, links to the wiki's patch notes, and its data files' known iterations |
+| `world.toml` | The world: its era, calendar, land, the base's pins, its own class ids, and the lineage (every patch, in order) |
+| `base/` | Layer 0, Launch: ac1999's world converted to rows by a tool, never edited by hand (`base/README.md` says how to write it again) |
+| `patches/<yyyy-mm>-<name>/` | One patch, from 1999-12, Sudden Season, to 2014-05, the May Patch: its `patch.toml`, `NOTES.md` (a summary and links to its patch notes), `features.toml` when it turns era systems on or off, and its packs of rows |
+| `patches/2005-02-infiltration/`, `patches/2014-05-may-patch/` | The checkpoints: each pins an ACE world database release in `checkpoint.toml` (ACE-World-16PY and ACE-World-16PY-Patches) and keys its placements in `keys.toml` |
+| `PATCHES.toml` | Every layer in order, for tools: dates, status, links to the wiki's patch notes, and what is known of each one's data files |
 | `FEATURES.toml` | The era systems (trade, housing, tinkering, Aetheria, ...): the patch each arrived or left in, and the evidence |
-| `PROGRESS.md` | What is filled, what is planned, and what is still open |
-| `FORMAT.md` | The patch-layer format and the rows |
-| `PROVENANCE.md` | Where every source comes from and under what terms |
+| `PROGRESS.md` | What is filled in, what is planned and what is still open |
+| `FORMAT.md` | The layer format, its rows, and what the checks find |
+| `CHANGES.md` | What each release brings |
+| `release.toml` | The builder every release is made with |
+| `.github/workflows/` | The release workflow and its checks |
+| `PROVENANCE.md`, `NOTICE`, `LICENSE` | Sources, notices and license |
 
-The world at a patch is the base plus every patch up to it, folded in order, field by field. A later patch
-only says what it changes.
+The world at a patch is the base plus every patch up to it, folded in order, field by field. A patch only says
+what it changes. A checkpoint's rows are never stored here: a build converts them from the pinned release.
 
-`empyrean-import world check --world world.toml [--dats <folder>]` checks every layer: what each one's
-fold finds, the references to nothing it makes, its loot and, given the data files, the records it names
-that they lack. `empyrean-import world build --world world.toml [--layer <id>] --out
-world.pack [--sql <folder>]` builds the world at a layer into Empyrean's pack and, with `--sql`, ACE's
-world SQL. FORMAT.md says what each does.
+## Changing the world and releases
 
-## Releases
+For maintainers. Check the world before anything goes to `main`:
 
-Every push to `main` that changes a layer's world gets a release, `v<major>.<minor>.<patch>`. A maintainer
-checks the world, builds the release with the builder `release.toml` pins (`empyrean-import world release`),
-and makes its tag, its message naming the SHA-256 of the release's `manifest.json`, on the forge this
-repository is kept on. `.github/workflows/release.yml` builds the same release from the tag and publishes it
-only when its `manifest.json` is that one. A release carries the pack and the world SQL of each written layer
-(the base, the checkpoints, and any patch whose `patch.toml` says `status = "written"`) whose world no earlier
-release holds; `manifest.json`, which names every layer with its digest (what it is made of, the same whatever
-builds it), its version (the release it last changed in), its world's dataset id and era, and the release and
-asset holding its pack; and `SHA256SUMS`. One manifest, the newest, says where each layer's world is. Old
-releases are never deleted, since later manifests name their packs.
+```text
+empyrean-import world check --world world.toml [--dumps <folder>] [--dats <folder>]...
+empyrean-import world build --world world.toml [--layer <id>] --out world.pack [--sql <folder>]
+```
 
-The version moves by one rule from the release before: the world's `format_version` grew, the major number; a
-layer added, taken away, moved, or newly written or unwritten, the minor; any other change to a value in a
-layer's files (a comment alone changes nothing), or to the land's recipe, the patch. A release whose version
-isn't the rule's, or whose changed pack kept its version, is refused. Dereth's
-`docs/formats/51-world-release.md` is the manifest's format.
+The checkpoints read the dumps they pin: `empyrean-import fetch --world <world> --version <revision>`, with the
+values from each `checkpoint.toml`, puts them in the per-user cache. Folders of retail data files (`--dats`) turn
+on the checks that every record a layer names is in its files. FORMAT.md says what each command finds.
 
-`CHANGES.md` says what each release brings, in a line or two a player reads. A change goes under `## Unreleased`;
-the release dates that section as its own, `## <version> (<date>)`, in a commit on `main` before its tag
-(`.github/workflows/release-check.py roll`). The release's notes carry that section, then name the layers it
-re-packs and the others whose own files changed, and count those that moved only because a layer below them did.
+- **What makes a release.** A change on `main` to a layer's world gets one, `v<major>.<minor>.<patch>`. Comments,
+  notes and this README change no layer, so they make none.
+- **The version rule**, from the release before:
+  - major: the world's `format_version` grew;
+  - minor: a layer added, taken away, renamed or moved, or newly written or unwritten;
+  - patch: any other change to a value a layer serves, or to the table rows its pack carries.
+
+  A layer keeps its version until its digest or its pack changes. A release whose version isn't the rule's, or
+  whose changed layer kept its version, is refused.
+- **What a release holds.** The pack and world SQL of each written layer (the base, the checkpoints, and any patch
+  whose `patch.toml` says `status = "written"`) whose world no earlier release holds; `manifest.json`, naming
+  every layer with its digest, version, dataset id, era and where its pack is; and `SHA256SUMS`. The newest
+  manifest says where every layer's world is, so old releases are never deleted. Dereth's
+  [docs/formats/51-world-release.md](https://github.com/dereth-network/dereth/blob/main/docs/formats/51-world-release.md)
+  is the manifest's format.
+- **Making one.** Add a line a player reads to `CHANGES.md` under `## Unreleased`. To release, date that section
+  in a commit on `main` (`.github/workflows/release-check.py roll <version>`), build the release with the builder
+  `release.toml` pins (`empyrean-import world release`; `world plan` says what the next version would be), and
+  make an annotated tag whose message holds `manifest.json sha256 <hex>`, on the forge this repository is kept
+  on.
+- **Publishing.** The mirror carries the tag here, and `.github/workflows/release.yml` builds the release again
+  from it. It publishes only when the manifest matches the tag's and the builder, its `Cargo.lock` and the
+  compiler are the ones `release.toml` pins. The release's notes carry its `CHANGES.md` section and name the
+  layers that changed. Run by hand on `main`, the workflow is a dry run.
+- **The builder** moves only when the rows need a newer `empyrean-import`.
+
+## Provenance and license
+
+The base comes from [ac1999](https://gitlab.com/adamplumb/ac1999), the checkpoints from ACE's world databases,
+and the rows are written in ACE's world schema. PROVENANCE.md says where every source comes from and under what
+terms, and NOTICE carries their notices. The world database is licensed under the GNU Affero General Public
+License version 3 (LICENSE). Asheron's Call and its data files belong to their owners and are not part of this
+repository.
