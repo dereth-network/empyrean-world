@@ -11,8 +11,8 @@
 | Archived and installed retail data files ([ACCPP](https://accpp.net)'s archive, and two retail installs) | The iterations, capture dates and folder names in `PATCHES.toml`, read from each file's header | Only those numbers and names are kept here |
 | This repository's own rows | Everything authored here | See LICENSE |
 
-`base/` was written by `empyrean-world-db rows` at dereth `cb5c7cc464068868bbb054fe3b19e9d76b97b89e` from the Launch world converted by
-`empyrean-import ac1999` at dereth `cb5c7cc464068868bbb054fe3b19e9d76b97b89e`, pack SHA-256 `7e8d1de8d6c96fe75e246756b15dc46391ab94284e11e225e4d8cfb5cb58e0fb`. Every row ac1999's world became
+`base/` was written by `empyrean-world-db rows` at dereth `8810ad2591d95706a42d727eb2ff9f0741a01a46` from the Launch world converted by
+`empyrean-import ac1999` at dereth `8810ad2591d95706a42d727eb2ff9f0741a01a46`, pack SHA-256 `7e8d1de8d6c96fe75e246756b15dc46391ab94284e11e225e4d8cfb5cb58e0fb`. Every row ac1999's world became
 through the conversion is as the converter's `changes.json` and `empyrean-changes.json` name it; see
 empyrean-world-launch's PROVENANCE.md for what the conversion changes.
 
