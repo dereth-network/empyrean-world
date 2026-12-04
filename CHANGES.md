@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Each pack's world SQL now comes with the release, zipped.
+
 ## 0.1.1 (2026-12-03)
 
 - Launch: Jittes and unarmed weapons with +4% defense, heavier maces, bludgeoning Morning Stars, 2001-era vendor prices.
