@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+## 0.1.2 (2026-12-04)
+
 - Each pack's world SQL now comes with the release, zipped.
 
 ## 0.1.1 (2026-12-03)
