@@ -3,7 +3,7 @@
 ## Unreleased
 
 - Each month plays the rules retail changed in it: corpses, death loss, daggers, character slots and more.
-- Sudden Season to Infiltration each play on their own month's data files, rebuilt from retail captures.
+- Every patch plays on its own month's data files, rebuilt from retail captures.
 
 ## 0.1.2 (2026-12-04)
 

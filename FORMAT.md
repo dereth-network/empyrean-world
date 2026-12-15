@@ -220,8 +220,11 @@ empyrean-import world build --world world.toml [--layer <id>] --out world.pack [
   its Library fetches; they are never in this repository or a release. The patch's data file iterations
   are then the restore's bases. The recipes from Sudden Season to Infiltration are built on the February
   2005 pair (portal 2112, cell 1593) from the captures of each month, and the months with none take the
-  month before's with what the next capture adds. They are generated from the research behind them:
-  regenerate them, never edit them by hand.
+  month before's with what the next capture adds. From Throne of Destiny on they are built on the
+  end-of-retail pair (portal 2072, cell 982) by entry iteration, up to the last iteration before the next
+  patch, holding the fewest captures that hold every record's version of the month; the last patch, May
+  2014, is the end-of-retail pair as it is. They are generated from the research behind them: regenerate
+  them, never edit them by hand.
 
 ## Per checkpoint
 
