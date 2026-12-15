@@ -34,6 +34,7 @@ patches/<yyyy-mm>-<name>/patch.toml       id, title, date, after, packs, status,
 patches/<yyyy-mm>-<name>/NOTES.md         a summary of the patch, and links to its notes
 patches/<yyyy-mm>-<name>/features.toml    the era systems it turns on or off: features_on, features_off
 patches/<yyyy-mm>-<name>/migrations.toml  what becomes of things characters hold that it removes or renames
+patches/<yyyy-mm>-<name>/restore.toml     how its month's data files are built: a base pair and captures, generated
 patches/<yyyy-mm>-<name>/packs/<pack>/    its packs of rows, in the order patch.toml lists them
 patches/<yyyy-mm>-<name>/checkpoint.toml  a checkpoint's pin: world line, source, revision, url, sha256, dataset_id, era
 patches/<yyyy-mm>-<name>/keys.toml        a checkpoint's placements' keys, generated
@@ -203,6 +204,24 @@ empyrean-import world build --world world.toml [--layer <id>] --out world.pack [
   same kind, or `remove = true` with an optional `refund = { pyreals = N }` for each one of a stack, and a
   `reason` the player is told. The check makes a removal of such a thing with no entry an error once the
   layer is written; the pack carries every layer's, and a character entering the world has each applied once.
+- `restore.toml`, when the patch's month's data files aren't a pair the game shipped whole: how they are
+  built (format 2). Each file it restores, `[portal]` or `[cell]`, names the pair's iteration it starts
+  from (`base`) and its `steps`, in order, each naming a capture by its id in the community archive's list:
+  - `{ whole = "<capture>", removes = true }`: the month's records are the capture's; with `removes`,
+    what the capture lacks is gone;
+  - `{ partial = "<capture>" }`: what one player's client was sent, laid over the month's records (a
+    version the files already moved past is skipped);
+  - `{ adds = "<capture>" }`: the records a later capture adds, where the month has no capture of its
+    own; a landblock's outdoor objects wait for their own capture;
+  - `{ up_to = <iteration>, held = ["<capture>", ...] }`: each record at its newest version no later
+    than the iteration, among the pair's and the captures'.
+
+  A month's files are the base pair's with those records over them, which a host builds from the files
+  its Library fetches; they are never in this repository or a release. The patch's data file iterations
+  are then the restore's bases. The recipes from Sudden Season to Infiltration are built on the February
+  2005 pair (portal 2112, cell 1593) from the captures of each month, and the months with none take the
+  month before's with what the next capture adds. They are generated from the research behind them:
+  regenerate them, never edit them by hand.
 
 ## Per checkpoint
 

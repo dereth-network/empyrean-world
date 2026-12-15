@@ -1,0 +1,21 @@
+# How this layer's month's data files are built: the February 2005 pair (portal 2112, cell 1593) and the
+# captures each step names, by their ids in the archive's list. Generated from the month-by-month study;
+# regenerate it, never edit by hand.
+#
+# Portal: no capture of 2001-07's own; the month before's, with what 2001-09's adds.
+# Cell: no capture of 2001-07's own; the month before's, with what 2001-09's adds.
+
+[portal]
+base = 2112
+steps = [
+  { whole = "portal-2001-07-05", removes = true },
+  { adds = "portal-2001-09-12" },
+]
+
+[cell]
+base = 1593
+steps = [
+  { whole = "cell-2001-03-26", removes = true },
+  { partial = "cell-2001-07-05" },
+  { adds = "cell-2001-09-12" },
+]
