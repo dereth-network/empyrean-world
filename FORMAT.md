@@ -33,6 +33,7 @@ base/<kind>/...                           its rows
 patches/<yyyy-mm>-<name>/patch.toml       id, title, date, after, packs, status, <dat>_iteration
 patches/<yyyy-mm>-<name>/NOTES.md         a summary of the patch, and links to its notes
 patches/<yyyy-mm>-<name>/features.toml    the era systems it turns on or off: features_on, features_off
+patches/<yyyy-mm>-<name>/migrations.toml  what becomes of things characters hold that it removes or renames
 patches/<yyyy-mm>-<name>/packs/<pack>/    its packs of rows, in the order patch.toml lists them
 patches/<yyyy-mm>-<name>/checkpoint.toml  a checkpoint's pin: world line, source, revision, url, sha256, dataset_id, era
 patches/<yyyy-mm>-<name>/keys.toml        a checkpoint's placements' keys, generated
@@ -197,7 +198,11 @@ empyrean-import world build --world world.toml [--layer <id>] --out world.pack [
   one's evidence, and the systems the base has. They sit beside `patch.toml` because its reader takes no
   other keys yet.
 - `packs/`: its rows.
-- `migrations/`, when a patch renames or removes things characters may hold: what becomes of them.
+- `migrations.toml`, when a patch removes or renames a weenie characters may carry or a spell: what each
+  becomes. Each `[[migrate]]` names its `item` (`weenie <class>` or `spell <id>`), then `to`, another of the
+  same kind, or `remove = true` with an optional `refund = { pyreals = N }` for each one of a stack, and a
+  `reason` the player is told. The check makes a removal of such a thing with no entry an error once the
+  layer is written; the pack carries every layer's, and a character entering the world has each applied once.
 
 ## Per checkpoint
 
