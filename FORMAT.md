@@ -215,6 +215,9 @@ empyrean-import world build --world world.toml [--layer <id>] --out world.pack [
     own; a landblock's outdoor objects wait for their own capture;
   - `{ up_to = <iteration>, held = ["<capture>", ...] }`: each record at its newest version no later
     than the iteration, among the pair's and the captures'.
+  - `{ records = [<record id>, ...], from = "<capture>" }`: the named records as that capture holds
+    them, whatever their version: a season the month's own captures don't hold (winter's Region, autumn's
+    textures), from the nearest capture that does.
 
   A month's files are the base pair's with those records over them, which a host builds from the files
   its Library fetches; they are never in this repository or a release. The patch's data file iterations
@@ -223,7 +226,8 @@ empyrean-import world build --world world.toml [--layer <id>] --out world.pack [
   month before's with what the next capture adds. From Throne of Destiny on they are built on the
   end-of-retail pair (portal 2072, cell 982) by entry iteration, up to the last iteration before the next
   patch, holding the fewest captures that hold every record's version of the month; the last patch, May
-  2014, is the end-of-retail pair as it is. They are generated from the research behind them: regenerate
+  2014, is the end-of-retail pair as it is. Winter and autumn are on in the months the evidence shows retail had
+  them, and where no capture of the month holds the season, a `records` step brings it. They are generated from the research behind them: regenerate
   them, never edit them by hand.
 
 ## Per checkpoint
