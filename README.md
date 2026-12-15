@@ -68,7 +68,8 @@ Your own Asheron's Call data files for the era. None of them are in this reposit
 | `FORMAT.md` | The layer format, its rows, and what the checks find |
 | `CHANGES.md` | What each release brings |
 | `release.toml` | The builder every release is made with |
-| `.github/workflows/` | The release workflow and its checks |
+| `.github/workflows/` | The release and pull-request workflows, and their checks |
+| `CONTRIBUTING.md` | How to propose a change, and how it lands |
 | `PROVENANCE.md`, `NOTICE`, `LICENSE` | Sources, notices and license |
 
 The world at a patch is the base plus every patch up to it, folded in order, field by field. A patch only says
