@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Each month plays the rules retail changed in it: corpses, death loss, daggers, character slots and more.
+
 ## 0.1.2 (2026-12-04)
 
 - Each pack's world SQL now comes with the release, zipped.
