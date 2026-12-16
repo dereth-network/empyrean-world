@@ -28,6 +28,7 @@ it settled, its fixes and quality-of-life changes in, rather than every patch an
 ```text
 world.toml                                packs = ["base"], lineage, [base] date, [ids] classes
 world.lock                                the world builder's ids for its records and cells, generated
+restore.toml                              the base's month: its data files, built over [land]'s pair from captures
 base/pack.toml, base/world-db.toml        the base's header and source; its rows' format, era and stamp
 base/<kind>/...                           its rows
 patches/<yyyy-mm>-<name>/patch.toml       id, title, date, after, packs, status, <dat>_iteration
@@ -158,7 +159,9 @@ empyrean-import world build --world world.toml [--layer <id>] --out world.pack [
   table, icons, palettes, textures and parts; every cell a placement, an encounter, a position, a
   generator or an emote names) is looked up in the data files that layer serves. A patch names them in
   `patch.toml` (`portal_iteration`, `cell_iteration`, `highres_iteration`), and the base in `world.toml`'s
-  `[land]`. `--dats` names folders of data files, each file known by its header and its iteration, so a
+  `[land]`. The base's month is restored over that pair (`restore.toml`): its files are built from the pair
+  and the captures it names, each in a folder of its id under `--captures`, and looked up as the month's.
+  `--dats` names folders of data files, each file known by its header and its iteration, so a
   folder of captures from many months serves every layer it holds files for (of two of one iteration,
   the one holding more records). A room is there when its landblock's info claims it. A cell file a
   player's client saved is partial, and serves too: what it lacks says nothing, but what it holds is

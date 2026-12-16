@@ -4,6 +4,7 @@
 
 - Each month plays the rules retail changed in it: corpses, death loss, daggers, character slots and more.
 - Every patch plays on its own month's data files, rebuilt from retail captures.
+- Launch now runs on the Infiltration (February 2005) data files, with the 1999 records restored over them.
 
 ## 0.1.2 (2026-12-04)
 

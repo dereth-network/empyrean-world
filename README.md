@@ -50,7 +50,7 @@ Your own Asheron's Call data files for the era. None of them are in this reposit
 
 | Era | Data files |
 |---|---|
-| Launch | The 1999 `portal.dat` and `cell.dat` (`world.toml` `[land]` names them by iteration and SHA-256) |
+| Launch | The February 2005 `portal.dat` and `cell.dat` (`world.toml` `[land]` names them by iteration and SHA-256), with the 1999 month restored over them from the archive's captures (`restore.toml`) |
 | Infiltration | A classic `portal.dat` and `cell.dat` from before Throne of Destiny |
 | End of retail | acclient 00.00.11.6096's `client_portal.dat`, `client_cell_1.dat`, `client_local_English.dat` and `client_highres.dat` |
 
