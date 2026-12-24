@@ -3,7 +3,7 @@ class = 41518
 class_name = "ace41518-emilyyarow"
 type = "Creature"
 last_modified = "2021-11-01 00:00:00"
-prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/Gears_of_Change)" }
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/Gears_of_Change); takes Tristra's Essence too, by its page" }
 
 [weenie.int]
 ItemType = 16
@@ -1202,6 +1202,32 @@ try_to_bond = false
 category = "Give"
 probability = 1.0
 weenie_class_id = 29266
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 0.5
+extent = 1.0
+message = "Use this gem to reduce the amount of damage you take from attacks. Make sure you read the gem's inscription first, though."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 2
+destination_type = 0
+weenie_class_id = 41480
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 1003052
 
 [[weenie.emote.action]]
 type = "TurnToTarget"

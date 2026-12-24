@@ -3,7 +3,7 @@ class = 41525
 class_name = "ace41525-rahinabintzalanis"
 type = "Creature"
 last_modified = "2021-11-01 00:00:00"
-prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/Gears_of_Change)" }
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/Gears_of_Change); takes Tristra's Essence too, by its page" }
 
 [weenie.int]
 ItemType = 16
@@ -1138,6 +1138,32 @@ try_to_bond = false
 category = "Give"
 probability = 1.0
 weenie_class_id = 29266
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 0.5
+extent = 1.0
+message = "Using this gem will teach you my trick to increasing your magical skills. But make sure you read the gem's inscription before you use it. I can't be held responsible for any long-lasting decisions you may mistakenly make."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 2
+destination_type = 0
+weenie_class_id = 41476
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 1003052
 
 [[weenie.emote.action]]
 type = "TurnToTarget"
