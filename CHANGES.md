@@ -3,7 +3,7 @@
 ## Unreleased
 
 - End of retail: trophies and many quests give the higher experience retail paid from January 2011.
-- Launch: creatures stand in the right rooms in nine dungeons, and three empty places have theirs.
+- Launch: creatures stand in the right rooms in nine dungeons, and four empty places have theirs.
 
 ## 0.2.0 (2026-12-24)
 
