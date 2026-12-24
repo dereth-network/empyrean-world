@@ -23,4 +23,8 @@ The patch notes themselves are the original game's text, so they are linked here
 
 [Levistras](https://wiki.dereth.network/wiki/2001/10_-_Virindi_Director_Levistras) was killed once in each world, at the live event, and [the New Singularity
 Director](https://wiki.dereth.network/wiki/New_Singularity_Director) followed. The Director stands at the end of the Seat from the start of the month, on the
-spot of the one of March 2003. Levistras is not placed.
+spot of the one of March 2003.
+
+Levistras stands beside the Director behind the event `levistras`, which is off. An operator starts it with
+`@event start levistras` and ends it with `@event stop levistras` once Levistras is dead. Levistras comes once for each
+start. The Director stays.
