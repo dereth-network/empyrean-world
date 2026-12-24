@@ -1,0 +1,253 @@
+[[weenie]]
+class = 43183
+prov = { from = "authored", by = "Dereth Network", note = "dated: his words and what he pays by the page (https://wiki.dereth.network/wiki/Asheron_Entreats_Deewain_Quest); inferred: that he repeats himself to one who has the message, and that the XP goes by level as Fayza's does" }
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 1
+extent = 1.0
+message = "DeewainMessageCompleted_0411"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "DeewainMessageCompleted_0411"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Thank you again for initiating communications with the misunderstood Deewain."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "Hopefully he will come around and realize that none of us wish him any harm and that all this has been caused simply by people's fears."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "For now we will have to wait and see."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "DeewainMessageCompleted_0411"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "DeewainMessageDelivered_0411"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "DeewainMessageDelivered_0411"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You explain to Asheron Deewain's reaction to the note and of his wish to be left alone for now."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "That is understandable, he has been through a lot."
+
+[[weenie.emote.action]]
+type = "AwardLuminance"
+order = 2
+extent = 1.0
+amount_64 = 40000
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+delay = 1.0
+extent = 1.0
+message = "Perhaps this will prove to change his mind in favor of joining with us. Which, in turn, will allow people to better understand him and end his suffering."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 4
+delay = 1.0
+extent = 1.0
+message = "Let me reward you for helping this cause."
+
+[[weenie.emote.action]]
+type = "AwardLevelProportionalXP"
+order = 5
+extent = 1.0
+min_64 = 0
+max_64 = 500000000
+display = false
+percent = 0.85
+
+[[weenie.emote.action]]
+type = "TakeItems"
+order = 6
+extent = 1.0
+destination_type = 0
+weenie_class_id = 43792
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Give"
+order = 7
+extent = 1.0
+destination_type = 0
+weenie_class_id = 38920
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 8
+extent = 1.0
+message = "DeewainMessageDelivered_0411"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 9
+extent = 1.0
+message = "DeewainBossRoomFlag"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 10
+extent = 1.0
+message = "DeewainMessageCompleted_0411"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 11
+extent = 1.0
+message = "DeewainCompleted0211"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "DeewainMessageDelivered_0411"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "DeewainCompleted0211"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "DeewainCompleted0211"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "I can only hope that Deewain does not hold the actions of a few against all of us."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "DeewainCompleted0211"
+
+[[weenie.emote.action]]
+type = "InqOwnsItems"
+extent = 1.0
+message = "HasDeewainMessage"
+destination_type = 0
+weenie_class_id = 1003084
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "HasDeewainMessage"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "If you would, take him this note. Hopefully he will understand that most of this kingdom wishes him no harm."
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "HasDeewainMessage"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "I am saddened by the situation that poor golem Deewain is in."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "His life has been filled by one misunderstanding after another causing people to attempt to destroy him and cause him pain."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "I wish to make amends with this creature, even though it was my people who started this pain."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+delay = 1.0
+extent = 1.0
+message = "If you would, take him this note. Hopefully he will understand that most of this kingdom wishes him no harm."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 4
+extent = 1.0
+destination_type = 0
+weenie_class_id = 1003084
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 5
+delay = 1.0
+extent = 1.0
+message = "Besides, he may be a valuable ally in these coming months."
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 43894
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Bring this to my Emissary, right over there. He's presently handling all research involving Tou-Tou."
