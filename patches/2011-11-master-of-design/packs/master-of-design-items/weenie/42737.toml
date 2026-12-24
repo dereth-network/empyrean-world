@@ -1,0 +1,94 @@
+[[weenie]]
+class = 42737
+prov = { from = "authored", by = "Dereth Network", note = "dated: the tailors sell the tools now, and writs left over are still taken (https://wiki.dereth.network/wiki/Tailor's_Apprentice)" }
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "I've been training with the master tailors."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "We've developed and I've been manufacturing a tool used in reducing the coverage of armor."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+delay = 1.0
+extent = 1.0
+message = "If you still have a writ from one of the master tailors, hand it to me and I'll give you one reduction tool for it."
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 1003055
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 1
+extent = 1.0
+message = "ReductionToolWritWait"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "ReductionToolWritWait"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "I only have enough supplies to give one of these to each customer per month."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "ReductionToolWritWait"
+
+[[weenie.emote.action]]
+type = "TakeItems"
+extent = 1.0
+weenie_class_id = 1003055
+stack_size = 1
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+extent = 1.0
+weenie_class_id = 42622
+stack_size = 1
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 2
+extent = 1.0
+message = "ReductionToolWritWait"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+delay = 1.0
+extent = 1.0
+message = "I only have enough supplies to give one of these to each customer per month."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 4
+delay = 1.0
+extent = 1.0
+message = "This tool will reduce the coverage of your armor but allow you to wear other armor under it."

@@ -1,6 +1,24 @@
 [[weenie]]
 class = 12154
-prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: changed in place; its page gives this number from this patch" }
+remove_fields = ["int.ItemAllegianceRankLimit", "spell_book.1311", "spell_book.1331", "spell_book.1377", "spell_book.1485"]
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: changed in place; its page gives this number from this patch; the new version comes at this patch (https://wiki.dereth.network/wiki/Imbued_Shield_of_the_Simulacra)" }
 
 [weenie.int]
 ArmorLevel = 150
+Attuned = 1
+Bonded = 1
+ItemDifficulty = 225
+ItemSkillLevelLimit = 300
+
+[weenie.bool]
+DestroyOnSell = true
+
+[weenie.did]
+ItemSkillLimit = 0x00000030
+
+[weenie.spell_book]
+2053 = 2.0
+2059 = 2.0
+2087 = 2.0
+2108 = 2.0
+2592 = 2.0

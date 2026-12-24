@@ -3,7 +3,7 @@ class = 42737
 class_name = "ace42737-tailorsapprentice"
 type = "Creature"
 last_modified = "2022-03-19 04:04:39"
-prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/Shedding_Skin)" }
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/Shedding_Skin); trades a writ for a reduction tool, by the page (https://wiki.dereth.network/wiki/Tailor's_Apprentice)" }
 
 [weenie.int]
 ItemType = 16
@@ -131,4 +131,74 @@ type = "Tell"
 order = 3
 delay = 1.0
 extent = 1.0
-message = "If you still have a writ from one of the master tailors, hand it to me and I'll give you one reduction tool for it."
+message = "They're still in limited supply."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 4
+delay = 1.0
+extent = 1.0
+message = "Purchase a writ from one of the master tailors and I'll give you one reduction tool for it a month."
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 1003055
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 1
+extent = 1.0
+message = "ReductionToolWritWait"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "ReductionToolWritWait"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "I only have enough supplies to give one of these to each customer per month."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "ReductionToolWritWait"
+
+[[weenie.emote.action]]
+type = "TakeItems"
+extent = 1.0
+weenie_class_id = 1003055
+stack_size = 1
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+extent = 1.0
+weenie_class_id = 42622
+stack_size = 1
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 2
+extent = 1.0
+message = "ReductionToolWritWait"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+delay = 1.0
+extent = 1.0
+message = "I only have enough supplies to give one of these to each customer per month."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 4
+delay = 1.0
+extent = 1.0
+message = "This tool will reduce the coverage of your armor but allow you to wear other armor under it."

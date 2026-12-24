@@ -1,6 +1,22 @@
 [[weenie]]
 class = 12155
-prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: changed in place; its page gives this number from this patch" }
+remove_fields = ["int.ItemAllegianceRankLimit", "spell_book.1330", "spell_book.1376", "spell_book.1484"]
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: changed in place; its page gives this number from this patch; the new version comes at this patch (https://wiki.dereth.network/wiki/Shield_of_the_Simulacra)" }
 
 [weenie.int]
 ArmorLevel = 120
+Attuned = 1
+Bonded = 1
+ItemDifficulty = 150
+ItemSkillLevelLimit = 225
+
+[weenie.bool]
+DestroyOnSell = true
+
+[weenie.did]
+ItemSkillLimit = 0x00000030
+
+[weenie.spell_book]
+1332 = 2.0
+1378 = 2.0
+1486 = 2.0
