@@ -3,7 +3,7 @@ class = 53015
 class_name = "ace53015-thunderturkey"
 type = "Creature"
 last_modified = "2022-12-04 19:04:52"
-prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/Fowl_Play)" }
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/Fowl_Play); health from its page (https://wiki.dereth.network/wiki/Thunder_Turkey)" }
 
 [weenie.int]
 ItemType = 16
@@ -18,7 +18,6 @@ TargetingTactic = 5
 PhysicsState = 4195336
 ShowableOnRadar = 2
 XpOverride = 1200000
-Overpower = 10
 
 [weenie.bool]
 Stuck = true
@@ -72,7 +71,7 @@ Icon = 0x06002C41
 PhysicsEffectTable = 0x34000075
 
 [weenie.iid]
-ActivationTarget = 0x7596A007
+ActivationTarget = 0x75956010
 
 [weenie.attribute]
 Strength = { init_level = 500 }
@@ -83,7 +82,7 @@ Focus = { init_level = 500 }
 Self = { init_level = 500 }
 
 [weenie.vital]
-MaxHealth = { init_level = 249750, current_level = 250000 }
+MaxHealth = { init_level = 149750, current_level = 150000 }
 MaxStamina = { init_level = 149500, current_level = 150000 }
 MaxMana = { init_level = 4500, current_level = 5000 }
 
@@ -115,7 +114,13 @@ category = "Death"
 probability = 1.0
 
 [[weenie.emote.action]]
+type = "LocalBroadcast"
+extent = 1.0
+message = "Thunder Turkey explodes in a whirlwind of feathers!"
+
+[[weenie.emote.action]]
 type = "Activate"
+order = 1
 extent = 1.0
 
 [[weenie.emote]]

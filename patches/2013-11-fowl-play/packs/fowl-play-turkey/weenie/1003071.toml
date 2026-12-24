@@ -1,0 +1,73 @@
+[[weenie]]
+class = 1003071
+class_name = "dn1003071-basementhatch"
+type = "Creature"
+prov = { from = "authored", by = "Dereth Network", note = "dated: the way into the Fowl Basement; name and words from its page (https://wiki.dereth.network/wiki/Basement_Hatch); icon by its picture; its body and its words below level 180 are other hatches', inferred" }
+
+[weenie.int]
+ItemType = 16
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+PhysicsState = 6292504
+RadarBlipColor = 3
+
+[weenie.bool]
+Stuck = true
+Attackable = false
+AiImmobile = true
+DontTurnOrMoveWhenGiving = true
+NpcLooksLikeObject = true
+
+[weenie.float]
+DefaultScale = 1.0
+UseRadius = 2.5
+
+[weenie.string]
+Name = "Basement Hatch"
+
+[weenie.did]
+Setup = 0x02000BE6
+MotionTable = 0x090000CF
+SoundTable = 0x20000023
+Icon = 0x060023D4
+PhysicsEffectTable = 0x34000005
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+extent = 1.0
+message = "Level_180-999"
+min = 180
+max = 999
+stat = 25
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "Level_180-999"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You hear the rustling of feathers as you descend into the basement of the barn."
+
+[[weenie.emote.action]]
+type = "CastSpellInstant"
+order = 1
+delay = 1.0
+extent = 1.0
+spell_id = 6154
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "Level_180-999"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "The hatch appears to be stuck."
