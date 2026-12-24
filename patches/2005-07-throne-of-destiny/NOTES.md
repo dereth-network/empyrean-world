@@ -41,6 +41,10 @@ its place. The Sabra, the Flamberge and the Knuckles have the size they were
 recorded at in 2017. The Stiletto strikes once until
 [February 2012](https://wiki.dereth.network/wiki/Stiletto).
 
+The Vest and the Alduressa Helm, Leggings, Boots and Gauntlets weigh what they
+do in retail captures of 2017, in shops or as loot left them, where ACE's data
+has another burden. That they weighed so from the start is inferred.
+
 The patch notes themselves are the original game's text, so they are linked here, not copied:
 
 - [The wiki's page for Throne of Destiny](https://wiki.dereth.network/wiki/Throne_of_Destiny_(expansion))
