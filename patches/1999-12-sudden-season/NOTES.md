@@ -83,3 +83,9 @@ Where an open class of the same chest exists, the spot has it; the other classes
 its page says that its Snowman, there from August 2000, is most likely the one who stood at 73.9S, 25.7E in the Linvak
 Mountains. So he stands there until then, on the most level ground of that spot. In winter a friendly
 snowman of level 2 used the igloo; no database has one of that level, so he is left out.
+
+## Loot for one heritage
+
+A magic weapon, a piece of armor or clothing is for one heritage a quarter of the time, as at Launch. Jewelry and casters
+no longer are: [December 2002's notes](https://wiki.dereth.network/wiki/Announcements_-_2002/12_-_The_Hall_of_the_Tusker_King) give jewelry its first chance, and
+in [a chat of February 2000](https://wiki.dereth.network/wiki/Developer_Chat_-_2000/02/03) a player asks why wands, staves and orbs have no such restriction.

@@ -9,3 +9,8 @@ The patch notes themselves are the original game's text, so they are linked here
 - [The wiki's page for The Slumbering Giant](https://wiki.dereth.network/wiki/The_Slumbering_Giant)
 - [Announcements](https://wiki.dereth.network/wiki/Announcements_-_2003/01_-_The_Slumbering_Giant)
 - [Release notes](https://wiki.dereth.network/wiki/Announcements_-_2003/01_-_The_Slumbering_Giant#Release_Notes)
+
+## Not in it: loot without its heritage
+
+[The notes](https://wiki.dereth.network/wiki/Announcements_-_2003/01_-_The_Slumbering_Giant#Release_Notes) correct a bug "causing some treasure items to be generated
+without racial requirements". They don't say which items or since when, so the months before have their full share.

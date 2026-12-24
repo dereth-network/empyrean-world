@@ -12,3 +12,8 @@ The patch notes themselves are the original game's text, so they are linked here
 - [The wiki's page for Risks and Rewards](https://wiki.dereth.network/wiki/Risks_and_Rewards)
 - [Announcements](https://wiki.dereth.network/wiki/Announcements_-_2008/09_-_Risks_and_Rewards)
 - [Release notes](https://wiki.dereth.network/wiki/Announcements_-_2008/09_-_Risks_and_Rewards#Release_Notes)
+
+## Society armor and heritages
+
+"[An issue where society armor was spawning with racial requirements has been resolved](https://wiki.dereth.network/wiki/Announcements_-_2008/09_-_Risks_and_Rewards#Release_Notes)."
+Here it had none in August 2008 either, so nothing changes.

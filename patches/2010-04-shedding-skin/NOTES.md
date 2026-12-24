@@ -10,3 +10,9 @@ The patch notes themselves are the original game's text, so they are linked here
 - [Announcements](https://wiki.dereth.network/wiki/Announcements_-_2010/04_-_Shedding_Skin)
 - [Release notes](https://wiki.dereth.network/wiki/Announcements_-_2010/04_-_Shedding_Skin#Release_Notes)
 - [Preview](https://wiki.dereth.network/wiki/Announcements_-_Asheron's_Call_Big_Spring_Patch)
+
+## Exceptional loot
+
+"[Loot should no longer spawn with Racial Requirements](https://wiki.dereth.network/wiki/Announcements_-_2010/04_-_Shedding_Skin)." A piece that would have been for one
+heritage is for anyone, and still asks for less Arcane Lore. This goes on through May 2014: the recordings of 2017 have it.
+What was made before keeps its requirement.

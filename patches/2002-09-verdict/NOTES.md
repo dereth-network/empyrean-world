@@ -9,3 +9,8 @@ The patch notes themselves are the original game's text, so they are linked here
 - [The wiki's page for Verdict](https://wiki.dereth.network/wiki/Verdict)
 - [Announcements](https://wiki.dereth.network/wiki/Announcements_-_2002/09_-_Verdict)
 - [Release notes](https://wiki.dereth.network/wiki/Announcements_-_2002/09_-_Verdict#Release_Notes)
+
+## Not in it: weapons and heritages
+
+[The notes](https://wiki.dereth.network/wiki/Announcements_-_2002/09_-_Verdict#Release_Notes) say that "the racial restrictions applied to these weapons" changed "to be
+more inline with their skill point costs", but not which weapons, from what or to what.

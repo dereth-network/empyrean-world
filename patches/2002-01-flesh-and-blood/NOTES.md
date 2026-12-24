@@ -12,3 +12,9 @@ The patch notes themselves are the original game's text, so they are linked here
 - [The wiki's page for Flesh and Blood](https://wiki.dereth.network/wiki/Flesh_and_Blood)
 - [Announcements](https://wiki.dereth.network/wiki/Announcements_-_2002/01_-_Flesh_and_Blood)
 - [Release notes](https://wiki.dereth.network/wiki/Announcements_-_2002/01_-_Flesh_and_Blood#Release_Notes)
+
+## Loot for one heritage
+
+A third of magic weapons, armor, clothing and dinnerware is for one heritage, for a quarter of its spellcraft less Arcane
+Lore. The share is that of the recordings of 2017, where such pieces are "exceptional" instead. That it was a third from
+this month, with the new loot, is inferred.

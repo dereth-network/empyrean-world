@@ -45,3 +45,8 @@ The patch notes themselves are the original game's text, so they are linked here
 
 - [The wiki's page for Throne of Destiny](https://wiki.dereth.network/wiki/Throne_of_Destiny_(expansion))
 - [Announcements](https://wiki.dereth.network/wiki/Announcements_-_2005/07_-_Throne_of_Destiny_(expansion))
+
+## Loot for one heritage
+
+Magic loot can be for Viamontians: what is made in their styles, and a fourth of what belongs to no heritage. The
+recordings of 2017 have loot for them; that it began with the expansion that brought them is inferred.

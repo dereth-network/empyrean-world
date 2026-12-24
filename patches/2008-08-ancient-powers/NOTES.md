@@ -24,3 +24,9 @@ The patch notes themselves are the original game's text, so they are linked here
 - [The wiki's page for Ancient Powers](https://wiki.dereth.network/wiki/Ancient_Powers)
 - [Announcements](https://wiki.dereth.network/wiki/Announcements_-_2008/08_-_Ancient_Powers)
 - [Release notes](https://wiki.dereth.network/wiki/Announcements_-_2008/08_-_Ancient_Powers#Release_Notes)
+
+## Not in it: society armor's heritages
+
+[Players found](https://wiki.dereth.network/wiki/Ancient_Powers) that society armor could ask for a heritage: more often Gharu'ndim from the Radiant Blood's chests,
+Sho from the Celestial Hand's and Aluvian from the Eldrytch Web's. Nobody counted how often, and
+[September's notes](https://wiki.dereth.network/wiki/Announcements_-_2008/09_-_Risks_and_Rewards#Release_Notes) call it an issue and end it, so it never does here.

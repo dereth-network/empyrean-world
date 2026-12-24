@@ -15,3 +15,9 @@ The patch notes themselves are the original game's text, so they are linked here
 [Its page](https://wiki.dereth.network/wiki/Holtburg_Dungeon) says the drudges, skeletons and lich that stood there were changed this month, not for what.
 August 2003's release notes name what came then. So the skeletons leave now and the undead, shreth and golem that those
 notes don't name come; the drudges of before stay until August 2003.
+
+## Loot for one heritage
+
+"[Jewelry now has a chance to be generated with heritage requirements](https://wiki.dereth.network/wiki/Announcements_-_2002/12_-_The_Hall_of_the_Tusker_King)": a tenth
+of it, the share in the recordings of 2017. A third of magic casters are for one heritage from here on too. The share is
+the recordings'; the month is inferred, for no page says when casters began.
