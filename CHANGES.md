@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+## 0.2.0 (2026-12-24)
+
 - Launch now runs on the February 2005 data files, with the 1999 land and look restored over them.
 
 ## 0.1.2 (2026-12-04)
