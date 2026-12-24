@@ -1,0 +1,337 @@
+[[weenie]]
+class = 1003056
+class_name = "dn1003056-kaurik"
+type = "Creature"
+prov = { from = "authored", by = "Dereth Network", note = "dated: comes with this patch; level, attributes and words from its page (https://wiki.dereth.network/wiki/Kaurik); color and spear from its picture, the rest of its look inferred" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 75
+PaletteTemplate = 39
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+Level = 93
+PhysicsState = 6292504
+RadarBlipColor = 8
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+
+[weenie.bool]
+Stuck = true
+AllowGive = true
+Attackable = false
+
+[weenie.float]
+HeartbeatInterval = 5.0
+HeartbeatTimestamp = 0.0
+Shade = 0.0
+DefaultScale = 1.2
+UseRadius = 3.0
+
+[weenie.string]
+Name = "Kaurik"
+Template = "Scout"
+
+[weenie.did]
+Setup = 0x02001036
+MotionTable = 0x09000148
+SoundTable = 0x200000AB
+PaletteBase = 0x040017A7
+ClothingBase = 0x10000535
+Icon = 0x060030B1
+
+[weenie.attribute]
+Strength = { init_level = 190 }
+Endurance = { init_level = 210 }
+Quickness = { init_level = 250 }
+Coordination = { init_level = 210 }
+Focus = { init_level = 100 }
+Self = { init_level = 80 }
+
+[weenie.vital]
+MaxHealth = { init_level = 150, current_level = 255 }
+MaxStamina = { init_level = 200, current_level = 410 }
+MaxMana = { init_level = 100, current_level = 180 }
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.045
+style = 0x8000003C
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000053
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.095
+style = 0x8000003C
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000052
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.1
+style = 0x8000003C
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000051
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.05
+style = 0x8000003E
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000051
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.045
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000053
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.095
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000052
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.1
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000051
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 1
+extent = 1.0
+message = "KaurikMessengerWait"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "KaurikMessengerWait"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You must wait %tqt before attempting this quest again."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "KaurikMessengerWait"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "KaurikMessengerStarted"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "KaurikMessengerStarted"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Human! There's a Falatacot messenger trapped in the Upper Catacomb right now! Please go and take care of it if you can, for the sake of both our peoples! Bring the message it bears back to me once you are done."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "KaurikMessengerStarted"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Greetings, human. You are just in time, if you can help."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "I am Kaurik - I follow Tmauruk's commands in all things. He is clever and quick, much more so than most of us."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "He has asked me to ask help of humans who come by in an important task."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+extent = 1.0
+message = "Recently, a ghost appeared at the spot that your portal sends people when they come here from your Dereth. As we scouts drew closer, it fled quickly away. It moved too quickly for us to catch it, but it sealed itself into one of the many ways hidden in the Upper Catacomb."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 4
+extent = 1.0
+message = "Tmauruk thinks that it is a messenger, going to see the Falatacot which live in the catacombs. Anything which helps them is bad for us, so we want to catch the messenger, see what it plans."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 5
+extent = 1.0
+message = "I will show you how to use the statue so that you may gain access to the ghost's hiding place. Help us - bring us the message - and we will hail you accordingly. You also help your own people - the Falatacot do not love the humans who have defeated them and freed their prisoner."
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 6
+extent = 1.0
+message = "KaurikMessengerStarted"
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 1003059
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 1
+extent = 1.0
+message = "KaurikMessengerWait@missive"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "KaurikMessengerWait@missive"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You must wait %tqt before attempting this quest again."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "KaurikMessengerWait@missive"
+
+[[weenie.emote.action]]
+type = "TakeItems"
+extent = 1.0
+weenie_class_id = 1003059
+stack_size = 1
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 1
+extent = 1.0
+message = "KaurikMessengerOnce"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "KaurikMessengerOnce"
+
+[[weenie.emote.action]]
+type = "AwardLevelProportionalXP"
+extent = 1.0
+min_64 = 0
+max_64 = 65782362
+display = false
+percent = 0.1
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Hail, speedy one! You have deprived the Falatacot on Dereth of the advice they need. This will hopefully cause confusion in their ranks, and who knows what the result will be. I shall watch for more messengers - return in a short time to help us again."
+
+[[weenie.emote.action]]
+type = "AddCharacterTitle"
+order = 2
+extent = 1.0
+amount = 579
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 3
+extent = 1.0
+message = "KaurikMessengerWait"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "KaurikMessengerOnce"
+
+[[weenie.emote.action]]
+type = "AwardLevelProportionalXP"
+extent = 1.0
+min_64 = 0
+max_64 = 164455904
+display = false
+percent = 0.25
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Hail, speedy one! You have deprived the Falatacot on Dereth of the advice they need. This will hopefully cause confusion in their ranks, and who knows what the result will be. I shall watch for more messengers - return in a short time to help us again."
+
+[[weenie.emote.action]]
+type = "AddCharacterTitle"
+order = 2
+extent = 1.0
+amount = 579
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 3
+extent = 1.0
+message = "KaurikMessengerWait"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 4
+extent = 1.0
+message = "KaurikMessengerOnce"
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 26051
+stack_size = 1

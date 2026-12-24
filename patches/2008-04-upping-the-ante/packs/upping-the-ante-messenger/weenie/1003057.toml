@@ -1,0 +1,70 @@
+[[weenie]]
+class = 1003057
+class_name = "dn1003057-messengerstatue"
+type = "Creature"
+prov = { from = "authored", by = "Dereth Network", note = "dated: the way into the Messenger's Sanctuary for those who spoke to Kaurik (https://wiki.dereth.network/wiki/Messenger's_Sanctuary); it looks like the other statues here" }
+
+[weenie.int]
+ItemType = 16
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+PhysicsState = 6292504
+RadarBlipColor = 3
+
+[weenie.bool]
+Stuck = true
+Attackable = false
+AiImmobile = true
+DontTurnOrMoveWhenGiving = true
+NpcLooksLikeObject = true
+
+[weenie.float]
+DefaultScale = 1.2
+UseRadius = 3.0
+
+[weenie.string]
+Name = "Statue"
+LongDesc = "A solemn statue of a Falatacot Adherent."
+
+[weenie.did]
+Setup = 0x02001055
+MotionTable = 0x090000CB
+SoundTable = 0x2000008C
+Icon = 0x060030C4
+PhysicsEffectTable = 0x3400002A
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "KaurikMessengerStarted"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "KaurikMessengerStarted"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "This is the statue that Kaurik told you about. You activate it and feel yourself teleporting to the cavern where the ghost messengers tend to run away to."
+
+[[weenie.emote.action]]
+type = "CastSpellInstant"
+order = 1
+extent = 1.0
+spell_id = 4289
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "KaurikMessengerStarted"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You examine the statue and find nothing."

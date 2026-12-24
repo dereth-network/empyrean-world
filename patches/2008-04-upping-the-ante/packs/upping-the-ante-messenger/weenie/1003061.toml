@@ -1,0 +1,82 @@
+[[weenie]]
+class = 1003061
+class_name = "dn1003061-ghostlymessenger"
+type = "Creature"
+prov = { from = "authored", by = "Dereth Network", note = "dated: the messenger at the lower level, southwest corner, one of the stops its quest's page lists; it vanishes for the next when used (https://wiki.dereth.network/wiki/Kaurik's_Ghost_Messenger); its look is the one that fights" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 77
+PaletteTemplate = 8
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+Level = 191
+PhysicsState = 6292504
+RadarBlipColor = 8
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+
+[weenie.bool]
+Stuck = true
+Attackable = false
+AiImmobile = true
+
+[weenie.float]
+HeartbeatInterval = 5.0
+HeartbeatTimestamp = 0.0
+Shade = 0.5
+DefaultScale = 0.8
+Translucency = 0.5
+UseRadius = 3.0
+
+[weenie.string]
+Name = "Ghostly Messenger"
+
+[weenie.did]
+Setup = 0x02001120
+MotionTable = 0x09000166
+SoundTable = 0x200000B6
+PaletteBase = 0x040018F3
+ClothingBase = 0x10000563
+Icon = 0x06003447
+
+[weenie.attribute]
+Strength = { init_level = 330 }
+Endurance = { init_level = 270 }
+Quickness = { init_level = 360 }
+Coordination = { init_level = 360 }
+Focus = { init_level = 320 }
+Self = { init_level = 320 }
+
+[weenie.vital]
+MaxHealth = { init_level = 500, current_level = 635 }
+MaxStamina = { current_level = 270 }
+MaxMana = { init_level = 350, current_level = 670 }
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "LocalBroadcast"
+extent = 1.0
+message = "The ghost spies %tn and shrieks, vanishing as it does. You surmise that its powers are not great enough to teleport it outside of this complex - it's still here somewhere..."
+
+[[weenie.emote.action]]
+type = "StopEvent"
+order = 1
+extent = 1.0
+message = "GhostMessengerLowerSouthwest"
+
+[[weenie.emote.action]]
+type = "StartEvent"
+order = 2
+extent = 1.0
+message = "GhostMessengerMiddleNorthwest"
+
+[[weenie.emote.action]]
+type = "DeleteSelf"
+order = 3
+delay = 1.0
+extent = 1.0
