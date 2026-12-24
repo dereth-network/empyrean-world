@@ -4,6 +4,9 @@ The update of September 2008. It went live on 2008-09-23.
 New quests, as the wiki lists them: Ranger Lord Mhoire; Weeding of the Deru Tree; Eye of T'thuun.
 New places: Burnt and Twisted Stump; Carenzi Race Track; Deru Trees of Marae Lassel.
 
+The armor levels of body armor and shields in random loot go up here, to the end
+of retail's (inferred: the wiki gives the month but no numbers).
+
 The patch notes themselves are the original game's text, so they are linked here, not copied:
 
 - [The wiki's page for Risks and Rewards](https://wiki.dereth.network/wiki/Risks_and_Rewards)

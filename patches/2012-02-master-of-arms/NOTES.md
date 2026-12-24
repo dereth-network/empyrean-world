@@ -20,6 +20,10 @@ separate Item Tinkering investment to the usual heritage rules.
 - [Changes for returning characters](https://www.bartleskeet.com/archives/acpedia/site/m/Some_Changes_for_February_2012.html)
 - [Weapon skill questions](https://www.bartleskeet.com/archives/acpedia/site/m/Weapon_Skills_Update_2012-FAQ.html)
 
+Random loot is made by the end of retail's rules and tables from here, with the
+merged weapon skills. How much loot drops changes with them (inferred: no source
+dates it).
+
 The patch notes themselves are the original game's text, so they are linked here, not copied:
 
 - [The wiki's page for Master of Arms](https://wiki.dereth.network/wiki/Master_of_Arms)

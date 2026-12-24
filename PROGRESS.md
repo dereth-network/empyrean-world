@@ -68,6 +68,11 @@ As of 2026-12-21.
   new style is as likely as the older ones beside it (inferred). The recordings
   of 2017 show the same shares: a quarter for each heritage, and its styles
   alike. Both months keep February 2005's numbers for weapons.
+- September 2005 goes over to the end of retail's loot rules, for level 7 spells
+  and cantrips on jewelry and clothing. It keeps February 2005's amounts, spell
+  and cantrip tables until February 2012, and its armor levels for body armor
+  and shields until September 2008. Level 8 spells and epic cantrips start with
+  tier 7 in August 2008.
 
 ### Linked placements before Infiltration
 
