@@ -28,6 +28,8 @@ What the recordings change, in the pack `may-patch-recorded` and by the `keep` l
 - **44 newer armors:** loot makes the heritages' Olthoi armor, Knorr Academy and Sedgemail armor, the over-robes and the Hood from
   burdens, protections and gem codes worked back from the captures (`may-patch-loot`). ACE's data has a finished piece of
   each, so all of them had the same. Two Knorr pieces also had a finished one's value, and have the tassets' (inferred).
+- **Nine older pieces** weigh what they do in the captures (`may-patch-loot`): the Vest and the Alduressa Helm and Leggings as shops
+  stock them, the Alduressa Boots and Gauntlets as loot left them, and four Haebrean pieces as older ones of their cut (inferred).
 
 What ACE's data has and a page alone says otherwise stays ACE's: its Night Club, the guards of the Tanada House of Water,
 the Shadowfire weapons' old recipes, Sarkin Killcrane's answer to a Shadow Shard, the prince's medals' chest, the Pumpkin
