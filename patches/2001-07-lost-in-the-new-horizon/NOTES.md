@@ -22,3 +22,7 @@ the lair's portal.
 [Its page](https://wiki.dereth.network/wiki/An_Apprentice's_Guide_to_Research) says archmages sold it, and that it is
 retired. It names neither the archmages nor the month, so all of them sell it until their next lists, in May and June
 2002.
+
+## The hollow minions of the live event
+
+Of [the minions](https://wiki.dereth.network/wiki/Tumideon_Hollow_Minion) the death squads brought, no spots are known.

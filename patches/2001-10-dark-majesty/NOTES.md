@@ -45,3 +45,18 @@ Three things of this month can't be made, for no source gives the skill or the d
 Scalpel](https://wiki.dereth.network/wiki/Virindi_Scalpel) of a Glittering Blade and a Flimsy Hilt, and the [Exquisite
 Elari Wood Bow](https://wiki.dereth.network/wiki/Exquisite_Elari_Wood_Bow). June 2004's recipes for the first two make
 its own newer ones.
+
+## The Hea leaders' weapons
+
+The Crop, the Exquisite Elari Wood Bow and the Virindi Scalpel are what their parts make until June 2004, when the same
+recipes begin to make the present weapons.
+
+## The Aun around Timaru
+
+Aun warriors, shamans, runners, windreaves and drumspeakers were [near Timaru and north of
+Bluespire](https://wiki.dereth.network/wiki/Aun_Warrior), and [small golems](https://wiki.dereth.network/wiki/Small_Golem) on the plateau, until the island's spawns were redone. No
+list from before that is known.
+
+## The Siraluun dress
+
+The crafter in Timaru makes the first [dress](https://wiki.dereth.network/wiki/Kithless_Siraluun_Dress) until The Calm improves it in December 2004.

@@ -17,15 +17,13 @@ stands from January 2001.
 - [Announcements](https://wiki.dereth.network/wiki/Announcements_-_2000/12_-_The_Child_of_Daralet)
 - [Release notes](https://wiki.dereth.network/wiki/Announcements_-_2000/12_-_The_Child_of_Daralet#Release_Notes)
 
-## Mud Cave
+## Shreth hides
 
-[Its page](https://wiki.dereth.network/wiki/Mud_Cave) gives two ways in. No database has the portal of the southern one, at 79.0S,
-84.1E, but this month's files have its building, which is the same as the northern one's, so the portal stands in it at the same
-spot. The northern building comes in September 2004. February 2005's database has only that one's portal.
+[Blood](https://wiki.dereth.network/wiki/Small_Shreth_Hide), [Hunter and Vorous](https://wiki.dereth.network/wiki/Shreth_Hide) and [Malus](https://wiki.dereth.network/wiki/Large_Shreth_Hide) Shreths leave a hide
+from this month until November 2003. The pages name the shreths but not how often; it is the 3% of the ursuin hides that
+came with them.
 
-## The Moarsmen Spawning Grounds
+## The Staff of the Nomads
 
-[Its page](https://wiki.dereth.network/wiki/Moarsmen_Spawning_Grounds) names November and gives 69.5S, 96.5E. This
-month's files are the first with a building there, a small hut above ground. Its rooms are too tight for a portal: the
-server refuses one at most spots in them. So the portal stands right before the mouth of the hut, until July 2004
-brings the later building with its own.
+Its two halves lie in [Anadil's Tomb](https://wiki.dereth.network/wiki/Anadil's_Tomb) and make the first staff, until March 2003 brings the present one. The tomb was
+locked then. No source says how hard the lock was or what opened it, so it is open.

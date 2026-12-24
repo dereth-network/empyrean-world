@@ -22,3 +22,23 @@ opened a portal that led nowhere for a while after this patch, a bug the same pa
 Six new rings of stones have a portal in their middle, each to a dungeon that could be entered this month only
 (https://wiki.dereth.network/wiki/Announcements_-_2000/10_-_Hollow_Victory). The pages say the dungeons were full of Broken Fragments and Dual Fragments; no
 source says how many or where, so they are empty. Where the way out stood is not known: it is beside the place where one arrives.
+
+## No mana at the rings yet
+
+The rings give no mana this month. The Menhir Mana Field (8127) has a number of this month, but October's town crier
+is the first to tell of mana there. The nearest thing of September is [the month's
+history](https://wiki.dereth.network/wiki/Microsoft_Zone_Archive/Asheron's_Lore/A_Brief_History_for_Travelers/Twilight's_Gleaming),
+which says that the newly found rings "all ... hummed with growing power". That is taken as mood, since it says
+nothing of mana.
+
+## The Hennacin Plant
+
+It grows in the open land from this month, where January 2003's spawners have it. One list goes without it: the Mid
+Central Tumerok Mix Generator, 224 cells. It is a third of that list by itself, so the older spawner would lose too much
+of its own.
+
+## What has no spot
+
+- [Ketnan](https://wiki.dereth.network/wiki/Ketnan) opens the Tusker Emporium in November 2002. Where he traded before that is not told.
+- The three Soul Crystals stood in the chambers of [their live events](https://wiki.dereth.network/wiki/Soul_Crystals), and were broken for good then.
+- The [Shadow Cysts](https://wiki.dereth.network/wiki/Shadow_Cyst_(Level_50)) have no place before the Caliginous Bethel.

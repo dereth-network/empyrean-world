@@ -16,3 +16,9 @@ The patch notes themselves are the original game's text, so they are linked here
 month until Castling, and [the page of the lair](https://wiki.dereth.network/wiki/Fire_Guardian_Lair) that opened
 there later says it stood between the stones. The files have the stones from March 2001 on. The spot is that of the
 lair's portal.
+
+## The Steel Chest
+
+[The Steel Chest](https://wiki.dereth.network/wiki/Steel_Chest) is new, and came up at random in the open land. Only camps from July 2001 on have it here.
+February 2005 has it in most parts of the land, but the numbers of those spawners are Launch's, so nothing dates the
+lists yet.

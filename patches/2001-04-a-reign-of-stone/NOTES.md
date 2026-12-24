@@ -32,3 +32,12 @@ strength is that of the only record of them, after April 2004 remade the quest. 
 the one before it was dead, the first with the death of the Lugian Commander in the entryway, and the three rewards asked
 for other skills ([the quest's page](https://wiki.dereth.network/wiki/Arm,_Mind,_Heart_Quest)). No record has how that was
 done, so here the camps stand on their own.
+
+## The first Arm, Mind and Heart
+
+Until April 2004 the sleeves took Mana Conversion, the staff took Spear and the spear took Axe, as
+[the quest's page](https://wiki.dereth.network/wiki/Arm,_Mind,_Heart_Quest) tells. How hard it was is not told, so that is the later recipe's.
+
+## Balor
+
+[Balor](https://wiki.dereth.network/wiki/Balor) stands next to Lord Kresovus until the raid of February 2005. Which side is not told.

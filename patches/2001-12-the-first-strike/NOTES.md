@@ -11,3 +11,8 @@ The patch notes themselves are the original game's text, so they are linked here
 - [The wiki's page for The First Strike](https://wiki.dereth.network/wiki/The_First_Strike)
 - [Announcements](https://wiki.dereth.network/wiki/Announcements_-_2001/12_-_The_First_Strike)
 - [Release notes](https://wiki.dereth.network/wiki/Announcements_-_2001/12_-_The_First_Strike#Release_Notes)
+
+## The Academy Coats
+
+The coats can be lost at a death this month. [January's
+letter](https://wiki.dereth.network/wiki/Announcements_-_2002/01_-_Flesh_and_Blood) ends that.

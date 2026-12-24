@@ -76,3 +76,10 @@ Yi Yo-Jin trades the hide for the original
 
 The chests that Launch's data locks for a Sturdy Iron Key had no lock before May 2000 (https://wiki.dereth.network/wiki/Heroes'_Respite names the places).
 Where an open class of the same chest exists, the spot has it; the other classes ask for no key.
+
+## The Snowman in the mountains
+
+[The igloo at 73.8N, 13.7W](https://wiki.dereth.network/wiki/73.8N,_13.7W_-_Igloo) was empty when it first came, and
+its page says that its Snowman, there from August 2000, is most likely the one who stood at 73.9S, 25.7E in the Linvak
+Mountains. So he stands there until then, on the most level ground of that spot. In winter a friendly
+snowman of level 2 used the igloo; no database has one of that level, so he is left out.

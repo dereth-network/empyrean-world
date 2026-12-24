@@ -104,3 +104,9 @@ and `pillars-made-of-sand-halls` takes the entrances away in June 2004.
 
 The dungeons the entrances lead to have February 2005's rooms from December 1999 on, though what the files hang in the
 rooms differs until September 2001. Their doors, chest, fountain and way out come with the entrances.
+
+## Hamud as a man
+
+Hamud ibn Rafik (6025) was a man until April, when he [became a
+Shadow](https://wiki.dereth.network/wiki/Hamud's_Demise). No source has his looks as a man. That he is Gharu'ndim is
+inferred from his name and his daughter, and his clothes are those his daughter Devana wears.

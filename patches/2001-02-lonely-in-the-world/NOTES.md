@@ -23,3 +23,14 @@ stood there in 2001 isn't either.
 this month until Castling, and [the page of the lair](https://wiki.dereth.network/wiki/Lightning_Guardian_Lair) that
 opened there later says it stood between the stones. The files have the stones from March 2001 on. The spot is that of
 the lair's portal.
+
+## The Moss Chamber
+
+[Its page](https://wiki.dereth.network/wiki/Moss_Chamber) has the portal to the room of the five Virindi added this month. February 2005
+has that portal in an alcove that the files have only from July 2004. Until then it stands in the corner of Gragghk's
+hall that the alcove later opens from. That spot is ours.
+
+## The Hieromancers' Halls
+
+[Their page](https://wiki.dereth.network/wiki/Hieromancers%27_Halls) has them come this month, with the way in at 4.4S, 82.8W. No capture is of this month, and
+the one before lacks the building there, so it comes from March 2001's.

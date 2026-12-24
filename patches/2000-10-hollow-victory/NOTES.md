@@ -30,3 +30,16 @@ there, and no building.
 Ulgrim destroyed the portal at Festivus, in October 2002, and dug a tunnel
 ([Xarabydun](https://wiki.dereth.network/wiki/Xarabydun)). The files have the tunnel from November 2002, so the portal
 stands until then.
+
+## Mana at the menhir rings
+
+[The town crier](https://wiki.dereth.network/wiki/Hollow_Victory) says this month: "Mages say that the areas around
+the old menhir rings are now gushing with magical power! Those who stand in them report high rates of mana
+replenishment." So the mana fields come this month, at the five new rings and the six older ones where February 2005
+has them. The crier names no ring, so each is inferred. The ring at the Ishilai Lyceum comes with the place, in
+February 2001.
+
+## The scarecrows
+
+[Scarecrows](https://wiki.dereth.network/wiki/Rickety_Scarecrow) walk the open land in autumn. No list of spawns we have holds them, so they are not
+here, and neither are the pumpkins that they alone drop.

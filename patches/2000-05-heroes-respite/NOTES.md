@@ -12,3 +12,8 @@ The patch notes themselves are the original game's text, so they are linked here
 ## The good chests are locked
 
 The chests of the places on the wiki's page (https://wiki.dereth.network/wiki/Heroes'_Respite) get their lock and the Sturdy Iron Key.
+
+## Hamud's Last Testament
+
+Hamud gives his [last testament](https://wiki.dereth.network/wiki/Hamud's_Last_Testament) with the katar, as [the
+quest's page](https://wiki.dereth.network/wiki/Hamud's_Demise) tells it, and Devana gives Oswald's Dagger for it.

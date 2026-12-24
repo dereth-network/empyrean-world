@@ -34,3 +34,8 @@ The rest is named without a spot, so it is not placed:
 - the Nexus Shadows and their captain (6810, 6811), and the two doors the keys open (6789, 6790).
 
 May 2000 takes the event away again.
+
+## Hamud becomes a Shadow
+
+[The quest's page](https://wiki.dereth.network/wiki/Hamud's_Demise) says that Hamud ibn Rafik changed from a human to
+a Shadow this month. Before it he stands as a man.

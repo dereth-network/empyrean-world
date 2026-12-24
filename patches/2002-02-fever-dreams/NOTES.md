@@ -9,3 +9,9 @@ The patch notes themselves are the original game's text, so they are linked here
 - [The wiki's page for Fever Dreams](https://wiki.dereth.network/wiki/Fever_Dreams)
 - [Announcements](https://wiki.dereth.network/wiki/Announcements_-_2002/02_-_Fever_Dreams)
 - [Release notes](https://wiki.dereth.network/wiki/Announcements_-_2002/02_-_Fever_Dreams#Release_Notes)
+
+## The Oak Golems
+
+They come up in the open land from this month, alone and in camps, where January 2003's spawners have them. One list goes
+without them: the Mid South Mountains Ursuin Generator, 330 cells. With them, more than a third of the older spawner's
+list would be creatures of later months.

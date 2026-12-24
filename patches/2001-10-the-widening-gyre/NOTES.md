@@ -18,3 +18,9 @@ The patch notes themselves are the original game's text, so they are linked here
 - [The wiki's page for The Widening Gyre](https://wiki.dereth.network/wiki/The_Widening_Gyre)
 - [Announcements](https://wiki.dereth.network/wiki/Announcements_-_2001/10_-_The_Widening_Gyre)
 - [Release notes](https://wiki.dereth.network/wiki/Announcements_-_2001/10_-_The_Widening_Gyre#Release_Notes)
+
+## The end of the Seat
+
+[Levistras](https://wiki.dereth.network/wiki/2001/10_-_Virindi_Director_Levistras) was killed once in each world, at the live event, and [the New Singularity
+Director](https://wiki.dereth.network/wiki/New_Singularity_Director) followed. The Director stands at the end of the Seat from the start of the month, on the
+spot of the one of March 2003. Levistras is not placed.

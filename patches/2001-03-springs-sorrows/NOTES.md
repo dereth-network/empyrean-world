@@ -25,3 +25,14 @@ where they are, so while it runs two stand on each spot.
 
 The page names more without a spot, so they are not placed: the Observer (9301), Adirred the Theoretician (9325), the
 Ivory and Leather Crafters (9299, 9298), and the townspeople held in the Panopticon.
+
+## Spring hides
+
+[Tiofor](https://wiki.dereth.network/wiki/Small_Ursuin_Hide_(Spring)) and [Linvak and Esper Ursuins](https://wiki.dereth.network/wiki/Large_Ursuin_Hide_(Spring)) leave a spring hide
+from this month, as often as the winter hides. No page says until when. They leave both kinds until February 2005, whose
+lists have no spring hides.
+
+## The Singularity Trove
+
+[The Singularity Trove](https://wiki.dereth.network/wiki/Singularity_Trove) is new, but none stands yet. February 2005's spawners in the Direlands have
+it, but their numbers are Launch's, so nothing dates the lists yet.
