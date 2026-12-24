@@ -14,3 +14,10 @@ The patch notes themselves are the original game's text, so they are linked here
 - [The wiki's page for The Paths of Destruction](https://wiki.dereth.network/wiki/The_Paths_of_Destruction)
 - [Announcements](https://wiki.dereth.network/wiki/Announcements_-_2000/06_-_The_Paths_of_Destruction)
 - [Release notes](https://wiki.dereth.network/wiki/Announcements_-_2000/06_-_The_Paths_of_Destruction#Release_Notes)
+
+## The Asuger Temple and the Halls of Metos
+
+Their pages ([Asuger Temple](https://wiki.dereth.network/wiki/Asuger_Temple), [Halls of
+Metos](https://wiki.dereth.network/wiki/Halls_of_Metos)) name this month, and its files have the rooms. The buildings
+at their four ways in come only with July's files, so the portals stand from July: a portal doesn't come before the
+building around it.

@@ -19,3 +19,14 @@ its portal can be hard to reach. The other, 0x702E101A, stands clear in room 0x0
 
 The dungeons under the six rings are gone, and their portals, left in by mistake, bring one back to the surface
 (https://wiki.dereth.network/wiki/Announcements_-_2000/10_-_Hollow_Victory). They go with the next month.
+
+## The way into Xarabydun
+
+[The patch page](https://wiki.dereth.network/wiki/Hollow_Victory) has the way into the underground town at 41.9S,
+16.1E, for levels 1 to 25. No database has the portal that stood there, so the town's own Xarabydun Town Portal stands
+in its place. It has no limit, for it stands in two other places of the town too. This month's files have open sand
+there, and no building.
+
+Ulgrim destroyed the portal at Festivus, in October 2002, and dug a tunnel
+([Xarabydun](https://wiki.dereth.network/wiki/Xarabydun)). The files have the tunnel from November 2002, so the portal
+stands until then.

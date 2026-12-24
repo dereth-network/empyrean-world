@@ -12,3 +12,8 @@ The patch notes themselves are the original game's text, so they are linked here
 - [The wiki's page for Taste of Twilight](https://wiki.dereth.network/wiki/Taste_of_Twilight)
 - [Announcements](https://wiki.dereth.network/wiki/Announcements_-_2000/08_-_Taste_of_Twilight)
 - [Release notes](https://wiki.dereth.network/wiki/Announcements_-_2000/08_-_Taste_of_Twilight#Release_Notes)
+
+## The Dark Chocolate Candy Bar
+
+[Its page](https://wiki.dereth.network/wiki/Dark_Chocolate_Candy_Bar) names this month, but it is made with
+[Monougat](https://wiki.dereth.network/wiki/Monougat), which comes in October 2001. So does its recipe.

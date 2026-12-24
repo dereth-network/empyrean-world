@@ -37,3 +37,11 @@ June 2004's mid spots have the stronger list of each pair and its low and newbie
 had fewer spots than this. A ninth list, for an "impossible island", isn't used, since no spot is plainly on one.
 
 [Hea Tuperea](https://wiki.dereth.network/wiki/Hunt_for_Hea_Tuperea) and his pack come with the lists.
+
+## No recipe
+
+Three things of this month can't be made, for no source gives the skill or the difficulty: the
+[Crop](https://wiki.dereth.network/wiki/Crop) of a Crop Handle and a Crop End, the [Virindi
+Scalpel](https://wiki.dereth.network/wiki/Virindi_Scalpel) of a Glittering Blade and a Flimsy Hilt, and the [Exquisite
+Elari Wood Bow](https://wiki.dereth.network/wiki/Exquisite_Elari_Wood_Bow). June 2004's recipes for the first two make
+its own newer ones.

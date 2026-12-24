@@ -16,3 +16,10 @@ The patch notes themselves are the original game's text, so they are linked here
 January 2003's own spawn map, a little lower: it would put about 780 of these camps in the world, this month's lists about 620.
 The other two vendors, Hasina and Zairente, are rare in both. No spawn map between Launch and January 2003 is known, so how many
 stood there in 2001 isn't either.
+
+## The Essence of Artifice
+
+[It](https://wiki.dereth.network/wiki/Essence_of_Artifice) stands at 86.7S, 10.4E. Its page has it at that spot from
+this month until Castling, and [the page of the lair](https://wiki.dereth.network/wiki/Lightning_Guardian_Lair) that
+opened there later says it stood between the stones. The files have the stones from March 2001 on. The spot is that of
+the lair's portal.
