@@ -195,9 +195,9 @@ item (a changed item has a field other than `last_modified` set otherwise).
 
 | Item | Launch | Infiltration | added | removed | changed | May 2014 | added | removed | changed |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| weenie | 5,773 | 29,570 | 24,136 | 339 | 3,857 | 43,916 | 14,346 | 0 | 6,420 |
-| spawn | 19,380 | 323,134 | 309,803 | 6,049 | 351 | 365,196 | 45,120 | 3,058 | 754 |
-| encounter | 180,760 | 161,118 | 18,039 | 37,681 | 143,079 | 165,465 | 4,752 | 405 | 1,102 |
+| weenie | 5,765 | 29,570 | 24,136 | 331 | 3,857 | 43,916 | 14,346 | 0 | 6,420 |
+| spawn | 19,355 | 323,134 | 309,830 | 6,051 | 282 | 365,196 | 45,120 | 3,058 | 754 |
+| encounter | 180,132 | 161,118 | 47,164 | 66,178 | 113,954 | 165,465 | 4,752 | 405 | 1,102 |
 | spell | 1,635 | 3,743 | 2,108 | 0 | 296 | 6,266 | 2,523 | 0 | 841 |
 | recipe | 266 | 5,059 | 4,793 | 0 | 0 | 7,272 | 2,280 | 67 | 414 |
 | cook-book | 265 | 23,639 | 23,374 | 0 | 0 | 44,755 | 26,342 | 5,226 | 0 |
@@ -218,7 +218,7 @@ item (a changed item has a field other than `last_modified` set otherwise).
 - **Launch's encounters** all name its own generator classes, so every cell both worlds have changes class
   between them. In the layers' files that is 113,954 cells: 84,871 change from February to April 2003, with the
   open land's new spawn map, and 946 only at Infiltration. The 66,178 cells only Launch has go with that map
-  too, but for 50 at Infiltration; 339 weenies only Launch has (those generators, its loot test chests, and tutorial portals and people)
+  too, but for 50 at Infiltration; 331 weenies only Launch has (those generators, its loot test chests, and tutorial portals and people)
   go with them.
 - **Names:** 1,625 quests and all 229 events change only the case of their names (Launch's are lower case).
 - **Placements' keys:** at Infiltration 6,508 keep their guid and spot, 6,823 match a placement of Launch's
