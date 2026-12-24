@@ -403,23 +403,30 @@ def zipped_sql(zip_path, layer_id):
 
 
 def release_files(m, release):
-    """Every file the manifest says this release holds is in the folder `release`, and nothing
-    else: each pack as the manifest hashes it, its SQL beside it, and each world SQL zip holding the
-    SQL the manifest names (the zip's own bytes depend on the compressor, so the SQL is checked)."""
+    """Every file the manifest `m` says this release holds is in the folder `release`, and nothing
+    else: each pack as the manifest hashes it, its SQL beside it, each world SQL zip holding the SQL
+    the manifest names (the zip's own bytes depend on the compressor, so the SQL is checked), and the
+    land's recipe as the manifest hashes it, when the release carries one."""
     tag = m["release"]
     expected = {"manifest.json", "SHA256SUMS"}
     zips = set()
+
+    def hashed(asset, sha, what):
+        if not asset or "/" in asset or "\\" in asset:
+            refuse(f"the manifest names {what} {asset!r}")
+        path = release / asset
+        if not path.is_file():
+            refuse(f"the manifest names {asset} in {tag}, and it wasn't made")
+        if sha256_of(path) != sha:
+            refuse(f"{asset} isn't the {what} the manifest hashes")
+        expected.add(asset)
+
     for layer in m["layers"]:
         p = layer["pack"]
         if p is None:
             continue
         if p["release"] == tag:
-            pack = release / p["asset"]
-            if not pack.is_file():
-                refuse(f"the manifest names {p['asset']} in {tag}, and it wasn't made")
-            if sha256_of(pack) != p["sha256"]:
-                refuse(f"{p['asset']} isn't the pack the manifest hashes")
-            expected.add(p["asset"])
+            hashed(p["asset"], p["sha256"], "pack")
             expected.update(p["sql"])
         z = p.get("world_sql")
         if z and z["release"] == tag and z["asset"] not in zips:
@@ -430,6 +437,9 @@ def release_files(m, release):
             if zipped_sql(path, layer["id"]) != (z["sha256"], z["size"]):
                 refuse(f"{z['asset']} doesn't hold the world SQL the manifest names")
             expected.add(z["asset"])
+    recipe = (m.get("land") or {}).get("recipe")
+    if recipe:
+        hashed(recipe["asset"], recipe["sha256"], "land recipe")
     files = {p.name for p in release.iterdir() if p.is_file()}
     if files != expected:
         refuse(f"the release folder holds {sorted(files)}, the manifest names {sorted(expected)}")
