@@ -901,6 +901,35 @@ extent = 1.0
 message = "You will get nothing from me for this. Go explore and find more towns.  The Society Agents in the Sho towns will exchange a piece of jewelry or a wand for this. If you take this to one of the Aluvian towns, you will receive a piece of armor."
 
 [[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 42211
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "You'd rather cast this spell on your own?"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "Well I can't argue with that."
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 3
+delay = 1.0
+extent = 1.0
+spell_id = 5175
+
+[[weenie.emote]]
 category = "Use"
 probability = 1.0
 
@@ -933,3 +962,21 @@ order = 4
 delay = 1.0
 extent = 1.0
 message = "Seek him out at our house just to the south of town, near the beach. If you need help finding it, you can buy directions from Jubal, the barkeeper."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 5
+delay = 1.0
+extent = 1.0
+message = "It has also been requested that I start handing out these orbs."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 6
+extent = 1.0
+destination_type = 0
+weenie_class_id = 42211
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false

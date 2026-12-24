@@ -1,0 +1,225 @@
+[[weenie]]
+class = 1003026
+class_name = "dereth1003026-thestranger"
+type = "Creature"
+prov = { from = "authored", by = "Dereth Network", note = "dated: level, numbers, words and place by its page (https://wiki.dereth.network/wiki/The_Stranger); the look is inferred, from the Messenger who replaces it in July" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 31
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+Level = 300
+PhysicsState = 6292504
+RadarBlipColor = 8
+Gender = 1
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+HeritageGroup = 1
+
+[weenie.bool]
+Stuck = true
+Attackable = false
+
+[weenie.float]
+UseRadius = 3.0
+
+[weenie.string]
+Name = "The Stranger"
+
+[weenie.did]
+Setup = 0x02000001
+MotionTable = 0x09000001
+SoundTable = 0x20000001
+PaletteBase = 0x0400007E
+Icon = 0x06001036
+
+[weenie.attribute]
+Strength = { init_level = 290 }
+Endurance = { init_level = 200 }
+Quickness = { init_level = 290 }
+Coordination = { init_level = 290 }
+Focus = { init_level = 240 }
+Self = { init_level = 200 }
+
+[weenie.vital]
+MaxHealth = { init_level = 196, current_level = 296 }
+MaxStamina = { init_level = 196, current_level = 396 }
+MaxMana = { init_level = 196, current_level = 396 }
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 5850
+stack_size = 1
+palette = 4
+shade = 0.5
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 1
+extent = 1.0
+message = "QueenElysaInDangerStart"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "QueenElysaInDangerStart"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "QueenElysaInDangerTalkYuudai"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "QueenElysaInDangerTalkYuudai"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You brought all the information to him as planned?"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "Quickly follow out his instructions and bring him back the proof of your efforts."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "QueenElysaInDangerTalkYuudai"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "QueenElysaInDangerTalkMessenger"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "QueenElysaInDangerTalkMessenger"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Take this information to the man hiding out in Rithwic. He will direct you from there."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "QueenElysaInDangerTalkMessenger"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "It is good to see Borelean has decided my prophetic information to be the truth."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "You are the one he chose for this mission? Well I hope you are ready."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "You must trust the directions I give you, and do as you're told. Any falter in your actions could have effects that last throughout time. And then your name would be remembered for entirely different reasons...."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+delay = 1.0
+extent = 1.0
+message = "Take this information to the man hiding out in Rithwic. He will direct you from there."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 4
+delay = 1.0
+extent = 1.0
+message = "No matter how crazy his directions sound, or how uncomfortable they may make you, you must complete his orders without fail."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 5
+delay = 1.0
+extent = 1.0
+message = "Go now, before history takes the wrong course."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 6
+delay = 1.0
+extent = 1.0
+destination_type = 0
+weenie_class_id = 88413
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 7
+extent = 1.0
+message = "QueenElysaInDangerTalkMessenger"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "QueenElysaInDangerStart"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "QueenElysaInDangerCompleted"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "QueenElysaInDangerCompleted"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "So The Queen has been saved then?"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "The plan was a success.... the future should be interesting indeed....."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "QueenElysaInDangerCompleted"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "If it is adventure you seek, then go meet with The Prince of this fine land."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "Should he decide you are both skilled and trustworthy, he will likely send you back my way."
+
