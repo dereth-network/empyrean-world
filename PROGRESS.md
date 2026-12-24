@@ -63,6 +63,11 @@ As of 2026-12-21.
   those that drop the Pristine Mana Shard, and those of the areas named for it.
   Tier 8 comes in February 2013. Which creatures of the later areas dropped
   tier 7 is inferred from the broken keys they drop.
+- Random loot gains the Viamontian weapons, armor and clothing in July 2005 and
+  the weapon styles of Friend and Foe in August. No source gives a rate, so each
+  new style is as likely as the older ones beside it (inferred). The recordings
+  of 2017 show the same shares: a quarter for each heritage, and its styles
+  alike. Both months keep February 2005's numbers for weapons.
 
 ### Linked placements before Infiltration
 

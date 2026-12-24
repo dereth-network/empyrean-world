@@ -34,6 +34,12 @@ Which weapons and how many rounds each student took are inferred. The
 [training weapon table](https://asheron.info/wiki/index.php/Training_and_Academy_Weapons)
 describes the later split at Master of Arms.
 
+Random loot gives fourteen Viamontian weapons, twelve of them also in the four
+elements, the Diforsa, Tenassa and Alduressa armors and Viamontian clothing.
+How often is inferred: each is as likely as what the other heritages have in
+its place. The Sabra, the Flamberge and the Knuckles have the size they were
+recorded at in 2017.
+
 The patch notes themselves are the original game's text, so they are linked here, not copied:
 
 - [The wiki's page for Throne of Destiny](https://wiki.dereth.network/wiki/Throne_of_Destiny_(expansion))
