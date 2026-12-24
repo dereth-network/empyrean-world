@@ -1,0 +1,382 @@
+[[weenie]]
+class = 1003341
+class_name = "dn1003341-patriarchraidwatcherosteth"
+type = "Creature"
+prov = { from = "authored", by = "Dereth Network", note = "brings the pyramid, its portal, and the raiders of the menhir ring of Southern Osteth, then the four, then the one, as the page has it (https://wiki.dereth.network/wiki/T'Thuun's_Marauders); inferred: twelve of each kind. The four come at 33 dead of 36, because a kill past the landblock's edge isn't counted, and the dead come back after half an hour, so a raid can always be finished" }
+
+[weenie.int]
+ItemType = 16
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 1
+MaxGeneratedObjects = 40
+InitGeneratedObjects = 40
+GeneratorDestructionType = 2
+PhysicsState = 6292508
+RadarBlipColor = 8
+Active = 0
+HearLocalSignals = 1
+HearLocalSignalsRadius = 280
+
+[weenie.bool]
+Stuck = true
+ReportCollisions = true
+Ethereal = true
+Visibility = true
+Attackable = false
+ReportCollisionsAsEnvironment = true
+AllowEdgeSlide = true
+AiImmobile = true
+
+[weenie.float]
+HeartbeatInterval = 5.0
+HeartbeatTimestamp = 0.0
+HealthRate = 0.16
+StaminaRate = 5.0
+ManaRate = 1.0
+ArmorModVsSlash = 0.9
+ArmorModVsPierce = 1.0
+ArmorModVsBludgeon = 1.1
+ArmorModVsCold = 0.4
+ArmorModVsFire = 0.4
+ArmorModVsAcid = 1.0
+ArmorModVsElectric = 0.6
+RegenerationInterval = 60.0
+GeneratorRadius = 60.0
+UseRadius = 3.0
+ResistSlash = 1.0
+ResistPierce = 1.0
+ResistBludgeon = 1.0
+ResistFire = 1.0
+ResistCold = 1.0
+ResistAcid = 1.0
+ResistElectric = 1.0
+ResistHealthBoost = 1.0
+ResistStaminaDrain = 1.0
+ResistStaminaBoost = 1.0
+ResistManaDrain = 1.0
+ResistManaBoost = 1.0
+ObviousRadarRange = 10.0
+ResistHealthDrain = 1.0
+EmotePriority = 1.0
+
+[weenie.string]
+Name = "Patriarch Raid Watcher"
+Template = "Controller"
+
+[weenie.did]
+Setup = 0x02000001
+MotionTable = 0x09000001
+SoundTable = 0x20000001
+CombatTable = 0x30000000
+Icon = 0x06001036
+
+[weenie.attribute]
+Strength = { init_level = 90 }
+Endurance = { init_level = 100 }
+Quickness = { init_level = 75 }
+Coordination = { init_level = 120 }
+Focus = { init_level = 140 }
+Self = { init_level = 130 }
+
+[weenie.vital]
+MaxHealth = { init_level = 10, current_level = 60 }
+MaxStamina = { init_level = 10, current_level = 110 }
+MaxMana = { init_level = 10, current_level = 140 }
+
+[weenie.skill]
+MeleeDefense = { sac = 2, init_level = 1 }
+MissileDefense = { sac = 2, init_level = 1 }
+
+[[weenie.emote]]
+category = "Generation"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "EraseMyQuest"
+extent = 1.0
+message = "PatriarchRaidWave"
+
+[[weenie.emote.action]]
+type = "EraseMyQuest"
+order = 1
+extent = 1.0
+message = "PatriarchRaidGuards"
+
+[[weenie.emote]]
+category = "ReceiveLocalSignal"
+probability = 1.0
+quest = "PatriarchRaiderDead"
+
+[[weenie.emote.action]]
+type = "StampMyQuest"
+extent = 1.0
+message = "PatriarchRaidWave"
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+order = 1
+extent = 1.0
+message = "PatriarchRaidWave@33"
+min = 33
+max = 33
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+order = 2
+extent = 1.0
+message = "PatriarchRaidWave@66"
+min = 66
+max = 66
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+order = 3
+extent = 1.0
+message = "PatriarchRaidWave@99"
+min = 99
+max = 99
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "PatriarchRaidWave@33"
+
+[[weenie.emote.action]]
+type = "LocalSignal"
+extent = 1.0
+message = "PatriarchRaidStage2"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "PatriarchRaidWave@66"
+
+[[weenie.emote.action]]
+type = "LocalSignal"
+extent = 1.0
+message = "PatriarchRaidStage2"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "PatriarchRaidWave@99"
+
+[[weenie.emote.action]]
+type = "LocalSignal"
+extent = 1.0
+message = "PatriarchRaidStage2"
+
+[[weenie.emote]]
+category = "ReceiveLocalSignal"
+probability = 1.0
+quest = "PatriarchRaidGuardDead"
+
+[[weenie.emote.action]]
+type = "StampMyQuest"
+extent = 1.0
+message = "PatriarchRaidGuards"
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+order = 1
+extent = 1.0
+message = "PatriarchRaidGuards@4"
+min = 4
+max = 4
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+order = 2
+extent = 1.0
+message = "PatriarchRaidGuards@8"
+min = 8
+max = 8
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+order = 3
+extent = 1.0
+message = "PatriarchRaidGuards@12"
+min = 12
+max = 12
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "PatriarchRaidGuards@4"
+
+[[weenie.emote.action]]
+type = "LocalSignal"
+extent = 1.0
+message = "PatriarchRaidStage3"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "PatriarchRaidGuards@8"
+
+[[weenie.emote.action]]
+type = "LocalSignal"
+extent = 1.0
+message = "PatriarchRaidStage3"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "PatriarchRaidGuards@12"
+
+[[weenie.emote.action]]
+type = "LocalSignal"
+extent = 1.0
+message = "PatriarchRaidStage3"
+
+[[weenie.emote]]
+category = "ReceiveLocalSignal"
+probability = 1.0
+quest = "PatriarchRaidBossDead"
+
+[[weenie.emote.action]]
+type = "DeleteSelf"
+delay = 10.0
+extent = 1.0
+
+[[weenie.generator]]
+probability = -1.0
+weenie_class_id = 39200
+delay = 86400.0
+init_create = 1
+max_create = 1
+when_create = 1
+where_create = 4
+stack_size = -1
+palette_id = 0
+shade = 0.0
+obj_cell_id = 0xB1280023
+origin_x = 102.0
+origin_y = 66.0
+origin_z = 173.5
+angles_w = 0.92388
+angles_x = 0.0
+angles_y = 0.0
+angles_z = -0.382683
+
+[[weenie.generator]]
+probability = -1.0
+weenie_class_id = 39201
+delay = 86400.0
+init_create = 1
+max_create = 1
+when_create = 1
+where_create = 4
+stack_size = -1
+palette_id = 0
+shade = 0.0
+obj_cell_id = 0xB1280023
+origin_x = 102.0
+origin_y = 66.0
+origin_z = 173.5
+angles_w = 0.92388
+angles_x = 0.0
+angles_y = 0.0
+angles_z = -0.382683
+
+[[weenie.generator]]
+probability = -1.0
+weenie_class_id = 1003353
+delay = 86400.0
+init_create = 1
+max_create = 1
+when_create = 1
+where_create = 4
+stack_size = -1
+palette_id = 0
+shade = 0.0
+obj_cell_id = 0xB1280023
+origin_x = 102.0
+origin_y = 66.0
+origin_z = 173.5
+angles_w = 1.0
+angles_x = 0.0
+angles_y = 0.0
+angles_z = 0.0
+
+[[weenie.generator]]
+probability = -1.0
+weenie_class_id = 1003365
+delay = 86400.0
+init_create = 1
+max_create = 1
+when_create = 1
+where_create = 4
+stack_size = -1
+palette_id = 0
+shade = 0.0
+obj_cell_id = 0xB1280023
+origin_x = 102.0
+origin_y = 66.0
+origin_z = 173.5
+angles_w = 1.0
+angles_x = 0.0
+angles_y = 0.0
+angles_z = 0.0
+
+[[weenie.generator]]
+probability = -1.0
+weenie_class_id = 1003308
+delay = 1800.0
+init_create = 12
+max_create = 12
+when_create = 1
+where_create = 2
+stack_size = -1
+palette_id = 0
+shade = 0.0
+obj_cell_id = 0x00000000
+origin_x = 0.0
+origin_y = 0.0
+origin_z = 0.0
+angles_w = 1.0
+angles_x = 0.0
+angles_y = 0.0
+angles_z = 0.0
+
+[[weenie.generator]]
+probability = -1.0
+weenie_class_id = 1003309
+delay = 1800.0
+init_create = 12
+max_create = 12
+when_create = 1
+where_create = 2
+stack_size = -1
+palette_id = 0
+shade = 0.0
+obj_cell_id = 0x00000000
+origin_x = 0.0
+origin_y = 0.0
+origin_z = 0.0
+angles_w = 1.0
+angles_x = 0.0
+angles_y = 0.0
+angles_z = 0.0
+
+[[weenie.generator]]
+probability = -1.0
+weenie_class_id = 1003310
+delay = 1800.0
+init_create = 12
+max_create = 12
+when_create = 1
+where_create = 2
+stack_size = -1
+palette_id = 0
+shade = 0.0
+obj_cell_id = 0x00000000
+origin_x = 0.0
+origin_y = 0.0
+origin_z = 0.0
+angles_w = 1.0
+angles_x = 0.0
+angles_y = 0.0
+angles_z = 0.0

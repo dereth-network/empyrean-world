@@ -1,0 +1,1988 @@
+[[weenie]]
+class = 1003371
+class_name = "dn1003371-royalscoutsilyun"
+type = "Creature"
+prov = { from = "authored", by = "Dereth Network", note = "dated: the scout at Silyun, their words, tasks and rewards by the page (https://wiki.dereth.network/wiki/T'Thuun's_Marauders), the rest as December's 40247; inferred: that level 200 is where the Raiders' experience ends, and the words for Ayan Baqur's Commander" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 31
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+Level = 119
+PhysicsState = 6292504
+RadarBlipColor = 8
+Gender = 1
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+HeritageGroup = 1
+
+[weenie.bool]
+Stuck = true
+Attackable = false
+
+[weenie.float]
+UseRadius = 3.0
+
+[weenie.string]
+Name = "Royal Scout"
+Template = "Royal Guard"
+
+[weenie.did]
+Setup = 0x02000001
+MotionTable = 0x09000001
+SoundTable = 0x20000001
+PaletteBase = 0x0400007E
+Icon = 0x06001036
+
+[weenie.attribute]
+Strength = { init_level = 255 }
+Endurance = { init_level = 220 }
+Quickness = { init_level = 240 }
+Coordination = { init_level = 240 }
+Focus = { init_level = 90 }
+Self = { init_level = 90 }
+
+[weenie.vital]
+MaxHealth = { init_level = 125, current_level = 235 }
+MaxStamina = { init_level = 110, current_level = 330 }
+MaxMana = { init_level = 55, current_level = 145 }
+
+[weenie.skill]
+MeleeDefense = { sac = 2, init_level = 2 }
+MissileDefense = { sac = 2, init_level = 2 }
+UnarmedCombat = { sac = 2, init_level = 2 }
+CreatureEnchantment = { sac = 2, init_level = 2 }
+
+[weenie.body_part]
+Head = { d_type = 4, bh = 1, hlf = 0.33, hrf = 0.33, hlb = 0.33, hrb = 0.33 }
+Chest = { d_type = 4, bh = 2, hlf = 0.44, mlf = 0.17, hrf = 0.44, mrf = 0.17, hlb = 0.44, mlb = 0.17, hrb = 0.44, mrb = 0.17 }
+Abdomen = { d_type = 4, bh = 3, mlf = 0.17, mrf = 0.17, mlb = 0.17, mrb = 0.17 }
+UpperArm = { d_type = 4, bh = 1, hlf = 0.23, mlf = 0.03, hrf = 0.23, mrf = 0.03, hlb = 0.23, mlb = 0.03, hrb = 0.23, mrb = 0.03 }
+LowerArm = { d_type = 4, bh = 2, mlf = 0.3, mrf = 0.3, mlb = 0.3, mrb = 0.3 }
+Hand = { d_type = 4, d_val = 2, d_var = 0.75, bh = 2, mlf = 0.2, mrf = 0.2, mlb = 0.2, mrb = 0.2 }
+UpperLeg = { d_type = 4, bh = 3, mlf = 0.13, llf = 0.18, mrf = 0.13, lrf = 0.18, mlb = 0.13, llb = 0.18, mrb = 0.13, lrb = 0.18 }
+LowerLeg = { d_type = 4, bh = 3, llf = 0.6, lrf = 0.6, llb = 0.6, lrb = 0.6 }
+Foot = { d_type = 4, d_val = 2, d_var = 0.75, bh = 3, llf = 0.22, lrf = 0.22, llb = 0.22, lrb = 0.22 }
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 21150
+stack_size = 1
+palette = 86
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 21151
+stack_size = 1
+palette = 86
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 21152
+stack_size = 1
+palette = 86
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 21153
+stack_size = 1
+palette = 86
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 21154
+stack_size = 1
+palette = 86
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 21155
+stack_size = 1
+palette = 86
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 21157
+stack_size = 1
+palette = 86
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 21159
+stack_size = 1
+palette = 86
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 127
+stack_size = 1
+palette = 14
+shade = 0.4
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 130
+stack_size = 1
+palette = 14
+shade = 0.4
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 39122
+
+[[weenie.emote.action]]
+type = "InqOwnsItems"
+extent = 1.0
+message = "OwnsItem-39122"
+destination_type = 0
+weenie_class_id = 39122
+stack_size = 30
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.085
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000051
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.1
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000052
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.15
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000053
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.2
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000054
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "InvokingStoneSilyun90"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "I have all of these I need to study, thank you for your help."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "InvokingStoneSilyun60"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You've turned in 90 of this stone! I feel better knowing the Patriarchs don't have these."
+
+[[weenie.emote.action]]
+type = "AddCharacterTitle"
+order = 1
+extent = 1.0
+amount = 618
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 2
+extent = 1.0
+message = "You have been granted the Title \"Has way too much time\"."
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 3
+extent = 1.0
+message = "InvokingStoneSilyun90"
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 4
+extent = 1.0
+message = "EndText"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "InvokingStoneSilyun30"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Good work, I'll get these to the Archmages for study."
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 1
+extent = 1.0
+message = "InvokingStoneSilyun60"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "InvokingStoneSilyun90"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "InvokingStoneSilyun60"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "InvokingStoneSilyun60"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "InvokingStoneSilyun30"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "InvokingStoneSilyun30"
+
+[[weenie.emote.action]]
+type = "AwardXP"
+extent = 1.0
+amount_64 = 100000000
+hero_xp_64 = 0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Good work, I'll get these to the Archmages for study."
+
+[[weenie.emote.action]]
+type = "AddCharacterTitle"
+order = 2
+extent = 1.0
+amount = 605
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 3
+extent = 1.0
+message = "You have been granted the Title \"Defender of Silyun\"."
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 4
+extent = 1.0
+message = "InvokingStoneSilyun30"
+
+[[weenie.emote.action]]
+type = "SetQuestBitsOn"
+order = 5
+extent = 1.0
+message = "InvokingStoneTurnIn"
+amount = 4
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 6
+extent = 1.0
+message = "EndText"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "OwnsItem-39122"
+
+[[weenie.emote.action]]
+type = "TakeItems"
+extent = 1.0
+destination_type = 0
+weenie_class_id = 39122
+stack_size = -1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 1
+extent = 1.0
+message = "InvokingStoneSilyun90"
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "OwnsItem-39122"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Return to me when you have 30 of these stones."
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "EndText"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "You should see Asheron's Investigator in Eastham. If you've collected enough of each stone he may have uncovered more information about them."
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 1
+extent = 1.0
+message = "PatriarchRaidScout"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "PatriarchRaidScout"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+extent = 1.0
+message = "PatriarchRaidScout"
+
+[[weenie.emote.action]]
+type = "SetQuestCompletions"
+order = 1
+extent = 1.0
+message = "KillTaskMoarsmanMarauder"
+amount = 0
+
+[[weenie.emote.action]]
+type = "SetQuestCompletions"
+order = 2
+extent = 1.0
+message = "KillTaskSclavusMarauder"
+amount = 0
+
+[[weenie.emote.action]]
+type = "SetQuestCompletions"
+order = 3
+extent = 1.0
+message = "KillTaskFalatacotMarauder"
+amount = 0
+
+[[weenie.emote.action]]
+type = "SetQuestCompletions"
+order = 4
+extent = 1.0
+message = "KillTaskMoarsmanRaider"
+amount = 0
+
+[[weenie.emote.action]]
+type = "SetQuestCompletions"
+order = 5
+extent = 1.0
+message = "KillTaskSclavusRaider"
+amount = 0
+
+[[weenie.emote.action]]
+type = "SetQuestCompletions"
+order = 6
+extent = 1.0
+message = "KillTaskFalatacotRaider"
+amount = 0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 7
+extent = 1.0
+message = "Greetings, the Queen sent myself and other scouts to the locations where the Patriarchs have deployed these strange pyramids."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 8
+delay = 1.0
+extent = 1.0
+message = "I'm not really sure what they are doing over there since I haven't been able to get anywhere near the place without getting jumped by the raiders."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 9
+delay = 1.0
+extent = 1.0
+message = "I'll reward you if you can clear out some of those raiders so we can get a closer look at what they are doing here."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 10
+delay = 1.0
+extent = 1.0
+message = "I've also noticed that the creatures seem to be gathering stones of some sort."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 11
+delay = 1.0
+extent = 1.0
+message = "Collect 30 of each type of stone you find and I'll reward you for your trouble."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "PatriarchRaidScout"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Let's see if you killed enough of those raiders..."
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 1
+extent = 1.0
+message = "RaidTask0"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "RaidTask0"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "KillTaskMoarsmanMarauderWait"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "KillTaskMoarsmanMarauderWait"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You've killed enough Moarsman Marauders for now."
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 1
+extent = 1.0
+message = "RaidTask1"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "KillTaskMoarsmanMarauderWait"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "KillTaskMoarsmanMarauder"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "KillTaskMoarsmanMarauder"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+extent = 1.0
+message = "KillTaskMoarsmanMarauderWait"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 1
+extent = 1.0
+message = "KillTaskMoarsmanMarauder"
+
+[[weenie.emote.action]]
+type = "SetQuestBitsOn"
+order = 2
+extent = 1.0
+message = "PatriarchRaidRewards"
+amount = 1
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+extent = 1.0
+message = "You killed 50 of those Moarsman Marauders? Good Job!"
+
+[[weenie.emote.action]]
+type = "AwardXP"
+order = 4
+extent = 1.0
+amount_64 = 100000000
+hero_xp_64 = 0
+
+[[weenie.emote.action]]
+type = "Give"
+order = 5
+extent = 1.0
+destination_type = 0
+weenie_class_id = 38456
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 6
+extent = 1.0
+message = "RaidTask1"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "KillTaskMoarsmanMarauder"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "KillTaskMoarsmanMarauder@started"
+min = 1
+max = 49
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "KillTaskMoarsmanMarauder@started"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "RaidTask1"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "KillTaskMoarsmanMarauder@started"
+
+[[weenie.emote.action]]
+type = "SetQuestCompletions"
+extent = 1.0
+message = "KillTaskMoarsmanMarauder"
+amount = 0
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 1
+extent = 1.0
+message = "RaidTask1"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "RaidTask1"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "KillTaskSclavusMarauderWait"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "KillTaskSclavusMarauderWait"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You've killed enough Sclavus Marauders for now."
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 1
+extent = 1.0
+message = "RaidTask2"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "KillTaskSclavusMarauderWait"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "KillTaskSclavusMarauder"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "KillTaskSclavusMarauder"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+extent = 1.0
+message = "KillTaskSclavusMarauderWait"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 1
+extent = 1.0
+message = "KillTaskSclavusMarauder"
+
+[[weenie.emote.action]]
+type = "SetQuestBitsOn"
+order = 2
+extent = 1.0
+message = "PatriarchRaidRewards"
+amount = 2
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+extent = 1.0
+message = "You killed 50 of those Sclavus Marauders? Good Job!"
+
+[[weenie.emote.action]]
+type = "AwardXP"
+order = 4
+extent = 1.0
+amount_64 = 100000000
+hero_xp_64 = 0
+
+[[weenie.emote.action]]
+type = "Give"
+order = 5
+extent = 1.0
+destination_type = 0
+weenie_class_id = 38456
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 6
+extent = 1.0
+message = "RaidTask2"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "KillTaskSclavusMarauder"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "KillTaskSclavusMarauder@started"
+min = 1
+max = 49
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "KillTaskSclavusMarauder@started"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "RaidTask2"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "KillTaskSclavusMarauder@started"
+
+[[weenie.emote.action]]
+type = "SetQuestCompletions"
+extent = 1.0
+message = "KillTaskSclavusMarauder"
+amount = 0
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 1
+extent = 1.0
+message = "RaidTask2"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "RaidTask2"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "KillTaskFalatacotMarauderWait"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "KillTaskFalatacotMarauderWait"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You've killed enough Falatacot Marauders for now."
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 1
+extent = 1.0
+message = "RaidTask3"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "KillTaskFalatacotMarauderWait"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "KillTaskFalatacotMarauder"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "KillTaskFalatacotMarauder"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+extent = 1.0
+message = "KillTaskFalatacotMarauderWait"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 1
+extent = 1.0
+message = "KillTaskFalatacotMarauder"
+
+[[weenie.emote.action]]
+type = "SetQuestBitsOn"
+order = 2
+extent = 1.0
+message = "PatriarchRaidRewards"
+amount = 4
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+extent = 1.0
+message = "You killed 50 of those Falatacot Marauders? Good Job!"
+
+[[weenie.emote.action]]
+type = "AwardXP"
+order = 4
+extent = 1.0
+amount_64 = 100000000
+hero_xp_64 = 0
+
+[[weenie.emote.action]]
+type = "Give"
+order = 5
+extent = 1.0
+destination_type = 0
+weenie_class_id = 38456
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 6
+extent = 1.0
+message = "RaidTask3"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "KillTaskFalatacotMarauder"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "KillTaskFalatacotMarauder@started"
+min = 1
+max = 49
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "KillTaskFalatacotMarauder@started"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "RaidTask3"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "KillTaskFalatacotMarauder@started"
+
+[[weenie.emote.action]]
+type = "SetQuestCompletions"
+extent = 1.0
+message = "KillTaskFalatacotMarauder"
+amount = 0
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 1
+extent = 1.0
+message = "RaidTask3"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "RaidTask3"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "KillTaskMoarsmanRaiderWait"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "KillTaskMoarsmanRaiderWait"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You've killed enough Moarsman Raiders for now."
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 1
+extent = 1.0
+message = "RaidTask4"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "KillTaskMoarsmanRaiderWait"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "KillTaskMoarsmanRaider"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "KillTaskMoarsmanRaider"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+extent = 1.0
+message = "KillTaskMoarsmanRaiderWait"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 1
+extent = 1.0
+message = "KillTaskMoarsmanRaider"
+
+[[weenie.emote.action]]
+type = "SetQuestBitsOn"
+order = 2
+extent = 1.0
+message = "PatriarchRaidRewards"
+amount = 8
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+extent = 1.0
+message = "You killed 50 of those Moarsman Raiders?"
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+order = 4
+extent = 1.0
+message = "MRLevel"
+min = 200
+max = 999
+stat = 25
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 5
+extent = 1.0
+message = "RaidTask4"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "MRLevel"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "I don't know why your bothering to fight creatures so far below your level, but here you go."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 38992
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "You might do better if you fought at one of the higher level raids."
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "MRLevel"
+
+[[weenie.emote.action]]
+type = "AwardXP"
+extent = 1.0
+amount_64 = 100000000
+hero_xp_64 = 0
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 38992
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "KillTaskMoarsmanRaider"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "KillTaskMoarsmanRaider@started"
+min = 1
+max = 49
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "KillTaskMoarsmanRaider@started"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "RaidTask4"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "KillTaskMoarsmanRaider@started"
+
+[[weenie.emote.action]]
+type = "SetQuestCompletions"
+extent = 1.0
+message = "KillTaskMoarsmanRaider"
+amount = 0
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 1
+extent = 1.0
+message = "RaidTask4"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "RaidTask4"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "KillTaskSclavusRaiderWait"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "KillTaskSclavusRaiderWait"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You've killed enough Sclavus Raiders for now."
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 1
+extent = 1.0
+message = "RaidTask5"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "KillTaskSclavusRaiderWait"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "KillTaskSclavusRaider"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "KillTaskSclavusRaider"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+extent = 1.0
+message = "KillTaskSclavusRaiderWait"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 1
+extent = 1.0
+message = "KillTaskSclavusRaider"
+
+[[weenie.emote.action]]
+type = "SetQuestBitsOn"
+order = 2
+extent = 1.0
+message = "PatriarchRaidRewards"
+amount = 16
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+extent = 1.0
+message = "You killed 50 of those Sclavus Raiders?"
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+order = 4
+extent = 1.0
+message = "SRLevel"
+min = 200
+max = 999
+stat = 25
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 5
+extent = 1.0
+message = "RaidTask5"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "SRLevel"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "I don't know why your bothering to fight creatures so far below your level, but here you go."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 38992
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "You might do better if you fought at one of the higher level raids."
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "SRLevel"
+
+[[weenie.emote.action]]
+type = "AwardXP"
+extent = 1.0
+amount_64 = 100000000
+hero_xp_64 = 0
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 38992
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "KillTaskSclavusRaider"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "KillTaskSclavusRaider@started"
+min = 1
+max = 49
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "KillTaskSclavusRaider@started"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "RaidTask5"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "KillTaskSclavusRaider@started"
+
+[[weenie.emote.action]]
+type = "SetQuestCompletions"
+extent = 1.0
+message = "KillTaskSclavusRaider"
+amount = 0
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 1
+extent = 1.0
+message = "RaidTask5"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "RaidTask5"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "KillTaskFalatacotRaiderWait"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "KillTaskFalatacotRaiderWait"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You've killed enough Falatacot Raiders for now."
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 1
+extent = 1.0
+message = "RaidTask6"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "KillTaskFalatacotRaiderWait"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "KillTaskFalatacotRaider"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "KillTaskFalatacotRaider"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+extent = 1.0
+message = "KillTaskFalatacotRaiderWait"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 1
+extent = 1.0
+message = "KillTaskFalatacotRaider"
+
+[[weenie.emote.action]]
+type = "SetQuestBitsOn"
+order = 2
+extent = 1.0
+message = "PatriarchRaidRewards"
+amount = 32
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+extent = 1.0
+message = "You killed 50 of those Falatacot Raiders?"
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+order = 4
+extent = 1.0
+message = "FRLevel"
+min = 200
+max = 999
+stat = 25
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 5
+extent = 1.0
+message = "RaidTask6"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "FRLevel"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "I don't know why your bothering to fight creatures so far below your level, but here you go."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 38992
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "You might do better if you fought at one of the higher level raids."
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "FRLevel"
+
+[[weenie.emote.action]]
+type = "AwardXP"
+extent = 1.0
+amount_64 = 100000000
+hero_xp_64 = 0
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 38992
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "KillTaskFalatacotRaider"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "KillTaskFalatacotRaider@started"
+min = 1
+max = 49
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "KillTaskFalatacotRaider@started"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "RaidTask6"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "KillTaskFalatacotRaider@started"
+
+[[weenie.emote.action]]
+type = "SetQuestCompletions"
+extent = 1.0
+message = "KillTaskFalatacotRaider"
+amount = 0
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 1
+extent = 1.0
+message = "RaidTask6"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "RaidTask6"
+
+[[weenie.emote.action]]
+type = "InqQuestBitsOn"
+extent = 1.0
+message = "PatriarchRaidRewards@paid512"
+amount = 512
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "PatriarchRaidRewards@paid512"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "RaidTask7"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "PatriarchRaidRewards@paid512"
+
+[[weenie.emote.action]]
+type = "InqQuestBitsOn"
+extent = 1.0
+message = "PatriarchRaidRewards@need512"
+amount = 7
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "PatriarchRaidRewards@need512"
+
+[[weenie.emote.action]]
+type = "SetQuestBitsOn"
+extent = 1.0
+message = "PatriarchRaidRewards"
+amount = 512
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Impressive, for clearing up all of those Marauders I grant you a title."
+
+[[weenie.emote.action]]
+type = "AddCharacterTitle"
+order = 2
+extent = 1.0
+amount = 627
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 3
+extent = 1.0
+message = "You have been awarded the Title \"Guardian in the Patriarch Raids\"."
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 4
+extent = 1.0
+message = "RaidTask7"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "PatriarchRaidRewards@need512"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "RaidTask7"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "RaidTask7"
+
+[[weenie.emote.action]]
+type = "InqQuestBitsOn"
+extent = 1.0
+message = "PatriarchRaidRewards@paid1024"
+amount = 1024
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "PatriarchRaidRewards@paid1024"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "RaidTask8"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "PatriarchRaidRewards@paid1024"
+
+[[weenie.emote.action]]
+type = "InqQuestBitsOn"
+extent = 1.0
+message = "PatriarchRaidRewards@need1024"
+amount = 56
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "PatriarchRaidRewards@need1024"
+
+[[weenie.emote.action]]
+type = "SetQuestBitsOn"
+extent = 1.0
+message = "PatriarchRaidRewards"
+amount = 1024
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Impressive, for clearing up all of those Raiders I grant you a title."
+
+[[weenie.emote.action]]
+type = "AddCharacterTitle"
+order = 2
+extent = 1.0
+amount = 628
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 3
+extent = 1.0
+message = "You have been awarded the Title \"Warden in the Patriarch Raids\"."
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 4
+extent = 1.0
+message = "RaidTask8"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "PatriarchRaidRewards@need1024"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "RaidTask8"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "RaidTask8"
+
+[[weenie.emote.action]]
+type = "InqQuestBitsOn"
+extent = 1.0
+message = "PatriarchRaidRewards@paid2048"
+amount = 2048
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "PatriarchRaidRewards@paid2048"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "RaidTask9"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "PatriarchRaidRewards@paid2048"
+
+[[weenie.emote.action]]
+type = "InqQuestBitsOn"
+extent = 1.0
+message = "PatriarchRaidKills@need2048"
+amount = 1
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "PatriarchRaidKills@need2048"
+
+[[weenie.emote.action]]
+type = "SetQuestBitsOn"
+extent = 1.0
+message = "PatriarchRaidRewards"
+amount = 2048
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Another of the Patriarch's Champions down? You're a killing machine!"
+
+[[weenie.emote.action]]
+type = "AwardXP"
+order = 2
+extent = 1.0
+amount_64 = 5000000
+hero_xp_64 = 0
+
+[[weenie.emote.action]]
+type = "AddCharacterTitle"
+order = 3
+extent = 1.0
+amount = 630
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 4
+extent = 1.0
+message = "You have been awarded the Title \"Marked by the Patriarchs\"."
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 5
+extent = 1.0
+message = "RaidTask9"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "PatriarchRaidKills@need2048"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "RaidTask9"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "RaidTask9"
+
+[[weenie.emote.action]]
+type = "InqQuestBitsOn"
+extent = 1.0
+message = "PatriarchRaidRewards@paid4096"
+amount = 4096
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "PatriarchRaidRewards@paid4096"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "RaidTask10"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "PatriarchRaidRewards@paid4096"
+
+[[weenie.emote.action]]
+type = "InqQuestBitsOn"
+extent = 1.0
+message = "PatriarchRaidKills@need4096"
+amount = 2
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "PatriarchRaidKills@need4096"
+
+[[weenie.emote.action]]
+type = "SetQuestBitsOn"
+extent = 1.0
+message = "PatriarchRaidRewards"
+amount = 4096
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Another of the Patriarch's Inquisitors down? You're a killing machine!"
+
+[[weenie.emote.action]]
+type = "AwardXP"
+order = 2
+extent = 1.0
+amount_64 = 5000000
+hero_xp_64 = 0
+
+[[weenie.emote.action]]
+type = "AddCharacterTitle"
+order = 3
+extent = 1.0
+amount = 630
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 4
+extent = 1.0
+message = "You have been awarded the Title \"Marked by the Patriarchs\"."
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 5
+extent = 1.0
+message = "RaidTask10"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "PatriarchRaidKills@need4096"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "RaidTask10"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "RaidTask10"
+
+[[weenie.emote.action]]
+type = "InqQuestBitsOn"
+extent = 1.0
+message = "PatriarchRaidRewards@paid64"
+amount = 64
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "PatriarchRaidRewards@paid64"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "RaidTask11"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "PatriarchRaidRewards@paid64"
+
+[[weenie.emote.action]]
+type = "InqQuestBitsOn"
+extent = 1.0
+message = "PatriarchRaidKills@need64"
+amount = 4
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "PatriarchRaidKills@need64"
+
+[[weenie.emote.action]]
+type = "SetQuestBitsOn"
+extent = 1.0
+message = "PatriarchRaidRewards"
+amount = 64
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Excellent work out there in Ayan Baqur! It's not everyone who can kill a Raid Commander."
+
+[[weenie.emote.action]]
+type = "AwardXP"
+order = 2
+extent = 1.0
+amount_64 = 10000000
+hero_xp_64 = 0
+
+[[weenie.emote.action]]
+type = "AddCharacterTitle"
+order = 3
+extent = 1.0
+amount = 640
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 4
+extent = 1.0
+message = "You have been awarded the Title \"Kazyk Ri's Bane\"."
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 5
+extent = 1.0
+message = "RaidTask11"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "PatriarchRaidKills@need64"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "RaidTask11"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "RaidTask11"
+
+[[weenie.emote.action]]
+type = "InqQuestBitsOn"
+extent = 1.0
+message = "PatriarchRaidRewards@paid128"
+amount = 128
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "PatriarchRaidRewards@paid128"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "RaidTask12"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "PatriarchRaidRewards@paid128"
+
+[[weenie.emote.action]]
+type = "InqQuestBitsOn"
+extent = 1.0
+message = "PatriarchRaidKills@need128"
+amount = 8
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "PatriarchRaidKills@need128"
+
+[[weenie.emote.action]]
+type = "SetQuestBitsOn"
+extent = 1.0
+message = "PatriarchRaidRewards"
+amount = 128
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Excellent work out there in Arwic! It's not everyone who can kill a Raid Commander."
+
+[[weenie.emote.action]]
+type = "AwardXP"
+order = 2
+extent = 1.0
+amount_64 = 10000000
+hero_xp_64 = 0
+
+[[weenie.emote.action]]
+type = "AddCharacterTitle"
+order = 3
+extent = 1.0
+amount = 639
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 4
+extent = 1.0
+message = "You have been awarded the Title \"Minik Ra's Bane\"."
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 5
+extent = 1.0
+message = "RaidTask12"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "PatriarchRaidKills@need128"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "RaidTask12"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "RaidTask12"
+
+[[weenie.emote.action]]
+type = "InqQuestBitsOn"
+extent = 1.0
+message = "PatriarchRaidRewards@paid256"
+amount = 256
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "PatriarchRaidRewards@paid256"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "RaidTask13"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "PatriarchRaidRewards@paid256"
+
+[[weenie.emote.action]]
+type = "InqQuestBitsOn"
+extent = 1.0
+message = "PatriarchRaidKills@need256"
+amount = 16
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "PatriarchRaidKills@need256"
+
+[[weenie.emote.action]]
+type = "SetQuestBitsOn"
+extent = 1.0
+message = "PatriarchRaidRewards"
+amount = 256
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Excellent work at the Patriarch Raid in Mayoi! It's not everyone who can kill a Raid Commander."
+
+[[weenie.emote.action]]
+type = "AwardXP"
+order = 2
+extent = 1.0
+amount_64 = 10000000
+hero_xp_64 = 0
+
+[[weenie.emote.action]]
+type = "AddCharacterTitle"
+order = 3
+extent = 1.0
+amount = 641
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 4
+extent = 1.0
+message = "You have been awarded the Title \"Nivinizk's Bane\"."
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 5
+extent = 1.0
+message = "RaidTask13"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "PatriarchRaidKills@need256"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "RaidTask13"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "RaidTask13"
+
+[[weenie.emote.action]]
+type = "InqQuestBitsOn"
+extent = 1.0
+message = "PatriarchRaidRewards@paid8192"
+amount = 8192
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "PatriarchRaidRewards@paid8192"
+
+[[weenie.emote.action]]
+type = "InqQuestBitsOn"
+extent = 1.0
+message = "PatriarchRaidRewards@need8192"
+amount = 448
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "PatriarchRaidRewards@need8192"
+
+[[weenie.emote.action]]
+type = "SetQuestBitsOn"
+extent = 1.0
+message = "PatriarchRaidRewards"
+amount = 8192
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Amazing. You killed all three of the Raid Commanders! You deserve a Title of respect."
+
+[[weenie.emote.action]]
+type = "AddCharacterTitle"
+order = 2
+extent = 1.0
+amount = 629
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 3
+extent = 1.0
+message = "You have been awarded the Title \"Hero of the Patriarch Raids\"."

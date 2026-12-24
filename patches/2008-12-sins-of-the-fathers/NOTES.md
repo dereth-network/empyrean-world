@@ -9,3 +9,8 @@ The patch notes themselves are the original game's text, so they are linked here
 - [The wiki's page for Sins of the Fathers](https://wiki.dereth.network/wiki/Sins_of_the_Fathers)
 - [Announcements](https://wiki.dereth.network/wiki/Announcements_-_2008/12_-_Sins_of_the_Fathers)
 - [Release notes](https://wiki.dereth.network/wiki/Announcements_-_2008/12_-_Sins_of_the_Fathers#Release_Notes)
+
+## T'thuun's Marauders
+
+The scouts have left the twelve places. The raids' events (see October's notes) stay, off, until February 2009, because
+the raids were run once more on the night of 9 January 2009 ([the raids' page](https://wiki.dereth.network/wiki/T'Thuun's_Marauders)).
