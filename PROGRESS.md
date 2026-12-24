@@ -58,6 +58,11 @@ As of 2026-12-21.
 - From Throne of Destiny through Spring 2014, generated treasure uses the
   items and spells available that month. Keeping the older tables until
   Master of Arms is an estimate based on the change of weapon skills.
+- The highest tiers of loot follow the notes and pages. Tier 7 comes in the
+  mana forge and society chests in August 2008, and on creatures in June 2009:
+  those that drop the Pristine Mana Shard, and those of the areas named for it.
+  Tier 8 comes in February 2013. Which creatures of the later areas dropped
+  tier 7 is inferred from the broken keys they drop.
 
 ### Linked placements before Infiltration
 
