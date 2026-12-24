@@ -5,6 +5,9 @@ New quests, as the wiki lists them: Monthly Explorer Society Quests; The Empyrea
 
 Random loot of tiers 6 and 7 can be [Knorr Academy armor](https://wiki.dereth.network/wiki/Knorr_Academy_Armor), as often as at the end of retail (inferred).
 
+Loot makes it from numbers worked back from retail captures of 2017: their burden and protections, which vary from piece to piece. ACE's data has a finished piece of
+each, so all of them had the same. The greaves and pauldrons also had a finished one's value, and have the tassets' (inferred).
+
 The patch notes themselves are the original game's text, so they are linked here, not copied:
 
 - [The wiki's page for Filling in the Blanks](https://wiki.dereth.network/wiki/Filling_in_the_Blanks)

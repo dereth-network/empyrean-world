@@ -7,6 +7,7 @@ New places: Frozen Wight Lair; Wardley's Camp.
 Random loot can be the new [Hood](https://wiki.dereth.network/wiki/Hood), as often as at the end of retail (inferred). From
 tier 6 up it can also be the [Lyceum Hood](https://wiki.dereth.network/wiki/Lyceum_Hood). ACE's loot never makes one, so how
 often it comes and its numbers are from retail captures of 2017, and it stays in loot to the end of retail.
+The Hood's burden, protections and gems are worked back from the same captures, for ACE's data has a finished one.
 
 The patch notes themselves are the original game's text, so they are linked here, not copied:
 

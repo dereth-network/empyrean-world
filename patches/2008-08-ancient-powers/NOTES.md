@@ -8,6 +8,9 @@ Random loot can have level 8 spells and epic cantrips from here, in the new
 tier's chests. Those chests alone have [Olthoi armor](https://wiki.dereth.network/wiki/Olthoi_Armor_(Loot)), its own and
 that of the heritages.
 
+Loot makes the heritages' Olthoi armor from numbers worked back from retail captures of 2017: their burden and protections, which vary from piece to piece, and how many gems they can have. ACE's data has a finished piece of
+each, so all of them had the same.
+
 Weapons of the new tier ask for 400 or 420 (launchers 360 or 375, casters 355 or
 375), and their most damage at each is [the older weapons page's](https://wiki.dereth.network/wiki/Loot/Weapons_Pre2012).
 Attack and defense go to 20%. Four in five ask for the lower (inferred: ACE's
