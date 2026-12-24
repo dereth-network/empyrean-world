@@ -13,8 +13,8 @@ The patch notes themselves are the original game's text, so they are linked here
 ## The wandering vendors
 
 [Spertat the Ursuin Hunter](https://wiki.dereth.network/wiki/Spertat_the_Ursuin_Hunter) is common in the Tiofor woods, two camps to a landblock in places. That is the density of
-January 2003's own spawn map, a little lower: it would put about 780 of these camps in the world, this month's lists about 620.
-The other two vendors, Hasina and Zairente, are rare in both. No spawn map between Launch and January 2003 is known, so how many
+February 2003's spawn map, a little lower: it would put about 800 of these camps in the world, this month's lists about 640.
+The other two vendors, Hasina and Zairente, are rare in both. No spawn map between Launch's and February 2003's is known, so how many
 stood there in 2001 isn't either.
 
 ## The Essence of Artifice

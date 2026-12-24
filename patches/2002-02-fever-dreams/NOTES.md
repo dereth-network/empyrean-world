@@ -12,6 +12,6 @@ The patch notes themselves are the original game's text, so they are linked here
 
 ## The Oak Golems
 
-They come up in the open land from this month, alone and in camps, where January 2003's spawners have them. One list goes
-without them: the Mid South Mountains Ursuin Generator, 330 cells. With them, more than a third of the older spawner's
+They come up in the open land from this month, alone and in camps, where February 2003's spawners have them. One list goes
+without them: the Mid South Mountains Ursuin Generator, 314 cells. With them, more than a third of the older spawner's
 list would be creatures of later months.

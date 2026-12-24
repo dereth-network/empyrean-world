@@ -13,6 +13,5 @@ The patch notes themselves are the original game's text, so they are linked here
 ## The Creature Lords
 
 [The Diamond Lord](https://wiki.dereth.network/wiki/Diamond_Lord), the Dark Inferno, the Forest Lord, the Banderling Leader, the Outcast Lord, the
-Drudge Vagabond and the Red Phyntos Drone are missing. February 2005's spawners have them in the Direlands, on the
-Obsidian Plains, around the first towns and in the central forest. Their numbers are Launch's, so nothing
-dates the lists, and until January 2005 those parts have Launch's.
+Drudge Vagabond and the Red Phyntos Drone are among them. They come up in the open land from this month, where February
+2003's spawners have them: in the Direlands, on the Obsidian Plains, around the first towns and in the central forest.

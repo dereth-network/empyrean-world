@@ -14,6 +14,7 @@ This patch gives the open land its hunting areas by level, over the whole map.
 Before it, the creatures stand where Launch had them, along with what came since.
 The developers' map of the areas is the
 [Monster Level Distribution](https://wiki.dereth.network/wiki/File:ACDM_Redist_Map.jpg).
+Launch's spawners in places the new map leaves out go with it; no source says when they went, so that is inferred.
 What comes later joins in its own month. The creatures' own numbers are not
 changed by this: the letter says they were rebalanced in February and March.
 

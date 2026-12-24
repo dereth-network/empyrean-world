@@ -34,5 +34,5 @@ lists have no spring hides.
 
 ## The Singularity Trove
 
-[The Singularity Trove](https://wiki.dereth.network/wiki/Singularity_Trove) is new, but none stands yet. February 2005's spawners in the Direlands have
-it, but their numbers are Launch's, so nothing dates the lists yet.
+[The Singularity Trove](https://wiki.dereth.network/wiki/Singularity_Trove) is new. It comes up in the open land from this month, where February 2003's
+spawners have it. Its page places it in the Direlands Midlands, the Mid Direlands and the West Direlands.

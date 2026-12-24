@@ -64,6 +64,6 @@ and encounters. The original odds and the rest of the patch need review.
 
 ## The two shadows of the south mountains
 
-The Panumbris Shadow and the Umbris Shadow come up in the open land from this month, where January 2003's spawners have
-them. One list goes without them: the Mid South Mountains Ursuin Generator, 330 cells. With them, more than a third of
+The Panumbris Shadow and the Umbris Shadow come up in the open land from this month, where February 2003's spawners have
+them. One list goes without them: the Mid South Mountains Ursuin Generator, 314 cells. With them, more than a third of
 the older spawner's list would be creatures of later months.

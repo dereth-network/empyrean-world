@@ -33,7 +33,7 @@ nothing of mana.
 
 ## The Hennacin Plant
 
-It grows in the open land from this month, where January 2003's spawners have it. One list goes without it: the Mid
+It grows in the open land from this month, where February 2003's spawners have it. One list goes without it: the Mid
 Central Tumerok Mix Generator, 224 cells. It is a third of that list by itself, so the older spawner would lose too much
 of its own.
 

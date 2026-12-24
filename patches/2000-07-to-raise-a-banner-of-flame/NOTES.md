@@ -38,7 +38,7 @@ The wiki's pages for a few creatures drafted here give a later patch. They stay,
   (7139, 7145) are numbered with the camps of Aerlinthe, which opened this month, and its caldera's generator makes both.
 
 The Ashen Bones (7780, February 2003) and June's Titanium Armoredillo (7083, February 2003) are drafted by their numbers,
-but nothing a player can reach makes them before January 2003.
+but nothing a player can reach makes the Armoredillo before January 2003, or the Bones before February.
 
 ## The Shadow armor
 

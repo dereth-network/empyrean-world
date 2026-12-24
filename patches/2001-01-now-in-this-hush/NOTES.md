@@ -19,6 +19,6 @@ lair's portal.
 
 ## The Steel Chest
 
-[The Steel Chest](https://wiki.dereth.network/wiki/Steel_Chest) is new, and came up at random in the open land. Only camps from July 2001 on have it here.
-February 2005 has it in most parts of the land, but the numbers of those spawners are Launch's, so nothing dates the
-lists yet.
+[The Steel Chest](https://wiki.dereth.network/wiki/Steel_Chest) is new, and came up at random in the open land. Here it only stands with
+Virindi camps, the first of them in July 2001: February 2005's lists don't have it by itself, so nothing says which
+spawners brought it up before.
