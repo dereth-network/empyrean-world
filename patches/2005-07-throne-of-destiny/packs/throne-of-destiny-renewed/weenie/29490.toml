@@ -1,0 +1,155 @@
+[[weenie]]
+class = 29490
+remove_fields = ["did.ClothingBase", "did.WieldedTreasureType", "int.PaletteTemplate"]
+prov = { from = "authored", by = "Dereth Network", note = "inferred: February 2005 holds it unfinished; finished by the month its place opens; its level 81 from its page (https://wiki.dereth.network/wiki/Sir_Coretto)" }
+
+[weenie.int]
+CreatureType = 31
+FriendType = 1
+Gender = 1
+HeritageGroup = 4
+ItemUseable = 32
+Level = 81
+TargetingTactic = 9
+XpOverride = 11500
+
+[weenie.bool]
+Attackable = true
+GravityStatus = true
+
+[weenie.float]
+ArmorModVsAcid = 1.35
+ArmorModVsBludgeon = 1.6
+ArmorModVsCold = 1.35
+ArmorModVsElectric = 1.2
+ArmorModVsFire = 1.35
+ArmorModVsPierce = 1.75
+ArmorModVsSlash = 1.75
+DefaultScale = 1.0
+HealthRate = 0.1
+ManaRate = 1.0
+ResistAcid = 0.6
+ResistCold = 0.6
+ResistElectric = 0.6
+ResistFire = 0.5
+ResistHealthDrain = 0.5
+ResistPierce = 0.4
+ResistSlash = 0.4
+StaminaRate = 3.0
+UseRadius = 3.0
+VisualAwarenessRange = 12.0
+
+[weenie.did]
+CombatTable = 0x30000000
+DeathTreasureType = 0x000001C2
+Icon = 0x06001036
+MotionTable = 0x09000001
+PaletteBase = 0x0400007E
+PhysicsEffectTable = 0x34000004
+Setup = 0x02000001
+SkinPalette = 0x04001B7E
+SoundTable = 0x20000001
+
+[[weenie.emote]]
+category = "Death"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Thank you..."
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.025
+style = 0x8000003C
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000052
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.03
+style = 0x8000003C
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000051
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.05
+style = 0x8000003E
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000051
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.025
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000052
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.03
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000051
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "I would wager my friend Sir Ginazio sent you to find me. Noble of you, but futile. I am no use to anyone. I am... broken. I have discovered things too terrible to bear."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "Please, put me out of my misery. Strike me down so I may die like a true Knight. And when I am dead, take my last testament to Ginazio... So he will know. So they all will know."
+
+[weenie.body_part]
+Head = { d_type = 4, base_armor = 360, armor_vs_slash = 630, armor_vs_pierce = 630, armor_vs_bludgeon = 576, armor_vs_cold = 486, armor_vs_fire = 486, armor_vs_acid = 486, armor_vs_electric = 432, bh = 1, hlf = 0.33, hrf = 0.33, hlb = 0.33, hrb = 0.33 }
+Chest = { d_type = 4, base_armor = 360, armor_vs_slash = 630, armor_vs_pierce = 630, armor_vs_bludgeon = 576, armor_vs_cold = 486, armor_vs_fire = 486, armor_vs_acid = 486, armor_vs_electric = 432, bh = 2, hlf = 0.44, mlf = 0.17, hrf = 0.44, mrf = 0.17, hlb = 0.44, mlb = 0.17, hrb = 0.44, mrb = 0.17 }
+Abdomen = { d_type = 4, base_armor = 360, armor_vs_slash = 630, armor_vs_pierce = 630, armor_vs_bludgeon = 576, armor_vs_cold = 486, armor_vs_fire = 486, armor_vs_acid = 486, armor_vs_electric = 432, bh = 3, mlf = 0.17, mrf = 0.17, mlb = 0.17, mrb = 0.17 }
+UpperArm = { d_type = 4, base_armor = 360, armor_vs_slash = 630, armor_vs_pierce = 630, armor_vs_bludgeon = 576, armor_vs_cold = 486, armor_vs_fire = 486, armor_vs_acid = 486, armor_vs_electric = 432, bh = 1, hlf = 0.23, mlf = 0.03, hrf = 0.23, mrf = 0.03, hlb = 0.23, mlb = 0.03, hrb = 0.23, mrb = 0.03 }
+LowerArm = { d_type = 4, base_armor = 360, armor_vs_slash = 630, armor_vs_pierce = 630, armor_vs_bludgeon = 576, armor_vs_cold = 486, armor_vs_fire = 486, armor_vs_acid = 486, armor_vs_electric = 432, bh = 2, mlf = 0.3, mrf = 0.3, mlb = 0.3, mrb = 0.3 }
+Hand = { d_type = 4, d_val = 95, d_var = 0.4, base_armor = 360, armor_vs_slash = 630, armor_vs_pierce = 630, armor_vs_bludgeon = 576, armor_vs_cold = 486, armor_vs_fire = 486, armor_vs_acid = 486, armor_vs_electric = 432, bh = 2, mlf = 0.2, mrf = 0.2, mlb = 0.2, mrb = 0.2 }
+UpperLeg = { d_type = 4, base_armor = 360, armor_vs_slash = 630, armor_vs_pierce = 630, armor_vs_bludgeon = 576, armor_vs_cold = 486, armor_vs_fire = 486, armor_vs_acid = 486, armor_vs_electric = 432, bh = 3, mlf = 0.13, llf = 0.18, mrf = 0.13, lrf = 0.18, mlb = 0.13, llb = 0.18, mrb = 0.13, lrb = 0.18 }
+LowerLeg = { d_type = 4, base_armor = 360, armor_vs_slash = 630, armor_vs_pierce = 630, armor_vs_bludgeon = 576, armor_vs_cold = 486, armor_vs_fire = 486, armor_vs_acid = 486, armor_vs_electric = 432, bh = 3, llf = 0.6, lrf = 0.6, llb = 0.6, lrb = 0.6 }
+Foot = { d_type = 4, d_val = 95, d_var = 0.4, base_armor = 360, armor_vs_slash = 630, armor_vs_pierce = 630, armor_vs_bludgeon = 576, armor_vs_cold = 486, armor_vs_fire = 486, armor_vs_acid = 486, armor_vs_electric = 432, bh = 3, llf = 0.22, lrf = 0.22, llb = 0.22, lrb = 0.22 }
+
+[weenie.attribute]
+Strength = { init_level = 210 }
+Endurance = { init_level = 100 }
+Quickness = { init_level = 210 }
+Coordination = { init_level = 210 }
+Focus = { init_level = 30 }
+Self = { init_level = 80 }
+
+[weenie.vital]
+MaxHealth = { init_level = 130, current_level = 180 }
+MaxStamina = { init_level = 110, current_level = 210 }
+MaxMana = { current_level = 80 }
