@@ -5,7 +5,8 @@ New quests, as the wiki lists them: Society Armor; Land Control.
 New places: Ancient Cloister; Celestial Hand Stronghold; Corrupted Catacombs; Eldrytch Web Stronghold; and 14 more.
 
 Random loot can have level 8 spells and epic cantrips from here, in the new
-tier's chests.
+tier's chests. Those chests alone have [Olthoi armor](https://wiki.dereth.network/wiki/Olthoi_Armor_(Loot)), its own and
+that of the heritages.
 
 Weapons of the new tier ask for 400 or 420 (launchers 360 or 375, casters 355 or
 375), and their most damage at each is [the older weapons page's](https://wiki.dereth.network/wiki/Loot/Weapons_Pre2012).

@@ -77,6 +77,10 @@ As of 2026-12-21.
   shares the developers described: a chest's ask for 400 or 420 from August 2008,
   a creature's for 370 to 420 from June 2009, when creatures alone drop daggers
   and swords that take a hilt. The exact rates are inferred.
+- Later months add to loot what their notes name: two-handed weapons and trinkets
+  in October 2009, Haebrean, Knorr Academy and Sedgemail armor, over-robes, cloaks
+  and the Hood. They come as often as at the end of retail, but for two-handed
+  weapons, which are as likely as an axe (inferred).
 
 ### Linked placements before Infiltration
 

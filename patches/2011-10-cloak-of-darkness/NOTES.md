@@ -3,6 +3,9 @@
 The update of October 2011. It went live on 2011-10-11.
 New quests, as the wiki lists them: Stop the Rebuilding; Gurog Parts.
 
+Random loot of every tier can be a [cloak](https://wiki.dereth.network/wiki/Cloaks). From tier 3 it can be an
+[over-robe](https://wiki.dereth.network/wiki/Over-robes), and the Empyrean one from tier 6, as often as at the end of retail (inferred).
+
 The patch notes themselves are the original game's text, so they are linked here, not copied:
 
 - [The wiki's page for Cloak of Darkness](https://wiki.dereth.network/wiki/Cloak_of_Darkness)
