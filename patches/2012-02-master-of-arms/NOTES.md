@@ -25,6 +25,11 @@ merged weapon skills. How much loot drops changes with them (inferred: no source
 dates it). The Stiletto and the Lancet strike twice from here. The daggers and
 swords that took a hilt no longer drop, and players keep theirs.
 
+The Epee and the Hand Wraps start from the burden of retail captures of 2017, where ACE's data has another burden. That they
+weighed so from the start is inferred. The Club keeps
+the 350 it has had since Launch: its page says 675 from this month, but every
+shop recorded in 2017 has it at 350.
+
 The first Shadowfire Isparian melee weapons change damage, attack and defense as
 their pages say, such as [the Sword's](https://wiki.dereth.network/wiki/Shadowfire_Isparian_Sword), and need no skill to activate.
 

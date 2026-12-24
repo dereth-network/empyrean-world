@@ -11,6 +11,10 @@ axe (inferred). Their most damage at each wield is
 than the rest until March 2012. The spells of the skill come on what can have the
 other weapon skills'.
 
+The Quadrelle, Tetsubo, Corsesca, Assagai, Magari Yari, Pike, Great Star Mace
+and Khanda-handled Mace start from the burden of retail captures of 2017, where ACE's data has another burden. That they
+weighed so from the start is inferred.
+
 Trinkets join it too, at the end of retail's rate (inferred).
 
 The [Glyph of Gearcrafting](https://wiki.dereth.network/wiki/Glyph_of_Gearcrafting) comes with
