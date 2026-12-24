@@ -3,7 +3,7 @@ class = 51592
 class_name = "ace51592-virindidelegate"
 type = "Creature"
 last_modified = "2022-08-22 03:09:27"
-prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: new this month and called Vision of Horror until August, by the page: https://wiki.dereth.network/wiki/Vision_of_Horror_(Seed_of_Power)" }
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: pays in Legendary Tokens until September 2013 (https://wiki.dereth.network/wiki/Seed_of_Power)" }
 
 [weenie.int]
 ItemType = 16
@@ -135,11 +135,8 @@ type = "Give"
 order = 9
 extent = 1.0
 destination_type = 0
-weenie_class_id = 48746
-stack_size = 1
-palette = 0
-shade = 0.0
-try_to_bond = false
+weenie_class_id = 48918
+stack_size = 5
 
 [[weenie.emote.action]]
 type = "Give"
@@ -153,19 +150,8 @@ shade = 0.0
 try_to_bond = false
 
 [[weenie.emote.action]]
-type = "Give"
-order = 11
-extent = 1.0
-destination_type = 0
-weenie_class_id = 20630
-stack_size = 1
-palette = 0
-shade = 0.0
-try_to_bond = false
-
-[[weenie.emote.action]]
 type = "Goto"
-order = 12
+order = 11
 extent = 1.0
 message = "checkAll"
 
@@ -237,11 +223,8 @@ type = "Give"
 order = 9
 extent = 1.0
 destination_type = 0
-weenie_class_id = 48746
-stack_size = 1
-palette = 0
-shade = 0.0
-try_to_bond = false
+weenie_class_id = 48918
+stack_size = 5
 
 [[weenie.emote.action]]
 type = "Give"
@@ -255,19 +238,8 @@ shade = 0.0
 try_to_bond = false
 
 [[weenie.emote.action]]
-type = "Give"
-order = 11
-extent = 1.0
-destination_type = 0
-weenie_class_id = 20630
-stack_size = 1
-palette = 0
-shade = 0.0
-try_to_bond = false
-
-[[weenie.emote.action]]
 type = "Goto"
-order = 12
+order = 11
 extent = 1.0
 message = "checkAll"
 
@@ -339,11 +311,8 @@ type = "Give"
 order = 9
 extent = 1.0
 destination_type = 0
-weenie_class_id = 48746
-stack_size = 1
-palette = 0
-shade = 0.0
-try_to_bond = false
+weenie_class_id = 48918
+stack_size = 5
 
 [[weenie.emote.action]]
 type = "Give"
@@ -357,19 +326,8 @@ shade = 0.0
 try_to_bond = false
 
 [[weenie.emote.action]]
-type = "Give"
-order = 11
-extent = 1.0
-destination_type = 0
-weenie_class_id = 20630
-stack_size = 1
-palette = 0
-shade = 0.0
-try_to_bond = false
-
-[[weenie.emote.action]]
 type = "Goto"
-order = 12
+order = 11
 extent = 1.0
 message = "checkAll"
 
@@ -488,26 +446,12 @@ type = "Give"
 order = 5
 extent = 1.0
 destination_type = 0
-weenie_class_id = 48746
-stack_size = 1
-palette = 0
-shade = 0.0
-try_to_bond = false
-
-[[weenie.emote.action]]
-type = "Give"
-order = 6
-extent = 1.0
-destination_type = 0
-weenie_class_id = 20630
-stack_size = 4
-palette = 0
-shade = 0.0
-try_to_bond = false
+weenie_class_id = 48918
+stack_size = 5
 
 [[weenie.emote.action]]
 type = "InqQuestBitsOn"
-order = 7
+order = 6
 extent = 1.0
 message = "LegendaryQuestsB@8"
 amount = 65536
@@ -601,19 +545,25 @@ quest = "LightningCloud_0713"
 [[weenie.emote.action]]
 type = "Tell"
 extent = 1.0
-message = "Greetings. With the Curator banished to the furthest regions of portalspace, this land will be free of that demented and twisted vision of enlightenment."
+message = "Greetings. The Council was wise in their banishment of the Curator of Torment, but a worthy ally was lost due to the Curator's trickery and deception."
 
 [[weenie.emote.action]]
 type = "Tell"
 order = 1
 extent = 1.0
-message = "The Council is extremely concerned about a powerful energy rippling through the Obsidian Plains region of the Direlands, the force of which is unlike anything Dereth has seen before."
+message = "It is unfortunate that our discovery was presented to the Council too late to save the Reaver from an unjustified fate. We must not let the loss be in vain."
 
 [[weenie.emote.action]]
 type = "Tell"
 order = 2
 extent = 1.0
-message = "Venture nearby into the center of the Obsidian Plains and discover what the cause is. Time is of the essence, we must hurry."
+message = "A region inside of the Obsidian Plains is boiling with a powerful energy unlike anything Dereth has seen before. The Council is deeply concerned and requests your assistance once again."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+extent = 1.0
+message = "Journey nearby, to the center of the Obsidian Plains and find the cause. There is no time to lose, you must make haste."
 
 [[weenie.emote]]
 category = "GotoSet"
@@ -624,3 +574,47 @@ quest = "checkAll"
 type = "InqQuest"
 extent = 1.0
 message = "Seed1_0713"
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 48918
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqOwnsItems"
+order = 1
+extent = 1.0
+message = "OwnsItem-48918"
+destination_type = 0
+weenie_class_id = 48918
+stack_size = 20
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "OwnsItem-48918"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "I see you've proven your abilities to us in the past. Accept this key as a reward for your services."
+
+[[weenie.emote.action]]
+type = "TakeItems"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 48918
+stack_size = 20
+
+[[weenie.emote.action]]
+type = "Give"
+order = 2
+extent = 1.0
+destination_type = 0
+weenie_class_id = 48746
+stack_size = 1

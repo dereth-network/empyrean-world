@@ -1,6 +1,6 @@
 [[weenie]]
 class = 29769
-prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "inferred: changed in place; what its lists name comes" }
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "inferred: changed in place; what its lists name comes; the title without a token since May 2008 (https://wiki.dereth.network/wiki/Clutch_of_Kings)" }
 
 [[weenie.emote]]
 category = "HeartBeat"
@@ -408,7 +408,7 @@ weenie_class_id = 30259
 [[weenie.emote.action]]
 type = "Tell"
 extent = 1.0
-message = "Though disgusting, this flesh can easily be sewn. I have offered my services to create a flag that you can fly to show your victory over the Burun Kings. I will also offer you a title token. Should you return the title token to me you will be named Kingslayer!"
+message = "Though disgusting, this flesh can easily be sewn. I have offered my services to create a flag that you can fly to show your victory over the Burun Kings."
 
 [[weenie.emote.action]]
 type = "Give"
@@ -422,15 +422,15 @@ shade = 0.0
 try_to_bond = false
 
 [[weenie.emote.action]]
-type = "Give"
+type = "AddCharacterTitle"
 order = 2
 extent = 1.0
-destination_type = 0
-weenie_class_id = 29806
-stack_size = 1
-palette = 0
-shade = 0.0
-try_to_bond = false
+amount = 81
+
+[[weenie.emote.action]]
+type = "LocalBroadcast"
+order = 3
+message = "Guard Devon announces, \"Let it be known that %s has faced and defeated all six of the Burun Kings! Let it be known that from this day forth %s shall be known as Kingslayer! Huzzah! Huzzah! Huzzah!\""
 
 [[weenie.emote]]
 category = "Use"

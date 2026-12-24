@@ -1,0 +1,275 @@
+[[weenie]]
+class = 72670
+class_name = "ace72670-darviss"
+type = "Creature"
+last_modified = "2022-08-22 03:09:27"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: put in the last room by this patch; 9,000 luminance and 250 million experience until August (https://wiki.dereth.network/wiki/Ninja_Academy)" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 77
+PaletteTemplate = 39
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+Level = 275
+PhysicsState = 6292504
+RadarBlipColor = 8
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+DamageRating = 30
+DamageResistRating = 30
+CritDamageRating = 30
+CritDamageResistRating = 30
+
+[weenie.bool]
+Stuck = true
+Attackable = false
+
+[weenie.float]
+Shade = 0.333
+UseRadius = 3.0
+
+[weenie.string]
+Name = "Darviss"
+Template = "Recruiter of Souls"
+
+[weenie.did]
+Setup = 0x02001B87
+MotionTable = 0x09000001
+SoundTable = 0x20000001
+PaletteBase = 0x0400007E
+ClothingBase = 0x1000083B
+Icon = 0x060016C4
+
+[weenie.attribute]
+Strength = { init_level = 250 }
+Endurance = { init_level = 270 }
+Quickness = { init_level = 280 }
+Coordination = { init_level = 200 }
+Focus = { init_level = 220 }
+Self = { init_level = 220 }
+
+[weenie.vital]
+MaxHealth = { init_level = 14275, current_level = 14410 }
+MaxStamina = { init_level = 15210, current_level = 15480 }
+MaxMana = { init_level = 11175, current_level = 11395 }
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 72637
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "NinjaAcademyFinished_0812@4"
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 1
+extent = 1.0
+message = "NinjaAcademyFinished_0812@3"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "NinjaAcademyFinished_0812@3"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "Timer"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "NinjaAcademyStarted_0812@3"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You must present the blade to me to pass the test."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "NinjaAcademyFinished_0812@4"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "Timer"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "NinjaAcademyStarted_0812@4"
+
+[[weenie.emote.action]]
+type = "InqOwnsItems"
+extent = 1.0
+message = "OwnsItem-72637_2"
+destination_type = 0
+weenie_class_id = 72637
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "NinjaAcademyFinished_0812@3"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "NinjaAcademyStarted_0812@3"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "NinjaAcademyStarted_0812@3"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You must speak to me outside to start the trial again."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "NinjaAcademyFinished_0812@4"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "NinjaAcademyStarted_0812@4"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "LegendaryQuestsB@4"
+
+[[weenie.emote.action]]
+type = "SetQuestBitsOn"
+extent = 1.0
+message = "LegendaryQuestsB"
+amount = 262144
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 1
+extent = 1.0
+message = "LegendaryQuestCounter_0913"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "NinjaAcademyStarted_0812@4"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You must speak to me outside to start the trial again."
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "OwnsItem-72637_2"
+
+[[weenie.emote.action]]
+type = "TakeItems"
+extent = 1.0
+destination_type = 0
+weenie_class_id = 72637
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 1
+extent = 1.0
+message = "NinjaAcademyFinished_0812"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 2
+extent = 1.0
+message = "NinjaAcademyStarted_0812"
+
+[[weenie.emote.action]]
+type = "AwardNoShareXP"
+order = 3
+extent = 1.0
+amount_64 = 250000000
+hero_xp_64 = 0
+
+[[weenie.emote.action]]
+type = "AwardLuminance"
+order = 4
+extent = 1.0
+amount_64 = 9000
+
+[[weenie.emote.action]]
+type = "Give"
+order = 5
+extent = 1.0
+destination_type = 0
+weenie_class_id = 20630
+stack_size = 9
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 6
+extent = 1.0
+message = "Darviss takes the sword from your hand."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 7
+extent = 1.0
+message = "Well done. Many have tried, and many have failed. This deed will show Hoshino Kei you may be worthy when the time comes."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 8
+extent = 1.0
+message = "Do not let this victory swell your ego. Continue to wreak havoc on your enemies throughout this land and one day she may come for you."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 9
+extent = 1.0
+message = "I have nothing more for you at this time. If you seek further tasks find Kousha, they may have more work for you."
+
+[[weenie.emote.action]]
+type = "InqQuestBitsOn"
+order = 10
+extent = 1.0
+message = "LegendaryQuestsB@4"
+amount = 262144
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "Timer"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "I have nothing more for you at this time. If you seek further tasks find Kousha, they may have more work for you."

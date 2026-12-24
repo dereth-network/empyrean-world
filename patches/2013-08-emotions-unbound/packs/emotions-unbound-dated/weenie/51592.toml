@@ -1,7 +1,7 @@
 [[weenie]]
 class = 51592
 remove_fields = ["string.Template"]
-prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "inferred: a Virindi Delegate stands here with other words from this month, by the pages: https://wiki.dereth.network/wiki/Virindi_Delegate" }
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: pays in Legendary Tokens until September 2013 (https://wiki.dereth.network/wiki/Seed_of_Power)" }
 
 [weenie.string]
 Name = "Virindi Delegate"
@@ -77,11 +77,8 @@ type = "Give"
 order = 9
 extent = 1.0
 destination_type = 0
-weenie_class_id = 48746
-stack_size = 1
-palette = 0
-shade = 0.0
-try_to_bond = false
+weenie_class_id = 48918
+stack_size = 5
 
 [[weenie.emote.action]]
 type = "Give"
@@ -95,19 +92,8 @@ shade = 0.0
 try_to_bond = false
 
 [[weenie.emote.action]]
-type = "Give"
-order = 11
-extent = 1.0
-destination_type = 0
-weenie_class_id = 20630
-stack_size = 1
-palette = 0
-shade = 0.0
-try_to_bond = false
-
-[[weenie.emote.action]]
 type = "Goto"
-order = 12
+order = 11
 extent = 1.0
 message = "checkAll"
 
@@ -179,11 +165,8 @@ type = "Give"
 order = 9
 extent = 1.0
 destination_type = 0
-weenie_class_id = 48746
-stack_size = 1
-palette = 0
-shade = 0.0
-try_to_bond = false
+weenie_class_id = 48918
+stack_size = 5
 
 [[weenie.emote.action]]
 type = "Give"
@@ -197,19 +180,8 @@ shade = 0.0
 try_to_bond = false
 
 [[weenie.emote.action]]
-type = "Give"
-order = 11
-extent = 1.0
-destination_type = 0
-weenie_class_id = 20630
-stack_size = 1
-palette = 0
-shade = 0.0
-try_to_bond = false
-
-[[weenie.emote.action]]
 type = "Goto"
-order = 12
+order = 11
 extent = 1.0
 message = "checkAll"
 
@@ -281,11 +253,8 @@ type = "Give"
 order = 9
 extent = 1.0
 destination_type = 0
-weenie_class_id = 48746
-stack_size = 1
-palette = 0
-shade = 0.0
-try_to_bond = false
+weenie_class_id = 48918
+stack_size = 5
 
 [[weenie.emote.action]]
 type = "Give"
@@ -299,19 +268,8 @@ shade = 0.0
 try_to_bond = false
 
 [[weenie.emote.action]]
-type = "Give"
-order = 11
-extent = 1.0
-destination_type = 0
-weenie_class_id = 20630
-stack_size = 1
-palette = 0
-shade = 0.0
-try_to_bond = false
-
-[[weenie.emote.action]]
 type = "Goto"
-order = 12
+order = 11
 extent = 1.0
 message = "checkAll"
 
@@ -430,26 +388,12 @@ type = "Give"
 order = 5
 extent = 1.0
 destination_type = 0
-weenie_class_id = 48746
-stack_size = 1
-palette = 0
-shade = 0.0
-try_to_bond = false
-
-[[weenie.emote.action]]
-type = "Give"
-order = 6
-extent = 1.0
-destination_type = 0
-weenie_class_id = 20630
-stack_size = 4
-palette = 0
-shade = 0.0
-try_to_bond = false
+weenie_class_id = 48918
+stack_size = 5
 
 [[weenie.emote.action]]
 type = "InqQuestBitsOn"
-order = 7
+order = 6
 extent = 1.0
 message = "LegendaryQuestsB@8"
 amount = 65536
@@ -566,3 +510,47 @@ quest = "checkAll"
 type = "InqQuest"
 extent = 1.0
 message = "Seed1_0713"
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 48918
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqOwnsItems"
+order = 1
+extent = 1.0
+message = "OwnsItem-48918"
+destination_type = 0
+weenie_class_id = 48918
+stack_size = 20
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "OwnsItem-48918"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "I see you've proven your abilities to us in the past. Accept this key as a reward for your services."
+
+[[weenie.emote.action]]
+type = "TakeItems"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 48918
+stack_size = 20
+
+[[weenie.emote.action]]
+type = "Give"
+order = 2
+extent = 1.0
+destination_type = 0
+weenie_class_id = 48746
+stack_size = 1

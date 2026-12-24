@@ -3,7 +3,7 @@ class = 41177
 class_name = "ace41177-avarin"
 type = "Creature"
 last_modified = "2022-08-22 03:09:27"
-prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/Reclamation)" }
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/Reclamation); an additional bounty, a Mana Forge Key, once all four tasks are done, which ACE's data lacks (https://wiki.dereth.network/wiki/Moarsmen_Jailbreak)" }
 
 [weenie.int]
 ItemType = 16
@@ -391,6 +391,12 @@ delay = 0.5
 extent = 1.0
 message = "You may complete this quest again in %tqt."
 
+[[weenie.emote.action]]
+type = "Goto"
+order = 2
+extent = 1.0
+message = "AdditionalBounty"
+
 [[weenie.emote]]
 category = "QuestSuccess"
 probability = 1.0
@@ -435,6 +441,12 @@ type = "AwardLuminance"
 order = 4
 extent = 1.0
 amount_64 = 1500
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 5
+extent = 1.0
+message = "AdditionalBounty"
 
 [[weenie.emote]]
 category = "QuestFailure"
@@ -695,3 +707,99 @@ quest = "LargeVerdantMoarsman"
 type = "InqQuest"
 extent = 1.0
 message = "FreebooterKillTaskBoss3Wait0809"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "AdditionalBounty"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "FreebooterKillTaskWait0809@All"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "FreebooterKillTaskWait0809@All"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "FreebooterKillTaskBoss1Wait0809@All"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "FreebooterKillTaskBoss1Wait0809@All"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "FreebooterKillTaskBoss2Wait0809@All"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "FreebooterKillTaskBoss2Wait0809@All"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "FreebooterKillTaskBoss3Wait0809@All"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "FreebooterKillTaskBoss3Wait0809@All"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "FreebooterKillTaskAllWait0809"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "FreebooterKillTaskAllWait0809"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "I've paid you the additional bounty too recently. I am not authorized to pay it again yet."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+extent = 1.0
+message = "You may complete this quest again in %tqt."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "FreebooterKillTaskAllWait0809"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+extent = 1.0
+message = "FreebooterKillTaskAllWait0809"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "For putting down the three bosses and culling the population I have an additional bounty to pay you."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 2
+extent = 1.0
+destination_type = 0
+weenie_class_id = 38456
+stack_size = 1
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+extent = 1.0
+message = "I'm authorized to pay this bounty again in another week's time."

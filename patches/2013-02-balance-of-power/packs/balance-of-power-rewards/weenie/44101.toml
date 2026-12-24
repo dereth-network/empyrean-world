@@ -1,0 +1,437 @@
+[[weenie]]
+class = 44101
+prov = { from = "authored", by = "Dereth Network", note = "dated: no key here from this patch, by the page; inferred: the walk names only the last one (https://wiki.dereth.network/wiki/Slave_Master_Quest)" }
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+order = 1
+extent = 1.0
+message = "Level_180-999"
+min = 180
+max = 999
+stat = 25
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "NeftetFreeHatsheputWait"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Thank you for defeating the Slave Master. Maybe this will be the beginning of peace for our people."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "You must wait %tqt before completing this quest again."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "NeftetTempleFlagComplete"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "We have figured out a way into the temple at last."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "There is no telling what awaits in there. Proceed with extreme caution."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "FindMumiyahDeviceWait"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "We have discovered some caves at the western cliffs. I am hoping that there may be something useful in those caves that will allow us to better understand the device or even show us how to disable it."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "If you do discover something that may allow you to disable it do not waste time coming back here. Instead disable the device immediately."
+
+[[weenie.emote.action]]
+type = "InqOwnsItems"
+order = 2
+extent = 1.0
+message = "OwnsItem-71395"
+destination_type = 0
+weenie_class_id = 71395
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "FindMumiyahDeviceStart"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "The device has been discovered? Excellent. Now I must discover a way to disable it."
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 1
+extent = 1.0
+message = "FindMumiyahDeviceWait"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 2
+extent = 1.0
+message = "FindMumiyahDeviceStart"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 3
+extent = 1.0
+message = "SandCaveFlagComplete"
+
+[[weenie.emote.action]]
+type = "AwardNoShareXP"
+order = 4
+extent = 1.0
+amount_64 = 160000000
+hero_xp_64 = 0
+
+[[weenie.emote.action]]
+type = "AwardLuminance"
+order = 5
+extent = 1.0
+amount_64 = 10000
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "NeftetFreeHatsheputWait"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "NeftetTempleFlagComplete"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "NeftetTempleFlagComplete"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "FindMumiyahDeviceWait"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "FindMumiyahDeviceWait"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "FindMumiyahDeviceStart"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "FindMumiyahDeviceStart"
+
+[[weenie.emote.action]]
+type = "InqOwnsItems"
+extent = 1.0
+message = "OwnsItem-71395_2"
+destination_type = 0
+weenie_class_id = 71395
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "Level_180-999"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "NeftetFreeHatsheputWait"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "OwnsItem-71395_2"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "FindDevice"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "OwnsItem-44128_2"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "FindDevice"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "OwnsItem-44126_2"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "FindDevice"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "OwnsItem-44125_2"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "FindDevice"
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "OwnsItem-71395"
+
+[[weenie.emote.action]]
+type = "InqOwnsItems"
+extent = 1.0
+message = "OwnsItem-44128"
+destination_type = 0
+weenie_class_id = 44128
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "OwnsItem-44128"
+
+[[weenie.emote.action]]
+type = "InqOwnsItems"
+extent = 1.0
+message = "OwnsItem-44126"
+destination_type = 0
+weenie_class_id = 44126
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "OwnsItem-44126"
+
+[[weenie.emote.action]]
+type = "InqOwnsItems"
+extent = 1.0
+message = "OwnsItem-44125"
+destination_type = 0
+weenie_class_id = 44125
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "OwnsItem-44125"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "GiveRod"
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "OwnsItem-71395_2"
+
+[[weenie.emote.action]]
+type = "InqOwnsItems"
+extent = 1.0
+message = "OwnsItem-44128_2"
+destination_type = 0
+weenie_class_id = 44128
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "OwnsItem-44128_2"
+
+[[weenie.emote.action]]
+type = "InqOwnsItems"
+extent = 1.0
+message = "OwnsItem-44126_2"
+destination_type = 0
+weenie_class_id = 44126
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "OwnsItem-44126_2"
+
+[[weenie.emote.action]]
+type = "InqOwnsItems"
+extent = 1.0
+message = "OwnsItem-44125_2"
+destination_type = 0
+weenie_class_id = 44125
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "OwnsItem-44125_2"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "The Sand Kings took control of our temple and began enslaving our people inside. Those of us who have managed to stay out of their grasp have not been able to gain access. Our hopes of freeing them have slowly turned to despair."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "My research has led me to believe that the Mumiyah have a hidden device somewhere in these cliffs that is blocking our entry."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "I have been working on a Scrying Rod which may allow us to discover the device in hopes of figuring out a way to disable it. Unfortunately, I have yet to be able to locate their device as I fear they move it regularly."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+extent = 1.0
+message = "Please, take this Scrying Rod and see if you can find that device and hopefully bring us one step closer to our freedom."
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 4
+extent = 1.0
+message = "GiveRod"
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "Level_180-999"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You do not meet the requirements to assist me, return when you have grown in power."
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "FindDevice"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Research on my end is going slow for discovering the device. Unfortunatly."
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.25
+quest = "GiveRod"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+destination_type = 0
+weenie_class_id = 71395
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.5
+quest = "GiveRod"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+destination_type = 0
+weenie_class_id = 44128
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.75
+quest = "GiveRod"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+destination_type = 0
+weenie_class_id = 44126
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "GiveRod"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+destination_type = 0
+weenie_class_id = 44125
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false

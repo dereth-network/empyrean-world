@@ -1,0 +1,133 @@
+[[weenie]]
+class = 38600
+prov = { from = "authored", by = "Dereth Network", note = "dated: pays luminance from this patch (https://wiki.dereth.network/wiki/Society_Quests)" }
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 1
+extent = 1.0
+message = "TaskDIDeliveryWait"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TaskDIDeliveryWait"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "It's too soon. The Deep would surely catch on that you do not mean it well. Be patient, and return to me in a bit."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TaskDIDelivery"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+extent = 1.0
+message = "TaskDIDeliveryWait"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 1
+extent = 1.0
+message = "TaskDIDelivery"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "Well done...and sorry about the little trip. This should set back those who would support the Deep a little, cause a little confusion. We can't hope to damage the Deep permanently in such a fashion, but every little bit of chaos helps."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 3
+extent = 1.0
+destination_type = 0
+weenie_class_id = 38230
+stack_size = 10
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "AwardNoShareXP"
+order = 4
+extent = 1.0
+amount_64 = 10000000
+hero_xp_64 = 0
+
+[[weenie.emote.action]]
+type = "AwardLuminance"
+order = 5
+extent = 1.0
+amount_64 = 1000
+
+[[weenie.emote.action]]
+type = "Give"
+order = 6
+extent = 1.0
+destination_type = 0
+weenie_class_id = 38236
+stack_size = 4
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "TaskDIDeliveryWait"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "TaskDIDelivery"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "TaskDIDelivery"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+destination_type = 0
+weenie_class_id = 38612
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Would you like to help me with a task? I assure you, your aid will be rewarded."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "You are probably familiar with the...thing...which exists in the cave on the Dark Isle. Some call it 'The Deep' and pay it homage by slaying its enemies. It has shared enemies with us, but there is more to it than meets the eye."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+extent = 1.0
+message = "It is actually one of the Dark Falatacot Old Gods - I will not name it, but suffice it to say that it uses us toward its own ends."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 4
+extent = 1.0
+message = "It is in our interests to set it back a little. I have a specially prepared Dark Remoran fin which will hurt the Deep - just a little, but enough to interfere with its plans elsewhere, perhaps. Trust me when I say that this will help us - it just may not be evident how. Come back here when you are done and I will reward you."

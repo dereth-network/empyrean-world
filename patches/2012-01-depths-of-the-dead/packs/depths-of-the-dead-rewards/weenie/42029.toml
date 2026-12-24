@@ -1,0 +1,151 @@
+[[weenie]]
+class = 42029
+prov = { from = "authored", by = "Dereth Network", note = "dated: pays luminance from this patch (https://wiki.dereth.network/wiki/Noble_Remains_Kill_Task)" }
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.042
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Say"
+extent = 20.0
+message = "I still remember when joy could be found in these halls."
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 1
+extent = 1.0
+message = "MhoireSignetRingsWait"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "MhoireSignetRingsWait"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Your collection of Mhoire signet rings has eased the torment of the spirits here. I thank you."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+extent = 1.0
+message = "You must wait %tqt before repeating this task."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "MhoireSignetRingsWait"
+
+[[weenie.emote.action]]
+type = "InqOwnsItems"
+extent = 1.0
+message = "OwnsItem-42039"
+destination_type = 0
+weenie_class_id = 42039
+stack_size = 10
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "OwnsItem-42039"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "I see that you have recovered 10 signet rings of House Mhoire."
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 1
+extent = 1.0
+message = "MhoireSignetRingsWait"
+
+[[weenie.emote.action]]
+type = "TakeItems"
+order = 2
+extent = 1.0
+destination_type = 0
+weenie_class_id = 42039
+stack_size = 10
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+extent = 1.0
+message = "Thank you, champion. the spirits that own these cursed rings will be allowed to rest peacefully for a time. Allow me to reward you."
+
+[[weenie.emote.action]]
+type = "AwardNoShareXP"
+order = 4
+extent = 1.0
+amount_64 = 25000000
+hero_xp_64 = 0
+
+[[weenie.emote.action]]
+type = "AwardLuminance"
+order = 5
+extent = 1.0
+amount_64 = 5000
+
+[[weenie.emote.action]]
+type = "Give"
+order = 6
+extent = 1.0
+destination_type = 0
+weenie_class_id = 35383
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "OwnsItem-42039"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "In life I was a knight of House Mhoire."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "In ancient days, nobles of House Mhoire were bestowed signet rings by Lord and Lady Mhoire to signify their nobility."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "Many spirits were cursed so these rings would be lost in life and death. These spirits roam these halls forever restless."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+extent = 1.0
+message = "These rings lay among the remains of nobles long dead, their bones strewn about the halls of Castle Mhoire."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 4
+extent = 1.0
+message = "Destroy these corrupted remains and gather 10 signet rings from the bones. Return them to me and I will reward you."

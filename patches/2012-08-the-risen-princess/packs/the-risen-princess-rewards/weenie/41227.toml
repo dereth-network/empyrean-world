@@ -1,0 +1,185 @@
+[[weenie]]
+class = 41227
+prov = { from = "authored", by = "Dereth Network", note = "dated: pays luminance from this patch (https://wiki.dereth.network/wiki/Unleash_the_Gearknights)" }
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 41226
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "A most interesting find! From what you tell me, the Apostates were ambushing these clockwork soldiers, Gear Knights as you call them, and harvesting their Aetherium for their own purposes. And to use Simulacra to do it, so the Gear Knights blamed us Isparians for it..."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "Whatever else they are, these Apostates are very clever."
+
+[[weenie.emote.action]]
+type = "TakeItems"
+order = 3
+extent = 1.0
+destination_type = 0
+weenie_class_id = 41226
+stack_size = -1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Give"
+order = 4
+extent = 1.0
+destination_type = 0
+weenie_class_id = 38456
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Give"
+order = 5
+extent = 1.0
+destination_type = 0
+weenie_class_id = 20630
+stack_size = 8
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "AwardLuminance"
+order = 6
+extent = 1.0
+amount_64 = 12000
+
+[[weenie.emote.action]]
+type = "AwardLevelProportionalXP"
+order = 7
+extent = 1.0
+min_64 = 0
+max_64 = 396314475
+display = false
+percent = 0.4
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 8
+delay = 1.0
+extent = 1.0
+message = "I must send news to the Arcanum and to Lord Asheron, and all the royal council... What a discovery!"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 9
+extent = 1.0
+message = "UnleashGearKnightComplete0909"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 10
+extent = 1.0
+message = "UnleashGearKnightStart0909"
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 1
+extent = 1.0
+message = "UnleashGearKnightComplete0909"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "UnleashGearKnightComplete0909"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Thank you for your interest, but I think you have already helped me quite well in the matter of the gutted Virindi facility. I need nothing more from you at the moment."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "UnleashGearKnightStart0909"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "I've asked you to investigate the Apostate Virindi facility in northwestern Osteth.  Did you forget the location?  It is at 40.1 N, 50.9 W."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "UnleashGearKnightComplete0909"
+
+[[weenie.emote.action]]
+type = "InqOwnsItems"
+extent = 1.0
+message = "OwnsItem-41226"
+destination_type = 0
+weenie_class_id = 41226
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "UnleashGearKnightStart0909"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Hail, friend! Are you as concerned about the Apostate Virindi threat to Dereth as I am? If you are, I would ask you to investigate a site in northwestern Osteth that seems to be the source of some very interesting energy emanations."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "Seek the site at 40.1 N, 50.9 W, investigate it to its deepest levels, and bring me back anything interesting that you find. You will be well rewarded."
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 2
+extent = 1.0
+message = "UnleashGearKnightStart0909"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "OwnsItem-41226"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Fascinating! So you discovered some kind of hostile metal men in that dungeon? And they've destroyed the Apostate facility I asked you to investigate? Well, that's quite a development. I see you brought back some kind of souvenir from your excursion. I'd love to analyze it to learn more about these clockwork soldiers. May I have it? I will reward you, of course..."
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "OwnsItem-41226"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "UnleashGearKnightStart0909"

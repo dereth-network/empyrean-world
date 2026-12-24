@@ -1,0 +1,392 @@
+[[weenie]]
+class = 29767
+prov = { from = "authored", by = "Dereth Network", note = "dated: the hide earns the title at once, and each win pays up to 56,184,660 experience from this patch (https://wiki.dereth.network/wiki/Clutch_of_Kings, https://wiki.dereth.network/wiki/Clutch_of_Kings_(Browerk))" }
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.002
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x1300008A
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 29804
+
+[[weenie.emote.action]]
+type = "AddCharacterTitle"
+extent = 1.0
+amount = 28
+
+[[weenie.emote.action]]
+type = "LocalBroadcast"
+order = 1
+message = "Let it be known that %s has faced and defeated Browerk! Let it be known that from this day forth %s shall be known as Browerk Killer! Huzzah! Huzzah! Huzzah!"
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 29562
+
+[[weenie.emote.action]]
+type = "AddCharacterTitle"
+extent = 1.0
+amount = 28
+
+[[weenie.emote.action]]
+type = "LocalBroadcast"
+order = 1
+message = "Let it be known that %s has faced and defeated Browerk! Let it be known that from this day forth %s shall be known as Browerk Killer! Huzzah! Huzzah! Huzzah!"
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 2
+extent = 1.0
+message = "BrowerkComplete"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "BrowerkComplete"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "I have given you a reward for your recent victory over the Burun Kukuur, King Browerk. Please wait three weeks before returning to me for your reward. If you wish to change your title and you have a scrap of Browerk's hide I will accept the hide and give you a token that can be used to rename you to Browerk Killer!"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "BrowerkBeaten"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "Rewards"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "BrowerkComplete"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "BrowerkBeaten"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "BrowerkBeaten"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You have not recently beaten King Browerk, return to me when you have accomplished this feat. You will need to have room for your reward when you speak to me."
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.17
+quest = "Rewards"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+extent = 1.0
+message = "BrowerkBeaten"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 1
+extent = 1.0
+message = "BrowerkComplete"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 2
+extent = 1.0
+message = "BrowerkKilled"
+
+[[weenie.emote.action]]
+type = "Give"
+order = 3
+extent = 1.0
+destination_type = 0
+weenie_class_id = 29553
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "AwardLevelProportionalXP"
+order = 4
+extent = 1.0
+min_64 = 0
+max_64 = 56184660
+display = false
+percent = 0.33
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 5
+extent = 1.0
+message = "This is for your efforts against the Burun Kukuur, King Browerk. You will need to wait three weeks before returning to me for another reward. If you wish to change your title and you have a scrap of Browerk's hide I will accept the hide and give you a token that can be used to rename you to Browerk Killer!"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.34
+quest = "Rewards"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+extent = 1.0
+message = "BrowerkBeaten"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 1
+extent = 1.0
+message = "BrowerkComplete"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 2
+extent = 1.0
+message = "BrowerkKilled"
+
+[[weenie.emote.action]]
+type = "Give"
+order = 3
+extent = 1.0
+destination_type = 0
+weenie_class_id = 29556
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "AwardLevelProportionalXP"
+order = 4
+extent = 1.0
+min_64 = 0
+max_64 = 56184660
+display = false
+percent = 0.33
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 5
+extent = 1.0
+message = "This is for your efforts against the Burun Kukuur, King Browerk. You will need to wait three weeks before returning to me for another reward. If you wish to change your title and you have a scrap of Browerk's hide I will accept the hide and give you a token that can be used to rename you to Browerk Killer!"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.51
+quest = "Rewards"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+extent = 1.0
+message = "BrowerkBeaten"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 1
+extent = 1.0
+message = "BrowerkComplete"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 2
+extent = 1.0
+message = "BrowerkKilled"
+
+[[weenie.emote.action]]
+type = "Give"
+order = 3
+extent = 1.0
+destination_type = 0
+weenie_class_id = 30261
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "AwardLevelProportionalXP"
+order = 4
+extent = 1.0
+min_64 = 0
+max_64 = 56184660
+display = false
+percent = 0.33
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 5
+extent = 1.0
+message = "This is for your efforts against the Burun Kukuur, King Browerk. You will need to wait three weeks before returning to me for another reward. If you wish to change your title and you have a scrap of Browerk's hide I will accept the hide and give you a token that can be used to rename you to Browerk Killer!"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.67
+quest = "Rewards"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+extent = 1.0
+message = "BrowerkBeaten"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 1
+extent = 1.0
+message = "BrowerkComplete"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 2
+extent = 1.0
+message = "BrowerkKilled"
+
+[[weenie.emote.action]]
+type = "Give"
+order = 3
+extent = 1.0
+destination_type = 0
+weenie_class_id = 29557
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "AwardLevelProportionalXP"
+order = 4
+extent = 1.0
+min_64 = 0
+max_64 = 56184660
+display = false
+percent = 0.33
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 5
+extent = 1.0
+message = "This is for your efforts against the Burun Kukuur, King Browerk. You will need to wait three weeks before returning to me for another reward. If you wish to change your title and you have a scrap of Browerk's hide I will accept the hide and give you a token that can be used to rename you to Browerk Killer!"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.83
+quest = "Rewards"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+extent = 1.0
+message = "BrowerkBeaten"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 1
+extent = 1.0
+message = "BrowerkComplete"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 2
+extent = 1.0
+message = "BrowerkKilled"
+
+[[weenie.emote.action]]
+type = "Give"
+order = 3
+extent = 1.0
+destination_type = 0
+weenie_class_id = 29554
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "AwardLevelProportionalXP"
+order = 4
+extent = 1.0
+min_64 = 0
+max_64 = 56184660
+display = false
+percent = 0.33
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 5
+extent = 1.0
+message = "This is for your efforts against the Burun Kukuur, King Browerk. You will need to wait three weeks before returning to me for another reward. If you wish to change your title and you have a scrap of Browerk's hide I will accept the hide and give you a token that can be used to rename you to Browerk Killer!"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "Rewards"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+extent = 1.0
+message = "BrowerkBeaten"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 1
+extent = 1.0
+message = "BrowerkComplete"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 2
+extent = 1.0
+message = "BrowerkKilled"
+
+[[weenie.emote.action]]
+type = "Give"
+order = 3
+extent = 1.0
+destination_type = 0
+weenie_class_id = 29543
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "AwardLevelProportionalXP"
+order = 4
+extent = 1.0
+min_64 = 0
+max_64 = 56184660
+display = false
+percent = 0.33
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 5
+extent = 1.0
+message = "This is for your efforts against the Burun Kukuur, King Browerk. You will need to wait three weeks before returning to me for another reward. If you wish to change your title and you have a scrap of Browerk's hide I will accept the hide and give you a token that can be used to rename you to Browerk Killer!"
