@@ -9,6 +9,10 @@ minutes of exclusive looting on a five-minute monster corpse. The date
 when the original game moved on from the 30 seconds recorded in November
 2002 is unknown.
 
+One thing is added to its source on purpose: the tables that loot takes materials, colors and gems from
+(`flesh-and-blood-materials`, kept by `drift.toml`). ACE-World-16PY has none, so its loot had a default material, no
+gems and one color for each piece. The tables are May 2014's, the only ones there are (inferred).
+
 No patches from March to June 2005: this layer runs to Throne of Destiny.
 
 The patch notes themselves are the original game's text, so they are linked here, not copied:

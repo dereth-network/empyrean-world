@@ -4,6 +4,9 @@ The update of January 2002. It went live on 2002-01-22.
 New quests, as the wiki lists them: Elysa's Favor Quest.
 New places: Farmer's Basement; Hall of Hollows; Reformed Bandit's House.
 
+Random loot is made from ACE's tables from here on. Those for its materials, colors and gems are May 2014's, the only
+ones there are (inferred).
+
 The patch notes themselves are the original game's text, so they are linked here, not copied:
 
 - [The wiki's page for Flesh and Blood](https://wiki.dereth.network/wiki/Flesh_and_Blood)

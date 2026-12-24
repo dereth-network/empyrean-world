@@ -217,7 +217,8 @@ item (a changed item has a field other than `last_modified` set otherwise).
 
 - **The treasure swap**, between the two snapshots: Launch's own loot (its policy and 310 grouped treasure
   types) goes, and ACE's 220 death treasure types come. The world makes it earlier, at Flesh and Blood
-  (below). Infiltration has no gem or material tables; the May 2014 release brings them.
+  (below). Infiltration has no gem or material tables. The May 2014 release brings them, and the world has them from
+  Flesh and Blood on, for ACE's loot can't give a material, a color or a gem without them.
 - **Launch's encounters** all name its own generator classes, so every cell both worlds have changes class
   between them. In the layers' files that is 113,954 cells: 84,871 change from February to April 2003, with the
   open land's new spawn map, and 946 only at Infiltration. The 66,178 cells only Launch has go with that map
