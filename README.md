@@ -70,6 +70,7 @@ Your own Asheron's Call data files for the era. None of them are in this reposit
 | `CHANGES.md` | What each release brings |
 | `release.toml` | The builder every release is made with |
 | `.github/workflows/` | The release and pull-request workflows, and their checks |
+| `proposed/` | Rows with a case but not enough of a source, which nothing reads until they are adopted |
 | `CONTRIBUTING.md` | How to propose a change, and how it lands |
 | `PROVENANCE.md`, `NOTICE`, `LICENSE` | Sources, notices and license |
 

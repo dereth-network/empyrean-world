@@ -42,6 +42,7 @@ patches/<yyyy-mm>-<name>/packs/<pack>/    its packs of rows, in the order patch.
 patches/<yyyy-mm>-<name>/checkpoint.toml  a checkpoint's pin: world line, source, revision, url, sha256, dataset_id, era
 patches/<yyyy-mm>-<name>/keys.toml        a checkpoint's placements' keys, generated
 patches/<yyyy-mm>-<name>/drift.toml       a checkpoint's acknowledged drift
+proposed/<name>/                          rows that nothing reads, laid out as the world is (CONTRIBUTING.md)
 ```
 
 A pack's rows live at its root, a folder per kind. A world builder (Lyceum) may keep its own folders

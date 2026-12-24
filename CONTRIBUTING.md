@@ -14,6 +14,20 @@ fills one in, or fixes one, is welcome.
 - Nothing from the game's own files or installs goes in a row, a note or a commit: only what the
   public patch notes and the world database releases already say.
 
+## Rows without enough of a source
+
+A row that somebody has a case for, but that this world shouldn't have yet, goes under `proposed/`. Nothing
+reads it there.
+
+- **To add one,** make a folder `proposed/<name>/`, laid out as the world is: what Launch gets is a pack
+  `base-<name>/`, and what a month gets is a pack `patches/<month>/packs/<patch>-<name>/`. If a later month has
+  something else on the same spot, its pack takes the proposal's rows out. Give new spawns numbers that no
+  month uses. Its `README.md` says where the rows are from, what speaks for them and against them, why they
+  aren't in, and which list each pack goes in. Add it to the table in `proposed/README.md`.
+- **To check one,** adopt it in a copy of the world and run the world check: 0 errors.
+- **To adopt one,** copy everything in its folder but the `README.md` to the root of the world, add each pack at
+  the end of the `packs` list its README names, and delete the proposal and its line in the table.
+
 ## What the pull request runs
 
 Every pull request is checked here, with nothing secret and nothing written back
