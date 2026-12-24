@@ -1,0 +1,139 @@
+[[weenie]]
+class = 1003033
+class_name = "dereth1003033-gazebocraftsman"
+type = "Creature"
+prov = { from = "authored", by = "Dereth Network", note = "dated: level, numbers and words by its page and the quest's (https://wiki.dereth.network/wiki/Gazebo_Craftsman); inferred: the skin and size, from its picture" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 6
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+Level = 200
+PhysicsState = 6292504
+RadarBlipColor = 8
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+PaletteTemplate = 76
+
+[weenie.bool]
+Stuck = true
+Attackable = false
+
+[weenie.float]
+UseRadius = 3.0
+Shade = 0.5
+DefaultScale = 1.1
+
+[weenie.string]
+Name = "Gazebo Craftsman"
+
+[weenie.did]
+Setup = 0x02000A7D
+MotionTable = 0x0900000A
+SoundTable = 0x20000013
+CombatTable = 0x3000000C
+PaletteBase = 0x04001140
+ClothingBase = 0x100002E1
+Icon = 0x0600210C
+
+[weenie.attribute]
+Strength = { init_level = 260 }
+Endurance = { init_level = 210 }
+Quickness = { init_level = 130 }
+Coordination = { init_level = 125 }
+Focus = { init_level = 110 }
+Self = { init_level = 150 }
+
+[weenie.vital]
+MaxHealth = { init_level = 110, current_level = 215 }
+MaxStamina = { init_level = 160, current_level = 370 }
+MaxMana = { init_level = 0, current_level = 150 }
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "I have come here to show my support of the couple to be. I am in charge of building the most beautiful gazebo ever seen. For this I will need wood, Argenory dye, and Minalim dye. Can you help?"
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 42539
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "WeddingHelpedGazebo"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "WeddingHelpedGazebo"
+
+[[weenie.emote.action]]
+type = "TakeItems"
+extent = 1.0
+destination_type = 0
+weenie_class_id = 42539
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Thank you kindly, this will do nicely. I really think you'll like the finished product."
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 2
+extent = 1.0
+message = "WeddingHelpedGazebo"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 3
+extent = 1.0
+message = "WeddingPreparationsHelped"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "WeddingHelpedGazebo"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "We want all inhabitants of Dereth to be able to contribute to this wonderful event. Since you have already helped bring wood for the gazebo boxes why not check with one of the other members involved with getting the wedding arangements together."
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 8643
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "I need some more wood for the gazebo before I can use the dye."
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 8642
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "The Minalim dye is the last material I need, please help me get the rest of my materials first."

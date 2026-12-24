@@ -1,0 +1,236 @@
+[[weenie]]
+class = 31284
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: what this patch pays, by the announcement of January 2010 and its page. https://wiki.dereth.network/wiki/Fort_Tethana_Tug_of_War" }
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.085
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000051
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.1
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000052
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.15
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000053
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.15
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000054
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 31286
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "So, the King of Sanamar courts Fort Tethana. And they are still receptive, even after what happened to Kurth? Damn them all."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "Take this missive to Lieutenant Commander Margyle. They will show allegiance to their Queen! No further dealings with Varicci are to be tolerated!"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "Go!"
+
+[[weenie.emote.action]]
+type = "Give"
+order = 3
+extent = 1.0
+destination_type = 0
+weenie_class_id = 31285
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 70005
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "TugOfWar"
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+order = 2
+extent = 1.0
+message = "Level_50-999"
+min = 50
+max = 999
+stat = 25
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TugOfWar"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You must wait %tqt to complete this quest again."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 70005
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TugOfWar@2"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You have done your duty, please return to me later."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+extent = 1.0
+message = "You must wait %tqt to complete this quest again."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "TugOfWar"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "They make demands of the Queen? Their allegiance is not theirs to barter!"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "I apologize. I should not raise my voice to you. You have done your Queen a great service. Take your reward and go."
+
+[[weenie.emote.action]]
+type = "AwardNoShareXP"
+order = 2
+extent = 1.0
+amount_64 = 5300000
+hero_xp_64 = 0
+
+[[weenie.emote.action]]
+type = "Give"
+order = 3
+extent = 1.0
+destination_type = 0
+weenie_class_id = 31288
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 4
+extent = 1.0
+message = "TugOfWar"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "TugOfWar@2"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You! If you would do your Queen a service, I bid you listen to me."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "Our forces have spotted several Viamontian Knights in the area around Fort Tethana. When attacked, they quickly fled into the hills. We have sent emissaries to Teth in the hopes that they might shed some light on this situation, but our emissaries have not exactly been met with the warmest of receptions."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "I do not like this situation. There is something about it that fills me with dread. Go to Teth. Scout the hills north of Teth. If you find anything of note, report back to me."
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "Level_50-999"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "TugOfWar@2"
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "Level_50-999"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Please return to me when you are more experienced."

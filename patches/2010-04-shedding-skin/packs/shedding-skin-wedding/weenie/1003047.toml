@@ -1,0 +1,106 @@
+[[weenie]]
+class = 1003047
+class_name = "dereth-enduranceofmarriage-onbench1003047"
+type = "Generic"
+prov = { from = "authored", by = "Dereth Network", note = "dated: one of six on the bench, for who brought three things or more (https://wiki.dereth.network/wiki/Wedding_Preparations); inferred: the words of a refusal. The bracelet itself is 1003041" }
+
+[weenie.int]
+ItemType = 8
+PaletteTemplate = 77
+EncumbranceVal = 60
+ItemUseable = 32
+Value = 8000
+PhysicsState = 1048
+ItemSpellcraft = 450
+ItemCurMana = 3000
+ItemMaxMana = 3000
+ItemDifficulty = 0
+WieldRequirements = 7
+WieldSkillType = 1
+WieldDifficulty = 150
+
+[weenie.bool]
+Stuck = true
+
+[weenie.float]
+ManaRate = -0.033
+DefaultScale = 0.67
+UseRadius = 3.0
+
+[weenie.string]
+Name = "Endurance of Marriage"
+LongDesc = "This bracelet represents the everlasting bond of marriage."
+
+[weenie.did]
+Setup = 0x020000FB
+SoundTable = 0x20000014
+PaletteBase = 0x04000BEF
+ClothingBase = 0x1000011A
+Icon = 0x060014D2
+PhysicsEffectTable = 0x3400002B
+
+[weenie.spell_book]
+4226 = 2.0
+4298 = 2.0
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "WeddingBraceletChosen"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "WeddingBraceletChosen"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You have already chosen a bracelet."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "WeddingBraceletChosen"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "WeddingPreparationsHelped@3"
+min = 3
+max = 2147483647
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "WeddingPreparationsHelped@3"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+destination_type = 0
+weenie_class_id = 1003041
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 1
+extent = 1.0
+message = "WeddingBraceletChosen"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "WeddingPreparationsHelped@3"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "The bracelets are for those who helped with at least three of the wedding's tasks."

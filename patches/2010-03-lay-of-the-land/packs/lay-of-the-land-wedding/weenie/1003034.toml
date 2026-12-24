@@ -1,0 +1,173 @@
+[[weenie]]
+class = 1003034
+class_name = "dereth1003034-stonecraftsman"
+type = "Creature"
+prov = { from = "authored", by = "Dereth Network", note = "dated: level, numbers and words by its page and the quest's (https://wiki.dereth.network/wiki/Stone_Craftsman); inferred: the armor, a Gigas Lugian's, from its picture" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 5
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+Level = 200
+PhysicsState = 6292504
+RadarBlipColor = 8
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+PaletteTemplate = 21
+
+[weenie.bool]
+Stuck = true
+Attackable = false
+
+[weenie.float]
+UseRadius = 3.0
+Shade = 0.5
+
+[weenie.string]
+Name = "Stone Craftsman"
+
+[weenie.did]
+Setup = 0x02000A0B
+MotionTable = 0x09000006
+SoundTable = 0x2000000A
+CombatTable = 0x30000003
+PaletteBase = 0x040010C6
+ClothingBase = 0x100002B9
+Icon = 0x06001037
+
+[weenie.attribute]
+Strength = { init_level = 260 }
+Endurance = { init_level = 210 }
+Quickness = { init_level = 130 }
+Coordination = { init_level = 125 }
+Focus = { init_level = 110 }
+Self = { init_level = 150 }
+
+[weenie.vital]
+MaxHealth = { init_level = 110, current_level = 215 }
+MaxStamina = { init_level = 160, current_level = 370 }
+MaxMana = { init_level = 0, current_level = 150 }
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "I have come here to show my support of the upcoming marriage, lending a hand with what I know best. I need rocks so that I may form them into benches fit for tiny human forms."
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 42528
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "WeddingHelpedStone"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "WeddingHelpedStone"
+
+[[weenie.emote.action]]
+type = "TakeItems"
+extent = 1.0
+destination_type = 0
+weenie_class_id = 42528
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Thank you human, this will do nicely. Before long we'll have this place filled with little benches to sit on."
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 2
+extent = 1.0
+message = "WeddingHelpedStone"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 3
+extent = 1.0
+message = "WeddingPreparationsHelped"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "WeddingHelpedStone"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "We want all inhabitants of Dereth to be able to contribute to this wonderful event. Since you have already helped us would you like to turn in that rock for a stone bench of your own?"
+
+[[weenie.emote.action]]
+type = "InqYesNo"
+order = 1
+extent = 1.0
+message = "InqYesNo"
+test_string = "Exchange it?"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "InqYesNo"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Sounds like we've got a deal."
+
+[[weenie.emote.action]]
+type = "TakeItems"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 42528
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Give"
+order = 2
+extent = 1.0
+destination_type = 0
+weenie_class_id = 1003038
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+extent = 1.0
+message = "I hope it makes a nice addition to your home."
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "InqYesNo"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Well if you change your mind I will be sticking around to watch the wedding."

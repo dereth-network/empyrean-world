@@ -1,0 +1,149 @@
+[[weenie]]
+class = 1003030
+class_name = "dereth1003030-hoshinokei-captive"
+type = "Creature"
+prov = { from = "authored", by = "Dereth Network", note = "dated: level, numbers, words and place by its page (https://wiki.dereth.network/wiki/Hoshino_Kei_(Rescue_Hoshino_Kei_Quest)); inferred: the clothes, from its picture" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 31
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+Level = 162
+PhysicsState = 6292504
+RadarBlipColor = 8
+Gender = 2
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+HeritageGroup = 3
+
+[weenie.bool]
+Stuck = true
+AllowGive = true
+Attackable = false
+
+[weenie.float]
+UseRadius = 3.0
+
+[weenie.string]
+Name = "Hoshino Kei"
+Template = "Celdiseth's Apprentice"
+
+[weenie.did]
+Setup = 0x0200004E
+MotionTable = 0x09000001
+SoundTable = 0x20000002
+PaletteBase = 0x0400007E
+Icon = 0x06001036
+EyesTexture = 0x05001065
+NoseTexture = 0x05001077
+MouthTexture = 0x05001093
+HairPalette = 0x04001FC5
+EyesPalette = 0x040004AF
+SkinPalette = 0x0400049D
+
+[weenie.attribute]
+Strength = { init_level = 190 }
+Endurance = { init_level = 230 }
+Quickness = { init_level = 210 }
+Coordination = { init_level = 200 }
+Focus = { init_level = 290 }
+Self = { init_level = 290 }
+
+[weenie.vital]
+MaxHealth = { init_level = 150, current_level = 265 }
+MaxStamina = { init_level = 150, current_level = 380 }
+MaxMana = { init_level = 196, current_level = 486 }
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 5855
+stack_size = 1
+palette = 2
+shade = 0.5
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 72741
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "With a shudder, Hoshino Kei begins to move."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Thank you. Without your help, I was likely doomed to a terrible fate."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "How did you find me?"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 3
+extent = 1.0
+message = "You explain to Hoshino Kei how you learned of her plight and gained the tools to find her."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 4
+extent = 1.0
+message = "Thank the Light! Borelean is safe. I feared that when they came for me, they had done something to him as well."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 5
+extent = 1.0
+message = "I must return to the castle at once. Borelean is likely searching for me as well, and the Queen will know how to get a hold of him before he falls into some trap looking for me."
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 6
+extent = 1.0
+message = "SpokeAyanameChiyoko"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 7
+extent = 1.0
+message = "Hoshino Kei touches your hand, and the tingle of a small enchantment passes over you."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 8
+extent = 1.0
+message = "Return to the Guard that sent you and let him know what has transpired. That small enchantment will stand as proof. Thanks again!"
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 9
+extent = 1.0
+motion = 0x400000D3
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 10
+delay = 0.5
+extent = 1.0
+motion = 0x100000A0
+
+[[weenie.emote.action]]
+type = "DeleteSelf"
+order = 11
+extent = 1.0
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "Hoshino Kei stands there motionless, seeming to be paralyzed by some magic. Perhaps her captors have some means of removing the effect."

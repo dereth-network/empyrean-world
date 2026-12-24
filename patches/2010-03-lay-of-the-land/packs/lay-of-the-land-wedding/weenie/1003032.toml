@@ -1,0 +1,123 @@
+[[weenie]]
+class = 1003032
+class_name = "dereth1003032-florist"
+type = "Creature"
+prov = { from = "authored", by = "Dereth Network", note = "dated: level, numbers and words by its page and the quest's (https://wiki.dereth.network/wiki/Florist); inferred: the dress, from its picture" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 31
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+Level = 200
+PhysicsState = 6292504
+RadarBlipColor = 8
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+Gender = 2
+HeritageGroup = 1
+
+[weenie.bool]
+Stuck = true
+Attackable = false
+
+[weenie.float]
+UseRadius = 3.0
+
+[weenie.string]
+Name = "Florist"
+
+[weenie.did]
+Setup = 0x0200004E
+MotionTable = 0x09000001
+SoundTable = 0x20000002
+PaletteBase = 0x0400007E
+Icon = 0x06001036
+
+[weenie.attribute]
+Strength = { init_level = 260 }
+Endurance = { init_level = 210 }
+Quickness = { init_level = 130 }
+Coordination = { init_level = 125 }
+Focus = { init_level = 110 }
+Self = { init_level = 150 }
+
+[weenie.vital]
+MaxHealth = { init_level = 110, current_level = 215 }
+MaxStamina = { init_level = 160, current_level = 370 }
+MaxMana = { init_level = 0, current_level = 150 }
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 25701
+stack_size = 1
+palette = 14
+shade = 0.5
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "I have come here to look beautiful, don't I look beautiful? Also I am collecting wood to create garden boxes, and tulips to plant in those boxes to make the wedding as beautiful as I am."
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 42539
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "WeddingHelpedFlorist"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "WeddingHelpedFlorist"
+
+[[weenie.emote.action]]
+type = "TakeItems"
+extent = 1.0
+destination_type = 0
+weenie_class_id = 42539
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Thank you kindly, this will do nicely. Pretty soon there will be beautiful flowers lined up along the hedge."
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 2
+extent = 1.0
+message = "WeddingHelpedFlorist"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 3
+extent = 1.0
+message = "WeddingPreparationsHelped"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "WeddingHelpedFlorist"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "We want all members of Dereth to be able to contribute to this wonderful event."

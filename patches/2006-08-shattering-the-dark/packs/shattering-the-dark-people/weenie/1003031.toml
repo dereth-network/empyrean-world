@@ -1,0 +1,141 @@
+[[weenie]]
+class = 1003031
+class_name = "dereth1003031-emissaryofulgrim"
+type = "Creature"
+prov = { from = "authored", by = "Dereth Network", note = "dated: level, numbers, words and towns by its page (https://wiki.dereth.network/wiki/Emissary_of_Ulgrim); inferred: robe and turban from its picture, and what a second visit gets" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 31
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+Level = 50
+PhysicsState = 6292504
+RadarBlipColor = 8
+Gender = 1
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+HeritageGroup = 1
+
+[weenie.bool]
+Stuck = true
+AllowGive = true
+Attackable = false
+
+[weenie.float]
+UseRadius = 3.0
+
+[weenie.string]
+Name = "Emissary of Ulgrim"
+Template = "Filthy Assistant"
+
+[weenie.did]
+Setup = 0x02000001
+MotionTable = 0x09000001
+SoundTable = 0x20000001
+PaletteBase = 0x0400007E
+Icon = 0x06001036
+
+[weenie.attribute]
+Strength = { init_level = 60 }
+Endurance = { init_level = 70 }
+Quickness = { init_level = 80 }
+Coordination = { init_level = 50 }
+Focus = { init_level = 120 }
+Self = { init_level = 130 }
+
+[weenie.vital]
+MaxHealth = { init_level = 10, current_level = 45 }
+MaxStamina = { init_level = 10, current_level = 80 }
+MaxMana = { init_level = 10, current_level = 140 }
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 5850
+stack_size = 1
+palette = 17
+shade = 0.5
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 135
+stack_size = 1
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 33802
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "Well, if you're sure you don't want it... This will really hurt old Ulgrim's feelings, though. You might well drive him to drink!"
+
+[[weenie.emote.action]]
+type = "AwardLevelProportionalXP"
+order = 2
+extent = 1.0
+min_64 = 0
+max_64 = 3390451400
+display = false
+percent = 1.0
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 1
+extent = 1.0
+message = "EmissaryOfUlgrimPackGrael"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "EmissaryOfUlgrimPackGrael"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "Sorry, I don't think you're entitled to a Pack Grael. Too late to the party, as it were."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "EmissaryOfUlgrimPackGrael"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "Yes, you are entitled to a wonderful, yet strangely menacing, Pack Grael! Enjoy it! If you don't like it, you can trade it back to me for one free level of advancement. Consider it carefully, though! You'll only ever get one!"
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 33802
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 2
+extent = 1.0
+message = "EmissaryOfUlgrimPackGrael"
