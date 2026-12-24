@@ -11,11 +11,13 @@ cantrips an item can have. The spells are for oneself, as on the older items in
 the recordings of 2017. February 2005's are for another. The month of that
 change is inferred. Hats, crowns, shoes and gloves get their higher armor levels;
 the end of retail's numbers for them are inferred. Body armor and shields wait
-for Risks and Rewards. Thirteen pieces get other protections: leather, studded
-leather, scalemail and clothing, which
+for Risks and Rewards. Twelve pieces get other protections: leather, studded
+leather and clothing, which
 [August's letter](https://wiki.dereth.network/wiki/Announcements_-_2005/08_-_Friend_and_Foe)
 names, and the Crown. Which pieces, and by how much, is inferred from the end of
-retail.
+retail. The letter names scalemail too, but the one piece of it that is different
+later, the Baigha, protects less against cold, fire and electricity then, so it
+isn't changed here.
 
 The patch notes themselves are the original game's text, so they are linked here, not copied:
 

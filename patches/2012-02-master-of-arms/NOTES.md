@@ -22,7 +22,11 @@ separate Item Tinkering investment to the usual heritage rules.
 
 Random loot is made by the end of retail's rules and tables from here, with the
 merged weapon skills. How much loot drops changes with them (inferred: no source
-dates it).
+dates it). The Stiletto and the Lancet strike twice from here. The daggers and
+swords that took a hilt no longer drop, and players keep theirs.
+
+The first Shadowfire Isparian melee weapons change damage, attack and defense as
+their pages say, such as [the Sword's](https://wiki.dereth.network/wiki/Shadowfire_Isparian_Sword), and need no skill to activate.
 
 The patch notes themselves are the original game's text, so they are linked here, not copied:
 

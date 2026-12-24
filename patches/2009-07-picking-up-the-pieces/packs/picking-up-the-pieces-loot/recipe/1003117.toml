@@ -1,0 +1,35 @@
+[[recipe]]
+id = 1003117
+success_message = "You attach the Bandit Hilt to the Flaming Knife."
+fail_message = "You fail."
+success_destroy_source_chance = 1.0
+success_destroy_source_amount = 1
+fail_destroy_source_chance = 1.0
+fail_destroy_source_amount = 1
+prov = { from = "authored", by = "Dereth Network", note = "\"New multi-strike weapons should now be able to be hilted after being tinked and hilting should no longer make the item attuned and bonded\" (https://wiki.dereth.network/wiki/Announcements_-_2009/07_-_Picking_up_the_Pieces); otherwise recipe 1818" }
+
+[[recipe.mod]]
+executes_on_success = true
+
+[[recipe.mod.int]]
+stat = 47
+value = 486
+enum = 1
+source = 1
+
+[[recipe.mod.int]]
+stat = 19
+enum = 1
+source = 1
+
+[[recipe.mod.string]]
+stat = 1
+value = "Flaming Bandit Knife"
+enum = 1
+source = 1
+
+[[recipe.require_int]]
+stat = 47
+value = 32
+enum = 3
+message = "This weapon has already been hilted!"

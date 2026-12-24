@@ -73,6 +73,10 @@ As of 2026-12-21.
   and cantrip tables until February 2012, and its armor levels for body armor
   and shields until September 2008. Level 8 spells and epic cantrips start with
   tier 7 in August 2008.
+- Tier 7's weapons have the damage of the wiki's page for each wield, and the
+  shares the developers described: a chest's ask for 400 or 420 from August 2008,
+  a creature's for 370 to 420 from June 2009, when creatures alone drop daggers
+  and swords that take a hilt. The exact rates are inferred.
 
 ### Linked placements before Infiltration
 

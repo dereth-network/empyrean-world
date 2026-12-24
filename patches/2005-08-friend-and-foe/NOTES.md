@@ -7,7 +7,8 @@ New places: Blue Coral Reef; Creepy Canyons; Crypt of Adhorix; The Fazenda Caves
 Random loot gives one more style for every weapon skill and for casters. How
 often is inferred: each is as likely as the older styles of its skill. The Stick
 and the Claw have the share they had in the recordings of 2017 instead. The
-bows, crossbows, slingshots and batons come in an element only.
+bows, crossbows, slingshots and batons come in an element only. The Lancet strikes once
+until February 2012, as the Stiletto does (inferred).
 
 The patch notes themselves are the original game's text, so they are linked here, not copied:
 

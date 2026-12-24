@@ -7,6 +7,12 @@ New places: Ancient Cloister; Celestial Hand Stronghold; Corrupted Catacombs; El
 Random loot can have level 8 spells and epic cantrips from here, in the new
 tier's chests.
 
+Weapons of the new tier ask for 400 or 420 (launchers 360 or 375, casters 355 or
+375), and their most damage at each is [the older weapons page's](https://wiki.dereth.network/wiki/Loot/Weapons_Pre2012).
+Attack and defense go to 20%. Four in five ask for the lower (inferred: ACE's
+rate), and more than half have 12% or less, as
+[the developers said](https://wiki.dereth.network/wiki/Announcements_-_2009/05_-_Secrets_of_the_Apostates).
+
 The patch notes themselves are the original game's text, so they are linked here, not copied:
 
 - [The wiki's page for Ancient Powers](https://wiki.dereth.network/wiki/Ancient_Powers)
