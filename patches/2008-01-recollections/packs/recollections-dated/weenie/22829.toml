@@ -1,7 +1,7 @@
 [[weenie]]
 class = 22829
 remove_fields = ["bool.AllowEdgeSlide", "bool.Ethereal", "bool.ReportCollisions", "bool.ReportCollisionsAsEnvironment"]
-prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: changed in place; named as updated on the patch's page (https://wiki.dereth.network/wiki/Recollections)" }
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: changed in place; named as updated on the patch's page (https://wiki.dereth.network/wiki/Recollections); takes the coal and the eye, and rewards the kill task as before January 2011" }
 
 [[weenie.emote]]
 category = "HeartBeat"
@@ -232,6 +232,36 @@ extent = 1.0
 message = "GivenBlindSnowmanPeppermint"
 
 [[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 32484
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 1
+extent = 1.0
+message = "HasSnowGlobeCabin"
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 36920
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 1
+extent = 1.0
+message = "HasSnowGlobeNeydisa"
+
+[[weenie.emote]]
 category = "QuestSuccess"
 probability = 1.0
 quest = "HeardBlindSnowmanSadStory"
@@ -378,6 +408,54 @@ quest = "KillTaskThreeEyedSnowmanwait"
 type = "Goto"
 extent = 1.0
 message = "Talk"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "KillTaskThreeEyedSnowman@KillTaskCompleted"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Excellent, I hope that teaches ol' Three Eye a lesson. Here a little secret I found in the snow the other day."
+
+[[weenie.emote.action]]
+type = "AwardLevelProportionalXP"
+order = 1
+extent = 1.0
+min_64 = 0
+max_64 = 27564250
+display = false
+percent = 0.2
+
+[[weenie.emote.action]]
+type = "Give"
+order = 2
+extent = 1.0
+destination_type = 0
+weenie_class_id = 36921
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 3
+extent = 1.0
+message = "KillTaskThreeEyedSnowmanwait"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 4
+extent = 1.0
+message = "KillTaskThreeEyedSnowman"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 5
+extent = 1.0
+message = "HeardBlindSnowmanSadStory"
 
 [[weenie.emote]]
 category = "QuestFailure"
@@ -1206,6 +1284,158 @@ message = "KillTaskThreeEyedSnowman"
 amount = 0
 
 [[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "HasSnowGlobeCabin"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "What's this, a lump of coal? It's huge!"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "Wohoo! Thank you! I'll be able to make a huge set of eyes with this once it gets cold enough! I'll bet I'll be able to see better than any other snowman with my new huge eyes."
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 2
+extent = 1.0
+motion = 0x10000051
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 3
+extent = 1.0
+motion = 0x10000051
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 4
+extent = 1.0
+message = "You deserve a reward for your good deed. Let's see... well not see per se... one second."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 5
+delay = 0.5
+extent = 1.0
+message = "The Blind Snowman scoops up a pile of snow and casts a spell. The snow coalesces forming ice crystals that shift and rearrange as if alive."
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 6
+extent = 1.0
+message = "HasSnowGlobeCabin"
+
+[[weenie.emote.action]]
+type = "Give"
+order = 7
+delay = 3.0
+extent = 1.0
+destination_type = 0
+weenie_class_id = 32485
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 8
+extent = 1.0
+message = "I can't be sure it turned out exactly right, but I hope you like it."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 9
+delay = 2.0
+extent = 1.0
+message = "May your bottom stay cold and your eyes stay put. Soon I'll be able to see the snow again!"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 10
+delay = 2.0
+extent = 1.0
+message = "The Blind Snowman attempts to swallow the Huge Lump of Coal, but after a lot of coughing just sticks it in his pocket."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "HasSnowGlobeNeydisa"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Hooray! My Perfect Eye! I'll have to clean it and polish it and maybe refacet it again, but at least I have it back."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "Thank you, thank you. Here you deserve a reward for all of your help. Let's see... well not see per se... one second."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "The Blind Snowman scoops up a pile of snow and casts a spell. The snow coalesces forming ice crystals that shift and rearrange as if alive."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 3
+extent = 1.0
+destination_type = 0
+weenie_class_id = 34402
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 4
+extent = 1.0
+message = "HasSnowGlobeNeydisa"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 5
+delay = 1.0
+extent = 1.0
+message = "I can't be sure it turned out exactly right, but I hope you like it."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 6
+delay = 1.0
+extent = 1.0
+message = "May your bottom stay cold and your eyes stay put. Soon I'll be able to see the snow again!"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 7
+delay = 0.5
+extent = 1.0
+message = "The Blind Snowman attempts to swallow the Perfect Snowman Eye, but after a lot of coughing just sticks it in his pocket."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "KillTaskThreeEyedSnowmanwait"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "KillTaskThreeEyedSnowman@KillTaskCompleted"
+
+[[weenie.emote]]
 category = "GotoSet"
 probability = 0.2
 quest = "Talk"
@@ -1298,4 +1528,4 @@ extent = 1.0
 type = "InqQuest"
 order = 2
 extent = 1.0
-message = "HeardBlindSnowmanSadStory"
+message = "KillTaskThreeEyedSnowmanwait"

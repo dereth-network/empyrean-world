@@ -1,0 +1,46 @@
+[[weenie]]
+class = 1003025
+class_name = "thughideoutwall"
+type = "Door"
+prov = { from = "authored", by = "Dereth Network", note = "inferred: the brick wall the Strange Stone opens in August and September 2009 (https://wiki.dereth.network/wiki/Rescue_Fiona_Woron), with the look of the wall of October, 1003025" }
+
+[weenie.int]
+ItemType = 128
+ItemUseable = 32
+ResistLockpick = 9999
+Value = 0
+PhysicsState = 24
+HearLocalSignals = 1
+HearLocalSignalsRadius = 10
+
+[weenie.bool]
+Stuck = true
+Open = false
+Locked = true
+DefaultLocked = true
+DefaultOpen = false
+
+[weenie.float]
+ResetInterval = 300.0
+UseRadius = 2.0
+
+[weenie.string]
+Name = "Brick Wall"
+LockCode = "strangestone"
+Use = "Use this item to open it."
+
+[weenie.did]
+Setup = 0x020018CC
+MotionTable = 0x090001F9
+SoundTable = 0x200000D2
+Icon = 0x06001317
+PhysicsEffectTable = 0x3400002B
+
+[[weenie.emote]]
+category = "ReceiveLocalSignal"
+probability = 1.0
+quest = "CloseDoor"
+
+[[weenie.emote.action]]
+type = "CloseMe"
+extent = 1.0

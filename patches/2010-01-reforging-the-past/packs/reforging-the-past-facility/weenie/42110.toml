@@ -1,6 +1,6 @@
 [[weenie]]
 class = 42110
-prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "Facility Hub or equipment used by its wardens. https://asheron.info/wiki/index.php/Facility_Hub" }
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "Facility Hub or equipment used by its wardens. https://asheron.info/wiki/index.php/Facility_Hub; inferred: answers to the Grazer Bug, as both stand here" }
 class_name = "ace42110-warden"
 type = "Creature"
 
@@ -127,6 +127,26 @@ message = "Level_40-999"
 min = 40
 max = 999
 stat = 25
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 70047
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+delay = 1.0
+message = "Dar Rell panics when you show him the Grazer Bug!"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+message = "I got captured and they made me swallow it! I didn't have a choice. Please believe me. Don't show this to Jedeth. Please..."
 
 [[weenie.emote]]
 category = "Use"

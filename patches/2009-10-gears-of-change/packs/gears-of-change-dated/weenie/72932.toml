@@ -1,0 +1,61 @@
+[[weenie]]
+class = 72932
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "inferred: ends the event that Ries starts from this patch on" }
+
+[[weenie.emote]]
+category = "Activation"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "StampMyQuest"
+extent = 1.0
+message = "HoshinoDoorCounter"
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+order = 1
+extent = 1.0
+message = "HoshinoDoorCounter@5-5"
+min = 5
+max = 5
+
+[[weenie.emote]]
+category = "Generation"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "Generate"
+extent = 1.0
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "HoshinoDoorCounter@5-5"
+
+[[weenie.emote.action]]
+type = "Activate"
+delay = 150.0
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Activate"
+order = 1
+delay = 300.0
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "StopEvent"
+order = 2
+extent = 1.0
+message = "StoryUnknownWarrior"
+
+[[weenie.emote.action]]
+type = "StartEvent"
+order = 3
+extent = 1.0
+message = "ThugHideoutLockout"
+
+[[weenie.emote.action]]
+type = "DeleteSelf"
+order = 4
+extent = 1.0

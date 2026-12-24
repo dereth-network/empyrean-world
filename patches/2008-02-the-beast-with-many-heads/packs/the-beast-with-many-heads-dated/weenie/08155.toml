@@ -1,6 +1,6 @@
 [[weenie]]
 class = 8155
-prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "inferred: changed in place; what its lists name comes" }
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "inferred: changed in place; what its lists name comes; takes the Shadowy Virindi Essence; the Mana Forge Key comes in September 2008" }
 
 [[weenie.emote]]
 category = "Refuse"
@@ -315,6 +315,21 @@ extent = 1.0
 message = "Please do not bring me any more masks like this. They are ... disturbing to me."
 
 [[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 36064
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 1
+extent = 1.0
+message = "VisionQuestRepeat1007"
+
+[[weenie.emote]]
 category = "Use"
 probability = 0.5
 
@@ -353,3 +368,121 @@ type = "Tell"
 order = 2
 extent = 1.0
 message = "Hello, my name is Leopold! It is awfully hot out, is it not? Good thing I am wearing short sleeves!"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "VisionQuestRepeat1007"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You have again vanquished the darkness that resides in Claude. Your execution is respected."
+
+[[weenie.emote.action]]
+type = "AwardLevelProportionalXP"
+order = 1
+delay = 1.0
+extent = 1.0
+min_64 = 0
+max_64 = 339045140
+display = false
+percent = 0.1
+
+[[weenie.emote.action]]
+type = "AwardLuminance"
+order = 2
+extent = 1.0
+amount_64 = 20000
+
+[[weenie.emote.action]]
+type = "Give"
+order = 3
+extent = 1.0
+destination_type = 0
+weenie_class_id = 36048
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 4
+extent = 1.0
+message = "VisionQuestCompleted1007"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 5
+extent = 1.0
+message = "VisionQuestStarted_0911"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "VisionQuestRepeat1007"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "I perceive your return. This essence that you give me is troublesome."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "It is a darkness that now resides in Claude. It is not destroyed, but dormant."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "Claude will never function correctly, but at least there is functionality left. Take this replica for yours, skilled comrade."
+
+[[weenie.emote.action]]
+type = "AwardLevelProportionalXP"
+order = 3
+delay = 1.0
+extent = 1.0
+min_64 = 0
+max_64 = 847612850
+display = false
+percent = 0.25
+
+[[weenie.emote.action]]
+type = "AwardLuminance"
+order = 4
+extent = 1.0
+amount_64 = 20000
+
+[[weenie.emote.action]]
+type = "Give"
+order = 5
+extent = 1.0
+destination_type = 0
+weenie_class_id = 36048
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 6
+extent = 1.0
+message = "VisionQuestCompleted1007"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 7
+extent = 1.0
+message = "VisionQuestRepeat1007"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 8
+extent = 1.0
+message = "VisionQuestStarted_0911"

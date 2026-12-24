@@ -3,7 +3,7 @@ class = 42981
 class_name = "ace42981-yuudai"
 type = "Creature"
 last_modified = "2022-08-22 03:09:27"
-prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/Shifting_Gears)" }
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/Shifting_Gears); takes the Ingot" }
 
 [weenie.int]
 ItemType = 16
@@ -228,3 +228,79 @@ quest = "OwnsItem-88413"
 type = "InqQuest"
 extent = 1.0
 message = "QueenElysaInDangerTalkYuudai"
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqOwnsItems"
+order = 1
+extent = 1.0
+message = "OwnsItem-88413"
+destination_type = 0
+weenie_class_id = 88413
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "OwnsItem-88413"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+extent = 1.0
+message = "QueenElysaInDangerTalkYuudai"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "You came with word on the task at hand?"
+
+[[weenie.emote.action]]
+type = "TakeItems"
+order = 2
+delay = 1.0
+extent = 1.0
+destination_type = 0
+weenie_class_id = 88413
+stack_size = -1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+delay = 1.0
+extent = 1.0
+message = "Ahh, this information is most useful. The target has been located and has little guard."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 4
+delay = 1.0
+extent = 1.0
+message = "We must act quickly. Go find the lady in purple armor in the house just outside of Cragstone."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 5
+delay = 1.0
+extent = 1.0
+message = "Her Mistress says this substance I have applied to your weapon will sever her tie to the lifestone as it severs her flesh."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 6
+delay = 1.0
+extent = 1.0
+message = "It sounds like she only has a couple guards with her. Dispatch of her and bring me back her bow as proof of your work."

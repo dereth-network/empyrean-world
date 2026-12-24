@@ -3,7 +3,7 @@ class = 72918
 class_name = "ace72918-fionaworon"
 type = "Creature"
 last_modified = "2023-04-09 17:44:47"
-prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "inferred: the one page of its name gives this patch" }
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: by the page of the rescue (https://wiki.dereth.network/wiki/Rescue_Fiona_Woron)" }
 
 [weenie.int]
 ItemType = 16
@@ -65,6 +65,26 @@ destination_type = 2
 weenie_class_id = 8371
 stack_size = 1
 palette = 2
+
+[[weenie.generator]]
+probability = -1.0
+weenie_class_id = 72950
+delay = 180.0
+init_create = 1
+max_create = 1
+when_create = 1
+where_create = 4
+stack_size = 0
+palette_id = 0
+shade = 0.0
+obj_cell_id = 0x7E0401AE
+origin_x = 20.0267
+origin_y = -176.783
+origin_z = -12.0
+angles_w = 1.0
+angles_x = 0.0
+angles_y = 0.0
+angles_z = 0.0
 
 [[weenie.emote]]
 category = "Use"
@@ -249,6 +269,125 @@ extent = 1.0
 message = "Get me out of here please!"
 
 [[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "ThugHideoutCured@2"
+
+[[weenie.emote.action]]
+type = "StampMyQuest"
+extent = 1.0
+message = "ThugHideoutCured"
+
+[[weenie.emote.action]]
+type = "TakeItems"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 72945
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Say"
+order = 2
+extent = 40.0
+message = "Oh thank you, I'm feeling much better already, I think that did the trick."
+
+[[weenie.emote.action]]
+type = "Generate"
+order = 3
+extent = 1.0
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "ThugHideoutCured@3"
+
+[[weenie.emote.action]]
+type = "StampMyQuest"
+extent = 1.0
+message = "ThugHideoutCured"
+
+[[weenie.emote.action]]
+type = "TakeItems"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 72946
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Say"
+order = 2
+extent = 40.0
+message = "Oh thank you, I'm... not feeling so well."
+
+[[weenie.emote.action]]
+type = "Generate"
+order = 3
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 4
+extent = 1.0
+motion = 0x40000011
+
+[[weenie.emote.action]]
+type = "DeleteSelf"
+order = 5
+delay = 1.0
+extent = 1.0
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "ThugHideoutCured@4"
+
+[[weenie.emote.action]]
+type = "StampMyQuest"
+extent = 1.0
+message = "ThugHideoutCured"
+
+[[weenie.emote.action]]
+type = "TakeItems"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 72947
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Say"
+order = 2
+extent = 40.0
+message = "Oh thank you, I'm... not feeling so well."
+
+[[weenie.emote.action]]
+type = "Generate"
+order = 3
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "LocalSignal"
+order = 4
+extent = 1.0
+message = "SpawnWight"
+
+[[weenie.emote.action]]
+type = "DeleteSelf"
+order = 5
+extent = 1.0
+
+[[weenie.emote]]
 category = "ReceiveLocalSignal"
 probability = 1.0
 quest = "Escape"
@@ -276,3 +415,33 @@ angles_w = 1.0
 angles_x = 0.0
 angles_y = 0.0
 angles_z = 0.0
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 72945
+
+[[weenie.emote.action]]
+type = "InqMyQuest"
+extent = 1.0
+message = "ThugHideoutPrisonBreak@2"
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 72946
+
+[[weenie.emote.action]]
+type = "InqMyQuest"
+extent = 1.0
+message = "ThugHideoutPrisonBreak@3"
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 72947
+
+[[weenie.emote.action]]
+type = "InqMyQuest"
+extent = 1.0
+message = "ThugHideoutPrisonBreak@4"

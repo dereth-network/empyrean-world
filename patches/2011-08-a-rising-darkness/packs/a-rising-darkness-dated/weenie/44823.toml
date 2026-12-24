@@ -3,7 +3,7 @@ class = 44823
 class_name = "ace44823-derethiancombatarena"
 type = "Creature"
 last_modified = "2022-08-22 03:09:27"
-prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/A_Rising_Darkness)" }
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/A_Rising_Darkness); asks for the second tier of rares after the first" }
 
 [weenie.int]
 ItemType = 16
@@ -461,56 +461,6 @@ message = "RareFound"
 category = "TestSuccess"
 probability = 1.0
 quest = "OwnsItem-43407"
-
-[[weenie.emote.action]]
-type = "Goto"
-extent = 1.0
-message = "RareFound"
-
-[[weenie.emote]]
-category = "TestSuccess"
-probability = 1.0
-quest = "OwnsItem-45360"
-
-[[weenie.emote.action]]
-type = "Goto"
-extent = 1.0
-message = "RareFound"
-
-[[weenie.emote]]
-category = "TestSuccess"
-probability = 1.0
-quest = "OwnsItem-45366"
-
-[[weenie.emote.action]]
-type = "Goto"
-extent = 1.0
-message = "RareFound"
-
-[[weenie.emote]]
-category = "TestSuccess"
-probability = 1.0
-quest = "OwnsItem-45367"
-
-[[weenie.emote.action]]
-type = "Goto"
-extent = 1.0
-message = "RareFound"
-
-[[weenie.emote]]
-category = "TestSuccess"
-probability = 1.0
-quest = "OwnsItem-45368"
-
-[[weenie.emote.action]]
-type = "Goto"
-extent = 1.0
-message = "RareFound"
-
-[[weenie.emote]]
-category = "TestSuccess"
-probability = 1.0
-quest = "OwnsItem-45369"
 
 [[weenie.emote.action]]
 type = "Goto"
@@ -1386,16 +1336,6 @@ try_to_bond = false
 [[weenie.emote]]
 category = "TestFailure"
 probability = 1.0
-quest = "OwnsItem-45369"
-
-[[weenie.emote.action]]
-type = "Goto"
-extent = 1.0
-message = "CheckForT2Rares"
-
-[[weenie.emote]]
-category = "TestFailure"
-probability = 1.0
 quest = "OwnsItem-30181"
 
 [[weenie.emote.action]]
@@ -1818,6 +1758,16 @@ type = "DirectBroadcast"
 order = 1
 extent = 1.0
 message = "You must be a player killer to enter the %n."
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "OwnsItem-43407"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "CheckForT2Rares"
 
 [[weenie.emote]]
 category = "EventSuccess"

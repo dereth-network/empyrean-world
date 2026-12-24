@@ -3,7 +3,7 @@ class = 87822
 class_name = "ace87822-poolofgoo"
 type = "Creature"
 last_modified = "2022-08-22 03:09:27"
-prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "inferred: shares its quest flags with classes of this patch" }
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "inferred: shares its quest flags with classes of this patch; hands out the Royal Olthoi Jelly" }
 
 [weenie.int]
 ItemType = 16
@@ -133,3 +133,43 @@ order = 2
 delay = 1.0
 extent = 1.0
 motion = 0x41000003
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "OlthoiJellyRoyalDeruPickedUp"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You fill a jar full of the disgusting jelly."
+
+[[weenie.emote.action]]
+type = "ForceMotion"
+order = 1
+extent = 1.0
+motion = 0x40000018
+
+[[weenie.emote.action]]
+type = "ForceMotion"
+order = 2
+delay = 1.0
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "Give"
+order = 3
+extent = 1.0
+destination_type = 0
+weenie_class_id = 87823
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 4
+extent = 1.0
+message = "OlthoiJellyRoyalDeruPickedUp"

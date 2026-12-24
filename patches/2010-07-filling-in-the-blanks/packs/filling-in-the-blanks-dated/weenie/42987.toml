@@ -3,7 +3,7 @@ class = 42987
 class_name = "ace42987-messengerforthestranger"
 type = "Creature"
 last_modified = "2022-08-22 03:09:27"
-prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/Filling_in_the_Blanks)" }
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/Filling_in_the_Blanks); hands over the Ingot" }
 
 [weenie.int]
 ItemType = 16
@@ -145,3 +145,66 @@ type = "Tell"
 order = 1
 extent = 1.0
 message = "Should he decide you are both skilled and trustworthy, he will likely send you back my way."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "QueenElysaInDangerTalkMessenger"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "It is good to see Borelean has decided Master's information to be the truth."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "You are the one he chose for this mission? Well I hope you are ready."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "You must trust the directions I give you, for they are passed down from my master and his power is great. Any falter in your actions could have effects that last throughout time. And then your name would be remembered for entirely different reasons...."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 3
+delay = 1.0
+extent = 1.0
+destination_type = 0
+weenie_class_id = 88413
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 4
+delay = 1.0
+extent = 1.0
+message = "Take this information to the man hiding out in Rithwic. He will direct you from there."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 5
+delay = 1.0
+extent = 1.0
+message = "No matter how crazy his directions sound, or how uncomfortable they may make you, you must complete his orders without fail."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 6
+delay = 1.0
+extent = 1.0
+message = "Go now, before history takes the wrong course."
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 7
+extent = 1.0
+message = "QueenElysaInDangerTalkMessenger"

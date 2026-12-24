@@ -1,6 +1,6 @@
 [[weenie]]
 class = 5898
-prov = { from = "authored", by = "Dereth Network", note = "dated: changed in place; what it pays from this patch (https://wiki.dereth.network/wiki/Learning_From_Experience/Trophy_XP_Updates), and ACE's data still has what it paid before" }
+prov = { from = "authored", by = "Dereth Network", note = "dated: changed in place; what it pays from this patch (https://wiki.dereth.network/wiki/Learning_From_Experience/Trophy_XP_Updates), where ACE's has the older; makes Balor's Robe from the hide" }
 
 [[weenie.emote]]
 category = "Refuse"
@@ -940,6 +940,21 @@ extent = 1.0
 message = "This is a nice shiny bauble!  I can't do anything with it though.  Maybe one of the outlaws in Bandit Castle can help you."
 
 [[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 36703
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 1
+extent = 1.0
+message = "AllowBalorRobe@2"
+
+[[weenie.emote]]
 category = "HeartBeat"
 probability = 0.001
 style = 0x8000003D
@@ -1604,3 +1619,34 @@ order = 3
 delay = 1.0
 extent = 1.0
 message = "Will miracles never cease?  The Hoary Mattekar has returned!  A beautiful and ferocious creature.  And most people looking at it see nothing but a robe.  Such a shame.  Give me the hide."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "AllowBalorRobe@2"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "Yi Yo-Jin rubs the fur between his fingers and peers closely at it."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "This is a rather unusual Mattekar hide. Hmm, the last time I saw fur like this was when I visited Linvak Tu..."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "No, No, No! I am not going to be responsible for making a robe out of this hide."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+delay = 1.0
+extent = 1.0
+message = "What are you doing, trying to get me killed?"

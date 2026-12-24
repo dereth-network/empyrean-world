@@ -3,7 +3,7 @@ class = 34952
 class_name = "ace34952-leyline"
 type = "Creature"
 last_modified = "2023-06-05 00:31:03"
-prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "by id: class id between classes named in 2007-02-rekindling-the-light" }
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "by id: class id between classes named in 2007-02-rekindling-the-light; says what happens to one who comes back early; the spell ACE names isn't in its data" }
 
 [weenie.int]
 ItemType = 16
@@ -63,6 +63,24 @@ quest = "EnhancingMucor_Repeat"
 type = "InqEvent"
 extent = 1.0
 message = "SavingAsheronsManaBarrierUpEvent"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "EnhancingMucor_Wait"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+delay = 1.0
+extent = 1.0
+message = "Without warning, you feel a sudden sapping of mana from you! You have prepared mucor too recently, and as a result the ley line and mucor have sapped energy from the active spells surrounding you!"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "As you were delayed by the backlash, you are unable to retrieve the piece of mucor you inserted into the ley line, and it becomes part of the stream of mana."
 
 [[weenie.emote]]
 category = "QuestFailure"

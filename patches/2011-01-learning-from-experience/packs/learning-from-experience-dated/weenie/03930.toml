@@ -1,6 +1,6 @@
 [[weenie]]
 class = 3930
-prov = { from = "authored", by = "Dereth Network", note = "dated: changed in place; what it pays from this patch (https://wiki.dereth.network/wiki/Learning_From_Experience/Quest_XP_Updates), and ACE's data still has what it paid before" }
+prov = { from = "authored", by = "Dereth Network", note = "dated: changed in place; what it pays from this patch (https://wiki.dereth.network/wiki/Learning_From_Experience/Quest_XP_Updates), where ACE's has the older; with the three Olthoi kill tasks" }
 
 [[weenie.emote]]
 category = "Refuse"
@@ -2473,6 +2473,245 @@ extent = 1.0
 message = "You may complete the Olthoi Drone Kill Task quest again in %tqt."
 
 [[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "KilltaskOlthoiNettlerWait"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You may complete the Olthoi Nettler Kill Task quest again in %tqt."
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 1
+extent = 1.0
+message = "KillTaskNymph"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "KilltaskOlthoiNettler@KillTaskInProgress"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "KilltaskOlthoiNettler@KillTaskCompleted"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "KilltaskOlthoiNymphWait"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You may complete the Olthoi Nymph Kill Task quest again in %tqt."
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 1
+extent = 1.0
+message = "KillTaskDrone"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "KilltaskOlthoiNettler@KillTaskCompleted"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Excellent work, friend! You have slain many Olthoi Nettlers! Allow me to reward you!"
+
+[[weenie.emote.action]]
+type = "AwardNoShareXP"
+order = 1
+delay = 1.0
+extent = 1.0
+amount_64 = 37500
+hero_xp_64 = 0
+
+[[weenie.emote.action]]
+type = "AddCharacterTitle"
+order = 2
+extent = 1.0
+amount = 160
+
+[[weenie.emote.action]]
+type = "Give"
+order = 3
+delay = 1.0
+extent = 1.0
+destination_type = 0
+weenie_class_id = 32721
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 4
+extent = 1.0
+message = "KilltaskOlthoiNettlerWait"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 5
+extent = 1.0
+message = "KilltaskOlthoiNettler"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 6
+delay = 1.0
+extent = 1.0
+message = "Congratulations! You are now truly a Perforated Knight!"
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 7
+extent = 1.0
+message = "KillTaskNymph"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "KilltaskOlthoiNymph@KillTaskInProgress"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "KilltaskOlthoiNymph@KillTaskCompleted"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "KilltaskOlthoiNymph@KillTaskCompleted"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Excellent work, friend! You have slain many Olthoi Nymphs! Allow me to reward you!"
+
+[[weenie.emote.action]]
+type = "AwardNoShareXP"
+order = 1
+delay = 1.0
+extent = 1.0
+amount_64 = 120000
+hero_xp_64 = 0
+
+[[weenie.emote.action]]
+type = "AddCharacterTitle"
+order = 2
+extent = 1.0
+amount = 164
+
+[[weenie.emote.action]]
+type = "Give"
+order = 3
+delay = 1.0
+extent = 1.0
+destination_type = 0
+weenie_class_id = 32722
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 4
+extent = 1.0
+message = "KilltaskOlthoiNymphWait"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 5
+extent = 1.0
+message = "KilltaskOlthoiNymph"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 6
+delay = 1.0
+extent = 1.0
+message = "Congratulations! You are now truly a Nymph Maniac!"
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 7
+extent = 1.0
+message = "KillTaskDrone"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "KilltaskOlthoiDrone@KillTaskInProgress"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "KilltaskOlthoiDrone@KillTaskCompleted"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "KilltaskOlthoiDrone@KillTaskCompleted"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Excellent work, friend! You have slain many Olthoi Drones! Allow me to reward you!"
+
+[[weenie.emote.action]]
+type = "AwardNoShareXP"
+order = 1
+delay = 1.0
+extent = 1.0
+amount_64 = 180000
+hero_xp_64 = 0
+
+[[weenie.emote.action]]
+type = "AddCharacterTitle"
+order = 2
+extent = 1.0
+amount = 162
+
+[[weenie.emote.action]]
+type = "Give"
+order = 3
+delay = 1.0
+extent = 1.0
+destination_type = 0
+weenie_class_id = 32720
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 4
+extent = 1.0
+message = "KilltaskOlthoiDroneWait"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 5
+extent = 1.0
+message = "KilltaskOlthoiDrone"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 6
+delay = 1.0
+extent = 1.0
+message = "Congratulations! You are now truly a Pest Control!"
+
+[[weenie.emote]]
 category = "QuestFailure"
 probability = 1.0
 quest = "KilltaskOlthoiDrone@KillTaskCompleted"
@@ -2488,6 +2727,151 @@ order = 1
 delay = 1.0
 extent = 1.0
 message = "Return to me after you have killed %tqm Olthoi Drones and I will reward you."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "KilltaskOlthoiNettlerWait"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "KilltaskOlthoiNettler@KillTaskInProgress"
+min = 1
+max = 2147483647
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "KilltaskOlthoiNettler@KillTaskInProgress"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Track down and slay %tqm Olthoi Nettlers and I will reward you appropriately."
+
+[[weenie.emote.action]]
+type = "SetQuestCompletions"
+order = 1
+extent = 1.0
+message = "KilltaskOlthoiNettler"
+amount = 0
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 2
+extent = 1.0
+message = "KillTaskNymph"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "KilltaskOlthoiNymphWait"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "KilltaskOlthoiNymph@KillTaskInProgress"
+min = 1
+max = 2147483647
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "KilltaskOlthoiNettler@KillTaskCompleted"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You've killed %tqc out of %tqm Olthoi Nettlers."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "Return to me after you have killed %tqm Olthoi Nettlers and I will reward you."
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 2
+extent = 1.0
+message = "KillTaskNymph"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "KilltaskOlthoiNymph@KillTaskInProgress"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Track down and slay %tqm Olthoi Nymphs and I will reward you appropriately."
+
+[[weenie.emote.action]]
+type = "SetQuestCompletions"
+order = 1
+extent = 1.0
+message = "KilltaskOlthoiNymph"
+amount = 0
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 2
+extent = 1.0
+message = "KillTaskDrone"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "KilltaskOlthoiDroneWait"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "KilltaskOlthoiDrone@KillTaskInProgress"
+min = 1
+max = 2147483647
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "KilltaskOlthoiNymph@KillTaskCompleted"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You've killed %tqc out of %tqm Olthoi Nymphs."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "Return to me after you have killed %tqm Olthoi Nymphs and I will reward you."
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 2
+extent = 1.0
+message = "KillTaskDrone"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "KilltaskOlthoiDrone@KillTaskInProgress"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Track down and slay %tqm Olthoi Drones and I will reward you appropriately."
+
+[[weenie.emote.action]]
+type = "SetQuestCompletions"
+order = 1
+extent = 1.0
+message = "KilltaskOlthoiDrone"
+amount = 0
 
 [[weenie.emote]]
 category = "TestSuccess"
@@ -2698,3 +3082,39 @@ order = 3
 delay = 1.0
 extent = 1.0
 message = "I collect Olthoi trophies.  If you're willing to give yours up, I'll return part of it as a useful item. I can also upgrade your old Olthoi Helm if you have one. I've heard that people have been able to pry the heads off of those Olthoi Eviscerators too. I'd sure like to get some of those, maybe I can craft a helm from them as well."
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 4
+extent = 1.0
+message = "KillTaskNettler"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "KillTaskNettler"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "KilltaskOlthoiNettlerWait"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "KillTaskNymph"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "KilltaskOlthoiNymphWait"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "KillTaskDrone"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "KilltaskOlthoiDroneWait"

@@ -1,6 +1,6 @@
 [[weenie]]
 class = 40897
-prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "set again as what its lists name comes" }
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: he starts the story from this patch on (https://wiki.dereth.network/wiki/Thug_Hideout)" }
 
 [[weenie.emote]]
 category = "Refuse"
@@ -255,3 +255,66 @@ type = "InqYesNo"
 extent = 1.0
 message = "InqYesNo_2"
 test_string = "The quest has already been started. Would you still like to enter?"
+
+[[weenie.emote]]
+category = "EventFailure"
+probability = 1.0
+quest = "StoryUnknownWarrior@2"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You want to hear the story of the Unknown Warrior huh?"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Well I will share this part of the story with you, this very town was attacked by his foot soldiers not too long ago."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "They were searching for me. However my family and I had moved over to Lin, knowing we were being hunted."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+extent = 1.0
+message = "It didn't take long for them to track me down and I faced them head on in attempts to save the innocent townsfolk from their abuse."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 4
+extent = 1.0
+message = "However they made off with my wife during the battle. And that was when we found the hideout..."
+
+[[weenie.emote.action]]
+type = "StopEvent"
+order = 5
+extent = 1.0
+message = "ThugHideoutLockout"
+
+[[weenie.emote.action]]
+type = "StartEvent"
+order = 6
+extent = 1.0
+message = "StoryUnknownWarrior"
+
+[[weenie.emote.action]]
+type = "Give"
+order = 7
+extent = 1.0
+destination_type = 0
+weenie_class_id = 41929
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "CastSpellInstant"
+order = 8
+extent = 1.0
+spell_id = 5018

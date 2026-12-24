@@ -1,0 +1,900 @@
+[[weenie]]
+class = 72913
+class_name = "ace72913-mixingbasin"
+type = "Creature"
+last_modified = "2023-04-09 17:44:47"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: by the page of the rescue (https://wiki.dereth.network/wiki/Rescue_Fiona_Woron); its own page has it in September" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 40
+ItemsCapacity = -1
+ContainersCapacity = -1
+Mass = 120
+ItemUseable = 32
+Level = 5
+ArmorType = 0
+PhysicsState = 6292504
+RadarBlipColor = 3
+ShowableOnRadar = 0
+PlayerKillerStatus = 16
+XpOverride = 154
+
+[weenie.bool]
+Stuck = true
+AllowGive = true
+ReportCollisions = true
+Ethereal = false
+Attackable = false
+ReportCollisionsAsEnvironment = true
+AllowEdgeSlide = true
+AiImmobile = true
+DontTurnOrMoveWhenGiving = true
+NpcLooksLikeObject = true
+NpcInteractsSilently = true
+
+[weenie.float]
+HeartbeatInterval = 5.0
+HeartbeatTimestamp = 0.0
+HealthRate = 0.16
+StaminaRate = 5.0
+ManaRate = 1.0
+ArmorModVsSlash = 0.9
+ArmorModVsPierce = 1.0
+ArmorModVsBludgeon = 1.1
+ArmorModVsCold = 0.4
+ArmorModVsFire = 0.4
+ArmorModVsAcid = 1.0
+ArmorModVsElectric = 0.6
+UseRadius = 3.0
+ResistSlash = 1.0
+ResistPierce = 1.0
+ResistBludgeon = 1.0
+ResistFire = 1.0
+ResistCold = 1.0
+ResistAcid = 1.0
+ResistElectric = 1.0
+ResistHealthBoost = 1.0
+ResistStaminaDrain = 1.0
+ResistStaminaBoost = 1.0
+ResistManaDrain = 1.0
+ResistManaBoost = 1.0
+ObviousRadarRange = 10.0
+ResistHealthDrain = 1.0
+
+[weenie.string]
+Name = "Mixing Basin"
+LongDesc = "This bowl is used for mixing potions."
+
+[weenie.did]
+Setup = 0x020000AC
+SoundTable = 0x20000014
+CombatTable = 0x30000000
+Icon = 0x060012C9
+PhysicsEffectTable = 0x3400002B
+
+[weenie.attribute]
+Strength = { init_level = 70 }
+Endurance = { init_level = 70 }
+Quickness = { init_level = 60 }
+Coordination = { init_level = 65 }
+Focus = { init_level = 50 }
+Self = { init_level = 50 }
+
+[weenie.vital]
+MaxHealth = { init_level = 75, current_level = 110 }
+MaxStamina = { init_level = 110, current_level = 180 }
+MaxMana = { init_level = 55, current_level = 105 }
+
+[weenie.body_part]
+Head = { d_type = 4, bh = 1, hlf = 0.33, hrf = 0.33, hlb = 0.33, hrb = 0.33 }
+Chest = { d_type = 4, bh = 2, hlf = 0.44, mlf = 0.17, hrf = 0.44, mrf = 0.17, hlb = 0.44, mlb = 0.17, hrb = 0.44, mrb = 0.17 }
+Abdomen = { d_type = 4, bh = 3, mlf = 0.17, mrf = 0.17, mlb = 0.17, mrb = 0.17 }
+UpperArm = { d_type = 4, bh = 1, hlf = 0.23, mlf = 0.03, hrf = 0.23, mrf = 0.03, hlb = 0.23, mlb = 0.03, hrb = 0.23, mrb = 0.03 }
+LowerArm = { d_type = 4, bh = 2, mlf = 0.3, mrf = 0.3, mlb = 0.3, mrb = 0.3 }
+Hand = { d_type = 4, d_val = 2, d_var = 0.75, bh = 2, mlf = 0.2, mrf = 0.2, mlb = 0.2, mrb = 0.2 }
+UpperLeg = { d_type = 4, bh = 3, mlf = 0.13, llf = 0.18, mrf = 0.13, lrf = 0.18, mlb = 0.13, llb = 0.18, mrb = 0.13, lrb = 0.18 }
+LowerLeg = { d_type = 4, bh = 3, llf = 0.6, lrf = 0.6, llb = 0.6, lrb = 0.6 }
+Foot = { d_type = 4, d_val = 2, d_var = 0.75, bh = 3, llf = 0.22, lrf = 0.22, llb = 0.22, lrb = 0.22 }
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 41094
+
+[[weenie.emote.action]]
+type = "InqMyQuest"
+extent = 1.0
+message = "MixingBasinB@26"
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 72910
+
+[[weenie.emote.action]]
+type = "InqMyQuest"
+extent = 1.0
+message = "MixingBasinA@27"
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 41101
+
+[[weenie.emote.action]]
+type = "InqMyQuest"
+extent = 1.0
+message = "MixingBasinA@28"
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 41103
+
+[[weenie.emote.action]]
+type = "InqMyQuest"
+extent = 1.0
+message = "MixingBasinA@29"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "MixingBasinB@26"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "blue"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "MixingBasinC@26"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "green"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "MixingBasinD@26"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "gray"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "MixingBasinA@26"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You already poured some of this liquid into the basin."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "MixingBasinA@27"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "blue"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "MixingBasinC@27"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "orange"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "MixingBasinD@27"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "pink"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "MixingBasinB@27"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You already poured some of this liquid into the basin."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "MixingBasinA@28"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "green"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "MixingBasinB@28"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "orange"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "MixingBasinD@28"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "purple"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "MixingBasinC@28"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You already poured some of this liquid into the basin."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "MixingBasinA@29"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "gray"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "MixingBasinB@29"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "pink"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "MixingBasinC@29"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "purple"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "MixingBasinD@29"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You already poured some of this liquid into the basin."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "MixingBasinB@26"
+
+[[weenie.emote.action]]
+type = "InqMyQuest"
+extent = 1.0
+message = "MixingBasinC@26"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "MixingBasinC@26"
+
+[[weenie.emote.action]]
+type = "InqMyQuest"
+extent = 1.0
+message = "MixingBasinD@26"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "MixingBasinD@26"
+
+[[weenie.emote.action]]
+type = "InqMyQuest"
+extent = 1.0
+message = "MixingBasinA@26"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "MixingBasinA@26"
+
+[[weenie.emote.action]]
+type = "StampMyQuest"
+extent = 1.0
+message = "MixingBasinA"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+extent = 1.0
+message = "You pour some of the liquid into the empty basin."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "MixingBasinA@27"
+
+[[weenie.emote.action]]
+type = "InqMyQuest"
+extent = 1.0
+message = "MixingBasinC@27"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "MixingBasinC@27"
+
+[[weenie.emote.action]]
+type = "InqMyQuest"
+extent = 1.0
+message = "MixingBasinD@27"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "MixingBasinD@27"
+
+[[weenie.emote.action]]
+type = "InqMyQuest"
+extent = 1.0
+message = "MixingBasinB@27"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "MixingBasinB@27"
+
+[[weenie.emote.action]]
+type = "StampMyQuest"
+extent = 1.0
+message = "MixingBasinB"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+extent = 1.0
+message = "You pour some of the liquid into the empty basin."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "MixingBasinA@28"
+
+[[weenie.emote.action]]
+type = "InqMyQuest"
+extent = 1.0
+message = "MixingBasinB@28"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "MixingBasinB@28"
+
+[[weenie.emote.action]]
+type = "InqMyQuest"
+extent = 1.0
+message = "MixingBasinD@28"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "MixingBasinD@28"
+
+[[weenie.emote.action]]
+type = "InqMyQuest"
+extent = 1.0
+message = "MixingBasinC@28"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "MixingBasinC@28"
+
+[[weenie.emote.action]]
+type = "StampMyQuest"
+extent = 1.0
+message = "MixingBasinC"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+extent = 1.0
+message = "You pour some of the liquid into the empty basin."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "MixingBasinA@29"
+
+[[weenie.emote.action]]
+type = "InqMyQuest"
+extent = 1.0
+message = "MixingBasinB@29"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "MixingBasinB@29"
+
+[[weenie.emote.action]]
+type = "InqMyQuest"
+extent = 1.0
+message = "MixingBasinC@29"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "MixingBasinC@29"
+
+[[weenie.emote.action]]
+type = "InqMyQuest"
+extent = 1.0
+message = "MixingBasinD@29"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "MixingBasinD@29"
+
+[[weenie.emote.action]]
+type = "StampMyQuest"
+extent = 1.0
+message = "MixingBasinD"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+extent = 1.0
+message = "You pour some of the liquid into the empty basin."
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "OwnsItem-72938_2"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You already have a vial of this solution."
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 1
+extent = 1.0
+message = "reset"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "OwnsItem-72939_2"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You already have a vial of this solution."
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 1
+extent = 1.0
+message = "reset"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "OwnsItem-72940_2"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You already have a vial of this solution."
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 1
+extent = 1.0
+message = "reset"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "OwnsItem-72941_2"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You already have a vial of this solution."
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 1
+extent = 1.0
+message = "reset"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "OwnsItem-72942_2"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You already have a vial of this solution."
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 1
+extent = 1.0
+message = "reset"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "OwnsItem-72943_2"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You already have a vial of this solution."
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 1
+extent = 1.0
+message = "reset"
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "OwnsItem-72938_2"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+destination_type = 0
+weenie_class_id = 72938
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 1
+extent = 1.0
+message = "reset"
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "OwnsItem-72939_2"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+destination_type = 0
+weenie_class_id = 72939
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 1
+extent = 1.0
+message = "reset"
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "OwnsItem-72940_2"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+destination_type = 0
+weenie_class_id = 72940
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 1
+extent = 1.0
+message = "reset"
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "OwnsItem-72941_2"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+destination_type = 0
+weenie_class_id = 72941
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 1
+extent = 1.0
+message = "reset"
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "OwnsItem-72942_2"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+destination_type = 0
+weenie_class_id = 72942
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 1
+extent = 1.0
+message = "reset"
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "OwnsItem-72943_2"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+destination_type = 0
+weenie_class_id = 72943
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 1
+extent = 1.0
+message = "reset"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "blue"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You mix some of the liquid in the bottle to that already in the basin."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+extent = 1.0
+message = "After stirring carefully you remove a vial of the solution."
+
+[[weenie.emote.action]]
+type = "InqOwnsItems"
+order = 2
+extent = 1.0
+message = "OwnsItem-72938_2"
+destination_type = 0
+weenie_class_id = 72938
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "green"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You mix some of the liquid in the bottle to that already in the basin."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+extent = 1.0
+message = "After stirring carefully you remove a vial of the solution."
+
+[[weenie.emote.action]]
+type = "InqOwnsItems"
+order = 2
+extent = 1.0
+message = "OwnsItem-72939_2"
+destination_type = 0
+weenie_class_id = 72939
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "gray"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You mix some of the liquid in the bottle to that already in the basin."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+extent = 1.0
+message = "After stirring carefully you remove a vial of the solution."
+
+[[weenie.emote.action]]
+type = "InqOwnsItems"
+order = 2
+extent = 1.0
+message = "OwnsItem-72940_2"
+destination_type = 0
+weenie_class_id = 72940
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "orange"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You mix some of the liquid in the bottle to that already in the basin."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+extent = 1.0
+message = "After stirring carefully you remove a vial of the solution."
+
+[[weenie.emote.action]]
+type = "InqOwnsItems"
+order = 2
+extent = 1.0
+message = "OwnsItem-72941_2"
+destination_type = 0
+weenie_class_id = 72941
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "pink"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You mix some of the liquid in the bottle to that already in the basin."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+extent = 1.0
+message = "After stirring carefully you remove a vial of the solution."
+
+[[weenie.emote.action]]
+type = "InqOwnsItems"
+order = 2
+extent = 1.0
+message = "OwnsItem-72942_2"
+destination_type = 0
+weenie_class_id = 72942
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "purple"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You mix some of the liquid in the bottle to that already in the basin."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+extent = 1.0
+message = "After stirring carefully you remove a vial of the solution."
+
+[[weenie.emote.action]]
+type = "InqOwnsItems"
+order = 2
+extent = 1.0
+message = "OwnsItem-72943_2"
+destination_type = 0
+weenie_class_id = 72943
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "reset"
+
+[[weenie.emote.action]]
+type = "EraseMyQuest"
+extent = 1.0
+message = "MixingBasinA"
+
+[[weenie.emote.action]]
+type = "EraseMyQuest"
+order = 1
+extent = 1.0
+message = "MixingBasinB"
+
+[[weenie.emote.action]]
+type = "EraseMyQuest"
+order = 2
+extent = 1.0
+message = "MixingBasinC"
+
+[[weenie.emote.action]]
+type = "EraseMyQuest"
+order = 3
+extent = 1.0
+message = "MixingBasinD"

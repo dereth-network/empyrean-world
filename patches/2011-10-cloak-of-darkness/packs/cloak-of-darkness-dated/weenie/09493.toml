@@ -1,6 +1,6 @@
 [[weenie]]
 class = 9493
-prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: changed in place; its own page says it changed at this patch" }
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: changed in place; its own page says it changed at this patch; takes the Jester's Token" }
 
 [[weenie.emote]]
 category = "Refuse"
@@ -94,6 +94,21 @@ order = 3
 delay = 1.0
 extent = 1.0
 message = "Thanking_Rewards"
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 37290
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 1
+extent = 1.0
+message = "tradejestercard@17"
 
 [[weenie.emote]]
 category = "Use"
@@ -1011,3 +1026,26 @@ stack_size = 1
 palette = 0
 shade = 0.0
 try_to_bond = false
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "tradejestercard@17"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+extent = 1.0
+message = "tradejestercard"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Very well. You may gamble one card with the High-Stakes Gamesmaster over there."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 0.5
+extent = 1.0
+message = "I don't know why I agreed to gamble these cards. That funny fellow was just so persuasive! I agreed before I even asked myself the most important question in gambling. What's my take?"

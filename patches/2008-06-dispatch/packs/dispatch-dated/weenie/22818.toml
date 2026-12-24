@@ -1,6 +1,6 @@
 [[weenie]]
 class = 22818
-prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "inferred: changed in place; what its lists name comes" }
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "inferred: changed in place; what its lists name comes; mends Lilitha's bow of June 2008" }
 
 [[weenie.emote]]
 category = "Refuse"
@@ -102,16 +102,6 @@ shade = 0.0
 try_to_bond = false
 
 [[weenie.emote]]
-category = "Give"
-probability = 1.0
-weenie_class_id = 2024
-
-[[weenie.emote.action]]
-type = "UpdateQuest"
-extent = 1.0
-message = "LilithasBowGiven"
-
-[[weenie.emote]]
 category = "Use"
 probability = 1.0
 
@@ -172,11 +162,68 @@ extent = 1.0
 type = "Tell"
 order = 1
 extent = 1.0
-message = "Very nice, very nice. This is one of the better examples of Lilitha's early work. You were lucky to find this."
+message = "Very nice. I see you found one of the rarer pieces of Lilitha's work. A pity some idiot stepped on it and cracked it. You didn't step on this, did you? No matter, I think I can fix it..."
 
 [[weenie.emote.action]]
-type = "AwardXP"
+type = "DirectBroadcast"
 order = 2
+delay = 0.25
 extent = 1.0
-amount_64 = 25000
-hero_xp_64 = 0
+message = "Eldrista the Adventurer works on the bow for a moment..."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 3
+delay = 2.0
+extent = 1.0
+destination_type = 0
+weenie_class_id = 38050
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 4
+delay = 0.25
+extent = 1.0
+message = "Here you go, all fixed. And a little something extra for letting me practice fixing something so well-crafted."
+
+[[weenie.emote.action]]
+type = "AwardLevelProportionalXP"
+order = 5
+extent = 1.0
+min_64 = 80000
+max_64 = 353080
+display = false
+percent = 0.4
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 38049
+
+[[weenie.emote.action]]
+type = "UpdateQuest"
+extent = 1.0
+message = "LilithasBowGiven"
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 38050
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Not the archer type, huh? Ah well, I guess I can give you something else for it."
+
+[[weenie.emote.action]]
+type = "AwardLevelProportionalXP"
+order = 1
+extent = 1.0
+min_64 = 10000
+max_64 = 44135
+display = false
+percent = 0.05

@@ -3,7 +3,7 @@ class = 39054
 class_name = "ace39054-aunkimintari"
 type = "Creature"
 last_modified = "2023-09-08 17:32:38"
-prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/Seeds_of_Corruption)" }
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/Seeds_of_Corruption); takes the Royal Olthoi Jelly" }
 
 [weenie.int]
 ItemType = 16
@@ -123,6 +123,74 @@ stack_size = 1
 palette = 0
 shade = 0.0
 try_to_bond = false
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 87823
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Ugh. Only something that smells this bad could attract Wharu. It will work, and I guess that is what matters most."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "Aun Kimintari stashes the jar into a heavy bag, which cuts off some of the smell."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+delay = 1.0
+extent = 1.0
+message = "Now, for the next part we need. Our scouts have found a place in the Roots where the minions of 'T'thuun' have collected the power of this world into a shard, and then corrupted it. I can use this power to anger Wharu against these creatures."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 4
+delay = 1.0
+extent = 1.0
+message = "I can protect you from the shard's corruption using a trick taught to me by these 'Societies' your Xuta has created."
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 5
+extent = 1.0
+message = "CanPickupLargeCorruptedManaShard"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 6
+extent = 1.0
+message = "GuardianoftheDeruTrees_StartShard"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 7
+extent = 1.0
+message = "OlthoiJellyRoyalDeruPickedUp"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 8
+delay = 1.0
+extent = 1.0
+message = "Aun Kimintari chants softly while tapping on her drum with one hand. you feel a wash of power settle over you."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 9
+delay = 1.0
+extent = 1.0
+message = "You'll find the shard under the roots of the Deru, guarded by this T'thuun's minions. Bring it to me, and we can set the trap in motion."
 
 [[weenie.emote]]
 category = "Use"
