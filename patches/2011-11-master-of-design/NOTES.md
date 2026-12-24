@@ -4,9 +4,9 @@ The update of November 2011. It went live on 2011-11-08.
 New quests, as the wiki lists them: Wardley and the Wights; Strathelar Royal Cloak Quest.
 New places: Frozen Wight Lair; Wardley's Camp.
 
-Random loot can be the new [Hood](https://wiki.dereth.network/wiki/Hood), as often as at the end of retail (inferred). The
-[Lyceum Hood](https://wiki.dereth.network/wiki/Lyceum_Hood) dropped too, but ACE's
-data has only a finished one, not what loot makes one from.
+Random loot can be the new [Hood](https://wiki.dereth.network/wiki/Hood), as often as at the end of retail (inferred). From
+tier 6 up it can also be the [Lyceum Hood](https://wiki.dereth.network/wiki/Lyceum_Hood). ACE's loot never makes one, so how
+often it comes and its numbers are from retail captures of 2017.
 
 The patch notes themselves are the original game's text, so they are linked here, not copied:
 
