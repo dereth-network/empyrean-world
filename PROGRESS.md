@@ -81,6 +81,9 @@ As of 2026-12-21.
   in October 2009, Haebrean, Knorr Academy and Sedgemail armor, over-robes, cloaks
   and the Hood. They come as often as at the end of retail, but for two-handed
   weapons, which are as likely as an axe (inferred).
+- The glyphs and level VIII scrolls of the ten old weapon skills are there from
+  August 2008 to January 2012. From February 2012 loot gives the two kinds of Light
+  and Missile Weapons glyph that the recordings of 2017 have, not ACE's two.
 
 ### Linked placements before Infiltration
 

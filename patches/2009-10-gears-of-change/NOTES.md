@@ -13,6 +13,9 @@ other weapon skills'.
 
 Trinkets join it too, at the end of retail's rate (inferred).
 
+The [Glyph of Gearcrafting](https://wiki.dereth.network/wiki/Glyph_of_Gearcrafting) comes with
+[its scroll](https://wiki.dereth.network/wiki/Scroll_of_Gear_Craft_Mastery_Self_VIII), until February 2012.
+
 The patch notes themselves are the original game's text, so they are linked here, not copied:
 
 - [The wiki's page for Gears of Change](https://wiki.dereth.network/wiki/Gears_of_Change)

@@ -14,6 +14,11 @@ Attack and defense go to 20%. Four in five ask for the lower (inferred: ACE's
 rate), and more than half have 12% or less, as
 [the developers said](https://wiki.dereth.network/wiki/Announcements_-_2009/05_-_Secrets_of_the_Apostates).
 
+The [ten weapon glyphs](https://wiki.dereth.network/wiki/Spell_Research) and their scrolls have the names of the old
+weapon skills until February 2012. The recordings of 2017 have their ten classes under
+the merged names. Which is which is inferred from the order of ids. The scrolls of
+Heart Seeker and Hermetic Link are made with the benevolent quill until September 2012.
+
 The patch notes themselves are the original game's text, so they are linked here, not copied:
 
 - [The wiki's page for Ancient Powers](https://wiki.dereth.network/wiki/Ancient_Powers)

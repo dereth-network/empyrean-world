@@ -28,6 +28,11 @@ swords that took a hilt no longer drop, and players keep theirs.
 The first Shadowfire Isparian melee weapons change damage, attack and defense as
 their pages say, such as [the Sword's](https://wiki.dereth.network/wiki/Shadowfire_Isparian_Sword), and need no skill to activate.
 
+The weapon glyphs and their scrolls take the merged skills' names, and the old kinds of
+one name still [do not stack](https://wiki.dereth.network/wiki/Master_of_Arms). Loot gives one kind for each skill: for Light
+and Missile Weapons those of the Axe and the Bow, as the recordings of 2017 show. ACE has
+two others. Each kind makes its skill's scrolls (inferred).
+
 The patch notes themselves are the original game's text, so they are linked here, not copied:
 
 - [The wiki's page for Master of Arms](https://wiki.dereth.network/wiki/Master_of_Arms)

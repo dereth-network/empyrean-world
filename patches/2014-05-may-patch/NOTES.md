@@ -21,6 +21,8 @@ What the recordings change, in the pack `may-patch-recorded` and by the `keep` l
 - **Two more ways in:** Crossing the Threshold of Darkness and the descent into the Mhoire catacombs lead where players
   arrived, not to Fort Tununska.
 - **Nine generators** in 0194, 01E4, 01EF and 665E stand in the room the things recorded beside them were in.
+- **Weapon glyphs:** loot gives 37370 for Light Weapons and 37371 for Missile Weapons, where ACE's data has 37339 and 37338.
+  Every kind makes its scroll, and the Component Exchanger takes and gives each (`may-patch-glyphs`).
 
 What ACE's data has and a page alone says otherwise stays ACE's: its Night Club, the guards of the Tanada House of Water,
 the Shadowfire weapons' old recipes, Sarkin Killcrane's answer to a Shadow Shard, the prince's medals' chest, the Pumpkin
