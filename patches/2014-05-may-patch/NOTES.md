@@ -25,6 +25,9 @@ What the recordings change, in the pack `may-patch-recorded` and by the `keep` l
   Every kind makes its scroll, and the Component Exchanger takes and gives each (`may-patch-glyphs`).
 - **The Lyceum Hood** is in loot of tier 6 and up, as often as it lay in corpses, and loot makes it from the recorded numbers
   (`may-patch-loot`). ACE's loot never makes one.
+- **44 newer armors:** loot makes the heritages' Olthoi armor, Knorr Academy and Sedgemail armor, the over-robes and the Hood from
+  burdens, protections and gem codes worked back from the captures (`may-patch-loot`). ACE's data has a finished piece of
+  each, so all of them had the same. Two Knorr pieces also had a finished one's value, and have the tassets' (inferred).
 
 What ACE's data has and a page alone says otherwise stays ACE's: its Night Club, the guards of the Tanada House of Water,
 the Shadowfire weapons' old recipes, Sarkin Killcrane's answer to a Shadow Shard, the prince's medals' chest, the Pumpkin
