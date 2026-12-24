@@ -26,3 +26,7 @@ retired. It names neither the archmages nor the month, so all of them sell it un
 ## The hollow minions of the live event
 
 Of [the minions](https://wiki.dereth.network/wiki/Tumideon_Hollow_Minion) the death squads brought, no spots are known.
+
+## Jaleh al-Thani
+
+[The mayor](https://wiki.dereth.network/wiki/Jaleh_al-Thani) is back in Ayan Baqur, which this month's town criers call freed, and thanks those who freed it.

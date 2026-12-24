@@ -39,6 +39,10 @@ of its own.
 
 ## What has no spot
 
-- [Ketnan](https://wiki.dereth.network/wiki/Ketnan) opens the Tusker Emporium in November 2002. Where he traded before that is not told.
 - The three Soul Crystals stood in the chambers of [their live events](https://wiki.dereth.network/wiki/Soul_Crystals), and were broken for good then.
 - The [Shadow Cysts](https://wiki.dereth.network/wiki/Shadow_Cyst_(Level_50)) have no place before the Caliginous Bethel.
+
+## Ketnan
+
+[He](https://wiki.dereth.network/wiki/Ketnan) stands in the ruins of Arwic at 33.4N, 56.4E, where this patch's page has him, until he opens the Tusker Emporium in
+November 2002. A page gives a tenth of a degree, which is 24 meters, so he may have stood a few steps away.

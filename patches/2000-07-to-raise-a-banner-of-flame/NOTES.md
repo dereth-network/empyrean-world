@@ -49,3 +49,8 @@ take only the glimmering gem. What they said to the others isn't recorded.
 
 The wiki dates the later, weaker pieces to this month. Their class numbers run together with the acid, flame, frost and
 lightning pieces that August's notes list, so they come in August.
+
+## Garaena the Emissary
+
+[She](https://wiki.dereth.network/wiki/Garaena_the_Emissary) stands by the Tombs of the Sand Kings at 87.7S, 65.6W from this month, as this patch's page has her. The spot is that
+of the later months.

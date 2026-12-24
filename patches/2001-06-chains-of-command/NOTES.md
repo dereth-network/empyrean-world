@@ -16,3 +16,8 @@ The patch notes themselves are the original game's text, so they are linked here
 from this month until Castling, and [the page of the lair](https://wiki.dereth.network/wiki/Frost_Guardian_Lair) that
 opened there later says it stood between the stones. The files have the stones from September 2001 on. The spot is
 that of the lair's portal.
+
+## Who is not back in Ayan Baqur
+
+[This patch's page](https://wiki.dereth.network/wiki/Chains_of_Command) says that everyone came back but Jaleh al-Thani and Yuan Hanzu, "who remain in the swamps". No page
+says where in the swamps. Jaleh is away this month. Yuan Hanzu stays in the town, since his bows can't be made without him.

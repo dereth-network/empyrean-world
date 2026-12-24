@@ -25,3 +25,7 @@ positions and species, with later rewards still to come.
 [Its page](https://wiki.dereth.network/wiki/Crater_Lair) has a portal to the Deeper Catacombs added this month. The room it stands
 in is missing from the file of June 11, from before the update, so the lair is the one of August 15, 2003, and what stands in
 it has its later rooms from this month.
+
+## Jaleh al-Thani
+
+[He](https://wiki.dereth.network/wiki/Jaleh_al-Thani) is gone from Ayan Baqur: a [rumor](https://wiki.dereth.network/wiki/Missing_Person) of this month has him missing, and his wife asks for help.

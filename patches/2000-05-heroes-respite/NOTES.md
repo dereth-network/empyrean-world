@@ -17,3 +17,9 @@ The chests of the places on the wiki's page (https://wiki.dereth.network/wiki/He
 
 Hamud gives his [last testament](https://wiki.dereth.network/wiki/Hamud's_Last_Testament) with the katar, as [the
 quest's page](https://wiki.dereth.network/wiki/Hamud's_Demise) tells it, and Devana gives Oswald's Dagger for it.
+
+## The mayor of Ayan Baqur
+
+[Jaleh al-Thani](https://wiki.dereth.network/wiki/Jaleh_al-Thani) stands at 59.9S, 88.0W, where this patch's page has him, and goes in June 2003, when a
+[rumor](https://wiki.dereth.network/wiki/Missing_Person) has him missing. The only words of his that are recorded thank the heroes who freed the town, so he says
+nothing before July 2001. What he said until then isn't known.

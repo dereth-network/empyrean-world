@@ -16,3 +16,7 @@ The patch notes themselves are the original game's text, so they are linked here
 - [The wiki's page for The Iron Coast](https://wiki.dereth.network/wiki/The_Iron_Coast)
 - [Announcements](https://wiki.dereth.network/wiki/Announcements_-_2002/11_-_The_Iron_Coast)
 - [Release notes](https://wiki.dereth.network/wiki/Announcements_-_2002/11_-_The_Iron_Coast#Release_Notes)
+
+## Ketnan
+
+[He](https://wiki.dereth.network/wiki/Ketnan) leaves the ruins of Arwic for the Tusker Emporium.
