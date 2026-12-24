@@ -22,6 +22,9 @@ weapon skills until February 2012. The recordings of 2017 have their ten classes
 the merged names. Which is which is inferred from the order of ids. The scrolls of
 Heart Seeker and Hermetic Link are made with the benevolent quill until September 2012.
 
+The plain Olthoi armor of random loot varies in burden and protections, as it
+does in retail captures of 2017; ACE's data keeps every piece alike.
+
 The patch notes themselves are the original game's text, so they are linked here, not copied:
 
 - [The wiki's page for Ancient Powers](https://wiki.dereth.network/wiki/Ancient_Powers)
