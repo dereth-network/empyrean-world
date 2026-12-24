@@ -5,8 +5,9 @@ AC1, in ACE's world tables and names.
 
 ## Layers
 
-- **The base** (`base/`, the pack `world.toml` lists in `packs`) is a whole known world, written by a tool.
-  A patch never edits it; it changes the world on top of it.
+- **The base** (the packs `world.toml` lists in `packs`) is a whole known world: `base/`, written by a tool, and
+  `base-corrections/`, people's corrections to it, folded over it. A patch never edits them; it changes the
+  world on top of them.
 - **A patch** (`patches/<yyyy-mm>-<name>/`) is a delta on the layer before it (`after` in its `patch.toml`).
   Its folder is the month it is the game of, and its name in lowercase letters, digits and hyphens.
 - **The lineage** (`lineage` in `world.toml`) lists every patch, oldest first.
@@ -26,11 +27,12 @@ patch (Sudden Season, 1999-12), and each patch is the game just before the next 
 it settled, its fixes and quality-of-life changes in, rather than every patch and slip along the way.
 
 ```text
-world.toml                                packs = ["base"], lineage, [base] date, [ids] classes
+world.toml                                packs = ["base", "base-corrections"], lineage, [base] date, [ids] classes
 world.lock                                the world builder's ids for its records and cells, generated
 restore.toml                              the base's month: its data files, built over [land]'s pair from captures
 base/pack.toml, base/world-db.toml        the base's header and source; its rows' format, era and stamp
 base/<kind>/...                           its rows
+base-corrections/                         the base's second pack: people's corrections to those rows
 patches/<yyyy-mm>-<name>/patch.toml       id, title, date, after, packs, status, <dat>_iteration
 patches/<yyyy-mm>-<name>/NOTES.md         a summary of the patch, and links to its notes
 patches/<yyyy-mm>-<name>/features.toml    the era systems it turns on or off: features_on, features_off
@@ -205,7 +207,7 @@ so making them again loses nobody's work, and one file history shows what people
 gives way to a checkpoint's snapshot, unless the change is meant to last past it (see *Per checkpoint*).
 
 A row that says nothing of where it came from came from where its pack's `pack.toml` says (`prov`), or
-was written by a person when that says nothing either. The base's rows say nothing; its `pack.toml` names
+was written by a person when that says nothing either. The rows of `base/` say nothing; its `pack.toml` names
 the snapshot (`from = "source"`, ac1999 at its commit).
 
 ## Checking and building

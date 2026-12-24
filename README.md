@@ -60,6 +60,7 @@ Your own Asheron's Call data files for the era. None of them are in this reposit
 |---|---|
 | `world.toml` | The world: its era, calendar, land, the base's pins, its own class ids, and the lineage (every patch, in order) |
 | `base/` | Layer 0, Launch: ac1999's world converted to rows by a tool, never edited by hand (`base/README.md` says how to write it again) |
+| `base-corrections/` | What Launch has otherwise: corrections by people, folded over `base/` |
 | `patches/<yyyy-mm>-<name>/` | One patch, from 1999-12, Sudden Season, to 2014-05, the May Patch: its `patch.toml`, `NOTES.md` (a summary and links to its patch notes), `features.toml` when it turns era systems on or off, and its packs of rows |
 | `patches/2005-02-infiltration/`, `patches/2014-05-may-patch/` | The checkpoints: each pins an ACE world database release in `checkpoint.toml` (ACE-World-16PY and ACE-World-16PY-Patches) and keys its placements in `keys.toml` |
 | `PATCHES.toml` | Every layer in order, for tools: dates, status, links to the wiki's patch notes, and what is known of each one's data files |

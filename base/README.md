@@ -4,6 +4,9 @@ Layer 0: **Launch**, the game as it opened on November 23, 1999 and stood until 
 Sudden Season. A whole known world, its rows written by `empyrean-world-db rows` from the Launch world's
 pack and never edited by hand. A patch changes the world on top of it; it never changes these files.
 
+What Launch has otherwise is in the base's second pack, [`base-corrections/`](../base-corrections/), which
+`world.toml` lists after this one. Its rows go over these, so writing these again loses none of them.
+
 `pack.toml` says where a row came from when it says nothing (`prov`, ac1999 at its commit);
 `world-db.toml` says the rows' format and era and the time a row carries when it names none.
 
@@ -19,4 +22,12 @@ empyrean-world-db rows <bundle>/world.pack <empty folder> --source ac1999 --revi
 this file with the new folder. The same pack always writes the same bytes.
 
 `empyrean-world-db check world.toml <bundle>/world.pack` folds the world and lists every record of the pack
-the rows don't rebuild, field for field, ids aside: none.
+the rows don't rebuild, field for field, ids aside: none but what `base-corrections/` changes.
+
+When a newer commit of ac1999 is taken in:
+
+- Drop the rows of `base-corrections/` whose `prov` names ac1999 at a commit the new base holds: the base
+  has them itself then.
+- Check the others against the new base. Each corrected spawn says in a comment which class and cell the
+  base has under its number (`# base has class 193, cell 0x01560160`), since ac1999 may number a landblock's
+  spawns anew. Where the base has something else, find the spawn it was and correct that one, or drop the row.

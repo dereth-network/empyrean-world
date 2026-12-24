@@ -4,6 +4,7 @@
 |---|---|---|
 | [ac1999](https://gitlab.com/adamplumb/ac1999) at `e1c1d67bf8f7bd705ba8306bc67d2be4c97d24c0` | The world base and its treasure tables (the loot until Flesh and Blood, drafted creatures' and chests' included, and its creatures' tiers until The Madness of Men), through [empyrean-world-launch](https://github.com/dereth-network/empyrean-world-launch)'s converter | GNU AGPL 3.0; see NOTICE |
 | [ac1999](https://gitlab.com/adamplumb/ac1999/-/tree/e6b9c90bc5826475dd84c909e020cc46acb9125d) at `e6b9c90bc5826475dd84c909e020cc46acb9125d` | Selected winter quests, creatures, recipes, merchandise, town criers and encounters, converted through `empyrean-import ac1999` and `empyrean-world-db rows` | GNU AGPL 3.0, see NOTICE |
+| [ac1999](https://gitlab.com/adamplumb/ac1999/-/tree/4dd6d8173080253db9fe031c97bd68bd8a7e417b) at `4dd6d8173080253db9fe031c97bd68bd8a7e417b` | Its later corrections of Launch that `base-corrections/` takes, converted the same way | GNU AGPL 3.0; see NOTICE |
 | [ACE](https://github.com/ACEmulator/ACE)'s world schema, `Database/Base/WorldBase.sql` at `47edade3bd3f6044b676d4eb877c4965c7eda62b` | The tables and fields the rows are written in | GNU AGPL 3.0; see NOTICE |
 | [ACE-World-16PY](https://github.com/ACEmulator/ACE-World-16PY) v0.8.8 | The Infiltration checkpoint, and the drafted rows of the patches before it, each dated into the patch it came in (see PROGRESS.md); its death treasure and its chests' and generators' treasure, the loot from Flesh and Blood on, and its creatures' tiers from The Madness of Men | GNU AGPL 3.0; see NOTICE |
 | [ACE-World-16PY-Patches](https://github.com/ACEmulator/ACE-World-16PY-Patches) v0.9.296 (ACE-World-Database) | The May 2014 checkpoint, the game at the shutdown | GNU AGPL 3.0; see NOTICE |
@@ -16,6 +17,9 @@
 `empyrean-import ac1999` at dereth `8810ad2591d95706a42d727eb2ff9f0741a01a46`, pack SHA-256 `7e8d1de8d6c96fe75e246756b15dc46391ab94284e11e225e4d8cfb5cb58e0fb`. Every row ac1999's world became
 through the conversion is as the converter's `changes.json` and `empyrean-changes.json` name it; see
 empyrean-world-launch's PROVENANCE.md for what the conversion changes.
+
+`base-corrections/` is written by people: the rows it takes from the later ac1999, each naming that commit, and this
+repository's own. `base/README.md` says what to do with them when the base is written again.
 
 No release of [empyrean-world-launch](https://github.com/dereth-network/empyrean-world-launch) holds that pack
 yet. The rows writer at the commit above writes the same rows from it every time; only `base/pack.toml`'s header
