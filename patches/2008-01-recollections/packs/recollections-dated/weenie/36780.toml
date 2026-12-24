@@ -1,0 +1,76 @@
+[[weenie]]
+class = 36780
+class_name = "ace36780-quiddityseed"
+type = "Creature"
+last_modified = "2025-06-22 19:05:31"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "by id: class id between classes named in 2008-01-recollections" }
+
+[weenie.int]
+ItemType = 16
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+PhysicsState = 2098196
+
+[weenie.bool]
+Stuck = true
+Attackable = false
+AiImmobile = true
+DontTurnOrMoveWhenGiving = true
+NpcLooksLikeObject = true
+
+[weenie.string]
+Name = "Quiddity Seed"
+
+[weenie.did]
+Setup = 0x02001770
+MotionTable = 0x090000B1
+SoundTable = 0x2000006F
+ClothingBase = 0x1000033A
+Icon = 0x060022C7
+PhysicsEffectTable = 0x3400002B
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+extent = 1.0
+message = "Level_130-999"
+min = 130
+max = 999
+stat = 25
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "Level_130-999"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You touch the seed, and immediately your sense of reality begins to swirl. You sense that you will now have a full day of access to the place beyond..."
+
+[[weenie.emote.action]]
+type = "TeleportTarget"
+order = 1
+extent = 1.0
+obj_cell_id = 0x01EE02BA
+origin_x = 15.8196
+origin_y = -166.947
+origin_z = -41.995
+angles_w = -0.999997
+angles_x = 0.0
+angles_y = 0.0
+angles_z = 0.002622
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "Level_130-999"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You are not powerful enough to interact with the seed."

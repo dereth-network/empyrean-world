@@ -1,0 +1,84 @@
+[[weenie]]
+class = 41001
+class_name = "ace41001-testportal"
+type = "Creature"
+last_modified = "2022-08-22 03:09:27"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "inferred: of the past copy of this month in 8804 (Unfinished Business); the live town's own class is not known" }
+
+[weenie.int]
+ItemType = 16
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+PhysicsState = 6294556
+RadarBlipColor = 4
+ShowableOnRadar = 4
+
+[weenie.bool]
+Stuck = true
+Attackable = false
+AiImmobile = true
+DontTurnOrMoveWhenGiving = true
+NpcLooksLikeObject = true
+
+[weenie.float]
+UseRadius = 0.1
+
+[weenie.string]
+Name = "Test Portal"
+LongDesc = "This portal cannot be recalled, linked nor summoned."
+
+[weenie.did]
+Setup = 0x020006F4
+MotionTable = 0x09000003
+SoundTable = 0x20000014
+Icon = 0x0600106B
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "MaruunTestWeek1"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "MaruunTestWeek1"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "The portal restrictions do not allow your access."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "MaruunTestWeek1"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+extent = 1.0
+message = "MaruunTestWeek1"
+
+[[weenie.emote.action]]
+type = "AwardNoShareXP"
+order = 1
+extent = 1.0
+amount_64 = 1000000
+hero_xp_64 = 0
+
+[[weenie.emote.action]]
+type = "TeleportTarget"
+order = 2
+extent = 1.0
+obj_cell_id = 0x00CA020E
+origin_x = 28.7832
+origin_y = -14.8813
+origin_z = 6.015
+angles_w = 0.0
+angles_x = 0.0
+angles_y = 0.0
+angles_z = 1.0

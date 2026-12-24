@@ -1,0 +1,68 @@
+[[weenie]]
+class = 24453
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: changed in place; its own page says it changed at this patch" }
+
+[weenie.attribute]
+Coordination = { init_level = 175 }
+Endurance = { init_level = 340 }
+Focus = { init_level = 120 }
+Quickness = { init_level = 175 }
+Self = { init_level = 80 }
+Strength = { init_level = 340 }
+
+[weenie.body_part]
+Arm = { d_type = 4, d_val = 160, d_var = 0.5, base_armor = 350, armor_vs_slash = 245, armor_vs_pierce = 280, armor_vs_bludgeon = 210, armor_vs_cold = 350, armor_vs_fire = 350, armor_vs_acid = 385, armor_vs_electric = 350, bh = 2, mlf = 0.2, llf = 0.1, mrf = 0.2, lrf = 0.1, mlb = 0.2, llb = 0.1, mrb = 0.2, lrb = 0.1 }
+Claw = { d_type = 2, d_val = 160, d_var = 0.75, base_armor = 350, armor_vs_slash = 245, armor_vs_pierce = 280, armor_vs_bludgeon = 210, armor_vs_cold = 350, armor_vs_fire = 350, armor_vs_acid = 385, armor_vs_electric = 350, bh = 2, hlf = 0.45, mlf = 0.2, hrf = 0.45, mrf = 0.2, hlb = 0.45, mlb = 0.2, hrb = 0.45, mrb = 0.2 }
+Head = { d_type = 4, base_armor = 350, armor_vs_slash = 245, armor_vs_pierce = 280, armor_vs_bludgeon = 210, armor_vs_cold = 350, armor_vs_fire = 350, armor_vs_acid = 385, armor_vs_electric = 350, bh = 1, hlf = 0.1, hrf = 0.1, hlb = 0.1, hrb = 0.1 }
+Leg = { d_type = 4, base_armor = 350, armor_vs_slash = 245, armor_vs_pierce = 280, armor_vs_bludgeon = 210, armor_vs_cold = 350, armor_vs_fire = 350, armor_vs_acid = 385, armor_vs_electric = 350, bh = 3, mlf = 0.2, llf = 0.45, mrf = 0.2, lrf = 0.45, mlb = 0.2, llb = 0.45, mrb = 0.2, lrb = 0.45 }
+Torso = { d_type = 4, base_armor = 350, armor_vs_slash = 245, armor_vs_pierce = 280, armor_vs_bludgeon = 210, armor_vs_cold = 350, armor_vs_fire = 350, armor_vs_acid = 385, armor_vs_electric = 350, bh = 2, hlf = 0.45, mlf = 0.4, llf = 0.45, hrf = 0.45, mrf = 0.4, lrf = 0.45, hlb = 0.45, mlb = 0.4, llb = 0.45, hrb = 0.45, mrb = 0.4, lrb = 0.45 }
+
+[weenie.bool]
+Attackable = true
+GravityStatus = true
+
+[weenie.did]
+ActivationAnimation = 0x00000056
+
+[weenie.float]
+ArmorModVsSlash = 0.7
+PhysicsScriptIntensity = 1.0
+
+[weenie.int]
+XpOverride = 250000
+
+[weenie.vital]
+MaxHealth = { init_level = 740, current_level = 910 }
+MaxMana = { current_level = 80 }
+MaxStamina = { init_level = 420, current_level = 760 }
+
+[[weenie.emote]]
+category = "Death"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "LocalSignal"
+extent = 1.0
+message = "DemonSwarmMatronCrittersKilled"
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.15
+style = 0x8000003C
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000051
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.15
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000051

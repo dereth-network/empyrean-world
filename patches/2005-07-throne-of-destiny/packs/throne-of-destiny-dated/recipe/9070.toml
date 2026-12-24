@@ -1,0 +1,23 @@
+[[recipe]]
+id = 9070
+success_message = "You apply the leather."
+fail_message = "You apply the leather, but in the process you destroy the target."
+last_modified = "2022-12-28 05:57:21"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: with the last class it joins, 30093" }
+
+[[recipe.mod]]
+executes_on_success = true
+data_id = 939524163
+
+[[recipe.require_bool]]
+stat = 91
+value = true
+enum = 6
+message = "The target is already retained!"
+
+[[recipe.require_int]]
+index = 1
+stat = 92
+value = 100
+enum = 2
+message = "The material is not complete!"

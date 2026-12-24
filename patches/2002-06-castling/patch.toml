@@ -2,6 +2,53 @@ id = "2002-06-castling"
 title = "Castling"
 date = "2002-06-13"
 after = "2002-05-hidden-vein"
-packs = ["castling-dated"]
+packs = [
+  "castling-own-month",
+  "castling-dated",
+  "castling-spells",
+  "castling-rules",
+  "castling-recipes",
+  "castling-links",
+  "castling-classes",
+  "castling-carried",
+  "castling-placed",
+  "castling-placed-by-land",
+  "castling-rumors",
+  "castling-timers",
+  "castling-wilds",
+  "castling-clans",
+  "castling-neighborhoods",
+  "castling-letters",
+  "castling-lists",
+  "castling-answers",
+  "castling-statues",
+  "castling-updates",
+  "castling-shops",
+]
 status = "unwritten"
 portal_iteration = 1680
+
+[[override]]
+pack = "castling-placed"
+over = "castling-links"
+items = ["spawn 0x75456086"]
+
+[[override]]
+pack = "castling-placed-by-land"
+over = "castling-placed"
+items = ["spawn 0x72259014", "spawn 0x73450FFF"]
+
+[[override]]
+pack = "castling-classes"
+over = "castling-dated"
+items = ["weenie 7890", "weenie 7927", "weenie 7928", "weenie 7929"]
+
+[[override]]
+pack = "castling-clans"
+over = "castling-wilds"
+items = ["weenie 1001006", "weenie 1001076", "weenie 1001083", "weenie 1001088", "weenie 1001093", "weenie 1001103"]
+
+[[override]]
+pack = "castling-shops"
+over = "castling-lists"
+items = ["weenie 809", "weenie 831", "weenie 2304", "weenie 2305", "weenie 2306", "weenie 2307", "weenie 4435", "weenie 4547", "weenie 4677"]

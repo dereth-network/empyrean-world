@@ -1,0 +1,346 @@
+[[weenie]]
+class = 30990
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "Exploration Society academy, reconstructed from the later world. https://asheron.info/wiki/index.php/Training_Academy_Quest No Facility Hub reward at the expansion." }
+remove_fields = ["int.XpOverride", "string.HeritageGroup", "string.Sex"]
+
+[weenie.int]
+Level = 67
+Gender = 1
+HeritageGroup = 3
+
+[weenie.string]
+Name = "Sentry"
+Template = "Exploration Society Agent"
+
+[weenie.attribute]
+Strength = { init_level = 150 }
+Endurance = { init_level = 140 }
+Quickness = { init_level = 150 }
+Coordination = { init_level = 150 }
+
+[weenie.vital]
+MaxHealth = { init_level = 10, current_level = 170 }
+MaxStamina = { init_level = 10, current_level = 240 }
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 27217
+palette = 20
+shade = 0.4
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 27215
+palette = 20
+shade = 0.7
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 27216
+palette = 20
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 27218
+palette = 20
+shade = 0.7
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 27219
+palette = 20
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 27847
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 29336
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Thank you! You have done the Dereth Exploration Society a great service. Take this last gift from us at the Academy; it will serve you well in your initial travels."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "Now, you must leave this place. There is nothing more that we can teach you here. Use the portal to Shoushi. When you get there, seek out Oi-Tong Ye. He may have a task for you. Take care in your adventures, friend."
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 3
+extent = 1.0
+message = "pick_coat_color"
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "You must be the one the Senior Guard told me about. Thank you for your assistance."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "A hive of Olthoi just breached the Outer Wall. They stole a collection of Protection Orbs. Without those orbs, we have no way of shielding ourselves from their Queen!"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+delay = 1.0
+extent = 1.0
+message = "You must infiltrate the hive and travel as deep into it as you can. Find the Adolescent Olthoi and kill it. Bring back one of those orbs!"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 4
+delay = 1.0
+extent = 1.0
+message = "Go!"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.1
+quest = "pick_coat_color"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+destination_type = 0
+weenie_class_id = 13210
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 1
+extent = 1.0
+message = "finalize_give"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.2
+quest = "pick_coat_color"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+destination_type = 0
+weenie_class_id = 13211
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 1
+extent = 1.0
+message = "finalize_give"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.3
+quest = "pick_coat_color"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+destination_type = 0
+weenie_class_id = 13212
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 1
+extent = 1.0
+message = "finalize_give"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.4
+quest = "pick_coat_color"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+destination_type = 0
+weenie_class_id = 13213
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 1
+extent = 1.0
+message = "finalize_give"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.5
+quest = "pick_coat_color"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+destination_type = 0
+weenie_class_id = 13214
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 1
+extent = 1.0
+message = "finalize_give"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.6
+quest = "pick_coat_color"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+destination_type = 0
+weenie_class_id = 13215
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 1
+extent = 1.0
+message = "finalize_give"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.7
+quest = "pick_coat_color"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+destination_type = 0
+weenie_class_id = 13216
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 1
+extent = 1.0
+message = "finalize_give"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.8
+quest = "pick_coat_color"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+destination_type = 0
+weenie_class_id = 13217
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 1
+extent = 1.0
+message = "finalize_give"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.9
+quest = "pick_coat_color"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+destination_type = 0
+weenie_class_id = 13218
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 1
+extent = 1.0
+message = "finalize_give"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "pick_coat_color"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+destination_type = 0
+weenie_class_id = 13219
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 1
+extent = 1.0
+message = "finalize_give"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "finalize_give"
+
+[[weenie.emote.action]]
+type = "AwardNoShareXP"
+order = 0
+extent = 1.0
+amount_64 = 5000
+hero_xp_64 = 0
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 1
+extent = 1.0
+message = "SentryTaskComplete"

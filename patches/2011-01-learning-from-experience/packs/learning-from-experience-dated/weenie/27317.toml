@@ -1,0 +1,464 @@
+[[weenie]]
+class = 27317
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: the experience of this patch, as its page tells. https://wiki.dereth.network/wiki/The_Painbringer_Quest" }
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 27314
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 2
+extent = 1.0
+message = "HelpedJonas"
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 3
+extent = 1.0
+motion = 0x40000137
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 4
+extent = 1.0
+message = "Jonas struggles with the lock intensely for a moment, then manages to release the mechanism.  You wonder if he is more intelligent than he appears."
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 5
+delay = 2.0
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "AwardLevelProportionalXP"
+order = 6
+extent = 1.0
+min_64 = 35000000
+max_64 = 50000000
+display = false
+percent = 1.0
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 7
+extent = 1.0
+motion = 0x1300004C
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 8
+delay = 2.0
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 9
+extent = 1.0
+message = "No chain! Jonas free!"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 10
+delay = 3.0
+extent = 1.0
+message = "You have shiny for Jonas?"
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 6876
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "A shiny!  A shiny gift for Jonas!"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+delay = 1.0
+extent = 1.0
+message = "Jonas have gift for you!"
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 4
+extent = 1.0
+message = "JONASRANDOMREWARD"
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 2
+extent = 1.0
+message = "HelpedJonas"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 0.33
+quest = "HelpedJonas"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You have shiny?"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 0.66
+quest = "HelpedJonas"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Give shiny to me! To me!"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "HelpedJonas"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "More shiny! More shiny!"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 0.5
+quest = "HelpedJonas"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Can...you...help?"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "HelpedJonas"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Please...help...me..."
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.01
+quest = "JONASRANDOMREWARD"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+destination_type = 0
+weenie_class_id = 9480
+stack_size = 10
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Can't eat these -- you keep!"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.02
+quest = "JONASRANDOMREWARD"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+destination_type = 0
+weenie_class_id = 9481
+stack_size = 10
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Can't burn these -- you have!"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.03
+quest = "JONASRANDOMREWARD"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+destination_type = 0
+weenie_class_id = 9482
+stack_size = 10
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Can't use these -- you take!"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.04
+quest = "JONASRANDOMREWARD"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+destination_type = 0
+weenie_class_id = 23107
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Broken and dull -- for you!"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.05
+quest = "JONASRANDOMREWARD"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+destination_type = 0
+weenie_class_id = 23108
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Broken and dull -- for you!"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.1
+quest = "JONASRANDOMREWARD"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+destination_type = 0
+weenie_class_id = 24477
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Too shiny!"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.15
+quest = "JONASRANDOMREWARD"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+destination_type = 0
+weenie_class_id = 9292
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Bright!  Not shiny!"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.2
+quest = "JONASRANDOMREWARD"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+destination_type = 0
+weenie_class_id = 27512
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Tusker friend...you!"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.25
+quest = "JONASRANDOMREWARD"
+
+[[weenie.emote.action]]
+type = "AwardXP"
+extent = 1.0
+amount_64 = 100000
+hero_xp_64 = 0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Best shiny friend!"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.35
+quest = "JONASRANDOMREWARD"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+destination_type = 0
+weenie_class_id = 8330
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Green not shiny!"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.45
+quest = "JONASRANDOMREWARD"
+
+[[weenie.emote.action]]
+type = "AwardXP"
+extent = 1.0
+amount_64 = 50000
+hero_xp_64 = 0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Good shiny friend!"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.6
+quest = "JONASRANDOMREWARD"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+destination_type = 0
+weenie_class_id = 5912
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "I trade for shiny!"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.8
+quest = "JONASRANDOMREWARD"
+
+[[weenie.emote.action]]
+type = "AwardXP"
+extent = 1.0
+amount_64 = 25000
+hero_xp_64 = 0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Shiny friend!"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "JONASRANDOMREWARD"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+destination_type = 0
+weenie_class_id = 22578
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "You eat hungry!"

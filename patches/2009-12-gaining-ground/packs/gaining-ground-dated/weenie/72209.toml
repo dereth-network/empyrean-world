@@ -1,0 +1,484 @@
+[[weenie]]
+class = 72209
+class_name = "ace72209-guardianofair"
+type = "Creature"
+last_modified = "2022-12-04 19:04:52"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "inferred: shares its quest flags with classes of this patch" }
+
+[weenie.int]
+ItemType = 16
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+PhysicsState = 2098200
+RadarBlipColor = 8
+ShowableOnRadar = 4
+
+[weenie.bool]
+Stuck = true
+Attackable = false
+AiImmobile = true
+DontTurnOrMoveWhenGiving = true
+NpcLooksLikeObject = true
+
+[weenie.float]
+ManaRate = 2.0
+DefaultScale = 1.2
+
+[weenie.string]
+Name = "Guardian of Air"
+
+[weenie.did]
+Setup = 0x0200101A
+MotionTable = 0x090001CC
+SoundTable = 0x200000A8
+ClothingBase = 0x10000728
+Icon = 0x0600304D
+PhysicsEffectTable = 0x340000A9
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "mhoireNWfail@2"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "mhoireNWfail@2"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "Fail"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "mhoireNWcounter@1-1_2"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "CheckOrder1"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "mhoireNWcounter@2-2_2"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "CheckOrder2"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "mhoireNWcounter@3-3_2"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "CheckOrder3"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "mhoireNWcounter@4-4_2"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "CheckOrder4"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "mhoireNWw1"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "Pass"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "mhoireNWw2"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "Pass"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "mhoireNWw3"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "Pass"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "mhoireNWw4"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+extent = 1.0
+message = "mhoireNWpass"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 1
+extent = 1.0
+message = "mhoireNWportalflag"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 2
+extent = 1.0
+message = "mhoireNWcounter"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 3
+extent = 1.0
+message = "mhoireNWn1"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 4
+extent = 1.0
+message = "mhoireNWn2"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 5
+extent = 1.0
+message = "mhoireNWn3"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 6
+extent = 1.0
+message = "mhoireNWn4"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 7
+extent = 1.0
+message = "mhoireNWs1"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 8
+extent = 1.0
+message = "mhoireNWs2"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 9
+extent = 1.0
+message = "mhoireNWs3"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 10
+extent = 1.0
+message = "mhoireNWs4"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 11
+extent = 1.0
+message = "mhoireNWe1"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 12
+extent = 1.0
+message = "mhoireNWe2"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 13
+extent = 1.0
+message = "mhoireNWe3"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 14
+extent = 1.0
+message = "mhoireNWe4"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 15
+extent = 1.0
+message = "mhoireNWw1"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 16
+extent = 1.0
+message = "mhoireNWw2"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 17
+extent = 1.0
+message = "mhoireNWw3"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 18
+extent = 1.0
+message = "mhoireNWw4"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 19
+extent = 1.0
+message = "You have chosen the final guardian correctly!"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 20
+extent = 1.0
+message = "Defender, you have succeeded in the Test of the Northwest Tower."
+
+[[weenie.emote.action]]
+type = "AddCharacterTitle"
+order = 21
+extent = 1.0
+amount = 691
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 22
+extent = 1.0
+message = "You have been granted the title Knight of the Northwest Tower!"
+
+[[weenie.emote.action]]
+type = "LocalSignal"
+order = 23
+extent = 1.0
+message = "openportal"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "mhoireNWfail@2"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "CheckClick1"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "mhoireNWcounter@1-1_2"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "CheckClick2"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "mhoireNWcounter@2-2_2"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "CheckClick3"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "mhoireNWcounter@3-3_2"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "CheckClick4"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "mhoireNWcounter@4-4_2"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You should never see this."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "mhoireNWw1"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "Fail"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "mhoireNWw2"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "Fail"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "mhoireNWw3"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "Fail"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "mhoireNWw4"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "Fail"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "CheckClick1"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "mhoireNWcounter@1-1_2"
+min = 1
+max = 1
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "CheckClick2"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "mhoireNWcounter@2-2_2"
+min = 2
+max = 2
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "CheckClick3"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "mhoireNWcounter@3-3_2"
+min = 3
+max = 3
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "CheckClick4"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "mhoireNWcounter@4-4_2"
+min = 4
+max = 4
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "CheckOrder1"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "mhoireNWw1"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "CheckOrder2"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "mhoireNWw2"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "CheckOrder3"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "mhoireNWw3"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "CheckOrder4"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "mhoireNWw4"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "Pass"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+extent = 1.0
+message = "mhoireNWcounter"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+extent = 1.0
+message = "You have chosen correctly. You must choose the next guardian."
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "Fail"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+extent = 1.0
+message = "mhoireNWfail"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "You fail"

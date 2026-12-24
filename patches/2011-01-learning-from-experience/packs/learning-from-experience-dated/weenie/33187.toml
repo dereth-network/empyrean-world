@@ -1,0 +1,159 @@
+[[weenie]]
+class = 33187
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: changed in place; what it pays from this patch (https://wiki.dereth.network/wiki/Learning_From_Experience/Quest_XP_Updates)" }
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 33192
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "This confirms our worst fears. I thank you for the risks you have taken on our behalf. Surely, dark days lie ahead for all who fight against the Shadow."
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 2
+extent = 1.0
+message = "PheraionsSanctumQuest_Wait"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 3
+extent = 1.0
+message = "PheraionsSanctumQuest_Start"
+
+[[weenie.emote.action]]
+type = "AwardXP"
+order = 4
+extent = 1.0
+amount_64 = 116000000
+hero_xp_64 = 0
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+order = 1
+extent = 1.0
+message = "Level_120-999"
+min = 120
+max = 999
+stat = 25
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "PheraionsSanctumQuest_Wait"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You've already retrieved Pheraion's Notes for me, haven't you? Please move along."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "PheraionsSanctumQuest_Start"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Did you need me to remind you of the location of the Raven Hand fortress?  It's at 60.0 S, 75.5 W."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "PheraionsSanctumQuest_Wait"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "PheraionsSanctumQuest_Start"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "PheraionsSanctumQuest_Start"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "If you would do more for the Whispering Blade, I would ask you to investigate a Raven Hand installation in the Direlands, not too far from Ayan Baqur. We have reason to believe that the Raven Hand has made common cause with the Ordina Rossu Morta. There are only a few reasons I can think of why these groups would work together, and they are terrible reasons."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "Please seek out the home of the Raven Hand Diviner Pheraion at 60.0 S, 75.5 W and bring me back what evidence you can of their dark collusion. Whatever else you find in Pheraion's lair is yours - but I must have his notes!"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 2
+extent = 1.0
+message = "PheraionsSanctumQuest_Start"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 3
+extent = 1.0
+message = "PheraionsSanctum_Flag"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "Level_120-999"
+
+[[weenie.emote.action]]
+type = "InqOwnsItems"
+extent = 1.0
+message = "OwnsItem-33192"
+destination_type = 0
+weenie_class_id = 33192
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "OwnsItem-33192"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You have Pheraion's Notes? What are you waiting for? Please hand them over."
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "OwnsItem-33192"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "PheraionsSanctumQuest_Wait"
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "Level_120-999"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Please return to me when you are stronger."

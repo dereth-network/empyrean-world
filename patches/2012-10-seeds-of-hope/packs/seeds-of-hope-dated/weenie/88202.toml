@@ -1,0 +1,99 @@
+[[weenie]]
+class = 88202
+class_name = "ace88202-largedesertflower"
+type = "Creature"
+last_modified = "2022-05-17 03:47:03"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "inferred: stands only in dungeon 8A63, whose dated classes are of this patch" }
+
+[weenie.int]
+ItemType = 16
+EncumbranceVal = 6660
+ItemsCapacity = -1
+ContainersCapacity = -1
+Mass = 120
+ItemUseable = 32
+Level = 710
+MaxGeneratedObjects = 2
+InitGeneratedObjects = 0
+PhysicsState = 6292504
+RadarBlipColor = 3
+ShowableOnRadar = 0
+
+[weenie.bool]
+Attackable = false
+AiImmobile = true
+DontTurnOrMoveWhenGiving = true
+NpcLooksLikeObject = true
+
+[weenie.float]
+RegenerationInterval = 0.0
+GeneratorRadius = 5.0
+
+[weenie.string]
+Name = "Large Desert Flower"
+
+[weenie.did]
+Setup = 0x02001B72
+SoundTable = 0x20000014
+Icon = 0x060072B1
+PhysicsEffectTable = 0x3400002B
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "As you go to pick the flower, Sath'tik tentacles erupt from the ground around you!"
+
+[[weenie.emote.action]]
+type = "Generate"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "DeleteSelf"
+order = 2
+delay = 2.0
+extent = 1.0
+
+[[weenie.generator]]
+probability = -1.0
+weenie_class_id = 88203
+delay = 1.0
+init_create = 1
+max_create = 1
+when_create = 1
+where_create = 2
+stack_size = -1
+palette_id = 0
+shade = 0.0
+obj_cell_id = 0x00000000
+origin_x = 0.0
+origin_y = 0.0
+origin_z = 0.0
+angles_w = 1.0
+angles_x = 0.0
+angles_y = 0.0
+angles_z = 0.0
+
+[[weenie.generator]]
+probability = -1.0
+weenie_class_id = 88203
+delay = 1.0
+init_create = 1
+max_create = 1
+when_create = 1
+where_create = 2
+stack_size = -1
+palette_id = 0
+shade = 0.0
+obj_cell_id = 0x00000000
+origin_x = 0.0
+origin_y = 0.0
+origin_z = 0.0
+angles_w = 1.0
+angles_x = 0.0
+angles_y = 0.0
+angles_z = 0.0

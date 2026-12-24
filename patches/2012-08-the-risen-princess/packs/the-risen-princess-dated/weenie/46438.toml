@@ -1,0 +1,155 @@
+[[weenie]]
+class = 46438
+class_name = "ace46438-crypteidolon"
+type = "Creature"
+last_modified = "2021-11-01 00:00:00"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/The_Risen_Princess)" }
+
+[weenie.int]
+ItemType = 16
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+Level = 275
+MaxGeneratedObjects = 1
+InitGeneratedObjects = 0
+PhysicsState = 6292504
+RadarBlipColor = 8
+GeneratorDestructionType = 2
+ShowableOnRadar = 4
+GeneratorEndDestructionType = 2
+
+[weenie.bool]
+Stuck = true
+Attackable = false
+
+[weenie.float]
+HeartbeatInterval = 5.0
+HeartbeatTimestamp = 0.0
+DefaultScale = 3.0
+RegenerationInterval = 0.0
+GeneratorRadius = 5.0
+
+[weenie.string]
+Name = "Crypt Eidolon"
+
+[weenie.did]
+Setup = 0x02001B86
+MotionTable = 0x09000001
+SoundTable = 0x2000001E
+Icon = 0x060016C4
+
+[weenie.attribute]
+Strength = { init_level = 290 }
+Endurance = { init_level = 200 }
+Quickness = { init_level = 290 }
+Coordination = { init_level = 290 }
+Focus = { init_level = 260 }
+Self = { init_level = 200 }
+
+[weenie.vital]
+MaxHealth = { init_level = 196, current_level = 296 }
+MaxStamina = { init_level = 196, current_level = 396 }
+MaxMana = { init_level = 196, current_level = 396 }
+
+[[weenie.emote]]
+category = "Generation"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "LocalBroadcast"
+extent = 1.0
+message = "As you place the bones onto the altar, the ground starts to tremble. You feel the room begin to charge with energy."
+
+[[weenie.emote.action]]
+type = "LocalBroadcast"
+order = 1
+delay = 3.0
+extent = 1.0
+message = "A huge skeleton suddenly appears. It seems to be focused intently on the Samurai Titan."
+
+[[weenie.emote.action]]
+type = "Say"
+order = 2
+delay = 5.0
+extent = 40.0
+message = "Abomination! The souls within these walls will not be enslaved to Hoshino Kei. Leave this place!"
+
+[[weenie.emote.action]]
+type = "Move"
+order = 3
+delay = 1.0
+extent = 1.0
+origin_x = 0.0
+origin_y = 10.0
+origin_z = 0.0
+angles_w = 1.0
+angles_x = 0.0
+angles_y = 0.0
+angles_z = 0.0
+
+[[weenie.emote.action]]
+type = "CastSpell"
+order = 4
+delay = 5.0
+extent = 1.0
+spell_id = 3999
+
+[[weenie.emote.action]]
+type = "LocalSignal"
+order = 5
+extent = 1.0
+message = "KillTitan"
+
+[[weenie.emote.action]]
+type = "LocalBroadcast"
+order = 6
+delay = 3.0
+extent = 1.0
+message = "The Samurai Titan falls to the ground in defeat at the hands of the Crypt Eidolon. A portal to the surface appears in the northwest corner."
+
+[[weenie.emote.action]]
+type = "Say"
+order = 7
+delay = 3.0
+extent = 40.0
+message = "Back to the abyss dark Titan. Do not return to this sacred place."
+
+[[weenie.emote.action]]
+type = "Generate"
+order = 8
+delay = 1.0
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 9
+delay = 1.0
+extent = 1.0
+motion = 0x430000F7
+
+[[weenie.emote.action]]
+type = "DeleteSelf"
+order = 10
+delay = 20.0
+extent = 1.0
+
+[[weenie.generator]]
+probability = -1.0
+weenie_class_id = 46451
+delay = 0.0
+init_create = 1
+max_create = 1
+when_create = 1
+where_create = 1
+stack_size = -1
+palette_id = 0
+shade = 0.0
+obj_cell_id = 0x00000000
+origin_x = 0.0
+origin_y = 0.0
+origin_z = 0.0
+angles_w = 1.0
+angles_x = 0.0
+angles_y = 0.0
+angles_z = 0.0

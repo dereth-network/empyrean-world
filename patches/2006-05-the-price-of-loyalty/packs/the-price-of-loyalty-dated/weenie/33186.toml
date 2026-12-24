@@ -1,0 +1,66 @@
+[[weenie]]
+class = 33186
+class_name = "ace33186-packharbinger"
+type = "Hooker"
+last_modified = "2024-05-26 19:09:10"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/The_Price_of_Loyalty)" }
+
+[weenie.int]
+ItemType = 2048
+EncumbranceVal = 10
+ItemUseable = 1
+Value = 10
+PhysicsState = 1044
+TargetType = 16
+HookPlacement = 103
+HookType = 9
+HookGroup = 1
+
+[weenie.bool]
+Inscribable = true
+
+[weenie.float]
+DefaultScale = 0.7
+
+[weenie.string]
+Name = "Pack Harbinger"
+Use = "The Pack Harbinger can be placed on floor hooks."
+LongDesc = "Pack Harbinger with world destroying action."
+
+[weenie.did]
+Setup = 0x02001574
+MotionTable = 0x0900019F
+Icon = 0x0600642B
+PhysicsEffectTable = 0x34000063
+
+[[weenie.emote]]
+category = "Use"
+probability = 0.5
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x400000D3
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 1
+delay = 0.5
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x40000011
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 1
+delay = 0.5
+extent = 1.0
+motion = 0x41000003

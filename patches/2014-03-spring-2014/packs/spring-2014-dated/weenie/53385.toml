@@ -1,0 +1,1570 @@
+[[weenie]]
+class = 53385
+class_name = "ace53385-professorofvoidmagic"
+type = "Creature"
+last_modified = "2021-11-01 00:00:00"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/Spring_2014)" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 31
+PaletteTemplate = 39
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+Level = 200
+PhysicsState = 6292504
+RadarBlipColor = 8
+Gender = 2
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+HeritageGroup = 5
+
+[weenie.bool]
+Stuck = true
+IgnoreCollisions = true
+ReportCollisions = true
+GravityStatus = true
+Attackable = false
+ReportCollisionsAsEnvironment = true
+AllowEdgeSlide = true
+
+[weenie.float]
+Shade = 0.0
+UseRadius = 3.0
+
+[weenie.string]
+Name = "Professor of Void Magic"
+Template = "Spell Instructor"
+
+[weenie.did]
+Setup = 0x02001970
+MotionTable = 0x090001FF
+SoundTable = 0x20000002
+PaletteBase = 0x0400007E
+ClothingBase = 0x100007AE
+Icon = 0x06001036
+EyesTexture = 0x05001065
+NoseTexture = 0x05001074
+MouthTexture = 0x050010B2
+HairPalette = 0x0400200C
+EyesPalette = 0x04001F36
+SkinPalette = 0x04001F30
+
+[weenie.attribute]
+Strength = { init_level = 240 }
+Endurance = { init_level = 200 }
+Quickness = { init_level = 250 }
+Coordination = { init_level = 200 }
+Focus = { init_level = 290 }
+Self = { init_level = 290 }
+
+[weenie.vital]
+MaxHealth = { current_level = 296 }
+MaxStamina = { current_level = 396 }
+MaxMana = { current_level = 486 }
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.085
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000051
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.1
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000052
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.15
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000053
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.2
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000054
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 0.1
+extent = 1.0
+message = "I have been asked to impart my knowledge of the adventurers of this world."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "I can teach you all of the Void spells in a given level."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "If you wish to learn these spells, simply tell me which level you'd like to learn."
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "lvl1yesno"
+
+[[weenie.emote.action]]
+type = "InqSkillStat"
+delay = 0.1
+extent = 1.0
+message = "lvl1skillcheck"
+min = 1
+max = 900
+stat = 43
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "lvl1skillcheck"
+
+[[weenie.emote.action]]
+type = "InqOwnsItems"
+extent = 1.0
+message = "lvl1currencycheck"
+destination_type = 0
+weenie_class_id = 2623
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "lvl1currencycheck"
+
+[[weenie.emote.action]]
+type = "TakeItems"
+extent = 1.0
+destination_type = 0
+weenie_class_id = 2623
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "Let the Darkness fill your mind."
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "lvl1"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "lvl2yesno"
+
+[[weenie.emote.action]]
+type = "InqSkillStat"
+delay = 0.1
+extent = 1.0
+message = "lvl2skillcheck"
+min = 10
+max = 900
+stat = 43
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "lvl2skillcheck"
+
+[[weenie.emote.action]]
+type = "InqOwnsItems"
+extent = 1.0
+message = "lvl2currencycheck"
+destination_type = 0
+weenie_class_id = 2623
+stack_size = 2
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "lvl2currencycheck"
+
+[[weenie.emote.action]]
+type = "TakeItems"
+extent = 1.0
+destination_type = 0
+weenie_class_id = 2623
+stack_size = 2
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "Let the Darkness fill your mind."
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "lvl2"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "lvl3yesno"
+
+[[weenie.emote.action]]
+type = "InqSkillStat"
+delay = 0.1
+extent = 1.0
+message = "lvl3skillcheck"
+min = 50
+max = 900
+stat = 43
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "lvl3skillcheck"
+
+[[weenie.emote.action]]
+type = "InqOwnsItems"
+extent = 1.0
+message = "lvl3currencycheck"
+destination_type = 0
+weenie_class_id = 2625
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "lvl3currencycheck"
+
+[[weenie.emote.action]]
+type = "TakeItems"
+extent = 1.0
+destination_type = 0
+weenie_class_id = 2625
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "Let the Darkness fill your mind."
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "lvl3"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "lvl4yesno"
+
+[[weenie.emote.action]]
+type = "InqSkillStat"
+delay = 0.1
+extent = 1.0
+message = "lvl4skillcheck"
+min = 100
+max = 900
+stat = 43
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "lvl4skillcheck"
+
+[[weenie.emote.action]]
+type = "InqOwnsItems"
+extent = 1.0
+message = "lvl4currencycheck"
+destination_type = 0
+weenie_class_id = 2626
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "lvl4currencycheck"
+
+[[weenie.emote.action]]
+type = "TakeItems"
+extent = 1.0
+destination_type = 0
+weenie_class_id = 2626
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "Let the Darkness fill your mind."
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "lvl4"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "lvl5yesno"
+
+[[weenie.emote.action]]
+type = "InqSkillStat"
+delay = 0.1
+extent = 1.0
+message = "lvl5skillcheck"
+min = 150
+max = 900
+stat = 43
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "lvl5skillcheck"
+
+[[weenie.emote.action]]
+type = "InqOwnsItems"
+extent = 1.0
+message = "lvl5currencycheck"
+destination_type = 0
+weenie_class_id = 2627
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "lvl5currencycheck"
+
+[[weenie.emote.action]]
+type = "TakeItems"
+extent = 1.0
+destination_type = 0
+weenie_class_id = 2627
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "Let the Darkness fill your mind."
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "lvl5"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "lvl6yesno"
+
+[[weenie.emote.action]]
+type = "InqSkillStat"
+delay = 0.1
+extent = 1.0
+message = "lvl6skillcheck"
+min = 200
+max = 900
+stat = 43
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "lvl6skillcheck"
+
+[[weenie.emote.action]]
+type = "InqOwnsItems"
+extent = 1.0
+message = "lvl6currencycheck"
+destination_type = 0
+weenie_class_id = 20630
+stack_size = 2
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "lvl6currencycheck"
+
+[[weenie.emote.action]]
+type = "TakeItems"
+extent = 1.0
+destination_type = 0
+weenie_class_id = 20630
+stack_size = 2
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "Let the Darkness fill your mind."
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "lvl6"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "lvl7yesno"
+
+[[weenie.emote.action]]
+type = "InqSkillStat"
+delay = 0.1
+extent = 1.0
+message = "lvl7skillcheck"
+min = 250
+max = 900
+stat = 43
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "lvl7skillcheck"
+
+[[weenie.emote.action]]
+type = "InqOwnsItems"
+extent = 1.0
+message = "lvl7currencycheck"
+destination_type = 0
+weenie_class_id = 20630
+stack_size = 4
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "lvl7currencycheck"
+
+[[weenie.emote.action]]
+type = "TakeItems"
+extent = 1.0
+destination_type = 0
+weenie_class_id = 20630
+stack_size = 4
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "Let the Darkness fill your mind."
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "lvl7"
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "lvl1yesno"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Let me know if I can assist you in the future."
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "lvl1skillcheck"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "I'm afraid you are not skilled enough in the art of Void Magic for me to teach you the level one spells."
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "lvl1currencycheck"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "I'm afraid you're lacking in funds."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "I'll need an X note to teach you the level one void spells."
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "lvl2yesno"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Let me know if I can assist you in the future."
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "lvl2skillcheck"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "I'm afraid you are not skilled enough in the art of Void Magic for me to teach you the level two spells."
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "lvl2currencycheck"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "I'm afraid you're lacking in funds."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "I'll need 2 X notes to teach you the level two void spells."
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "lvl3yesno"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Let me know if I can assist you in the future."
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "lvl3skillcheck"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "I'm afraid you are not skilled enough in the art of Void Magic for me to teach you the level three spells."
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "lvl3currencycheck"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "I'm afraid you're lacking in funds."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "I'll need a C note to teach you the level three void spells."
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "lvl4yesno"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Let me know if I can assist you in the future."
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "lvl4skillcheck"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "I'm afraid you are not skilled enough in the art of Void Magic for me to teach you the level four spells."
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "lvl4currencycheck"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "I'm afraid you're lacking in funds."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "I'll need a D note to teach you the level four void spells."
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "lvl5yesno"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Let me know if I can assist you in the future."
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "lvl5skillcheck"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "I'm afraid you are not skilled enough in the art of Void Magic for me to teach you the level five spells."
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "lvl5currencycheck"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "I'm afraid you're lacking in funds."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "I'll need a M note to teach you the level five void spells."
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "lvl6yesno"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Let me know if I can assist you in the future."
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "lvl6skillcheck"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "I'm afraid you are not skilled enough in the art of Void Magic for me to teach you the level six spells."
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "lvl6currencycheck"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "I'm afraid you're lacking in funds."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "I'll need 2 MMD notes to teach you the level six void spells."
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "lvl7yesno"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Let me know if I can assist you in the future."
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "lvl7skillcheck"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "I'm afraid you are not skilled enough in the art of Void Magic for me to teach you the level seven spells."
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "lvl7currencycheck"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "I'm afraid you're lacking in funds."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "I'll need 4 MMD notes to teach you the level seven void spells."
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "lvl1"
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 1
+delay = 0.135
+extent = 1.0
+spell_id = 5387
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 2
+delay = 0.135
+extent = 1.0
+spell_id = 5395
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 3
+delay = 0.135
+extent = 1.0
+spell_id = 5349
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 4
+delay = 0.135
+extent = 1.0
+spell_id = 5339
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 5
+delay = 0.135
+extent = 1.0
+spell_id = 5357
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 6
+delay = 0.135
+extent = 1.0
+spell_id = 5371
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 7
+delay = 0.135
+extent = 1.0
+spell_id = 5379
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 8
+delay = 0.135
+extent = 1.0
+spell_id = 5369
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 9
+delay = 1.5
+extent = 1.0
+message = "From the Darkness there will be Light."
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 10
+extent = 1.0
+message = "RESET"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "lvl2"
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 1
+delay = 0.135
+extent = 1.0
+spell_id = 5388
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 2
+delay = 0.135
+extent = 1.0
+spell_id = 5396
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 3
+delay = 0.135
+extent = 1.0
+spell_id = 5350
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 4
+delay = 0.135
+extent = 1.0
+spell_id = 5358
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 5
+delay = 0.135
+extent = 1.0
+spell_id = 5340
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 6
+delay = 0.135
+extent = 1.0
+spell_id = 5372
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 7
+delay = 0.135
+extent = 1.0
+spell_id = 5380
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 8
+delay = 0.135
+extent = 1.0
+spell_id = 5362
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 9
+delay = 1.5
+extent = 1.0
+message = "From the Darkness there will be Light."
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 10
+extent = 1.0
+message = "RESET"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "lvl3"
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 1
+delay = 0.135
+extent = 1.0
+spell_id = 5389
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 2
+delay = 0.135
+extent = 1.0
+spell_id = 5397
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 3
+delay = 0.135
+extent = 1.0
+spell_id = 5546
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 4
+delay = 0.135
+extent = 1.0
+spell_id = 5351
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 5
+delay = 0.135
+extent = 1.0
+spell_id = 5359
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 6
+delay = 0.135
+extent = 1.0
+spell_id = 5341
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 7
+delay = 0.135
+extent = 1.0
+spell_id = 5373
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 8
+delay = 0.135
+extent = 1.0
+spell_id = 5381
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 9
+delay = 0.135
+extent = 1.0
+spell_id = 5363
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 10
+delay = 1.5
+extent = 1.0
+message = "From the Darkness there will be Light."
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 11
+extent = 1.0
+message = "RESET"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "lvl4"
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 1
+delay = 0.135
+extent = 1.0
+spell_id = 5390
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 2
+delay = 0.135
+extent = 1.0
+spell_id = 5398
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 3
+delay = 0.135
+extent = 1.0
+spell_id = 5547
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 4
+delay = 0.135
+extent = 1.0
+spell_id = 5352
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 5
+delay = 0.135
+extent = 1.0
+spell_id = 5360
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 6
+delay = 0.135
+extent = 1.0
+spell_id = 5342
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 7
+delay = 0.135
+extent = 1.0
+spell_id = 5374
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 8
+delay = 0.135
+extent = 1.0
+spell_id = 5382
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 9
+delay = 0.135
+extent = 1.0
+spell_id = 5364
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 10
+delay = 1.5
+extent = 1.0
+message = "From the Darkness there will be Light."
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 11
+extent = 1.0
+message = "RESET"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "lvl5"
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 1
+delay = 0.135
+extent = 1.0
+spell_id = 5391
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 2
+delay = 0.135
+extent = 1.0
+spell_id = 5399
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 3
+delay = 0.135
+extent = 1.0
+spell_id = 5548
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 4
+delay = 0.135
+extent = 1.0
+spell_id = 5353
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 5
+delay = 0.135
+extent = 1.0
+spell_id = 5345
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 6
+delay = 0.135
+extent = 1.0
+spell_id = 5343
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 7
+delay = 0.135
+extent = 1.0
+spell_id = 5375
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 8
+delay = 0.135
+extent = 1.0
+spell_id = 5383
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 9
+delay = 0.135
+extent = 1.0
+spell_id = 5365
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 10
+delay = 1.5
+extent = 1.0
+message = "From the Darkness there will be Light."
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 11
+extent = 1.0
+message = "RESET"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "lvl6"
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 1
+delay = 0.135
+extent = 1.0
+spell_id = 5392
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 2
+delay = 0.135
+extent = 1.0
+spell_id = 5400
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 3
+delay = 0.135
+extent = 1.0
+spell_id = 5549
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 4
+delay = 0.135
+extent = 1.0
+spell_id = 5354
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 5
+delay = 0.135
+extent = 1.0
+spell_id = 5346
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 6
+delay = 0.135
+extent = 1.0
+spell_id = 5344
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 7
+delay = 0.135
+extent = 1.0
+spell_id = 5376
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 8
+delay = 0.135
+extent = 1.0
+spell_id = 5384
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 9
+delay = 0.135
+extent = 1.0
+spell_id = 5366
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 10
+delay = 1.5
+extent = 1.0
+message = "From the Darkness there will be Light."
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 11
+extent = 1.0
+message = "RESET"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "lvl7"
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 1
+delay = 0.135
+extent = 1.0
+spell_id = 5393
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 2
+delay = 0.135
+extent = 1.0
+spell_id = 5401
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 3
+delay = 0.135
+extent = 1.0
+spell_id = 5550
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 4
+delay = 0.135
+extent = 1.0
+spell_id = 5355
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 5
+delay = 0.135
+extent = 1.0
+spell_id = 5347
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 6
+delay = 0.135
+extent = 1.0
+spell_id = 5337
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 7
+delay = 0.135
+extent = 1.0
+spell_id = 5377
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 8
+delay = 0.135
+extent = 1.0
+spell_id = 5385
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 9
+delay = 0.135
+extent = 1.0
+spell_id = 5367
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 10
+delay = 1.5
+extent = 1.0
+message = "From the Darkness there will be Light."
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 11
+extent = 1.0
+message = "RESET"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "RESET"
+
+[[weenie.emote.action]]
+type = "Turn"
+extent = 1.0
+origin_x = 27.4399
+origin_y = 66.9579
+origin_z = 42.005
+angles_w = 0.894455
+angles_x = 0.0
+angles_y = 0.0
+angles_z = -0.447159
+
+[[weenie.emote]]
+category = "ReceiveTalkDirect"
+probability = 1.0
+quest = "level 1"
+
+[[weenie.emote.action]]
+type = "InqYesNo"
+extent = 1.0
+message = "lvl1yesno"
+test_string = "I can teach you the level one Void Spells for an X Note."
+stat = 1
+
+[[weenie.emote]]
+category = "ReceiveTalkDirect"
+probability = 1.0
+quest = "level one"
+
+[[weenie.emote.action]]
+type = "InqYesNo"
+extent = 1.0
+message = "lvl1yesno"
+test_string = "I can teach you the level one Void Spells for an X Note."
+stat = 1
+
+[[weenie.emote]]
+category = "ReceiveTalkDirect"
+probability = 1.0
+quest = "level 2"
+
+[[weenie.emote.action]]
+type = "InqYesNo"
+extent = 1.0
+message = "lvl2yesno"
+test_string = "I can teach you the level two Void Spells for 2 X Notes."
+stat = 1
+
+[[weenie.emote]]
+category = "ReceiveTalkDirect"
+probability = 1.0
+quest = "level two"
+
+[[weenie.emote.action]]
+type = "InqYesNo"
+extent = 1.0
+message = "lvl2yesno"
+test_string = "I can teach you the level two Void Spells for 2 X Notes."
+stat = 1
+
+[[weenie.emote]]
+category = "ReceiveTalkDirect"
+probability = 1.0
+quest = "level 3"
+
+[[weenie.emote.action]]
+type = "InqYesNo"
+extent = 1.0
+message = "lvl3yesno"
+test_string = "I can teach you the level three Void Spells for a C Note."
+stat = 1
+
+[[weenie.emote]]
+category = "ReceiveTalkDirect"
+probability = 1.0
+quest = "level three"
+
+[[weenie.emote.action]]
+type = "InqYesNo"
+extent = 1.0
+message = "lvl3yesno"
+test_string = "I can teach you the level three Void Spells for a C Note."
+stat = 1
+
+[[weenie.emote]]
+category = "ReceiveTalkDirect"
+probability = 1.0
+quest = "level 4"
+
+[[weenie.emote.action]]
+type = "InqYesNo"
+extent = 1.0
+message = "lvl4yesno"
+test_string = "I can teach you the level four Void Spells for a D Note."
+stat = 1
+
+[[weenie.emote]]
+category = "ReceiveTalkDirect"
+probability = 1.0
+quest = "level four"
+
+[[weenie.emote.action]]
+type = "InqYesNo"
+extent = 1.0
+message = "lvl4yesno"
+test_string = "I can teach you the level four Void Spells for a D Note."
+stat = 1
+
+[[weenie.emote]]
+category = "ReceiveTalkDirect"
+probability = 1.0
+quest = "level 5"
+
+[[weenie.emote.action]]
+type = "InqYesNo"
+extent = 1.0
+message = "lvl5yesno"
+test_string = "I can teach you the level five Void Spells for 1 M Note."
+stat = 1
+
+[[weenie.emote]]
+category = "ReceiveTalkDirect"
+probability = 1.0
+quest = "level five"
+
+[[weenie.emote.action]]
+type = "InqYesNo"
+extent = 1.0
+message = "lvl5yesno"
+test_string = "I can teach you the level five Void Spells for 1 M Note."
+stat = 1
+
+[[weenie.emote]]
+category = "ReceiveTalkDirect"
+probability = 1.0
+quest = "level 6"
+
+[[weenie.emote.action]]
+type = "InqYesNo"
+extent = 1.0
+message = "lvl6yesno"
+test_string = "I can teach you the level six Void Spells for 2 MMD Notes."
+stat = 1
+
+[[weenie.emote]]
+category = "ReceiveTalkDirect"
+probability = 1.0
+quest = "level six"
+
+[[weenie.emote.action]]
+type = "InqYesNo"
+extent = 1.0
+message = "lvl6yesno"
+test_string = "I can teach you the level six Void Spells for 2 MMD Notes."
+stat = 1
+
+[[weenie.emote]]
+category = "ReceiveTalkDirect"
+probability = 1.0
+quest = "level 7"
+
+[[weenie.emote.action]]
+type = "InqYesNo"
+extent = 1.0
+message = "lvl7yesno"
+test_string = "I can teach you the level seven Void Spells for 4 MMD Notes."
+stat = 1
+
+[[weenie.emote]]
+category = "ReceiveTalkDirect"
+probability = 1.0
+quest = "level seven"
+
+[[weenie.emote.action]]
+type = "InqYesNo"
+extent = 1.0
+message = "lvl7yesno"
+test_string = "I can teach you the level seven Void Spells for 4 MMD Notes."
+stat = 1

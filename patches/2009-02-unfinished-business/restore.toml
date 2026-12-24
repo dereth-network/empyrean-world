@@ -1,0 +1,46 @@
+# How this layer's month's data files are built: every record at its newest version delivered before
+# 2009-03-who-watches-the-virindi (2009-03-10), up to portal iteration 667 and cell iteration 322,
+# from the end-of-retail pair (portal 2072, cell 982) and captures that cover every required version.
+# Generated from the month-by-month study; regenerate it, never edit it by hand.
+# The spells and the spell sets this month brings come from the next captured spell table, in portal-2009-04-22.
+# This month's index of landblocks 0x3D0B, 0x3E0D, 0x472D, 0x9EE5 is lost, only rooms survive: taken whole from a later month, cell-2010-06-09.
+# A later patch sent landblock 0x00C7 again, and this month's own is lost, whole or in part: taken from cell-2009-09-16.
+# A later patch sent landblock 0x492D again, and this month's own is lost, whole or in part: taken from cell-2010-06-09.
+# Land this month had by the wiki's pages, from the first capture that shows it.
+# Moarsman Island has the relief of April 2009, whose letter says it is no longer flat: no capture has the flat
+# ground it had before.
+
+[portal]
+base = 2072
+steps = [
+  { up_to = 667, held = ["portal-2008-10-05", "portal-2008-11-14", "portal-2009-04-22", "portal-2009-09-16"] },
+  { take_spells = [
+    4926, 4927, 4928, 4929, 4930, 4931, 4932, 4933, 4934, 4935, 4936, 4937, 4938, 4939, 4940, 4941,
+    4942, 4943, 4944, 4945, 4946, 4947, 4948, 4949, 4950, 4951, 4952, 4953, 4954, 4955, 4956, 4957,
+    4958, 4959, 4960, 4961, 4967,
+  ], from = "portal-2009-04-22" },
+  { take_sets = [31, 32, 33], from = "portal-2009-04-22" },
+]
+
+[cell]
+base = 982
+steps = [
+  { up_to = 322, held = ["cell-2006-09-23", "cell-2006-10-10", "cell-2008-11-14", "cell-2009-08-18", "cell-2009-09-16", "cell-2010-06-09"] },
+  { landblocks = [0x3D0B, 0x3E0D, 0x472D, 0x9EE5], from = "cell-2010-06-09" },
+  { landblocks = [0x00C7], from = "cell-2009-09-16" },
+  { landblocks = [0x492D], from = "cell-2010-06-09" },
+  { records = [
+    0x370AFFFF, 0x380AFFFF, 0x380BFFFF, 0x390AFFFF, 0x390BFFFF, 0x3A0AFFFF, 0x3A0BFFFF, 0x3A0CFFFF,
+    0x3B0AFFFF, 0x3B0BFFFF, 0x3B0CFFFF, 0x3C0AFFFF, 0x3C0BFFFF, 0x3C0CFFFF, 0x3C0DFFFF, 0x3D0AFFFF,
+    0x3D0CFFFF, 0x3D0DFFFF, 0x3E0AFFFF, 0x3E0BFFFF, 0x3E0CFFFF, 0x3E0DFFFF, 0x3F0AFFFF, 0x3F0BFFFF,
+    0x3F0CFFFF, 0x400AFFFF, 0x400BFFFF, 0x400CFFFF, 0x410AFFFF, 0x410BFFFF, 0x410CFFFF, 0x420BFFFF,
+    0x420CFFFF,
+  ], from = "cell-2009-08-18" },
+]
+
+[local]
+base = 994
+steps = [
+  { layout = 0x21000001, picture = 0x06006EBC, becomes = 0x060069BA },
+  { layout = 0x21000004, picture = 0x06007576, becomes = 0x06006876 },
+]

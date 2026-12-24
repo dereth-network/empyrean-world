@@ -1,0 +1,133 @@
+[[weenie]]
+class = 31841
+class_name = "ace31841-chefjonus"
+type = "Creature"
+last_modified = "2021-11-01 00:00:00"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/Friend_and_Foe)" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 31
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+Level = 10
+PhysicsState = 6292504
+RadarBlipColor = 8
+Gender = 1
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+HeritageGroup = 1
+DamageRating = 5
+
+[weenie.bool]
+Stuck = true
+Attackable = false
+
+[weenie.float]
+UseRadius = 3.0
+
+[weenie.string]
+Name = "Chef Jonus"
+Template = "Prisoner"
+
+[weenie.did]
+Setup = 0x02000001
+MotionTable = 0x09000001
+SoundTable = 0x20000001
+PaletteBase = 0x0400007E
+Icon = 0x06001036
+EyesTexture = 0x05001135
+NoseTexture = 0x0500117E
+MouthTexture = 0x050011C9
+EyesPalette = 0x040002BD
+SkinPalette = 0x040002B8
+
+[weenie.attribute]
+Strength = { init_level = 60 }
+Endurance = { init_level = 70 }
+Quickness = { init_level = 80 }
+Coordination = { init_level = 50 }
+Focus = { init_level = 120 }
+Self = { init_level = 130 }
+
+[weenie.vital]
+MaxHealth = { init_level = 10, current_level = 45 }
+MaxStamina = { init_level = 10, current_level = 80 }
+MaxMana = { init_level = 10, current_level = 140 }
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 2587
+stack_size = 1
+palette = 90
+shade = 0.0909
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 2601
+stack_size = 1
+palette = 90
+shade = 0.0179
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 9622
+stack_size = 1
+palette = 9
+shade = 0.6667
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 133
+stack_size = 1
+palette = 18
+shade = 0.25
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 12463
+stack_size = 1
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.5
+extent = 1.0
+message = "I used to be a famous chef, but now I am forced to cook for these outlaws."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 1.5
+extent = 1.0
+message = "Bah!"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+delay = 1.5
+extent = 1.0
+message = "It wouldn't be so bad except these heathens have no taste. I could cook up a pot of Banderling Stew and they would still eat it and call it great!"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 4
+delay = 1.5
+extent = 1.0
+message = "My talents are wasted here!"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 5
+delay = 1.5
+extent = 1.0
+message = "However, that blue skinned fellow that came in the other day seemed to appreciate my culinary skills. He even complimented me and said my food was fit for a King!"

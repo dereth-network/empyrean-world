@@ -1,0 +1,152 @@
+[[weenie]]
+class = 34823
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: changed in place; what it pays from this patch (https://wiki.dereth.network/wiki/Learning_From_Experience/Quest_XP_Updates)" }
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.045
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000053
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.095
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000052
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.1
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000051
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 1
+extent = 1.0
+message = "GurukMarauderKillTask"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "GurukMarauderKillTask"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You cleared out those Marauders pretty well. They won't be bothering us for awhile. Come back tomorrow, I'll bet they'll need another lesson in respecting our territory then."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "gurukmarauderkillcount@40"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "I'm impressed. I didn't think a human could hunt that well. You have helped insure Kor-Gursha's safety and for that you deserve our thanks and a reward."
+
+[[weenie.emote.action]]
+type = "AwardNoShareXP"
+order = 1
+extent = 1.0
+amount_64 = 18000000
+hero_xp_64 = 0
+
+[[weenie.emote.action]]
+type = "AddCharacterTitle"
+order = 2
+extent = 1.0
+amount = 475
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+extent = 1.0
+message = "You will be forever remembered as a \"Ranger Ruuk\"."
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 4
+extent = 1.0
+message = "GurukMarauderKillTask"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 5
+extent = 1.0
+message = "gurukmarauderkillcount"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "gurukmarauderkillcount@1-39"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "I see that the hunt is progressing! Keep up the good work, and return to me when you have killed all 40 Guruk Marauders."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "GurukMarauderKillTask"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "gurukmarauderkillcount@40"
+min = 40
+max = 2147483647
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "gurukmarauderkillcount@40"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "gurukmarauderkillcount@1-39"
+min = 1
+max = 39
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "gurukmarauderkillcount@1-39"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You need something to hunt? We have a problem with the Guruks invading our territories. From time to time we send hunting parties into the Catacombs to clear them out. If you want to prove you're a real hunter, track down and slay 40 of those despicable Guruk Marauders and I will reward you appropriately. They mostly forage in the Northern Catacombs."
+
+[[weenie.emote.action]]
+type = "SetQuestCompletions"
+order = 1
+extent = 1.0
+message = "gurukmarauderkillcount"
+amount = 0

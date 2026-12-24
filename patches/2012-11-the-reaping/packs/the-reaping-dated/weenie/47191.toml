@@ -1,0 +1,411 @@
+[[weenie]]
+class = 47191
+class_name = "ace47191-neelic"
+type = "Creature"
+last_modified = "2022-08-22 03:09:27"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/The_Reaping)" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 5
+PaletteTemplate = 2
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+Level = 115
+Tolerance = 40
+PhysicsState = 6292504
+RadarBlipColor = 8
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+
+[weenie.bool]
+Stuck = true
+Attackable = false
+NeverAttack = true
+
+[weenie.float]
+HeartbeatInterval = 5.0
+HeartbeatTimestamp = 0.0
+HealthRate = 1.0
+StaminaRate = 5.0
+ManaRate = 1.0
+Shade = 0.5
+ArmorModVsSlash = 1.0
+ArmorModVsPierce = 1.0
+ArmorModVsBludgeon = 1.0
+ArmorModVsCold = 1.0
+ArmorModVsFire = 1.0
+ArmorModVsAcid = 1.0
+ArmorModVsElectric = 1.0
+UseRadius = 3.0
+ResistSlash = 1.0
+ResistPierce = 1.0
+ResistBludgeon = 1.0
+ResistFire = 1.0
+ResistCold = 1.0
+ResistAcid = 1.0
+ResistElectric = 1.0
+ResistHealthBoost = 1.0
+ResistStaminaDrain = 1.0
+ResistStaminaBoost = 1.0
+ResistManaDrain = 1.0
+ResistManaBoost = 1.0
+ObviousRadarRange = 10.0
+ResistHealthDrain = 1.0
+EmotePriority = 1.0
+
+[weenie.string]
+Name = "Neelic"
+
+[weenie.did]
+Setup = 0x02000A0B
+MotionTable = 0x09000006
+SoundTable = 0x2000000A
+PaletteBase = 0x040010C6
+ClothingBase = 0x10000498
+Icon = 0x06001037
+
+[weenie.attribute]
+Strength = { init_level = 400 }
+Endurance = { init_level = 360 }
+Quickness = { init_level = 350 }
+Coordination = { init_level = 420 }
+Focus = { init_level = 250 }
+Self = { init_level = 270 }
+
+[weenie.vital]
+MaxHealth = { init_level = 270, current_level = 450 }
+MaxStamina = { init_level = 190, current_level = 550 }
+MaxMana = { init_level = 50, current_level = 320 }
+
+[weenie.skill]
+MeleeDefense = { sac = 2, init_level = 1 }
+MissileDefense = { sac = 2, init_level = 1 }
+UnarmedCombat = { sac = 2, init_level = 1 }
+
+[weenie.body_part]
+Head = { d_type = 4, bh = 1, hlf = 0.33, hrf = 0.33, hlb = 0.33, hrb = 0.33 }
+Chest = { d_type = 4, bh = 2, hlf = 0.44, mlf = 0.17, hrf = 0.44, mrf = 0.17, hlb = 0.44, mlb = 0.17, hrb = 0.44, mrb = 0.17 }
+Abdomen = { d_type = 4, bh = 3, mlf = 0.17, mrf = 0.17, mlb = 0.17, mrb = 0.17 }
+UpperArm = { d_type = 4, bh = 1, hlf = 0.23, mlf = 0.03, hrf = 0.23, mrf = 0.03, hlb = 0.23, mlb = 0.03, hrb = 0.23, mrb = 0.03 }
+LowerArm = { d_type = 4, bh = 2, mlf = 0.3, mrf = 0.3, mlb = 0.3, mrb = 0.3 }
+Hand = { d_type = 4, d_val = 2, d_var = 0.75, bh = 2, mlf = 0.2, mrf = 0.2, mlb = 0.2, mrb = 0.2 }
+UpperLeg = { d_type = 4, bh = 3, mlf = 0.13, llf = 0.18, mrf = 0.13, lrf = 0.18, mlb = 0.13, llb = 0.18, mrb = 0.13, lrb = 0.18 }
+LowerLeg = { d_type = 4, bh = 3, llf = 0.6, lrf = 0.6, llb = 0.6, lrb = 0.6 }
+Foot = { d_type = 4, d_val = 2, d_var = 0.75, bh = 3, llf = 0.22, lrf = 0.22, llb = 0.22, lrb = 0.22 }
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 47190
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Bring this to a scholar who can translate these writings. This text could reveal who is responsible for our misfortune."
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 47192
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "TakeItems"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 47192
+stack_size = -1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 2
+extent = 1.0
+message = "Neelic takes the parchment. You can see the rage grow in his eyes as he reads."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+delay = 1.0
+extent = 1.0
+message = "What is this? How insulting! To think the mighty Lugians could be so easily used!"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 4
+delay = 1.0
+extent = 1.0
+message = "Perhaps we were careless. We will be sure our guard is doubled. Our resources and workers will not fall prey to such deception again."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 5
+delay = 1.0
+extent = 1.0
+message = "Our great city thanks you. Your courage will be remembered and rewarded. Take these gifts as a sign of our gratitude."
+
+[[weenie.emote.action]]
+type = "AwardXP"
+order = 6
+extent = 1.0
+amount_64 = 500000000
+hero_xp_64 = 0
+
+[[weenie.emote.action]]
+type = "AwardLuminance"
+order = 7
+extent = 1.0
+amount_64 = 15000
+
+[[weenie.emote.action]]
+type = "Give"
+order = 8
+extent = 1.0
+destination_type = 0
+weenie_class_id = 47196
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Give"
+order = 9
+extent = 1.0
+destination_type = 0
+weenie_class_id = 47199
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 10
+extent = 1.0
+message = "FalatacotDepotQuest_Completed"
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 11
+extent = 1.0
+message = "RollForSalvage"
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+order = 1
+extent = 1.0
+message = "Level_150-999"
+min = 150
+max = 999
+stat = 25
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "FalatacotDepotQuest_Completed"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Your work has proven to be of great help. We have increased security for our resource caches and all workers have been notified of the threat."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+extent = 1.0
+message = "You may repeat this quest in %tqt"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "FalatacotDepotQuest_Started"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Have you found the cause for our missing materials and crafters?"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "FalatacotDepotQuest_Completed"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "FalatacotDepotQuest_Started"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "FalatacotDepotQuest_Started"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "Neelic appears preoccupied."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "My apologies, but it appears we have been the victim of theft. How could this happen here? Our guards are second to none!"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "Allow me to explain. Our caches of raw materials used to craft the finest of Lugian weapons have been pillaged. Large quantities of ore and lumber have gone missing, but our guards reported nothing out of the ordinary."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+delay = 1.0
+extent = 1.0
+message = "More disturbing than the theft of our resources are the disappearances of many of our finest young crafters. They simply disappeared."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 4
+delay = 1.0
+extent = 1.0
+message = "I sense foul play. No Lugian would ever abandon their duties or conspire to steal from their own kind. These are desperate times, and I humbly ask for your assistance in getting to the bottom of this so that we can hold those responsible accountable for their misdeeds."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 5
+delay = 1.0
+extent = 1.0
+message = "If you can track down these bandits and bring them to justice, we would be in your debt. Please make haste, our forges are all but shut down due to the loss of so much raw material and crafter alike."
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 6
+extent = 1.0
+message = "FalatacotDepotQuest_Started"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "Level_150-999"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "FalatacotDepotQuest_Completed"
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "Level_150-999"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "My apologies. These are troubling times. I would not enlist the help of young adventurers that would surely give no progress."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "Please direct any seasoned veterans my way. Their help could prove valuable."
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.2
+quest = "RollForSalvage"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+destination_type = 0
+weenie_class_id = 36570
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.4
+quest = "RollForSalvage"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+destination_type = 0
+weenie_class_id = 36572
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.6
+quest = "RollForSalvage"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+destination_type = 0
+weenie_class_id = 36573
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.8
+quest = "RollForSalvage"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+destination_type = 0
+weenie_class_id = 29576
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "RollForSalvage"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+destination_type = 0
+weenie_class_id = 29579
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false

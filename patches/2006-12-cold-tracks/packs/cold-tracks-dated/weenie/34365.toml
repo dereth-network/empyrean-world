@@ -1,0 +1,410 @@
+[[weenie]]
+class = 34365
+class_name = "ace34365-ookamikiri"
+type = "Creature"
+last_modified = "2022-08-22 03:09:27"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/Cold_Tracks)" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 31
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+Level = 80
+PhysicsState = 6292504
+RadarBlipColor = 8
+Gender = 2
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+HeritageGroup = 3
+
+[weenie.bool]
+Stuck = true
+AllowGive = true
+IgnoreCollisions = true
+ReportCollisions = true
+GravityStatus = true
+Attackable = false
+ReportCollisionsAsEnvironment = true
+AllowEdgeSlide = true
+
+[weenie.float]
+HeartbeatInterval = 5.0
+HeartbeatTimestamp = 0.0
+HealthRate = 0.16
+StaminaRate = 5.0
+ManaRate = 1.0
+ResetInterval = 300.0
+ArmorModVsSlash = 0.9
+ArmorModVsPierce = 1.0
+ArmorModVsBludgeon = 1.1
+ArmorModVsCold = 0.4
+ArmorModVsFire = 0.4
+ArmorModVsAcid = 1.0
+ArmorModVsElectric = 0.6
+UseRadius = 3.0
+ResistSlash = 1.0
+ResistPierce = 1.0
+ResistBludgeon = 1.0
+ResistFire = 1.0
+ResistCold = 1.0
+ResistAcid = 1.0
+ResistElectric = 1.0
+ResistHealthBoost = 1.0
+ResistStaminaDrain = 1.0
+ResistStaminaBoost = 1.0
+ResistManaDrain = 1.0
+ResistManaBoost = 1.0
+ObviousRadarRange = 10.0
+ResistHealthDrain = 1.0
+
+[weenie.string]
+Name = "Ookami Kiri"
+Template = "Apprentice of the Blade"
+
+[weenie.did]
+Setup = 0x0200004E
+MotionTable = 0x09000001
+SoundTable = 0x20000001
+PaletteBase = 0x0400007E
+Icon = 0x06001036
+
+[weenie.attribute]
+Strength = { init_level = 220 }
+Endurance = { init_level = 130 }
+Quickness = { init_level = 220 }
+Coordination = { init_level = 220 }
+Focus = { init_level = 130 }
+Self = { init_level = 130 }
+
+[weenie.vital]
+MaxHealth = { init_level = 155, current_level = 220 }
+MaxStamina = { init_level = 155, current_level = 285 }
+MaxMana = { init_level = 110, current_level = 240 }
+
+[weenie.skill]
+MeleeDefense = { sac = 2, init_level = 2 }
+MissileDefense = { sac = 2, init_level = 2 }
+UnarmedCombat = { sac = 2, init_level = 2 }
+
+[weenie.body_part]
+Head = { d_type = 4, bh = 1, hlf = 0.33, hrf = 0.33, hlb = 0.33, hrb = 0.33 }
+Chest = { d_type = 4, bh = 2, hlf = 0.44, mlf = 0.17, hrf = 0.44, mrf = 0.17, hlb = 0.44, mlb = 0.17, hrb = 0.44, mrb = 0.17 }
+Abdomen = { d_type = 4, bh = 3, mlf = 0.17, mrf = 0.17, mlb = 0.17, mrb = 0.17 }
+UpperArm = { d_type = 4, bh = 1, hlf = 0.23, mlf = 0.03, hrf = 0.23, mrf = 0.03, hlb = 0.23, mlb = 0.03, hrb = 0.23, mrb = 0.03 }
+LowerArm = { d_type = 4, bh = 2, mlf = 0.3, mrf = 0.3, mlb = 0.3, mrb = 0.3 }
+Hand = { d_type = 4, d_val = 2, d_var = 0.75, bh = 2, mlf = 0.2, mrf = 0.2, mlb = 0.2, mrb = 0.2 }
+UpperLeg = { d_type = 4, bh = 3, mlf = 0.13, llf = 0.18, mrf = 0.13, lrf = 0.18, mlb = 0.13, llb = 0.18, mrb = 0.13, lrb = 0.18 }
+LowerLeg = { d_type = 4, bh = 3, llf = 0.6, lrf = 0.6, llb = 0.6, lrb = 0.6 }
+Foot = { d_type = 4, d_val = 2, d_var = 0.75, bh = 3, llf = 0.22, lrf = 0.22, llb = 0.22, lrb = 0.22 }
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 5854
+palette = 9
+shade = 0.0986
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 34341
+shade = 1.0
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 34364
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 1
+extent = 1.0
+motion = 0x4000001C
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "Ookami Kiri takes the note with a polite bow, and then reads over it quickly."
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 3
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 4
+delay = 1.0
+extent = 1.0
+message = "It seems, looking at this medallion, that Sayuji Jina-san's fears have born fruit. My Mistress feared that this may have been the case, and has left me with a course of action, which I will now pass on to you."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 5
+delay = 1.0
+extent = 1.0
+message = "There is an Enlightened Master of the Tanada Clan, one who came to Dereth in the beginnings of the Portals appearing in Sho lands. My Mistress has left me with a message to send to him, to seek his aid should Jina-san's fears prove true. If this corruption upon the Tanada Clan of the Nanjou Shou-Jen be a recent one, which it does seem to be, then he may be free of it still."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 6
+delay = 1.0
+extent = 1.0
+message = "Take this letter to the Tanada training school, hidden at 66.3N, 7.6E, and deliver it to Master Seijuro. Be warned, however, that the students of this school will not take kindly to your arrival, and you will need to prove your worth to meet Master Seijuro, much as you did in gaining this medallion for Jina-san."
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 7
+extent = 1.0
+message = "TanadaHouseofEarth_Flag"
+
+[[weenie.emote.action]]
+type = "Give"
+order = 8
+extent = 1.0
+destination_type = 0
+weenie_class_id = 87656
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 87670
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 1
+extent = 1.0
+motion = 0x4000001C
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "Ookami Kiri examines the medallion intently, while you tell her of your encounter with Master Seijuro."
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 3
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 4
+delay = 1.0
+extent = 1.0
+message = "This is the response Master Seijuro has sent? Very well, I will get it to my Mistress with all haste. Thank you for your assistance in this. It is greatly appreciated."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 5
+delay = 1.0
+extent = 1.0
+message = "Here, take this letter to Sayuji Jina, in Shoushi. I believe she has a reward for you, for all that you have done to aid us."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 6
+extent = 1.0
+destination_type = 0
+weenie_class_id = 87671
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Greetings."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TanadaClanMedallionTurnIn"
+
+[[weenie.emote.action]]
+type = "IncrementQuest"
+extent = 1.0
+message = "TanadaClanMedallionTurnIn"
+amount = 1
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 1
+extent = 1.0
+message = "ReceivedTitleInitiateoftheBlade"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "ReceivedTitleInitiateoftheBlade"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "MedallionReward"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TanadaClanMedallionTurnIn@25"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "TanadaHouseofWaterQuest_Flag"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TanadaHouseofWaterQuest_Flag"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You have brought Jina-san and I 25 of these medallions now. Your aid in this requires a special reward. Here, allow me to reward you appropriately."
+
+[[weenie.emote.action]]
+type = "AwardLevelProportionalXP"
+order = 1
+extent = 1.0
+min_64 = 0
+max_64 = 1386393
+display = false
+percent = 0.03
+
+[[weenie.emote.action]]
+type = "AddCharacterTitle"
+order = 2
+extent = 1.0
+amount = 488
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 3
+extent = 1.0
+message = "ReceivedTitleInitiateoftheBlade"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 4
+delay = 1.0
+extent = 1.0
+message = "Ookami Kiri grants you the title, \"Initiate of the Blade\"."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 5
+delay = 1.0
+extent = 1.0
+message = "If you find any more of these, please bring them to either Sayuji Jina, or myself. Your assistance in this is greatly appreciated."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "ReceivedTitleInitiateoftheBlade"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "TanadaClanMedallionTurnIn@25"
+min = 25
+max = 2147483647
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "TanadaHouseofWaterQuest_Flag"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "MedallionReward"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "TanadaClanMedallionTurnIn@25"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "MedallionReward"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "TanadaClanMedallionTurnIn"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "A medallion from one of the elusive Tanada Clan? This may aid in my research into their appearance in Dereth. I will gladly reward you for any of these that you come across. Here, allow me to reward you for this one."
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 1
+extent = 1.0
+message = "TanadaClanMedallionTurnIn"
+
+[[weenie.emote.action]]
+type = "AwardLevelProportionalXP"
+order = 2
+extent = 1.0
+min_64 = 0
+max_64 = 1386393
+display = false
+percent = 0.03
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "MedallionReward"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "Thank you for this. I should be able to add this to my research into the Tanada Clan, and hopefully come up with a method to free the Tanada from their corruption. Here, allow me to reward you once again."
+
+[[weenie.emote.action]]
+type = "AwardLevelProportionalXP"
+order = 1
+extent = 1.0
+min_64 = 0
+max_64 = 1386393
+display = false
+percent = 0.03
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "If you find any more of these, please bring them to either Sayuji Jina, or myself. Your assistance in this is greatly appreciated."

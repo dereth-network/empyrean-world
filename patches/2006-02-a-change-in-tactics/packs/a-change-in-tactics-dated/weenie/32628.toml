@@ -1,0 +1,207 @@
+[[weenie]]
+class = 32628
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "set again as what its lists name comes" }
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 70755
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 2
+extent = 1.0
+message = "CampEntemarreStarted"
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 70971
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 2
+extent = 1.0
+message = "AccessSilyunChapterhouse"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+delay = 1.0
+extent = 1.0
+message = "Interesting... Very well, allow me to direct you to the nearest Chapterhouse. It is not far from here, at 85.4 N, 70.4 W. Simply present yourself to Commander Jin Zo for further orders."
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 2
+extent = 1.0
+message = "CampEntemarreCompleted"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "CampEntemarreCompleted"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "You have already helped me by slaying Baron Entemarre. There is nothing else I would ask of you now, but you have my continued gratitude."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+extent = 1.0
+message = "CampEntemarreCompleted@%tqt"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "CampEntemarreStarted"
+
+[[weenie.emote.action]]
+type = "TakeItems"
+extent = 1.0
+destination_type = 0
+weenie_class_id = 70755
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "Yes, at last... This wretch Entemarre was responsible for great suffering among the people of Silyun. You must realize that there can be no official acknowledgement of your deed. However, I can reward you through my own resources..."
+
+[[weenie.emote.action]]
+type = "AwardXP"
+order = 2
+extent = 1.0
+amount_64 = 1500000
+hero_xp_64 = 0
+
+[[weenie.emote.action]]
+type = "Give"
+order = 3
+delay = 1.0
+extent = 1.0
+destination_type = 0
+weenie_class_id = 32630
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 4
+extent = 1.0
+message = "CampEntemarreStarted"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 5
+extent = 1.0
+message = "CampEntemarreCompleted"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 6
+extent = 1.0
+message = "CampEntemarreCompleted@%tqt"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "CampEntemarreCompleted"
+
+[[weenie.emote.action]]
+type = "InqOwnsItems"
+extent = 1.0
+message = "EntemarresHead"
+destination_type = 0
+weenie_class_id = 70755
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "CampEntemarreStarted"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "You have already helped me by slaying Baron Entemarre. There is nothing else I would ask of you now, but you have my continued gratitude."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+extent = 1.0
+message = "CampEntemarreCompleted@%tqt"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "EntemarresHead"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Have you found Baron Entemarre at his encampment in the Direlands yet?"
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "EntemarresHead"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Queen Elysa has sent me here to establish a formal relationship with the good people of Silyun, who have rebelled against Varicci's tyranny. In order to aid them in their fight, I would ask you to journey into the Direlands near Ayan Baqur. The Viamontians have built a fortress at 62.7S, 82.5W. Bring me the head of Baron Entemarre, the garrison commander. The people of Silyun seek vengeance upon Entemarre for his brutal tactics in the earlier rebellion."
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 1
+extent = 1.0
+message = "CampEntemarreStarted"

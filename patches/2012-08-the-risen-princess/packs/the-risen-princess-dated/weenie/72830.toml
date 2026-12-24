@@ -1,0 +1,47 @@
+[[weenie]]
+class = 72830
+class_name = "ace72830-something"
+type = "PressurePlate"
+last_modified = "2022-01-08 18:29:57"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "inferred: its land in the files is of this month; the only copy of its rooms is later (https://wiki.dereth.network/wiki/Nanjou_Shou-jen_Academy)" }
+
+[weenie.int]
+ItemType = 128
+ItemUseable = 1
+ActivationResponse = 2048
+PhysicsState = 12
+ItemSpellcraft = 500
+Active = 1
+
+[weenie.bool]
+Stuck = true
+IgnoreCollisions = false
+ReportCollisions = true
+Ethereal = true
+GravityStatus = false
+Visibility = true
+
+[weenie.string]
+Name = "Something"
+
+[weenie.did]
+Setup = 0x02000450
+MotionTable = 0x09000021
+Icon = 0x060012D2
+PhysicsEffectTable = 0x3400002B
+
+[weenie.iid]
+ActivationTarget = 0x00000000
+
+[weenie.skill]
+CreatureEnchantment = { sac = 3, init_level = 999, last_used_time = 1640.91 }
+LifeMagic = { sac = 3, init_level = 999, last_used_time = 1640.91 }
+
+[[weenie.emote]]
+category = "Activation"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "CastSpellInstant"
+extent = 1.0
+spell_id = 4477

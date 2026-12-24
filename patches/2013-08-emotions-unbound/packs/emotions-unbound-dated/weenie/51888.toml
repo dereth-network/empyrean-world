@@ -1,0 +1,544 @@
+[[weenie]]
+class = 51888
+class_name = "ace51888-thebringeroflight"
+type = "Creature"
+last_modified = "2022-08-22 03:09:27"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/Emotions_Unbound); rewards as its month had them, inferred from the quest pages; dated: takes the shards from this patch" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 19
+PaletteTemplate = 39
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+Level = 610
+PhysicsState = 6292504
+RadarBlipColor = 8
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+
+[weenie.bool]
+Stuck = true
+Attackable = false
+
+[weenie.float]
+Shade = 0.667
+UseRadius = 3.0
+
+[weenie.string]
+Name = "The Bringer of Light"
+Template = "Purifier of Corruption"
+
+[weenie.did]
+Setup = 0x02001A8A
+MotionTable = 0x09000028
+SoundTable = 0x20000012
+PaletteBase = 0x040009B2
+ClothingBase = 0x100007AF
+Icon = 0x06001227
+
+[weenie.attribute]
+Strength = { init_level = 600 }
+Endurance = { init_level = 500 }
+Quickness = { init_level = 600 }
+Coordination = { init_level = 600 }
+Focus = { init_level = 400 }
+Self = { init_level = 400 }
+
+[weenie.vital]
+MaxHealth = { init_level = 129500, current_level = 129750 }
+MaxStamina = { init_level = 259500, current_level = 260000 }
+MaxMana = { init_level = 9600, current_level = 10000 }
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 72131
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "TakeItems"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 72131
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 2
+extent = 1.0
+message = "RynthidArtifacts1_0813"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+extent = 1.0
+message = "I did not expect you to return so soon. This sample will surely aid in the fight against the Rynthid."
+
+[[weenie.emote.action]]
+type = "AwardNoShareXP"
+order = 4
+extent = 1.0
+amount_64 = 25000000
+hero_xp_64 = 0
+
+[[weenie.emote.action]]
+type = "AwardLuminance"
+order = 5
+extent = 1.0
+amount_64 = 5000
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 6
+extent = 1.0
+message = "checkAll"
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 72132
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "TakeItems"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 72132
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 2
+extent = 1.0
+message = "RynthidArtifacts2_0813"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+extent = 1.0
+message = "This sample could not have been easy to obtain. It will surely aid in the fight against the Rynthid."
+
+[[weenie.emote.action]]
+type = "AwardNoShareXP"
+order = 4
+extent = 1.0
+amount_64 = 25000000
+hero_xp_64 = 0
+
+[[weenie.emote.action]]
+type = "AwardLuminance"
+order = 5
+extent = 1.0
+amount_64 = 5000
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 6
+extent = 1.0
+message = "checkAll"
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 72128
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 1
+extent = 1.0
+message = "RynthidArtifacts3_0813@13"
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+order = 1
+extent = 1.0
+message = "Level_180-999_10"
+min = 180
+max = 999
+stat = 25
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "RynthidArtifactsWait_0813@7"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Thank you for your assistance. Come back later and I may have more work for you."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+extent = 1.0
+message = "You may complete this quest again in %tqt."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "RynthidArtifactsStarted_0813@7"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "checkAll"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "RynthidArtifacts3_0813@13"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You have already brought me enough Wisps of Corrupted Emotion."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+extent = 1.0
+message = "You may complete this quest again in %tqt."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "RynthidArtifacts1_0813@7"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "RynthidArtifacts2_0813@7"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "RynthidArtifacts2_0813@7"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "RynthidArtifacts3_0813@14"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "RynthidArtifacts3_0813@14"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+extent = 1.0
+message = "RynthidArtifactsWait_0813"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 1
+extent = 1.0
+message = "RynthidArtifactsStarted_0813"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 2
+extent = 1.0
+message = "RynthidArtifacts1_0813"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 3
+extent = 1.0
+message = "RynthidArtifacts2_0813"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 4
+extent = 1.0
+message = "You have done all that I asked of you. As promised, here is your reward."
+
+[[weenie.emote.action]]
+type = "AddCharacterTitle"
+order = 5
+extent = 1.0
+amount = 798
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 6
+extent = 1.0
+message = "You have been awarded the title of Purifier!"
+
+[[weenie.emote.action]]
+type = "AwardLuminance"
+order = 7
+extent = 1.0
+amount_64 = 3000
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "RynthidArtifactsWait_0813@7"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "RynthidArtifactsStarted_0813@7"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "RynthidArtifactsStarted_0813@7"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "The Bringer of Light looks you up and down dismissively, and then nods to himself."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "You'll do. I'm in need of additional bodies in my hunt of the corruption the Rynthid are spreading into this 'Dereth' place."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "I have been sent by the Council to contain or eliminate the corruption spread by the Rynthid's presence in this... physical world of yours."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+delay = 1.0
+extent = 1.0
+message = "I care not for the Rynthid's activities on or above the surface.  They are not my appointed task. Underground, however, the Rynthid hide their more questionable works."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 4
+delay = 1.0
+extent = 1.0
+message = "I have three tasks your frame looks capable of accomplishing."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 5
+delay = 1.0
+extent = 1.0
+message = "The first two tasks are similar. In both the Path of Torment and the Path of Rage, there are corrupted crystals.  These crystals are gathering and harnessing the emotional energies harvested from entities you call Shadows, which have been corrupted by the Rynthid for this purpose."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 6
+delay = 1.0
+extent = 1.0
+message = "Find them, do what you must to weaken them, and bring me a shard of each of them to study.  For this, I will reward you."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 7
+delay = 1.0
+extent = 1.0
+message = "The third task is simpler.  In the Path of Sorrows, many have spotted Wisps of Corrupted Emotion. Bring me 10 of them, so they can be used to weaken the Rynthid's hold on your world."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 8
+delay = 1.0
+extent = 1.0
+message = "Complete all three of these tasks, and I may have something extra for you."
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 9
+extent = 1.0
+message = "RynthidArtifactsStarted_0813"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "RynthidArtifacts3_0813@13"
+
+[[weenie.emote.action]]
+type = "InqOwnsItems"
+extent = 1.0
+message = "OwnsItem-72128"
+destination_type = 0
+weenie_class_id = 72128
+stack_size = 10
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "RynthidArtifacts3_0813@14"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "fail_3"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "RynthidArtifacts2_0813@7"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "fail_2"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "RynthidArtifacts1_0813@7"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "fail_1"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "Level_180-999_10"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "RynthidArtifactsWait_0813@7"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "OwnsItem-72128"
+
+[[weenie.emote.action]]
+type = "TakeItems"
+extent = 1.0
+destination_type = 0
+weenie_class_id = 72128
+stack_size = 10
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 1
+extent = 1.0
+message = "RynthidArtifacts3_0813"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "You have done well. With these, we can weaken the Rynthid's hold on your world."
+
+[[weenie.emote.action]]
+type = "AwardNoShareXP"
+order = 3
+extent = 1.0
+amount_64 = 25000000
+hero_xp_64 = 0
+
+[[weenie.emote.action]]
+type = "AwardLuminance"
+order = 4
+extent = 1.0
+amount_64 = 5000
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 5
+extent = 1.0
+message = "checkAll"
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "Level_180-999_10"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "This area is far too dangerous for one such as you."
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "OwnsItem-72128"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "I require at least 10 Wisps of Corrupted Emotion before I can reward you."
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "checkAll"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "RynthidArtifacts1_0813@7"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "fail_3"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "As your final task, return with at least 10 Wisps of Corrupted Emotion from the Path of Sorrows."
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "fail_2"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "I still require a sample from the crystal in the Path of Rage."
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "fail_1"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "One of your tasks is to retrieve a sample from the crystal in the Path of Torment."

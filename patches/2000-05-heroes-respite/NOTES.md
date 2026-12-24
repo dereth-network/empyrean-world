@@ -8,3 +8,7 @@ The patch notes themselves are the original game's text, so they are linked here
 - [The wiki's page for Heroes' Respite](https://wiki.dereth.network/wiki/Heroes'_Respite)
 - [Announcements](https://wiki.dereth.network/wiki/Announcements_-_2000/05_-_Heroes'_Respite)
 - [Release notes](https://wiki.dereth.network/wiki/Announcements_-_2000/05_-_Heroes'_Respite#Release_Notes)
+
+## The good chests are locked
+
+The chests of the places on the wiki's page (https://wiki.dereth.network/wiki/Heroes'_Respite) get their lock and the Sturdy Iron Key.

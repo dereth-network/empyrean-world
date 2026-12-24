@@ -1,0 +1,81 @@
+[[weenie]]
+class = 32751
+class_name = "ace32751-blackbookofsaltandash"
+type = "Creature"
+last_modified = "2021-11-01 00:00:00"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "by id: class id between classes named in 2006-02-a-change-in-tactics" }
+
+[weenie.int]
+ItemType = 16
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+PhysicsState = 6292504
+RadarBlipColor = 8
+ShowableOnRadar = 4
+
+[weenie.bool]
+Stuck = true
+Attackable = false
+AiImmobile = true
+DontTurnOrMoveWhenGiving = true
+NpcLooksLikeObject = true
+
+[weenie.float]
+UseRadius = 3.0
+
+[weenie.string]
+Name = "Black Book of Salt and Ash"
+ShortDesc = "The Black Book of Salt and Ash seems to thrum with dark energy, and its pages rattle very faintly, as if eager to spring loose from their binding..."
+
+[weenie.did]
+Setup = 0x02000C5A
+MotionTable = 0x0900013D
+SoundTable = 0x20000015
+Icon = 0x060062EF
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "TakenBlackBookPages"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TakenBlackBookPages"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You have taken pages too recently from the Black Book of Salt and Ash. You will be able to take more pages from the book in %tqt"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "TakenBlackBookPages"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "A hunk of pages tear off of the book's binding, glowing briefly with a menacing light."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 32672
+stack_size = 10
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 2
+extent = 1.0
+message = "TakenBlackBookPages"

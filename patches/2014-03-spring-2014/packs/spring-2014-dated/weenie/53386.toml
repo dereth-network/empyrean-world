@@ -1,0 +1,225 @@
+[[weenie]]
+class = 53386
+class_name = "ace53386-gauntletstage5"
+type = "Creature"
+last_modified = "2022-03-31 06:02:40"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "by id: class id between classes named in 2014-03-spring-2014" }
+
+[weenie.int]
+ItemType = 16
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+PhysicsState = 2098200
+RadarBlipColor = 4
+ShowableOnRadar = 4
+Lifespan = 60
+HearLocalSignals = 1
+HearLocalSignalsRadius = 75
+
+[weenie.bool]
+Stuck = true
+Attackable = false
+AiImmobile = true
+DontTurnOrMoveWhenGiving = true
+NpcLooksLikeObject = true
+
+[weenie.float]
+UseRadius = 0.3
+
+[weenie.string]
+Name = "Gauntlet Stage 5"
+
+[weenie.did]
+Setup = 0x020005F1
+MotionTable = 0x09000086
+SoundTable = 0x20000014
+Icon = 0x060035CE
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "GauntletStage5a_Flag"
+
+[[weenie.emote]]
+category = "Generation"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "LocalBroadcast"
+extent = 1.0
+message = "Celestial Hand Officer says, \"Continue on to the next stage, warriors.\""
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "GauntletStage5a_Flag"
+
+[[weenie.emote.action]]
+type = "TeleportTarget"
+extent = 1.0
+obj_cell_id = 0x00000000
+origin_x = 250.0
+origin_y = -15.0
+origin_z = 0.0
+angles_w = 1.0
+angles_x = 0.0
+angles_y = 0.0
+angles_z = 0.0
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "GauntletStage5b_Flag"
+
+[[weenie.emote.action]]
+type = "TeleportTarget"
+extent = 1.0
+obj_cell_id = 0x00000000
+origin_x = 150.0
+origin_y = -15.0
+origin_z = 0.0
+angles_w = 1.0
+angles_x = 0.0
+angles_y = 0.0
+angles_z = 0.0
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "GauntletStage5MyQuest@AssignRoom"
+
+[[weenie.emote.action]]
+type = "EraseMyQuest"
+extent = 1.0
+message = "GauntletStage5MyQuest"
+
+[[weenie.emote.action]]
+type = "LocalSignal"
+order = 1
+extent = 1.0
+message = "Room5Portal"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 2
+extent = 1.0
+message = "GauntletStage5b_Flag"
+
+[[weenie.emote.action]]
+type = "TeleportTarget"
+order = 3
+extent = 1.0
+obj_cell_id = 0x00000000
+origin_x = 150.0
+origin_y = -15.0
+origin_z = 0.0
+angles_w = 1.0
+angles_x = 0.0
+angles_y = 0.0
+angles_z = 0.0
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "GauntletStage5MyQuest@ReceiveLocalSignal"
+
+[[weenie.emote.action]]
+type = "EraseMyQuest"
+extent = 1.0
+message = "GauntletStage5MyQuest"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "GauntletStage5a_Flag"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "GauntletStage5b_Flag"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "GauntletStage5b_Flag"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "AssignRoom"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "GauntletStage5MyQuest@AssignRoom"
+
+[[weenie.emote.action]]
+type = "StampMyQuest"
+extent = 1.0
+message = "GauntletStage5MyQuest"
+
+[[weenie.emote.action]]
+type = "LocalSignal"
+order = 1
+extent = 1.0
+message = "Room5Portal"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 2
+extent = 1.0
+message = "GauntletStage5a_Flag"
+
+[[weenie.emote.action]]
+type = "TeleportTarget"
+order = 3
+extent = 1.0
+obj_cell_id = 0x00000000
+origin_x = 250.0
+origin_y = -15.0
+origin_z = 0.0
+angles_w = 1.0
+angles_x = 0.0
+angles_y = 0.0
+angles_z = 0.0
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "GauntletStage5MyQuest@ReceiveLocalSignal"
+
+[[weenie.emote.action]]
+type = "StampMyQuest"
+extent = 1.0
+message = "GauntletStage5MyQuest"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "AssignRoom"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+extent = 1.0
+message = "GauntletStage4Complete"
+
+[[weenie.emote.action]]
+type = "InqMyQuest"
+order = 1
+extent = 1.0
+message = "GauntletStage5MyQuest@AssignRoom"
+
+[[weenie.emote]]
+category = "ReceiveLocalSignal"
+probability = 1.0
+quest = "Room5Portal"
+
+[[weenie.emote.action]]
+type = "InqMyQuest"
+extent = 1.0
+message = "GauntletStage5MyQuest@ReceiveLocalSignal"

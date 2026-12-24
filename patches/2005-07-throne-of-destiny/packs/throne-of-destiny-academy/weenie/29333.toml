@@ -1,0 +1,117 @@
+[[weenie]]
+class = 29333
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "Exploration Society academy, reconstructed from the later world. https://asheron.info/wiki/index.php/Training_Academy_Quest The earlier attack skill is inferred from the weapon carried." }
+remove_fields = ["did.DeathTreasureType", "did.WieldedTreasureType", "int.AiOptions", "skill.Axe", "skill.Dagger", "skill.Deception", "skill.Mace", "skill.Spear", "skill.Staff", "skill.Sword"]
+
+[weenie.int]
+CreatureType = 82
+PaletteTemplate = 20
+Level = 2
+Tolerance = 64
+XpOverride = 0
+
+[weenie.bool]
+GravityStatus = true
+Attackable = true
+
+[weenie.float]
+Shade = 0.0
+ArmorModVsCold = 0.8
+ArmorModVsFire = 0.8
+ArmorModVsElectric = 0.8
+VisualAwarenessRange = 0.2
+DefaultScale = 0.8
+ResistCold = 0.6
+ResistElectric = 0.9
+ResistStaminaDrain = 0.5
+ResistManaDrain = 0.5
+ObviousRadarRange = 7.0
+ResistHealthDrain = 0.5
+
+[weenie.string]
+Name = "Thieving Thrungus"
+
+[weenie.did]
+Setup = 0x02001253
+MotionTable = 0x0900017C
+SoundTable = 0x200000BB
+CombatTable = 0x30000041
+PaletteBase = 0x04001D4D
+ClothingBase = 0x1000059A
+Icon = 0x060036F7
+
+[weenie.attribute]
+Strength = { init_level = 10 }
+Endurance = { init_level = 10 }
+Quickness = { init_level = 10 }
+Coordination = { init_level = 10 }
+Focus = { init_level = 10 }
+Self = { init_level = 10 }
+
+[weenie.vital]
+MaxHealth = { init_level = 10, current_level = 15 }
+MaxStamina = { init_level = 20, current_level = 30 }
+MaxMana = { current_level = 10 }
+
+[weenie.skill]
+MeleeDefense = { sac = 3, init_level = 30 }
+MissileDefense = { sac = 3, init_level = 65 }
+MagicDefense = { sac = 3, init_level = 25 }
+Jump = { sac = 2, init_level = 2 }
+Run = { sac = 2, init_level = 2 }
+UnarmedCombat = { sac = 3, init_level = 65 }
+
+[weenie.body_part]
+Head = { d_type = 32, d_val = 3, d_var = 0.3, base_armor = 50, armor_vs_slash = 45, armor_vs_pierce = 50, armor_vs_bludgeon = 55, armor_vs_cold = 40, armor_vs_fire = 40, armor_vs_acid = 50, armor_vs_electric = 40, bh = 1, hlf = 0.33, hrf = 0.33, hlb = 0.33, hrb = 0.33 }
+Chest = { d_type = 4, base_armor = 50, armor_vs_slash = 45, armor_vs_pierce = 50, armor_vs_bludgeon = 55, armor_vs_cold = 40, armor_vs_fire = 40, armor_vs_acid = 50, armor_vs_electric = 40, bh = 2, hlf = 0.44, mlf = 0.17, hrf = 0.44, mrf = 0.17, hlb = 0.44, mlb = 0.17, hrb = 0.44, mrb = 0.17 }
+Abdomen = { d_type = 4, base_armor = 50, armor_vs_slash = 45, armor_vs_pierce = 50, armor_vs_bludgeon = 55, armor_vs_cold = 40, armor_vs_fire = 40, armor_vs_acid = 50, armor_vs_electric = 40, bh = 3, mlf = 0.17, mrf = 0.17, mlb = 0.17, mrb = 0.17 }
+UpperArm = { d_type = 1, base_armor = 50, armor_vs_slash = 45, armor_vs_pierce = 50, armor_vs_bludgeon = 55, armor_vs_cold = 40, armor_vs_fire = 40, armor_vs_acid = 50, armor_vs_electric = 40, bh = 1, hlf = 0.23, mlf = 0.03, hrf = 0.23, mrf = 0.03, hlb = 0.23, mlb = 0.03, hrb = 0.23, mrb = 0.03 }
+LowerArm = { d_type = 1, base_armor = 50, armor_vs_slash = 45, armor_vs_pierce = 50, armor_vs_bludgeon = 55, armor_vs_cold = 40, armor_vs_fire = 40, armor_vs_acid = 50, armor_vs_electric = 40, bh = 2, mlf = 0.3, mrf = 0.3, mlb = 0.3, mrb = 0.3 }
+Hand = { d_type = 1, d_val = 3, d_var = 0.4, base_armor = 50, armor_vs_slash = 45, armor_vs_pierce = 50, armor_vs_bludgeon = 55, armor_vs_cold = 40, armor_vs_fire = 40, armor_vs_acid = 50, armor_vs_electric = 40, bh = 2, mlf = 0.2, mrf = 0.2, mlb = 0.2, mrb = 0.2 }
+UpperLeg = { d_type = 4, base_armor = 50, armor_vs_slash = 45, armor_vs_pierce = 50, armor_vs_bludgeon = 55, armor_vs_cold = 40, armor_vs_fire = 40, armor_vs_acid = 50, armor_vs_electric = 40, bh = 3, mlf = 0.13, llf = 0.18, mrf = 0.13, lrf = 0.18, mlb = 0.13, llb = 0.18, mrb = 0.13, lrb = 0.18 }
+LowerLeg = { d_type = 4, base_armor = 50, armor_vs_slash = 45, armor_vs_pierce = 50, armor_vs_bludgeon = 55, armor_vs_cold = 40, armor_vs_fire = 40, armor_vs_acid = 50, armor_vs_electric = 40, bh = 3, llf = 0.6, lrf = 0.6, llb = 0.6, lrb = 0.6 }
+Foot = { d_type = 32, d_val = 3, d_var = 0.4, base_armor = 50, armor_vs_slash = 45, armor_vs_pierce = 50, armor_vs_bludgeon = 55, armor_vs_cold = 40, armor_vs_fire = 40, armor_vs_acid = 50, armor_vs_electric = 40, bh = 3, llf = 0.22, lrf = 0.22, llb = 0.22, lrb = 0.22 }
+Breath = { d_type = 32, d_val = 3, d_var = 0.3, base_armor = 50, armor_vs_slash = 45, armor_vs_pierce = 50, armor_vs_bludgeon = 55, armor_vs_cold = 40, armor_vs_fire = 40, armor_vs_acid = 50, armor_vs_electric = 40, hlf = 0.33, hrf = 0.33, hlb = 0.33, hrb = 0.33 }
+
+[[weenie.create_list]]
+destination_type = 9
+weenie_class_id = 12710
+stack_size = 1
+shade = 0.3
+
+[[weenie.create_list]]
+destination_type = 9
+shade = 0.7
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.085
+style = 2147483709
+substyle = 1090519043
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 268435537
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.1
+style = 2147483709
+substyle = 1090519043
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 268435538
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.15
+style = 2147483709
+substyle = 1090519043
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 268435539

@@ -1,0 +1,194 @@
+[[weenie]]
+class = 45194
+class_name = "ace45194-guliant"
+type = "Creature"
+last_modified = "2023-05-15 03:25:02"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/Depths_of_the_Dead); rewards as its month had them, inferred from the quest pages" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 14
+PaletteTemplate = 68
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+Level = 200
+PhysicsState = 2098200
+RadarBlipColor = 8
+ShowableOnRadar = 4
+DamageRating = 5
+
+[weenie.bool]
+Stuck = true
+Attackable = false
+
+[weenie.float]
+Shade = 0.0
+DefaultScale = 1.1
+
+[weenie.string]
+Name = "Guliant"
+Template = "Alchemist of House Mhoire"
+
+[weenie.did]
+Setup = 0x020016A1
+MotionTable = 0x0900019E
+SoundTable = 0x20000016
+PaletteBase = 0x04000742
+ClothingBase = 0x10000066
+Icon = 0x06001226
+PhysicsEffectTable = 0x34000028
+
+[weenie.attribute]
+Strength = { init_level = 140 }
+Endurance = { init_level = 200 }
+Quickness = { init_level = 160 }
+Coordination = { init_level = 160 }
+Focus = { init_level = 290 }
+Self = { init_level = 290 }
+
+[weenie.vital]
+MaxHealth = { init_level = 100, current_level = 200 }
+MaxStamina = { init_level = 150, current_level = 350 }
+MaxMana = { init_level = 150, current_level = 440 }
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.042
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Say"
+extent = 20.0
+message = "Now where did I put those catalysts?"
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 1
+extent = 1.0
+message = "RedVeinedGrubTaskWait"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "RedVeinedGrubTaskWait"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Thank you, traveler. These grubs will prove crucial to my experimentation."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+extent = 1.0
+message = "You must wait %tqt before repeating this task."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "RedVeinedGrubTaskWait"
+
+[[weenie.emote.action]]
+type = "InqOwnsItems"
+extent = 1.0
+message = "OwnsItem-45193"
+destination_type = 0
+weenie_class_id = 45193
+stack_size = 20
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "OwnsItem-45193"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "I see that you have recovered 20 Red Veined Grubs! Most excellent."
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 1
+extent = 1.0
+message = "RedVeinedGrubTaskWait"
+
+[[weenie.emote.action]]
+type = "TakeItems"
+order = 2
+extent = 1.0
+destination_type = 0
+weenie_class_id = 45193
+stack_size = 20
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+extent = 1.0
+message = "Thank you, traveler. These grubs will prove crucial to my experimentation. Allow me to reward you."
+
+[[weenie.emote.action]]
+type = "AwardNoShareXP"
+order = 4
+extent = 1.0
+amount_64 = 25000000
+hero_xp_64 = 0
+
+[[weenie.emote.action]]
+type = "AwardLuminance"
+order = 5
+extent = 1.0
+amount_64 = 20000
+
+[[weenie.emote.action]]
+type = "Give"
+order = 6
+extent = 1.0
+destination_type = 0
+weenie_class_id = 35383
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "OwnsItem-45193"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Like many of our house, I have been freed from torment and my mind is my own."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "In recent times we of House Mhoire have found alchemical ways to free our tormented kin from the grip of madness that has befallen this place. None the less, it is a painstaking and time consuming process. I hope to refine the process so more tormented and mad undead here can be purified."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "To that end I need specific grubs, Red Veined Grubs to be exact, that feed on the remains of the undead in the Oubliette below. Destroy corrupted undead in the Oubliette and gather 20 Red Veined Grubs from the bodies. Return them to me and I will reward you."
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 2366
+stack_size = 1

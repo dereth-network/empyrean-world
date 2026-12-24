@@ -1,0 +1,139 @@
+[[weenie]]
+class = 51613
+class_name = "ace51613-corruptbulwark"
+type = "Creature"
+last_modified = "2024-07-15 02:34:18"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/Emotions_Unbound)" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 19
+PaletteTemplate = 39
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 1
+Level = 400
+TargetingTactic = 3
+PhysicsState = 4195336
+ShowableOnRadar = 2
+XpOverride = 4000000
+
+[weenie.bool]
+Stuck = true
+AiUsesMana = false
+IgnoreCollisions = false
+ReportCollisions = true
+Ethereal = false
+GravityStatus = true
+Attackable = true
+
+[weenie.float]
+HeartbeatInterval = 5.0
+HeartbeatTimestamp = 0.0
+HealthRate = 0.6
+StaminaRate = 0.5
+ManaRate = 2.0
+Shade = 0.667
+ArmorModVsSlash = 0.9
+ArmorModVsPierce = 1.0
+ArmorModVsBludgeon = 1.0
+ArmorModVsCold = 1.0
+ArmorModVsFire = 0.9
+ArmorModVsAcid = 0.9
+ArmorModVsElectric = 1.0
+VisualAwarenessRange = 18.0
+PowerupTime = 1.0
+ChargeSpeed = 1.0
+DefaultScale = 1.1
+ResistSlash = 0.7
+ResistPierce = 0.6
+ResistBludgeon = 0.6
+ResistFire = 0.7
+ResistCold = 0.4
+ResistAcid = 0.7
+ResistElectric = 0.4
+AiUseMagicDelay = 3.0
+ObviousRadarRange = 10.0
+AiAcquireHealth = 2.0
+ResistHealthDrain = 1.0
+
+[weenie.string]
+Name = "Corrupt Bulwark"
+
+[weenie.did]
+Setup = 0x02001BCD
+MotionTable = 0x0900021F
+SoundTable = 0x20000012
+CombatTable = 0x3000000D
+PaletteBase = 0x040009B2
+ClothingBase = 0x10000854
+Icon = 0x06001227
+PhysicsEffectTable = 0x34000029
+DeathTreasureType = 0x000003E8
+
+[weenie.attribute]
+Strength = { init_level = 400 }
+Endurance = { init_level = 400 }
+Quickness = { init_level = 370 }
+Coordination = { init_level = 430 }
+Focus = { init_level = 510 }
+Self = { init_level = 510 }
+
+[weenie.vital]
+MaxHealth = { init_level = 100000, current_level = 100200 }
+MaxStamina = { init_level = 9600, current_level = 10000 }
+MaxMana = { init_level = 4490, current_level = 5000 }
+
+[weenie.skill]
+MeleeDefense = { sac = 2, init_level = 493 }
+MissileDefense = { sac = 2, init_level = 540 }
+MagicDefense = { sac = 2, init_level = 324 }
+CreatureEnchantment = { sac = 2, init_level = 395 }
+LifeMagic = { sac = 2, init_level = 395 }
+WarMagic = { sac = 2, init_level = 395 }
+VoidMagic = { sac = 2, init_level = 395 }
+LightWeapons = { sac = 2, init_level = 590 }
+
+[weenie.body_part]
+Head = { d_type = 64, base_armor = 500, armor_vs_slash = 450, armor_vs_pierce = 500, armor_vs_bludgeon = 500, armor_vs_cold = 500, armor_vs_fire = 450, armor_vs_acid = 450, armor_vs_electric = 500, bh = 1, hlf = 0.33, hrf = 0.33, hlb = 0.33, hrb = 0.33 }
+Chest = { d_type = 64, base_armor = 500, armor_vs_slash = 450, armor_vs_pierce = 500, armor_vs_bludgeon = 500, armor_vs_cold = 500, armor_vs_fire = 450, armor_vs_acid = 450, armor_vs_electric = 500, bh = 2, hlf = 0.44, mlf = 0.17, hrf = 0.44, mrf = 0.17, hlb = 0.44, mlb = 0.17, hrb = 0.44, mrb = 0.17 }
+Abdomen = { d_type = 64, base_armor = 500, armor_vs_slash = 450, armor_vs_pierce = 500, armor_vs_bludgeon = 500, armor_vs_cold = 500, armor_vs_fire = 450, armor_vs_acid = 450, armor_vs_electric = 500, bh = 3, mlf = 0.17, mrf = 0.17, mlb = 0.17, mrb = 0.17 }
+UpperArm = { d_type = 64, base_armor = 500, armor_vs_slash = 450, armor_vs_pierce = 500, armor_vs_bludgeon = 500, armor_vs_cold = 500, armor_vs_fire = 450, armor_vs_acid = 450, armor_vs_electric = 500, bh = 1, hlf = 0.23, mlf = 0.03, hrf = 0.23, mrf = 0.03, hlb = 0.23, mlb = 0.03, hrb = 0.23, mrb = 0.03 }
+LowerArm = { d_type = 64, base_armor = 500, armor_vs_slash = 450, armor_vs_pierce = 500, armor_vs_bludgeon = 500, armor_vs_cold = 500, armor_vs_fire = 450, armor_vs_acid = 450, armor_vs_electric = 500, bh = 2, mlf = 0.3, mrf = 0.3, mlb = 0.3, mrb = 0.3 }
+Hand = { d_type = 64, d_val = 200, d_var = 0.5, base_armor = 500, armor_vs_slash = 450, armor_vs_pierce = 500, armor_vs_bludgeon = 500, armor_vs_cold = 500, armor_vs_fire = 450, armor_vs_acid = 450, armor_vs_electric = 500, bh = 2, mlf = 0.12, mrf = 0.12, mlb = 0.12, mrb = 0.12 }
+UpperLeg = { d_type = 64, base_armor = 500, armor_vs_slash = 450, armor_vs_pierce = 500, armor_vs_bludgeon = 500, armor_vs_cold = 500, armor_vs_fire = 450, armor_vs_acid = 450, armor_vs_electric = 500, bh = 3, mlf = 0.13, llf = 0.18, mrf = 0.13, lrf = 0.18, mlb = 0.13, llb = 0.18, mrb = 0.13, lrb = 0.18 }
+LowerLeg = { d_type = 64, base_armor = 500, armor_vs_slash = 450, armor_vs_pierce = 500, armor_vs_bludgeon = 500, armor_vs_cold = 500, armor_vs_fire = 450, armor_vs_acid = 450, armor_vs_electric = 500, bh = 3, llf = 0.6, lrf = 0.6, llb = 0.6, lrb = 0.6 }
+Foot = { d_type = 64, d_val = 200, d_var = 0.5, base_armor = 500, armor_vs_slash = 450, armor_vs_pierce = 500, armor_vs_bludgeon = 500, armor_vs_cold = 500, armor_vs_fire = 450, armor_vs_acid = 450, armor_vs_electric = 500, bh = 3, llf = 0.22, lrf = 0.22, llb = 0.22, lrb = 0.22 }
+
+[weenie.spell_book]
+2992 = 2.1
+3916 = 2.111
+3940 = 2.15
+3989 = 2.25
+3997 = 2.176
+4312 = 2.238
+4483 = 2.313
+
+[[weenie.emote]]
+category = "Death"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "LocalBroadcast"
+extent = 1.0
+message = "The door along the south-east wall dissipates with the demise of the Rynthid Bulwark."
+
+[[weenie.emote.action]]
+type = "LocalSignal"
+order = 1
+extent = 1.0
+message = "BulwarkOpenDoor"
+
+[[weenie.emote]]
+category = "Generation"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "LocalSignal"
+extent = 1.0
+message = "BulwarkCloseDoor"

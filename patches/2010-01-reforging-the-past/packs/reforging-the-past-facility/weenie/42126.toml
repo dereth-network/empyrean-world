@@ -1,0 +1,861 @@
+[[weenie]]
+class = 42126
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "Facility Hub or equipment used by its wardens. https://asheron.info/wiki/index.php/Facility_Hub" }
+class_name = "ace42126-warden"
+type = "Creature"
+
+[weenie.int]
+ItemType = 16
+CreatureType = 31
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+Level = 150
+PhysicsState = 6292504
+RadarBlipColor = 8
+Gender = 2
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+HeritageGroup = 3
+
+[weenie.bool]
+Stuck = true
+IgnoreCollisions = true
+ReportCollisions = true
+GravityStatus = true
+Attackable = false
+ReportCollisionsAsEnvironment = true
+AllowEdgeSlide = true
+
+[weenie.float]
+UseRadius = 3.0
+
+[weenie.string]
+Name = "Warden"
+Template = "Portal Warden"
+
+[weenie.did]
+Setup = 0x0200004E
+MotionTable = 0x09000001
+SoundTable = 0x20000002
+PaletteBase = 0x0400007E
+Icon = 0x06001036
+
+[weenie.attribute]
+Strength = { init_level = 180 }
+Endurance = { init_level = 190 }
+Quickness = { init_level = 170 }
+Coordination = { init_level = 170 }
+Focus = { init_level = 150 }
+Self = { init_level = 160 }
+
+[weenie.vital]
+MaxHealth = { init_level = 80, current_level = 195 }
+MaxStamina = { init_level = 110, current_level = 300 }
+MaxMana = { init_level = 40, current_level = 200 }
+
+[weenie.skill]
+MeleeDefense = { sac = 3, init_level = 410 }
+
+[weenie.body_part]
+Head = { d_type = 4, bh = 1, hlf = 0.33, hrf = 0.33, hlb = 0.33, hrb = 0.33 }
+Chest = { d_type = 4, bh = 2, hlf = 0.44, mlf = 0.17, hrf = 0.44, mrf = 0.17, hlb = 0.44, mlb = 0.17, hrb = 0.44, mrb = 0.17 }
+Abdomen = { d_type = 4, bh = 3, mlf = 0.17, mrf = 0.17, mlb = 0.17, mrb = 0.17 }
+UpperArm = { d_type = 4, bh = 1, hlf = 0.23, mlf = 0.03, hrf = 0.23, mrf = 0.03, hlb = 0.23, mlb = 0.03, hrb = 0.23, mrb = 0.03 }
+LowerArm = { d_type = 4, bh = 2, mlf = 0.3, mrf = 0.3, mlb = 0.3, mrb = 0.3 }
+Hand = { d_type = 4, d_val = 2, d_var = 0.75, bh = 2, mlf = 0.2, mrf = 0.2, mlb = 0.2, mrb = 0.2 }
+UpperLeg = { d_type = 4, bh = 3, mlf = 0.13, llf = 0.18, mrf = 0.13, lrf = 0.18, mlb = 0.13, llb = 0.18, mrb = 0.13, lrb = 0.18 }
+LowerLeg = { d_type = 4, bh = 3, llf = 0.6, lrf = 0.6, llb = 0.6, lrb = 0.6 }
+Foot = { d_type = 4, d_val = 2, d_var = 0.75, bh = 3, llf = 0.22, lrf = 0.22, llb = 0.22, lrb = 0.22 }
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 130
+palette = 17
+shade = 1.0
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 27228
+palette = 20
+shade = 0.0135
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 37198
+palette = 20
+shade = 0.0135
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 37203
+palette = 20
+shade = 0.0135
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 37206
+palette = 20
+shade = 0.0135
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 37211
+palette = 20
+shade = 0.0135
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 37215
+palette = 20
+shade = 0.0135
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 27111
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+order = 1
+extent = 1.0
+message = "Level_45-999"
+min = 45
+max = 999
+stat = 25
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 27113
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+order = 1
+extent = 1.0
+message = "Level_45-999_2"
+min = 45
+max = 999
+stat = 25
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 27114
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+order = 1
+extent = 1.0
+message = "Level_45-999_3"
+min = 45
+max = 999
+stat = 25
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 27115
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+order = 1
+extent = 1.0
+message = "Level_45-999_4"
+min = 45
+max = 999
+stat = 25
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 27116
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+order = 1
+extent = 1.0
+message = "Level_45-999_5"
+min = 45
+max = 999
+stat = 25
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 27107
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+order = 1
+extent = 1.0
+message = "Level_45-999_6"
+min = 45
+max = 999
+stat = 25
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 27108
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+order = 1
+extent = 1.0
+message = "Level_45-999_7"
+min = 45
+max = 999
+stat = 25
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 27109
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+order = 1
+extent = 1.0
+message = "Level_45-999_8"
+min = 45
+max = 999
+stat = 25
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 27110
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+order = 1
+extent = 1.0
+message = "Level_45-999_9"
+min = 45
+max = 999
+stat = 25
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 27106
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+order = 1
+extent = 1.0
+message = "Level_45-999_10"
+min = 45
+max = 999
+stat = 25
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 1090519043
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+order = 2
+extent = 1.0
+message = "Level_45-999_11"
+min = 45
+max = 999
+stat = 25
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "fachubblackmire"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "Success"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "fachubblackmire@2"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "Success"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "fachubblackmire@3"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "Success"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "fachubblackmire@4"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "Success"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "fachubblackmire@5"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "Success"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "fachubblackmire@6"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "Success"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "fachubblackmire@7"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "Success"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "fachubblackmire@8"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "Success"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "fachubblackmire@9"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "Success"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "fachubblackmire@10"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "Success"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "fachubblackmire@11"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "Success"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "fachubblackmire"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "Failure"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "fachubblackmire@2"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "Failure"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "fachubblackmire@3"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "Failure"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "fachubblackmire@4"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "Failure"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "fachubblackmire@5"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "Failure"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "fachubblackmire@6"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "Failure"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "fachubblackmire@7"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "Failure"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "fachubblackmire@8"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "Failure"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "fachubblackmire@9"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "Failure"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "fachubblackmire@10"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "Failure"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "fachubblackmire@11"
+
+[[weenie.emote.action]]
+type = "Motion"
+delay = 1.0
+extent = 1.0
+motion = 318767242
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "Near 21.7S, 47.7E you'll find a Burun Ruuk village near the Blackmire Swamp Temple."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "The Burun in this area carry various texts."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+delay = 1.0
+extent = 1.0
+message = "I want you to locate a specific text, the Marked Fleshy Journal. Take the journal to the Aun Tumerok translator Laokhe atop the tower in Arwic at 33.5N, 56.8E."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 4
+delay = 1.0
+extent = 1.0
+message = "Return to me with the item Laokhe gives you as proof and I'll reward you."
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "Level_45-999"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "fachubblackmire"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "Level_45-999_2"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "fachubblackmire@2"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "Level_45-999_3"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "fachubblackmire@3"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "Level_45-999_4"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "fachubblackmire@4"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "Level_45-999_5"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "fachubblackmire@5"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "Level_45-999_6"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "fachubblackmire@6"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "Level_45-999_7"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "fachubblackmire@7"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "Level_45-999_8"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "fachubblackmire@8"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "Level_45-999_9"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "fachubblackmire@9"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "Level_45-999_10"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "fachubblackmire@10"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "Level_45-999_11"
+
+[[weenie.emote.action]]
+type = "SetQuestCompletions"
+extent = 1.0
+message = "fachubblackmireportal_flag"
+amount = 1
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 1
+extent = 1.0
+message = "fachubblackmire@11"
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "Level_45-999"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "LowLvl"
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "Level_45-999_2"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "LowLvl"
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "Level_45-999_3"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "LowLvl"
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "Level_45-999_4"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "LowLvl"
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "Level_45-999_5"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "LowLvl"
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "Level_45-999_6"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "LowLvl"
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "Level_45-999_7"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "LowLvl"
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "Level_45-999_8"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "LowLvl"
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "Level_45-999_9"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "LowLvl"
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "Level_45-999_10"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "LowLvl"
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "Level_45-999_11"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "LowLvl"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "Success"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.8
+extent = 1.0
+message = "You've already completed this quest! Please move on!"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "Failure"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.8
+extent = 1.0
+message = "Excellent work indeed. I hope you learned something about the Burun, this isn't the last you'll see of them."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.8
+extent = 1.0
+message = "Here is the reward you were promised."
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 2
+delay = 1.8
+extent = 1.0
+message = "fachubblackmire"
+
+[[weenie.emote.action]]
+type = "AwardNoShareXP"
+order = 3
+extent = 1.0
+amount_64 = 5000000
+hero_xp_64 = 0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 4
+delay = 1.8
+extent = 1.0
+message = "Here is a Book of Quests for Young Explorers. Perhaps you will find it useful in your future journies."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 5
+extent = 1.0
+destination_type = 0
+weenie_class_id = 8676
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "LowLvl"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You're not yet strong enough to do the quest I require. Ask one of the others."

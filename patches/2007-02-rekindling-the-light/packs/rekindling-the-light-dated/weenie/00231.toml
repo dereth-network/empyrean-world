@@ -1,0 +1,32 @@
+[[weenie]]
+class = 231
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: tells the Colosseum, new this patch, that it came and died. https://wiki.dereth.network/wiki/Colosseum" }
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.04
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "PhysScript"
+extent = 0.5
+p_script = 8
+
+[[weenie.emote]]
+category = "Death"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "LocalSignal"
+extent = 1.0
+message = "ColoCritterKilled"
+
+[[weenie.emote]]
+category = "Generation"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "LocalSignal"
+extent = 1.0
+message = "ColoCritterSpawned"

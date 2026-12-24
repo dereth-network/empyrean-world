@@ -1,0 +1,110 @@
+[[weenie]]
+class = 88380
+class_name = "ace88380-sclavuspresentstopgap"
+type = "Creature"
+last_modified = "2022-10-19 15:43:32"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "inferred: stands only in dungeon 5768, first in the cell files at this patch" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 31
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 1
+Level = 275
+PhysicsState = 1040
+GeneratorDestructionType = 2
+Gender = 1
+ShowableOnRadar = 1
+PlayerKillerStatus = 16
+HeritageGroup = 1
+HearLocalSignals = 1
+HearLocalSignalsRadius = 5
+
+[weenie.bool]
+Stuck = true
+AllowGive = true
+Visibility = true
+Attackable = false
+AiImmobile = true
+
+[weenie.float]
+HeartbeatInterval = 5.0
+HeartbeatTimestamp = 0.0
+HealthRate = 0.16
+StaminaRate = 5.0
+ManaRate = 1.0
+ArmorModVsSlash = 0.9
+ArmorModVsPierce = 1.0
+ArmorModVsBludgeon = 1.1
+ArmorModVsCold = 0.4
+ArmorModVsFire = 0.4
+ArmorModVsAcid = 1.0
+ArmorModVsElectric = 0.6
+RegenerationInterval = 0.0
+UseRadius = 3.0
+ResistSlash = 1.0
+ResistPierce = 1.0
+ResistBludgeon = 1.0
+ResistFire = 1.0
+ResistCold = 1.0
+ResistAcid = 1.0
+ResistElectric = 1.0
+ResistHealthBoost = 1.0
+ResistStaminaDrain = 1.0
+ResistStaminaBoost = 1.0
+ResistManaDrain = 1.0
+ResistManaBoost = 1.0
+ObviousRadarRange = 10.0
+ResistHealthDrain = 1.0
+EmotePriority = 1.0
+
+[weenie.string]
+Name = "Sclavus Present StopGap"
+Template = "Event Controller"
+
+[weenie.did]
+Setup = 0x02000001
+MotionTable = 0x09000001
+SoundTable = 0x20000001
+CombatTable = 0x30000000
+Icon = 0x06001036
+
+[weenie.attribute]
+Strength = { init_level = 90 }
+Endurance = { init_level = 100 }
+Quickness = { init_level = 75 }
+Coordination = { init_level = 120 }
+Focus = { init_level = 140 }
+Self = { init_level = 130 }
+
+[weenie.vital]
+MaxHealth = { init_level = 10, current_level = 60 }
+MaxStamina = { init_level = 10, current_level = 110 }
+MaxMana = { init_level = 10, current_level = 140 }
+
+[weenie.skill]
+MeleeDefense = { sac = 2, init_level = 1 }
+MissileDefense = { sac = 2, init_level = 1 }
+
+[[weenie.emote]]
+category = "Generation"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "Motion"
+delay = 605.0
+extent = 1.0
+motion = 0x13000087
+
+[[weenie.emote.action]]
+type = "LocalSignal"
+order = 1
+extent = 1.0
+message = "ResetAll"
+
+[[weenie.emote.action]]
+type = "StopEvent"
+order = 2
+extent = 1.0
+message = "SclavusPresentStartEvent"

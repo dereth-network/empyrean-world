@@ -1,0 +1,80 @@
+[[weenie]]
+class = 46457
+class_name = "ace46457-lock"
+type = "Creature"
+last_modified = "2024-10-29 16:22:18"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "by id: class id between classes named in 2012-08-the-risen-princess" }
+
+[weenie.int]
+ItemType = 16
+EncumbranceVal = 1000
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+Value = 0
+MaxGeneratedObjects = 1
+InitGeneratedObjects = 0
+PhysicsState = 2097180
+RadarBlipColor = 3
+
+[weenie.bool]
+Stuck = true
+AllowGive = true
+Attackable = false
+AiImmobile = true
+DontTurnOrMoveWhenGiving = true
+NpcLooksLikeObject = true
+
+[weenie.float]
+GeneratorRadius = 10.0
+UseRadius = 11.0
+
+[weenie.string]
+Name = "Lock"
+
+[weenie.did]
+Setup = 0x02001B8F
+MotionTable = 0x090001E5
+SoundTable = 0x200000CD
+Icon = 0x06001061
+PhysicsEffectTable = 0x34000060
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 46459
+
+[[weenie.emote.action]]
+type = "Generate"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+extent = 1.0
+message = "You place the key in the lock and turn it."
+
+[[weenie.emote.action]]
+type = "Activate"
+order = 2
+extent = 1.0
+
+[[weenie.generator]]
+probability = -1.0
+weenie_class_id = 73210
+delay = 1.0
+init_create = 1
+max_create = 1
+when_create = 1
+where_create = 4
+stack_size = 0
+palette_id = 0
+shade = 0.0
+obj_cell_id = 0x4BE20023
+origin_x = 118.586
+origin_y = 53.4795
+origin_z = 172.055
+angles_w = 1.0
+angles_x = 0.0
+angles_y = 0.0
+angles_z = 0.0

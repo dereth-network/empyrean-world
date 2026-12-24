@@ -1,0 +1,216 @@
+[[weenie]]
+class = 52779
+class_name = "ace52779-pikegrievver"
+type = "Creature"
+last_modified = "2025-05-11 01:41:51"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/Spring_2014)" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 44
+PaletteTemplate = 39
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 1
+Level = 265
+ArmorType = 0
+CombatMode = 2
+TargetingTactic = 3
+MaxGeneratedObjects = 2
+InitGeneratedObjects = 0
+PhysicsState = 1032
+AiAllowedCombatStyle = 131
+ShowableOnRadar = 2
+Overpower = 5
+
+[weenie.bool]
+Stuck = true
+AiUsesMana = true
+IgnoreCollisions = false
+ReportCollisions = true
+Ethereal = false
+GravityStatus = true
+Attackable = true
+NoCorpse = true
+NeverFailCasting = true
+
+[weenie.float]
+HeartbeatInterval = 5.0
+HeartbeatTimestamp = 0.0
+HealthRate = 0.7
+StaminaRate = 3.0
+ManaRate = 1.0
+Shade = 0.5
+ArmorModVsSlash = 0.9
+ArmorModVsPierce = 1.2
+ArmorModVsBludgeon = 1.1
+ArmorModVsCold = 1.2
+ArmorModVsFire = 1.2
+ArmorModVsAcid = 1.2
+ArmorModVsElectric = 1.1
+VisualAwarenessRange = 15.0
+PowerupTime = 1.0
+ChargeSpeed = 1.0
+GeneratorRadius = 5.0
+ResistSlash = 1.0
+ResistPierce = 0.8
+ResistBludgeon = 0.7
+ResistFire = 0.5
+ResistCold = 0.5
+ResistAcid = 0.5
+ResistElectric = 0.5
+ResistHealthBoost = 1.0
+ResistStaminaDrain = 0.85
+ResistStaminaBoost = 1.0
+ResistManaDrain = 0.85
+ResistManaBoost = 1.0
+PhysicsScriptIntensity = 1.0
+AiUseMagicDelay = 3.0
+ObviousRadarRange = 10.0
+ResistHealthDrain = 0.85
+AiCounteractEnchantment = 2.0
+
+[weenie.string]
+Name = "Pike Grievver"
+
+[weenie.did]
+Setup = 0x020008DA
+MotionTable = 0x0900009A
+SoundTable = 0x20000061
+CombatTable = 0x3000002B
+PaletteBase = 0x04000FDF
+ClothingBase = 0x10000246
+Icon = 0x06001DF0
+PhysicsEffectTable = 0x34000084
+PhysicsScript = 0x00000056
+
+[weenie.attribute]
+Strength = { init_level = 500 }
+Endurance = { init_level = 500 }
+Quickness = { init_level = 300 }
+Coordination = { init_level = 300 }
+Focus = { init_level = 415 }
+Self = { init_level = 380 }
+
+[weenie.vital]
+MaxHealth = { init_level = 19500, current_level = 19750 }
+MaxStamina = { init_level = 4700, current_level = 5200 }
+MaxMana = { init_level = 8680, current_level = 9060 }
+
+[weenie.skill]
+MeleeDefense = { sac = 3, init_level = 555 }
+MissileDefense = { sac = 3, init_level = 533 }
+ArcaneLore = { sac = 3, init_level = 238 }
+MagicDefense = { sac = 3, init_level = 424 }
+Deception = { sac = 3, init_level = 500 }
+CreatureEnchantment = { sac = 3, init_level = 405 }
+LifeMagic = { sac = 3, init_level = 405 }
+WarMagic = { sac = 3, init_level = 405 }
+LightWeapons = { sac = 3, init_level = 515 }
+
+[weenie.body_part]
+Head = { d_type = 4, base_armor = 380, armor_vs_slash = 342, armor_vs_pierce = 456, armor_vs_bludgeon = 418, armor_vs_cold = 456, armor_vs_fire = 456, armor_vs_acid = 456, armor_vs_electric = 418, bh = 1, hlf = 0.33, mlf = 0.23, llf = 0.1, hrf = 0.1, mrf = 0.1, lrf = 0.1, hlb = 0.1, mrb = 0.1 }
+Torso = { d_type = 4, base_armor = 380, armor_vs_slash = 342, armor_vs_pierce = 456, armor_vs_bludgeon = 418, armor_vs_cold = 456, armor_vs_fire = 456, armor_vs_acid = 456, armor_vs_electric = 418, bh = 2, hlf = 0.34, mlf = 0.34, llf = 0.1, hrf = 0.1, mrf = 0.1, lrf = 0.1, hlb = 0.45, mlb = 0.5, llb = 0.45, hrb = 0.5, mrb = 0.5, lrb = 0.3 }
+Arm = { d_type = 2, d_val = 60, d_var = 0.5, base_armor = 380, armor_vs_slash = 342, armor_vs_pierce = 456, armor_vs_bludgeon = 418, armor_vs_cold = 456, armor_vs_fire = 456, armor_vs_acid = 456, armor_vs_electric = 418, bh = 2, hlf = 0.23, mlf = 0.33, llf = 0.35, hrf = 0.35, mrf = 0.35, lrf = 0.35, llb = 0.1, lrb = 0.1 }
+Leg = { d_type = 2, base_armor = 380, armor_vs_slash = 342, armor_vs_pierce = 456, armor_vs_bludgeon = 418, armor_vs_cold = 456, armor_vs_fire = 456, armor_vs_acid = 456, armor_vs_electric = 418, bh = 3, llf = 0.35, hrf = 0.35, mrf = 0.35, lrf = 0.35, hlb = 0.45, mlb = 0.5, llb = 0.45, hrb = 0.5, mrb = 0.4, lrb = 0.6 }
+Claw = { d_type = 2, d_val = 60, d_var = 0.75, base_armor = 380, armor_vs_slash = 342, armor_vs_pierce = 456, armor_vs_bludgeon = 418, armor_vs_cold = 456, armor_vs_fire = 456, armor_vs_acid = 456, armor_vs_electric = 418, bh = 2, hlf = 0.1, mlf = 0.1, llf = 0.1, hrf = 0.1, mrf = 0.1, lrf = 0.1 }
+Breath = { d_type = 32, d_val = 80, d_var = 0.5 }
+
+[weenie.spell_book]
+2328 = 2.023
+4433 = 2.02
+4439 = 2.023
+4473 = 2.033
+4481 = 2.04
+
+[[weenie.emote]]
+category = "Death"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "Generate"
+extent = 1.0
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.025
+style = 0x8000003C
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000052
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.03
+style = 0x8000003C
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000051
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.025
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000052
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.03
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000051
+
+[[weenie.generator]]
+probability = -1.0
+weenie_class_id = 52778
+delay = 1.0
+init_create = 1
+max_create = 1
+when_create = 1
+where_create = 2
+stack_size = 0
+palette_id = 0
+shade = 0.0
+obj_cell_id = 0x00000000
+origin_x = 0.0
+origin_y = 0.0
+origin_z = 0.0
+angles_w = 1.0
+angles_x = 0.0
+angles_y = 0.0
+angles_z = 0.0
+
+[[weenie.generator]]
+probability = -1.0
+weenie_class_id = 52778
+delay = 1.0
+init_create = 1
+max_create = 1
+when_create = 1
+where_create = 2
+stack_size = 0
+palette_id = 0
+shade = 0.0
+obj_cell_id = 0x00000000
+origin_x = 0.0
+origin_y = 0.0
+origin_z = 0.0
+angles_w = 1.0
+angles_x = 0.0
+angles_y = 0.0
+angles_z = 0.0

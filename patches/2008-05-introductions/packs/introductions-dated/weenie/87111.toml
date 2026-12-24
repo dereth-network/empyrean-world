@@ -1,0 +1,135 @@
+[[weenie]]
+class = 87111
+class_name = "ace87111-jestersmarker"
+type = "Creature"
+last_modified = "2022-08-22 03:09:27"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "inferred: the one page of its name gives this patch" }
+
+[weenie.int]
+ItemType = 16
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+PhysicsState = 6292508
+RadarBlipColor = 8
+
+[weenie.bool]
+Stuck = true
+Attackable = false
+AiImmobile = true
+DontTurnOrMoveWhenGiving = true
+NpcLooksLikeObject = true
+
+[weenie.float]
+UseRadius = 3.0
+
+[weenie.string]
+Name = "Jester's Marker"
+
+[weenie.did]
+Setup = 0x020017F7
+MotionTable = 0x090001EC
+SoundTable = 0x20000014
+Icon = 0x060067E4
+PhysicsEffectTable = 0x3400002B
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "jestermarkercomplete"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "jestermarkercomplete"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You have completed the Jester's Test."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "foundjestermarker2"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You discovered this marker already."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "found9jestermarkers@10"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You found all of the Jester's Markers."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+delay = 0.5
+extent = 1.0
+message = "A marker appears in your pack."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 2
+extent = 1.0
+destination_type = 0
+weenie_class_id = 37494
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "jestermarkercomplete"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "foundjestermarker2"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "foundjestermarker2"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+extent = 1.0
+message = "foundjestermarker2"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 1
+extent = 1.0
+message = "found9jestermarkers"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+order = 2
+extent = 1.0
+message = "found9jestermarkers@10"
+min = 10
+max = 2147483647
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "found9jestermarkers@10"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You have found %tqc markers."

@@ -1,0 +1,97 @@
+[[weenie]]
+class = 31959
+class_name = "ace31959-baggs"
+type = "Creature"
+last_modified = "2022-08-22 03:09:27"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "by id: class id between classes named in 2005-09-under-cover-of-night" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 31
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+Level = 17
+CombatMode = 1
+Tolerance = 40
+PhysicsState = 6292504
+RadarBlipColor = 8
+ShowableOnRadar = 4
+HeritageGroup = 1
+
+[weenie.bool]
+Stuck = true
+IgnoreCollisions = true
+ReportCollisions = true
+GravityStatus = true
+Attackable = false
+ReportCollisionsAsEnvironment = true
+AllowEdgeSlide = true
+AiImmobile = true
+NeverAttack = true
+
+[weenie.float]
+UseRadius = 3.0
+
+[weenie.string]
+Name = "Baggs"
+Title = "Prisoner"
+Sex = "Male"
+HeritageGroup = "Aluvian"
+
+[weenie.did]
+Setup = 0x02000001
+MotionTable = 0x09000001
+SoundTable = 0x20000001
+PaletteBase = 0x0400007E
+Icon = 0x06001036
+
+[weenie.attribute]
+Strength = { init_level = 60 }
+Endurance = { init_level = 70 }
+Quickness = { init_level = 80 }
+Coordination = { init_level = 50 }
+Focus = { init_level = 120 }
+Self = { init_level = 130 }
+
+[weenie.vital]
+MaxHealth = { init_level = 10, current_level = 45 }
+MaxStamina = { init_level = 10, current_level = 80 }
+MaxMana = { init_level = 10, current_level = 140 }
+
+[[weenie.create_list]]
+destination_type = 10
+weenie_class_id = 2593
+palette = 4
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "They came in the night. The next day, I went to all the people of Bluespire, telling them that we had to fight! That's why they locked me up in here..."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "Dorlan and Ton Ai Yen are fighting them, yes? Tell me that they're fighting!"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+extent = 1.0
+message = "None of the magics work in these cells. I can't return home, and I don't know how long they plan to keep me here. You there, avenge us! Avenge us!"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 4
+extent = 1.0
+message = "Viamontian dogs! If they hadn't come while I was sleeping, I wouldn't be here, let me tell you!"

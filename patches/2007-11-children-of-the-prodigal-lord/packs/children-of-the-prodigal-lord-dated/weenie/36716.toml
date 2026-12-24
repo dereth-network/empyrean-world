@@ -1,0 +1,700 @@
+[[weenie]]
+class = 36716
+class_name = "ace36716-bucket"
+type = "Creature"
+last_modified = "2024-07-15 02:34:18"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "inferred: class id between classes named in 2007-09-dark-materials and 2007-11-children-of-the-prodigal-lord, nearer this one" }
+
+[weenie.int]
+ItemType = 16
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+PhysicsState = 2098200
+RadarBlipColor = 3
+ShowableOnRadar = 4
+
+[weenie.bool]
+Stuck = true
+AllowGive = true
+Attackable = false
+AiImmobile = true
+DontTurnOrMoveWhenGiving = true
+NpcLooksLikeObject = true
+NpcInteractsSilently = true
+
+[weenie.float]
+DefaultScale = 0.4
+UseRadius = 2.0
+
+[weenie.string]
+Name = "Bucket"
+LongDesc = "This bucket must contain an equal number of any stones within it."
+
+[weenie.did]
+Setup = 0x0200043C
+MotionTable = 0x090000CB
+SoundTable = 0x20000014
+Icon = 0x0600101E
+PhysicsEffectTable = 0x3400002B
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 36672
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "StoneBagComplete@7_2"
+min = 7
+max = 2147483647
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 36673
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "StoneBagComplete@7_3"
+min = 7
+max = 2147483647
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 36674
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "StoneBagComplete@7_4"
+min = 7
+max = 2147483647
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "StoneBagComplete@7"
+min = 7
+max = 2147483647
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "StoneBagComplete@7"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "CheckRed"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "StoneBagComplete@7_2"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+extent = 1.0
+message = "GaveSBucketRedStone"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+order = 1
+extent = 1.0
+message = "GaveSBucketRedStone@3"
+min = 3
+max = 2147483647
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "GaveSBucketRedStone@3"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You drop the Red Stone in the Bucket. It pops out."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 36672
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 2
+extent = 1.0
+message = "CheckMessUps"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "GaveSBucketRedStone@2"
+
+[[weenie.emote.action]]
+type = "SetQuestBitsOn"
+extent = 1.0
+message = "BucketsBalancedComplete"
+amount = 8
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 1
+extent = 1.0
+message = "CheckRed"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "GaveSBucketRedStone@1"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "CheckRed"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "StoneBagComplete@7_3"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You drop the White Stone in the Bucket. It pops out."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 36673
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 2
+extent = 1.0
+message = "CheckMessUps"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "StoneBagComplete@7_4"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+extent = 1.0
+message = "GaveSBucketYellowStone"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+order = 1
+extent = 1.0
+message = "GaveSBucketYellowStone@3"
+min = 3
+max = 2147483647
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "GaveSBucketYellowStone@3"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You drop the Yellow Stone in the Bucket. It pops out."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 36674
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 2
+extent = 1.0
+message = "CheckMessUps"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "GaveSBucketYellowStone@2"
+
+[[weenie.emote.action]]
+type = "SetQuestBitsOn"
+extent = 1.0
+message = "BucketsBalancedComplete"
+amount = 16
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 1
+extent = 1.0
+message = "CheckRed"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "GaveSBucketYellowStone@1"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "CheckRed"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "GaveSBucketRedStone@3_2"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "There are 3 Red Stones in this Bucket."
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 1
+extent = 1.0
+message = "CheckYellow"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "GaveSBucketRedStone@2_2"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "There are 2 Red Stones in this Bucket."
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 1
+extent = 1.0
+message = "CheckYellow"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "GaveSBucketRedStone@1_2"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "There is 1 Red Stone in this Bucket."
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 1
+extent = 1.0
+message = "CheckYellow"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "GaveSBucketYellowStone@3_2"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "There are 3 Yellow Stones in this Bucket."
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 1
+extent = 1.0
+message = "CheckWhite"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "GaveSBucketYellowStone@2_2"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "There are 2 Yellow Stones in this Bucket."
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 1
+extent = 1.0
+message = "CheckWhite"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "GaveSBucketYellowStone@1_2"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "There is 1 Yellow Stone in this Bucket."
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 1
+extent = 1.0
+message = "CheckWhite"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "GaveColoredStoneExcess@3"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You have lost all three of your attempts."
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 1
+extent = 1.0
+message = "GaveColoredStoneExcess"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 2
+extent = 1.0
+message = "StoneBagComplete"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 3
+extent = 1.0
+message = "BucketsBalancedComplete"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 4
+extent = 1.0
+message = "TrialoftheMind_Attempts"
+
+[[weenie.emote.action]]
+type = "StopEvent"
+order = 5
+extent = 1.0
+message = "TrialoftheMindPuzzleEvent"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "GaveColoredStoneExcess@2"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You have lost two of your three attempts."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "GaveColoredStoneExcess@1"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You have lost one of your three attempts."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "StoneBagComplete@7"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You must have solved the bags before balancing the scales."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "GaveSBucketRedStone@3"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "GaveSBucketRedStone@2"
+min = 2
+max = 2147483647
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "GaveSBucketRedStone@2"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "GaveSBucketRedStone@1"
+min = 1
+max = 2147483647
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "StoneBagComplete@7_2"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+destination_type = 0
+weenie_class_id = 36672
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+extent = 1.0
+message = "You must have solved the bags before balancing the scales."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "StoneBagComplete@7_3"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+destination_type = 0
+weenie_class_id = 36673
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+extent = 1.0
+message = "You must have solved the bags before balancing the scales."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "GaveSBucketYellowStone@3"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "GaveSBucketYellowStone@2"
+min = 2
+max = 2147483647
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "GaveSBucketYellowStone@2"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "GaveSBucketYellowStone@1"
+min = 1
+max = 2147483647
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "StoneBagComplete@7_4"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+destination_type = 0
+weenie_class_id = 36674
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+extent = 1.0
+message = "You must have solved the bags before balancing the scales."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "GaveSBucketRedStone@3_2"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "GaveSBucketRedStone@2_2"
+min = 2
+max = 2147483647
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "GaveSBucketRedStone@2_2"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "GaveSBucketRedStone@1_2"
+min = 1
+max = 2147483647
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "GaveSBucketRedStone@1_2"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "There are no Red Stones in this Bucket."
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 1
+extent = 1.0
+message = "CheckYellow"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "GaveSBucketYellowStone@3_2"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "GaveSBucketYellowStone@2_2"
+min = 2
+max = 2147483647
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "GaveSBucketYellowStone@2_2"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "GaveSBucketYellowStone@1_2"
+min = 1
+max = 2147483647
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "GaveSBucketYellowStone@1_2"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "There are no Yellow Stones in this Bucket."
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 1
+extent = 1.0
+message = "CheckWhite"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "GaveColoredStoneExcess@3"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "GaveColoredStoneExcess@2"
+min = 2
+max = 2147483647
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "GaveColoredStoneExcess@2"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "GaveColoredStoneExcess@1"
+min = 1
+max = 2147483647
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "CheckRed"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "GaveSBucketRedStone@3_2"
+min = 3
+max = 2147483647
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "CheckYellow"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "GaveSBucketYellowStone@3_2"
+min = 3
+max = 2147483647
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "CheckWhite"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "There are no White Stones in this Bucket."
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "CheckMessUps"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+extent = 1.0
+message = "GaveColoredStoneExcess"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+order = 1
+extent = 1.0
+message = "GaveColoredStoneExcess@3"
+min = 3
+max = 2147483647

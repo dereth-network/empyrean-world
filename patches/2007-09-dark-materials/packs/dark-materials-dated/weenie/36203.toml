@@ -1,0 +1,54 @@
+[[weenie]]
+class = 36203
+class_name = "ace36203-hollow"
+type = "Creature"
+last_modified = "2022-01-08 18:29:57"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "by id: class id between classes named in 2007-09-dark-materials" }
+
+[weenie.int]
+ItemType = 16
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+PhysicsState = 6292508
+RadarBlipColor = 5
+ShowableOnRadar = 1
+
+[weenie.bool]
+Stuck = true
+Attackable = false
+AiImmobile = true
+DontTurnOrMoveWhenGiving = true
+NpcLooksLikeObject = true
+
+[weenie.float]
+UseRadius = 2.0
+Translucency = 0.3
+
+[weenie.string]
+Name = "Hollow"
+LongDesc = "A hollow in the wall."
+
+[weenie.did]
+Setup = 0x02001728
+MotionTable = 0x090001D8
+SoundTable = 0x20000014
+Icon = 0x060066C6
+PhysicsEffectTable = 0x340000C5
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 36200
+
+[[weenie.emote.action]]
+type = "SetQuestBitsOn"
+extent = 1.0
+message = "HollowsUsed"
+amount = 2
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+extent = 1.0
+message = "You place the Elemental Talisman in the hollow and its red gem burns with fiery light."

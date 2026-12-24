@@ -1,0 +1,167 @@
+[[weenie]]
+class = 38211
+class_name = "ace38211-laedronthegeomancer"
+type = "Creature"
+last_modified = "2022-08-22 03:09:27"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/Shattered_Lines)" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 31
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+Level = 150
+PhysicsState = 6292504
+RadarBlipColor = 8
+Gender = 1
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+HeritageGroup = 1
+
+[weenie.bool]
+Stuck = true
+AllowGive = true
+Attackable = false
+
+[weenie.float]
+UseRadius = 3.0
+
+[weenie.string]
+Name = "Laedron the Geomancer"
+Template = "Royal Land Surveyor"
+
+[weenie.did]
+Setup = 0x02000001
+MotionTable = 0x09000001
+SoundTable = 0x20000001
+PaletteBase = 0x0400007E
+Icon = 0x06001036
+
+[weenie.attribute]
+Strength = { init_level = 120 }
+Endurance = { init_level = 150 }
+Quickness = { init_level = 100 }
+Coordination = { init_level = 140 }
+Focus = { init_level = 220 }
+Self = { init_level = 220 }
+
+[weenie.vital]
+MaxHealth = { init_level = 75, current_level = 150 }
+MaxStamina = { init_level = 110, current_level = 260 }
+MaxMana = { init_level = 55, current_level = 275 }
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 2588
+palette = 9
+shade = 1.0
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 2597
+palette = 9
+shade = 1.0
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 5850
+palette = 5
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 38222
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Yes, this is exactly the kind of crystal we need to feed into the six pyramids, as detailed in my book.  But this does no good to me.  I'm glad you have it, make no mistake.  Just take it to a pyramid and make use of it there.  Have you seen the book I wrote on it?  If you ask nicely, I may give you one."
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 2625
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Here you go..."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 2
+extent = 1.0
+destination_type = 0
+weenie_class_id = 38226
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "UpdateQuest"
+order = 1
+extent = 1.0
+message = "SpokeToLaedron"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "SpokeToLaedron"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Greetings!  Are you here to help reclaim the land's ley lines from the corruption of T'thuun?  At the behest of our noble Queen Elysa, the mage Asheron has raised six pyramids over the most tainted ley nodes in Dereth, the sites most under the grip of the wicked creature T'thuun.  These pyramids must be powered!  Certain creatures found in the vicinity of those nodes"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Bring these crystals to each of the pyramids!  Once a pyramid has been sufficiently stoked by brave Derethians such as yourself, all that will be required to defeat T'thuun's power at that site is to destroy the guardian that T'thuun has stationed there... I have written a book that explains all this.  I'll give you one now..."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 2
+extent = 1.0
+destination_type = 0
+weenie_class_id = 38226
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+extent = 1.0
+message = "But be warned, though you may be capable of hunting the creatures near the pyramid sites, the minions that T'thuun has chained there are quite powerful and may be too strong for you to fight.  You may want to bring powerful friends."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "SpokeToLaedron"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "I think I've already given you a book, haven't I?  Those books aren't free.  If you need another one, give me a C trade note and I'll give you another.  Otherwise, perhaps it's time to head on out to the pyramid sites and start doing what you can to power up those pyramids."

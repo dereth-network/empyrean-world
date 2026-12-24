@@ -1,0 +1,400 @@
+[[weenie]]
+class = 80102
+class_name = "ace80102-statueofdeath"
+type = "Creature"
+last_modified = "2022-08-22 03:09:27"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "inferred: its dungeon opens this month by its page (https://wiki.dereth.network/wiki/Derethian_Combat_Arena)" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 63
+ItemsCapacity = -1
+ContainersCapacity = -1
+Mass = 120
+ItemUseable = 32
+Level = 18
+ArmorType = 0
+PhysicsState = 6292504
+RadarBlipColor = 8
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+XpOverride = 661
+
+[weenie.bool]
+Stuck = true
+AllowGive = true
+ReportCollisions = true
+Ethereal = false
+Attackable = false
+ReportCollisionsAsEnvironment = true
+AllowEdgeSlide = true
+AiImmobile = true
+DontTurnOrMoveWhenGiving = true
+NpcLooksLikeObject = true
+
+[weenie.float]
+HeartbeatInterval = 5.0
+HeartbeatTimestamp = 0.0
+HealthRate = 0.16
+StaminaRate = 5.0
+ManaRate = 1.0
+ArmorModVsSlash = 0.9
+ArmorModVsPierce = 1.0
+ArmorModVsBludgeon = 1.1
+ArmorModVsCold = 0.4
+ArmorModVsFire = 0.4
+ArmorModVsAcid = 1.0
+ArmorModVsElectric = 0.6
+DefaultScale = 0.7
+UseRadius = 3.0
+ResistSlash = 1.0
+ResistPierce = 1.0
+ResistBludgeon = 1.0
+ResistFire = 1.0
+ResistCold = 1.0
+ResistAcid = 1.0
+ResistElectric = 1.0
+ResistHealthBoost = 1.0
+ResistStaminaDrain = 1.0
+ResistStaminaBoost = 1.0
+ResistManaDrain = 1.0
+ResistManaBoost = 1.0
+ObviousRadarRange = 10.0
+ResistHealthDrain = 1.0
+
+[weenie.string]
+Name = "Statue of Death"
+
+[weenie.did]
+Setup = 0x0200042B
+MotionTable = 0x090000CB
+SoundTable = 0x2000008C
+CombatTable = 0x30000000
+Icon = 0x060030A1
+
+[weenie.attribute]
+Strength = { init_level = 100 }
+Endurance = { init_level = 100 }
+Quickness = { init_level = 120 }
+Coordination = { init_level = 140 }
+Focus = { init_level = 120 }
+Self = { init_level = 120 }
+
+[weenie.vital]
+MaxHealth = { init_level = 80, current_level = 130 }
+MaxStamina = { init_level = 120, current_level = 220 }
+MaxMana = { init_level = 50, current_level = 170 }
+
+[weenie.skill]
+MeleeDefense = { sac = 2, init_level = 1, last_used_time = 1687.47761207598 }
+MissileDefense = { sac = 2, init_level = 1, last_used_time = 1687.47761207598 }
+UnarmedCombat = { sac = 2, init_level = 1, last_used_time = 1687.47761207598 }
+
+[weenie.body_part]
+Head = { d_type = 4, bh = 1, hlf = 0.33, hrf = 0.33, hlb = 0.33, hrb = 0.33 }
+Chest = { d_type = 4, bh = 2, hlf = 0.44, mlf = 0.17, hrf = 0.44, mrf = 0.17, hlb = 0.44, mlb = 0.17, hrb = 0.44, mrb = 0.17 }
+Abdomen = { d_type = 4, bh = 3, mlf = 0.17, mrf = 0.17, mlb = 0.17, mrb = 0.17 }
+UpperArm = { d_type = 4, bh = 1, hlf = 0.23, mlf = 0.03, hrf = 0.23, mrf = 0.03, hlb = 0.23, mlb = 0.03, hrb = 0.23, mrb = 0.03 }
+LowerArm = { d_type = 4, bh = 2, mlf = 0.3, mrf = 0.3, mlb = 0.3, mrb = 0.3 }
+Hand = { d_type = 4, d_val = 2, d_var = 0.75, bh = 2, mlf = 0.2, mrf = 0.2, mlb = 0.2, mrb = 0.2 }
+UpperLeg = { d_type = 4, bh = 3, mlf = 0.13, llf = 0.18, mrf = 0.13, lrf = 0.18, mlb = 0.13, llb = 0.18, mrb = 0.13, lrb = 0.18 }
+LowerLeg = { d_type = 4, bh = 3, llf = 0.6, lrf = 0.6, llb = 0.6, lrb = 0.6 }
+Foot = { d_type = 4, d_val = 2, d_var = 0.75, bh = 3, llf = 0.22, lrf = 0.22, llb = 0.22, lrb = 0.22 }
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 80101
+
+[[weenie.emote.action]]
+type = "InqOwnsItems"
+extent = 1.0
+message = "OwnsItem-80101"
+destination_type = 0
+weenie_class_id = 80101
+stack_size = 10
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "DCADeathStatueTimeout"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "DCADeathStatueTimeout"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "DCADeathStatueCooldown"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "DCADeathStatueCooldown"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "The Statue is not ready to mark you again."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "DCADeathStatueTimeout@0-0"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "The statue marks you with having arrived. You must reuse the statue every 5 minutes to receive your reward."
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 1
+extent = 1.0
+message = "Stamp"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "DCAMarksTurnedIn@400-410"
+
+[[weenie.emote.action]]
+type = "AddCharacterTitle"
+extent = 1.0
+amount = 680
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+extent = 1.0
+message = "You have been awarded the title of \"Darkness in the Light\""
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "DCAMarksTurnedIn@300-310"
+
+[[weenie.emote.action]]
+type = "AddCharacterTitle"
+extent = 1.0
+amount = 679
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+extent = 1.0
+message = "You have been awarded the title of \"I Am Darktide\""
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "DCAMarksTurnedIn@200-210"
+
+[[weenie.emote.action]]
+type = "AddCharacterTitle"
+extent = 1.0
+amount = 678
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+extent = 1.0
+message = "You have been awarded the title of \"Bathed in Blood\""
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "DCAMarksTurnedIn@100-110"
+
+[[weenie.emote.action]]
+type = "AddCharacterTitle"
+extent = 1.0
+amount = 677
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+extent = 1.0
+message = "You have been awarded the title of \"Player Slayer\""
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "DCADeathStatueCooldown"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "The Statue has marked you once again, return in 5 minutes."
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 1
+extent = 1.0
+message = "RollForReward"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "DCADeathStatueTimeout"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "DCADeathStatueTimeout@0-0"
+min = 0
+max = 0
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "DCADeathStatueTimeout@0-0"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "The statue marks you with having returned late. You must reuse the statue every 5 minutes to receive your reward."
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 1
+extent = 1.0
+message = "Stamp"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "DCAMarksTurnedIn@400-410"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "DCAMarksTurnedIn@300-310"
+min = 300
+max = 310
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "DCAMarksTurnedIn@300-310"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "DCAMarksTurnedIn@200-210"
+min = 200
+max = 210
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "DCAMarksTurnedIn@200-210"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "DCAMarksTurnedIn@100-110"
+min = 100
+max = 110
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "OwnsItem-80101"
+
+[[weenie.emote.action]]
+type = "TakeItems"
+extent = 1.0
+destination_type = 0
+weenie_class_id = 80101
+stack_size = 10
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Give"
+order = 2
+extent = 1.0
+destination_type = 0
+weenie_class_id = 20630
+stack_size = 2
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "AwardLuminance"
+order = 3
+extent = 1.0
+amount_64 = 1000
+
+[[weenie.emote.action]]
+type = "IncrementQuest"
+order = 4
+extent = 1.0
+message = "DCAMarksTurnedIn"
+amount = 10
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 5
+extent = 1.0
+message = "TitleRewards"
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "OwnsItem-80101"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "The %n is not impressed with your meager offering."
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "RollForReward"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "Stamp"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "Stamp"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+extent = 1.0
+message = "DCADeathStatueTimeout"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 1
+extent = 1.0
+message = "DCADeathStatueCooldown"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "TitleRewards"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "DCAMarksTurnedIn@400-410"
+min = 400
+max = 410

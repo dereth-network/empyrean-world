@@ -1,0 +1,320 @@
+[[weenie]]
+class = 46683
+class_name = "ace46683-aunkirtal"
+type = "Creature"
+last_modified = "2022-08-22 03:09:27"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/The_Risen_Princess); rewards as its month had them, inferred from the quest pages" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 31
+PaletteTemplate = 9
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+Level = 275
+PhysicsState = 6292504
+RadarBlipColor = 8
+Gender = 1
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+XpOverride = 0
+HeritageGroup = 7
+
+[weenie.bool]
+Stuck = true
+Attackable = false
+
+[weenie.float]
+HeartbeatInterval = 5.0
+HeartbeatTimestamp = 0.0
+HealthRate = 2.0
+StaminaRate = 5.0
+ManaRate = 1.0
+ArmorModVsSlash = 1.0
+ArmorModVsPierce = 1.0
+ArmorModVsBludgeon = 1.0
+ArmorModVsCold = 1.0
+ArmorModVsFire = 1.0
+ArmorModVsAcid = 1.0
+ArmorModVsElectric = 1.0
+VisualAwarenessRange = 18.0
+DefaultScale = 1.1
+UseRadius = 3.0
+ResistSlash = 1.0
+ResistPierce = 1.0
+ResistBludgeon = 1.0
+ResistFire = 1.0
+ResistCold = 1.0
+ResistAcid = 1.0
+ResistElectric = 1.0
+AiUseMagicDelay = 2.0
+ObviousRadarRange = 10.0
+AiAcquireHealth = 2.0
+ResistHealthDrain = 1.0
+
+[weenie.string]
+Name = "Aun Kirtal"
+Template = "Royal Soldier"
+
+[weenie.did]
+Setup = 0x02001A1A
+MotionTable = 0x09000214
+SoundTable = 0x200000D7
+CombatTable = 0x30000000
+PaletteBase = 0x0400007E
+ClothingBase = 0x100006C7
+Icon = 0x06001036
+PhysicsEffectTable = 0x340000D1
+
+[weenie.attribute]
+Strength = { init_level = 290 }
+Endurance = { init_level = 200 }
+Quickness = { init_level = 290 }
+Coordination = { init_level = 290 }
+Focus = { init_level = 260 }
+Self = { init_level = 200 }
+
+[weenie.vital]
+MaxHealth = { init_level = 196, current_level = 296 }
+MaxStamina = { init_level = 196, current_level = 396 }
+MaxMana = { init_level = 196, current_level = 396 }
+
+[weenie.skill]
+MeleeDefense = { sac = 2, init_level = 132 }
+MissileDefense = { sac = 2, init_level = 149 }
+MagicDefense = { sac = 2, init_level = 170 }
+ManaConversion = { sac = 2, init_level = 149 }
+CreatureEnchantment = { sac = 2, init_level = 149 }
+LifeMagic = { sac = 2, init_level = 149 }
+WarMagic = { sac = 2, init_level = 149 }
+TwoHandedCombat = { sac = 2, init_level = 132 }
+VoidMagic = { sac = 2, init_level = 149 }
+HeavyWeapons = { sac = 2, init_level = 132 }
+LightWeapons = { sac = 2, init_level = 132 }
+FinesseWeapons = { sac = 2, init_level = 132 }
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+order = 2
+extent = 1.0
+message = "Level_200-999"
+min = 200
+max = 999
+stat = 25
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "KillTaskSpectralMinionsCompleted0812"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Thank you again for your assistance. Return later, and I may have more work for you."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+extent = 1.0
+message = "You may complete this quest again in %tqt."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "KillTaskSpectralMinions0812@KillTaskInProgress"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "KillTaskSpectralMinions0812@KillTaskCompleted"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "KillTaskSpectralMinions0812@KillTaskCompleted"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Your hunt for today is complete. Accept this reward for your aid in this."
+
+[[weenie.emote.action]]
+type = "AwardNoShareXP"
+order = 1
+extent = 1.0
+amount_64 = 15000000
+hero_xp_64 = 0
+
+[[weenie.emote.action]]
+type = "AwardLuminance"
+order = 2
+extent = 1.0
+amount_64 = 2000
+
+[[weenie.emote.action]]
+type = "Give"
+order = 3
+extent = 1.0
+destination_type = 0
+weenie_class_id = 20630
+stack_size = 2
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 5
+extent = 1.0
+message = "KillTaskSpectralMinionsCompleted0812"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 6
+extent = 1.0
+message = "KillTaskSpectralMinions0812"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 7
+extent = 1.0
+message = "I'm authorized to send adventurers out on daily hunts, so return tomorrow if you wish to aid us again."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "KillTaskSpectralMinionsCompleted0812"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "KillTaskSpectralMinions0812@KillTaskInProgress"
+min = 1
+max = 2147483647
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "KillTaskSpectralMinions0812@KillTaskCompleted"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You've killed %tqc out of %tqm Spectral Minions."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Return to me after you have killed %tqm Spectral Minions and I will reward you."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "KillTaskSpectralMinions0812@KillTaskInProgress"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Aun Kirtal tells you, \"I am Aun Kirtal of the Palenqual Xuta. I have been tasked with thinning the forces here. To that end, I am rewarding those that assist me with the destruction of the Spectral Minions."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "\"If you will aid me by killing 15 of the Spectral Minions within the towns or up within the walled fortress, I will reward your good work."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "Make sure you hunt those well within the towns or the walled fortress. Killing those on the edges will not assist my task, so I cannot reward you for those."
+
+[[weenie.emote.action]]
+type = "SetQuestCompletions"
+order = 3
+extent = 1.0
+message = "KillTaskSpectralMinions0812"
+amount = 0
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "Level_200-999"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "KillTaskSpectralMinionsCompleted0812"
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "Level_200-999"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "I'm afraid the tasks I have are too difficult for you at this time, come back when you are more experienced."
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 130
+palette = 14
+shade = 0.5
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 127
+palette = 14
+shade = 0.4909
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 21151
+palette = 93
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 21152
+palette = 93
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 21153
+palette = 93
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 21154
+palette = 93
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 21155
+palette = 93
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 21157
+palette = 93
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 21159
+palette = 93

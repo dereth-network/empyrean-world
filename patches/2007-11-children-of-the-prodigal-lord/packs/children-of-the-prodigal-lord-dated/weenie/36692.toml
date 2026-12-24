@@ -1,0 +1,131 @@
+[[weenie]]
+class = 36692
+class_name = "ace36692-trialoftheheartportal"
+type = "Creature"
+last_modified = "2024-07-15 02:34:18"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "by id: class id between classes named in 2007-11-children-of-the-prodigal-lord" }
+
+[weenie.int]
+ItemType = 16
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+MaxGeneratedObjects = 1
+InitGeneratedObjects = 0
+PhysicsState = 6294556
+RadarBlipColor = 4
+ShowableOnRadar = 4
+
+[weenie.bool]
+Stuck = true
+Attackable = false
+AiImmobile = true
+DontTurnOrMoveWhenGiving = true
+NpcLooksLikeObject = true
+
+[weenie.float]
+RegenerationInterval = 0.0
+GeneratorRadius = 10.0
+UseRadius = 0.1
+
+[weenie.string]
+Name = "Trial of the Heart Portal"
+
+[weenie.did]
+Setup = 0x020005D5
+MotionTable = 0x09000003
+SoundTable = 0x20000014
+Icon = 0x0600106B
+
+[weenie.attribute]
+Strength = { init_level = 400 }
+Endurance = { init_level = 500 }
+Quickness = { init_level = 500 }
+Coordination = { init_level = 350 }
+Focus = { init_level = 490 }
+Self = { init_level = 490 }
+
+[weenie.vital]
+MaxHealth = { init_level = 5750, current_level = 6000 }
+MaxStamina = { init_level = 5000, current_level = 5500 }
+MaxMana = { init_level = 5000, current_level = 5490 }
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "TrialoftheHeart_Flag@3"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TrialoftheHeart_Flag@3"
+
+[[weenie.emote.action]]
+type = "InqEvent"
+extent = 1.0
+message = "TrialoftheHeartKnockbackEvent"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "TrialoftheHeart_Flag@3"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You must complete a quest to interact with this portal."
+
+[[weenie.emote]]
+category = "EventSuccess"
+probability = 1.0
+quest = "TrialoftheHeartKnockbackEvent"
+
+[[weenie.emote.action]]
+type = "CastSpellInstant"
+extent = 1.0
+spell_id = 4220
+
+[[weenie.emote]]
+category = "EventFailure"
+probability = 1.0
+quest = "TrialoftheHeartKnockbackEvent"
+
+[[weenie.emote.action]]
+type = "CastSpellInstant"
+extent = 1.0
+spell_id = 4218
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+extent = 1.0
+message = "You begin to enter the portal and are suddenly knocked backwards into the room. A dark figure and several Virindi emerge from the portal."
+
+[[weenie.emote.action]]
+type = "Generate"
+order = 2
+extent = 1.0
+
+[[weenie.generator]]
+probability = -1.0
+weenie_class_id = 36649
+delay = 120.0
+init_create = 1
+max_create = 1
+when_create = 1
+where_create = 4
+stack_size = 0
+palette_id = 0
+shade = 0.0
+obj_cell_id = 0x009F015A
+origin_x = 90.0
+origin_y = -158.571
+origin_z = -41.99
+angles_w = 0.0
+angles_x = 0.0
+angles_y = 0.0
+angles_z = -1.0

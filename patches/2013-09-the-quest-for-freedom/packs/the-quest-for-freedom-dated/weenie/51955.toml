@@ -1,0 +1,273 @@
+[[weenie]]
+class = 51955
+class_name = "ace51955-renata"
+type = "Creature"
+last_modified = "2024-05-26 19:09:10"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/The_Quest_for_Freedom)" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 31
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+Level = 200
+PhysicsState = 6292504
+RadarBlipColor = 8
+Gender = 2
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+HeritageGroup = 4
+
+[weenie.bool]
+Stuck = true
+Attackable = false
+
+[weenie.float]
+HeartbeatInterval = 30.0
+HeartbeatTimestamp = 0.0
+UseRadius = 3.0
+
+[weenie.string]
+Name = "Renata"
+Template = "Wisp Wrangler"
+
+[weenie.did]
+Setup = 0x0200004E
+MotionTable = 0x09000001
+SoundTable = 0x20000002
+PaletteBase = 0x0400007E
+Icon = 0x06001036
+
+[weenie.attribute]
+Strength = { init_level = 255 }
+Endurance = { init_level = 220 }
+Quickness = { init_level = 240 }
+Coordination = { init_level = 240 }
+Focus = { init_level = 90 }
+Self = { init_level = 90 }
+
+[weenie.vital]
+MaxHealth = { init_level = 125, current_level = 235 }
+MaxStamina = { init_level = 110, current_level = 330 }
+MaxMana = { init_level = 55, current_level = 145 }
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 44006
+palette = 14
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.085
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000051
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.1
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000052
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.15
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000053
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.2
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000054
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 2
+extent = 1.0
+message = "KilltaskGraveyardWispWait_1309"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "KilltaskGraveyardWispWait_1309"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You've completed your quest already."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+extent = 1.0
+message = "You may complete this quest again in %tqt."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "KilltaskGraveyardWisp_1309@KillTaskInProgress"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "KilltaskGraveyardWisp_1309@KillTaskCompleted"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "KilltaskGraveyardWisp_1309@KillTaskCompleted"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Thank you for your service. Here is your reward."
+
+[[weenie.emote.action]]
+type = "AwardNoShareXP"
+order = 1
+extent = 1.0
+amount_64 = 30000000
+hero_xp_64 = 0
+
+[[weenie.emote.action]]
+type = "AwardLuminance"
+order = 2
+extent = 1.0
+amount_64 = 2000
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 3
+extent = 1.0
+message = "KilltaskGraveyardWispWait_1309"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 4
+extent = 1.0
+message = "KilltaskGraveyardWisp_1309"
+
+[[weenie.emote.action]]
+type = "Give"
+order = 5
+extent = 1.0
+destination_type = 0
+weenie_class_id = 48746
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Give"
+order = 6
+extent = 1.0
+destination_type = 0
+weenie_class_id = 48746
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Give"
+order = 7
+extent = 1.0
+destination_type = 0
+weenie_class_id = 48746
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Give"
+order = 8
+extent = 1.0
+destination_type = 0
+weenie_class_id = 20630
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "KilltaskGraveyardWispWait_1309"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "KilltaskGraveyardWisp_1309@KillTaskInProgress"
+min = 1
+max = 2147483647
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "KilltaskGraveyardWisp_1309@KillTaskCompleted"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Once you've killed 5 Wisps in the Graveyard, I will reward you."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "KilltaskGraveyardWisp_1309@KillTaskInProgress"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "The wisps which wander this graveyard are a grave threat to any who explore here."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "Destroy 5 Wisps within the Graveyard and I will reward you for your efforts."
+
+[[weenie.emote.action]]
+type = "SetQuestCompletions"
+order = 2
+extent = 1.0
+message = "KilltaskGraveyardWisp_1309"
+amount = 0

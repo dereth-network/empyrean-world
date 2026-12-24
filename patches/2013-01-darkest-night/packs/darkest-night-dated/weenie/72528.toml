@@ -1,0 +1,66 @@
+[[weenie]]
+class = 72528
+class_name = "ace72528-lever"
+type = "Switch"
+last_modified = "2021-11-01 00:00:00"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "inferred: its dungeon opens this month by its quest's page (https://wiki.dereth.network/wiki/Hoshino_Must_Die)" }
+
+[weenie.int]
+ItemType = 128
+ItemUseable = 48
+MaxGeneratedObjects = 1
+InitGeneratedObjects = 0
+PhysicsState = 20
+Active = 1
+
+[weenie.bool]
+Stuck = true
+GravityStatus = false
+
+[weenie.float]
+UseRadius = 2.5
+
+[weenie.string]
+Name = "Lever"
+
+[weenie.did]
+Setup = 0x020004B5
+MotionTable = 0x0900006D
+SoundTable = 0x20000043
+Icon = 0x060010E8
+PhysicsEffectTable = 0x3400002B
+UseTargetAnimation = 0x10000051
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "LocalBroadcast"
+extent = 1.0
+message = "As the handle is pulled, a portal appears on the ledge far below."
+
+[[weenie.emote.action]]
+type = "Generate"
+order = 1
+extent = 1.0
+
+[[weenie.generator]]
+probability = -1.0
+weenie_class_id = 72529
+delay = 1.0
+init_create = 1
+max_create = 1
+when_create = 1
+where_create = 4
+stack_size = -1
+palette_id = 0
+shade = 0.0
+obj_cell_id = 0x654D0169
+origin_x = 192.876
+origin_y = -37.108
+origin_z = -47.995
+angles_w = -0.999811
+angles_x = 0.0
+angles_y = 0.0
+angles_z = 0.019448

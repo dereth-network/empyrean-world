@@ -1,0 +1,42 @@
+# How this layer's month's data files are built: every record at its newest version delivered before
+# 2012-10-seeds-of-hope (2012-10-11), up to portal iteration 1402 and cell iteration 443,
+# from the end-of-retail pair (portal 2072, cell 982) and captures that cover every required version.
+# Generated from the month-by-month study; regenerate it, never edit it by hand.
+# The spells this month brings come from the next captured spell table, in portal-2012-10-21.
+# This month's login picture is a player's capture from the wiki, not the game's own file, which no capture holds. A host that can't fetch it shows the Asheron's Call logo.
+# This month's index of landblock 0x4BE1 is lost, only rooms survive: taken whole from a later month, cell-2013-02-01.
+# A later patch sent landblock 0x4BE2 again, and this month's own is lost, whole or in part: taken from cell-2013-02-01.
+# A later patch sent landblocks 0x5766, 0x6651, 0x6757 again, and this month's own is lost, whole or in part: taken from cell-2013-09-06.
+
+[portal]
+base = 2072
+steps = [
+  { up_to = 1402, held = ["portal-2009-09-16", "portal-2010-10-21", "portal-2012-08-19", "portal-2012-10-21"] },
+  { take_spells = [
+    35, 49, 1475, 1476, 1477, 1478, 1479, 1480, 1587, 1588, 1589, 1590, 1591, 1592, 1599, 1601,
+    1602, 1603, 1604, 1605, 1612, 1613, 1614, 1615, 1616, 1623, 1624, 1625, 1626, 1627, 1994, 1995,
+    1996, 2049, 2096, 2101, 2106, 2116, 2117, 2411, 2452, 2453, 2454, 2487, 2488, 2600, 2603, 2629,
+    2949, 2963, 2964, 2965, 2966, 2967, 3253, 3254, 3255, 3256, 3257, 3258, 3259, 3828, 3869, 3960,
+    3961, 3984, 3985, 4132, 4395, 4400, 4405, 4414, 4417, 4418, 4661, 4663, 4666, 4670, 4672, 5182,
+    5183, 5979, 5980, 5981, 5982, 5983, 5984, 5985, 5986, 5987, 5988, 5989, 5990, 5991, 5992, 5993,
+    5994, 5995, 5996, 5997, 5998, 5999, 6000, 6001, 6002, 6003, 6004, 6005, 6006, 6007, 6008, 6009,
+    6010, 6011, 6012, 6013, 6014, 6015, 6016, 6017, 6018, 6019, 6020, 6021, 6022, 6023, 6024, 6025,
+    6026, 6027, 6028, 6029, 6030, 6031, 6032,
+  ], from = "portal-2012-10-21" },
+  { image = 0x06006EBC, url = "https://wiki.dereth.network/wiki/images/0/05/Lessons_from_the_Past_Splash_Screen.jpg", sha256 = "691fa94d9cd9936271ac37e3c9092ce7d8e5ad10bf39f8e491eec2f8b6b5f47e", or = 0x0600610F },
+]
+
+[cell]
+base = 982
+steps = [
+  { up_to = 443, held = ["cell-2012-02-01", "cell-2012-07-27"] },
+  { landblocks = [0x4BE1], from = "cell-2013-02-01" },
+  { landblocks = [0x4BE2], from = "cell-2013-02-01" },
+  { landblocks = [0x5766, 0x6651, 0x6757], from = "cell-2013-09-06" },
+]
+
+[local]
+base = 994
+steps = [
+  { layout = 0x21000004, picture = 0x06007576, becomes = 0x06007075 },
+]

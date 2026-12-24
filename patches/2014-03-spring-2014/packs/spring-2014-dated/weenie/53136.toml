@@ -1,0 +1,249 @@
+[[weenie]]
+class = 53136
+class_name = "ace53136-gauntletarenaonestatue"
+type = "Creature"
+last_modified = "2022-03-31 06:02:40"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "by id: class id between classes named in 2014-01-forces-of-nature and 2014-03-spring-2014, nearer this one" }
+
+[weenie.int]
+ItemType = 16
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+MaxGeneratedObjects = 1
+InitGeneratedObjects = 1
+PhysicsState = 2098200
+RadarBlipColor = 8
+GeneratorDestructionType = 2
+ShowableOnRadar = 4
+
+[weenie.bool]
+Stuck = true
+Attackable = false
+AiImmobile = true
+DontTurnOrMoveWhenGiving = true
+NpcLooksLikeObject = true
+
+[weenie.float]
+DefaultScale = 0.6
+RegenerationInterval = 5.0
+GeneratorRadius = 1.0
+UseRadius = 2.0
+
+[weenie.string]
+Name = "Gauntlet Arena One Statue"
+LongDesc = "Arena One is currently in use."
+
+[weenie.did]
+Setup = 0x020016DB
+MotionTable = 0x090000CB
+SoundTable = 0x2000008C
+Icon = 0x060061B7
+PhysicsEffectTable = 0x3400002A
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 1.0
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "InqMyQuest"
+extent = 1.0
+message = "GauntletArena1RB@Countdown"
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "InqMyQuest"
+extent = 1.0
+message = "GauntletArena1RB@Use"
+
+[[weenie.emote]]
+category = "Generation"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "StampMyQuest"
+extent = 1.0
+message = "GauntletArena1RB"
+
+[[weenie.emote.action]]
+type = "StampMyQuest"
+order = 1
+extent = 1.0
+message = "GauntletArenaBoot"
+
+[[weenie.emote.action]]
+type = "StopEvent"
+order = 2
+extent = 1.0
+message = "RBGauntletArenaOneBooter"
+
+[[weenie.emote.action]]
+type = "StartEvent"
+order = 3
+extent = 1.0
+message = "RBGauntletArena1Event"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "GauntletArena1RB@Countdown"
+
+[[weenie.emote.action]]
+type = "InqMyQuest"
+extent = 1.0
+message = "GauntletArenaBoot@Countdown"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "GauntletArenaCooldownActive@Countdown"
+
+[[weenie.emote.action]]
+type = "InqMyQuest"
+extent = 1.0
+message = "GauntletArenaWait@Countdown"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "GauntletArena1RB@Use"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "There are %mxqt left in Arena One."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "GauntletArenaBoot@Countdown"
+
+[[weenie.emote.action]]
+type = "StartEvent"
+extent = 1.0
+message = "RBGauntletArenaOneBooter"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "GauntletArena1RB@Countdown"
+
+[[weenie.emote.action]]
+type = "InqMyQuest"
+extent = 1.0
+message = "GauntletArenaCooldownActive@Countdown"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "GauntletArenaWait@Countdown"
+
+[[weenie.emote.action]]
+type = "StopEvent"
+extent = 1.0
+message = "RBGauntletArena1Event"
+
+[[weenie.emote.action]]
+type = "LocalSignal"
+order = 1
+extent = 1.0
+message = "GauntletArenaOneWait"
+
+[[weenie.emote.action]]
+type = "DeleteSelf"
+order = 2
+extent = 1.0
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "GauntletArenaCooldownActive@Countdown"
+
+[[weenie.emote.action]]
+type = "StampMyQuest"
+extent = 1.0
+message = "GauntletArenaCooldownActive"
+
+[[weenie.emote.action]]
+type = "StampMyQuest"
+order = 1
+extent = 1.0
+message = "GauntletArenaWait"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "GauntletArena1RB@Use"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "Arena One will be available for new warriors momentarily."
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "IsAdmin"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "Reset"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "IsAdmin_2"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "Reset"
+
+[[weenie.emote]]
+category = "HearChat"
+probability = 1.0
+quest = "GauntletResetAll"
+
+[[weenie.emote.action]]
+type = "InqBoolStat"
+extent = 1.0
+message = "IsAdmin"
+stat = 44
+
+[[weenie.emote]]
+category = "HearChat"
+probability = 1.0
+quest = "GauntletResetOne"
+
+[[weenie.emote.action]]
+type = "InqBoolStat"
+extent = 1.0
+message = "IsAdmin_2"
+stat = 44
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "Reset"
+
+[[weenie.emote.action]]
+type = "StartEvent"
+extent = 1.0
+message = "RBGauntletArenaOneBooter"
+
+[[weenie.emote.action]]
+type = "StopEvent"
+order = 1
+extent = 1.0
+message = "RBGauntletArena1Event"
+
+[[weenie.emote.action]]
+type = "DeleteSelf"
+order = 2
+extent = 1.0

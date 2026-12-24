@@ -1,0 +1,119 @@
+[[weenie]]
+class = 46885
+class_name = "ace46885-lugianminer"
+type = "Creature"
+last_modified = "2022-01-08 18:29:57"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/Lessons_from_the_Past)" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 31
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+Level = 275
+PhysicsState = 6292504
+RadarBlipColor = 8
+Gender = 1
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+HeritageGroup = 8
+DamageRating = 5
+
+[weenie.bool]
+Stuck = true
+Attackable = false
+
+[weenie.float]
+DefaultScale = 1.3
+UseRadius = 3.0
+
+[weenie.string]
+Name = "Lugian Miner"
+Template = "Laborer"
+
+[weenie.did]
+Setup = 0x02001A18
+MotionTable = 0x09000216
+SoundTable = 0x200000D8
+PaletteBase = 0x0400007E
+Icon = 0x06001036
+EyesTexture = 0x0500326E
+NoseTexture = 0x0500326A
+MouthTexture = 0x0500317F
+HairPalette = 0x04002021
+EyesPalette = 0x04001F96
+SkinPalette = 0x0400203F
+PhysicsEffectTable = 0x34000004
+
+[weenie.attribute]
+Strength = { init_level = 290 }
+Endurance = { init_level = 200 }
+Quickness = { init_level = 290 }
+Coordination = { init_level = 290 }
+Focus = { init_level = 260 }
+Self = { init_level = 200 }
+
+[weenie.vital]
+MaxHealth = { init_level = 196, current_level = 296 }
+MaxStamina = { init_level = 196, current_level = 396 }
+MaxMana = { init_level = 196, current_level = 396 }
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 27453
+stack_size = 1
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 27454
+stack_size = 1
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 7580
+stack_size = 1
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 1
+extent = 1.0
+message = "PickTell"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.33
+quest = "PickTell"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Greetings."
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.66
+quest = "PickTell"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Did you see those things? I'm not going back in there."
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "PickTell"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "I've run into a lot of things in all my years, but a horde of elemental lizards trying to chew my face off is a bit much, even for me."

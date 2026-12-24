@@ -1,0 +1,461 @@
+[[weenie]]
+class = 31328
+class_name = "ace31328-shanrektheforger"
+type = "Creature"
+last_modified = "2022-08-22 03:09:27"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/Friend_and_Foe)" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 31
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+Level = 120
+PhysicsState = 6292504
+RadarBlipColor = 8
+Gender = 1
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+HeritageGroup = 1
+
+[weenie.bool]
+Stuck = true
+AllowGive = true
+IgnoreCollisions = true
+ReportCollisions = true
+GravityStatus = true
+Attackable = false
+ReportCollisionsAsEnvironment = true
+AllowEdgeSlide = true
+
+[weenie.float]
+UseRadius = 3.0
+
+[weenie.string]
+Name = "Shanrek the Forger"
+Template = "Master Forger"
+
+[weenie.did]
+Setup = 0x02000001
+MotionTable = 0x09000001
+SoundTable = 0x20000001
+PaletteBase = 0x0400007E
+Icon = 0x06001036
+
+[weenie.attribute]
+Strength = { init_level = 60 }
+Endurance = { init_level = 70 }
+Quickness = { init_level = 80 }
+Coordination = { init_level = 50 }
+Focus = { init_level = 120 }
+Self = { init_level = 130 }
+
+[weenie.vital]
+MaxHealth = { current_level = 45 }
+MaxStamina = { current_level = 80 }
+MaxMana = { current_level = 140 }
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 2587
+palette = 4
+shade = 0.6364
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 2601
+palette = 9
+shade = 0.0179
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 133
+palette = 9
+shade = 0.1667
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 31334
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Very good! These will do nicely."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "Take these to an Agent of the Arcanum and we'll split the profits."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+delay = 1.0
+extent = 1.0
+message = "Double cross me and I'll put a price on your head."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 4
+delay = 1.0
+extent = 1.0
+message = "I'm a personal friend of Oswald."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 5
+delay = 1.0
+extent = 1.0
+message = "A word from me and you'll be dead before you count your last Housing Writ."
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.085
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000051
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.1
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000052
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.15
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000053
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.2
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000054
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 2625
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 1
+extent = 1.0
+message = "NiffSnitchGive"
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 31335
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "This is a fine piece of Blue Coral! One moment while I finish making your Fake Niffis Pearl."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "Shanrek the Forger leaves and returns carrying a small round object."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+delay = 1.0
+extent = 1.0
+message = "Here you go. Take this to any Agent of the Arcanum and trade it for a Housing Writ."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 4
+delay = 1.0
+extent = 1.0
+destination_type = 0
+weenie_class_id = 31336
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 31661
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "Shanrek the Forger's eyes widen noticeably as he reads the notice."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "We'll make a fortune!"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+delay = 1.0
+extent = 1.0
+message = "I tell you what. You seem like a trustworthy person."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 4
+delay = 1.0
+extent = 1.0
+message = "There's a portal around back that leads to our hideout."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 5
+delay = 1.0
+extent = 1.0
+message = "Go and fetch me as many Fake Niffis Pearls as they have and bring them back to me."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 6
+delay = 1.0
+extent = 1.0
+message = "Hold on a moment, I need to sprinkle some of this on you in order for you to be able to pass though the portal safely."
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 7
+extent = 1.0
+message = "Forger'sHideoutPortal"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 8
+delay = 1.0
+extent = 1.0
+message = "Shanrek the Forger sprinkles some powder on you."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 9
+delay = 1.0
+extent = 1.0
+message = "This stuff will allow you access to the portal for about a week."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 10
+delay = 1.0
+extent = 1.0
+message = "So don't dawdle."
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 1
+extent = 1.0
+message = "CounterfeitWritStart"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "NiffSnitchGive"
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Is this supposed to compensate me for helping you destroy our counterfeiting ring?"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "Shanrek the Forger gestures rudely in your direction."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+delay = 1.0
+extent = 1.0
+message = "I'll take your money, but you better watch your back."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 4
+delay = 1.0
+extent = 1.0
+message = "You've made some powerful enemies this day."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "CounterfeitWritStart"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "NiffSnitchUse"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "NiffSnitchUse"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "You traitor! I don't believe you turned us in to the Agents of the Arcanum."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "NiffSnitchGive"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+extent = 1.0
+message = "CounterfeitWritStart"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "It just so happens I can make perfect copies of Niffis Pearls that can fool even the most discerning Agents of the Arcanum."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "I'm just missing one key ingredient Blue Coral."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+delay = 1.0
+extent = 1.0
+message = "Once I have some Blue Coral, I'll be able to make some counterfeit Niffis Pearls which can be traded to the Agents of the Arcanum for Housing Writs."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 4
+delay = 1.0
+extent = 1.0
+message = "Shanrek smiles broadly at you."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 5
+delay = 1.0
+extent = 1.0
+message = "I thought I saw a Blue Coral Reef at 75.6N 46.9E."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 6
+delay = 1.0
+extent = 1.0
+message = "I'm sure you can find some Blue Coral there."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 7
+delay = 1.0
+extent = 1.0
+message = "Good luck!"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "NiffSnitchUse"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "Well? Did you get it yet?"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "CounterfeitWritStart"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Do you need cheap Housing Writs?"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "For the kindly donation of a Trade Note (10,000), I'd be willing to tell you how this can be done."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "Shanrek the Forger wrings his hands anxiously."

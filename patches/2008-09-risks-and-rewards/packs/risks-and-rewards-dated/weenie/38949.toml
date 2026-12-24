@@ -1,0 +1,641 @@
+[[weenie]]
+class = 38949
+class_name = "ace38949-carenziracer"
+type = "Creature"
+last_modified = "2022-08-22 03:09:27"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/Risks_and_Rewards)" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 55
+PaletteTemplate = 53
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+Level = 100
+PhysicsState = 6292508
+RadarBlipColor = 8
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+
+[weenie.bool]
+Stuck = true
+Attackable = false
+
+[weenie.float]
+UseRadius = 3.0
+
+[weenie.string]
+Name = "Carenzi Racer"
+Template = "(5)"
+
+[weenie.did]
+Setup = 0x02001019
+MotionTable = 0x090000BD
+SoundTable = 0x2000007B
+PaletteBase = 0x040016E2
+ClothingBase = 0x100004FC
+Icon = 0x0600210A
+PhysicsEffectTable = 0x34000091
+
+[weenie.attribute]
+Strength = { init_level = 520 }
+Endurance = { init_level = 600 }
+Quickness = { init_level = 500 }
+Coordination = { init_level = 500 }
+Focus = { init_level = 140 }
+Self = { init_level = 180 }
+
+[weenie.vital]
+MaxHealth = { init_level = 7700, current_level = 8000 }
+MaxStamina = { init_level = 7400, current_level = 8000 }
+MaxMana = { current_level = 180 }
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 1.0
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "InqMyQuest"
+extent = 1.0
+message = "CarenziRacerMoves"
+
+[[weenie.emote]]
+category = "Generation"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "SetMyQuestCompletions"
+extent = 1.0
+message = "CarenziRacerMoves"
+amount = 0
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "CarenziRacerMoves@0-0"
+
+[[weenie.emote.action]]
+type = "IncrementMyQuest"
+extent = 1.0
+message = "CarenziRacerMoves"
+amount = 1
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 1
+extent = 1.0
+message = "IsVictoryMine"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "CarenziRacerMoves@1-1"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "Move4"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "CarenziRacerMoves@5-49"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "RNG-Move10"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "CarenziRacerMoves@5-61"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "RNG-Move8"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "CarenziRacerMoves@5-63"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "RNG-Move6"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "CarenziRacerMoves@5-65"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "RNG-Move4"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "CarenziRacerMoves@2"
+
+[[weenie.emote.action]]
+type = "Turn"
+extent = 1.0
+origin_x = 0.0
+origin_y = 0.0
+origin_z = 0.0
+angles_w = 0.0
+angles_x = 0.0
+angles_y = 0.0
+angles_z = -1.0
+
+[[weenie.emote.action]]
+type = "InqEvent"
+order = 1
+extent = 1.0
+message = "CarenziRaceWinner"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "CarenziRacerMoves"
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+extent = 1.0
+message = "CarenziRacerMoves@0-0"
+min = 0
+max = 0
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "CarenziRacerMoves@0-0"
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+extent = 1.0
+message = "CarenziRacerMoves@1-1"
+min = 1
+max = 1
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "CarenziRacerMoves@1-1"
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+extent = 1.0
+message = "CarenziRacerMoves@5-49"
+min = 5
+max = 49
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "CarenziRacerMoves@5-49"
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+extent = 1.0
+message = "CarenziRacerMoves@5-61"
+min = 5
+max = 61
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "CarenziRacerMoves@5-61"
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+extent = 1.0
+message = "CarenziRacerMoves@5-63"
+min = 5
+max = 63
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "CarenziRacerMoves@5-63"
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+extent = 1.0
+message = "CarenziRacerMoves@5-65"
+min = 5
+max = 65
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "CarenziRacerMoves@5-65"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "RNG-Move2"
+
+[[weenie.emote]]
+category = "EventFailure"
+probability = 1.0
+quest = "CarenziRaceWinner"
+
+[[weenie.emote.action]]
+type = "StartEvent"
+extent = 1.0
+message = "CarenziRaceWinner"
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 1
+extent = 1.0
+message = "Winner"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "IsVictoryMine"
+
+[[weenie.emote.action]]
+type = "InqMyQuest"
+extent = 1.0
+message = "CarenziRacerMoves@2"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "Winner"
+
+[[weenie.emote.action]]
+type = "LocalBroadcast"
+extent = 1.0
+message = "Carenzi Racer 5 Wins!"
+
+[[weenie.emote.action]]
+type = "StartEvent"
+order = 1
+extent = 1.0
+message = "CarenziRaceWinnerR5"
+
+[[weenie.emote.action]]
+type = "PhysScript"
+order = 2
+extent = 1.0
+p_script = 138
+
+[[weenie.emote.action]]
+type = "Sound"
+order = 3
+extent = 1.0
+sound = 15
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 4
+extent = 1.0
+motion = 0x10000051
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 5
+extent = 1.0
+motion = 0x10000051
+
+[[weenie.emote.action]]
+type = "StopEvent"
+order = 6
+extent = 1.0
+message = "CarenziRaceAndTheyreOff"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.2
+quest = "RNG-Move10"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "Move10"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.4
+quest = "RNG-Move10"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "Move8"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.6
+quest = "RNG-Move10"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "Move6"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.8
+quest = "RNG-Move10"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "Move4"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "RNG-Move10"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "Move2"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.25
+quest = "RNG-Move8"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "Move8"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.5
+quest = "RNG-Move8"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "Move6"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.75
+quest = "RNG-Move8"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "Move4"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "RNG-Move8"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "Move2"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.33
+quest = "RNG-Move6"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "Move6"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.66
+quest = "RNG-Move6"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "Move4"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.99
+quest = "RNG-Move6"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "Move2"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.5
+quest = "RNG-Move4"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "Move4"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "RNG-Move4"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "Move2"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "RNG-Move2"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "Move2"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "Move10"
+
+[[weenie.emote.action]]
+type = "Move"
+extent = 3.0
+origin_x = 0.0
+origin_y = 10.0
+origin_z = 0.0
+angles_w = 1.0
+angles_x = 0.0
+angles_y = 0.0
+angles_z = 0.0
+
+[[weenie.emote.action]]
+type = "ResetHomePosition"
+order = 1
+delay = 5.0
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "IncrementMyQuest"
+order = 2
+extent = 1.0
+message = "CarenziRacerMoves"
+amount = 10
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 3
+extent = 1.0
+message = "IsVictoryMine"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "Move8"
+
+[[weenie.emote.action]]
+type = "Move"
+extent = 3.0
+origin_x = 0.0
+origin_y = 8.0
+origin_z = 0.0
+angles_w = 1.0
+angles_x = 0.0
+angles_y = 0.0
+angles_z = 0.0
+
+[[weenie.emote.action]]
+type = "ResetHomePosition"
+order = 1
+delay = 4.0
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "IncrementMyQuest"
+order = 2
+extent = 1.0
+message = "CarenziRacerMoves"
+amount = 8
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 3
+extent = 1.0
+message = "IsVictoryMine"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "Move6"
+
+[[weenie.emote.action]]
+type = "Move"
+extent = 3.0
+origin_x = 0.0
+origin_y = 6.0
+origin_z = 0.0
+angles_w = 1.0
+angles_x = 0.0
+angles_y = 0.0
+angles_z = 0.0
+
+[[weenie.emote.action]]
+type = "ResetHomePosition"
+order = 1
+delay = 3.0
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "IncrementMyQuest"
+order = 2
+extent = 1.0
+message = "CarenziRacerMoves"
+amount = 6
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 3
+extent = 1.0
+message = "IsVictoryMine"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "Move4"
+
+[[weenie.emote.action]]
+type = "Move"
+extent = 3.0
+origin_x = 0.0
+origin_y = 4.0
+origin_z = 0.0
+angles_w = 1.0
+angles_x = 0.0
+angles_y = 0.0
+angles_z = 0.0
+
+[[weenie.emote.action]]
+type = "ResetHomePosition"
+order = 1
+delay = 2.0
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "IncrementMyQuest"
+order = 2
+extent = 1.0
+message = "CarenziRacerMoves"
+amount = 4
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 3
+extent = 1.0
+message = "IsVictoryMine"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "Move2"
+
+[[weenie.emote.action]]
+type = "Move"
+extent = 3.0
+origin_x = 0.0
+origin_y = 2.0
+origin_z = 0.0
+angles_w = 1.0
+angles_x = 0.0
+angles_y = 0.0
+angles_z = 0.0
+
+[[weenie.emote.action]]
+type = "ResetHomePosition"
+order = 1
+delay = 1.0
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "IncrementMyQuest"
+order = 2
+extent = 1.0
+message = "CarenziRacerMoves"
+amount = 2
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 3
+extent = 1.0
+message = "IsVictoryMine"

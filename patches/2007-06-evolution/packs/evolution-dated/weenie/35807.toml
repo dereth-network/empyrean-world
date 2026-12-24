@@ -1,0 +1,40 @@
+[[weenie]]
+class = 35807
+class_name = "ace35807-gladiatordiemosstatue"
+type = "Hooker"
+last_modified = "2021-11-01 00:00:00"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/Evolution)" }
+
+[weenie.int]
+ItemType = 128
+EncumbranceVal = 3000
+ItemUseable = 32
+UiEffects = 1
+Value = 0
+PhysicsState = 1044
+HookType = 9
+
+[weenie.bool]
+Inscribable = true
+
+[weenie.string]
+Name = "Gladiator Diemos Statue"
+Use = "On use, will cast the spell Strength of Diemos.  This item does not count against the maximum number of casters that can be hooked in a residence."
+LongDesc = "A statue sculpted in the likeness of the vanquished Colosseum Champion, Gladiator Diemos."
+
+[weenie.did]
+Setup = 0x020016C9
+MotionTable = 0x09000106
+SoundTable = 0x2000008C
+ClothingBase = 0x100006C4
+Icon = 0x06002B2E
+PhysicsEffectTable = 0x3400002B
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "CastSpellInstant"
+extent = 1.0
+spell_id = 4099

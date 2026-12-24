@@ -1,0 +1,572 @@
+[[weenie]]
+class = 32715
+class_name = "ace32715-loraen"
+type = "Creature"
+last_modified = "2022-08-22 03:09:27"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/A_Change_in_Tactics)" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 31
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+Level = 28
+PhysicsState = 6292504
+RadarBlipColor = 8
+Gender = 1
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+HeritageGroup = 3
+
+[weenie.bool]
+Stuck = true
+AllowGive = true
+Attackable = false
+
+[weenie.float]
+UseRadius = 3.0
+
+[weenie.string]
+Name = "Lo Raen"
+Template = "Rat Catcher"
+
+[weenie.did]
+Setup = 0x02000001
+MotionTable = 0x09000001
+SoundTable = 0x20000001
+Icon = 0x06001036
+
+[weenie.attribute]
+Strength = { init_level = 132 }
+Endurance = { init_level = 106 }
+Quickness = { init_level = 120 }
+Coordination = { init_level = 117 }
+Focus = { init_level = 10 }
+Self = { init_level = 10 }
+
+[weenie.vital]
+MaxHealth = { current_level = 53 }
+MaxStamina = { current_level = 106 }
+MaxMana = { current_level = 10 }
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 32754
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 127
+palette = 6
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 27654
+palette = 93
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 9241
+palette = 4
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 73087
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "Ah yes, that was a big rat wasn't it? You appear unscathed as well. Excellent work my friend. Now you will see the ancient rat catcher art of rat tail weaving."
+
+[[weenie.emote.action]]
+type = "AwardNoShareXP"
+order = 2
+delay = 1.0
+extent = 1.0
+amount_64 = 500000
+hero_xp_64 = 0
+
+[[weenie.emote.action]]
+type = "AddCharacterTitle"
+order = 3
+extent = 1.0
+amount = 163
+
+[[weenie.emote.action]]
+type = "Give"
+order = 4
+delay = 1.0
+extent = 1.0
+destination_type = 0
+weenie_class_id = 32718
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 5
+extent = 1.0
+message = "ratcatcherquestcompleted"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 6
+extent = 1.0
+message = "ratcatcherquestcounter"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 7
+extent = 1.0
+message = "ratcatcherquestacquired"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 8
+delay = 1.0
+extent = 1.0
+message = "Ok then, you have proven yourself worthy of the title Rat Reaper."
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 2
+extent = 1.0
+message = "ratcatcherquestcompleted"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "ratcatcherquestcompleted"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "The rats haven't been as much trouble since you deposed their king. You never know when they may get uppity again though. Check back with me in a few weeks."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "KilltaskBloodShrethWait@1"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+extent = 1.0
+message = "ratcatcherquestcounter"
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 1
+extent = 1.0
+message = "KillTaskPolardillo"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "PolarDilloTask@1"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+extent = 1.0
+message = "ratcatcherquestcounter"
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 1
+extent = 1.0
+message = "KillTaskDireMattekar"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "DireMattekarKillTask@1"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+extent = 1.0
+message = "ratcatcherquestcounter"
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 1
+extent = 1.0
+message = "KillTaskLittoralSiraluun"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "LittoralSiraluunKillTask@1"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+extent = 1.0
+message = "ratcatcherquestcounter"
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 1
+extent = 1.0
+message = "KillTaskOlthoiNettler"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "KilltaskOlthoiNettlerWait@1"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+extent = 1.0
+message = "ratcatcherquestcounter"
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 1
+extent = 1.0
+message = "KillTaskOlthoiNymph"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "KilltaskOlthoiNymphWait@1"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+extent = 1.0
+message = "ratcatcherquestcounter"
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 1
+extent = 1.0
+message = "KillTaskOlthoiOlthoiDrone"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "KilltaskOlthoiDroneWait@1"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+extent = 1.0
+message = "ratcatcherquestcounter"
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 1
+extent = 1.0
+message = "TasksComplete"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "ratcatcherquestcounter@7"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "Excellent, I believe you are ready to help me with my little problem."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "You see, the rats in town have been getting a bit bolder than we would prefer. It seems they have some sort of leader organizing them and helping them to steal the town's food supplies. It's my job to keep the rats out of town, so I'm too busy to go frolicking about the countryside looking for some leader rat."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "You must go and find this clever rat and kill it before I lose my job. I've heard rumors that it lives in a cave to the west of town. Go and bring me proof of the clever rat's demise and I will reward you as only a Rat Catcher can."
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 3
+extent = 1.0
+message = "ratcatcherquestacquired"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "ratcatcherquestcompleted"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "I require an experienced hunter for the task I have. Let's see what you've hunted..."
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 1
+extent = 1.0
+message = "KillTaskBloodShreth"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "KilltaskBloodShrethWait@1"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "You haven't finished hunting the Blood Shreth."
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 1
+extent = 1.0
+message = "KillTaskPolardillo"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "PolarDilloTask@1"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "You haven't finished hunting the Polardillo."
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 1
+extent = 1.0
+message = "KillTaskDireMattekar"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "DireMattekarKillTask@1"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "You haven't finished hunting the Dire Mattekar."
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 1
+extent = 1.0
+message = "KillTaskLittoralSiraluun"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "LittoralSiraluunKillTask@1"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "You haven't finished hunting the Littoral Siraluun."
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 1
+extent = 1.0
+message = "KillTaskOlthoiNettler"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "KilltaskOlthoiNettlerWait@1"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "You haven't finished hunting the Olthoi Nettler."
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 1
+extent = 1.0
+message = "KillTaskOlthoiNymph"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "KilltaskOlthoiNymphWait@1"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "You haven't finished hunting the Olthoi Nymph."
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 1
+extent = 1.0
+message = "KillTaskOlthoiOlthoiDrone"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "KilltaskOlthoiDroneWait@1"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "You haven't finished hunting the Olthoi Drone."
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 1
+extent = 1.0
+message = "TasksComplete"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "ratcatcherquestcounter@7"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "You're not ready to help me with my problem. Here, complete the tasks that the people on this list have for you and I will allow you to help me."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+delay = 1.0
+extent = 1.0
+destination_type = 0
+weenie_class_id = 32716
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 2
+extent = 1.0
+message = "ratcatcherquestcounter"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "KillTaskBloodShreth"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "KilltaskBloodShrethWait@1"
+min = 1
+max = 2147483647
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "KillTaskPolardillo"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "PolarDilloTask@1"
+min = 1
+max = 2147483647
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "KillTaskDireMattekar"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "DireMattekarKillTask@1"
+min = 1
+max = 2147483647
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "KillTaskLittoralSiraluun"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "LittoralSiraluunKillTask@1"
+min = 1
+max = 2147483647
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "KillTaskOlthoiNettler"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "KilltaskOlthoiNettlerWait@1"
+min = 1
+max = 2147483647
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "KillTaskOlthoiNymph"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "KilltaskOlthoiNymphWait@1"
+min = 1
+max = 2147483647
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "KillTaskOlthoiOlthoiDrone"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "KilltaskOlthoiDroneWait@1"
+min = 1
+max = 2147483647
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "TasksComplete"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "ratcatcherquestcounter@7"
+min = 7
+max = 2147483647

@@ -1,0 +1,97 @@
+[[weenie]]
+class = 34949
+class_name = "ace34949-statue"
+type = "Creature"
+last_modified = "2024-12-15 01:16:43"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "by id: class id between classes named in 2007-02-rekindling-the-light" }
+
+[weenie.int]
+ItemType = 16
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+PhysicsState = 6292504
+RadarBlipColor = 3
+
+[weenie.bool]
+Stuck = true
+Attackable = false
+AiImmobile = true
+DontTurnOrMoveWhenGiving = true
+NpcLooksLikeObject = true
+
+[weenie.float]
+DefaultScale = 1.2
+UseRadius = 4.0
+
+[weenie.string]
+Name = "Statue"
+LongDesc = "A solemn statue of a Falatacot Adherent."
+
+[weenie.did]
+Setup = 0x02001055
+MotionTable = 0x090000CB
+SoundTable = 0x2000008C
+Icon = 0x060030C4
+PhysicsEffectTable = 0x3400002A
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "EnhancingMucor_Wait"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "EnhancingMucor_Wait"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "This is the statue that Torgluuk once told you about. However, you don't feel like you are ready to enhance more mucor yet. Still, as you touch the statue, it teleports you away to the cavern where the ley line is located."
+
+[[weenie.emote.action]]
+type = "CastSpellInstant"
+order = 1
+extent = 1.0
+spell_id = 4066
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "EnhancingMucor_Start"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "This is the statue that Torgluuk told you about. You activate it and feel yourself teleporting to the cavern where the ley line is located."
+
+[[weenie.emote.action]]
+type = "CastSpellInstant"
+order = 1
+extent = 1.0
+spell_id = 4066
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "EnhancingMucor_Wait"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "EnhancingMucor_Start"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "EnhancingMucor_Start"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You examine the statue and find nothing."

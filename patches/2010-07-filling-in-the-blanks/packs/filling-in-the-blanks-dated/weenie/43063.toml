@@ -1,0 +1,133 @@
+[[weenie]]
+class = 43063
+class_name = "ace43063-peda"
+type = "Creature"
+last_modified = "2022-08-22 03:09:27"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/Filling_in_the_Blanks)" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 31
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+Level = 150
+PhysicsState = 6292504
+RadarBlipColor = 8
+Gender = 2
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+HeritageGroup = 3
+
+[weenie.bool]
+Stuck = true
+AllowGive = true
+Attackable = false
+
+[weenie.float]
+UseRadius = 3.0
+
+[weenie.string]
+Name = "Peda"
+Template = "Olthoi War Wand Crafter"
+
+[weenie.did]
+Setup = 0x0200004E
+MotionTable = 0x09000001
+SoundTable = 0x20000002
+PaletteBase = 0x0400007E
+Icon = 0x06001036
+
+[weenie.attribute]
+Strength = { init_level = 155 }
+Endurance = { init_level = 75 }
+Quickness = { init_level = 170 }
+Coordination = { init_level = 190 }
+Focus = { init_level = 80 }
+Self = { init_level = 80 }
+
+[weenie.vital]
+MaxHealth = { init_level = 51, current_level = 88 }
+MaxStamina = { init_level = 50, current_level = 125 }
+MaxMana = { init_level = 50, current_level = 130 }
+
+[weenie.skill]
+MeleeDefense = { sac = 3, init_level = 500 }
+MissileDefense = { sac = 3, init_level = 500 }
+LifeMagic = { sac = 3, init_level = 500 }
+WarMagic = { sac = 3, init_level = 500 }
+TwoHandedCombat = { sac = 3, init_level = 500 }
+UnarmedCombat = { sac = 3, init_level = 500 }
+Bow = { sac = 3, init_level = 500 }
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 43043
+stack_size = 1
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 5850
+stack_size = 1
+palette = 2
+shade = 0.0139
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 35890
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 0.2
+extent = 1.0
+message = "Here is your olthoi-slaying casting device, as promised."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+delay = 0.2
+extent = 1.0
+destination_type = 1
+weenie_class_id = 43043
+stack_size = 1
+palette = 0
+shade = 1.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+delay = 0.2
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 0.2
+extent = 1.0
+message = "Hello young one, an auspicious day to you."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 0.2
+extent = 1.0
+message = "Peda is the agnomen I am often referred to. I did not think these rabble possessed the schooling to know a word so seldom used in order to make a nickname such as mine. Enough about my own personage, The Queen sent me to this wretched place to commence a study upon these aberrant olthoi while these ruffians are busy killing them."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+delay = 0.2
+extent = 1.0
+message = "A most potent energy flows through these bugs. So far my studies have led to the discovery of a process where I can create a casting device which has proven most efficacious in disabling olthoi. This device uses a thaumaturgic process enabling the energy to.... I apologize I have a tendency to expatiate a subject beyond the interests of my listeners."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 4
+delay = 0.2
+extent = 1.0
+message = "Wintermaine has been tasked with aiding my research. Bring me a symbol of services rendered to him and I shall create one of these wonderous casting device that you may use to destroy olthoi."

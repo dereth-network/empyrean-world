@@ -1,0 +1,41 @@
+[[weenie]]
+class = 29295
+remove_fields = ["bool.DestroyOnSell", "int.ValidLocations"]
+class_name = "gemaugmentationblank"
+type = "Generic"
+last_modified = "2021-11-01 00:00:00"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page; February 2005's database holds it unused (https://wiki.dereth.network/wiki/Throne_of_Destiny_(expansion))" }
+
+[weenie.int]
+ItemType = 128
+EncumbranceVal = 50
+Mass = 10
+ItemUseable = 1
+Value = 0
+Bonded = 1
+PhysicsState = 1044
+Attuned = 1
+
+[weenie.bool]
+Inscribable = true
+IsSellable = false
+
+[weenie.string]
+Name = "Blank Augmentation Gem"
+LongDesc = "An uninscribed Augmentation Gem. Hand this item to an Augmentation Trainer in exchange for an inscribed Augmentation Gem."
+Quest = "AugmentationBlankGemAcquired"
+
+[weenie.did]
+Setup = 0x02000179
+SoundTable = 0x20000014
+Icon = 0x06005A8B
+PhysicsEffectTable = 0x3400002B
+
+[[weenie.emote]]
+category = "PickUp"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+extent = 1.0
+message = "AugmentationProvingGroundAccess"

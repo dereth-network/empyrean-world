@@ -1,0 +1,196 @@
+[[weenie]]
+class = 33238
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "set again as what its lists name comes" }
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "HarbingerProdigal"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "HarbingerProdigal"
+
+[[weenie.emote.action]]
+type = "InqYesNo"
+extent = 1.0
+message = "InqYesNo"
+test_string = "Do you wish to return to the Harbinger's Lair"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "HarbingerEmpowered"
+
+[[weenie.emote.action]]
+type = "InqYesNo"
+extent = 1.0
+message = "InqYesNo_2"
+test_string = "Do you wish to return to the Harbinger's Lair"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "HarbingerEssenceless"
+
+[[weenie.emote.action]]
+type = "InqYesNo"
+extent = 1.0
+message = "InqYesNo_3"
+test_string = "Do you wish to return to the Harbinger's Lair"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "EnterHarbingerIssk"
+
+[[weenie.emote.action]]
+type = "InqEvent"
+extent = 1.0
+message = "WeakenedHarbingerPortal"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "HarbingerProdigal"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "HarbingerEmpowered"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "HarbingerEmpowered"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "HarbingerEssenceless"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "HarbingerEssenceless"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "NormalOperation"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "EnterHarbingerIssk"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You must complete a quest to interact with this portal."
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "InqYesNo"
+
+[[weenie.emote.action]]
+type = "CastSpellInstant"
+delay = 0.1
+extent = 1.0
+spell_id = 4176
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "InqYesNo_2"
+
+[[weenie.emote.action]]
+type = "CastSpellInstant"
+delay = 0.1
+extent = 1.0
+spell_id = 3925
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "InqYesNo_3"
+
+[[weenie.emote.action]]
+type = "CastSpellInstant"
+delay = 0.1
+extent = 1.0
+spell_id = 3921
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "InqYesNo"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "NormalOperation"
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "InqYesNo_2"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "NormalOperation"
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "InqYesNo_3"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "NormalOperation"
+
+[[weenie.emote]]
+category = "EventSuccess"
+probability = 1.0
+quest = "WeakenedHarbingerPortal"
+
+[[weenie.emote.action]]
+type = "TeleportTarget"
+extent = 1.0
+obj_cell_id = 0x64470240
+origin_x = 49.914
+origin_y = -66.38
+origin_z = 0.005
+angles_w = 1.0
+angles_x = 0.0
+angles_y = 0.0
+angles_z = 0.0
+
+[[weenie.emote]]
+category = "EventFailure"
+probability = 1.0
+quest = "WeakenedHarbingerPortal"
+
+[[weenie.emote.action]]
+type = "CastSpellInstant"
+delay = 0.1
+extent = 1.0
+spell_id = 3923
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "NormalOperation"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "EnterHarbingerIssk"

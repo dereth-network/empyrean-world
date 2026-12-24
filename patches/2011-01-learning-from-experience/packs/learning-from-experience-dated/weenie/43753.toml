@@ -1,0 +1,455 @@
+[[weenie]]
+class = 43753
+class_name = "ace43753-mayortrenlach"
+type = "Creature"
+last_modified = "2022-12-04 19:04:52"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/Learning_From_Experience)" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 31
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+Level = 275
+PhysicsState = 6292504
+RadarBlipColor = 8
+Gender = 1
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+HeritageGroup = 1
+
+[weenie.bool]
+Stuck = true
+AllowGive = true
+Attackable = false
+
+[weenie.float]
+HeartbeatInterval = 5.0
+HeartbeatTimestamp = 0.0
+HealthRate = 2.0
+StaminaRate = 5.0
+ManaRate = 1.0
+ArmorModVsSlash = 0.9
+ArmorModVsPierce = 1.0
+ArmorModVsBludgeon = 1.1
+ArmorModVsCold = 0.4
+ArmorModVsFire = 0.4
+ArmorModVsAcid = 1.0
+ArmorModVsElectric = 0.6
+VisualAwarenessRange = 12.0
+UseRadius = 3.0
+ResistSlash = 0.67
+ResistPierce = 0.67
+ResistBludgeon = 0.67
+ResistFire = 0.67
+ResistCold = 0.67
+ResistAcid = 0.67
+ResistElectric = 0.67
+ResistHealthBoost = 1.0
+ResistStaminaDrain = 1.0
+ResistStaminaBoost = 1.0
+ResistManaDrain = 1.0
+ResistManaBoost = 1.0
+ObviousRadarRange = 10.0
+FocusedProbability = 0.5
+ResistHealthDrain = 1.0
+
+[weenie.string]
+Name = "Mayor Trenlach"
+Template = "Survivor"
+
+[weenie.did]
+Setup = 0x02000001
+MotionTable = 0x09000001
+SoundTable = 0x20000001
+PaletteBase = 0x0400007E
+Icon = 0x06001036
+PhysicsEffectTable = 0x34000004
+
+[weenie.attribute]
+Strength = { init_level = 290 }
+Endurance = { init_level = 200 }
+Quickness = { init_level = 290 }
+Coordination = { init_level = 290 }
+Focus = { init_level = 260 }
+Self = { init_level = 200 }
+
+[weenie.vital]
+MaxHealth = { init_level = 196, current_level = 296 }
+MaxStamina = { init_level = 196, current_level = 396 }
+MaxMana = { init_level = 196, current_level = 396 }
+
+[weenie.skill]
+Dagger = { sac = 3, init_level = 81 }
+MeleeDefense = { sac = 3, init_level = 154 }
+MissileDefense = { sac = 3, init_level = 238 }
+MagicDefense = { sac = 3, init_level = 174 }
+Deception = { sac = 3, init_level = 150 }
+Run = { sac = 3, init_level = 20 }
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 21150
+stack_size = 1
+palette = 39
+shade = 0.5
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 21155
+stack_size = 1
+palette = 39
+shade = 0.5
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 21159
+stack_size = 1
+palette = 39
+shade = 0.5
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 21154
+stack_size = 1
+palette = 39
+shade = 0.5
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 21152
+stack_size = 1
+palette = 39
+shade = 0.5
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 21157
+stack_size = 1
+palette = 39
+shade = 0.5
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 21151
+stack_size = 1
+palette = 39
+shade = 0.5
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 21153
+stack_size = 1
+palette = 39
+shade = 0.5
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 35887
+stack_size = 1
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 127
+stack_size = 1
+palette = 88
+shade = 0.4
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 130
+stack_size = 1
+palette = 88
+shade = 0.4
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 35916
+stack_size = 1
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 81070
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+order = 1
+extent = 1.0
+message = "Level_150-999"
+min = 150
+max = 999
+stat = 25
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 81071
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqInt64Stat"
+order = 1
+extent = 1.0
+message = "MaximumLuminance_0-0"
+min_64 = 0
+max_64 = 0
+stat = 7
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 81072
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+order = 1
+extent = 1.0
+message = "Level_200-999"
+min = 200
+max = 999
+stat = 25
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "Greetings, I am Mayor Trenlach. Welcome to our town, or what's left of it."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+extent = 1.0
+message = "I am rewarding those who prove themselves to the good Olthoi Hunter here, in order to promote the extinction of the local olthoi."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 4
+extent = 1.0
+message = "If you give me one of his tokens as proof of your assitsance, I'll be glad to reward you."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "OlthoiTokenKey"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+delay = 1.0
+extent = 1.0
+message = "You must wait %tqt before turning in this token again."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 81070
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "OlthoiTokenLum"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+delay = 1.0
+extent = 1.0
+message = "You must wait %tqt before turning in this token again."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 81071
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "OlthoiTokenExp"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+delay = 1.0
+extent = 1.0
+message = "You must wait %tqt before turning in this token again."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 81072
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "OlthoiTokenKey"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Thank you."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 38918
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 2
+extent = 1.0
+message = "OlthoiTokenKey"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "OlthoiTokenLum"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Thank you."
+
+[[weenie.emote.action]]
+type = "AwardLuminance"
+order = 1
+extent = 1.0
+amount_64 = 15000
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 2
+extent = 1.0
+message = "OlthoiTokenLum"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "OlthoiTokenExp"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Thank you."
+
+[[weenie.emote.action]]
+type = "AwardLevelProportionalXP"
+order = 1
+extent = 1.0
+min_64 = 0
+max_64 = 0
+display = false
+percent = 0.25
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 2
+extent = 1.0
+message = "OlthoiTokenExp"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "Level_150-999"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "OlthoiTokenKey"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "MaximumLuminance_0-0"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You must be able to gain Luminance for me to reward you."
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "Level_200-999"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "OlthoiTokenExp"
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "Level_150-999"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You are not powerful enough for me to reward you."
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "MaximumLuminance_0-0"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "OlthoiTokenLum"
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "Level_200-999"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You are not powerful enough for me to reward you."

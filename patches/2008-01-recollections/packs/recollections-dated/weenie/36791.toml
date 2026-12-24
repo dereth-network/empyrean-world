@@ -1,0 +1,100 @@
+[[weenie]]
+class = 36791
+class_name = "ace36791-elysastrathelar"
+type = "Creature"
+last_modified = "2025-06-22 19:05:31"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "by id: class id between classes named in 2008-01-recollections" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 31
+PaletteTemplate = 14
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 1
+Level = 62
+PhysicsState = 2098196
+RadarBlipColor = 8
+Gender = 2
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+HeritageGroup = 1
+
+[weenie.bool]
+Stuck = true
+Attackable = false
+
+[weenie.float]
+Shade = 1.0
+Translucency = 0.5
+
+[weenie.string]
+Name = "Elysa Strathelar"
+Template = "Rebel Aluvian"
+
+[weenie.did]
+Setup = 0x0200004E
+MotionTable = 0x09000001
+SoundTable = 0x20000002
+PaletteBase = 0x0400007E
+ClothingBase = 0x10000713
+Icon = 0x06001036
+PhysicsEffectTable = 0x34000004
+
+[weenie.attribute]
+Strength = { init_level = 90 }
+Endurance = { init_level = 100 }
+Quickness = { init_level = 220 }
+Coordination = { init_level = 190 }
+Focus = { init_level = 150 }
+Self = { init_level = 150 }
+
+[weenie.vital]
+MaxHealth = { init_level = 180, current_level = 230 }
+MaxStamina = { init_level = 150, current_level = 250 }
+MaxMana = { init_level = 80, current_level = 230 }
+
+[weenie.skill]
+Deception = { sac = 2, init_level = 100 }
+
+[[weenie.emote]]
+category = "Generation"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "Say"
+delay = 5.0
+extent = 25.0
+message = "Where is the key..."
+
+[[weenie.emote.action]]
+type = "Say"
+order = 1
+delay = 5.0
+extent = 25.0
+message = "Nonsense...I will not believe that this place is uninhabited."
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 2
+extent = 1.0
+motion = 0x13000079
+
+[[weenie.emote.action]]
+type = "Say"
+order = 3
+delay = 5.0
+extent = 25.0
+message = "Whoever's in there - open up! I won't go away! You must listen to us, of the plight of our people! We were summoned here by strange portals, an unknown magic we have never seen be-"
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 4
+extent = 1.0
+motion = 0x100000A1
+
+[[weenie.emote.action]]
+type = "DeleteSelf"
+order = 5
+delay = 0.5
+extent = 1.0

@@ -1,0 +1,96 @@
+[[weenie]]
+class = 34947
+class_name = "ace34947-rock"
+type = "Creature"
+last_modified = "2024-05-26 19:09:10"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "by id: class id between classes named in 2007-02-rekindling-the-light" }
+
+[weenie.int]
+ItemType = 16
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+PhysicsState = 6292504
+RadarBlipColor = 3
+
+[weenie.bool]
+Stuck = true
+Attackable = false
+AiImmobile = true
+DontTurnOrMoveWhenGiving = true
+NpcLooksLikeObject = true
+
+[weenie.float]
+DefaultScale = 1.2
+UseRadius = 3.0
+
+[weenie.string]
+Name = "Rock"
+
+[weenie.did]
+Setup = 0x020016A0
+MotionTable = 0x090000CB
+SoundTable = 0x2000008C
+Icon = 0x06002CEE
+PhysicsEffectTable = 0x3400002A
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "BurunLiberator_Start"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "BurunLiberator_Start"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "This must be the rock that Tmauruk told you about! You move it aside and swiftly enter the passage behind. The rock rolls back into place behind you."
+
+[[weenie.emote.action]]
+type = "CastSpellInstant"
+order = 1
+extent = 1.0
+spell_id = 4064
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "BurunLiberator_Repeat"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "This must be the rock that Tmauruk told you about! You move it aside and swiftly enter the passage behind. The rock rolls back into place behind you."
+
+[[weenie.emote.action]]
+type = "CastSpellInstant"
+order = 1
+extent = 1.0
+spell_id = 4064
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "BurunLiberator_Start"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "BurunLiberator_Repeat"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "BurunLiberator_Repeat"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You examine the rock but find nothing out of the ordinary."

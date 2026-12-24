@@ -1,0 +1,205 @@
+[[weenie]]
+class = 51604
+class_name = "ace51604-rynthidcrystalaccessdevice"
+type = "Creature"
+last_modified = "2022-08-22 03:09:27"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "by id: class id between classes named in 2013-07-feelings-of-dread" }
+
+[weenie.int]
+ItemType = 16
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+PhysicsState = 1032
+RadarBlipColor = 8
+ShowableOnRadar = 4
+
+[weenie.bool]
+Stuck = true
+Attackable = false
+AiImmobile = true
+DontTurnOrMoveWhenGiving = true
+NpcLooksLikeObject = true
+
+[weenie.float]
+DefaultScale = 2.0
+UseRadius = 2.0
+Translucency = 0.5
+
+[weenie.string]
+Name = "Rynthid Crystal Access Device"
+
+[weenie.did]
+Setup = 0x02001521
+MotionTable = 0x090000CB
+SoundTable = 0x20000014
+Icon = 0x06001227
+PhysicsEffectTable = 0x34000029
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 51600
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "TakeAll"
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 51601
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "TakeAll"
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 51602
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "TakeAll"
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "VisitorsGotAccess_0713"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "VisitorsGotAccess_0713"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "A bright light burns your eyes and blinds you momentarily."
+
+[[weenie.emote.action]]
+type = "CastSpellInstant"
+order = 1
+extent = 1.0
+spell_id = 6149
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "VisitorsGotAccess_0713"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "The device remains inactive."
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "OwnsItem-51600"
+
+[[weenie.emote.action]]
+type = "InqOwnsItems"
+extent = 1.0
+message = "OwnsItem-51601"
+destination_type = 0
+weenie_class_id = 51601
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "OwnsItem-51601"
+
+[[weenie.emote.action]]
+type = "InqOwnsItems"
+extent = 1.0
+message = "OwnsItem-51602"
+destination_type = 0
+weenie_class_id = 51602
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "OwnsItem-51602"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "A bright light burns your eyes and blinds you momentarily."
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 1
+extent = 1.0
+message = "VisitorsGotAccess_0713"
+
+[[weenie.emote.action]]
+type = "TakeItems"
+order = 2
+extent = 1.0
+destination_type = 0
+weenie_class_id = 51600
+stack_size = -1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "TakeItems"
+order = 3
+extent = 1.0
+destination_type = 0
+weenie_class_id = 51601
+stack_size = -1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "TakeItems"
+order = 4
+extent = 1.0
+destination_type = 0
+weenie_class_id = 51602
+stack_size = -1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "CastSpellInstant"
+order = 5
+extent = 1.0
+spell_id = 6149
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "TakeAll"
+
+[[weenie.emote.action]]
+type = "InqOwnsItems"
+extent = 1.0
+message = "OwnsItem-51600"
+destination_type = 0
+weenie_class_id = 51600
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false

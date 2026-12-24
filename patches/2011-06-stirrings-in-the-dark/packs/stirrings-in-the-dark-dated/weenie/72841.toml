@@ -1,0 +1,112 @@
+[[weenie]]
+class = 72841
+class_name = "ace72841-gatekeeper"
+type = "Creature"
+last_modified = "2023-05-15 03:25:02"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/Stirrings_in_the_Dark)" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 22
+PaletteTemplate = 39
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+Level = 600
+PhysicsState = 6292504
+RadarBlipColor = 8
+Active = 1
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+
+[weenie.bool]
+Stuck = true
+Attackable = false
+
+[weenie.float]
+DefaultScale = 1.3
+UseRadius = 3.0
+
+[weenie.string]
+Name = "Gatekeeper"
+
+[weenie.did]
+Setup = 0x0200071B
+MotionTable = 0x09000093
+SoundTable = 0x20000002
+PaletteBase = 0x0400007E
+ClothingBase = 0x1000019F
+Icon = 0x06001BBE
+
+[weenie.iid]
+ActivationTarget = 0x7575E009
+
+[weenie.attribute]
+Strength = { init_level = 600 }
+Endurance = { init_level = 620 }
+Quickness = { init_level = 400 }
+Coordination = { init_level = 300 }
+Focus = { init_level = 400 }
+Self = { init_level = 400 }
+
+[weenie.vital]
+MaxHealth = { init_level = 19690, current_level = 20000 }
+MaxStamina = { init_level = 4380, current_level = 5000 }
+MaxMana = { init_level = 2600, current_level = 3000 }
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "You may pass through the gate."
+
+[[weenie.emote.action]]
+type = "Turn"
+order = 3
+extent = 1.0
+origin_x = 0.0
+origin_y = 0.0
+origin_z = 0.0
+angles_w = 0.978148
+angles_x = 0.0
+angles_y = 0.0
+angles_z = -0.207912
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 4
+extent = 1.0
+motion = 0x13000083
+
+[[weenie.emote.action]]
+type = "Activate"
+order = 5
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Turn"
+order = 6
+delay = 2.0
+extent = 1.0
+origin_x = 0.0
+origin_y = 0.0
+origin_z = 0.0
+angles_w = 0.829038
+angles_x = 0.0
+angles_y = 0.0
+angles_z = -0.559193

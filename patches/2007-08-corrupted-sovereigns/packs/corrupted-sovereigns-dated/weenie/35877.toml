@@ -1,0 +1,178 @@
+[[weenie]]
+class = 35877
+class_name = "ace35877-paradoxtouchedolthoisentinel"
+type = "Creature"
+last_modified = "2024-07-15 02:34:18"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/Corrupted_Sovereigns)" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 92
+PaletteTemplate = 39
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 1
+Level = 265
+TargetingTactic = 13
+PhysicsState = 1032
+ShowableOnRadar = 4
+XpOverride = 2500000
+
+[weenie.bool]
+Stuck = true
+IgnoreMagicResist = true
+
+[weenie.float]
+HeartbeatInterval = 5.0
+HeartbeatTimestamp = 0.0
+HealthRate = 50.0
+StaminaRate = 24.0
+ManaRate = 12.0
+ArmorModVsSlash = 1.2
+ArmorModVsPierce = 1.2
+ArmorModVsBludgeon = 1.2
+ArmorModVsCold = 1.0
+ArmorModVsFire = 1.0
+ArmorModVsAcid = 1.0
+ArmorModVsElectric = 1.0
+VisualAwarenessRange = 24.0
+PowerupTime = 1.0
+ChargeSpeed = 1.0
+ResistSlash = 0.6
+ResistPierce = 0.65
+ResistBludgeon = 0.7
+ResistFire = 0.35
+ResistCold = 0.35
+ResistAcid = 0.35
+ResistElectric = 0.35
+PhysicsScriptIntensity = 1.0
+ObviousRadarRange = 10.0
+ResistHealthDrain = 1.0
+IgnoreShield = 1.0
+
+[weenie.string]
+Name = "Paradox-touched Olthoi Sentinel"
+
+[weenie.did]
+Setup = 0x0200170A
+MotionTable = 0x09000135
+SoundTable = 0x200000A1
+CombatTable = 0x30000039
+PaletteBase = 0x04001606
+ClothingBase = 0x100004C7
+Icon = 0x06002D3E
+ActivationAnimation = 0x00000056
+PhysicsEffectTable = 0x340000A8
+PhysicsScript = 0x00000056
+DeathTreasureType = 0x0000001A
+
+[weenie.attribute]
+Strength = { init_level = 400 }
+Endurance = { init_level = 500 }
+Quickness = { init_level = 500 }
+Coordination = { init_level = 350 }
+Focus = { init_level = 490 }
+Self = { init_level = 490 }
+
+[weenie.vital]
+MaxHealth = { init_level = 20000, current_level = 20250 }
+MaxStamina = { init_level = 5000, current_level = 5500 }
+MaxMana = { init_level = 5000, current_level = 5490 }
+
+[weenie.skill]
+MeleeDefense = { sac = 2, init_level = 460 }
+MissileDefense = { sac = 2, init_level = 420 }
+MagicDefense = { sac = 2, init_level = 380 }
+UnarmedCombat = { sac = 2, init_level = 445 }
+
+[weenie.body_part]
+Head = { d_type = 2, d_val = 450, base_armor = 450, armor_vs_slash = 540, armor_vs_pierce = 540, armor_vs_bludgeon = 540, armor_vs_cold = 450, armor_vs_fire = 450, armor_vs_acid = 450, armor_vs_electric = 450, bh = 1, hlf = 0.1, hrf = 0.1, hlb = 0.1, hrb = 0.1 }
+Torso = { d_type = 4, d_val = 450, base_armor = 450, armor_vs_slash = 540, armor_vs_pierce = 540, armor_vs_bludgeon = 540, armor_vs_cold = 450, armor_vs_fire = 450, armor_vs_acid = 450, armor_vs_electric = 450, bh = 2, hlf = 0.45, mlf = 0.4, llf = 0.45, hrf = 0.45, mrf = 0.4, lrf = 0.45, hlb = 0.45, mlb = 0.4, llb = 0.45, hrb = 0.45, mrb = 0.4, lrb = 0.45 }
+Arm = { d_type = 2, d_val = 450, d_var = 0.5, base_armor = 450, armor_vs_slash = 540, armor_vs_pierce = 540, armor_vs_bludgeon = 540, armor_vs_cold = 450, armor_vs_fire = 450, armor_vs_acid = 450, armor_vs_electric = 450, bh = 2, mlf = 0.2, llf = 0.1, mrf = 0.2, lrf = 0.1, mlb = 0.2, llb = 0.1, mrb = 0.2, lrb = 0.1 }
+Leg = { d_type = 2, d_val = 450, d_var = 0.75, base_armor = 450, armor_vs_slash = 540, armor_vs_pierce = 540, armor_vs_bludgeon = 540, armor_vs_cold = 450, armor_vs_fire = 450, armor_vs_acid = 450, armor_vs_electric = 450, bh = 3, mlf = 0.2, llf = 0.45, mrf = 0.2, lrf = 0.45, mlb = 0.2, llb = 0.45, mrb = 0.2, lrb = 0.45 }
+Claw = { d_type = 1, d_val = 450, d_var = 0.75, base_armor = 450, armor_vs_slash = 540, armor_vs_pierce = 540, armor_vs_bludgeon = 540, armor_vs_cold = 450, armor_vs_fire = 450, armor_vs_acid = 450, armor_vs_electric = 450, bh = 2, hlf = 0.45, mlf = 0.2, hrf = 0.45, mrf = 0.2, hlb = 0.45, mlb = 0.2, hrb = 0.45, mrb = 0.2 }
+Breath = { d_type = 32, d_val = 400, d_var = 0.5, base_armor = 450, armor_vs_slash = 540, armor_vs_pierce = 540, armor_vs_bludgeon = 540, armor_vs_cold = 450, armor_vs_fire = 450, armor_vs_acid = 450, armor_vs_electric = 450, hlf = 0.45, mlf = 0.2, hrf = 0.45, mrf = 0.2, hlb = 0.45, mlb = 0.2, hrb = 0.45, mrb = 0.2 }
+
+[[weenie.create_list]]
+destination_type = 9
+weenie_class_id = 35876
+stack_size = 1
+shade = 0.95
+
+[[weenie.create_list]]
+destination_type = 9
+stack_size = 1
+shade = 0.05
+
+[[weenie.create_list]]
+destination_type = 9
+stack_size = 1
+shade = 0.8
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.25
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000051
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.7
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "CrossedRoad@16"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "CrossedRoad@16"
+
+[[weenie.emote.action]]
+type = "Move"
+delay = 10.0
+extent = 0.5
+origin_x = 0.0
+origin_y = 40.0
+origin_z = 0.0
+angles_w = 1.0
+angles_x = 0.0
+angles_y = 0.0
+angles_z = 0.0
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 1
+extent = 1.0
+message = "CrossedRoad"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "CrossedRoad@16"
+
+[[weenie.emote.action]]
+type = "Move"
+delay = 10.0
+extent = 0.5
+origin_x = 0.0
+origin_y = 0.0
+origin_z = 0.0
+angles_w = 0.0
+angles_x = 0.0
+angles_y = 0.0
+angles_z = 1.0
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 1
+extent = 1.0
+message = "CrossedRoad"

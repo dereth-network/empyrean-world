@@ -1,0 +1,100 @@
+[[weenie]]
+class = 33836
+class_name = "ace33836-trapdoor"
+type = "Creature"
+last_modified = "2021-11-01 00:00:00"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "by id: class id between classes named in 2006-08-shattering-the-dark" }
+
+[weenie.int]
+ItemType = 16
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+PhysicsState = 6292504
+RadarBlipColor = 3
+
+[weenie.bool]
+Stuck = true
+Attackable = false
+
+[weenie.float]
+DefaultScale = 1.5
+UseRadius = 2.5
+
+[weenie.string]
+Name = "Trap Door"
+
+[weenie.did]
+Setup = 0x02000BE6
+MotionTable = 0x090000CF
+SoundTable = 0x20000023
+Icon = 0x060023D4
+PhysicsEffectTable = 0x34000005
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "SawatoExtortionGotAccess0806"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "SawatoExtortionGotAccess0806"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "KillTaskSawatoBandit@KillTaskInProgress"
+min = 1
+max = 9999
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "KillTaskSawatoBandit@KillTaskInProgress"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "Portal"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "KillTaskSawatoBandit@KillTaskInProgress"
+
+[[weenie.emote.action]]
+type = "SetQuestCompletions"
+extent = 1.0
+message = "KillTaskSawatoBandit"
+amount = 0
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 1
+extent = 1.0
+message = "Portal"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "SawatoExtortionGotAccess0806"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You hear the Unfriendly Barkeeper yell out, \"Hey, what are you doing back there!\"."
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "Portal"
+
+[[weenie.emote.action]]
+type = "CastSpellInstant"
+extent = 1.0
+spell_id = 3968

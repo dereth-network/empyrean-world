@@ -1,0 +1,107 @@
+[[weenie]]
+class = 33804
+class_name = "ace33804-smallfledglingmukkir"
+type = "Creature"
+last_modified = "2022-12-04 19:04:52"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/Shattering_the_Dark)" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 89
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 1
+Level = 30
+ArmorType = 0
+CombatMode = 2
+TargetingTactic = 13
+PhysicsState = 1032
+ShowableOnRadar = 2
+XpOverride = 5000
+
+[weenie.bool]
+Stuck = true
+ReportCollisions = true
+GravityStatus = true
+Attackable = true
+
+[weenie.float]
+HealthRate = 0.5
+StaminaRate = 1.0
+ManaRate = 1.0
+ArmorModVsSlash = 0.8
+ArmorModVsPierce = 0.7
+ArmorModVsBludgeon = 0.7
+ArmorModVsCold = 1.1
+ArmorModVsFire = 1.0
+ArmorModVsAcid = 1.0
+ArmorModVsElectric = 1.0
+VisualAwarenessRange = 17.0
+PowerupTime = 0.5
+ChargeSpeed = 1.0
+DefaultScale = 0.75
+ResistSlash = 0.8
+ResistPierce = 0.9
+ResistBludgeon = 0.9
+ResistFire = 0.8
+ResistCold = 0.5
+ResistAcid = 0.8
+ResistElectric = 0.8
+ResistHealthBoost = 1.0
+ResistStaminaDrain = 1.0
+ResistStaminaBoost = 1.0
+ResistManaDrain = 1.0
+ResistManaBoost = 1.0
+PhysicsScriptIntensity = 1.0
+ObviousRadarRange = 10.0
+FocusedProbability = 0.6
+
+[weenie.string]
+Name = "Small Fledgling Mukkir"
+KillQuest = "killtasksmallfledglingmukkir0806"
+
+[weenie.did]
+Setup = 0x020014BD
+MotionTable = 0x09000194
+SoundTable = 0x200000C3
+CombatTable = 0x3000003F
+PaletteBase = 0x04001EE3
+Icon = 0x0600629E
+ActivationAnimation = 0x00000055
+PhysicsEffectTable = 0x340000B9
+PhysicsScript = 0x00000055
+DeathTreasureType = 0x000001C3
+
+[weenie.attribute]
+Strength = { init_level = 145 }
+Endurance = { init_level = 135 }
+Quickness = { init_level = 105 }
+Coordination = { init_level = 105 }
+Focus = { init_level = 50 }
+Self = { init_level = 50 }
+
+[weenie.vital]
+MaxHealth = { init_level = 20, current_level = 88 }
+MaxStamina = { init_level = 130, current_level = 265 }
+MaxMana = { init_level = 40, current_level = 90 }
+
+[weenie.skill]
+MeleeDefense = { sac = 2, init_level = 80 }
+MissileDefense = { sac = 2, init_level = 98 }
+MagicDefense = { sac = 2, init_level = 136 }
+LifeMagic = { sac = 2, init_level = 35 }
+WarMagic = { sac = 2, init_level = 35 }
+UnarmedCombat = { sac = 2, init_level = 117 }
+
+[weenie.body_part]
+Head = { d_type = 1, d_val = 15, d_var = 0.75, base_armor = 100, armor_vs_slash = 80, armor_vs_pierce = 70, armor_vs_bludgeon = 70, armor_vs_cold = 110, armor_vs_fire = 100, armor_vs_acid = 100, armor_vs_electric = 100, bh = 1, hlf = 0.5, hrf = 0.5, hlb = 0.5, hrb = 0.5 }
+Hand = { d_type = 1, d_val = 15, d_var = 0.75, base_armor = 100, armor_vs_slash = 80, armor_vs_pierce = 70, armor_vs_bludgeon = 70, armor_vs_cold = 110, armor_vs_fire = 100, armor_vs_acid = 100, armor_vs_electric = 100, bh = 2, hlf = 0.15, mlf = 0.2, hrf = 0.15, mrf = 0.2, hlb = 0.15, mlb = 0.2, hrb = 0.15, mrb = 0.2 }
+Torso = { d_type = 4, base_armor = 100, armor_vs_slash = 80, armor_vs_pierce = 70, armor_vs_bludgeon = 70, armor_vs_cold = 110, armor_vs_fire = 100, armor_vs_acid = 100, armor_vs_electric = 100, bh = 2, hlf = 0.2, mlf = 0.4, llf = 0.45, hrf = 0.2, mrf = 0.4, lrf = 0.45, hlb = 0.2, mlb = 0.4, llb = 0.45, hrb = 0.2, mrb = 0.4, lrb = 0.45 }
+Arm = { d_type = 1, base_armor = 100, armor_vs_slash = 80, armor_vs_pierce = 70, armor_vs_bludgeon = 70, armor_vs_cold = 110, armor_vs_fire = 100, armor_vs_acid = 100, armor_vs_electric = 100, bh = 2, hlf = 0.15, mlf = 0.2, llf = 0.1, hrf = 0.15, mrf = 0.2, lrf = 0.1, hlb = 0.15, mlb = 0.2, llb = 0.1, hrb = 0.15, mrb = 0.2, lrb = 0.1 }
+Leg = { d_type = 1, base_armor = 100, armor_vs_slash = 80, armor_vs_pierce = 70, armor_vs_bludgeon = 70, armor_vs_cold = 110, armor_vs_fire = 100, armor_vs_acid = 100, armor_vs_electric = 100, bh = 3, mlf = 0.2, llf = 0.45, mrf = 0.2, lrf = 0.45, mlb = 0.2, llb = 0.45, mrb = 0.2, lrb = 0.45 }
+Breath = { d_type = 8, d_val = 15, d_var = 0.5, bh = 3 }
+
+[weenie.spell_book]
+25 = 2.02
+28 = 2.02
+1127 = 2.02

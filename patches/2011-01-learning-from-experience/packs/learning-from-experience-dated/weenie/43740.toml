@@ -1,0 +1,582 @@
+[[weenie]]
+class = 43740
+class_name = "ace43740-hunter"
+type = "Creature"
+last_modified = "2026-03-26 05:59:29"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/Learning_From_Experience); rewards as its month had them, inferred from the quest pages" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 31
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+Level = 150
+PhysicsState = 6292504
+RadarBlipColor = 8
+Gender = 1
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+HeritageGroup = 1
+
+[weenie.bool]
+Stuck = true
+IgnoreCollisions = true
+ReportCollisions = true
+GravityStatus = true
+Attackable = false
+ReportCollisionsAsEnvironment = true
+AllowEdgeSlide = true
+
+[weenie.float]
+UseRadius = 3.0
+
+[weenie.string]
+Name = "Hunter"
+Template = "Snow Tusker Annihilator"
+
+[weenie.did]
+Setup = 0x02000001
+MotionTable = 0x09000001
+SoundTable = 0x20000001
+PaletteBase = 0x0400007E
+Icon = 0x06001036
+
+[weenie.attribute]
+Strength = { init_level = 255 }
+Endurance = { init_level = 220 }
+Quickness = { init_level = 240 }
+Coordination = { init_level = 240 }
+Focus = { init_level = 90 }
+Self = { init_level = 90 }
+
+[weenie.vital]
+MaxHealth = { init_level = 125, current_level = 235 }
+MaxStamina = { init_level = 110, current_level = 330 }
+MaxMana = { init_level = 55, current_level = 145 }
+
+[weenie.skill]
+MeleeDefense = { sac = 2, init_level = 2 }
+MissileDefense = { sac = 2, init_level = 2 }
+UnarmedCombat = { sac = 2, init_level = 2 }
+CreatureEnchantment = { sac = 2, init_level = 2 }
+
+[weenie.body_part]
+Head = { d_type = 4, bh = 1, hlf = 0.33, hrf = 0.33, hlb = 0.33, hrb = 0.33 }
+Chest = { d_type = 4, bh = 2, hlf = 0.44, mlf = 0.17, hrf = 0.44, mrf = 0.17, hlb = 0.44, mlb = 0.17, hrb = 0.44, mrb = 0.17 }
+Abdomen = { d_type = 4, bh = 3, mlf = 0.17, mrf = 0.17, mlb = 0.17, mrb = 0.17 }
+UpperArm = { d_type = 4, bh = 1, hlf = 0.23, mlf = 0.03, hrf = 0.23, mrf = 0.03, hlb = 0.23, mlb = 0.03, hrb = 0.23, mrb = 0.03 }
+LowerArm = { d_type = 4, bh = 2, mlf = 0.3, mrf = 0.3, mlb = 0.3, mrb = 0.3 }
+Hand = { d_type = 4, d_val = 2, d_var = 0.75, bh = 2, mlf = 0.2, mrf = 0.2, mlb = 0.2, mrb = 0.2 }
+UpperLeg = { d_type = 4, bh = 3, mlf = 0.13, llf = 0.18, mrf = 0.13, lrf = 0.18, mlb = 0.13, llb = 0.18, mrb = 0.13, lrb = 0.18 }
+LowerLeg = { d_type = 4, bh = 3, llf = 0.6, lrf = 0.6, llb = 0.6, lrb = 0.6 }
+Foot = { d_type = 4, d_val = 2, d_var = 0.75, bh = 3, llf = 0.22, lrf = 0.22, llb = 0.22, lrb = 0.22 }
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.085
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000051
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.1
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000052
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.15
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000053
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.2
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000054
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+order = 2
+extent = 1.0
+message = "Level_150-999"
+min = 150
+max = 999
+stat = 25
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "SnowTuskerKillTask"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Thank you again for your assistance. The Minions have been beaten back, but not for long. Return again soon."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+delay = 0.5
+extent = 1.0
+message = "You may complete this quest again in %tqt."
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 2
+extent = 1.0
+message = "Warriors"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "snowtuskerkillcount@KillTaskInProgress"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "snowtuskerkillcount@KillTaskCompleted"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "snowtuskerkillcount@KillTaskCompleted"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Well done! Their coats remind me of the creature know as a wolf back on Ispar."
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 1
+extent = 1.0
+message = "SnowTuskerKillTask"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 2
+extent = 1.0
+message = "snowtuskerkillcount"
+
+[[weenie.emote.action]]
+type = "AwardNoShareXP"
+order = 3
+extent = 1.0
+amount_64 = 65000000
+hero_xp_64 = 0
+
+[[weenie.emote.action]]
+type = "Give"
+order = 10
+extent = 1.0
+destination_type = 0
+weenie_class_id = 20630
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 11
+extent = 1.0
+message = "Warriors"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "SnowTuskerKillWarriorTask"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Thank you again for your assistance. The Warriors have been beaten back, but not for long. Return again soon."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+delay = 0.5
+extent = 1.0
+message = "You may complete this quest again in %tqt."
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 2
+extent = 1.0
+message = "Leaders"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "snowtuskerkillwarriorcount@KillTaskInProgress"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "snowtuskerkillwarriorcount@KillTaskCompleted"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "snowtuskerkillwarriorcount@KillTaskCompleted"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Fantastic job! Those mutated beasts need to be put down, every kill helps."
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 1
+extent = 1.0
+message = "SnowTuskerKillWarriorTask"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 2
+extent = 1.0
+message = "snowtuskerkillwarriorcount"
+
+[[weenie.emote.action]]
+type = "AwardNoShareXP"
+order = 3
+extent = 1.0
+amount_64 = 65000000
+hero_xp_64 = 0
+
+[[weenie.emote.action]]
+type = "Give"
+order = 10
+extent = 1.0
+destination_type = 0
+weenie_class_id = 20630
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 11
+extent = 1.0
+message = "Leaders"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "SnowTuskerKillLeaderTask"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Thank you again for your assistance. The Leaders have been beaten back, but not for long. Return again soon."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+delay = 0.5
+extent = 1.0
+message = "You may complete this quest again in %tqt."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "snowtuskerkillleadercount@KillTaskInProgress"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "snowtuskerkillleadercount@KillTaskCompleted"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "snowtuskerkillleadercount@KillTaskCompleted"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Amazing that you survived. Those tusks can spear a man all the way through."
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 1
+extent = 1.0
+message = "SnowTuskerKillLeaderTask"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 2
+extent = 1.0
+message = "snowtuskerkillleadercount"
+
+[[weenie.emote.action]]
+type = "AwardNoShareXP"
+order = 3
+extent = 1.0
+amount_64 = 80000000
+hero_xp_64 = 0
+
+[[weenie.emote.action]]
+type = "Give"
+order = 10
+extent = 1.0
+destination_type = 0
+weenie_class_id = 20630
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "SnowTuskerKillTask"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "snowtuskerkillcount@KillTaskInProgress"
+min = 1
+max = 2147483647
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "snowtuskerkillcount@KillTaskCompleted"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You've killed %tqc out of %tqm Snow Tuskers."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Once you've killed %tqm Snow Tuskers, I will reward you. Keep up the good work."
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 2
+extent = 1.0
+message = "Warriors"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "snowtuskerkillcount@KillTaskInProgress"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Those furry beasts must die! Mutated forms of another vile creature... and they have thumbs!! That is just plain unnatural."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Kill 20 Snow Tuskers and I will reward you for your efforts."
+
+[[weenie.emote.action]]
+type = "SetQuestCompletions"
+order = 2
+extent = 1.0
+message = "snowtuskerkillcount"
+amount = 0
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 3
+extent = 1.0
+message = "Warriors"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "SnowTuskerKillWarriorTask"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "snowtuskerkillwarriorcount@KillTaskInProgress"
+min = 1
+max = 2147483647
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "snowtuskerkillwarriorcount@KillTaskCompleted"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You've killed %tqc out of %tqm Snow Tusker Warriors."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Once you've killed %tqm Snow Tusker Warriors, I will reward you. Keep up the good work."
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 2
+extent = 1.0
+message = "Leaders"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "snowtuskerkillwarriorcount@KillTaskInProgress"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Kill 20 Snow Tusker Warriors and I will reward you for your efforts."
+
+[[weenie.emote.action]]
+type = "SetQuestCompletions"
+order = 1
+extent = 1.0
+message = "snowtuskerkillwarriorcount"
+amount = 0
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 2
+extent = 1.0
+message = "Leaders"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "SnowTuskerKillLeaderTask"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "snowtuskerkillleadercount@KillTaskInProgress"
+min = 1
+max = 2147483647
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "snowtuskerkillleadercount@KillTaskCompleted"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You've killed %tqc out of %tqm Snow Tusker Leaders."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Once you've killed %tqm Snow Tusker Leaders, I will reward you. Keep up the good work."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "snowtuskerkillleadercount@KillTaskInProgress"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Kill 10 Snow Tusker Leaders and I will reward you for your efforts."
+
+[[weenie.emote.action]]
+type = "SetQuestCompletions"
+order = 1
+extent = 1.0
+message = "snowtuskerkillleadercount"
+amount = 0
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "Level_150-999"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "SnowTuskerKillTask"
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "Level_150-999"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You do not meet the requirements to do this task, grow stronger and return."
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "Warriors"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "SnowTuskerKillWarriorTask"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "Leaders"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "SnowTuskerKillLeaderTask"
+
+[[weenie.create_list]]
+destination_type = 10
+weenie_class_id = 27178
+palette = 17
+shade = 1.0
+
+[[weenie.create_list]]
+destination_type = 10
+weenie_class_id = 29544
+palette = 21
+shade = 1.0

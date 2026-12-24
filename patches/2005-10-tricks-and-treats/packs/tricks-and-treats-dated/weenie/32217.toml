@@ -1,0 +1,700 @@
+[[weenie]]
+class = 32217
+class_name = "ace32217-qathalhaddash"
+type = "Creature"
+last_modified = "2022-08-22 03:09:27"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/Tricks_and_Treats)" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 31
+ItemsCapacity = -1
+ContainersCapacity = -1
+Mass = 120
+ItemUseable = 32
+Level = 100
+ArmorType = 0
+PhysicsState = 6292504
+RadarBlipColor = 8
+Gender = 1
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+HeritageGroup = 2
+
+[weenie.bool]
+Stuck = true
+AllowGive = true
+ReportCollisions = true
+Ethereal = false
+Attackable = false
+ReportCollisionsAsEnvironment = true
+AllowEdgeSlide = true
+AiImmobile = true
+
+[weenie.float]
+UseRadius = 3.0
+
+[weenie.string]
+Name = "Qath al-Haddash"
+Template = "Rogue Scholar"
+
+[weenie.did]
+Setup = 0x02000001
+MotionTable = 0x09000001
+SoundTable = 0x20000001
+CombatTable = 0x30000000
+Icon = 0x06001036
+
+[weenie.attribute]
+Strength = { init_level = 200 }
+Endurance = { init_level = 250 }
+Quickness = { init_level = 290 }
+Coordination = { init_level = 320 }
+Focus = { init_level = 350 }
+Self = { init_level = 350 }
+
+[weenie.vital]
+MaxHealth = { current_level = 125 }
+MaxStamina = { current_level = 250 }
+MaxMana = { current_level = 350 }
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 130
+palette = 9
+shade = 0.8
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 127
+palette = 9
+shade = 0.8
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 133
+palette = 17
+shade = 0.25
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 25557
+palette = 39
+shade = 1.0
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 70271
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "TakeItems"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 70271
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "Useful information, this. Confirms some of my suspicions, and discredits some theories. I thank you. You may find this entertaining... it is a spellcasting orb crafted in the shape of what we believe these \"Mukkir\" to look like, with some useful enchantments on it. You may also be curious to see a translation of the notes..."
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 3
+extent = 1.0
+message = "FacesMukkirComplete1005"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 4
+extent = 1.0
+message = "FacesMukkirNotes1005"
+
+[[weenie.emote.action]]
+type = "AwardLevelProportionalXP"
+order = 5
+extent = 1.0
+min_64 = 0
+max_64 = 13000000
+display = false
+percent = 1.33
+
+[[weenie.emote.action]]
+type = "Give"
+order = 6
+extent = 1.0
+destination_type = 0
+weenie_class_id = 32260
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Give"
+order = 7
+extent = 1.0
+destination_type = 0
+weenie_class_id = 70274
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "InqQuestBitsOn"
+order = 8
+extent = 1.0
+message = "50to11BrokerContractsB@low"
+amount = 1024
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 70259
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "TakeItems"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 70259
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "Useful information, this. Confirms some of my suspicions, and discredits some theories. I thank you. You may find this entertaining... it is a spellcasting orb crafted in the shape of what we believe these \"Mukkir\" to look like, with some useful enchantments on it. You may also be curious to see a translation of the notes..."
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 3
+extent = 1.0
+message = "FacesMukkirComplete1005"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 4
+extent = 1.0
+message = "FacesMukkirNotes1005"
+
+[[weenie.emote.action]]
+type = "AwardLevelProportionalXP"
+order = 5
+extent = 1.0
+min_64 = 14000000
+max_64 = 30000000
+display = false
+percent = 1.15
+
+[[weenie.emote.action]]
+type = "Give"
+order = 6
+extent = 1.0
+destination_type = 0
+weenie_class_id = 32261
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Give"
+order = 7
+extent = 1.0
+destination_type = 0
+weenie_class_id = 20630
+stack_size = 2
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Give"
+order = 8
+extent = 1.0
+destination_type = 0
+weenie_class_id = 70272
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "InqQuestBitsOn"
+order = 9
+extent = 1.0
+message = "50to11BrokerContractsB@mid"
+amount = 2048
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 70273
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "TakeItems"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 70273
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "Useful information, this. Confirms some of my suspicions, and discredits some theories. I thank you. You may find this entertaining... it is a spellcasting orb crafted in the shape of what we believe these \"Mukkir\" to look like, with some useful enchantments on it. You may also be curious to see a translation of the notes..."
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 3
+extent = 1.0
+message = "FacesMukkirComplete1005"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 4
+extent = 1.0
+message = "FacesMukkirNotes1005"
+
+[[weenie.emote.action]]
+type = "AwardLevelProportionalXP"
+order = 5
+extent = 1.0
+min_64 = 31000000
+max_64 = 68000000
+display = false
+percent = 1.0
+
+[[weenie.emote.action]]
+type = "Give"
+order = 6
+extent = 1.0
+destination_type = 0
+weenie_class_id = 32262
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Give"
+order = 7
+extent = 1.0
+destination_type = 0
+weenie_class_id = 32226
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "InqQuestBitsOn"
+order = 8
+extent = 1.0
+message = "50to11BrokerContractsB@high"
+amount = 4096
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 70270
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "TakeItems"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 70270
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "Useful information, this. Confirms some of my suspicions, and discredits some theories. I thank you. You may find this entertaining... it is a spellcasting orb crafted in the shape of what we believe these \"Mukkir\" to look like, with some useful enchantments on it. You may also be curious to see a translation of the notes..."
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 3
+extent = 1.0
+message = "FacesMukkirComplete1005"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 4
+extent = 1.0
+message = "FacesMukkirNotes1005"
+
+[[weenie.emote.action]]
+type = "AwardLevelProportionalXP"
+order = 5
+extent = 1.0
+min_64 = 69000000
+max_64 = 99000000
+display = false
+percent = 0.85
+
+[[weenie.emote.action]]
+type = "Give"
+order = 6
+extent = 1.0
+destination_type = 0
+weenie_class_id = 32263
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Give"
+order = 7
+extent = 1.0
+destination_type = 0
+weenie_class_id = 20630
+stack_size = 4
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Give"
+order = 8
+extent = 1.0
+destination_type = 0
+weenie_class_id = 32229
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "InqQuestBitsOn"
+order = 9
+extent = 1.0
+message = "50to11BrokerContractsB@expert"
+amount = 8192
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.085
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000051
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.1
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000052
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.15
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000053
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.15
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000054
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 1
+extent = 1.0
+message = "FacesMukkirComplete1005"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "FacesMukkirComplete1005"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Ah, you've helped me recently, have you not? In my line of work, it's not wise to keep going back to the well so often, friend."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+extent = 1.0
+message = "You must wait %tqt to complete this quest again."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "50to11BrokerContractsB@low"
+
+[[weenie.emote.action]]
+type = "SetQuestBitsOn"
+extent = 1.0
+message = "50to11BrokerContractsB"
+amount = 1024
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 1
+extent = 1.0
+message = "ContractQuestcounter_0511"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "50to11BrokerContractsB@mid"
+
+[[weenie.emote.action]]
+type = "SetQuestBitsOn"
+extent = 1.0
+message = "50to11BrokerContractsB"
+amount = 2048
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 1
+extent = 1.0
+message = "ContractQuestcounter_0511"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "50to11BrokerContractsB@high"
+
+[[weenie.emote.action]]
+type = "SetQuestBitsOn"
+extent = 1.0
+message = "50to11BrokerContractsB"
+amount = 4096
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 1
+extent = 1.0
+message = "ContractQuestcounter_0511"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "50to11BrokerContractsB@expert"
+
+[[weenie.emote.action]]
+type = "SetQuestBitsOn"
+extent = 1.0
+message = "50to11BrokerContractsB"
+amount = 8192
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 1
+extent = 1.0
+message = "ContractQuestcounter_0511"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "FacesMukkirComplete1005"
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+extent = 1.0
+message = "Level_100-999"
+min = 100
+max = 999
+stat = 25
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "Level_100-999"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Yes, you should be suitable... I have been tracking Viamontian interest in a certain obscure race of creatures, thought long-vanished... I would have you journey to the dig site overseen by Master Vaserio, a Viamontian scholar. Bring me Vaserio's notes on their findings. The notes are likely to be written in some strange cipher, unreadable by the untrained eye. The dig site can be found at 54.2 S, 78.6 W."
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 1
+extent = 1.0
+message = "FacesMukkirNotes1005"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "Level_80-99"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Yes, you should be suitable... I have been tracking Viamontian interest in a certain obscure race of creatures, thought long-vanished... I would have you journey to the dig site overseen by Mistress Gabille, a Viamontian scholar. Bring me Gabille's notes on their findings. The notes are likely to be written in some strange cipher, unreadable by the untrained eye. The dig site can be found at 8.5N 88.9W."
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 1
+extent = 1.0
+message = "FacesMukkirNotes1005"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "Level_60-79"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Yes, you should be suitable... I have been tracking Viamontian interest in a certain obscure race of creatures, thought long-vanished... I would have you journey to the dig site overseen by Mistress Halmera, a Viamontian scholar. Bring me Halmera's notes on their findings. The notes are likely to be written in some strange cipher, unreadable by the untrained eye. The dig site can be found at 8.6 N, 58.6 W."
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 1
+extent = 1.0
+message = "FacesMukkirNotes1005"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "Level_40-59"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Yes, you should be suitable... I have been tracking Viamontian interest in a certain obscure race of creatures, thought long-vanished... I would have you journey to the dig site overseen by Master Alizari, a Viamontian scholar. Bring me Alizari's notes on their findings. The notes are likely to be written in some strange cipher, unreadable by the untrained eye. The dig site can be found at 19.4 N, 43.3 W."
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 1
+extent = 1.0
+message = "FacesMukkirNotes1005"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "Level_1-39"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Please return to me when you have gained more experience."
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "Level_100-999"
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+extent = 1.0
+message = "Level_80-99"
+min = 80
+max = 99
+stat = 25
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "Level_80-99"
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+extent = 1.0
+message = "Level_60-79"
+min = 60
+max = 79
+stat = 25
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "Level_60-79"
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+extent = 1.0
+message = "Level_40-59"
+min = 40
+max = 59
+stat = 25
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "Level_40-59"
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+extent = 1.0
+message = "Level_1-39"
+min = 1
+max = 39
+stat = 25
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "Level_1-39"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Hail!"

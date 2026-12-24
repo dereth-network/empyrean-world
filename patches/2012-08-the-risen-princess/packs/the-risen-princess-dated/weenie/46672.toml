@@ -1,0 +1,50 @@
+[[weenie]]
+class = 46672
+class_name = "ace46672-gauntletchallengebell"
+type = "Creature"
+last_modified = "2022-03-31 06:02:40"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "by id: class id between classes named in 2012-08-the-risen-princess" }
+
+[weenie.int]
+ItemType = 16
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+PhysicsState = 6292508
+RadarBlipColor = 8
+
+[weenie.bool]
+Stuck = true
+Attackable = false
+AiImmobile = true
+DontTurnOrMoveWhenGiving = true
+NpcLooksLikeObject = true
+
+[weenie.float]
+UseRadius = 3.0
+
+[weenie.string]
+Name = "Gauntlet Challenge Bell"
+Use = "Use this bell to begin this room's challenge."
+
+[weenie.did]
+Setup = 0x02001696
+MotionTable = 0x090001C2
+SoundTable = 0x200000A4
+Icon = 0x06002150
+PhysicsEffectTable = 0x3400002B
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "Sound"
+extent = 1.0
+sound = 1
+
+[[weenie.emote.action]]
+type = "DeleteSelf"
+order = 1
+delay = 1.0
+extent = 1.0

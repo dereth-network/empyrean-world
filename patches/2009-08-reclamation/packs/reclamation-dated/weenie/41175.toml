@@ -1,0 +1,131 @@
+[[weenie]]
+class = 41175
+class_name = "ace41175-masterstatueoffreebooterisletransport"
+type = "Creature"
+last_modified = "2021-11-17 16:56:08"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "inferred: class id between classes named in 2009-08-reclamation and 2009-10-gears-of-change, nearer this one" }
+
+[weenie.int]
+ItemType = 16
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+PhysicsState = 6292504
+RadarBlipColor = 3
+
+[weenie.bool]
+Stuck = true
+Attackable = false
+AiImmobile = true
+DontTurnOrMoveWhenGiving = true
+NpcLooksLikeObject = true
+NpcInteractsSilently = true
+NeverAttack = true
+
+[weenie.float]
+UseRadius = 3.0
+
+[weenie.string]
+Name = "Master Statue of 'Freebooter Isle' Transport"
+LongDesc = "A statue that transports those who are Masters of their Society to the Ruins of Degar'Alesh."
+
+[weenie.did]
+Setup = 0x02001902
+MotionTable = 0x090000CB
+SoundTable = 0x20000069
+Icon = 0x060030C4
+PhysicsEffectTable = 0x34000089
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+extent = 1.0
+message = "SocietyRankCelhan_1001-1001"
+min = 1001
+max = 1001
+stat = 287
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "SocietyRankCelhan_1001-1001"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "Portal"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "SocietyRankEldweb_1001-1001"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "Portal"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "SocietyRankRadblo_1001-1001"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "Portal"
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "SocietyRankCelhan_1001-1001"
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+extent = 1.0
+message = "SocietyRankEldweb_1001-1001"
+min = 1001
+max = 1001
+stat = 288
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "SocietyRankEldweb_1001-1001"
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+extent = 1.0
+message = "SocietyRankRadblo_1001-1001"
+min = 1001
+max = 1001
+stat = 289
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "SocietyRankRadblo_1001-1001"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You touch the statue, but nothing happens."
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "Portal"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "As you touch the statue, you feel the now-familiar tug of Portalspace."
+
+[[weenie.emote.action]]
+type = "CastSpellInstant"
+order = 1
+extent = 1.0
+spell_id = 4721

@@ -1,0 +1,222 @@
+[[weenie]]
+class = 72276
+class_name = "ace72276-jester"
+type = "Creature"
+last_modified = "2022-12-04 19:04:52"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named as updated on the patch's page, which had one of its name before (https://wiki.dereth.network/wiki/Upping_the_Ante)" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 97
+PaletteTemplate = 11
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 1
+Level = 999
+ArmorType = 0
+TargetingTactic = 13
+CombatTactic = 30
+PhysicsState = 1032
+ShowableOnRadar = 2
+XpOverride = 0
+
+[weenie.bool]
+Stuck = true
+IgnoreCollisions = false
+ReportCollisions = true
+Ethereal = false
+NoCorpse = true
+
+[weenie.float]
+HeartbeatInterval = 2.0
+HeartbeatTimestamp = 0.0
+HealthRate = 1.0
+StaminaRate = 1.0
+ManaRate = 1.0
+ArmorModVsSlash = 1.0
+ArmorModVsPierce = 1.0
+ArmorModVsBludgeon = 1.0
+ArmorModVsCold = 1.0
+ArmorModVsFire = 1.0
+ArmorModVsAcid = 1.0
+ArmorModVsElectric = 1.0
+VisualAwarenessRange = 20.0
+PowerupTime = 0.9
+DefaultScale = 1.3
+ResistSlash = 0.01
+ResistPierce = 0.01
+ResistBludgeon = 0.01
+ResistFire = 0.01
+ResistCold = 0.01
+ResistAcid = 0.01
+ResistElectric = 0.01
+ResistHealthBoost = 1.0
+ResistStaminaDrain = 1.0
+ResistStaminaBoost = 1.0
+ResistManaDrain = 1.0
+ResistManaBoost = 1.0
+AiUseMagicDelay = 1.0
+ObviousRadarRange = 10.0
+ResistHealthDrain = 0.01
+
+[weenie.string]
+Name = "Jester"
+
+[weenie.did]
+Setup = 0x020017D6
+MotionTable = 0x090001E6
+SoundTable = 0x200000CD
+CombatTable = 0x30000000
+PaletteBase = 0x0400007E
+ClothingBase = 0x10000729
+Icon = 0x06003447
+PhysicsEffectTable = 0x340000AB
+
+[weenie.attribute]
+Strength = { init_level = 250 }
+Endurance = { init_level = 400 }
+Quickness = { init_level = 300 }
+Coordination = { init_level = 330 }
+Focus = { init_level = 370 }
+Self = { init_level = 450 }
+
+[weenie.vital]
+MaxHealth = { init_level = 1800, current_level = 2000 }
+MaxStamina = { init_level = 4600, current_level = 5000 }
+MaxMana = { init_level = 4550, current_level = 5000 }
+
+[weenie.skill]
+MeleeDefense = { sac = 3, init_level = 800 }
+MissileDefense = { sac = 3, init_level = 180 }
+MagicDefense = { sac = 3, init_level = 350 }
+Deception = { sac = 3, init_level = 420 }
+LifeMagic = { sac = 3, init_level = 460 }
+WarMagic = { sac = 3, init_level = 395 }
+UnarmedCombat = { sac = 3, init_level = 445 }
+
+[weenie.body_part]
+Head = { d_type = 4, base_armor = 900, armor_vs_slash = 900, armor_vs_pierce = 900, armor_vs_bludgeon = 900, armor_vs_cold = 900, armor_vs_fire = 900, armor_vs_acid = 900, armor_vs_electric = 900, bh = 1, hlf = 0.33, hrf = 0.33, hlb = 0.33, hrb = 0.33 }
+Chest = { d_type = 4, base_armor = 900, armor_vs_slash = 900, armor_vs_pierce = 900, armor_vs_bludgeon = 900, armor_vs_cold = 900, armor_vs_fire = 900, armor_vs_acid = 900, armor_vs_electric = 900, bh = 2, hlf = 0.44, mlf = 0.17, hrf = 0.44, mrf = 0.17, hlb = 0.44, mlb = 0.17, hrb = 0.44, mrb = 0.17 }
+Abdomen = { d_type = 4, base_armor = 900, armor_vs_slash = 900, armor_vs_pierce = 900, armor_vs_bludgeon = 900, armor_vs_cold = 900, armor_vs_fire = 900, armor_vs_acid = 900, armor_vs_electric = 900, bh = 3, mlf = 0.17, mrf = 0.17, mlb = 0.17, mrb = 0.17 }
+UpperArm = { d_type = 4, base_armor = 900, armor_vs_slash = 900, armor_vs_pierce = 900, armor_vs_bludgeon = 900, armor_vs_cold = 900, armor_vs_fire = 900, armor_vs_acid = 900, armor_vs_electric = 900, bh = 1, hlf = 0.23, mlf = 0.03, hrf = 0.23, mrf = 0.03, hlb = 0.23, mlb = 0.03, hrb = 0.23, mrb = 0.03 }
+LowerArm = { d_type = 4, base_armor = 900, armor_vs_slash = 900, armor_vs_pierce = 900, armor_vs_bludgeon = 900, armor_vs_cold = 900, armor_vs_fire = 900, armor_vs_acid = 900, armor_vs_electric = 900, bh = 2, mlf = 0.3, mrf = 0.3, mlb = 0.3, mrb = 0.3 }
+Hand = { d_type = 4, d_val = 25, d_var = 0.75, base_armor = 900, armor_vs_slash = 900, armor_vs_pierce = 900, armor_vs_bludgeon = 900, armor_vs_cold = 900, armor_vs_fire = 900, armor_vs_acid = 900, armor_vs_electric = 900, bh = 2, mlf = 0.2, mrf = 0.2, mlb = 0.2, mrb = 0.2 }
+UpperLeg = { d_type = 4, base_armor = 900, armor_vs_slash = 900, armor_vs_pierce = 900, armor_vs_bludgeon = 900, armor_vs_cold = 900, armor_vs_fire = 900, armor_vs_acid = 900, armor_vs_electric = 900, bh = 3, mlf = 0.13, llf = 0.18, mrf = 0.13, lrf = 0.18, mlb = 0.13, llb = 0.18, mrb = 0.13, lrb = 0.18 }
+LowerLeg = { d_type = 4, base_armor = 900, armor_vs_slash = 900, armor_vs_pierce = 900, armor_vs_bludgeon = 900, armor_vs_cold = 900, armor_vs_fire = 900, armor_vs_acid = 900, armor_vs_electric = 900, bh = 3, llf = 0.6, lrf = 0.6, llb = 0.6, lrb = 0.6 }
+Foot = { d_type = 4, d_val = 25, d_var = 0.75, base_armor = 900, armor_vs_slash = 900, armor_vs_pierce = 900, armor_vs_bludgeon = 900, armor_vs_cold = 900, armor_vs_fire = 900, armor_vs_acid = 900, armor_vs_electric = 900, bh = 3, llf = 0.22, lrf = 0.22, llb = 0.22, lrb = 0.22 }
+
+[weenie.spell_book]
+2070 = 2.1
+2072 = 2.04
+2078 = 2.111
+2121 = 2.042
+2141 = 2.043
+2147 = 2.045
+4256 = 2.125
+4257 = 2.143
+4258 = 2.167
+4259 = 2.2
+4260 = 2.25
+4261 = 2.333
+4262 = 2.5
+4263 = 3.0
+4265 = 2.048
+4266 = 2.091
+4267 = 2.05
+4268 = 2.053
+4269 = 2.056
+4270 = 2.059
+4271 = 2.062
+4272 = 2.067
+4274 = 2.071
+4275 = 2.077
+4276 = 2.083
+
+[[weenie.emote]]
+category = "Death"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "Say"
+message = "Ooooo! You got me!"
+
+[[weenie.emote.action]]
+type = "LocalBroadcast"
+order = 1
+extent = 1.0
+message = "The Jester makes a dramatic fall clutching his chest and vanishes."
+
+[[weenie.emote.action]]
+type = "StopEvent"
+order = 2
+extent = 1.0
+message = "JesterFightActive"
+
+[[weenie.emote.action]]
+type = "LocalSignal"
+order = 3
+extent = 1.0
+message = "SpawnJester"
+
+[[weenie.emote]]
+category = "KillTaunt"
+probability = 0.33
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Look at the little apple falling from the tree of life. The delicious juicy apple..."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Hey, where'd you go?"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "Hurray! Your my hundredth kill! You get a prize!"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+extent = 1.0
+message = "If only you were still here to collect it..."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 4
+extent = 1.0
+message = "Oh well, I'll give it to someone else."
+
+[[weenie.emote]]
+category = "KillTaunt"
+probability = 0.66
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Are you faking? Your faking right?"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Oh, I guess not."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "Ummm... I kinda burnt your corpse a bit."
+
+[[weenie.emote]]
+category = "KillTaunt"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Ewwww! Stop being so dead all over the place! Nasty!"

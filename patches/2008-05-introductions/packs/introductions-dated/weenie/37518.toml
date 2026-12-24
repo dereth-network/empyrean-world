@@ -1,0 +1,849 @@
+[[weenie]]
+class = 37518
+class_name = "ace37518-royalguard"
+type = "Creature"
+last_modified = "2022-12-04 19:04:52"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/Introductions)" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 31
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+Level = 40
+PhysicsState = 6292504
+RadarBlipColor = 8
+Gender = 1
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+HeritageGroup = 1
+
+[weenie.bool]
+Stuck = true
+AllowGive = true
+ReportCollisions = true
+Ethereal = false
+Attackable = false
+ReportCollisionsAsEnvironment = true
+AllowEdgeSlide = true
+AiImmobile = true
+
+[weenie.float]
+UseRadius = 3.0
+
+[weenie.string]
+Name = "Royal Guard"
+Template = "Soldier"
+
+[weenie.did]
+Setup = 0x02000001
+MotionTable = 0x09000001
+SoundTable = 0x20000001
+PaletteBase = 0x0400007E
+Icon = 0x06000FF1
+EyesTexture = 0x05001130
+NoseTexture = 0x05001179
+MouthTexture = 0x050011C8
+EyesPalette = 0x040002BD
+SkinPalette = 0x040002BA
+
+[weenie.attribute]
+Strength = { init_level = 130 }
+Endurance = { init_level = 100 }
+Quickness = { init_level = 100 }
+Coordination = { init_level = 130 }
+Focus = { init_level = 70 }
+Self = { init_level = 60 }
+
+[weenie.vital]
+MaxHealth = { init_level = 10, current_level = 60 }
+MaxStamina = { init_level = 10, current_level = 110 }
+MaxMana = { init_level = 10, current_level = 70 }
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 127
+palette = 14
+shade = 0.4909
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 130
+palette = 14
+shade = 0.5
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 21153
+palette = 21
+shade = 0.4286
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 21151
+palette = 21
+shade = 0.4286
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 21157
+palette = 21
+shade = 0.4286
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 21152
+palette = 21
+shade = 0.4286
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 21154
+palette = 21
+shade = 0.4286
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 21159
+palette = 21
+shade = 0.4286
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 21155
+palette = 21
+shade = 0.4286
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 21150
+palette = 21
+shade = 0.4286
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 37559
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "Please take this to the Royal Quartermaster in Samsur."
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.001
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Say"
+extent = 20.0
+message = "All's quiet on this front!"
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 37519
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "Here you go - once again, sorry for the problems."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 3
+extent = 1.0
+destination_type = 0
+weenie_class_id = 37516
+stack_size = 20
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 37520
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "Here you go - once again, sorry for the problems."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 3
+extent = 1.0
+destination_type = 0
+weenie_class_id = 30094
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 37521
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "Here you go - once again, sorry for the problems."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 3
+extent = 1.0
+destination_type = 0
+weenie_class_id = 30095
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 37522
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "Here you go - once again, sorry for the problems."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 3
+extent = 1.0
+destination_type = 0
+weenie_class_id = 30096
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 37523
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "Here you go - once again, sorry for the problems."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 3
+extent = 1.0
+destination_type = 0
+weenie_class_id = 30097
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 37524
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "Here you go - once again, sorry for the problems."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 3
+extent = 1.0
+destination_type = 0
+weenie_class_id = 30098
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 37525
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "Here you go - once again, sorry for the problems."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 3
+extent = 1.0
+destination_type = 0
+weenie_class_id = 30099
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 37526
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "Here you go - once again, sorry for the problems."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 3
+extent = 1.0
+destination_type = 0
+weenie_class_id = 30100
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 37527
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "Here you go - once again, sorry for the problems."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 3
+extent = 1.0
+destination_type = 0
+weenie_class_id = 30101
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 37528
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "Here you go - once again, sorry for the problems."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 3
+extent = 1.0
+destination_type = 0
+weenie_class_id = 30102
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 37529
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "Here you go - once again, sorry for the problems."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 3
+extent = 1.0
+destination_type = 0
+weenie_class_id = 30103
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 37530
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "Here you go - once again, sorry for the problems."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 3
+extent = 1.0
+destination_type = 0
+weenie_class_id = 30105
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 37531
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "Here you go - once again, sorry for the problems."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 3
+extent = 1.0
+destination_type = 0
+weenie_class_id = 30106
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 37532
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "Here you go - once again, sorry for the problems."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 3
+extent = 1.0
+destination_type = 0
+weenie_class_id = 37515
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 37533
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "Here you go - once again, sorry for the problems."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 3
+extent = 1.0
+destination_type = 0
+weenie_class_id = 30255
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 37534
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "Here you go - once again, sorry for the problems."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 3
+extent = 1.0
+destination_type = 0
+weenie_class_id = 30256
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 37535
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "Here you go - once again, sorry for the problems."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 3
+extent = 1.0
+destination_type = 0
+weenie_class_id = 30257
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 37536
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "Here you go - once again, sorry for the problems."
+
+[[weenie.emote.action]]
+type = "AwardLevelProportionalXP"
+order = 3
+extent = 1.0
+min_64 = 0
+max_64 = 0
+display = false
+percent = 1.0
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 37537
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "Here you go - once again, sorry for the problems."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 3
+extent = 1.0
+destination_type = 0
+weenie_class_id = 37517
+stack_size = 20
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 37560
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "Here you go - once again, sorry for the problems."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 3
+extent = 1.0
+destination_type = 0
+weenie_class_id = 36628
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 2
+extent = 1.0
+message = "WritOfApology_0508"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "WritOfApology_0508"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+extent = 1.0
+message = "WritOfApology_0508"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Greetings.  Due to the instability you have recently experienced within the world of Asheron's Call, we would like to extend our heartfelt apologies.  Please accept this as a token of our regret."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 2
+extent = 1.0
+destination_type = 0
+weenie_class_id = 37559
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "WritOfApology_0508"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Greetings, friend.  I am standing watch against any threats which may appear on the horizon."

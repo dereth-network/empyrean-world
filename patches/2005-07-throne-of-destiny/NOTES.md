@@ -8,6 +8,32 @@ The wiki gives a preview on 2005-07-06 and the release on 2005-07-17; the date i
 
 The data files change format here and their iterations start again from 1.
 
+## Training academies
+
+The starting list offers 40 copies for Sanamar and 20 each for Holtburg,
+Shoushi and Yaraq. The closing world preserves five per town. The other
+80 copies use placements from the same town, with new keys and local
+destinations for the courtyard portals. They leave the starting list in
+[Shifting Tactics](../2009-01-shifting-tactics/).
+
+The [academy](https://asheron.info/wiki/index.php/Training_Academy_Quest)
+and its rewards are reconstructed from the closing world. The earlier
+attack skills are inferred from the weapons the creatures carry. Letters
+and greeter responses for later heritages wait for those updates. The
+town directions wait for Master of Design and Jonathan's oils for Lessons
+from the Past. The first Facility Hub reward arrives with
+[Reforging the Past](../2010-01-reforging-the-past/).
+
+The 20 rebuilt towers keep their destinations. Eight portal placements
+move with their rooms. The order of two southern towers in Yaraq is
+inferred from their positions.
+
+The 500 pyreals continue from Infiltration. The weapon grants match the
+original skills, with the surviving training weapons and academy ammunition.
+Which weapons and how many rounds each student took are inferred. The
+[training weapon table](https://asheron.info/wiki/index.php/Training_and_Academy_Weapons)
+describes the later split at Master of Arms.
+
 The patch notes themselves are the original game's text, so they are linked here, not copied:
 
 - [The wiki's page for Throne of Destiny](https://wiki.dereth.network/wiki/Throne_of_Destiny_(expansion))

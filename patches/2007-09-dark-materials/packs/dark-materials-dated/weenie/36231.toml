@@ -1,0 +1,321 @@
+[[weenie]]
+class = 36231
+class_name = "ace36231-malrin"
+type = "Creature"
+last_modified = "2022-08-22 03:09:27"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/Dark_Materials)" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 31
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+Level = 46
+PhysicsState = 6292504
+RadarBlipColor = 8
+Gender = 1
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+HeritageGroup = 4
+
+[weenie.bool]
+Stuck = true
+IgnoreCollisions = true
+ReportCollisions = true
+GravityStatus = true
+Attackable = false
+ReportCollisionsAsEnvironment = true
+AllowEdgeSlide = true
+
+[weenie.float]
+UseRadius = 3.0
+
+[weenie.string]
+Name = "Malrin"
+Template = "Reef Builder"
+
+[weenie.did]
+Setup = 0x02000001
+MotionTable = 0x09000001
+SoundTable = 0x20000001
+PaletteBase = 0x0400007E
+Icon = 0x06001036
+
+[weenie.attribute]
+Strength = { init_level = 250 }
+Endurance = { init_level = 200 }
+Quickness = { init_level = 180 }
+Coordination = { init_level = 230 }
+Focus = { init_level = 40 }
+Self = { init_level = 40 }
+
+[weenie.vital]
+MaxHealth = { init_level = 100, current_level = 200 }
+MaxStamina = { init_level = 100, current_level = 300 }
+MaxMana = { init_level = 10, current_level = 50 }
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 28621
+shade = 0.4
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 30948
+shade = 0.4
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 28633
+shade = 0.4
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 28625
+shade = 0.4
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.085
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000051
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.1
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000052
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.15
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000053
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.2
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000054
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+order = 2
+extent = 1.0
+message = "coralgolemkillcount@50"
+min = 50
+max = 2147483647
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "coralgolemkillcount@50"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Those Coral Golems won't be scratching my armor again."
+
+[[weenie.emote.action]]
+type = "AwardLevelProportionalXP"
+order = 1
+extent = 1.0
+min_64 = 1
+max_64 = 2045376
+display = false
+percent = 0.2
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 2
+extent = 1.0
+message = "coralgolemkillcount"
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 3
+extent = 1.0
+message = "Rewards"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "coralgolemkillcount@1-49"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You have not yet killed 50 Coral Golems.  Return to me once you have accomplished this task."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "coralgolemkillcount@50"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "coralgolemkillcount@1-49"
+min = 1
+max = 49
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "coralgolemkillcount@1-49"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Those detestable coral golems, every time I even go near the water I seem to step on one! Do you know what kind of damage coral does to armor? Those scratches are hard to buff out of your sollerets! It won't make them go away but I'll reward you for every 50 Coral Golems that you kill."
+
+[[weenie.emote.action]]
+type = "SetQuestCompletions"
+order = 1
+extent = 1.0
+message = "coralgolemkillcount"
+amount = 0
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.5
+quest = "Rewards"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+destination_type = 0
+weenie_class_id = 36227
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 1
+extent = 1.0
+message = "Title"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "Rewards"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+destination_type = 0
+weenie_class_id = 36228
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 1
+extent = 1.0
+message = "Title"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.15
+quest = "Title"
+
+[[weenie.emote.action]]
+type = "AddCharacterTitle"
+extent = 1.0
+amount = 534
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+extent = 1.0
+message = "You have earned the title of Reef Breaker."
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 2
+extent = 1.0
+message = "FinalText"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "Title"
+
+[[weenie.emote.action]]
+type = "AddCharacterTitle"
+extent = 1.0
+amount = 533
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+extent = 1.0
+message = "You have earned the title of Reef Builder."
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 2
+extent = 1.0
+message = "FinalText"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "FinalText"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You can continue to kill Coral Golems and if you kill another 50 I'll reward you again. Maybe if you kill enough I'll be able to scrounge up a special reward for you..."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Mind if I ask what you did with all that coral? You must have built a reef out of their remnants."
+
+[[weenie.emote.action]]
+type = "SetQuestCompletions"
+order = 2
+extent = 1.0
+message = "coralgolemkillcount"
+amount = 0

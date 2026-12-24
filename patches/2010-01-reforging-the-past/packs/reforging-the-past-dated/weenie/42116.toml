@@ -1,0 +1,703 @@
+[[weenie]]
+class = 42116
+class_name = "ace42116-mastercraftsmantakahume"
+type = "Creature"
+last_modified = "2022-08-22 03:09:27"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/Reforging_the_Past)" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 31
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+Level = 275
+PhysicsState = 6292504
+RadarBlipColor = 8
+Gender = 1
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+HeritageGroup = 3
+
+[weenie.bool]
+Stuck = true
+AllowGive = true
+IgnoreCollisions = true
+ReportCollisions = true
+GravityStatus = true
+Attackable = false
+ReportCollisionsAsEnvironment = true
+AllowEdgeSlide = true
+
+[weenie.float]
+UseRadius = 3.0
+
+[weenie.string]
+Name = "Master Craftsman Takahume"
+Template = "Arcanum Tinkerer"
+
+[weenie.did]
+Setup = 0x02000001
+MotionTable = 0x09000001
+SoundTable = 0x20000001
+PaletteBase = 0x0400007E
+Icon = 0x06001036
+PhysicsEffectTable = 0x34000004
+
+[weenie.attribute]
+Strength = { init_level = 290 }
+Endurance = { init_level = 200 }
+Quickness = { init_level = 200 }
+Coordination = { init_level = 290 }
+Focus = { init_level = 290 }
+Self = { init_level = 260 }
+
+[weenie.vital]
+MaxHealth = { init_level = 196, current_level = 296 }
+MaxStamina = { init_level = 196, current_level = 396 }
+MaxMana = { init_level = 196, current_level = 456 }
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 5901
+stack_size = 1
+palette = 5
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 5854
+stack_size = 1
+palette = 5
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 121
+stack_size = 1
+palette = 5
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 41528
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "TurnInFive"
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 41540
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "TurnInFive"
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 42114
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "TurnInFive"
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 41564
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "TurnInThree"
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 41565
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "TurnInThree"
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 41566
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "TurnInOne"
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 42113
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "TurnInOne"
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 41563
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "TurnInOne"
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 0.5
+extent = 1.0
+message = "Greetings!"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 0.5
+extent = 1.0
+message = "I am Master Craftsman Takahume, and I had been tasked with the reconstruction of the large and impressive Gear Knight Primus standing beside me. Now that he is complete, and once again functional, we are collecting further pieces, to be sure that he keeps operating at peak efficiency."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+delay = 0.5
+extent = 1.0
+message = "To this end, I am rewarding adventurers for the collection of Aetherium Power Cores, Aetherium Ore, and Gears from the invading Gear Knights found in either the Direlands, or along the coast of the eastern shore of the Inner Sea."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 4
+delay = 0.5
+extent = 1.0
+message = "If you wish to assist us, just bring me whatever Aetherium Cores, pieces of Aetherium Ore, or Gear Knight Gears you find, and we will reward you when you've contributed different set amounts of parts."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "GearKnightConstructionCompletedTakahume"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "DefaultText"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "GearKnightConstructionTurnInsTakahume@200-204_5"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "Award200"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "GearKnightConstructionTurnInsTakahume@150-154_5"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "Award150"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "GearKnightConstructionTurnInsTakahume@100-104_5"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "Award100"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "GearKnightConstructionTurnInsTakahume@50-54_5"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "Award50"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "GearKnightConstructionCompletedTakahume@2"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "DefaultText"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "GearKnightConstructionTurnInsTakahume@200-202_5"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "Award200"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "GearKnightConstructionTurnInsTakahume@150-152_5"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "Award150"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "GearKnightConstructionTurnInsTakahume@100-102_5"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "Award100"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "GearKnightConstructionTurnInsTakahume@50-52_5"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "Award50"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "GearKnightConstructionCompletedTakahume@3"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "DefaultText"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "GearKnightConstructionTurnInsTakahume@200-200_5"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "Award200"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "GearKnightConstructionTurnInsTakahume@150-150_5"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "Award150"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "GearKnightConstructionTurnInsTakahume@100-100_5"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "Award100"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "GearKnightConstructionTurnInsTakahume@50-50_5"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "Award50"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "GearKnightConstructionCompletedTakahume"
+
+[[weenie.emote.action]]
+type = "IncrementQuest"
+extent = 1.0
+message = "GearKnightConstructionTurnInsTakahume"
+amount = 5
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Thank you for your help."
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+order = 2
+extent = 1.0
+message = "GearKnightConstructionTurnInsTakahume@200-204_5"
+min = 200
+max = 204
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "GearKnightConstructionTurnInsTakahume@200-204_5"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "GearKnightConstructionTurnInsTakahume@150-154_5"
+min = 150
+max = 154
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "GearKnightConstructionTurnInsTakahume@150-154_5"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "GearKnightConstructionTurnInsTakahume@100-104_5"
+min = 100
+max = 104
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "GearKnightConstructionTurnInsTakahume@100-104_5"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "GearKnightConstructionTurnInsTakahume@50-54_5"
+min = 50
+max = 54
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "GearKnightConstructionTurnInsTakahume@50-54_5"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "DefaultText"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "GearKnightConstructionCompletedTakahume@2"
+
+[[weenie.emote.action]]
+type = "IncrementQuest"
+extent = 1.0
+message = "GearKnightConstructionTurnInsTakahume"
+amount = 3
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Thank you for your help."
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+order = 2
+extent = 1.0
+message = "GearKnightConstructionTurnInsTakahume@200-202_5"
+min = 200
+max = 202
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "GearKnightConstructionTurnInsTakahume@200-202_5"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "GearKnightConstructionTurnInsTakahume@150-152_5"
+min = 150
+max = 152
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "GearKnightConstructionTurnInsTakahume@150-152_5"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "GearKnightConstructionTurnInsTakahume@100-102_5"
+min = 100
+max = 102
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "GearKnightConstructionTurnInsTakahume@100-102_5"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "GearKnightConstructionTurnInsTakahume@50-52_5"
+min = 50
+max = 52
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "GearKnightConstructionTurnInsTakahume@50-52_5"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "DefaultText"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "GearKnightConstructionCompletedTakahume@3"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+extent = 1.0
+message = "GearKnightConstructionTurnInsTakahume"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Thank you for your help."
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+order = 2
+extent = 1.0
+message = "GearKnightConstructionTurnInsTakahume@200-200_5"
+min = 200
+max = 200
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "GearKnightConstructionTurnInsTakahume@200-200_5"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "GearKnightConstructionTurnInsTakahume@150-150_5"
+min = 150
+max = 150
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "GearKnightConstructionTurnInsTakahume@150-150_5"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "GearKnightConstructionTurnInsTakahume@100-100_5"
+min = 100
+max = 100
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "GearKnightConstructionTurnInsTakahume@100-100_5"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "GearKnightConstructionTurnInsTakahume@50-50_5"
+min = 50
+max = 50
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "GearKnightConstructionTurnInsTakahume@50-50_5"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "DefaultText"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "TurnInFive"
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 1
+extent = 1.0
+message = "GearKnightConstructionCompletedTakahume"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "TurnInThree"
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 1
+extent = 1.0
+message = "GearKnightConstructionCompletedTakahume@2"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "TurnInOne"
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 1
+extent = 1.0
+message = "GearKnightConstructionCompletedTakahume@3"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "DefaultText"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "The work progresses well. Please find me more Aetherium Ore, Power Cores and parts from the Gear Knights invading Dereth."
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "Award50"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You've handed in at least fifty Aetherium Ore pieces, Aetherium Power Cores, or Gear Knight Gears. Here's your reward."
+
+[[weenie.emote.action]]
+type = "AwardLevelProportionalXP"
+order = 1
+extent = 1.0
+min_64 = 0
+max_64 = 99078618
+display = false
+percent = 0.1
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "Award100"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You've handed in at least a hundred Aetherium Ore pieces, Aetherium Power Cores, or Gear Knight Gears. Here's your reward."
+
+[[weenie.emote.action]]
+type = "AwardLevelProportionalXP"
+order = 1
+extent = 1.0
+min_64 = 0
+max_64 = 99078618
+display = false
+percent = 0.1
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "Award150"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You've handed in at least a hundred and fifty Aetherium Ore pieces, Aetherium Power Cores, or Gear Knight Gears. Here's your reward."
+
+[[weenie.emote.action]]
+type = "AwardLevelProportionalXP"
+order = 1
+extent = 1.0
+min_64 = 0
+max_64 = 99078618
+display = false
+percent = 0.1
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "Award200"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+extent = 1.0
+message = "GearKnightConstructionCompletedTakahume"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "You have been a great help to me in this project. Please, accept this reward and may all know you have been a great help to the Arcanum this day."
+
+[[weenie.emote.action]]
+type = "AddCharacterTitle"
+order = 2
+extent = 1.0
+amount = 701
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 3
+extent = 1.0
+message = "You have been awarded the title, \"Golden Gear Crafter\"."
+
+[[weenie.emote.action]]
+type = "AwardLevelProportionalXP"
+order = 4
+extent = 1.0
+min_64 = 0
+max_64 = 297235854
+display = false
+percent = 0.3

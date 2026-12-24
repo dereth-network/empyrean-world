@@ -1,0 +1,175 @@
+[[weenie]]
+class = 43145
+class_name = "ace43145-squiretylaen"
+type = "Creature"
+last_modified = "2022-08-22 03:09:27"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/Quiet_Before_the_Storm)" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 99
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+Level = 550
+PhysicsState = 6292504
+RadarBlipColor = 8
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+
+[weenie.bool]
+Stuck = true
+IgnoreCollisions = true
+ReportCollisions = true
+GravityStatus = true
+Attackable = false
+ReportCollisionsAsEnvironment = true
+AllowEdgeSlide = true
+
+[weenie.float]
+DefaultScale = 1.5
+UseRadius = 3.0
+
+[weenie.string]
+Name = "Squire Tylaen"
+Template = "Copper Cog Supply Officer"
+
+[weenie.did]
+Setup = 0x0200190A
+MotionTable = 0x090001A8
+SoundTable = 0x20000015
+Icon = 0x06002B2E
+PhysicsEffectTable = 0x34000025
+
+[weenie.attribute]
+Strength = { init_level = 800 }
+Endurance = { init_level = 800 }
+Quickness = { init_level = 400 }
+Coordination = { init_level = 800 }
+Focus = { init_level = 600 }
+Self = { init_level = 600 }
+
+[weenie.vital]
+MaxHealth = { init_level = 49600, current_level = 400 }
+MaxStamina = { init_level = 3200, current_level = 800 }
+MaxMana = { init_level = 3100, current_level = 600 }
+
+[weenie.skill]
+TwoHandedCombat = { sac = 3, init_level = 400 }
+
+[weenie.body_part]
+Head = { d_type = 4, bh = 1, hlf = 0.33, hrf = 0.33, hlb = 0.33, hrb = 0.33 }
+Chest = { d_type = 4, bh = 2, hlf = 0.44, mlf = 0.17, hrf = 0.44, mrf = 0.17, hlb = 0.44, mlb = 0.17, hrb = 0.44, mrb = 0.17 }
+Abdomen = { d_type = 4, bh = 3, mlf = 0.17, mrf = 0.17, mlb = 0.17, mrb = 0.17 }
+UpperArm = { d_type = 4, bh = 1, hlf = 0.23, mlf = 0.03, hrf = 0.23, mrf = 0.03, hlb = 0.23, mlb = 0.03, hrb = 0.23, mrb = 0.03 }
+LowerArm = { d_type = 4, bh = 2, mlf = 0.3, mrf = 0.3, mlb = 0.3, mrb = 0.3 }
+Hand = { d_type = 4, d_val = 2, d_var = 0.75, bh = 2, mlf = 0.2, mrf = 0.2, mlb = 0.2, mrb = 0.2 }
+UpperLeg = { d_type = 4, bh = 3, mlf = 0.13, llf = 0.18, mrf = 0.13, lrf = 0.18, mlb = 0.13, llb = 0.18, mrb = 0.13, lrb = 0.18 }
+LowerLeg = { d_type = 4, bh = 3, llf = 0.6, lrf = 0.6, llb = 0.6, lrb = 0.6 }
+Foot = { d_type = 4, d_val = 2, d_var = 0.75, bh = 3, llf = 0.22, lrf = 0.22, llb = 0.22, lrb = 0.22 }
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 42114
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqOwnsItems"
+order = 1
+extent = 1.0
+message = "HasGears"
+destination_type = 0
+weenie_class_id = 42114
+stack_size = 10
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Well met! I am Squire Tylaen, of the Copper Cog under Primus Atamarr."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 0.5
+extent = 1.0
+message = "I am here to both keep an eye on yon northern invasion force, and to reward those who are already Allies of the Gold Gear Primus for further aiding us in resupplying our forces."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+delay = 0.5
+extent = 1.0
+message = "To that end, if you are already an 'Ally of the Gold Primus', I will trade you Ornate Gear Markers, which can be used with our Quartermaster, in exchange for the Aetherium-infused Gears that can be retrieved off of the adversarial Gear Knights to the north of here."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 4
+delay = 0.5
+extent = 1.0
+message = "Bring them to me, 10 at a time, and I'll reward you for them."
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "HasGears"
+
+[[weenie.emote.action]]
+type = "TakeItems"
+extent = 1.0
+destination_type = 0
+weenie_class_id = 42114
+stack_size = 10
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 0.5
+extent = 1.0
+message = "Ahh, that's what I am here for."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 2
+extent = 1.0
+destination_type = 1
+weenie_class_id = 43142
+stack_size = 1
+palette = 0
+shade = 1.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+delay = 0.5
+extent = 1.0
+message = "Thank you for your further aid to our cause."
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "HasGears"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Return to me when you have at least 10 of those gears on your person, and we can trade then. My Lord Kaytin has not authorized me to make partial trades of any kind. My apologies."

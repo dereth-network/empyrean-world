@@ -1,0 +1,157 @@
+[[weenie]]
+class = 72983
+class_name = "ace72983-scavengingrat"
+type = "Creature"
+last_modified = "2023-05-15 03:25:02"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/A_Growing_Twilight)" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 10
+PaletteTemplate = 10
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 1
+Level = 200
+ArmorType = 0
+CombatMode = 2
+TargetingTactic = 3
+PhysicsState = 1032
+ShowableOnRadar = 2
+XpOverride = 1100000
+
+[weenie.bool]
+Stuck = true
+IgnoreCollisions = false
+ReportCollisions = true
+Ethereal = false
+GravityStatus = true
+Attackable = true
+
+[weenie.float]
+HeartbeatInterval = 5.0
+HeartbeatTimestamp = 0.0
+HealthRate = 0.4
+StaminaRate = 5.0
+ManaRate = 2.0
+Shade = 0.5
+ArmorModVsSlash = 0.6
+ArmorModVsPierce = 0.6
+ArmorModVsBludgeon = 1.0
+ArmorModVsCold = 0.6
+ArmorModVsFire = 1.0
+ArmorModVsAcid = 1.0
+ArmorModVsElectric = 0.8
+VisualAwarenessRange = 22.0
+PowerupTime = 2.0
+ChargeSpeed = 1.0
+DefaultScale = 1.5
+ResistSlash = 0.65
+ResistPierce = 0.65
+ResistBludgeon = 0.65
+ResistFire = 0.45
+ResistCold = 0.65
+ResistAcid = 0.65
+ResistElectric = 0.75
+ResistHealthBoost = 1.0
+ResistStaminaDrain = 1.0
+ResistStaminaBoost = 1.0
+ResistManaDrain = 1.0
+ResistManaBoost = 1.0
+PhysicsScriptIntensity = 1.0
+ObviousRadarRange = 10.0
+ResistHealthDrain = 1.0
+
+[weenie.string]
+Name = "Scavenging Rat"
+
+[weenie.did]
+Setup = 0x0200003D
+MotionTable = 0x0900000E
+SoundTable = 0x2000000F
+CombatTable = 0x30000013
+PaletteBase = 0x040001B4
+ClothingBase = 0x10000063
+Icon = 0x0600103B
+ActivationAnimation = 0x00000056
+PhysicsEffectTable = 0x34000023
+PhysicsScript = 0x00000056
+DeathTreasureType = 0x000003E8
+
+[weenie.attribute]
+Strength = { init_level = 220 }
+Endurance = { init_level = 280 }
+Quickness = { init_level = 260 }
+Coordination = { init_level = 245 }
+Focus = { init_level = 200 }
+Self = { init_level = 150 }
+
+[weenie.vital]
+MaxHealth = { init_level = 1600, current_level = 1740 }
+MaxStamina = { init_level = 2900, current_level = 3180 }
+MaxMana = { current_level = 150 }
+
+[weenie.skill]
+MeleeDefense = { sac = 2, init_level = 522 }
+MissileDefense = { sac = 2, init_level = 550 }
+MagicDefense = { sac = 2, init_level = 380 }
+LightWeapons = { sac = 2, init_level = 553 }
+
+[weenie.body_part]
+Head = { d_type = 2, d_val = 400, d_var = 0.75, base_armor = 430, armor_vs_slash = 258, armor_vs_pierce = 258, armor_vs_bludgeon = 430, armor_vs_cold = 258, armor_vs_fire = 430, armor_vs_acid = 430, armor_vs_electric = 344, bh = 1, hlf = 0.33, mlf = 0.4, hrf = 0.33, mrf = 0.4, hlb = 0.33, mlb = 0.4, hrb = 0.33, mrb = 0.4 }
+Torso = { d_type = 4, d_val = 400, d_var = 0.75, base_armor = 430, armor_vs_slash = 258, armor_vs_pierce = 258, armor_vs_bludgeon = 430, armor_vs_cold = 258, armor_vs_fire = 430, armor_vs_acid = 430, armor_vs_electric = 344, bh = 2, hlf = 0.67, mlf = 0.4, llf = 0.75, hrf = 0.67, mrf = 0.4, lrf = 0.75, hlb = 0.67, mlb = 0.4, llb = 0.75, hrb = 0.67, mrb = 0.4, lrb = 0.75 }
+Tail = { d_type = 4, d_val = 400, base_armor = 430, armor_vs_slash = 258, armor_vs_pierce = 258, armor_vs_bludgeon = 430, armor_vs_cold = 258, armor_vs_fire = 430, armor_vs_acid = 430, armor_vs_electric = 344, bh = 3, mlf = 0.2, llf = 0.25, mrf = 0.2, lrf = 0.25, mlb = 0.2, llb = 0.25, mrb = 0.2, lrb = 0.25 }
+Breath = { d_type = 32, d_val = 800, d_var = 0.5 }
+
+[[weenie.create_list]]
+destination_type = 9
+weenie_class_id = 6876
+shade = 0.01
+
+[[weenie.create_list]]
+destination_type = 9
+shade = 0.99
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.1
+style = 0x8000003C
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000051
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.175
+style = 0x8000003C
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000052
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.1
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000051
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.175
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000052

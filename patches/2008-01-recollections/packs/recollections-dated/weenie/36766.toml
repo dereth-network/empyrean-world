@@ -1,0 +1,89 @@
+[[weenie]]
+class = 36766
+class_name = "ace36766-asheron"
+type = "Creature"
+last_modified = "2021-11-01 00:00:00"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/Recollections)" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 51
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+Level = 710
+PhysicsState = 6292504
+RadarBlipColor = 8
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+HearLocalSignals = 1
+HearLocalSignalsRadius = 60
+DamageRating = 5
+
+[weenie.bool]
+Stuck = true
+Attackable = false
+NoCorpse = true
+
+[weenie.float]
+HeartbeatInterval = 1.0
+HealthRate = -0.45
+VisualAwarenessRange = 15.0
+DefaultScale = 1.2
+UseRadius = 3.0
+
+[weenie.string]
+Name = "Asheron"
+
+[weenie.did]
+Setup = 0x020009C8
+MotionTable = 0x09000001
+SoundTable = 0x20000001
+Icon = 0x06001F11
+PhysicsEffectTable = 0x34000004
+
+[weenie.attribute]
+Strength = { init_level = 400 }
+Endurance = { init_level = 610 }
+Quickness = { init_level = 100 }
+Coordination = { init_level = 300 }
+Focus = { init_level = 500 }
+Self = { init_level = 600 }
+
+[weenie.vital]
+MaxHealth = { init_level = 495, current_level = 800 }
+MaxStamina = { init_level = 390, current_level = 1000 }
+MaxMana = { init_level = 4400, current_level = 5000 }
+
+[[weenie.emote]]
+category = "Death"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "StartEvent"
+extent = 1.0
+message = "KnorrQuiddityTimesUpEvent"
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x400000D3
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 1
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "I must protect my people, but these attacks weaken me."

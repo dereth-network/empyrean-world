@@ -1,0 +1,103 @@
+[[weenie]]
+class = 53269
+class_name = "ace53269-ancientstatueoftheviridianroot"
+type = "Creature"
+last_modified = "2021-11-01 00:00:00"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "by id: class id between classes named in 2014-01-forces-of-nature and 2014-03-spring-2014, nearer this one" }
+
+[weenie.int]
+ItemType = 16
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+PhysicsState = 6294552
+RadarBlipColor = 8
+ShowableOnRadar = 4
+
+[weenie.bool]
+Stuck = true
+IgnoreCollisions = true
+ReportCollisions = true
+GravityStatus = true
+LightsStatus = true
+Attackable = false
+ReportCollisionsAsEnvironment = true
+AllowEdgeSlide = true
+AiImmobile = true
+DontTurnOrMoveWhenGiving = true
+NpcLooksLikeObject = true
+
+[weenie.float]
+UseRadius = 3.0
+
+[weenie.string]
+Name = "Ancient Statue of the Viridian Root"
+LongDesc = "An ancient statue infused with the magic of the Viridian Root."
+
+[weenie.did]
+Setup = 0x020011AA
+MotionTable = 0x090000CB
+SoundTable = 0x2000008C
+Icon = 0x060061B7
+PhysicsEffectTable = 0x3400002A
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "viridianFlag@2"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "viridianFlag@2"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "viridianRecharge@2"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "viridianRecharge@2"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "The statue seems to be recharging its energies."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "viridianRecharge@2"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+extent = 1.0
+message = "viridianRecharge"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+extent = 1.0
+message = "The mark of the Viridian Guardians briefly burns with blue flame."
+
+[[weenie.emote.action]]
+type = "LocalSignal"
+order = 2
+extent = 1.0
+message = "viridianroot"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "viridianFlag@2"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You approach, attempting to use the portal, but you are unable to activate it."

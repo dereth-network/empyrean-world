@@ -1,0 +1,38 @@
+# How this layer's month's data files are built: every record at its newest version delivered before
+# 2006-07-toward-ancient-shores (2006-07-25), up to portal iteration 198 and cell iteration 93,
+# from the end-of-retail pair (portal 2072, cell 982) and captures that cover every required version.
+# Generated from the month-by-month study; regenerate it, never edit it by hand.
+# Portal: no winter from portal-2006-09-23.
+# 10 records for this month's items: the first surviving version is later, in portal-2006-08-25.
+# The spells this month brings come from the next captured spell table, in portal-2006-08-25.
+# This month's index of landblock 0x1134 is lost, only rooms survive: taken whole from a later month, cell-2006-08-25.
+# This month's index of landblock 0xD7DE is lost, only rooms survive: taken whole from a later month, cell-2010-06-09.
+
+[portal]
+base = 2072
+steps = [
+  { up_to = 198, held = ["portal-2006-01-18", "portal-2006-08-25"] },
+  { records = [0x020015B2, 0x03000B82, 0x03000B83, 0x03000B84, 0x03000B85, 0x03000B86, 0x03000B88, 0x03000B89, 0x0900019F, 0x320008D0], from = "portal-2006-08-25" },
+  { take_spells = [
+    3869, 3870, 3871, 3872, 3873, 3874, 3875, 3876, 3877, 3878, 3879, 3880, 3881, 3882, 3883, 3884,
+    3885, 3886, 3887, 3888, 3889, 3890, 3891, 3892, 3893, 3894, 3895, 3896, 3897, 3898, 3899, 3900,
+    3901, 3902, 3903, 3904, 3905, 3906, 3907, 3908, 3909, 3910, 3911, 3912, 3913, 3914, 3915, 3916,
+    3917, 3918, 3919, 3920, 3921, 3922, 3923, 3924, 3925, 3926, 3927, 3928, 3929, 3930, 3931, 3932,
+  ], from = "portal-2006-08-25" },
+  { records = [0x13000000], from = "portal-2006-09-23" },
+]
+
+[cell]
+base = 982
+steps = [
+  { up_to = 93, held = ["cell-2006-01-18", "cell-2006-09-23"] },
+  { landblocks = [0x1134], from = "cell-2006-08-25" },
+  { landblocks = [0xD7DE], from = "cell-2010-06-09" },
+]
+
+[local]
+base = 994
+steps = [
+  { layout = 0x21000001, picture = 0x06006EBC, becomes = 0x0600643C },
+  { layout = 0x21000004, picture = 0x06007576, becomes = 0x06006217 },
+]

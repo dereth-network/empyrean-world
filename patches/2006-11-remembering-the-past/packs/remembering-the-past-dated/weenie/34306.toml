@@ -1,0 +1,75 @@
+[[weenie]]
+class = 34306
+class_name = "ace34306-altarofurdhinivix"
+type = "Creature"
+last_modified = "2022-12-04 19:04:52"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "by id: class id between classes named in 2006-11-remembering-the-past" }
+
+[weenie.int]
+ItemType = 16
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+PhysicsState = 6292504
+RadarBlipColor = 3
+
+[weenie.bool]
+Stuck = true
+AllowGive = true
+ReportCollisions = true
+Ethereal = false
+Attackable = false
+AiImmobile = true
+DontTurnOrMoveWhenGiving = true
+NpcLooksLikeObject = true
+NpcInteractsSilently = true
+
+[weenie.float]
+UseRadius = 3.0
+
+[weenie.string]
+Name = "Altar of Urdhinivix"
+LongDesc = "This altar seems to glow with an unholy light. It seems to be consecrated to a being named Urdhinivix."
+
+[weenie.did]
+Setup = 0x02001653
+MotionTable = 0x0900013D
+SoundTable = 0x20000015
+Icon = 0x060030CC
+
+[weenie.skill]
+CreatureEnchantment = { sac = 3, init_level = 500 }
+ItemEnchantment = { sac = 3, init_level = 500 }
+LifeMagic = { sac = 3, init_level = 500 }
+WarMagic = { sac = 3, init_level = 500 }
+
+[weenie.body_part]
+Head = { d_type = 8, d_val = 3, d_var = 0.5, base_armor = 20, armor_vs_slash = 20, armor_vs_pierce = 20, armor_vs_bludgeon = 20, armor_vs_cold = 20, armor_vs_fire = 20, armor_vs_acid = 20, armor_vs_electric = 20, bh = 1, hlf = 0.2, mlf = 0.2, llf = 0.2, hrf = 0.2, mrf = 0.2, lrf = 0.2, hlb = 0.2, mlb = 0.2, llb = 0.2, hrb = 0.2, mrb = 0.2, lrb = 0.2 }
+Torso = { d_type = 64, d_val = 3, d_var = 0.5, base_armor = 20, armor_vs_slash = 20, armor_vs_pierce = 20, armor_vs_bludgeon = 20, armor_vs_cold = 20, armor_vs_fire = 20, armor_vs_acid = 20, armor_vs_electric = 20, bh = 2, hlf = 0.4, mlf = 0.4, llf = 0.4, hrf = 0.4, mrf = 0.4, lrf = 0.4, hlb = 0.4, mlb = 0.4, llb = 0.4, hrb = 0.4, mrb = 0.4, lrb = 0.4 }
+Tail = { d_type = 64, d_val = 3, d_var = 0.75, base_armor = 20, armor_vs_slash = 20, armor_vs_pierce = 20, armor_vs_bludgeon = 20, armor_vs_cold = 20, armor_vs_fire = 20, armor_vs_acid = 20, armor_vs_electric = 20, bh = 2, hlf = 0.2, mlf = 0.2, llf = 0.2, hrf = 0.2, mrf = 0.2, lrf = 0.2, hlb = 0.2, mlb = 0.2, llb = 0.2, hrb = 0.2, mrb = 0.2, lrb = 0.2 }
+Wings = { d_type = 64, d_val = 3, d_var = 0.5, base_armor = 10, armor_vs_slash = 10, armor_vs_pierce = 10, armor_vs_bludgeon = 10, armor_vs_cold = 10, armor_vs_fire = 10, armor_vs_acid = 10, armor_vs_electric = 10, bh = 2, hlf = 0.2, mlf = 0.2, llf = 0.2, hrf = 0.2, mrf = 0.2, lrf = 0.2, hlb = 0.2, mlb = 0.2, llb = 0.2, hrb = 0.2, mrb = 0.2, lrb = 0.2 }
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 34309
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "The altar is pleased with your offering, and you feel an unsettling sense of cold infusing your heart. You sink to your knees, compelled by a force you cannot name."
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 1
+extent = 1.0
+message = "SoulHuntersChamberFlag_1106"
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "This altar guards the portal to the Soul Hunter's quarters. It seems to vibrate with a malevolent presence, and you cannot help but sense a powerful thirst for blood emanating from it."

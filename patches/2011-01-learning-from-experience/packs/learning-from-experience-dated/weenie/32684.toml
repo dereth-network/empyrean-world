@@ -1,0 +1,212 @@
+[[weenie]]
+class = 32684
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: changed in place; what it pays from this patch (https://wiki.dereth.network/wiki/Learning_From_Experience/Quest_XP_Updates)" }
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.085
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000051
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.1
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000052
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.15
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000053
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.15
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000054
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 73083
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "AwardNoShareXP"
+order = 2
+delay = 1.0
+extent = 1.0
+amount_64 = 40000000
+hero_xp_64 = 0
+
+[[weenie.emote.action]]
+type = "Give"
+order = 3
+delay = 1.0
+extent = 1.0
+destination_type = 0
+weenie_class_id = 32679
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 4
+extent = 1.0
+message = "ShadeIronWait"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 5
+extent = 1.0
+message = "ShadeIronStarted"
+
+[[weenie.emote.action]]
+type = "SetQuestCompletions"
+order = 6
+extent = 1.0
+message = "ShadeIronComplete"
+amount = 1
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 7
+delay = 1.0
+extent = 1.0
+message = "This is the mysterious metal, is it? I cannot say it seems all that menacing to me, but there are people more clever than I who are waiting to analyze it. Thank you, you have helped us immensely. I will remember your service. If you seek to further aid our cause, speak to Harkwull, here in Ayan Baqur."
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 2
+extent = 1.0
+message = "MarauderLairComplete"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "MarauderLairComplete"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "ShadeIronWait"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "ShadeIronWait"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "You have helped me gather ore recently, have you not? I thank you for your service, but I have nothing more to ask of you at this time. Why don't you go speak to Harkwull, here in Ayan Baqur? If you're strong enough, I am sure he could use your talents."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "ShadeIronStarted"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "You have an ore collector's hammer, do you not? Where is the ore?"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "ShadeIronWait"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "ShadeIronStarted"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "ShadeIronStarted"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+extent = 1.0
+message = "ShadeIronStarted"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "The Grand Mother must have sent you. Yes, I know how much you helped the people of Silyun. Now that Silyun has formally allied with Queen Elysa, their cause is our cause."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "If you would seek to defeat the tyrant Varicci, journey to the Shade Iron Mine in a cavern south of here, along the coast at 65.0 S, 87.6W."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+delay = 1.0
+extent = 1.0
+message = "The Viamontians have been extracting a metal known as Shade Iron there. This is the metal they crafted the foul blade Heartbreaker with. We must know more about it, so I would ask you to obtain a sample of the ore. The ore is difficult to properly extract. I suspect you will have to take a proper tool from the Viamontian mages in the mine who collect the ore."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "MarauderLairComplete"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "Ah, I don't think I know you well enough to do business with you, friend.  However, we can discuss future cooperation if you can earn the trust of the Grand Mother of Silyun."

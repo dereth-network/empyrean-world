@@ -1,0 +1,94 @@
+[[weenie]]
+class = 40530
+class_name = "ace40530-tree"
+type = "Creature"
+last_modified = "2024-05-26 19:09:10"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "by id: class id between classes named in 2009-04-what-once-was-lost" }
+
+[weenie.int]
+ItemType = 16
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+PhysicsState = 6292504
+RadarBlipColor = 3
+
+[weenie.bool]
+Stuck = true
+Attackable = false
+AiImmobile = true
+DontTurnOrMoveWhenGiving = true
+NpcLooksLikeObject = true
+
+[weenie.float]
+DefaultScale = 1.2
+UseRadius = 3.0
+
+[weenie.string]
+Name = "Tree"
+ShortDesc = "A tree."
+
+[weenie.did]
+Setup = 0x02001897
+MotionTable = 0x09000188
+SoundTable = 0x2000008C
+Icon = 0x06002482
+PhysicsEffectTable = 0x3400002A
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuestBitsOn"
+extent = 1.0
+message = "RoostKnowledgeProgress_0904"
+amount = 1
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "RoostKnowledgeProgress_0904"
+
+[[weenie.emote.action]]
+type = "SetQuestBitsOn"
+extent = 1.0
+message = "RoostKnowledgeProgress_0904"
+amount = 2
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+extent = 1.0
+message = "You lean trying to disern the purpose of the carving on this tree."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "Just as confusion as to the purpose of this mark sets over you a voice on the wind reaches its way to your ear."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 3
+delay = 1.0
+extent = 1.0
+message = "It says \"Bring a heart of mud to a Gharu'ndim collector of such.\""
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 4
+delay = 1.0
+extent = 1.0
+message = "You think that this is what you were meant to learn here and you should now be on your way."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "RoostKnowledgeProgress_0904"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "There is a mark scratched into this tree but it doesn't mean anything to you."

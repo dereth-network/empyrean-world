@@ -1,0 +1,323 @@
+[[weenie]]
+class = 40322
+class_name = "ace40322-tanadasajo"
+type = "Creature"
+last_modified = "2022-08-22 03:09:27"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/Unfinished_Business)" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 31
+PaletteTemplate = 9
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+Level = 100
+PhysicsState = 6292504
+RadarBlipColor = 8
+Gender = 2
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+HeritageGroup = 3
+
+[weenie.bool]
+Stuck = true
+AllowGive = true
+Attackable = false
+
+[weenie.float]
+UseRadius = 3.0
+
+[weenie.string]
+Name = "Tanada Sajo"
+Template = "Face of the Clan"
+
+[weenie.did]
+Setup = 0x0200004E
+MotionTable = 0x09000001
+SoundTable = 0x20000002
+PaletteBase = 0x0400007E
+ClothingBase = 0x100006C7
+Icon = 0x06001036
+
+[weenie.attribute]
+Strength = { init_level = 110 }
+Endurance = { init_level = 140 }
+Quickness = { init_level = 190 }
+Coordination = { init_level = 190 }
+Focus = { init_level = 200 }
+Self = { init_level = 220 }
+
+[weenie.vital]
+MaxHealth = { init_level = 125, current_level = 195 }
+MaxStamina = { init_level = 110, current_level = 250 }
+MaxMana = { init_level = 155, current_level = 375 }
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 40326
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Truly? You wish to surrender this magnificent and elegant weapon?"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "Very well, as you like it..."
+
+[[weenie.emote.action]]
+type = "AwardLevelProportionalXP"
+order = 3
+extent = 1.0
+min_64 = 0
+max_64 = 16241572
+display = false
+percent = 0.05
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+order = 1
+extent = 1.0
+message = "Level_100-999"
+min = 100
+max = 999
+stat = 25
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TanadaHouseofFireCompleted"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You have already purified the scrolls for me! I can ask you for no more. You have brought peace to my family, and for that you have my eternal gratitude."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TanadaHouseofFireStarted"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Have you made your way to the Chamber of the Scrolls in the southern mountains at 52.2S, 63.2E yet?"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TanadaHouseofFireQuest_Flag"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Greetings! I can see you have aided my clan in the sensitive matter of the Temple of Black Waters. I am Tanada Sajo. You have aided us once before, so I must ask for your help again. Though your actions at the Temple of Black Waters helped free the majority of our clan from the thrall of Aerbax, another important task remains."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "Because Aerbax succeeded in corrupting the Masters of Air, Earth, and Water, he was able to steal the scroll of each House. Only my uncle's House of Fire remained uncorrupted. Aerbax has locked the scrolls inside infernal devices of his own creation and continues to try to influence the acolytes of the orders through them. We cannot appoint new Masters of the schools until the scrolls are recovered. Please, journey to the Chamber of the Scrolls in the southern mountains at 52.2S, 63.2E and destroy the devices imprisoning the scrolls. Free the scrolls and bring them to me, and I will see that you are richly rewarded."
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 2
+extent = 1.0
+message = "TanadaHouseofFireStarted"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "TanadaHouseofFireCompleted"
+
+[[weenie.emote.action]]
+type = "InqOwnsItems"
+extent = 1.0
+message = "OwnsItem-87695"
+destination_type = 0
+weenie_class_id = 87695
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "TanadaHouseofFireStarted"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "TanadaHouseofFireQuest_Flag"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "TanadaHouseofFireQuest_Flag"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "I am sorry, but unless you helped us in the matter of the Temple of Black Water, I cannot trust you on sensitive clan matters."
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "Level_100-999"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "TanadaHouseofFireCompleted"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "OwnsItem-87695"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "CheckOtherScrolls"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "OwnsItem-87698"
+
+[[weenie.emote.action]]
+type = "InqOwnsItems"
+extent = 1.0
+message = "OwnsItem-87701"
+destination_type = 0
+weenie_class_id = 87701
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "OwnsItem-87701"
+
+[[weenie.emote.action]]
+type = "TakeItems"
+extent = 1.0
+destination_type = 0
+weenie_class_id = 87695
+stack_size = -1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "TakeItems"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 87698
+stack_size = -1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "TakeItems"
+order = 2
+extent = 1.0
+destination_type = 0
+weenie_class_id = 87701
+stack_size = -1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+extent = 1.0
+message = "Well done! All three scrolls recovered. I would reward you myself, but my uncle, the Master of the House of Fire, wishes to see you. With no further delay, I shall take the scrolls from you and send you to see my uncle, Tanada Han-Tu."
+
+[[weenie.emote.action]]
+type = "CastSpellInstant"
+order = 4
+delay = 1.0
+extent = 1.0
+spell_id = 4956
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "OwnsItem-87695"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "TanadaHouseofFireStarted"
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "Level_100-999"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Please return to me when you are more experienced."
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "OwnsItem-87701"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Return to me when you have all 3 scrolls."
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "OwnsItem-87698"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Return to me when you have all 3 scrolls."
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "CheckOtherScrolls"
+
+[[weenie.emote.action]]
+type = "InqOwnsItems"
+extent = 1.0
+message = "OwnsItem-87698"
+destination_type = 0
+weenie_class_id = 87698
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false

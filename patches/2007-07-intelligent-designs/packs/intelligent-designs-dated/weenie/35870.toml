@@ -1,0 +1,123 @@
+[[weenie]]
+class = 35870
+class_name = "ace35870-themaster"
+type = "Creature"
+last_modified = "2022-08-22 03:09:27"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page; not before 2007-07-intelligent-designs, whose files first have its model, destination or skill (https://wiki.dereth.network/wiki/Intelligent_Designs)" }
+
+[weenie.int]
+ItemType = 16
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+PhysicsState = 2098200
+RadarBlipColor = 8
+ShowableOnRadar = 4
+
+[weenie.bool]
+Stuck = true
+AllowGive = true
+IgnoreCollisions = true
+ReportCollisions = true
+Ethereal = false
+GravityStatus = true
+Attackable = false
+ReportCollisionsAsEnvironment = true
+AiImmobile = true
+DontTurnOrMoveWhenGiving = true
+NpcLooksLikeObject = true
+
+[weenie.float]
+DefaultScale = 1.3
+UseRadius = 0.1
+
+[weenie.string]
+Name = "The Master"
+Use = "If you have been honored with this champion's password you may use this statue to enter the Champion Arena."
+
+[weenie.did]
+Setup = 0x02001708
+MotionTable = 0x090001C5
+SoundTable = 0x2000008C
+ClothingBase = 0x100006BE
+Icon = 0x06001036
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 34017
+stack_size = 1
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "AccessBoss18"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "AccessBoss18"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "Portal"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TheMasterPass24"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "Portal"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "AccessBoss18"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "24HourPass"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "TheMasterPass24"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "The statue's eyes flash and then fade. You have not met the requirements to enter the Arena of The Master."
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "24HourPass"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "TheMasterPass24"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "Portal"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "The statues eyes flash and you feel the pull of portal space."
+
+[[weenie.emote.action]]
+type = "CastSpellInstant"
+order = 1
+extent = 1.0
+spell_id = 4105

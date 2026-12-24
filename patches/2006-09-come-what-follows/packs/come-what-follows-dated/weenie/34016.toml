@@ -1,0 +1,316 @@
+[[weenie]]
+class = 34016
+class_name = "ace34016-masterliaooazaka"
+type = "Creature"
+last_modified = "2021-11-01 00:00:00"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/Come_What_Follows)" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 31
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+Level = 275
+PhysicsState = 6292504
+RadarBlipColor = 8
+Gender = 1
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+HeritageGroup = 3
+
+[weenie.bool]
+Stuck = true
+AllowGive = true
+IgnoreCollisions = true
+ReportCollisions = true
+GravityStatus = true
+Attackable = false
+ReportCollisionsAsEnvironment = true
+AllowEdgeSlide = true
+
+[weenie.float]
+UseRadius = 3.0
+
+[weenie.string]
+Name = "Master Liao Oazaka"
+Template = "Sensei"
+
+[weenie.did]
+Setup = 0x02000001
+MotionTable = 0x09000001
+SoundTable = 0x20000001
+Icon = 0x06000FF1
+
+[weenie.attribute]
+Strength = { init_level = 260 }
+Endurance = { init_level = 200 }
+Quickness = { init_level = 270 }
+Coordination = { init_level = 290 }
+Focus = { init_level = 250 }
+Self = { init_level = 200 }
+
+[weenie.vital]
+MaxHealth = { current_level = 100 }
+MaxStamina = { current_level = 200 }
+MaxMana = { current_level = 200 }
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 130
+palette = 93
+shade = 0.5
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 27215
+palette = 14
+shade = 0.4444
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 27218
+palette = 14
+shade = 0.1111
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 27219
+palette = 14
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 27216
+palette = 14
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 27217
+palette = 14
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 34015
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "My family smiles from the far-beyond place. Thank you."
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 2
+extent = 1.0
+message = "GoldenShuriken16Count"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+order = 3
+extent = 1.0
+message = "GoldenShuriken16Count"
+min = 16
+max = 99999
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 33973
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+destination_type = 0
+weenie_class_id = 33974
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 33975
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+destination_type = 0
+weenie_class_id = 33977
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 33977
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+destination_type = 0
+weenie_class_id = 33975
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 33974
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+destination_type = 0
+weenie_class_id = 33973
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "It has been told to me that the Tanada clan of the Nanjou Shou-jen have come through the portals from Ispar to Dereth! I bear a great grudge against them - my clan on Ispar was slain by them, leaving me with only a sister left alive. I desire revenge against them."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "I understand they hone their skills in the Egg Orchard, the Dark Design, the Path of the Blind, the Feeding Tubes, and the Forgotten Chasm now. Seek them there and slay them for me. Each bears upon themselves a golden shuriken bestowed upon them by their clan leader. If you give me sixteen of these shuriken to prove that you have slain many of their number, I shall give you a replica of the gear that the Nanjou Shou-jen wear. I understand that this appearance may be of interest to some."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "GoldenShuriken16Count"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "give_armor_piece"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.2
+quest = "give_armor_piece"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+destination_type = 0
+weenie_class_id = 33973
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 1
+extent = 1.0
+message = "GoldenShuriken16Count"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.4
+quest = "give_armor_piece"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+destination_type = 0
+weenie_class_id = 33974
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 1
+extent = 1.0
+message = "GoldenShuriken16Count"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.6
+quest = "give_armor_piece"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+destination_type = 0
+weenie_class_id = 33975
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 1
+extent = 1.0
+message = "GoldenShuriken16Count"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.8
+quest = "give_armor_piece"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+destination_type = 0
+weenie_class_id = 33976
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 1
+extent = 1.0
+message = "GoldenShuriken16Count"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "give_armor_piece"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+destination_type = 0
+weenie_class_id = 33977
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 1
+extent = 1.0
+message = "GoldenShuriken16Count"

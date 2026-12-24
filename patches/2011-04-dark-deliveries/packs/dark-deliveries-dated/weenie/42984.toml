@@ -1,0 +1,371 @@
+[[weenie]]
+class = 42984
+class_name = "ace42984-lorddargeth"
+type = "Creature"
+last_modified = "2022-08-22 03:09:27"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page, later than its class id (2010-06-shifting-gears) (https://wiki.dereth.network/wiki/Dark_Deliveries)" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 31
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+Level = 275
+PhysicsState = 6292504
+RadarBlipColor = 8
+Gender = 1
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+HeritageGroup = 1
+
+[weenie.bool]
+Stuck = true
+Attackable = false
+
+[weenie.float]
+UseRadius = 3.0
+
+[weenie.string]
+Name = "Lord Dargeth"
+Template = "Royal Knight"
+
+[weenie.did]
+Setup = 0x02000001
+MotionTable = 0x09000001
+SoundTable = 0x20000001
+PaletteBase = 0x0400007E
+Icon = 0x06001036
+
+[weenie.attribute]
+Strength = { init_level = 290 }
+Endurance = { init_level = 250 }
+Quickness = { init_level = 290 }
+Coordination = { init_level = 290 }
+Focus = { init_level = 200 }
+Self = { init_level = 200 }
+
+[weenie.vital]
+MaxHealth = { init_level = 196, current_level = 321 }
+MaxStamina = { init_level = 196, current_level = 446 }
+MaxMana = { init_level = 196, current_level = 396 }
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 42717
+stack_size = 1
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 2587
+palette = 14
+shade = 0.5
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 2601
+palette = 14
+shade = 0.5
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 21150
+palette = 93
+shade = 1.0
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 21151
+palette = 93
+shade = 1.0
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 21153
+palette = 93
+shade = 1.0
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 21154
+palette = 93
+shade = 1.0
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 21155
+palette = 93
+shade = 1.0
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 21156
+palette = 93
+shade = 1.0
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 21157
+palette = 93
+shade = 1.0
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 21159
+palette = 93
+shade = 1.0
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 44014
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Where did you get this?"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "You explain how you found the shield on a corpse in the ritual room hidden under the desert, where Emperor Geraine was performing his rituals to alter time."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+delay = 1.0
+extent = 1.0
+message = "Ahh, so you've seen. I won't speak more of it. If you wish to hear the tale, try Lady Daenerah. She sent you to that abominable place, she can explain what happened."
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 1
+extent = 1.0
+message = "QueenElysaInDangerCompleted"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "QueenElysaInDangerCompleted"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "I thank you once again for aiding our family in avoiding this tragedy. To think what might of happened to this kingdom if The Queen had been murdered. My soliders are tracking down leads on what vile woman could be behind all of this, but I already have my suspicions....."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+extent = 1.0
+message = "You must wait %tqt to complete this quest again."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "QueenElysaInDangerTalkElysa"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "The mission was a success then?"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "The details of the mission had to be kept secret even from yourself until the very end. The asassination had to look convincing. Do not worry however for the stand in queen and bodyguards arrived safely back at the lifestone as planned."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "I only wish we had gotten to learn the identity of the witch behind this plan."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+delay = 1.0
+extent = 1.0
+message = "Hopefully we will not need to call on your services again anytime soon."
+
+[[weenie.emote.action]]
+type = "AwardLevelProportionalXP"
+order = 4
+extent = 1.0
+min_64 = 0
+max_64 = 40000000
+display = false
+percent = 1.25
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 5
+extent = 1.0
+message = "QueenElysaInDangerStart"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 6
+extent = 1.0
+message = "QueenElysaInDangerTalkElysa"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 7
+extent = 1.0
+message = "QueenElysaInDangerGaveYuudaiBow"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 8
+extent = 1.0
+message = "QueenElysaInDangerTalkYuudai"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 9
+extent = 1.0
+message = "QueenElysaInDangerTalkMessenger"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 10
+extent = 1.0
+message = "QueenElysaInDangerCompleted"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "QueenElysaInDangerStart"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "QueenElysaInDangerTalkMessenger"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "QueenElysaInDangerTalkMessenger"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "QueenElysaInDangerTalkYuudai"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "QueenElysaInDangerTalkYuudai"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "I would go kill that man myself if I didn't think he would run at the sight of me."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Do as he says, quickly, and let's find out as much information as we can."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "QueenElysaInDangerCompleted"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "QueenElysaInDangerTalkElysa"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "QueenElysaInDangerTalkElysa"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "QueenElysaInDangerStart"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "QueenElysaInDangerTalkYuudai"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Do as he says, quickly, and let's find out as much information as we can."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "QueenElysaInDangerTalkMessenger"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Have you spoken with the stranger in Glenden Wood?"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "QueenElysaInDangerStart"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Disturbing news has come from a stranger who insists he remain unknown."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "Normally I would not trust such a person but his information was detailed, and contained many truths."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "I need you to make contact with this stranger right away, for there is no time to lose."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+delay = 1.0
+extent = 1.0
+message = "Search for him in the town of Glenden Wood, and do whatever he asks without question."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 4
+delay = 1.0
+extent = 1.0
+message = "Go now, and may luck be on our side."
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 5
+extent = 1.0
+message = "QueenElysaInDangerStart"

@@ -1,0 +1,109 @@
+[[weenie]]
+class = 53213
+class_name = "ace53213-guardianofwillow"
+type = "Creature"
+last_modified = "2021-11-01 00:00:00"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: by its own page (https://wiki.dereth.network/wiki/Access_to_the_Viridian_Rise)" }
+
+[weenie.int]
+ItemType = 16
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+PhysicsState = 6294552
+RadarBlipColor = 8
+ShowableOnRadar = 4
+
+[weenie.bool]
+Stuck = true
+IgnoreCollisions = true
+ReportCollisions = true
+GravityStatus = true
+LightsStatus = true
+Attackable = false
+ReportCollisionsAsEnvironment = true
+AllowEdgeSlide = true
+AiImmobile = true
+DontTurnOrMoveWhenGiving = true
+NpcLooksLikeObject = true
+
+[weenie.float]
+UseRadius = 3.0
+
+[weenie.string]
+Name = "Guardian of Willow"
+LongDesc = "An ancient statue infused with the magic of the Viridian Rise."
+
+[weenie.did]
+Setup = 0x020011AA
+MotionTable = 0x090000CB
+SoundTable = 0x2000008C
+Icon = 0x060061B7
+PhysicsEffectTable = 0x3400002A
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "viridianRitualFail@4"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "viridianRitualFail@4"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "The statue remains inert."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "viridianRitual3"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+extent = 1.0
+message = "viridianRitual3"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 1
+extent = 1.0
+message = "viridianRitual4"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 2
+extent = 1.0
+message = "The eyes of the statue briefly burn with blue flame."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "viridianRitualFail@4"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "viridianRitual3"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "viridianRitual3"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+extent = 1.0
+message = "viridianRitualFail"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+extent = 1.0
+message = "The statue remains inert."

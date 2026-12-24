@@ -1,0 +1,1793 @@
+[[weenie]]
+class = 39983
+class_name = "ace39983-randgamehunter"
+type = "Creature"
+last_modified = "2024-10-29 16:22:18"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/Shifting_Tactics)" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 31
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+Level = 150
+PhysicsState = 6292504
+RadarBlipColor = 8
+Gender = 1
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+HeritageGroup = 1
+DamageRating = 5
+
+[weenie.bool]
+Stuck = true
+AllowGive = true
+ReportCollisions = true
+Ethereal = false
+Attackable = false
+ReportCollisionsAsEnvironment = true
+AllowEdgeSlide = true
+AiImmobile = true
+
+[weenie.float]
+HeartbeatInterval = 5.0
+HeartbeatTimestamp = 0.0
+HealthRate = 0.16
+StaminaRate = 5.0
+ManaRate = 1.0
+ArmorModVsSlash = 0.9
+ArmorModVsPierce = 1.0
+ArmorModVsBludgeon = 1.1
+ArmorModVsCold = 0.4
+ArmorModVsFire = 0.4
+ArmorModVsAcid = 1.0
+ArmorModVsElectric = 0.6
+UseRadius = 3.0
+ResistSlash = 1.0
+ResistPierce = 1.0
+ResistBludgeon = 1.0
+ResistFire = 1.0
+ResistCold = 1.0
+ResistAcid = 1.0
+ResistElectric = 1.0
+ResistHealthBoost = 1.0
+ResistStaminaDrain = 1.0
+ResistStaminaBoost = 1.0
+ResistManaDrain = 1.0
+ResistManaBoost = 1.0
+ObviousRadarRange = 10.0
+ResistHealthDrain = 1.0
+
+[weenie.string]
+Name = "Rand, Game Hunter"
+Template = "Game Hunter"
+
+[weenie.did]
+Setup = 0x02000001
+MotionTable = 0x09000001
+SoundTable = 0x20000001
+PaletteBase = 0x0400007E
+Icon = 0x06001036
+
+[weenie.attribute]
+Strength = { init_level = 255 }
+Endurance = { init_level = 220 }
+Quickness = { init_level = 240 }
+Coordination = { init_level = 240 }
+Focus = { init_level = 90 }
+Self = { init_level = 90 }
+
+[weenie.vital]
+MaxHealth = { init_level = 125, current_level = 235 }
+MaxStamina = { init_level = 110, current_level = 330 }
+MaxMana = { init_level = 55, current_level = 145 }
+
+[weenie.body_part]
+Head = { d_type = 4, bh = 1, hlf = 0.33, hrf = 0.33, hlb = 0.33, hrb = 0.33 }
+Chest = { d_type = 4, bh = 2, hlf = 0.44, mlf = 0.17, hrf = 0.44, mrf = 0.17, hlb = 0.44, mlb = 0.17, hrb = 0.44, mrb = 0.17 }
+Abdomen = { d_type = 4, bh = 3, mlf = 0.17, mrf = 0.17, mlb = 0.17, mrb = 0.17 }
+UpperArm = { d_type = 4, bh = 1, hlf = 0.23, mlf = 0.03, hrf = 0.23, mrf = 0.03, hlb = 0.23, mlb = 0.03, hrb = 0.23, mrb = 0.03 }
+LowerArm = { d_type = 4, bh = 2, mlf = 0.3, mrf = 0.3, mlb = 0.3, mrb = 0.3 }
+Hand = { d_type = 4, d_val = 2, d_var = 0.75, bh = 2, mlf = 0.2, mrf = 0.2, mlb = 0.2, mrb = 0.2 }
+UpperLeg = { d_type = 4, bh = 3, mlf = 0.13, llf = 0.18, mrf = 0.13, lrf = 0.18, mlb = 0.13, llb = 0.18, mrb = 0.13, lrb = 0.18 }
+LowerLeg = { d_type = 4, bh = 3, llf = 0.6, lrf = 0.6, llb = 0.6, lrb = 0.6 }
+Foot = { d_type = 4, d_val = 2, d_var = 0.75, bh = 3, llf = 0.22, lrf = 0.22, llb = 0.22, lrb = 0.22 }
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 35915
+stack_size = 1
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 37196
+stack_size = 1
+palette = 17
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 37299
+stack_size = 1
+palette = 17
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 37201
+stack_size = 1
+palette = 17
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 37208
+stack_size = 1
+palette = 17
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 37188
+stack_size = 1
+palette = 17
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 39984
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqOwnsItems"
+order = 1
+extent = 1.0
+message = "OwnsItem-39984"
+destination_type = 0
+weenie_class_id = 39984
+stack_size = 10
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "As a game hunter I've tagged a variety of creatures to test your skills. Kill these creatures to test your skills and prove your abilities and I'll make it worth your while."
+
+[[weenie.emote.action]]
+type = "InqEvent"
+order = 2
+extent = 1.0
+message = "EventFallFestival"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "MGHEasyCompleted"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "MGHGroupSixModerate"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "KillTaskMGHVoraciousEater"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+extent = 1.0
+message = "MGHEasyCompleted"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 1
+extent = 1.0
+message = "KillTaskMGHVoraciousEater"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "Excellent work. I'll be able to reward you again tomorrow."
+
+[[weenie.emote.action]]
+type = "AwardXP"
+order = 3
+extent = 1.0
+amount_64 = 500000
+hero_xp_64 = 0
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 4
+extent = 1.0
+message = "MGHGroupSixModerate"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "KillTaskMGHVoraciousEater@1-9"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You'll have to kill a few more Voracious Eaters and return to me."
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 1
+extent = 1.0
+message = "MGHGroupSixModerate"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "MGHModerateCompleted"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "MGHGroupSixHard"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "KillTaskMGHAbhorrentEater"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+extent = 1.0
+message = "MGHModerateCompleted"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 1
+extent = 1.0
+message = "KillTaskMGHAbhorrentEater"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "Excellent work. I'll be able to reward you again tomorrow."
+
+[[weenie.emote.action]]
+type = "AwardXP"
+order = 3
+extent = 1.0
+amount_64 = 2000000
+hero_xp_64 = 0
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 4
+extent = 1.0
+message = "MGHGroupSixHard"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "KillTaskMGHAbhorrentEater@1-9"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You'll have to kill a few more Abhorrent Eaters and return to me."
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 1
+extent = 1.0
+message = "MGHGroupSixHard"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "MGHHardCompleted"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "MGHGroupSixVeryHard"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "KillTaskMGHTumerok"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+extent = 1.0
+message = "MGHHardCompleted"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 1
+extent = 1.0
+message = "KillTaskMGHTumerok"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "Excellent work. I'll be able to reward you again tomorrow."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 3
+extent = 1.0
+destination_type = 0
+weenie_class_id = 39984
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "AwardXP"
+order = 4
+extent = 1.0
+amount_64 = 5000000
+hero_xp_64 = 0
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 5
+extent = 1.0
+message = "MGHGroupSixVeryHard"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "KillTaskMGHTumerok@1-9"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You'll have to kill a few more Tumeroks in the Valley of Death and return to me."
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 1
+extent = 1.0
+message = "MGHGroupSixVeryHard"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "MGHVeryHardCompleted"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "MGHGroupSixExtreme"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "KillTaskMGHRemoran"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+extent = 1.0
+message = "MGHVeryHardCompleted"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 1
+extent = 1.0
+message = "KillTaskMGHRemoran"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "Excellent work. I'll be able to reward you again tomorrow."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 3
+extent = 1.0
+destination_type = 0
+weenie_class_id = 39984
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "AwardXP"
+order = 4
+extent = 1.0
+amount_64 = 10000000
+hero_xp_64 = 0
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 5
+extent = 1.0
+message = "MGHGroupSixExtreme"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "KillTaskMGHRemoran@1-9"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You'll have to kill a few more Dark Isle Remorans and return to me."
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 1
+extent = 1.0
+message = "MGHGroupSixExtreme"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "KillTaskMGHWasp"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+extent = 1.0
+message = "MGHExtremeCompleted"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 1
+extent = 1.0
+message = "KillTaskMGHWasp"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "Excellent work. I'll be able to reward you again tomorrow."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 3
+extent = 1.0
+destination_type = 0
+weenie_class_id = 39984
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "AwardXP"
+order = 4
+extent = 1.0
+amount_64 = 15000000
+hero_xp_64 = 0
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "KillTaskMGHWasp@1-9"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You'll have to kill a few more Giant Jungle and Agitated Phyntos and return to me."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "MGHEasyCompleted@2"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "MGHGroupSeasonalModerate"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "KillTaskMGHVScarecrows"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+extent = 1.0
+message = "MGHEasyCompleted"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 1
+extent = 1.0
+message = "KillTaskMGHVScarecrows"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "Excellent work. I'll be able to reward you again tomorrow."
+
+[[weenie.emote.action]]
+type = "AwardXP"
+order = 3
+extent = 1.0
+amount_64 = 500000
+hero_xp_64 = 0
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 4
+extent = 1.0
+message = "MGHGroupSeasonalModerate"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "KillTaskMGHVScarecrows@1-9"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You'll have to kill a few more Vile, Vicious and Villainous Scarecrows and return to me."
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 1
+extent = 1.0
+message = "MGHGroupSeasonalModerate"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "MGHModerateCompleted@2"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "MGHGroupSeasonalHard"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "KillTaskMGHUndeadSailor"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+extent = 1.0
+message = "MGHModerateCompleted"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 1
+extent = 1.0
+message = "KillTaskMGHUndeadSailor"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "Excellent work. I'll be able to reward you again tomorrow."
+
+[[weenie.emote.action]]
+type = "AwardXP"
+order = 3
+extent = 1.0
+amount_64 = 2000000
+hero_xp_64 = 0
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 4
+extent = 1.0
+message = "MGHGroupSeasonalHard"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "KillTaskMGHUndeadSailor@1-9"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You'll have to kill a few more Undead Sailors and return to me."
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 1
+extent = 1.0
+message = "MGHGroupSeasonalHard"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "MGHHardCompleted@2"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "MGHGroupSeasonalVeryHard"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "KillTaskMGHPyreChampion"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+extent = 1.0
+message = "MGHHardCompleted"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 1
+extent = 1.0
+message = "KillTaskMGHPyreChampion"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "Excellent work. I'll be able to reward you again tomorrow."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 3
+extent = 1.0
+destination_type = 0
+weenie_class_id = 39984
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "AwardXP"
+order = 4
+extent = 1.0
+amount_64 = 5000000
+hero_xp_64 = 0
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 5
+extent = 1.0
+message = "MGHGroupSeasonalVeryHard"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "KillTaskMGHPyreChampion@1-9"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You'll have to kill a few more Pyre Champions and return to me."
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 1
+extent = 1.0
+message = "MGHGroupSeasonalVeryHard"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "MGHVeryHardCompleted@2"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "MGHGroupSeasonalExtreme"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "KillTaskMGHWightCaptain"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+extent = 1.0
+message = "MGHVeryHardCompleted"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 1
+extent = 1.0
+message = "KillTaskMGHWightCaptain"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "Excellent work. I'll be able to reward you again tomorrow."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 3
+extent = 1.0
+destination_type = 0
+weenie_class_id = 39984
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "AwardXP"
+order = 4
+extent = 1.0
+amount_64 = 10000000
+hero_xp_64 = 0
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 5
+extent = 1.0
+message = "MGHGroupSeasonalExtreme"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "KillTaskMGHWightCaptain@1-9"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You'll have to kill a few more Wight Captains and return to me."
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 1
+extent = 1.0
+message = "MGHGroupSeasonalExtreme"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "KillTaskMGHHarvestReaper"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+extent = 1.0
+message = "MGHExtremeCompleted"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 1
+extent = 1.0
+message = "KillTaskMGHHarvestReaper"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "Excellent work. I'll be able to reward you again tomorrow."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 3
+extent = 1.0
+destination_type = 0
+weenie_class_id = 39984
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "AwardXP"
+order = 4
+extent = 1.0
+amount_64 = 15000000
+hero_xp_64 = 0
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "KillTaskMGHHarvestReaper@1-9"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You'll have to kill a few more Harvest Reapers and return to me."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "MGHEasyCompleted"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "KillTaskMGHVoraciousEater"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "KillTaskMGHVoraciousEater"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "KillTaskMGHVoraciousEater@1-9"
+min = 1
+max = 9
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "KillTaskMGHVoraciousEater@1-9"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "This month I've tagged Voracious Eaters as the moderate difficulty prey."
+
+[[weenie.emote.action]]
+type = "SetQuestCompletions"
+order = 1
+extent = 1.0
+message = "KillTaskMGHVoraciousEater"
+amount = 0
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 2
+extent = 1.0
+message = "MGHGroupSixModerate"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "MGHModerateCompleted"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "KillTaskMGHAbhorrentEater"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "KillTaskMGHAbhorrentEater"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "KillTaskMGHAbhorrentEater@1-9"
+min = 1
+max = 9
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "KillTaskMGHAbhorrentEater@1-9"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "This month I've tagged Abhorrent Eaters as the medium difficulty prey."
+
+[[weenie.emote.action]]
+type = "SetQuestCompletions"
+order = 1
+extent = 1.0
+message = "KillTaskMGHAbhorrentEater"
+amount = 0
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 2
+extent = 1.0
+message = "MGHGroupSixHard"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "MGHHardCompleted"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "KillTaskMGHTumerok"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "KillTaskMGHTumerok"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "KillTaskMGHTumerok@1-9"
+min = 1
+max = 9
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "KillTaskMGHTumerok@1-9"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "This month I've tagged Tumeroks in the Valley of Death as the high difficulty prey."
+
+[[weenie.emote.action]]
+type = "SetQuestCompletions"
+order = 1
+extent = 1.0
+message = "KillTaskMGHTumerok"
+amount = 0
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 2
+extent = 1.0
+message = "MGHGroupSixVeryHard"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "MGHVeryHardCompleted"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "KillTaskMGHRemoran"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "KillTaskMGHRemoran"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "KillTaskMGHRemoran@1-9"
+min = 1
+max = 9
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "KillTaskMGHRemoran@1-9"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "This month I've tagged Dark Isle Remorans as one of the most difficult prey."
+
+[[weenie.emote.action]]
+type = "SetQuestCompletions"
+order = 1
+extent = 1.0
+message = "KillTaskMGHRemoran"
+amount = 0
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 2
+extent = 1.0
+message = "MGHGroupSixExtreme"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "MGHExtremeCompleted"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "KillTaskMGHWasp"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "KillTaskMGHWasp"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "KillTaskMGHWasp@1-9"
+min = 1
+max = 9
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "KillTaskMGHWasp@1-9"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "This month I've tagged Giant Jungle and Agitated Phyntos as the other prey of highest difficulty."
+
+[[weenie.emote.action]]
+type = "SetQuestCompletions"
+order = 1
+extent = 1.0
+message = "KillTaskMGHWasp"
+amount = 0
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "MGHEasyCompleted@2"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "KillTaskMGHVScarecrows"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "KillTaskMGHVScarecrows"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "KillTaskMGHVScarecrows@1-9"
+min = 1
+max = 9
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "KillTaskMGHVScarecrows@1-9"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "This month I've tagged Vile, Vicious and Villainous Scarecrows as the moderate difficulty prey."
+
+[[weenie.emote.action]]
+type = "SetQuestCompletions"
+order = 1
+extent = 1.0
+message = "KillTaskMGHVScarecrows"
+amount = 0
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 2
+extent = 1.0
+message = "MGHGroupSeasonalModerate"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "MGHModerateCompleted@2"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "KillTaskMGHUndeadSailor"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "KillTaskMGHUndeadSailor"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "KillTaskMGHUndeadSailor@1-9"
+min = 1
+max = 9
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "KillTaskMGHUndeadSailor@1-9"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "This month I've tagged Undead Sailors as the medium difficulty prey."
+
+[[weenie.emote.action]]
+type = "SetQuestCompletions"
+order = 1
+extent = 1.0
+message = "KillTaskMGHUndeadSailor"
+amount = 0
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 2
+extent = 1.0
+message = "MGHGroupSeasonalHard"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "MGHHardCompleted@2"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "KillTaskMGHPyreChampion"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "KillTaskMGHPyreChampion"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "KillTaskMGHPyreChampion@1-9"
+min = 1
+max = 9
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "KillTaskMGHPyreChampion@1-9"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "This month I've tagged Pyre Champions as the high difficulty prey."
+
+[[weenie.emote.action]]
+type = "SetQuestCompletions"
+order = 1
+extent = 1.0
+message = "KillTaskMGHPyreChampion"
+amount = 0
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 2
+extent = 1.0
+message = "MGHGroupSeasonalVeryHard"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "MGHVeryHardCompleted@2"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "KillTaskMGHWightCaptain"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "KillTaskMGHWightCaptain"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "KillTaskMGHWightCaptain@1-9"
+min = 1
+max = 9
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "KillTaskMGHWightCaptain@1-9"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "This month I've tagged Wight Captains as one of the most difficult prey."
+
+[[weenie.emote.action]]
+type = "SetQuestCompletions"
+order = 1
+extent = 1.0
+message = "KillTaskMGHWightCaptain"
+amount = 0
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 2
+extent = 1.0
+message = "MGHGroupSeasonalExtreme"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "MGHExtremeCompleted@2"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "KillTaskMGHHarvestReaper"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "KillTaskMGHHarvestReaper"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "KillTaskMGHHarvestReaper@1-9"
+min = 1
+max = 9
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "KillTaskMGHHarvestReaper@1-9"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "This month I've tagged Harvest Reapers as the other prey of highest difficulty."
+
+[[weenie.emote.action]]
+type = "SetQuestCompletions"
+order = 1
+extent = 1.0
+message = "KillTaskMGHHarvestReaper"
+amount = 0
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "OwnsItem-39984"
+
+[[weenie.emote.action]]
+type = "TakeItems"
+extent = 1.0
+destination_type = 0
+weenie_class_id = 39984
+stack_size = 10
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "I see you've proven your abilities to us in the past. Accept this key as a reward for your services."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 2
+extent = 1.0
+destination_type = 0
+weenie_class_id = 38456
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "OwnsItem-39984"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Return to me when you have 10 of these."
+
+[[weenie.emote]]
+category = "EventSuccess"
+probability = 1.0
+quest = "EventFallFestival"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+extent = 1.0
+message = "KillTaskMGHVoraciousEater"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 1
+extent = 1.0
+message = "KillTaskMGHAbhorrentEater"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 2
+extent = 1.0
+message = "KillTaskMGHTumerok"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 3
+extent = 1.0
+message = "KillTaskMGHRemoran"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 4
+extent = 1.0
+message = "KillTaskMGHWasp"
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 5
+extent = 1.0
+message = "MGHGroupSeasonal"
+
+[[weenie.emote]]
+category = "EventSuccess"
+probability = 1.0
+quest = "MGHGroupOne"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "MGHGroupOne"
+
+[[weenie.emote]]
+category = "EventSuccess"
+probability = 1.0
+quest = "MGHGroupTwo"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "MGHGroupTwo"
+
+[[weenie.emote]]
+category = "EventSuccess"
+probability = 1.0
+quest = "MGHGroupThree"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "MGHGroupThree"
+
+[[weenie.emote]]
+category = "EventSuccess"
+probability = 1.0
+quest = "MGHGroupFour"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "MGHGroupFour"
+
+[[weenie.emote]]
+category = "EventSuccess"
+probability = 1.0
+quest = "MGHGroupFive"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "MGHGroupFive"
+
+[[weenie.emote]]
+category = "EventSuccess"
+probability = 1.0
+quest = "MGHGroupSix"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "MGHGroupSix"
+
+[[weenie.emote]]
+category = "EventSuccess"
+probability = 1.0
+quest = "MGHGroupSeven"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "MGHGroupSeven"
+
+[[weenie.emote]]
+category = "EventSuccess"
+probability = 1.0
+quest = "MGHGroupEight"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "MGHGroupEight"
+
+[[weenie.emote]]
+category = "EventSuccess"
+probability = 1.0
+quest = "MGHGroupNine"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "MGHGroupNine"
+
+[[weenie.emote]]
+category = "EventSuccess"
+probability = 1.0
+quest = "MGHGroupTen"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "MGHGroupTen"
+
+[[weenie.emote]]
+category = "EventFailure"
+probability = 1.0
+quest = "EventFallFestival"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+extent = 1.0
+message = "KillTaskMGHVScarecrows"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 1
+extent = 1.0
+message = "KillTaskMGHUndeadSailor"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 2
+extent = 1.0
+message = "KillTaskMGHPyreChampion"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 3
+extent = 1.0
+message = "KillTaskMGHWightCaptain"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 4
+extent = 1.0
+message = "KillTaskMGHHarvestReaper"
+
+[[weenie.emote.action]]
+type = "InqEvent"
+order = 5
+extent = 1.0
+message = "MGHGroupOne"
+
+[[weenie.emote]]
+category = "EventFailure"
+probability = 1.0
+quest = "MGHGroupOne"
+
+[[weenie.emote.action]]
+type = "InqEvent"
+extent = 1.0
+message = "MGHGroupTwo"
+
+[[weenie.emote]]
+category = "EventFailure"
+probability = 1.0
+quest = "MGHGroupTwo"
+
+[[weenie.emote.action]]
+type = "InqEvent"
+extent = 1.0
+message = "MGHGroupThree"
+
+[[weenie.emote]]
+category = "EventFailure"
+probability = 1.0
+quest = "MGHGroupThree"
+
+[[weenie.emote.action]]
+type = "InqEvent"
+extent = 1.0
+message = "MGHGroupFour"
+
+[[weenie.emote]]
+category = "EventFailure"
+probability = 1.0
+quest = "MGHGroupFour"
+
+[[weenie.emote.action]]
+type = "InqEvent"
+extent = 1.0
+message = "MGHGroupFive"
+
+[[weenie.emote]]
+category = "EventFailure"
+probability = 1.0
+quest = "MGHGroupFive"
+
+[[weenie.emote.action]]
+type = "InqEvent"
+extent = 1.0
+message = "MGHGroupSix"
+
+[[weenie.emote]]
+category = "EventFailure"
+probability = 1.0
+quest = "MGHGroupSix"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+extent = 1.0
+message = "KillTaskMGHVoraciousEater"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 1
+extent = 1.0
+message = "KillTaskMGHAbhorrentEater"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 2
+extent = 1.0
+message = "KillTaskMGHTumerok"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 3
+extent = 1.0
+message = "KillTaskMGHRemoran"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 4
+extent = 1.0
+message = "KillTaskMGHWasp"
+
+[[weenie.emote.action]]
+type = "InqEvent"
+order = 5
+extent = 1.0
+message = "MGHGroupSeven"
+
+[[weenie.emote]]
+category = "EventFailure"
+probability = 1.0
+quest = "MGHGroupSeven"
+
+[[weenie.emote.action]]
+type = "InqEvent"
+extent = 1.0
+message = "MGHGroupEight"
+
+[[weenie.emote]]
+category = "EventFailure"
+probability = 1.0
+quest = "MGHGroupEight"
+
+[[weenie.emote.action]]
+type = "InqEvent"
+extent = 1.0
+message = "MGHGroupNine"
+
+[[weenie.emote]]
+category = "EventFailure"
+probability = 1.0
+quest = "MGHGroupNine"
+
+[[weenie.emote.action]]
+type = "InqEvent"
+extent = 1.0
+message = "MGHGroupTen"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "MGHGroupOne"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "One"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "MGHGroupTwo"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Two"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "MGHGroupThree"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Three"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "MGHGroupFour"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Four"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "MGHGroupFive"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Five"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "MGHGroupSix"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "MGHGroupSixEasy"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "MGHGroupSixEasy"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "MGHEasyCompleted"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "MGHGroupSixModerate"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "MGHModerateCompleted"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "MGHGroupSixHard"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "MGHHardCompleted"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "MGHGroupSixVeryHard"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "MGHVeryHardCompleted"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "MGHGroupSixExtreme"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "MGHExtremeCompleted"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "MGHGroupSeven"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Seven"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "MGHGroupEight"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Eight"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "MGHGroupNine"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Nine"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "MGHGroupTen"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Ten"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "MGHGroupSeasonal"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "MGHGroupSeasonalEasy"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "MGHGroupSeasonalEasy"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "MGHEasyCompleted@2"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "MGHGroupSeasonalModerate"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "MGHModerateCompleted@2"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "MGHGroupSeasonalHard"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "MGHHardCompleted@2"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "MGHGroupSeasonalVeryHard"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "MGHVeryHardCompleted@2"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "MGHGroupSeasonalExtreme"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "MGHExtremeCompleted@2"

@@ -2,11 +2,14 @@
 # captures each step names, by their ids in the archive's list. Generated from the month-by-month study;
 # regenerate it, never edit by hand.
 #
+# Portal 2000-10-08 lacks records the capture before it and later ones have, so it is laid over that one.
+# Rooms this month's buildings open onto, which its own captures lack.
 
 [portal]
 base = 2112
 steps = [
-  { whole = "portal-2000-10-08", removes = true },
+  { whole = "portal-2000-08-22", removes = true },
+  { whole = "portal-2000-10-08", removes = false },
 ]
 
 [cell]
@@ -14,4 +17,8 @@ base = 1593
 steps = [
   { whole = "cell-2000-08-22", removes = true },
   { partial = "cell-2000-10-01" },
+  { records = [
+    0xBC9D0100, 0xBC9D0101, 0xBC9D0102, 0xBC9D0103, 0xBC9D0104, 0xBC9D0105, 0xBC9D0106, 0xBC9D0107,
+    0xBC9D0108, 0xBC9D0109, 0xBD9D0100, 0xBD9D0101,
+  ], from = "cell-2000-12-31" },
 ]

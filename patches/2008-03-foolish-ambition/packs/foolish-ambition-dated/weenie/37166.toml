@@ -1,0 +1,252 @@
+[[weenie]]
+class = 37166
+class_name = "ace37166-danirathedusty"
+type = "Creature"
+last_modified = "2022-08-22 03:09:27"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/Foolish_Ambition)" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 31
+PaletteTemplate = 17
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+Level = 160
+PhysicsState = 6292504
+RadarBlipColor = 8
+Gender = 2
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+HeritageGroup = 1
+
+[weenie.bool]
+Stuck = true
+AllowGive = true
+Attackable = false
+
+[weenie.float]
+Shade = 0.493
+UseRadius = 3.0
+
+[weenie.string]
+Name = "Danira the Dusty"
+Template = "Scholar of Dericostian Texts"
+
+[weenie.did]
+Setup = 0x0200004E
+MotionTable = 0x09000001
+SoundTable = 0x20000001
+PaletteBase = 0x0400007E
+ClothingBase = 0x1000018E
+Icon = 0x06001036
+
+[weenie.attribute]
+Strength = { init_level = 160 }
+Endurance = { init_level = 180 }
+Quickness = { init_level = 120 }
+Coordination = { init_level = 150 }
+Focus = { init_level = 200 }
+Self = { init_level = 220 }
+
+[weenie.vital]
+MaxHealth = { init_level = 125, current_level = 215 }
+MaxStamina = { init_level = 110, current_level = 290 }
+MaxMana = { init_level = 55, current_level = 275 }
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 37168
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Yes, this is the seal of Rytheran's that I asked you to find, but the seal itself does me no good. As I told you, the gate to Rytheran's Library can be found near the old Mage Academy. The entrance portal to that dungeon can be found at 74.7 N, 18.5 E. Search for some new formation or artifact near that portal."
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 37167
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 1
+extent = 1.0
+message = "rythjournalrepeat"
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 1
+extent = 1.0
+message = "rythjournalstart"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "rythjournalstart"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "I've asked you to fetch Lord Rytheran's journal, have I not? Have you found the book yet?"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "rythjournalrepeat"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You recovered Rytheran's journal? Excellent!"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "Danira briefly skims the pages of Dericostian runes."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "Unfortunate... The journal provides little information about where he has hidden the Book of Eibhil. I suppose it was too much to hope for. Still, this book has done much to illuminate the undead lord's thinking, and it shows us that he is intimately involved with the ley line disturbances and the rise of the graveyard... Oh, what has Rytheran unleashed?"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+delay = 1.0
+extent = 1.0
+message = "I thank you for this. I'll provide you with a translation of the text, for your own edification, and some practical knowledge..."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 4
+extent = 1.0
+destination_type = 0
+weenie_class_id = 37186
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "AwardLevelProportionalXP"
+order = 5
+extent = 1.0
+min_64 = 0
+max_64 = 123848273
+display = false
+percent = 0.125
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 6
+extent = 1.0
+message = "rythjournalstart"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "rythjournalstart"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Ah, you may be able to help me. I seek an artifact of the dread undead lord Rytheran. I think the ley line disturbances across the realm have opened up a gate into his personal library. There is some kind of gate that appeared within the old Mage Academy... But I believe, to enter it, you must have a seal of Rytheran's... A seal that my scouts have traced to a crypt in the Empyrean Graveyard in the Direlands. The graveyard can be found at 65 S, 44 W, but I do not know which crypt within its expansive grounds would contain the seal you need."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "Go search the crypts in that graveyard, and try to find Rytheran's lordly seal that will allow you into his Library. Enter the library through the gate near the Mage Academy and search for books. It may be too much to ask that the Book of Eibhil is still in there, but perhaps some journal of Rytheran's would help illuminate the trail to that terrifying artifact. In any case, please bring me whatever books you may find in there."
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 2
+extent = 1.0
+message = "rythjournalstart"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "rythjournalrepeat"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You recovered Rytheran's journal? Excellent!"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "Danira briefly skims the pages of Dericostian runes."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "Unfortunate... The journal provides little information about where he has hidden the Book of Eibhil. I suppose it was too much to hope for. Still, this book has done much to illuminate the undead lord's thinking, and it shows us that he is intimately involved with the ley line disturbances and the rise of the graveyard... Oh, what has Rytheran unleashed?"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+delay = 1.0
+extent = 1.0
+message = "I thank you for this. I'll provide you with a translation of the text, for your own edification, and some practical knowledge..."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 4
+extent = 1.0
+destination_type = 0
+weenie_class_id = 37186
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "AwardLevelProportionalXP"
+order = 5
+extent = 1.0
+min_64 = 0
+max_64 = 247696546
+display = false
+percent = 0.25
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 6
+extent = 1.0
+message = "rythjournalrepeat"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 7
+extent = 1.0
+message = "rythjournalstart"

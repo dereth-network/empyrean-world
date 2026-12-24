@@ -1,0 +1,158 @@
+[[weenie]]
+class = 31941
+class_name = "ace31941-darrell"
+type = "Creature"
+last_modified = "2022-08-22 03:09:27"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/Under_Cover_of_Night)" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 31
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+Level = 110
+PhysicsState = 6292504
+RadarBlipColor = 8
+Gender = 1
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+HeritageGroup = 1
+
+[weenie.bool]
+Stuck = true
+IgnoreCollisions = true
+ReportCollisions = true
+Ethereal = false
+GravityStatus = true
+Attackable = false
+ReportCollisionsAsEnvironment = true
+AllowEdgeSlide = true
+
+[weenie.float]
+UseRadius = 3.0
+
+[weenie.string]
+Name = "Dar Rell"
+Template = "Carenzi Rebel "
+
+[weenie.did]
+Setup = 0x02000001
+MotionTable = 0x09000001
+SoundTable = 0x20000001
+PaletteBase = 0x0400007E
+Icon = 0x06001036
+
+[weenie.attribute]
+Strength = { init_level = 200 }
+Endurance = { init_level = 150 }
+Quickness = { init_level = 220 }
+Coordination = { init_level = 200 }
+Focus = { init_level = 150 }
+Self = { init_level = 150 }
+
+[weenie.vital]
+MaxHealth = { init_level = 10, current_level = 85 }
+MaxStamina = { init_level = 10, current_level = 160 }
+MaxMana = { init_level = 10, current_level = 160 }
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 2587
+stack_size = 1
+palette = 4
+shade = 0.6364
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 2601
+stack_size = 1
+palette = 9
+shade = 0.0179
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 133
+stack_size = 1
+palette = 9
+shade = 0.1667
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 70047
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+extent = 1.0
+message = "Dar Rell panics when you show him the Grazer Bug!"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "I got captured and they made me swallow it! I didn't have a choice. Please believe me. Don't show this to Jedeth. Please..."
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.085
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000051
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.1
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000052
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.15
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000053
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.2
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000054
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "What good are we doing? A bunch of nobodies trying to fend off an invading army. Impossible! Sometimes I think we should lay down our arms and go back home."

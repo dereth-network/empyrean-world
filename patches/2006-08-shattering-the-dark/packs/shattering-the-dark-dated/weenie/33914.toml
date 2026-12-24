@@ -1,0 +1,104 @@
+[[weenie]]
+class = 33914
+class_name = "ace33914-blacktotemgateway"
+type = "Creature"
+last_modified = "2021-11-17 16:56:08"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "inferred: its quest is new this month by its page (https://wiki.dereth.network/wiki/Splitting_Grael_(Mid))" }
+
+[weenie.int]
+ItemType = 16
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+PhysicsState = 6292504
+RadarBlipColor = 8
+ShowableOnRadar = 4
+
+[weenie.bool]
+Stuck = true
+AllowGive = true
+Attackable = false
+AiImmobile = true
+DontTurnOrMoveWhenGiving = true
+NpcLooksLikeObject = true
+
+[weenie.float]
+UseRadius = 3.0
+
+[weenie.string]
+Name = "Black Totem Gateway"
+
+[weenie.did]
+Setup = 0x02000627
+MotionTable = 0x0900013D
+SoundTable = 0x20000015
+Icon = 0x060064B2
+LinkedPortalOne = 0x00015641
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 33885
+
+[[weenie.emote.action]]
+type = "StampQuest"
+extent = 1.0
+message = "BlackTotemTemple_Flag"
+
+[[weenie.emote.action]]
+type = "CastSpellInstant"
+order = 1
+extent = 1.0
+spell_id = 157
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+extent = 1.0
+message = "Level_100-149"
+min = 100
+max = 149
+stat = 25
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "BlackTotemTemple_Flag"
+
+[[weenie.emote.action]]
+type = "CastSpellInstant"
+extent = 1.0
+spell_id = 4013
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "BlackTotemTemple_Flag"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "The Gateway of the Black Totem remains still, black, and cold."
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "Level_100-149"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "BlackTotemTemple_Flag"
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "Level_100-149"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "The Gateway of the Black Totem remains still, black, and cold."

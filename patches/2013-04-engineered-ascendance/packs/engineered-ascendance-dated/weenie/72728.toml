@@ -1,0 +1,192 @@
+[[weenie]]
+class = 72728
+class_name = "ace72728-olthoihivebrood"
+type = "Creature"
+last_modified = "2022-12-04 19:04:52"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "inferred: the one page of its name gives this patch" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 1
+ItemsCapacity = -1
+ContainersCapacity = -1
+Mass = 8000
+ItemUseable = 1
+Level = 265
+ArmorType = 0
+CombatMode = 2
+TargetingTactic = 13
+FriendType = 35
+MaxGeneratedObjects = 2
+InitGeneratedObjects = 2
+PhysicsState = 1032
+GeneratorDestructionType = 3
+ShowableOnRadar = 2
+AiOptions = 1
+XpOverride = 2500000
+
+[weenie.bool]
+Stuck = true
+IgnoreCollisions = false
+ReportCollisions = true
+Ethereal = false
+
+[weenie.float]
+HeartbeatInterval = 5.0
+HeartbeatTimestamp = 0.0
+HealthRate = 10.0
+StaminaRate = 30.0
+ManaRate = 2.0
+ArmorModVsSlash = 1.0
+ArmorModVsPierce = 0.8
+ArmorModVsBludgeon = 0.8
+ArmorModVsCold = 1.0
+ArmorModVsFire = 1.0
+ArmorModVsAcid = 1.0
+ArmorModVsElectric = 1.0
+VisualAwarenessRange = 24.0
+PowerupTime = 1.0
+ChargeSpeed = 1.0
+ResistSlash = 0.65
+ResistPierce = 0.75
+ResistBludgeon = 1.0
+ResistFire = 0.75
+ResistCold = 0.75
+ResistAcid = 0.25
+ResistElectric = 0.4
+ResistHealthBoost = 1.0
+ResistStaminaDrain = 0.25
+ResistStaminaBoost = 1.0
+ResistManaDrain = 0.25
+ResistManaBoost = 1.0
+ObviousRadarRange = 10.0
+FocusedProbability = 0.6
+ResistHealthDrain = 0.25
+
+[weenie.string]
+Name = "Olthoi Hive Brood"
+
+[weenie.did]
+Setup = 0x02000A36
+MotionTable = 0x090000BA
+SoundTable = 0x2000007C
+CombatTable = 0x3000001B
+Icon = 0x060010E7
+PhysicsEffectTable = 0x340000A8
+PhysicsScript = 0x00000057
+DeathTreasureType = 0x000003E8
+
+[weenie.attribute]
+Strength = { init_level = 560 }
+Endurance = { init_level = 560 }
+Quickness = { init_level = 450 }
+Coordination = { init_level = 450 }
+Focus = { init_level = 300 }
+Self = { init_level = 300 }
+
+[weenie.vital]
+MaxHealth = { init_level = 5750, current_level = 6000 }
+MaxStamina = { init_level = 3420, current_level = 3920 }
+MaxMana = { current_level = 300 }
+
+[weenie.skill]
+MeleeDefense = { sac = 2, init_level = 430 }
+MissileDefense = { sac = 2, init_level = 580 }
+MagicDefense = { sac = 2, init_level = 440 }
+LightWeapons = { sac = 2, init_level = 480 }
+DirtyFighting = { sac = 2, init_level = 480 }
+
+[weenie.body_part]
+Head = { d_type = 4, d_val = 200, base_armor = 600, armor_vs_slash = 600, armor_vs_pierce = 480, armor_vs_bludgeon = 480, armor_vs_cold = 600, armor_vs_fire = 600, armor_vs_acid = 600, armor_vs_electric = 600, bh = 1, hlf = 0.1, hrf = 0.1, hlb = 0.1, hrb = 0.1 }
+Torso = { d_type = 4, d_val = 200, base_armor = 600, armor_vs_slash = 600, armor_vs_pierce = 480, armor_vs_bludgeon = 480, armor_vs_cold = 600, armor_vs_fire = 600, armor_vs_acid = 600, armor_vs_electric = 600, bh = 2, hlf = 0.45, mlf = 0.4, llf = 0.45, hrf = 0.45, mrf = 0.4, lrf = 0.45, hlb = 0.45, mlb = 0.4, llb = 0.45, hrb = 0.45, mrb = 0.4, lrb = 0.45 }
+Arm = { d_type = 2, d_val = 300, d_var = 0.5, base_armor = 600, armor_vs_slash = 600, armor_vs_pierce = 480, armor_vs_bludgeon = 480, armor_vs_cold = 600, armor_vs_fire = 600, armor_vs_acid = 600, armor_vs_electric = 600, bh = 2, mlf = 0.2, llf = 0.1, mrf = 0.2, lrf = 0.1, mlb = 0.2, llb = 0.1, mrb = 0.2, lrb = 0.1 }
+Leg = { d_type = 2, d_val = 300, d_var = 0.75, base_armor = 600, armor_vs_slash = 600, armor_vs_pierce = 480, armor_vs_bludgeon = 480, armor_vs_cold = 600, armor_vs_fire = 600, armor_vs_acid = 600, armor_vs_electric = 600, bh = 3, mlf = 0.2, llf = 0.45, mrf = 0.2, lrf = 0.45, mlb = 0.2, llb = 0.45, mrb = 0.2, lrb = 0.45 }
+Claw = { d_type = 1, d_val = 350, d_var = 0.75, base_armor = 600, armor_vs_slash = 600, armor_vs_pierce = 480, armor_vs_bludgeon = 480, armor_vs_cold = 600, armor_vs_fire = 600, armor_vs_acid = 600, armor_vs_electric = 600, bh = 2, hlf = 0.45, mlf = 0.2, hrf = 0.45, mrf = 0.2, hlb = 0.45, mlb = 0.2, hrb = 0.45, mrb = 0.2 }
+Breath = { d_type = 64, d_val = 400, d_var = 0.5 }
+
+[[weenie.create_list]]
+destination_type = 9
+weenie_class_id = 72696
+shade = 1.0
+
+[[weenie.emote]]
+category = "Death"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "StampQuest"
+extent = 1.0
+message = "InvasionQuest03"
+
+[[weenie.emote.action]]
+type = "LocalBroadcast"
+order = 1
+message = "%s splits the Hive Brood in two! The swarming Olthoi cede defeat and return to their lair. The danger in the southeast of Marae has been averted."
+
+[[weenie.emote.action]]
+type = "StopEvent"
+order = 2
+extent = 1.0
+message = "SouthEastHighSwarmD"
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.15
+style = 0x8000003C
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000051
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.15
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000051
+
+[[weenie.generator]]
+probability = -1.0
+weenie_class_id = 72459
+delay = 60.0
+init_create = 1
+max_create = 1
+when_create = 1
+where_create = 4
+stack_size = -1
+palette_id = 0
+shade = 0.0
+obj_cell_id = 0x00000000
+origin_x = -3.0
+origin_y = 5.0
+origin_z = 20.0
+angles_w = 0.0
+angles_x = 0.0
+angles_y = 0.0
+angles_z = -1.0
+
+[[weenie.generator]]
+probability = -1.0
+weenie_class_id = 72459
+delay = 60.0
+init_create = 1
+max_create = 1
+when_create = 1
+where_create = 4
+stack_size = -1
+palette_id = 0
+shade = 0.0
+obj_cell_id = 0x00000000
+origin_x = 1.0
+origin_y = -5.0
+origin_z = 20.0
+angles_w = 1.0
+angles_x = 0.0
+angles_y = 0.0
+angles_z = 0.0

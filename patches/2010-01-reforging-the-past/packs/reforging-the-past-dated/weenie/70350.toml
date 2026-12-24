@@ -1,0 +1,111 @@
+[[weenie]]
+class = 70350
+class_name = "ace70350-largeshatteredaetheriumcore"
+type = "Creature"
+last_modified = "2022-12-28 05:57:21"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "inferred: every newer class it names is of this patch" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 40
+EncumbranceVal = 0
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+PhysicsState = 2098200
+RadarBlipColor = 3
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+Lifespan = 300
+
+[weenie.bool]
+Stuck = true
+IgnoreCollisions = true
+ReportCollisions = true
+GravityStatus = true
+Attackable = false
+ReportCollisionsAsEnvironment = true
+AiImmobile = true
+DontTurnOrMoveWhenGiving = true
+NpcLooksLikeObject = true
+
+[weenie.float]
+UseRadius = 5.0
+
+[weenie.string]
+Name = "Large Shattered Aetherium Core"
+
+[weenie.did]
+Setup = 0x0200191E
+SoundTable = 0x20000014
+Icon = 0x06006A87
+PhysicsEffectTable = 0x34000004
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+extent = 1.0
+message = "Level_150-999"
+min = 150
+max = 999
+stat = 25
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "ShatteredCoreSampleReceived"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "As you reach for another piece of the shattered core, you feel the one in your possession begin to resonate with the pile in a bad way, and decide that discretion is the better part of valor."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "ShatteredCoreSampleReceived"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You deftly pluck a piece of the shattered core out of the unstable mass."
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 1
+extent = 1.0
+message = "ShatteredCoreSampleReceived"
+
+[[weenie.emote.action]]
+type = "Give"
+order = 2
+extent = 1.0
+destination_type = 0
+weenie_class_id = 41541
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "Level_150-999"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "ShatteredCoreSampleReceived"
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "Level_150-999"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "As you reach for a piece of the shattered core, your hand is repelled away. It appears that you're not powerful enough to take a piece of its unstable mass."

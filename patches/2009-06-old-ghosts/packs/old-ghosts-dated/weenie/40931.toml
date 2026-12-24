@@ -1,0 +1,110 @@
+[[weenie]]
+class = 40931
+class_name = "ace40931-aerfallessanctum"
+type = "Creature"
+last_modified = "2021-11-07 08:12:46"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "by id: class id between classes named in 2009-06-old-ghosts" }
+
+[weenie.int]
+ItemType = 16
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+PhysicsState = 6294552
+RadarBlipColor = 4
+ShowableOnRadar = 4
+
+[weenie.bool]
+Stuck = true
+IgnoreCollisions = true
+ReportCollisions = true
+Ethereal = true
+GravityStatus = true
+LightsStatus = true
+Attackable = false
+ReportCollisionsAsEnvironment = true
+AllowEdgeSlide = true
+AiImmobile = true
+DontTurnOrMoveWhenGiving = true
+NpcLooksLikeObject = true
+
+[weenie.float]
+UseRadius = 0.1
+
+[weenie.string]
+Name = "Aerfalle's Sanctum"
+LongDesc = "A highly unstable-looking Falatacot Portal, looking more like a violent tear into Portalspace than a created thing.  Only those properly protected from its fluxuations may enter."
+
+[weenie.did]
+Setup = 0x02001698
+MotionTable = 0x09000172
+SoundTable = 0x20000014
+Icon = 0x0600106B
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+extent = 1.0
+message = "Level_150-999"
+min = 150
+max = 999
+stat = 25
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "ExtremeAerfalleAccess"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You can feel the violent energies swirl around you, but are kept safe by the Ghost of Galaeral's enchantment upon your Fellowship."
+
+[[weenie.emote.action]]
+type = "CastSpellInstant"
+order = 1
+extent = 1.0
+spell_id = 5010
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "ExtremeAerfalleAccess"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "Your Fellowship is not properly protected to use this portal."
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "Level_150-999"
+
+[[weenie.emote.action]]
+type = "InqFellowQuest"
+extent = 1.0
+message = "ExtremeAerfalleAccess"
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "Level_150-999"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You are not powerful enough to use this portal."
+
+[[weenie.emote]]
+category = "QuestNoFellow"
+probability = 1.0
+quest = "ExtremeAerfalleAccess"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You must be in a Fellowship to use this portal."

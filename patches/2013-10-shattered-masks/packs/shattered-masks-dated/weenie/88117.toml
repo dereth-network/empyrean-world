@@ -1,0 +1,113 @@
+[[weenie]]
+class = 88117
+class_name = "ace88117-yellowportal"
+type = "Portal"
+last_modified = "2023-03-23 00:00:00"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "inferred: shares its quest flags with classes of this patch" }
+
+[weenie.int]
+ItemType = 65536
+ItemUseable = 32
+MinLevel = 180
+PhysicsState = 3084
+PortalBitmask = 49
+ShowableOnRadar = 4
+Lifespan = 600
+
+[weenie.bool]
+Stuck = true
+
+[weenie.float]
+UseRadius = -0.1
+
+[weenie.string]
+Name = "Yellow Portal"
+
+[weenie.did]
+Setup = 0x020005D6
+MotionTable = 0x09000003
+Icon = 0x0600106B
+
+[weenie.position]
+Destination = { cell = 0x587A0114, at = [77.0, -230.0, 0.005], rotation = [0.707107, 0.0, 0.0, -0.707107] }
+
+[[weenie.emote]]
+category = "Portal"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "StampQuest"
+extent = 1.0
+message = "ColoredPortal"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+order = 1
+extent = 1.0
+message = "ColoredPortal@4-4"
+min = 4
+max = 4
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "ColoredPortal@4-4"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+extent = 1.0
+message = "ColoredPortal4Yellow"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "ColoredPortal@3-3"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+extent = 1.0
+message = "ColoredPortal3Yellow"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "ColoredPortal@2-2"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+extent = 1.0
+message = "ColoredPortal2Yellow"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "ColoredPortal@4-4"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "ColoredPortal@3-3"
+min = 3
+max = 3
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "ColoredPortal@3-3"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "ColoredPortal@2-2"
+min = 2
+max = 2
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "ColoredPortal@2-2"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+extent = 1.0
+message = "ColoredPortal1Yellow"

@@ -1,0 +1,68 @@
+[[weenie]]
+class = 36086
+class_name = "ace36086-talaagransarian"
+type = "Creature"
+last_modified = "2021-11-29 06:19:28"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/Masked_Memories)" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 14
+PaletteTemplate = 39
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+Level = 12
+PhysicsState = 6292508
+RadarBlipColor = 8
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+
+[weenie.bool]
+Stuck = true
+Attackable = false
+
+[weenie.float]
+Shade = 0.2
+UseRadius = 3.0
+Translucency = 0.5
+
+[weenie.string]
+Name = "Talaagran Sarian"
+
+[weenie.did]
+Setup = 0x020014C0
+MotionTable = 0x09000001
+SoundTable = 0x20000016
+PaletteBase = 0x0400007E
+ClothingBase = 0x10000647
+Icon = 0x060016C2
+PhysicsEffectTable = 0x34000028
+
+[weenie.attribute]
+Strength = { init_level = 90 }
+Endurance = { init_level = 60 }
+Quickness = { init_level = 120 }
+Coordination = { init_level = 100 }
+Focus = { init_level = 250 }
+Self = { init_level = 250 }
+
+[weenie.vital]
+MaxHealth = { current_level = 30 }
+MaxStamina = { current_level = 60 }
+MaxMana = { current_level = 250 }
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 25521
+stack_size = 1
+
+[[weenie.emote]]
+category = "Generation"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "Motion"
+delay = 2.0
+extent = 1.0
+motion = 0x4000001C

@@ -1,0 +1,195 @@
+[[weenie]]
+class = 38206
+class_name = "ace38206-linvaknodegolem"
+type = "Creature"
+last_modified = "2022-08-22 03:09:27"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/Shattered_Lines)" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 13
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+Level = 720
+PhysicsState = 6292504
+RadarBlipColor = 8
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+
+[weenie.bool]
+Stuck = true
+AllowGive = true
+Attackable = false
+AiImmobile = true
+
+[weenie.float]
+DefaultScale = 1.5
+UseRadius = 3.0
+
+[weenie.string]
+Name = "Linvak Node Golem"
+Template = "Node Guardian"
+
+[weenie.did]
+Setup = 0x02000F5F
+MotionTable = 0x09000001
+SoundTable = 0x20000015
+ClothingBase = 0x1000049A
+Icon = 0x06002B2E
+
+[weenie.attribute]
+Strength = { init_level = 980 }
+Endurance = { init_level = 940 }
+Quickness = { init_level = 850 }
+Coordination = { init_level = 930 }
+Focus = { init_level = 850 }
+Self = { init_level = 885 }
+
+[weenie.vital]
+MaxHealth = { init_level = 1400, current_level = 1870 }
+MaxStamina = { init_level = 1351, current_level = 2291 }
+MaxMana = { init_level = 1401, current_level = 2286 }
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 38222
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 1
+extent = 1.0
+message = "NodeGolemTurnIns"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+order = 2
+extent = 1.0
+message = "NodeGolemTurnIns@10"
+min = 10
+max = 2147483647
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 1
+extent = 1.0
+message = "NodeGolemWait"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "NodeGolemTurnIns@10"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You have supplied ten Blighted Crystals to myself and my servitor brethren of Dereth's six imperiled nodes. Speak to me again to receive your reward of practical knowledge, as provided by my master Lord Asheron."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "NodeGolemWait"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You have been rewarded according to the Master's dictates for your logistical support of the node cleansing network. I am not permitted to reward you further until more time has passed."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "NodeGolemTurnIns@10_2"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "The Master has decreed that you should be rewarded for your logistical support of our node-cleansing facility. I have been authorized to tell you that your contributions make the defeat of the demon T'thuun possible, and you have the thanks of Lord Asheron and all benevolent folk of Dereth."
+
+[[weenie.emote.action]]
+type = "DecrementQuest"
+order = 1
+extent = 1.0
+message = "NodeGolemTurnIns"
+amount = 10
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 2
+extent = 1.0
+message = "NodeGolemWait"
+
+[[weenie.emote.action]]
+type = "AwardLevelProportionalXP"
+order = 3
+extent = 1.0
+min_64 = 0
+max_64 = 30000000
+display = false
+percent = 0.05
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "NodeGolemTurnIns@1-9"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You have provided logistical support to this servitor.  The Master has decreed that you will receive a portion of practical knowledge for every tenth Blighted Crystal you supply to us.  After turning in a tenth Blighted Crystal, speak with me or any of my Node Guardian brethren at the other five imperiled nodes around Dereth and you shall be rewarded."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "NodeGolemTurnIns@10"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "On behalf of my Master, Lord Asheron, I thank you for the contribution of the Blight Crystal.  I will, through my master's power, reward you with practical knowledge for every tenth crystal you give to me or to my servitor brethren at the six imperiled nodes of Dereth."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "NodeGolemWait"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "NodeGolemTurnIns@10_2"
+min = 10
+max = 2147483647
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "NodeGolemTurnIns@10_2"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "NodeGolemTurnIns@1-9"
+min = 1
+max = 9
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "NodeGolemTurnIns@1-9"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "The Master keeps me here to keep the node pure. I am the watcher against the blight of T'thuun. I guard the node of the Linvak Mountains. I require Blighted Mana Crystals to maintain function. If you supply such crystals to me or my fellows at the other nodes of Dereth, you will be recognized and rewarded."

@@ -1,0 +1,415 @@
+[[weenie]]
+class = 52078
+class_name = "ace52078-rynthidassessmentcrystal"
+type = "Creature"
+last_modified = "2023-04-09 17:44:47"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/Shattered_Masks)" }
+
+[weenie.int]
+ItemType = 16
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+PhysicsState = 6291480
+RadarBlipColor = 8
+ShowableOnRadar = 4
+
+[weenie.bool]
+Stuck = true
+Attackable = false
+AiImmobile = true
+DontTurnOrMoveWhenGiving = true
+NpcLooksLikeObject = true
+
+[weenie.float]
+HeartbeatInterval = 5.0
+HeartbeatTimestamp = 0.0
+HealthRate = 0.16
+StaminaRate = 5.0
+ManaRate = 1.0
+Shade = 0.0
+ArmorModVsSlash = 0.9
+ArmorModVsPierce = 1.0
+ArmorModVsBludgeon = 1.1
+ArmorModVsCold = 0.4
+ArmorModVsFire = 0.4
+ArmorModVsAcid = 1.0
+ArmorModVsElectric = 0.6
+DefaultScale = 0.8
+UseRadius = 4.0
+ResistSlash = 1.0
+ResistPierce = 1.0
+ResistBludgeon = 1.0
+ResistFire = 1.0
+ResistCold = 1.0
+ResistAcid = 1.0
+ResistElectric = 1.0
+ResistHealthBoost = 1.0
+ResistStaminaDrain = 1.0
+ResistStaminaBoost = 1.0
+ResistManaDrain = 1.0
+ResistManaBoost = 1.0
+ObviousRadarRange = 10.0
+ResistHealthDrain = 1.0
+
+[weenie.string]
+Name = "Rynthid Assessment Crystal"
+
+[weenie.did]
+Setup = 0x02001BF2
+MotionTable = 0x09000227
+SoundTable = 0x20000059
+Icon = 0x06000FFA
+
+[weenie.attribute]
+Strength = { init_level = 330 }
+Endurance = { init_level = 305 }
+Quickness = { init_level = 350 }
+Coordination = { init_level = 380 }
+Focus = { init_level = 350 }
+Self = { init_level = 290 }
+
+[weenie.vital]
+MaxHealth = { init_level = 256, current_level = 408 }
+MaxStamina = { init_level = 200, current_level = 505 }
+MaxMana = { init_level = 755, current_level = 1045 }
+
+[weenie.skill]
+MeleeDefense = { sac = 2, init_level = 2 }
+MissileDefense = { sac = 2, init_level = 2 }
+CreatureEnchantment = { sac = 2, init_level = 999 }
+LightWeapons = { sac = 2, init_level = 2 }
+
+[weenie.body_part]
+Head = { d_type = 4, bh = 1, hlf = 0.33, hrf = 0.33, hlb = 0.33, hrb = 0.33 }
+Chest = { d_type = 4, bh = 2, hlf = 0.44, mlf = 0.17, hrf = 0.44, mrf = 0.17, hlb = 0.44, mlb = 0.17, hrb = 0.44, mrb = 0.17 }
+Abdomen = { d_type = 4, bh = 3, mlf = 0.17, mrf = 0.17, mlb = 0.17, mrb = 0.17 }
+UpperArm = { d_type = 4, bh = 1, hlf = 0.23, mlf = 0.03, hrf = 0.23, mrf = 0.03, hlb = 0.23, mlb = 0.03, hrb = 0.23, mrb = 0.03 }
+LowerArm = { d_type = 4, bh = 2, mlf = 0.3, mrf = 0.3, mlb = 0.3, mrb = 0.3 }
+Hand = { d_type = 4, d_val = 2, d_var = 0.75, bh = 2, mlf = 0.2, mrf = 0.2, mlb = 0.2, mrb = 0.2 }
+UpperLeg = { d_type = 4, bh = 3, mlf = 0.13, llf = 0.18, mrf = 0.13, lrf = 0.18, mlb = 0.13, llb = 0.18, mrb = 0.13, lrb = 0.18 }
+LowerLeg = { d_type = 4, bh = 3, llf = 0.6, lrf = 0.6, llb = 0.6, lrb = 0.6 }
+Foot = { d_type = 4, d_val = 2, d_var = 0.75, bh = 3, llf = 0.22, lrf = 0.22, llb = 0.22, lrb = 0.22 }
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "RynthidTrainingCompleted_1013"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "RynthidTrainingCompleted_1013"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Unauthorized access detected. Removal from facility commencing."
+
+[[weenie.emote.action]]
+type = "TeleportTarget"
+order = 1
+extent = 1.0
+obj_cell_id = 0x2C31002D
+origin_x = 129.408
+origin_y = 109.745
+origin_z = 105.015
+angles_w = 0.611371
+angles_x = 0.0
+angles_y = 0.0
+angles_z = -0.791344
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "ColoredPortalLeverPullCompleted"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Subject assessment complete. Progress successful."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "Data for current subject #381165 added to collection."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "Reward incoming."
+
+[[weenie.emote.action]]
+type = "AwardLevelProportionalXP"
+order = 3
+extent = 1.0
+min_64 = 0
+max_64 = 350000000
+display = false
+percent = 1.0
+
+[[weenie.emote.action]]
+type = "AwardLuminance"
+order = 4
+extent = 1.0
+amount_64 = 20000
+
+[[weenie.emote.action]]
+type = "Give"
+order = 5
+extent = 1.0
+destination_type = 0
+weenie_class_id = 48749
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Give"
+order = 6
+extent = 1.0
+destination_type = 0
+weenie_class_id = 20630
+stack_size = 10
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "AddCharacterTitle"
+order = 7
+extent = 1.0
+amount = 849
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 8
+extent = 1.0
+message = "You have been awarded the title of \"Well Trained\""
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 9
+extent = 1.0
+message = "ColoredPortal"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 10
+extent = 1.0
+message = "ColoredPortalLeverPull"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 11
+extent = 1.0
+message = "ColoredPortal1Red"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 12
+extent = 1.0
+message = "ColoredPortal2Red"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 13
+extent = 1.0
+message = "ColoredPortal3Red"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 14
+extent = 1.0
+message = "ColoredPortal4Red"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 15
+extent = 1.0
+message = "ColoredPortal1Blue"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 16
+extent = 1.0
+message = "ColoredPortal2Blue"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 17
+extent = 1.0
+message = "ColoredPortal3Blue"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 18
+extent = 1.0
+message = "ColoredPortal4Blue"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 19
+extent = 1.0
+message = "ColoredPortal1Green"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 20
+extent = 1.0
+message = "ColoredPortal2Green"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 21
+extent = 1.0
+message = "ColoredPortal3Green"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 22
+extent = 1.0
+message = "ColoredPortal4Green"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 23
+extent = 1.0
+message = "ColoredPortal1Orange"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 24
+extent = 1.0
+message = "ColoredPortal2Orange"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 25
+extent = 1.0
+message = "ColoredPortal3Orange"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 26
+extent = 1.0
+message = "ColoredPortal4Orange"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 27
+extent = 1.0
+message = "ColoredPortal1White"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 28
+extent = 1.0
+message = "ColoredPortal2White"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 29
+extent = 1.0
+message = "ColoredPortal3White"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 30
+extent = 1.0
+message = "ColoredPortal4White"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 31
+extent = 1.0
+message = "ColoredPortal1Yellow"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 32
+extent = 1.0
+message = "ColoredPortal2Yellow"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 33
+extent = 1.0
+message = "ColoredPortal3Yellow"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 34
+extent = 1.0
+message = "ColoredPortal4Yellow"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 35
+extent = 1.0
+message = "ColoredPortalLeverPullCompleted"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 36
+extent = 1.0
+message = "RynthidTrainingStarted_1013"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 37
+extent = 1.0
+message = "RynthidTrainingCompleted_1013"
+
+[[weenie.emote.action]]
+type = "InqQuestBitsOn"
+order = 38
+extent = 1.0
+message = "LegendaryQuestsA"
+amount = 128
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "RynthidTrainingCompleted_1013"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "ColoredPortalLeverPullCompleted"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "LegendaryQuestsA"
+
+[[weenie.emote.action]]
+type = "SetQuestBitsOn"
+extent = 1.0
+message = "LegendaryQuestsA"
+amount = 128
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 1
+extent = 1.0
+message = "LegendaryQuestCounter_0913"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "ColoredPortalLeverPullCompleted"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You must use the levers in order to complete the training."

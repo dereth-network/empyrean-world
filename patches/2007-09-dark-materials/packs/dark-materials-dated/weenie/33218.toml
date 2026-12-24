@@ -1,0 +1,118 @@
+[[weenie]]
+class = 33218
+class_name = "ace33218-childofverdancy"
+type = "Creature"
+last_modified = "2022-12-04 19:04:52"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page, later than its class id (2006-05-the-price-of-loyalty) (https://wiki.dereth.network/wiki/Dark_Materials)" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 62
+PaletteTemplate = 8
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 1
+Level = 160
+ArmorType = 0
+TargetingTactic = 5
+PhysicsState = 3080
+AiAllowedCombatStyle = 183
+ShowableOnRadar = 2
+AiOptions = 1
+XpOverride = 158000
+
+[weenie.bool]
+Stuck = true
+AiUsesMana = true
+NeverFailCasting = true
+
+[weenie.float]
+HeartbeatInterval = 5.0
+HeartbeatTimestamp = 0.0
+HealthRate = 0.9
+StaminaRate = 0.5
+ManaRate = 2.0
+Shade = 0.5
+ArmorModVsSlash = 1.0
+ArmorModVsPierce = 1.0
+ArmorModVsBludgeon = 1.0
+ArmorModVsCold = 1.0
+ArmorModVsFire = 1.0
+ArmorModVsAcid = 2.0
+ArmorModVsElectric = 0.9
+VisualAwarenessRange = 20.0
+PowerupTime = 1.0
+ChargeSpeed = 1.0
+DefaultScale = 0.9
+ResistSlash = 0.9
+ResistPierce = 0.9
+ResistBludgeon = 0.9
+ResistFire = 0.5
+ResistCold = 0.5
+ResistAcid = 0.0
+ResistElectric = 1.0
+ResistHealthBoost = 1.0
+ResistStaminaDrain = 1.0
+ResistStaminaBoost = 1.0
+ResistManaDrain = 1.0
+ResistManaBoost = 1.0
+AiUseMagicDelay = 3.0
+ObviousRadarRange = 10.0
+AiAcquireHealth = 2.0
+ResistHealthDrain = 0.75
+
+[weenie.string]
+Name = "Child of Verdancy"
+
+[weenie.did]
+Setup = 0x0200154A
+MotionTable = 0x0900008F
+SoundTable = 0x2000005A
+CombatTable = 0x30000000
+PaletteBase = 0x0400141E
+ClothingBase = 0x1000067A
+Icon = 0x06002401
+PhysicsEffectTable = 0x34000075
+DeathTreasureType = 0x000001C7
+
+[weenie.attribute]
+Strength = { init_level = 300 }
+Endurance = { init_level = 300 }
+Quickness = { init_level = 300 }
+Coordination = { init_level = 300 }
+Focus = { init_level = 300 }
+Self = { init_level = 300 }
+
+[weenie.vital]
+MaxHealth = { init_level = 9850, current_level = 10000 }
+MaxStamina = { init_level = 4700, current_level = 5000 }
+MaxMana = { init_level = 700, current_level = 1000 }
+
+[weenie.skill]
+MeleeDefense = { sac = 3, init_level = 305 }
+MissileDefense = { sac = 3, init_level = 230 }
+ArcaneLore = { sac = 3, init_level = 170 }
+MagicDefense = { sac = 3, init_level = 198 }
+Deception = { sac = 3, init_level = 150 }
+Run = { sac = 3, init_level = 100 }
+CreatureEnchantment = { sac = 3, init_level = 275 }
+LifeMagic = { sac = 3, init_level = 275 }
+WarMagic = { sac = 3, init_level = 300 }
+UnarmedCombat = { sac = 3, init_level = 306 }
+
+[weenie.body_part]
+Head = { d_type = 32, base_armor = 300, armor_vs_slash = 300, armor_vs_pierce = 300, armor_vs_bludgeon = 300, armor_vs_cold = 300, armor_vs_fire = 300, armor_vs_acid = 600, armor_vs_electric = 270, bh = 1, hlf = 0.33, hrf = 0.33, hlb = 0.33, hrb = 0.33 }
+Chest = { d_type = 32, base_armor = 300, armor_vs_slash = 300, armor_vs_pierce = 300, armor_vs_bludgeon = 300, armor_vs_cold = 300, armor_vs_fire = 300, armor_vs_acid = 600, armor_vs_electric = 270, bh = 2, hlf = 0.44, mlf = 0.17, hrf = 0.44, mrf = 0.17, hlb = 0.44, mlb = 0.17, hrb = 0.44, mrb = 0.17 }
+Abdomen = { d_type = 32, base_armor = 300, armor_vs_slash = 300, armor_vs_pierce = 300, armor_vs_bludgeon = 300, armor_vs_cold = 300, armor_vs_fire = 300, armor_vs_acid = 600, armor_vs_electric = 270, bh = 3, mlf = 0.17, mrf = 0.17, mlb = 0.17, mrb = 0.17 }
+UpperArm = { d_type = 32, base_armor = 300, armor_vs_slash = 300, armor_vs_pierce = 300, armor_vs_bludgeon = 300, armor_vs_cold = 300, armor_vs_fire = 300, armor_vs_acid = 600, armor_vs_electric = 270, bh = 1, hlf = 0.23, mlf = 0.03, hrf = 0.23, mrf = 0.03, hlb = 0.23, mlb = 0.03, hrb = 0.23, mrb = 0.03 }
+LowerArm = { d_type = 32, base_armor = 300, armor_vs_slash = 300, armor_vs_pierce = 300, armor_vs_bludgeon = 300, armor_vs_cold = 300, armor_vs_fire = 300, armor_vs_acid = 600, armor_vs_electric = 270, bh = 2, mlf = 0.3, mrf = 0.3, mlb = 0.3, mrb = 0.3 }
+Hand = { d_type = 32, d_val = 45, d_var = 0.75, base_armor = 300, armor_vs_slash = 300, armor_vs_pierce = 300, armor_vs_bludgeon = 300, armor_vs_cold = 300, armor_vs_fire = 300, armor_vs_acid = 600, armor_vs_electric = 270, bh = 2, mlf = 0.2, mrf = 0.2, mlb = 0.2, mrb = 0.2 }
+UpperLeg = { d_type = 32, base_armor = 300, armor_vs_slash = 300, armor_vs_pierce = 300, armor_vs_bludgeon = 300, armor_vs_cold = 300, armor_vs_fire = 300, armor_vs_acid = 600, armor_vs_electric = 270, bh = 3, mlf = 0.13, llf = 0.18, mrf = 0.13, lrf = 0.18, mlb = 0.13, llb = 0.18, mrb = 0.13, lrb = 0.18 }
+LowerLeg = { d_type = 32, base_armor = 300, armor_vs_slash = 300, armor_vs_pierce = 300, armor_vs_bludgeon = 300, armor_vs_cold = 300, armor_vs_fire = 300, armor_vs_acid = 600, armor_vs_electric = 270, bh = 3, llf = 0.6, lrf = 0.6, llb = 0.6, lrb = 0.6 }
+Foot = { d_type = 32, d_val = 45, d_var = 0.75, base_armor = 300, armor_vs_slash = 300, armor_vs_pierce = 300, armor_vs_bludgeon = 300, armor_vs_cold = 300, armor_vs_fire = 300, armor_vs_acid = 600, armor_vs_electric = 270, bh = 3, llf = 0.22, lrf = 0.22, llb = 0.22, lrb = 0.22 }
+
+[weenie.spell_book]
+1783 = 2.02
+2122 = 2.02
+2318 = 2.02
+2328 = 2.02

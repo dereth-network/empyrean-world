@@ -1,0 +1,67 @@
+[[weenie]]
+class = 49563
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "New portal gem. https://asheron.info/wiki/index.php/Balance_of_Power" }
+class_name = "ace49563-facilityhubportalgem"
+type = "Gem"
+
+[weenie.int]
+ItemType = 2048
+PaletteTemplate = 83
+EncumbranceVal = 10
+Mass = 10
+MaxStackSize = 1
+StackSize = 1
+ItemUseable = 8
+UiEffects = 1
+Value = 0
+Bonded = 0
+PhysicsState = 1044
+TargetType = 16
+ItemSpellcraft = 210
+ItemCurMana = 70
+ItemMaxMana = 70
+ItemDifficulty = 10
+Attuned = 0
+SharedCooldown = 221
+UseRequiresLevel = 10
+
+[weenie.bool]
+Inscribable = true
+UnlimitedUse = true
+
+[weenie.float]
+Translucency = 0.5
+CooldownDuration = 30.0
+
+[weenie.string]
+Name = "Facility Hub Portal Gem"
+Use = "Double Click on this portal gem to transport yourself to the Facility Hub."
+ShortDesc = "A gem teeming with portal energy. "
+
+[weenie.did]
+Setup = 0x02000921
+SoundTable = 0x20000014
+PaletteBase = 0x04000BEF
+Icon = 0x06003346
+PhysicsEffectTable = 0x3400002B
+UseUserAnimation = 0x10000057
+Spell = 0x00001437
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "FaciltyHubFound_1111"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "FaciltyHubFound_1111"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+extent = 1.0
+message = "FaciltyHubFound_1111"

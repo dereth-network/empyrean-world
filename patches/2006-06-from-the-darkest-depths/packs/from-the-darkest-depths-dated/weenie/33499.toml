@@ -1,0 +1,394 @@
+[[weenie]]
+class = 33499
+class_name = "ace33499-varlanna"
+type = "Creature"
+last_modified = "2022-08-22 03:09:27"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/From_the_Darkest_Depths)" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 31
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+Level = 140
+PhysicsState = 6292504
+RadarBlipColor = 8
+Gender = 2
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+HeritageGroup = 1
+
+[weenie.bool]
+Stuck = true
+AllowGive = true
+IgnoreCollisions = true
+ReportCollisions = true
+GravityStatus = true
+Attackable = false
+ReportCollisionsAsEnvironment = true
+AllowEdgeSlide = true
+
+[weenie.float]
+HeartbeatInterval = 5.0
+HeartbeatTimestamp = 0.0
+HealthRate = 0.16
+StaminaRate = 5.0
+ManaRate = 1.0
+ResetInterval = 300.0
+ArmorModVsSlash = 0.9
+ArmorModVsPierce = 1.0
+ArmorModVsBludgeon = 1.1
+ArmorModVsCold = 0.4
+ArmorModVsFire = 0.4
+ArmorModVsAcid = 1.0
+ArmorModVsElectric = 0.6
+UseRadius = 3.0
+ResistSlash = 1.0
+ResistPierce = 1.0
+ResistBludgeon = 1.0
+ResistFire = 1.0
+ResistCold = 1.0
+ResistAcid = 1.0
+ResistElectric = 1.0
+ResistHealthBoost = 1.0
+ResistStaminaDrain = 1.0
+ResistStaminaBoost = 1.0
+ResistManaDrain = 1.0
+ResistManaBoost = 1.0
+ObviousRadarRange = 10.0
+ResistHealthDrain = 1.0
+
+[weenie.string]
+Name = "Varlanna"
+Template = "Tracker"
+
+[weenie.did]
+Setup = 0x0200004E
+MotionTable = 0x09000001
+SoundTable = 0x20000002
+Icon = 0x06000FF1
+
+[weenie.attribute]
+Strength = { init_level = 220 }
+Endurance = { init_level = 260 }
+Quickness = { init_level = 240 }
+Coordination = { init_level = 260 }
+Focus = { init_level = 220 }
+Self = { init_level = 180 }
+
+[weenie.vital]
+MaxHealth = { current_level = 130 }
+MaxStamina = { current_level = 260 }
+MaxMana = { current_level = 180 }
+
+[weenie.body_part]
+Head = { d_type = 4, bh = 1, hlf = 0.33, hrf = 0.33, hlb = 0.33, hrb = 0.33 }
+Chest = { d_type = 4, bh = 2, hlf = 0.44, mlf = 0.17, hrf = 0.44, mrf = 0.17, hlb = 0.44, mlb = 0.17, hrb = 0.44, mrb = 0.17 }
+Abdomen = { d_type = 4, bh = 3, mlf = 0.17, mrf = 0.17, mlb = 0.17, mrb = 0.17 }
+UpperArm = { d_type = 4, bh = 1, hlf = 0.23, mlf = 0.03, hrf = 0.23, mrf = 0.03, hlb = 0.23, mlb = 0.03, hrb = 0.23, mrb = 0.03 }
+LowerArm = { d_type = 4, bh = 2, mlf = 0.3, mrf = 0.3, mlb = 0.3, mrb = 0.3 }
+Hand = { d_type = 4, d_val = 2, d_var = 0.75, bh = 2, mlf = 0.2, mrf = 0.2, mlb = 0.2, mrb = 0.2 }
+UpperLeg = { d_type = 4, bh = 3, mlf = 0.13, llf = 0.18, mrf = 0.13, lrf = 0.18, mlb = 0.13, llb = 0.18, mrb = 0.13, lrb = 0.18 }
+LowerLeg = { d_type = 4, bh = 3, llf = 0.6, lrf = 0.6, llb = 0.6, lrb = 0.6 }
+Foot = { d_type = 4, d_val = 2, d_var = 0.75, bh = 3, llf = 0.22, lrf = 0.22, llb = 0.22, lrb = 0.22 }
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 25639
+palette = 93
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 25645
+palette = 84
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 32679
+palette = 1
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 33500
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 1
+extent = 1.0
+message = "AltarNest_Flag"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "What a magnificent brute. Almost a pity that he had to die. He was the last of his proud bloodline, you know. Yes, this will help with my tracking methods. Now, if you would be so kind, please journey to Vissidal Island and seek the altar of Grael. Near the altar, at 75.9 N, 69.4 E, is the nest of a powerful Mukkir, who I think would help me with the second part of my tracking technique. Bring me the head of the Vargol the Scion from the Altar Nest, and I shall reward you."
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 3
+extent = 1.0
+message = "TrackingGraelWhiteSpear_Start"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 4
+extent = 1.0
+message = "TrackingGraelVargol_Start"
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 33501
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 33484
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "Truly, a fearsome head. This will serve, yes. I commend you for your excellent work and for your courage. Now, the rewards I promised... Practical training, as well as an orb that you may use to recall to this Chaperhouse..."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+delay = 1.0
+extent = 1.0
+message = "You have also earned the right to a Silveran weapon from our most closely guarded stores. Please pick a token representing your weapon of choice from the table behind me."
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 4
+extent = 1.0
+message = "AltarNest_Flag"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 5
+extent = 1.0
+message = "CanPickupSilveranToken"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 6
+extent = 1.0
+message = "TrackingGraelVargol_Start"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 7
+extent = 1.0
+message = "TrackingGrael_Wait"
+
+[[weenie.emote.action]]
+type = "AwardXP"
+order = 8
+extent = 1.0
+amount_64 = 98000000
+hero_xp_64 = 0
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+order = 1
+extent = 1.0
+message = "Level_140-999"
+min = 140
+max = 999
+stat = 25
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TrackingGrael_Wait"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "I have nothing more for you at this time."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TrackingGraelVargol_Start"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "We've spoken recently, haven't we?  I asked you to journey to the Vissidal Island and seek the altar of Grael. You should find the nest at 75.9 N, 69.4 E."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TrackingGraelWhiteSpear_Start"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "We've spoken recently, haven't we?  I asked you to journey to the eastern coast of the Isle of Ruin and bring me the head of the Ruschk known as the White Spear.  The wily old Ruschk lives in a cave at 93.8 N, 40.1 W.  And watch out for his guard penguins!"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "TrackingGrael_Wait"
+
+[[weenie.emote.action]]
+type = "InqOwnsItems"
+extent = 1.0
+message = "OwnsItem-33500"
+destination_type = 0
+weenie_class_id = 33500
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "TrackingGraelVargol_Start"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "TrackingGraelWhiteSpear_Start"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "TrackingGraelWhiteSpear_Start"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You ou may be a doughty enough warrior... I'll tell you my needs plainly. I need help to track down Grael. Yes, a tall order, but not as tough as one might think. There are creatures we have had reports of, who might be, ah, enough like Grael to help us track him down. It's a peculiar kind of tracking magic, not well known outside of the Whispering Blade."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "If I had the heads of a Ruschk elder of particularly rarified blood and of a Mukkir Scion, that may be enough for me to start on his trail. Please, first go to the east coast of the Isle of Ruin in the Halaetans and bring me the head of the Ruschk elder called Harrak the White Spear. He is a tough and crafty old fiend, and of surpassingly pure blood, so beware. The White Spear's cave can be found at 93.8 N, 40.1 W. Beware, he keeps a brood of vicious penguins to guard him."
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 2
+extent = 1.0
+message = "TrackingGraelWhiteSpear_Start"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "Level_140-999"
+
+[[weenie.emote.action]]
+type = "InqOwnsItems"
+extent = 1.0
+message = "OwnsItem-33484"
+destination_type = 0
+weenie_class_id = 33484
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "OwnsItem-33484"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "I have nothing more for you at this time."
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "OwnsItem-33500"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "So you got the White Spear's head? Excellent work. Please, hand it over."
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "OwnsItem-33501"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You've picked up the Mukkir's head? Excellent. Please, hand it over."
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "OwnsItem-33484"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "TrackingGrael_Wait"
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "OwnsItem-33500"
+
+[[weenie.emote.action]]
+type = "InqOwnsItems"
+extent = 1.0
+message = "OwnsItem-33501"
+destination_type = 0
+weenie_class_id = 33501
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "OwnsItem-33501"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "TrackingGraelVargol_Start"
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "Level_140-999"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Please return to me when you are more experienced."

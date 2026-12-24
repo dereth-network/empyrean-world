@@ -1,0 +1,74 @@
+[[weenie]]
+class = 48887
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "First summoning pet. https://asheron.info/wiki/index.php/Balance_of_Power" }
+class_name = "ace48887-golem"
+type = "CombatPet"
+
+[weenie.int]
+ItemType = 16
+CreatureType = 13
+PaletteTemplate = 4
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 1
+Level = 15
+TargetingTactic = 64
+PhysicsState = 1036
+ShowableOnRadar = 1
+Lifespan = 43
+
+[weenie.bool]
+Stuck = true
+ReportCollisions = true
+Ethereal = true
+GravityStatus = true
+Attackable = true
+
+[weenie.float]
+Shade = 0.5
+DefaultScale = 1.1
+
+[weenie.string]
+Name = "Golem"
+
+[weenie.did]
+Setup = 0x020007CA
+MotionTable = 0x09000081
+SoundTable = 0x20000099
+CombatTable = 0x30000000
+PaletteBase = 0x04000F46
+ClothingBase = 0x1000020E
+Icon = 0x06001224
+PhysicsEffectTable = 0x3400005E
+
+[weenie.attribute]
+Strength = { init_level = 100 }
+Endurance = { init_level = 110 }
+Quickness = { init_level = 60 }
+Coordination = { init_level = 50 }
+Focus = { init_level = 60 }
+Self = { init_level = 60 }
+
+[weenie.vital]
+MaxHealth = { current_level = 55 }
+MaxStamina = { current_level = 110 }
+MaxMana = { current_level = 60 }
+
+[weenie.skill]
+MeleeDefense = { sac = 3, init_level = 50 }
+MissileDefense = { sac = 3, init_level = 50 }
+MagicDefense = { sac = 3, init_level = 50 }
+Deception = { sac = 3, init_level = 50 }
+LightWeapons = { sac = 3, init_level = 50 }
+SneakAttack = { sac = 3, init_level = 50 }
+
+[weenie.body_part]
+Head = { d_type = 4, base_armor = 50, armor_vs_slash = 50, armor_vs_pierce = 50, armor_vs_bludgeon = 50, armor_vs_cold = 50, armor_vs_fire = 50, armor_vs_acid = 50, armor_vs_electric = 50, bh = 1, hlf = 0.33, hrf = 0.33, hlb = 0.33, hrb = 0.33 }
+Chest = { d_type = 4, base_armor = 50, armor_vs_slash = 50, armor_vs_pierce = 50, armor_vs_bludgeon = 50, armor_vs_cold = 50, armor_vs_fire = 50, armor_vs_acid = 50, armor_vs_electric = 50, bh = 2, hlf = 0.44, mlf = 0.17, hrf = 0.44, mrf = 0.17, hlb = 0.44, mlb = 0.17, hrb = 0.44, mrb = 0.17 }
+Abdomen = { d_type = 4, base_armor = 50, armor_vs_slash = 50, armor_vs_pierce = 50, armor_vs_bludgeon = 50, armor_vs_cold = 50, armor_vs_fire = 50, armor_vs_acid = 50, armor_vs_electric = 50, bh = 3, mlf = 0.17, mrf = 0.17, mlb = 0.17, mrb = 0.17 }
+UpperArm = { d_type = 4, base_armor = 50, armor_vs_slash = 50, armor_vs_pierce = 50, armor_vs_bludgeon = 50, armor_vs_cold = 50, armor_vs_fire = 50, armor_vs_acid = 50, armor_vs_electric = 50, bh = 1, hlf = 0.23, mlf = 0.03, hrf = 0.23, mrf = 0.03, hlb = 0.23, mlb = 0.03, hrb = 0.23, mrb = 0.03 }
+LowerArm = { d_type = 4, base_armor = 50, armor_vs_slash = 50, armor_vs_pierce = 50, armor_vs_bludgeon = 50, armor_vs_cold = 50, armor_vs_fire = 50, armor_vs_acid = 50, armor_vs_electric = 50, bh = 2, mlf = 0.3, mrf = 0.3, mlb = 0.3, mrb = 0.3 }
+Hand = { d_type = 4, d_val = 15, d_var = 0.5, base_armor = 50, armor_vs_slash = 50, armor_vs_pierce = 50, armor_vs_bludgeon = 50, armor_vs_cold = 50, armor_vs_fire = 50, armor_vs_acid = 50, armor_vs_electric = 50, bh = 2, mlf = 0.2, mrf = 0.2, mlb = 0.2, mrb = 0.2 }
+UpperLeg = { d_type = 4, base_armor = 50, armor_vs_slash = 50, armor_vs_pierce = 50, armor_vs_bludgeon = 50, armor_vs_cold = 50, armor_vs_fire = 50, armor_vs_acid = 50, armor_vs_electric = 50, bh = 3, mlf = 0.13, llf = 0.18, mrf = 0.13, lrf = 0.18, mlb = 0.13, llb = 0.18, mrb = 0.13, lrb = 0.18 }
+LowerLeg = { d_type = 4, base_armor = 50, armor_vs_slash = 50, armor_vs_pierce = 50, armor_vs_bludgeon = 50, armor_vs_cold = 50, armor_vs_fire = 50, armor_vs_acid = 50, armor_vs_electric = 50, bh = 3, llf = 0.6, lrf = 0.6, llb = 0.6, lrb = 0.6 }
+Foot = { d_type = 4, d_val = 15, d_var = 0.5, base_armor = 50, armor_vs_slash = 50, armor_vs_pierce = 50, armor_vs_bludgeon = 50, armor_vs_cold = 50, armor_vs_fire = 50, armor_vs_acid = 50, armor_vs_electric = 50, bh = 3, llf = 0.22, lrf = 0.22, llb = 0.22, lrb = 0.22 }

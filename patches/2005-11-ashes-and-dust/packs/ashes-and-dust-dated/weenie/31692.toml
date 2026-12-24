@@ -1,0 +1,342 @@
+[[weenie]]
+class = 31692
+class_name = "ace31692-junsawashima"
+type = "Creature"
+last_modified = "2022-08-22 03:09:27"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/Ashes_and_Dust)" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 31
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+Level = 126
+PhysicsState = 6292504
+RadarBlipColor = 8
+Gender = 1
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+HeritageGroup = 3
+
+[weenie.bool]
+Stuck = true
+AllowGive = true
+IgnoreCollisions = true
+ReportCollisions = true
+GravityStatus = true
+Attackable = false
+ReportCollisionsAsEnvironment = true
+AllowEdgeSlide = true
+
+[weenie.float]
+UseRadius = 3.0
+
+[weenie.string]
+Name = "Jun Sawashima"
+Template = "Royal Emissary"
+
+[weenie.did]
+Setup = 0x02000001
+MotionTable = 0x09000001
+SoundTable = 0x20000001
+PaletteBase = 0x0400007E
+Icon = 0x06001036
+
+[weenie.attribute]
+Strength = { init_level = 220 }
+Endurance = { init_level = 200 }
+Quickness = { init_level = 150 }
+Coordination = { init_level = 170 }
+Focus = { init_level = 220 }
+Self = { init_level = 200 }
+
+[weenie.vital]
+MaxHealth = { init_level = 140, current_level = 240 }
+MaxStamina = { init_level = 100, current_level = 300 }
+MaxMana = { init_level = 120, current_level = 320 }
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 10870
+palette = 17
+shade = 0.8889
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 118
+palette = 14
+shade = 1.0
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.085
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000051
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.1
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000052
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.15
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000053
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.2
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000054
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 30545
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "A shard of the armor of Corcima himself! Truly, you are a hero. I can use this shard to make armor every bit as good as that which Corcima wore. Take this coat, with my gratitude."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 2
+extent = 1.0
+destination_type = 0
+weenie_class_id = 30546
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "The Viamontian assault on Zaikhal was successfully repelled. However, their fortresses remain. We must continue to assault their strongholds in order to keep them off our lands. My associate, Ardry the Dubious, has scouted out the Viamontians' defenses. Here are his notes."
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 2
+extent = 1.0
+message = "QuestZaikhalDefenseAcquired"
+
+[[weenie.emote.action]]
+type = "InqOwnsItems"
+order = 3
+extent = 1.0
+message = "OwnsItem-29394"
+destination_type = 0
+weenie_class_id = 29394
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "copperknightmedallion"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+delay = 1.0
+extent = 1.0
+message = "You must wait %tqt to collect the copper insignia again."
+
+[[weenie.emote.action]]
+type = "InqQuestBitsOn"
+order = 1
+extent = 1.0
+message = "50to11BrokerContractsA@Copper"
+amount = 64
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "silverknightmedallion"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+delay = 1.0
+extent = 1.0
+message = "You must wait %tqt to collect the silver insignia again."
+
+[[weenie.emote.action]]
+type = "InqQuestBitsOn"
+order = 1
+extent = 1.0
+message = "50to11BrokerContractsA@Silver"
+amount = 128
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "goldknightmedallion"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+delay = 1.0
+extent = 1.0
+message = "You must wait %tqt to collect the gold insignia again."
+
+[[weenie.emote.action]]
+type = "InqQuestBitsOn"
+order = 1
+extent = 1.0
+message = "50to11BrokerContractsA@Gold"
+amount = 256
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "platinumknightmedallion"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+delay = 1.0
+extent = 1.0
+message = "You must wait %tqt to collect the platinum insignia again."
+
+[[weenie.emote.action]]
+type = "InqQuestBitsOn"
+order = 1
+extent = 1.0
+message = "50to11BrokerContractsA@Platinum"
+amount = 512
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "50to11BrokerContractsA@Copper"
+
+[[weenie.emote.action]]
+type = "SetQuestBitsOn"
+extent = 1.0
+message = "50to11BrokerContractsA"
+amount = 64
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 1
+extent = 1.0
+message = "ContractQuestcounter_0511"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "50to11BrokerContractsA@Silver"
+
+[[weenie.emote.action]]
+type = "SetQuestBitsOn"
+extent = 1.0
+message = "50to11BrokerContractsA"
+amount = 128
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 1
+extent = 1.0
+message = "ContractQuestcounter_0511"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "50to11BrokerContractsA@Gold"
+
+[[weenie.emote.action]]
+type = "SetQuestBitsOn"
+extent = 1.0
+message = "50to11BrokerContractsA"
+amount = 256
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 1
+extent = 1.0
+message = "ContractQuestcounter_0511"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "50to11BrokerContractsA@Platinum"
+
+[[weenie.emote.action]]
+type = "SetQuestBitsOn"
+extent = 1.0
+message = "50to11BrokerContractsA"
+amount = 512
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 1
+extent = 1.0
+message = "ContractQuestcounter_0511"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "OwnsItem-29394"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Please go to Zaikhal and show those dogs the might of our Queen!"
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "OwnsItem-29394"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+destination_type = 0
+weenie_class_id = 29394
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Please go to Zaikhal and show those dogs the might of our Queen!"

@@ -1,0 +1,514 @@
+[[weenie]]
+class = 43988
+class_name = "ace43988-ladydaenerah"
+type = "Creature"
+last_modified = "2022-08-22 03:09:27"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/Dark_Deliveries); rewards as its month had them, inferred from the quest pages" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 31
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+Level = 275
+PhysicsState = 6292504
+RadarBlipColor = 8
+Gender = 2
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+HeritageGroup = 9
+DamageRating = 5
+
+[weenie.bool]
+Stuck = true
+AllowGive = true
+Attackable = false
+
+[weenie.float]
+DefaultScale = 1.15
+UseRadius = 3.0
+
+[weenie.string]
+Name = "Lady Daenerah"
+Template = "Royal Knight Mage"
+
+[weenie.did]
+Setup = 0x02001A10
+MotionTable = 0x0900020D
+SoundTable = 0x20000001
+PaletteBase = 0x0400007E
+Icon = 0x06001036
+
+[weenie.attribute]
+Strength = { init_level = 200 }
+Endurance = { init_level = 260 }
+Quickness = { init_level = 290 }
+Coordination = { init_level = 200 }
+Focus = { init_level = 290 }
+Self = { init_level = 290 }
+
+[weenie.vital]
+MaxHealth = { init_level = 196, current_level = 326 }
+MaxStamina = { init_level = 196, current_level = 456 }
+MaxMana = { init_level = 196, current_level = 486 }
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 44000
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "What is this?"
+
+[[weenie.emote.action]]
+type = "TakeItems"
+order = 2
+extent = 1.0
+destination_type = 0
+weenie_class_id = 44000
+stack_size = -1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+delay = 1.0
+extent = 1.0
+message = "Is this the Book of Eibhil!?!"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 4
+delay = 1.0
+extent = 1.0
+message = "No, it can't be, could it?"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 5
+delay = 1.0
+extent = 1.0
+message = "Lady Daenerah casts a quick spell and a tiny portal opens. She quickly passes the sealed tome into the portal. A moment later, her expression goes blank, like her focus is wholly elsewhere..."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 6
+delay = 1.0
+extent = 1.0
+message = "I see..."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 7
+delay = 1.0
+extent = 1.0
+message = "It would seem that the sealed tome you brought me both is and is not the Book of Eibhil. Geraine has somehow either made empowered copies of the book, or somehow broken the Book into aspects. Lord Asheron is not yet sure which."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 8
+delay = 1.0
+extent = 1.0
+message = "Either way, you have helped remove a dangerous artifact from the hands of the Dericost. Please, accept this as a reward, with our thanks."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 9
+extent = 1.0
+destination_type = 0
+weenie_class_id = 44006
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Give"
+order = 11
+extent = 1.0
+destination_type = 0
+weenie_class_id = 20630
+stack_size = 18
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "AwardLevelProportionalXP"
+order = 12
+extent = 1.0
+min_64 = 0
+max_64 = 502789262
+display = false
+percent = 0.35
+
+[[weenie.emote.action]]
+type = "AwardLuminance"
+order = 13
+extent = 1.0
+amount_64 = 40000
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 14
+extent = 1.0
+message = "RitualTimeCompleted_0411"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 15
+extent = 1.0
+message = "RitualTimeStarted_0411"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 16
+extent = 1.0
+message = "CavernEnchantedMnemosynesFound"
+
+[[weenie.emote.action]]
+type = "InqQuestBitsOn"
+order = 17
+extent = 1.0
+message = "LegendaryQuestsA@4"
+amount = 2048
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 44014
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Where did you get this?"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "You explain how you found the shield on a corpse in the ritual room."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+delay = 1.0
+extent = 1.0
+message = "Ahh, yes. I heard about that..."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 4
+delay = 1.0
+extent = 1.0
+message = "It was a very sad day for the kingdom. When we first identified the location of the ritual, the Prince and Princess took a squad of knights and attacked the ritual."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 5
+delay = 1.0
+extent = 1.0
+message = "They were underprepared for what they would face. Geraine massacred them all, and sacrificed the Princess to his ritual..."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 6
+delay = 1.0
+extent = 1.0
+message = "About an hour after they all returned to their lifestones, the Princess's body appeared in her rooms."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 7
+delay = 1.0
+extent = 1.0
+message = "No amount of magic tried thus far has done anything to bring her back..."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 8
+delay = 1.0
+extent = 1.0
+message = "Poor Borelean. He's devastated, and is refusing to see anyone at present."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 9
+delay = 1.0
+extent = 1.0
+message = "It was after that attack that I was sent here to organize further attacks. You adventurers have the most uncanny success rate, historically speaking."
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+order = 1
+extent = 1.0
+message = "Level_200_3"
+min = 200
+max = 2147483647
+stat = 25
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "HaltDericostRitualQuestFlag@3"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "RitualTimeCompleted_0411@3"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "RitualTimeCompleted_0411@3"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You must wait %tqt to assist me again."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "RitualTimeStarted_0411@3"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Were you able to locate the ritual yet? According to Lord Asheron's scrying, it should be located somewhere east of Yaraq, in the desert."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "RitualTimeCompleted_0411@3"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "RitualTimeStarted_0411@3"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "RitualTimeStarted_0411@3"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Greetings, Citizen."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "Prince Borelean has stationed me here to aid adventurers, such as yourself, in the attacks against Emperor Geraine's ritual which has been altering the timeline."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "As you have recently aided Sir Learth, I can pull the information from his enchantment and the mnemosynes you found in order to allow you to bypass the wards that protect the location."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+delay = 1.0
+extent = 1.0
+message = "Once inside, it'll be up to you to locate and disrupt the ritual itself. Bring me back whatever you find."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 4
+delay = 1.0
+extent = 1.0
+message = "Even better, if you can bring back something vital to their ritual as proof of your success, you will be handsomely rewarded."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 5
+delay = 1.0
+extent = 1.0
+message = "From what Lord Asheron was able to divine from Sir Learth's research, the ritual site is a nexus, previously hidden, in the desert east of Yaraq. Find the point where that nexus touches the surface of the desert, and you should be able to find a way in."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 6
+delay = 1.0
+extent = 1.0
+message = "Now, let's see about those protections."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 7
+delay = 1.0
+extent = 1.0
+message = "Lady Daenerah touches your head, and a series of slight vibrations passes through your body as her spells draw forth the needed information, and then turn it into a protective enchantment."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 8
+delay = 1.0
+extent = 1.0
+message = "There, that should be all you need to gain access to the site. From that point on, you are on your own."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 9
+delay = 1.0
+extent = 1.0
+message = "I expect it will be very dangerous in there, so you should go with similarly attuned friends."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 10
+delay = 1.0
+extent = 1.0
+message = "Just be sure that they come to me first! I'd hate for them to get there and then have the outer wards fry them to death."
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 11
+extent = 1.0
+message = "RitualTimeStarted_0411"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "HaltDericostRitualQuestFlag@3"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "While you are clearly skilled enough to help me, you must first aid Sir Learth in his hunt for these anchor points he seeks."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "With that information, I can both locate the ritual Emperor Geraine is using to alter the timeline, and allow you to breach the wards that protect it."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "LegendaryQuestsA@4"
+
+[[weenie.emote.action]]
+type = "SetQuestBitsOn"
+extent = 1.0
+message = "LegendaryQuestsA"
+amount = 2048
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 1
+extent = 1.0
+message = "LegendaryQuestCounter_0913"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "Level_200_3"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "HaltDericostRitualQuestFlag@3"
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "Level_200_3"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Please return to me when you are stronger."
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 38850
+stack_size = 1
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 2587
+palette = 14
+shade = 0.4909
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 2601
+palette = 14
+shade = 0.5
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 21150
+palette = 93
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 21151
+palette = 93
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 21152
+palette = 93
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 21153
+palette = 93
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 21154
+palette = 93
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 21155
+palette = 93
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 21156
+palette = 93
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 21157
+palette = 93
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 21159
+palette = 93

@@ -1,0 +1,294 @@
+[[weenie]]
+class = 32650
+class_name = "ace32650-lieutenantrothe"
+type = "Creature"
+last_modified = "2022-08-22 03:09:27"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/A_Change_in_Tactics)" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 31
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+Level = 102
+PhysicsState = 6292504
+RadarBlipColor = 8
+Gender = 1
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+HeritageGroup = 1
+DamageRating = 5
+
+[weenie.bool]
+Stuck = true
+AllowGive = true
+IgnoreCollisions = true
+ReportCollisions = true
+GravityStatus = true
+Attackable = false
+ReportCollisionsAsEnvironment = true
+AllowEdgeSlide = true
+
+[weenie.float]
+UseRadius = 3.0
+
+[weenie.string]
+Name = "Lieutenant Rothe"
+Template = "Royal Guard"
+
+[weenie.did]
+Setup = 0x02000001
+MotionTable = 0x09000001
+SoundTable = 0x20000001
+Icon = 0x06001036
+
+[weenie.attribute]
+Strength = { init_level = 255 }
+Endurance = { init_level = 220 }
+Quickness = { init_level = 240 }
+Coordination = { init_level = 240 }
+Focus = { init_level = 90 }
+Self = { init_level = 90 }
+
+[weenie.vital]
+MaxHealth = { current_level = 110 }
+MaxStamina = { current_level = 220 }
+MaxMana = { current_level = 90 }
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 127
+palette = 85
+shade = 0.9821
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 130
+palette = 85
+shade = 1.0
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 21156
+palette = 21
+shade = 0.75
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 21150
+palette = 21
+shade = 0.75
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 21151
+palette = 21
+shade = 0.75
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 21152
+palette = 21
+shade = 0.75
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 21153
+palette = 21
+shade = 0.75
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 21154
+palette = 21
+shade = 0.75
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 21155
+palette = 21
+shade = 0.75
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 21157
+palette = 21
+shade = 0.75
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 21159
+palette = 21
+shade = 0.75
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 31288
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 2
+extent = 1.0
+message = "KilltaskTumerokGladiatorWait"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "KilltaskTumerokGladiatorWait"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "The Queen thanks you for your assistance in the defense of Dryreach."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "Return to me later and I may have need of your skills again. For now, the Tumeroks have withdrawn, and we do not wish to press them into more drastic actions."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "The wind carries a strong odor of tumeroks."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 3
+delay = 1.0
+extent = 1.0
+message = "You may complete this quest again in %tqt."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "KilltaskTumerokGladiator@KillTaskInProgress"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "KilltaskTumerokGladiator@KillTaskCompleted"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "KilltaskTumerokGladiator@KillTaskCompleted"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Excellent work, friend! You have slain many of those who lay siege to this fair town! Allow me to reward you!"
+
+[[weenie.emote.action]]
+type = "AwardNoShareXP"
+order = 1
+extent = 1.0
+amount_64 = 700000
+hero_xp_64 = 0
+
+[[weenie.emote.action]]
+type = "AddCharacterTitle"
+order = 2
+extent = 1.0
+amount = 158
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 3
+extent = 1.0
+message = "KilltaskTumerokGladiatorWait"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 4
+extent = 1.0
+message = "KilltaskTumerokGladiator"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 5
+delay = 1.0
+extent = 1.0
+message = "In the name of Queen Elysa, I officially recognize you as a member of the Dryreach Militia. May you serve long and well."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "MarkoftheOverlord_PickUp"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+delay = 1.0
+extent = 1.0
+message = "You must wait %tqt to retreive the Mark of the Overlord again."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "KilltaskTumerokGladiatorWait"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "KilltaskTumerokGladiator@KillTaskInProgress"
+min = 1
+max = 2147483647
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "KilltaskTumerokGladiator@KillTaskCompleted"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You've killed %tqc out of %tqm Tumerok Gladiators."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "Return to me after you have killed %tqm Tumerok Gladiators and I will reward you."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "KilltaskTumerokGladiator@KillTaskInProgress"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "The Queen is concerned that the Tumerok siege here is growing, and we do not have the resources to stop it. To this problem, I have been authorized to reward those stout and loyal souls who will go outside the walls and thin the numbers of the Tumeroks a bit."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "Track down and slay %tqm of the Tumerok Gladiators for me, and I will reward you for your aid in the defense of Dryreach."
+
+[[weenie.emote.action]]
+type = "SetQuestCompletions"
+order = 2
+extent = 1.0
+message = "KilltaskTumerokGladiator"
+amount = 0

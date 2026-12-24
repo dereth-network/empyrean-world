@@ -1,0 +1,152 @@
+[[weenie]]
+class = 6847
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: changed in place; its own page says it changed at this patch" }
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 6879
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Oh no! You have to find Dansha-Ki and give this to her, otherwise there is no hope in seeing her return. Please hurry!"
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.08
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x1300008B
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.16
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x13000083
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.26
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "MoveHome"
+extent = 1.0
+origin_x = 0.0
+origin_y = 0.0
+origin_z = 0.0
+angles_w = 1.0
+angles_x = 0.0
+angles_y = 0.0
+angles_z = 0.0
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 3695
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "DryreachPrisonBreakQuest"
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 2
+delay = 1.0
+extent = 1.0
+motion = 0x1300007D
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+delay = 1.0
+extent = 1.0
+message = "Can you help me? My sister went south headed towards Dryreach for some much needed supplies. She has not returned and I fear the Tumeroks may have captured her again. Kind soul, can you help find her for me?  I'm really worried for her safety."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 4
+delay = 1.0
+extent = 1.0
+message = "However, I can't just send anyone to rescue her. Bring me an insignia from a Tumerok to prove your strength. Then I'll trust you in saving my sister."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "DryreachPrisonBreakQuest"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "I'm sorry, I can't possibly impose on you to rescue my sister again. But, if you find someone worthy, send them my way..."
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 1
+extent = 1.0
+motion = 0x1300007D
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "DryreachPrisonBreakQuest"
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 2
+extent = 1.0
+motion = 0x1300007D
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+delay = 1.0
+extent = 1.0
+message = "Perhaps you can help me! My sister was last seen near the outskirts of Dryreach. Please find her for me. Time is of the essence! I'll give you thirty minutes to save her, otherwise I'll have to find her myself and hope I alone can rescue her."
+
+[[weenie.emote.action]]
+type = "StopEvent"
+order = 4
+extent = 1.0
+message = "DryreachAmbush"

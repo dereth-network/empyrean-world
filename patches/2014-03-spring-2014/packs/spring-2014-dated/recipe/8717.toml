@@ -1,0 +1,31 @@
+[[recipe]]
+id = 8717
+success_message = "You successfully improve the Paragon Magics of your item!"
+fail_message = "You fail to improve the Paragon Magics of your item."
+success_destroy_source_chance = 1.0
+success_destroy_source_amount = 1
+fail_destroy_source_chance = 1.0
+fail_destroy_source_amount = 1
+last_modified = "2021-11-01 00:00:00"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: with the last class it joins, 53162" }
+
+[[recipe.mod]]
+executes_on_success = true
+data_id = 956301312
+
+[[recipe.require_int]]
+stat = 265
+value = 138
+enum = 2
+message = "The target is not imbued with the magics of the Paragon!"
+
+[[recipe.require_int]]
+stat = 319
+value = 16
+message = "The target is already imbued with the magics of the Paragon that this gem bestows!"
+
+[[recipe.require_int]]
+stat = 319
+value = 16
+enum = 2
+message = "The target is not yet imbued with the magics of the Paragon that this gem requires!"

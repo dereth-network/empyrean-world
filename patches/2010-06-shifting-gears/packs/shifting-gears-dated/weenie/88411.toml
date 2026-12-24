@@ -1,0 +1,172 @@
+[[weenie]]
+class = 88411
+class_name = "ace88411-elysastrathelar"
+type = "Creature"
+last_modified = "2025-03-16 03:42:04"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "inferred: she comes with the quest she stands for, https://wiki.dereth.network/wiki/Queen_Elysa_in_Danger" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 31
+PaletteTemplate = 14
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+Level = 275
+PhysicsState = 6292504
+RadarBlipColor = 8
+Gender = 2
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+HeritageGroup = 1
+Lifespan = 180
+
+[weenie.bool]
+Stuck = true
+Attackable = false
+SuppressGenerateEffect = true
+
+[weenie.float]
+UseRadius = 3.0
+
+[weenie.string]
+Name = "Elysa Strathelar"
+Template = "Queen of New Aluvia"
+
+[weenie.did]
+Setup = 0x0200004E
+MotionTable = 0x09000001
+SoundTable = 0x20000002
+ClothingBase = 0x10000712
+Icon = 0x06001036
+
+[weenie.attribute]
+Strength = { init_level = 200 }
+Endurance = { init_level = 200 }
+Quickness = { init_level = 290 }
+Coordination = { init_level = 290 }
+Focus = { init_level = 260 }
+Self = { init_level = 200 }
+
+[weenie.vital]
+MaxHealth = { init_level = 196, current_level = 296 }
+MaxStamina = { init_level = 196, current_level = 396 }
+MaxMana = { init_level = 196, current_level = 396 }
+
+[weenie.body_part]
+Head = { d_type = 4, base_armor = 620, armor_vs_slash = 620, armor_vs_pierce = 620, armor_vs_bludgeon = 620, armor_vs_cold = 620, armor_vs_fire = 620, armor_vs_acid = 620, armor_vs_electric = 620, bh = 1, hlf = 0.33, hrf = 0.33, hlb = 0.33, hrb = 0.33 }
+Chest = { d_type = 4, base_armor = 620, armor_vs_slash = 620, armor_vs_pierce = 620, armor_vs_bludgeon = 620, armor_vs_cold = 620, armor_vs_fire = 620, armor_vs_acid = 620, armor_vs_electric = 620, bh = 2, hlf = 0.44, mlf = 0.17, hrf = 0.44, mrf = 0.17, hlb = 0.44, mlb = 0.17, hrb = 0.44, mrb = 0.17 }
+Abdomen = { d_type = 4, base_armor = 620, armor_vs_slash = 620, armor_vs_pierce = 620, armor_vs_bludgeon = 620, armor_vs_cold = 620, armor_vs_fire = 620, armor_vs_acid = 620, armor_vs_electric = 620, bh = 3, mlf = 0.17, mrf = 0.17, mlb = 0.17, mrb = 0.17 }
+UpperArm = { d_type = 4, base_armor = 620, armor_vs_slash = 620, armor_vs_pierce = 620, armor_vs_bludgeon = 620, armor_vs_cold = 620, armor_vs_fire = 620, armor_vs_acid = 620, armor_vs_electric = 620, bh = 1, hlf = 0.23, mlf = 0.03, hrf = 0.23, mrf = 0.03, hlb = 0.23, mlb = 0.03, hrb = 0.23, mrb = 0.03 }
+LowerArm = { d_type = 4, base_armor = 620, armor_vs_slash = 620, armor_vs_pierce = 620, armor_vs_bludgeon = 620, armor_vs_cold = 620, armor_vs_fire = 620, armor_vs_acid = 620, armor_vs_electric = 620, bh = 2, mlf = 0.3, mrf = 0.3, mlb = 0.3, mrb = 0.3 }
+Hand = { d_type = 4, d_val = 2, d_var = 0.75, base_armor = 620, armor_vs_slash = 620, armor_vs_pierce = 620, armor_vs_bludgeon = 620, armor_vs_cold = 620, armor_vs_fire = 620, armor_vs_acid = 620, armor_vs_electric = 620, bh = 2, mlf = 0.2, mrf = 0.2, mlb = 0.2, mrb = 0.2 }
+UpperLeg = { d_type = 4, base_armor = 620, armor_vs_slash = 620, armor_vs_pierce = 620, armor_vs_bludgeon = 620, armor_vs_cold = 620, armor_vs_fire = 620, armor_vs_acid = 620, armor_vs_electric = 620, bh = 3, mlf = 0.13, llf = 0.18, mrf = 0.13, lrf = 0.18, mlb = 0.13, llb = 0.18, mrb = 0.13, lrb = 0.18 }
+LowerLeg = { d_type = 4, base_armor = 620, armor_vs_slash = 620, armor_vs_pierce = 620, armor_vs_bludgeon = 620, armor_vs_cold = 620, armor_vs_fire = 620, armor_vs_acid = 620, armor_vs_electric = 620, bh = 3, llf = 0.6, lrf = 0.6, llb = 0.6, lrb = 0.6 }
+Foot = { d_type = 4, d_val = 2, d_var = 0.75, base_armor = 620, armor_vs_slash = 620, armor_vs_pierce = 620, armor_vs_bludgeon = 620, armor_vs_cold = 620, armor_vs_fire = 620, armor_vs_acid = 620, armor_vs_electric = 620, bh = 3, llf = 0.22, lrf = 0.22, llb = 0.22, lrb = 0.22 }
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 8891
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 1
+extent = 1.0
+message = "QueenElysaInDangerStart"
+
+[[weenie.emote]]
+category = "Generation"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "Act"
+extent = 1.0
+message = "Elysa appears behind you."
+
+[[weenie.emote.action]]
+type = "Say"
+order = 1
+delay = 1.0
+extent = 20.0
+message = "No that is not my bow, and it was not I who was killed."
+
+[[weenie.emote.action]]
+type = "Say"
+order = 2
+extent = 20.0
+message = "But if you do not tell me who was behind this, you may be the one who ends up dead."
+
+[[weenie.emote.action]]
+type = "Say"
+order = 3
+delay = 4.0
+extent = 20.0
+message = "He can run, but no place in Dereth will shelter him now."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "QueenElysaInDangerStart"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "QueenElysaInDangerTalkElysa"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "QueenElysaInDangerTalkElysa"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "My son, Borelean, can be found in Arwic. Please go to him and report what happened here."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "QueenElysaInDangerTalkElysa"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+extent = 1.0
+message = "QueenElysaInDangerTalkElysa"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "I thank you for discovering the man behind the attempts on my life."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "Apologizes for the misdirection and deception involved in this mission, but even you could not be allowed to know the plot at hand. We could not take any chances."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+delay = 1.0
+extent = 1.0
+message = "I must lead the hunt on tracking down this fugitive, please be so kind as to return to my son and let him know everything has gone as planned."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "QueenElysaInDangerStart"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "I apologize citizen. For your own safety, you MUST GO!"

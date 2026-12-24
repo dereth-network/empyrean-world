@@ -1,0 +1,674 @@
+[[weenie]]
+class = 34253
+class_name = "ace34253-aunteriona"
+type = "Creature"
+last_modified = "2022-08-22 03:09:27"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page, later than its class id (2006-11-remembering-the-past) (https://wiki.dereth.network/wiki/Children_of_the_Prodigal_Lord)" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 57
+PaletteTemplate = 76
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+PhysicsState = 6292504
+RadarBlipColor = 8
+ShowableOnRadar = 4
+
+[weenie.bool]
+Stuck = true
+Attackable = false
+
+[weenie.float]
+HeartbeatInterval = 5.0
+HeartbeatTimestamp = 0.0
+HealthRate = 0.16
+StaminaRate = 5.0
+ManaRate = 1.0
+Shade = 0.5
+ArmorModVsSlash = 1.0
+ArmorModVsPierce = 1.0
+ArmorModVsBludgeon = 1.0
+ArmorModVsCold = 1.0
+ArmorModVsFire = 1.0
+ArmorModVsAcid = 1.0
+ArmorModVsElectric = 1.0
+DefaultScale = 1.2
+UseRadius = 3.0
+ResistSlash = 1.0
+ResistPierce = 1.0
+ResistBludgeon = 1.0
+ResistFire = 1.0
+ResistCold = 1.0
+ResistAcid = 1.0
+ResistElectric = 1.0
+ResistHealthBoost = 1.0
+ResistStaminaDrain = 1.0
+ResistStaminaBoost = 1.0
+ResistManaDrain = 1.0
+ResistManaBoost = 1.0
+ObviousRadarRange = 10.0
+ResistHealthDrain = 1.0
+
+[weenie.string]
+Name = "Aun Teriona"
+
+[weenie.did]
+Setup = 0x02000A7D
+MotionTable = 0x09000001
+SoundTable = 0x20000013
+PaletteBase = 0x04001140
+ClothingBase = 0x100002E1
+Icon = 0x0600210C
+
+[weenie.attribute]
+Strength = { init_level = 95 }
+Endurance = { init_level = 90 }
+Quickness = { init_level = 100 }
+Coordination = { init_level = 100 }
+Focus = { init_level = 40 }
+Self = { init_level = 50 }
+
+[weenie.vital]
+MaxHealth = { init_level = 100, current_level = 145 }
+MaxStamina = { init_level = 110, current_level = 200 }
+MaxMana = { init_level = 100, current_level = 150 }
+
+[weenie.skill]
+MeleeDefense = { sac = 2, init_level = 2 }
+MissileDefense = { sac = 2, init_level = 2 }
+UnarmedCombat = { sac = 2, init_level = 2 }
+
+[weenie.body_part]
+Head = { d_type = 4, bh = 1, hlf = 0.33, hrf = 0.33, hlb = 0.33, hrb = 0.33 }
+Chest = { d_type = 4, bh = 2, hlf = 0.44, mlf = 0.17, hrf = 0.44, mrf = 0.17, hlb = 0.44, mlb = 0.17, hrb = 0.44, mrb = 0.17 }
+Abdomen = { d_type = 4, bh = 3, mlf = 0.17, mrf = 0.17, mlb = 0.17, mrb = 0.17 }
+UpperArm = { d_type = 4, bh = 1, hlf = 0.23, mlf = 0.03, hrf = 0.23, mrf = 0.03, hlb = 0.23, mlb = 0.03, hrb = 0.23, mrb = 0.03 }
+LowerArm = { d_type = 4, bh = 2, mlf = 0.3, mrf = 0.3, mlb = 0.3, mrb = 0.3 }
+Hand = { d_type = 4, d_val = 2, d_var = 0.75, bh = 2, mlf = 0.2, mrf = 0.2, mlb = 0.2, mrb = 0.2 }
+UpperLeg = { d_type = 4, bh = 3, mlf = 0.13, llf = 0.18, mrf = 0.13, lrf = 0.18, mlb = 0.13, llb = 0.18, mrb = 0.13, lrb = 0.18 }
+LowerLeg = { d_type = 4, bh = 3, llf = 0.6, lrf = 0.6, llb = 0.6, lrb = 0.6 }
+Foot = { d_type = 4, d_val = 2, d_var = 0.75, bh = 3, llf = 0.22, lrf = 0.22, llb = 0.22, lrb = 0.22 }
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 11314
+stack_size = 1
+shade = 1.0
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 1
+extent = 1.0
+message = "DiseasedPolarLiver_Completed"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "DiseasedPolarLiver_Completed"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Greetings, budhi. You have done well and, were I close enough to hear it, surely the keh of Halaetan would sing. Here is a reward - I am told this piece of paper is worth something to your kind. The plague still continues, however, and you may continue culling the Polar Carenzi if you find more livers."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 11710
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "AddCharacterTitle"
+order = 2
+extent = 1.0
+amount = 550
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 3
+extent = 1.0
+message = "DiseasedPolarLiver_Completed"
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 4
+extent = 1.0
+message = "CounterReset"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "DiseasedStalkerLiver_Completed"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Greetings, budhi. You have done well and Palenqual sings its praises. Here is a reward - I am told this piece of paper is worth something to your kind. The plague still continues, however, and you may continue culling the Carenzi Stalkers if you find more livers."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 11710
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "AddCharacterTitle"
+order = 2
+extent = 1.0
+amount = 551
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 3
+extent = 1.0
+message = "DiseasedStalkerLiver_Completed"
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 4
+extent = 1.0
+message = "CounterReset"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "DiseasedFeralLiver_Completed"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Greetings, budhi. You have done well and Palenqual sings its praises. Here is a reward - I am told this piece of paper is worth something to your kind. The plague still continues, however, and you may continue culling the Feral Carenzi if you find more livers."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 11710
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "AddCharacterTitle"
+order = 2
+extent = 1.0
+amount = 552
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 3
+extent = 1.0
+message = "DiseasedFeralLiver_Completed"
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 4
+extent = 1.0
+message = "CounterReset"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "DiseasedCarnivorousLiver_Completed"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Greetings, budhi. You have done well and Palenqual sings its praises. Here is a reward - I am told this piece of paper is worth something to your kind. The plague still continues, however, and you may continue culling the Carnivorous Carenzi if you find more livers."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 11710
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "AddCharacterTitle"
+order = 2
+extent = 1.0
+amount = 553
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 3
+extent = 1.0
+message = "DiseasedCarnivorousLiver_Completed"
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 4
+extent = 1.0
+message = "CounterReset"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "DiseasedMangyLiver_Completed"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Greetings, budhi. You have done well in attempting to cleanse this plague, despite how dark their native land is. Here is a reward - I am told this piece of paper is worth something to your kind. The plague still continues, however, and you may continue culling the Mangy Carenzi if you find more livers."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 11710
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "AddCharacterTitle"
+order = 2
+extent = 1.0
+amount = 554
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 3
+extent = 1.0
+message = "DiseasedMangyLiver_Completed"
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 4
+extent = 1.0
+message = "CounterReset"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "DiseasedTaintedLiver_Completed"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Greetings, budhi. You have done well in attempting to cleanse this plague, despite how dark their native land is. Here is a reward - I am told this piece of paper is worth something to your kind. The plague still continues, however, and you may continue culling the Tainted Carenzi if you find more livers."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 11710
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "AddCharacterTitle"
+order = 2
+extent = 1.0
+amount = 549
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 3
+extent = 1.0
+message = "DiseasedTaintedLiver_Completed"
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 4
+extent = 1.0
+message = "CounterReset"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "AunTeriona_Flag"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "CarenziPlagueStarted"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "CarenziPlagueStarted"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Hurry, you must seek carenzi which bear plague and destroy both them and others of their kind."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "DiseasedPolarLiver_Completed"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "DiseasedStalkerLiver_Completed"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "DiseasedStalkerLiver_Completed"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "DiseasedFeralLiver_Completed"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "DiseasedFeralLiver_Completed"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "DiseasedCarnivorousLiver_Completed"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "DiseasedCarnivorousLiver_Completed"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "DiseasedMangyLiver_Completed"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "DiseasedMangyLiver_Completed"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "DiseasedTaintedLiver_Completed"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "DiseasedTaintedLiver_Completed"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "AunTeriona_Flag"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "CarenziPlagueStarted"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "LevelCheck"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "AunTeriona_Flag"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "Aun Teriona appraises you closely."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "Greetings, human - hear the kah of the carenzi. While they are fierce creatures and sometimes infest burrows that they should not, by and large they exist in harmony with Palenqual. I have heard a troubling report, though - that the touch of Wharu infests some carenzi and inflicts a terrible disease."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "To prevent the plague from overtaking the land, you must seek carenzi which bear plague and destroy both them and others of their kind in that immediate area. Examine their livers to identify whether the carenzi are diseased. If you have culled the diseased carenzi already, show me the liver that I may see the evidence of the infection."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+delay = 1.0
+extent = 1.0
+message = "Know that only those carenzi which burrow upward to the light are afflicted. Those which exist forever in the ground are not susceptible to the illness."
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 4
+extent = 1.0
+message = "AunTeriona_Flag"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "Level_100-999"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "I can see that you are the paragon of hunters, and so I shall give you the hardest task of all. You must cull the Tainted Carenzi, foul creations of the atua ngamaru. Seek them in the place known as the Singularity Caul."
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 1
+extent = 1.0
+message = "CounterReset"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "Level_80-99"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You are a great hunter and warrior whose exploits should be sung of far and wide, if they are not already. To you I task the culling of the Mangy Carenzi. I have been told that these creations of the atua ngamaru are found within the place known as the Singularity Caul."
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 1
+extent = 1.0
+message = "CounterReset"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "Level_60-79"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You are a great hunter and warrior whose exploits should be sung of far and wide, if they are not already. To you I task the culling of the Carnivorous Carenzi. I have been told that these creations of the atua ngamaru are found within the place known as Marae Lassel."
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 1
+extent = 1.0
+message = "CounterReset"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "Level_40-59"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You are a great warrior so I shall task you with the culling of the Feral Carenzi, foul creations of the atua ngamaru. Seek them in a place known as Marae Lassel."
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 1
+extent = 1.0
+message = "CounterReset"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "Level_20-39"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You are a great warrior so I shall task you with the culling of the Carenzi Stalker, foul creations of the atua ngamaru. Seek them in a place known as Marae Lassel."
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 1
+extent = 1.0
+message = "CounterReset"
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "Level_100-999"
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+extent = 1.0
+message = "Level_80-99"
+min = 80
+max = 99
+stat = 25
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "Level_80-99"
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+extent = 1.0
+message = "Level_60-79"
+min = 60
+max = 79
+stat = 25
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "Level_60-79"
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+extent = 1.0
+message = "Level_40-59"
+min = 40
+max = 59
+stat = 25
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "Level_40-59"
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+extent = 1.0
+message = "Level_20-39"
+min = 20
+max = 39
+stat = 25
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "Level_20-39"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You are a brave warrior so I shall task you with the culling of the Polar Carenzi, foul creations of the atua ngamaru. Seek them in a place known as Corcosi Island."
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 1
+extent = 1.0
+message = "CounterReset"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "LevelCheck"
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+extent = 1.0
+message = "Level_100-999"
+min = 100
+max = 999
+stat = 25
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "CounterReset"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+extent = 1.0
+message = "DiseasedPolarLiver_Counter"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 1
+extent = 1.0
+message = "DiseasedStalkerLiver_Counter"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 2
+extent = 1.0
+message = "DiseasedFeralLiver_Counter"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 3
+extent = 1.0
+message = "DiseasedCarnivorousLiver_Counter"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 4
+extent = 1.0
+message = "DiseasedMangyLiver_Counter"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 5
+extent = 1.0
+message = "DiseasedTaintedLiver_Counter"

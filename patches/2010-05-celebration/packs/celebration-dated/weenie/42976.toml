@@ -1,0 +1,64 @@
+[[weenie]]
+class = 42976
+class_name = "ace42976-rockpile"
+type = "Creature"
+last_modified = "2022-05-10 03:49:02"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "by id: class id between classes named in 2010-05-celebration" }
+
+[weenie.int]
+ItemType = 16
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+PhysicsState = 6292504
+RadarBlipColor = 8
+ShowableOnRadar = 4
+
+[weenie.bool]
+Stuck = true
+Attackable = false
+AiImmobile = true
+DontTurnOrMoveWhenGiving = true
+NpcLooksLikeObject = true
+NpcInteractsSilently = true
+
+[weenie.float]
+UseRadius = 3.0
+
+[weenie.string]
+Name = "Rock Pile"
+
+[weenie.did]
+Setup = 0x02001024
+MotionTable = 0x09000141
+SoundTable = 0x20000001
+Icon = 0x0600303D
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "EggRetrievalStarted"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "EggRetrievalStarted"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You find nothing in this pile of rocks."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "EggRetrievalStarted"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You find a note indicating you should talk to the event coordinator to participate."

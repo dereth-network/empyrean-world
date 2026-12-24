@@ -1,0 +1,135 @@
+[[weenie]]
+class = 36237
+class_name = "ace36237-loshoenspack"
+type = "Creature"
+last_modified = "2022-08-22 03:09:27"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "by id: class id between classes named in 2007-09-dark-materials and 2007-10-masked-memories, nearer this one" }
+
+[weenie.int]
+ItemType = 16
+PaletteTemplate = 21
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+PhysicsState = 4195348
+RadarBlipColor = 8
+ShowableOnRadar = 4
+
+[weenie.bool]
+Stuck = true
+IgnoreCollisions = true
+Ethereal = true
+GravityStatus = true
+Attackable = false
+AllowEdgeSlide = true
+AiImmobile = true
+DontTurnOrMoveWhenGiving = true
+NpcLooksLikeObject = true
+
+[weenie.float]
+Shade = 0.5
+UseRadius = 3.0
+
+[weenie.string]
+Name = "Lo Shoen's Pack"
+
+[weenie.did]
+Setup = 0x02000181
+MotionTable = 0x0900019B
+SoundTable = 0x20000014
+PaletteBase = 0x04000BEF
+ClothingBase = 0x10000179
+Icon = 0x06001A82
+PhysicsEffectTable = 0x3400002B
+
+[weenie.attribute]
+Strength = { init_level = 10 }
+Endurance = { init_level = 10 }
+Quickness = { init_level = 10 }
+Coordination = { init_level = 10 }
+Focus = { init_level = 10 }
+Self = { init_level = 10 }
+
+[weenie.vital]
+MaxHealth = {}
+MaxStamina = {}
+MaxMana = {}
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "LoShoensPackRatsKilled_1107"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "LoShoensPackRatsKilled_1107"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "LoShoensPackTimer_1107"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "LoShoensPackTimer_1107"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You already took Lo Shoen's rat bait! Maybe he will have more tomorrow..."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+extent = 1.0
+message = "You must wait %tqt to claim Lo Shoen's Rat Bait again."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "LoShoensPackTimer_1107"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You rummage through Lo Shoen's pack and find the rat bait."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+delay = 2.0
+extent = 1.0
+destination_type = 0
+weenie_class_id = 36234
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 2
+extent = 1.0
+message = "LoShoensPackTimer_1107"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 3
+extent = 1.0
+message = "LoShoensPackRatsKilled_1107"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "LoShoensPackRatsKilled_1107"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "Lo Shoen glares at you when you go snooping around his pack."

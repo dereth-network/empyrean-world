@@ -1,0 +1,275 @@
+[[weenie]]
+class = 42930
+class_name = "ace42930-mineforeman"
+type = "Creature"
+last_modified = "2022-08-22 03:09:27"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/Celebration)" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 5
+PaletteTemplate = 8
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+Level = 108
+PhysicsState = 6292504
+RadarBlipColor = 8
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+DamageRating = 5
+
+[weenie.bool]
+Stuck = true
+Attackable = false
+
+[weenie.float]
+Shade = 0.5
+UseRadius = 3.0
+
+[weenie.string]
+Name = "Mine Foreman"
+Template = "Miner"
+
+[weenie.did]
+Setup = 0x02000A0B
+MotionTable = 0x09000006
+SoundTable = 0x2000000A
+PaletteBase = 0x040010C6
+ClothingBase = 0x100002BA
+Icon = 0x06001037
+
+[weenie.attribute]
+Strength = { init_level = 400 }
+Endurance = { init_level = 360 }
+Quickness = { init_level = 350 }
+Coordination = { init_level = 420 }
+Focus = { init_level = 250 }
+Self = { init_level = 270 }
+
+[weenie.vital]
+MaxHealth = { init_level = 200, current_level = 380 }
+MaxStamina = { init_level = 100, current_level = 460 }
+MaxMana = { init_level = 40, current_level = 310 }
+
+[weenie.skill]
+MeleeDefense = { sac = 2, init_level = 1 }
+MissileDefense = { sac = 2, init_level = 1 }
+UnarmedCombat = { sac = 2, init_level = 1 }
+
+[weenie.body_part]
+Head = { d_type = 4, bh = 1, hlf = 0.33, hrf = 0.33, hlb = 0.33, hrb = 0.33 }
+Chest = { d_type = 4, bh = 2, hlf = 0.44, mlf = 0.17, hrf = 0.44, mrf = 0.17, hlb = 0.44, mlb = 0.17, hrb = 0.44, mrb = 0.17 }
+Abdomen = { d_type = 4, bh = 3, mlf = 0.17, mrf = 0.17, mlb = 0.17, mrb = 0.17 }
+UpperArm = { d_type = 4, bh = 1, hlf = 0.23, mlf = 0.03, hrf = 0.23, mrf = 0.03, hlb = 0.23, mlb = 0.03, hrb = 0.23, mrb = 0.03 }
+LowerArm = { d_type = 4, bh = 2, mlf = 0.3, mrf = 0.3, mlb = 0.3, mrb = 0.3 }
+Hand = { d_type = 4, d_val = 2, d_var = 0.75, bh = 2, mlf = 0.2, mrf = 0.2, mlb = 0.2, mrb = 0.2 }
+UpperLeg = { d_type = 4, bh = 3, mlf = 0.13, llf = 0.18, mrf = 0.13, lrf = 0.18, mlb = 0.13, llb = 0.18, mrb = 0.13, lrb = 0.18 }
+LowerLeg = { d_type = 4, bh = 3, llf = 0.6, lrf = 0.6, llb = 0.6, lrb = 0.6 }
+Foot = { d_type = 4, d_val = 2, d_var = 0.75, bh = 3, llf = 0.22, lrf = 0.22, llb = 0.22, lrb = 0.22 }
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 23754
+stack_size = 1
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 42875
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 1
+extent = 1.0
+message = "ChunkyOre_Wait"
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "The mines have been shut down and it's costing us in pyreal."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "Our contracted miners get paid if we're getting ore or not."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+delay = 1.0
+extent = 1.0
+message = "If you're in the mine bring a pick axe, you'll need it to look around."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 4
+delay = 1.0
+extent = 1.0
+message = "I'll accept a stack of fifty ore in exchange for its trade note value."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "ChunkyOre_Wait"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You must wait %tqt to turn in more ore."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "ChunkyOre_TurnIns@5"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Looks like you're quite the miner."
+
+[[weenie.emote.action]]
+type = "TakeItems"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 42875
+stack_size = 50
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "Take this as compensation for the ore and your hard work."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 3
+extent = 1.0
+destination_type = 0
+weenie_class_id = 20630
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 4
+extent = 1.0
+message = "ChunkyOre_Wait"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 5
+extent = 1.0
+message = "ChunkyOre_TurnIns"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "ChunkyOre_Wait"
+
+[[weenie.emote.action]]
+type = "InqOwnsItems"
+extent = 1.0
+message = "OwnsItem-42875"
+destination_type = 0
+weenie_class_id = 42875
+stack_size = 50
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "ChunkyOre_TurnIns@5"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Looks like you're quite the miner."
+
+[[weenie.emote.action]]
+type = "TakeItems"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 42875
+stack_size = 50
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "Take this as compensation for the ore and your hard work."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 3
+extent = 1.0
+destination_type = 0
+weenie_class_id = 20630
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "OwnsItem-42875"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+extent = 1.0
+message = "ChunkyOre_TurnIns"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+order = 1
+extent = 1.0
+message = "ChunkyOre_TurnIns@5"
+min = 5
+max = 2147483647
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "OwnsItem-42875"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "We don't accept small parcels of ore, this is a large operation."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "You will only be paid for stacks of fifty ore."

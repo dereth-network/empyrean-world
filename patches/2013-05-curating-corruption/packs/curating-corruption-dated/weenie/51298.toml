@@ -1,0 +1,244 @@
+[[weenie]]
+class = 51298
+class_name = "ace51298-virindidelegate"
+type = "Creature"
+last_modified = "2022-08-22 03:09:27"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: new this month and called Vision of Horror until August, by the page: https://wiki.dereth.network/wiki/Vision_of_Horror_(Masked_Preface)" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 19
+PaletteTemplate = 11
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+Level = 400
+PhysicsState = 6292504
+RadarBlipColor = 8
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+
+[weenie.bool]
+Stuck = true
+Attackable = false
+
+[weenie.float]
+Shade = 0.0
+ArmorModVsSlash = 0.8
+ArmorModVsPierce = 1.0
+ArmorModVsBludgeon = 1.0
+ArmorModVsCold = 1.0
+ArmorModVsFire = 0.8
+ArmorModVsAcid = 1.0
+ArmorModVsElectric = 1.0
+UseRadius = 3.0
+ResistSlash = 1.0
+ResistPierce = 1.0
+ResistBludgeon = 1.0
+ResistFire = 1.0
+ResistCold = 0.6
+ResistAcid = 1.0
+ResistElectric = 0.6
+ArmorModVsNether = 1.0
+ResistNether = 1.0
+
+[weenie.string]
+Name = "Vision of Horror"
+Template = "First General"
+
+[weenie.did]
+Setup = 0x02001A8A
+MotionTable = 0x09000028
+SoundTable = 0x20000012
+PaletteBase = 0x040009B2
+ClothingBase = 0x100007AF
+Icon = 0x06001227
+
+[weenie.attribute]
+Strength = { init_level = 500 }
+Endurance = { init_level = 500 }
+Quickness = { init_level = 300 }
+Coordination = { init_level = 300 }
+Focus = { init_level = 400 }
+Self = { init_level = 400 }
+
+[weenie.vital]
+MaxHealth = { init_level = 26100, current_level = 26250 }
+MaxStamina = { init_level = 14200, current_level = 14700 }
+MaxMana = { init_level = 8600, current_level = 9000 }
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 51302
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "TakeItems"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 51302
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 2
+extent = 1.0
+message = "The Vision of Horror takes the message shard from you and looks at you curiously."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+delay = 1.0
+extent = 1.0
+message = "Greetings. I don't believe I understand why you have given me this, but give me a moment to extract the stored message."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 4
+delay = 1.0
+extent = 1.0
+message = "This is most disturbing! While I would normally be wary of revealing the contents of this shard, you have proven to be invaluable in its recovery and are most deserving to be informed."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 5
+delay = 1.0
+extent = 1.0
+message = "I have translated the stored message into your language for you. I will inform the Reaver of Dreams of this latest revelation."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 6
+delay = 1.0
+extent = 1.0
+message = "Please take these rewards and know the Reaver of Dreams is in your debt. Your assistance with the desert abductions and with this matter have prevented a great travesty by unveiling the cowardice, deception, and malice of the Curator of Torment."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 7
+extent = 1.0
+destination_type = 0
+weenie_class_id = 51301
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "AwardNoShareXP"
+order = 8
+extent = 1.0
+amount_64 = 330000000
+hero_xp_64 = 0
+
+[[weenie.emote.action]]
+type = "AwardLuminance"
+order = 9
+extent = 1.0
+amount_64 = 20000
+
+[[weenie.emote.action]]
+type = "Give"
+order = 10
+extent = 1.0
+destination_type = 0
+weenie_class_id = 48748
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Give"
+order = 11
+extent = 1.0
+destination_type = 0
+weenie_class_id = 20630
+stack_size = 9
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 12
+extent = 1.0
+message = "BTMCompleted_0513"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 13
+extent = 1.0
+message = "BTMStarted_0513"
+
+[[weenie.emote.action]]
+type = "InqQuestBitsOn"
+order = 14
+extent = 1.0
+message = "LegendaryQuestsB@4"
+amount = 1
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 1
+extent = 1.0
+message = "BTMCompleted_0513@2"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "BTMCompleted_0513@2"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Greetings warrior. We are most grateful for your aid in revealing the true intentions of the Curator of Torment."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+extent = 1.0
+message = "You may repeat this quest in %tqt."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "BTMCompleted_0513@2"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Greetings."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "LegendaryQuestsB@4"
+
+[[weenie.emote.action]]
+type = "SetQuestBitsOn"
+extent = 1.0
+message = "LegendaryQuestsB"
+amount = 1
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 1
+extent = 1.0
+message = "LegendaryQuestCounter_0913"

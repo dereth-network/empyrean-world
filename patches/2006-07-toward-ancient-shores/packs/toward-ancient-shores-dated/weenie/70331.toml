@@ -1,0 +1,130 @@
+[[weenie]]
+class = 70331
+class_name = "ace70331-ehlyissleech"
+type = "Creature"
+last_modified = "2023-06-05 00:31:03"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/Toward_Ancient_Shores); it always drops its trophy until June 2011 (https://wiki.dereth.network/wiki/Relic_Armor)" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 45
+PaletteTemplate = 55
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 1
+Level = 200
+ArmorType = 0
+CombatMode = 2
+TargetingTactic = 9
+MaxGeneratedObjects = 2
+InitGeneratedObjects = 2
+PhysicsState = 1032
+AiAllowedCombatStyle = 131
+GeneratorDestructionType = 3
+ShowableOnRadar = 2
+AiOptions = 1
+XpOverride = 415000
+
+[weenie.bool]
+Stuck = true
+AiUsesMana = true
+IgnoreCollisions = false
+ReportCollisions = true
+Ethereal = false
+NeverFailCasting = true
+
+[weenie.float]
+HeartbeatInterval = 5.0
+HeartbeatTimestamp = 0.0
+HealthRate = 0.6
+StaminaRate = 3.0
+ManaRate = 1.0
+Shade = 0.5
+ArmorModVsSlash = 1.0
+ArmorModVsPierce = 0.55
+ArmorModVsBludgeon = 0.45
+ArmorModVsCold = 0.95
+ArmorModVsFire = 0.85
+ArmorModVsAcid = 0.95
+ArmorModVsElectric = 0.85
+VisualAwarenessRange = 20.0
+PowerupTime = 1.0
+ChargeSpeed = 1.0
+DefaultScale = 1.1
+RegenerationInterval = 60.0
+GeneratorRadius = 4.0
+ResistSlash = 0.6
+ResistPierce = 0.6
+ResistBludgeon = 0.7
+ResistFire = 0.5
+ResistCold = 0.5
+ResistAcid = 0.5
+ResistElectric = 0.5
+ResistHealthBoost = 1.0
+ResistStaminaDrain = 1.0
+ResistStaminaBoost = 1.0
+ResistManaDrain = 1.0
+ResistManaBoost = 1.0
+AiUseMagicDelay = 2.0
+ObviousRadarRange = 10.0
+ResistHealthDrain = 1.0
+
+[weenie.string]
+Name = "Ehlyis Sleech"
+
+[weenie.did]
+Setup = 0x020014A0
+MotionTable = 0x09000193
+SoundTable = 0x20000062
+CombatTable = 0x3000002A
+PaletteBase = 0x04001EDC
+Icon = 0x06001DF1
+PhysicsEffectTable = 0x340000B8
+DeathTreasureType = 0x000003F4
+
+[weenie.attribute]
+Strength = { init_level = 370 }
+Endurance = { init_level = 370 }
+Quickness = { init_level = 330 }
+Coordination = { init_level = 350 }
+Focus = { init_level = 440 }
+Self = { init_level = 490 }
+
+[weenie.vital]
+MaxHealth = { init_level = 12000, current_level = 12185 }
+MaxStamina = { init_level = 3400, current_level = 3770 }
+MaxMana = { init_level = 1000, current_level = 1490 }
+
+[weenie.skill]
+MeleeDefense = { sac = 2, init_level = 483 }
+MissileDefense = { sac = 2, init_level = 514 }
+MagicDefense = { sac = 2, init_level = 247 }
+CreatureEnchantment = { sac = 2, init_level = 157 }
+LifeMagic = { sac = 2, init_level = 157 }
+WarMagic = { sac = 2, init_level = 157 }
+UnarmedCombat = { sac = 2, init_level = 435 }
+
+[weenie.body_part]
+Head = { d_type = 4, d_val = 220, d_var = 0.75, base_armor = 650, armor_vs_slash = 650, armor_vs_pierce = 358, armor_vs_bludgeon = 293, armor_vs_cold = 618, armor_vs_fire = 553, armor_vs_acid = 618, armor_vs_electric = 553, bh = 1, hlf = 0.44, mlf = 0.3, hrf = 0.4, mrf = 0.1, hlb = 0.44, mlb = 0.3, hrb = 0.4, mrb = 0.1 }
+Torso = { d_type = 4, base_armor = 650, armor_vs_slash = 650, armor_vs_pierce = 358, armor_vs_bludgeon = 293, armor_vs_cold = 618, armor_vs_fire = 553, armor_vs_acid = 618, armor_vs_electric = 553, bh = 2, hlf = 0.5, mlf = 0.48, llf = 0.1, hrf = 0.5, mrf = 0.6, lrf = 0.1, hlb = 0.5, mlb = 0.48, llb = 0.1, hrb = 0.5, mrb = 0.6, lrb = 0.22 }
+Wings = { d_type = 4, base_armor = 650, armor_vs_slash = 650, armor_vs_pierce = 358, armor_vs_bludgeon = 293, armor_vs_cold = 618, armor_vs_fire = 553, armor_vs_acid = 618, armor_vs_electric = 553, bh = 2, llf = 0.3, lrf = 0.3, llb = 0.3, lrb = 0.28 }
+UpperTentacle = { d_type = 4, base_armor = 650, armor_vs_slash = 650, armor_vs_pierce = 358, armor_vs_bludgeon = 293, armor_vs_cold = 618, armor_vs_fire = 553, armor_vs_acid = 618, armor_vs_electric = 553, bh = 2, hlf = 0.06, mlf = 0.22, llf = 0.3, hrf = 0.1, mrf = 0.2, lrf = 0.3, hlb = 0.06, mlb = 0.22, llb = 0.3, hrb = 0.1, mrb = 0.2, lrb = 0.22 }
+LowerTentacle = { d_type = 4, d_val = 220, d_var = 0.5, base_armor = 650, armor_vs_slash = 650, armor_vs_pierce = 358, armor_vs_bludgeon = 293, armor_vs_cold = 618, armor_vs_fire = 553, armor_vs_acid = 618, armor_vs_electric = 553, bh = 3, llf = 0.3, mrf = 0.1, lrf = 0.3, llb = 0.3, mrb = 0.1, lrb = 0.28 }
+
+[weenie.spell_book]
+2074 = 2.15
+2122 = 2.15
+2162 = 2.02
+
+[[weenie.create_list]]
+destination_type = 9
+weenie_class_id = 33684
+stack_size = 1
+
+[[weenie.create_list]]
+destination_type = 9
+shade = 0.98
+
+[[weenie.create_list]]
+destination_type = 9
+shade = 0.98

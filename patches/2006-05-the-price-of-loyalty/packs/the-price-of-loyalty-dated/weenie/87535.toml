@@ -1,0 +1,125 @@
+[[weenie]]
+class = 87535
+class_name = "ace87535-lostmessengerscorpse"
+type = "Creature"
+last_modified = "2022-08-22 03:09:27"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "inferred: shares its quest flags with classes of this patch" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 31
+EncumbranceVal = 1770
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+PhysicsState = 3084
+ShowableOnRadar = 1
+
+[weenie.bool]
+Stuck = true
+Attackable = false
+ReportCollisionsAsEnvironment = true
+AiImmobile = true
+DontTurnOrMoveWhenGiving = true
+NpcLooksLikeObject = true
+
+[weenie.float]
+UseRadius = 1.0
+
+[weenie.string]
+Name = "Lost Messenger's Corpse"
+Use = "Use this corpse to search it."
+LongDesc = "The corpse of a murdered Rossu Morta messenger."
+
+[weenie.did]
+Setup = 0x02000001
+MotionTable = 0x090001A0
+SoundTable = 0x20000001
+Icon = 0x06001070
+PhysicsEffectTable = 0x34000025
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 120
+palette = 90
+shade = 0.5
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 130
+palette = 90
+shade = 0.5
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 25639
+palette = 90
+shade = 0.5
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 25645
+palette = 90
+shade = 0.5
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 25642
+palette = 90
+shade = 0.5
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "LostMessengerQuest_Start"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "LostMessengerQuest_Start"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "LostMessengerGotJournal"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "LostMessengerGotJournal"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You have already searched the messenger's corpse and found a page of his journal. Nothing of interest remains."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "LostMessengerGotJournal"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You search the fallen messenger's corpse and turn up a scrap of paper with some scribbled writing on it."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 87536
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 2
+extent = 1.0
+message = "LostMessengerGotJournal"

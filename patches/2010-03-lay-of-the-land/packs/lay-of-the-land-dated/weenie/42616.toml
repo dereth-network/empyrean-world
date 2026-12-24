@@ -1,0 +1,269 @@
+[[weenie]]
+class = 42616
+class_name = "ace42616-coppercogcraftsmaster"
+type = "Creature"
+last_modified = "2022-08-22 03:09:27"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/Lay_of_the_Land)" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 99
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+Level = 195
+PhysicsState = 6292504
+RadarBlipColor = 8
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+
+[weenie.bool]
+Stuck = true
+IgnoreCollisions = true
+ReportCollisions = true
+GravityStatus = true
+Attackable = false
+ReportCollisionsAsEnvironment = true
+AllowEdgeSlide = true
+
+[weenie.float]
+DefaultScale = 1.7
+UseRadius = 3.0
+
+[weenie.string]
+Name = "Copper Cog Craftsmaster"
+Template = "Invasion Officer"
+
+[weenie.did]
+Setup = 0x0200191B
+MotionTable = 0x090001A8
+SoundTable = 0x20000015
+Icon = 0x06002B2E
+PhysicsEffectTable = 0x34000025
+
+[weenie.attribute]
+Strength = { init_level = 465 }
+Endurance = { init_level = 450 }
+Quickness = { init_level = 370 }
+Coordination = { init_level = 405 }
+Focus = { init_level = 85 }
+Self = { init_level = 85 }
+
+[weenie.vital]
+MaxHealth = { current_level = 7500 }
+MaxStamina = { current_level = 1400 }
+MaxMana = { current_level = 185 }
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 70710
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 1
+extent = 1.0
+message = "AtamarrCopper@Use"
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 1
+extent = 1.0
+message = "AtamarrCopperDone"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "AtamarrCopperDone"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Tell the Gold Gear Primus what has transpired between us, and that we may be seeing him soon, under a banner of truce, to hear his words on this."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "AtamarrCopper@Refuse"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 0.5
+extent = 1.0
+message = "I don't know why you're here, but you seem peaceful enough, for one of the body-thieves."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+delay = 0.5
+extent = 1.0
+message = "You quickly explain about the Gold Gear Primus, the Apostate Virindi and the Simulacra, and how the Apostates are endeavoring to frame the Isparians for the deaths and disappearances of the initial Gear Knights through the Gate."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 0.5
+extent = 1.0
+message = "I don't know if I believe your words, but I believe I can test your truth through your actions."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+delay = 0.5
+extent = 1.0
+message = "There are a group of beings that appear to be of your race, camped out over a set of excavated ruins, north of here. They have been cutting down our soldiers, and carting off the bodies."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 4
+delay = 0.5
+extent = 1.0
+message = "The Iron Blade won't let anyone outside of their House near this camp, though they battle with the body-thieves there constantly."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 5
+delay = 0.5
+extent = 1.0
+message = "I've heard one of the scouts mention a being that matches the description of this Virindi you mentioned, entering the ruins. Bring me something of its that I may examine. There may be a great deal of info about our enemies I can learn from it, if this story is true."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "AtamarrCopper@Use"
+
+[[weenie.emote.action]]
+type = "InqOwnsItems"
+extent = 1.0
+message = "OwnsItem-70710"
+destination_type = 0
+weenie_class_id = 70710
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "AtamarrCopperDone"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "AtamarrCopper@Refuse"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "AtamarrCopper@Refuse"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "Help! I'm under attack! To arms! To arms!"
+
+[[weenie.emote.action]]
+type = "Generate"
+order = 1
+extent = 1.0
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "AtamarrCopper@Use"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "Help! I'm under attack! To arms! To arms!"
+
+[[weenie.emote.action]]
+type = "Generate"
+order = 1
+extent = 1.0
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "OwnsItem-70710"
+
+[[weenie.emote.action]]
+type = "TakeItems"
+extent = 1.0
+destination_type = 0
+weenie_class_id = 70710
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 0.5
+extent = 1.0
+message = "So, this is from that Virindi creature? Let's see what we can learn from it..."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 2
+delay = 0.5
+extent = 1.0
+message = "The Copper Cog Craftsmaster attaches a pair of small devices to the mask, and fiddles with small gears that protrude from the devices surfaces."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+delay = 0.5
+extent = 1.0
+message = "Well, this is interesting. It seems some of the creatures memories are stored in this mask, and that they can be deciphered with some effort."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 4
+delay = 0.5
+extent = 1.0
+message = "I will bring my findings to the Commanders. I know they will see reason. We may have good cause to be in this realm, as our brethren have indeed been taken, but we may be after the wrong beings here."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 5
+delay = 0.5
+extent = 1.0
+message = "Tell the Gold Gear Primus what has transpired between us, and that we may be seeing him soon, under a banner of truce, to hear his words on this."
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 6
+extent = 1.0
+message = "AtamarrCopperDone"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 7
+extent = 1.0
+message = "AtamarrCopper"
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "OwnsItem-70710"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 0.1
+extent = 1.0
+message = "Come back when you have the mask of the apostate overseer."

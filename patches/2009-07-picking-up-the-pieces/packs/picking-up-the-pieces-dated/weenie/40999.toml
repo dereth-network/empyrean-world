@@ -1,0 +1,274 @@
+[[weenie]]
+class = 40999
+class_name = "ace40999-marcusmanfried"
+type = "Creature"
+last_modified = "2022-08-22 03:09:27"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "by id: class id between classes named in 2009-06-old-ghosts and 2009-07-picking-up-the-pieces, nearer this one" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 31
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+Level = 118
+PhysicsState = 6292504
+RadarBlipColor = 8
+Gender = 1
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+HeritageGroup = 1
+
+[weenie.bool]
+Stuck = true
+Attackable = false
+
+[weenie.float]
+UseRadius = 3.0
+
+[weenie.string]
+Name = "Marcus Manfried"
+Template = "Portal Researcher"
+
+[weenie.did]
+Setup = 0x02000001
+MotionTable = 0x09000001
+SoundTable = 0x20000001
+PaletteBase = 0x0400007E
+Icon = 0x06001036
+
+[weenie.attribute]
+Strength = { init_level = 212 }
+Endurance = { init_level = 170 }
+Quickness = { init_level = 120 }
+Coordination = { init_level = 195 }
+Focus = { init_level = 230 }
+Self = { init_level = 230 }
+
+[weenie.vital]
+MaxHealth = { current_level = 85 }
+MaxStamina = { init_level = 10, current_level = 180 }
+MaxMana = { current_level = 230 }
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 5852
+palette = 5
+shade = 0.0139
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 1
+extent = 1.0
+message = "MaruunWeek4Done@2"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "MaruunWeek4Done@2"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "We received a shipment of aetherium."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "I had intended to use it in our experiments, it would have been ground breaking..."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "But thanks to this information from the Arcanum we'll have to adjust our experiments."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "MaruunWeek4Done@2"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+extent = 1.0
+message = "MaruunWeek4Done"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 1
+extent = 1.0
+message = "MaruunWeek3Done"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 2
+extent = 1.0
+message = "MaruunWeek2Done"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 3
+extent = 1.0
+message = "MaruunWeek1Done"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 4
+extent = 1.0
+message = "MaruunTestWeek1"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 5
+extent = 1.0
+message = "MaruunStarted"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 6
+extent = 1.0
+message = "MarcusWarned"
+
+[[weenie.emote.action]]
+type = "InqOwnsItems"
+order = 7
+extent = 1.0
+message = "OwnsItem-41022_2"
+destination_type = 0
+weenie_class_id = 41022
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "OwnsItem-41022_2"
+
+[[weenie.emote.action]]
+type = "TakeItems"
+extent = 1.0
+destination_type = 0
+weenie_class_id = 41022
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "This note describes how the Arcanum thinks aetherium will effect our experiments."
+
+[[weenie.emote.action]]
+type = "AwardNoShareXP"
+order = 2
+extent = 1.0
+amount_64 = 1000000
+hero_xp_64 = 0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+extent = 1.0
+message = "We'd previously scheduled the addition of the aetherium substance in our tests."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 4
+extent = 1.0
+message = "We're going to have to back over our calculations... I still think this can work."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 5
+extent = 1.0
+message = "Please come back and see me again later... if everything I suspect is correct you've saved us all."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 6
+extent = 1.0
+message = "Return to Mar'uun in its original location. You'll have to compensate for the variance in time again."
+
+[[weenie.emote.action]]
+type = "AddCharacterTitle"
+order = 7
+extent = 1.0
+amount = 684
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 8
+extent = 1.0
+message = "You are truely an adventurer of space and time. You have been granted the title of Timeless Adventurer."
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "OwnsItem-41022_2"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You explain to Marcus the contents of the note you received from the Arcanum."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "It would have been great if you could have delivered the actual notes."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "I'm going to have to take your word on this. But it seems that aetherium has a possibly volatile reaction with our research."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+extent = 1.0
+message = "We'll have to look through our experiments again... possibly we can make this work."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 4
+extent = 1.0
+message = "Please come back and see me again later... if everything I suspect is correct you've saved us all."
+
+[[weenie.emote.action]]
+type = "AwardNoShareXP"
+order = 5
+extent = 1.0
+amount_64 = 750000
+hero_xp_64 = 0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 6
+extent = 1.0
+message = "Return to Mar'uun in its original location. You'll have to compensate for the variance in time again."
+
+[[weenie.emote.action]]
+type = "AddCharacterTitle"
+order = 7
+extent = 1.0
+amount = 684
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 8
+extent = 1.0
+message = "You are truely an adventurer of space and time. You have been granted the title of Timeless Adventurer."

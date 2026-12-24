@@ -1,0 +1,197 @@
+[[weenie]]
+class = 52780
+class_name = "ace52780-mukkirpredator"
+type = "Creature"
+last_modified = "2022-12-04 19:04:52"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/Spring_2014)" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 89
+PaletteTemplate = 13
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 1
+Level = 265
+ArmorType = 0
+CombatMode = 2
+TargetingTactic = 9
+PhysicsState = 1032
+ShowableOnRadar = 2
+DamageRating = 10
+DamageResistRating = 10
+CritDamageResistRating = 30
+Overpower = 5
+
+[weenie.bool]
+Stuck = true
+AiUsesMana = true
+ReportCollisions = true
+GravityStatus = true
+Attackable = true
+NoCorpse = true
+NeverFailCasting = true
+
+[weenie.float]
+HeartbeatInterval = 5.0
+HeartbeatTimestamp = 0.0
+HealthRate = 0.7
+StaminaRate = 4.0
+ManaRate = 2.0
+Shade = 0.5
+ArmorModVsSlash = 0.7
+ArmorModVsPierce = 0.76
+ArmorModVsBludgeon = 0.77
+ArmorModVsCold = 1.0
+ArmorModVsFire = 1.0
+ArmorModVsAcid = 1.1
+ArmorModVsElectric = 1.0
+VisualAwarenessRange = 17.0
+PowerupTime = 0.5
+ChargeSpeed = 1.0
+DefaultScale = 1.3
+ResistSlash = 0.61
+ResistPierce = 0.89
+ResistBludgeon = 0.88
+ResistFire = 0.2
+ResistCold = 0.2
+ResistAcid = 0.2
+ResistElectric = 0.1
+ResistHealthBoost = 0.25
+ResistStaminaDrain = 1.0
+ResistStaminaBoost = 1.0
+ResistManaDrain = 1.0
+ResistManaBoost = 1.0
+PhysicsScriptIntensity = 1.0
+ObviousRadarRange = 10.0
+FocusedProbability = 0.6
+ResistHealthDrain = 1.0
+ResistNether = 1.0
+
+[weenie.string]
+Name = "Mukkir Predator"
+
+[weenie.did]
+Setup = 0x02001532
+MotionTable = 0x09000194
+SoundTable = 0x200000C3
+CombatTable = 0x30000000
+PaletteBase = 0x04001EE3
+ClothingBase = 0x10000645
+Icon = 0x0600629E
+PhysicsEffectTable = 0x340000B9
+PhysicsScript = 0x00000057
+
+[weenie.attribute]
+Strength = { init_level = 500 }
+Endurance = { init_level = 450 }
+Quickness = { init_level = 400 }
+Coordination = { init_level = 420 }
+Focus = { init_level = 320 }
+Self = { init_level = 320 }
+
+[weenie.vital]
+MaxHealth = { init_level = 12755, current_level = 12980 }
+MaxStamina = { init_level = 2500, current_level = 2950 }
+MaxMana = { init_level = 1300, current_level = 1620 }
+
+[weenie.skill]
+MeleeDefense = { sac = 3, init_level = 503 }
+MissileDefense = { sac = 3, init_level = 474 }
+MagicDefense = { sac = 3, init_level = 445 }
+Deception = { sac = 2, init_level = 400 }
+CreatureEnchantment = { sac = 3, init_level = 400 }
+LifeMagic = { sac = 3, init_level = 400 }
+WarMagic = { sac = 3, init_level = 456 }
+LightWeapons = { sac = 3, init_level = 487 }
+
+[weenie.body_part]
+Head = { d_type = 4, d_val = 90, d_var = 0.75, base_armor = 330, armor_vs_slash = 231, armor_vs_pierce = 251, armor_vs_bludgeon = 254, armor_vs_cold = 330, armor_vs_fire = 330, armor_vs_acid = 363, armor_vs_electric = 330, bh = 1, hlf = 0.1, hrf = 0.1, hlb = 0.1, hrb = 0.1 }
+Hand = { d_type = 1, d_val = 140, d_var = 0.75, base_armor = 330, armor_vs_slash = 231, armor_vs_pierce = 251, armor_vs_bludgeon = 254, armor_vs_cold = 330, armor_vs_fire = 330, armor_vs_acid = 363, armor_vs_electric = 330, bh = 2, hlf = 0.45, mlf = 0.2, hrf = 0.45, mrf = 0.2, hlb = 0.45, mlb = 0.2, hrb = 0.45, mrb = 0.2 }
+Torso = { d_type = 4, d_val = 90, d_var = 0.5, base_armor = 330, armor_vs_slash = 231, armor_vs_pierce = 251, armor_vs_bludgeon = 254, armor_vs_cold = 330, armor_vs_fire = 330, armor_vs_acid = 363, armor_vs_electric = 330, bh = 2, hlf = 0.45, mlf = 0.4, llf = 0.45, hrf = 0.45, mrf = 0.4, lrf = 0.45, hlb = 0.45, mlb = 0.4, llb = 0.45, hrb = 0.45, mrb = 0.4, lrb = 0.45 }
+Arm = { d_type = 2, d_val = 140, d_var = 0.5, base_armor = 330, armor_vs_slash = 231, armor_vs_pierce = 251, armor_vs_bludgeon = 254, armor_vs_cold = 330, armor_vs_fire = 330, armor_vs_acid = 363, armor_vs_electric = 330, bh = 2, mlf = 0.2, llf = 0.1, mrf = 0.2, lrf = 0.1, mlb = 0.2, llb = 0.1, mrb = 0.2, lrb = 0.1 }
+Leg = { d_type = 2, d_val = 140, d_var = 0.75, base_armor = 330, armor_vs_slash = 231, armor_vs_pierce = 251, armor_vs_bludgeon = 254, armor_vs_cold = 330, armor_vs_fire = 330, armor_vs_acid = 363, armor_vs_electric = 330, bh = 3, mlf = 0.2, llf = 0.45, mrf = 0.2, lrf = 0.45, mlb = 0.2, llb = 0.45, mrb = 0.2, lrb = 0.45 }
+Breath = { d_type = 32, d_val = 140, d_var = 0.5 }
+
+[weenie.spell_book]
+1788 = 2.02
+4452 = 2.19
+4483 = 2.2
+4633 = 2.15
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.045
+style = 0x8000003C
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000053
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.095
+style = 0x8000003C
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000052
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.1
+style = 0x8000003C
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000051
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.05
+style = 0x8000003E
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000051
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.045
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000053
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.095
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000052
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.1
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000051

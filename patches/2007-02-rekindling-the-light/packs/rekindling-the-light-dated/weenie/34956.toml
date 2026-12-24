@@ -1,0 +1,365 @@
+[[weenie]]
+class = 34956
+class_name = "ace34956-scoutleadertmauruk"
+type = "Creature"
+last_modified = "2022-08-22 03:09:27"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/Rekindling_the_Light)" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 75
+PaletteTemplate = 39
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+Level = 138
+PhysicsState = 6292504
+RadarBlipColor = 8
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+DamageRating = 5
+
+[weenie.bool]
+Stuck = true
+AllowGive = true
+Attackable = false
+
+[weenie.float]
+HeartbeatInterval = 5.0
+HeartbeatTimestamp = 0.0
+Shade = 0.0
+DefaultScale = 1.2
+UseRadius = 3.0
+
+[weenie.string]
+Name = "Scout Leader Tmauruk"
+Template = "Vagabond"
+
+[weenie.did]
+Setup = 0x02001036
+MotionTable = 0x09000148
+SoundTable = 0x200000AB
+PaletteBase = 0x040017A7
+ClothingBase = 0x10000535
+Icon = 0x060030B1
+
+[weenie.attribute]
+Strength = { init_level = 210 }
+Endurance = { init_level = 330 }
+Quickness = { init_level = 350 }
+Coordination = { init_level = 220 }
+Focus = { init_level = 140 }
+Self = { init_level = 150 }
+
+[weenie.vital]
+MaxHealth = { init_level = 150, current_level = 315 }
+MaxStamina = { init_level = 200, current_level = 530 }
+MaxMana = { init_level = 100, current_level = 250 }
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 26031
+stack_size = 1
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.045
+style = 0x8000003C
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000053
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.095
+style = 0x8000003C
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000052
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.1
+style = 0x8000003C
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000051
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.05
+style = 0x8000003E
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000051
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.045
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000053
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.095
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000052
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.1
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000051
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 34964
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 1
+extent = 1.0
+message = "BurunLiberator_Repeat@2"
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+order = 1
+extent = 1.0
+message = "Level_150-999"
+min = 150
+max = 999
+stat = 25
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "BurunLiberator_Wait"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Jurukka, finder. We do not need your help in finding our shamans right now."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "BurunLiberator_Start"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Have you found the rock in the southern catacombs? It is somewhat near the north of the top level cavern. Hurry."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "BurunLiberator_Repeat"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Jurukka, finder. We have lost another shaman. If you would like to help, your help is welcome. Bring the chain back, same as before."
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 1
+extent = 1.0
+message = "BurunLiberator_Start"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "BurunLiberator_Repeat@2"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Again you aid us, finder! Our shamans owe you a debt of gratitude. But the bloodletters will surely try to kidnap our shamans again in the future, and we may need your help again."
+
+[[weenie.emote.action]]
+type = "AwardLevelProportionalXP"
+order = 1
+extent = 1.0
+min_64 = 0
+max_64 = 98673543
+display = false
+percent = 0.15
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 2
+extent = 1.0
+message = "BurunLiberator_Wait"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 3
+extent = 1.0
+message = "BurunLiberator_Start"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "BurunLiberator_Wait"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "BurunLiberator_Start"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "BurunLiberator_Start"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "BurunLiberator_Repeat"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "BurunLiberator_Repeat"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Jurukka. I am Tmauruk, leader of the scouts of this tribe. While I would rather be away from the town scouting, Gruuklar has asked me to remain here and brief those of you who wish to help."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "Torgluuk has been rescued, but the bloodletters continue to abduct the other shamans of the tribe. Torgluuk wants me to continue instructing you Derethians how to find the upper catacomb so that they can be rescued."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "There is a rock in the southern catacombs, somewhat near the north of the top level cavern. If you push the rock aside, you'll find a very small corridor, impossible to see without knowing exactly what you are looking for."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+delay = 1.0
+extent = 1.0
+message = "Bring the chains that bound the shaman to me as evidence of their freedom."
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 4
+extent = 1.0
+message = "BurunLiberator_Start"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "BurunLiberator_Repeat@2"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Well done, finder! To have freed our people is a noble thing. We shall remember your deeds. If any more shamans are lost to the bloodletters, I will tell you."
+
+[[weenie.emote.action]]
+type = "AwardLevelProportionalXP"
+order = 1
+extent = 1.0
+min_64 = 0
+max_64 = 197347085
+display = false
+percent = 0.3
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "You have been given the title 'Burun Liberator'!"
+
+[[weenie.emote.action]]
+type = "AddCharacterTitle"
+order = 3
+extent = 1.0
+amount = 490
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 4
+extent = 1.0
+message = "BurunLiberator_Wait"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 5
+extent = 1.0
+message = "BurunLiberator_Repeat"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 6
+extent = 1.0
+message = "BurunLiberator_Start"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "Level_150-999"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "BurunLiberator_Wait"
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "Level_150-999"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Please return to me when you are stronger."

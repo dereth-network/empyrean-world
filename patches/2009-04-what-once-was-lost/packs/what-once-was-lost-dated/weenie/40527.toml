@@ -1,0 +1,93 @@
+[[weenie]]
+class = 40527
+class_name = "ace40527-encrustedscrollcase"
+type = "Creature"
+last_modified = "2024-05-26 19:09:10"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "by id: class id between classes named in 2009-04-what-once-was-lost" }
+
+[weenie.int]
+ItemType = 16
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+PhysicsState = 6292504
+RadarBlipColor = 8
+
+[weenie.bool]
+Stuck = true
+IgnoreCollisions = true
+ReportCollisions = true
+GravityStatus = true
+Attackable = false
+ReportCollisionsAsEnvironment = true
+AllowEdgeSlide = true
+AiImmobile = true
+DontTurnOrMoveWhenGiving = true
+NpcLooksLikeObject = true
+
+[weenie.float]
+UseRadius = 3.0
+
+[weenie.string]
+Name = "Encrusted Scroll Case"
+ShortDesc = "A scroll case."
+
+[weenie.did]
+Setup = 0x02000158
+MotionTable = 0x090000CB
+SoundTable = 0x20000014
+Icon = 0x06003540
+PhysicsEffectTable = 0x3400002B
+
+[weenie.iid]
+ActivationTarget = 0x73F320B2
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuestBitsOn"
+extent = 1.0
+message = "RoostBottleProgress_0904"
+amount = 1
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "RoostBottleProgress_0904"
+
+[[weenie.emote.action]]
+type = "SetQuestBitsOn"
+extent = 1.0
+message = "RoostBottleProgress_0904"
+amount = 2
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+extent = 1.0
+message = "You kneel down before the shrine and start to examine the scroll case when you hear a voice."
+
+[[weenie.emote.action]]
+type = "Activate"
+order = 2
+delay = 1.0
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 3
+delay = 1.0
+extent = 1.0
+message = "As you look up at Riordin Nightbane he pays you no heed."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "RoostBottleProgress_0904"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You notice nothing of interest."

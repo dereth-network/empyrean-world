@@ -1,0 +1,157 @@
+[[weenie]]
+class = 72859
+class_name = "ace72859-recordingdevice"
+type = "Creature"
+last_modified = "2023-05-15 03:25:02"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "inferred: the one page of its name gives this patch" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 47
+PaletteTemplate = 83
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+Level = 710
+PhysicsState = 6294552
+RadarBlipColor = 8
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+Lifespan = 180
+
+[weenie.bool]
+Stuck = true
+Attackable = false
+AiImmobile = true
+DontTurnOrMoveWhenGiving = true
+NpcLooksLikeObject = true
+
+[weenie.float]
+DefaultScale = 0.5
+UseRadius = 3.0
+
+[weenie.string]
+Name = "Recording Device"
+
+[weenie.did]
+Setup = 0x02001AC7
+MotionTable = 0x09000097
+SoundTable = 0x20000059
+PaletteBase = 0x04000BEF
+ClothingBase = 0x100007D8
+Icon = 0x06001B4B
+
+[weenie.attribute]
+Strength = { init_level = 350 }
+Endurance = { init_level = 350 }
+Quickness = { init_level = 150 }
+Coordination = { init_level = 300 }
+Focus = { init_level = 400 }
+Self = { init_level = 400 }
+
+[weenie.vital]
+MaxHealth = { init_level = 675, current_level = 850 }
+MaxStamina = { init_level = 600, current_level = 950 }
+MaxMana = { init_level = 2500, current_level = 2900 }
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "DarkRecording1@4"
+
+[[weenie.emote]]
+category = "Generation"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "StampMyQuest"
+delay = 15.0
+extent = 1.0
+message = "RecordingReady"
+
+[[weenie.emote.action]]
+type = "LocalBroadcast"
+order = 1
+extent = 1.0
+message = "The Recording Device has finished collecting data."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "DarkRecording1@4"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You have already retrieved data from this site."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "RecordingReady@3"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "DarkRockStart@3"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "DarkRockStart@3"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+extent = 1.0
+message = "DarkRecording1"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 1
+extent = 1.0
+message = "DarkRockStart"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 2
+extent = 1.0
+message = "You retrieve the data from the device."
+
+[[weenie.emote.action]]
+type = "DeleteSelf"
+order = 3
+extent = 1.0
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "DarkRecording1@4"
+
+[[weenie.emote.action]]
+type = "InqMyQuest"
+extent = 1.0
+message = "RecordingReady@3"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "DarkRockStart@3"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "It appears that someone else is already collecting data from this site."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "RecordingReady@3"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "The Recording Device is still collecting data."

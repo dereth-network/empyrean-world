@@ -1,0 +1,281 @@
+[[weenie]]
+class = 32628
+class_name = "ace32628-hashina"
+type = "Creature"
+last_modified = "2022-08-22 03:09:27"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/Reprisals)" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 31
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+Level = 100
+PhysicsState = 6292504
+RadarBlipColor = 8
+Gender = 2
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+HeritageGroup = 2
+
+[weenie.bool]
+Stuck = true
+AllowGive = true
+Attackable = false
+
+[weenie.float]
+HeartbeatInterval = 5.0
+HeartbeatTimestamp = 0.0
+HealthRate = 0.16
+StaminaRate = 5.0
+ManaRate = 1.0
+ArmorModVsSlash = 0.9
+ArmorModVsPierce = 1.0
+ArmorModVsBludgeon = 1.1
+ArmorModVsCold = 0.4
+ArmorModVsFire = 0.4
+ArmorModVsAcid = 1.0
+ArmorModVsElectric = 0.6
+UseRadius = 3.0
+ResistSlash = 1.0
+ResistPierce = 1.0
+ResistBludgeon = 1.0
+ResistFire = 1.0
+ResistCold = 1.0
+ResistAcid = 1.0
+ResistElectric = 1.0
+ResistHealthBoost = 1.0
+ResistStaminaDrain = 1.0
+ResistStaminaBoost = 1.0
+ResistManaDrain = 1.0
+ResistManaBoost = 1.0
+ObviousRadarRange = 10.0
+ResistHealthDrain = 1.0
+
+[weenie.string]
+Name = "Hashina"
+Template = "Ambassador"
+
+[weenie.did]
+Setup = 0x0200004E
+MotionTable = 0x09000001
+SoundTable = 0x20000001
+Icon = 0x06001036
+
+[weenie.attribute]
+Strength = { init_level = 160 }
+Endurance = { init_level = 180 }
+Quickness = { init_level = 90 }
+Coordination = { init_level = 100 }
+Focus = { init_level = 200 }
+Self = { init_level = 220 }
+
+[weenie.vital]
+MaxHealth = { init_level = 125, current_level = 215 }
+MaxStamina = { init_level = 110, current_level = 290 }
+MaxMana = { init_level = 50, current_level = 275 }
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 128
+palette = 13
+shade = 1.0
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 6046
+palette = 88
+shade = 0.5
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 6047
+palette = 88
+shade = 0.5
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 107
+palette = 88
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 57
+palette = 88
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 70755
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 2
+extent = 1.0
+message = "CampEntemarreStarted"
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 2
+extent = 1.0
+message = "CampEntemarreCompleted"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "CampEntemarreCompleted"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "You have already helped me by slaying Baron Entemarre. There is nothing else I would ask of you now, but you have my continued gratitude."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+extent = 1.0
+message = "CampEntemarreCompleted@%tqt"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "CampEntemarreStarted"
+
+[[weenie.emote.action]]
+type = "TakeItems"
+extent = 1.0
+destination_type = 0
+weenie_class_id = 70755
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "Yes, at last... This wretch Entemarre was responsible for great suffering among the people of Silyun. You must realize that there can be no official acknowledgement of your deed. However, I can reward you through my own resources..."
+
+[[weenie.emote.action]]
+type = "AwardXP"
+order = 2
+extent = 1.0
+amount_64 = 1500000
+hero_xp_64 = 0
+
+[[weenie.emote.action]]
+type = "Give"
+order = 3
+delay = 1.0
+extent = 1.0
+destination_type = 0
+weenie_class_id = 32630
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 4
+extent = 1.0
+message = "CampEntemarreStarted"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 5
+extent = 1.0
+message = "CampEntemarreCompleted"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 6
+extent = 1.0
+message = "CampEntemarreCompleted@%tqt"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "CampEntemarreCompleted"
+
+[[weenie.emote.action]]
+type = "InqOwnsItems"
+extent = 1.0
+message = "EntemarresHead"
+destination_type = 0
+weenie_class_id = 70755
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "CampEntemarreStarted"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "You have already helped me by slaying Baron Entemarre. There is nothing else I would ask of you now, but you have my continued gratitude."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+extent = 1.0
+message = "CampEntemarreCompleted@%tqt"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "EntemarresHead"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Have you found Baron Entemarre at his encampment in the Direlands yet?"
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "EntemarresHead"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Queen Elysa has sent me here to establish a formal relationship with the good people of Silyun, who have rebelled against Varicci's tyranny. In order to aid them in their fight, I would ask you to journey into the Direlands near Ayan Baqur. The Viamontians have built a fortress at 62.7S, 82.5W. Bring me the head of Baron Entemarre, the garrison commander. The people of Silyun seek vengeance upon Entemarre for his brutal tactics in the earlier rebellion."
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 1
+extent = 1.0
+message = "CampEntemarreStarted"

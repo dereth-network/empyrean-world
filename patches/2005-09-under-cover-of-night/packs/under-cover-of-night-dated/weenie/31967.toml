@@ -1,0 +1,265 @@
+[[weenie]]
+class = 31967
+class_name = "ace31967-devastatedwatcher"
+type = "Creature"
+last_modified = "2021-11-01 00:00:00"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "by id: class id between classes named in 2005-09-under-cover-of-night" }
+
+[weenie.int]
+ItemType = 16
+ItemsCapacity = -1
+ContainersCapacity = -1
+Mass = 120
+ItemUseable = 32
+Level = 105
+ArmorType = 0
+PhysicsState = 6292504
+RadarBlipColor = 3
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+
+[weenie.bool]
+Stuck = true
+AllowGive = true
+ReportCollisions = true
+Ethereal = false
+Attackable = false
+ReportCollisionsAsEnvironment = true
+AllowEdgeSlide = true
+AiImmobile = true
+DontTurnOrMoveWhenGiving = true
+NpcLooksLikeObject = true
+
+[weenie.float]
+HeartbeatInterval = 5.0
+HeartbeatTimestamp = 0.0
+HealthRate = 0.16
+StaminaRate = 5.0
+ManaRate = 1.0
+ArmorModVsSlash = 0.9
+ArmorModVsPierce = 1.0
+ArmorModVsBludgeon = 1.1
+ArmorModVsCold = 0.4
+ArmorModVsFire = 0.4
+ArmorModVsAcid = 1.0
+ArmorModVsElectric = 0.6
+UseRadius = 3.0
+ResistSlash = 1.0
+ResistPierce = 1.0
+ResistBludgeon = 1.0
+ResistFire = 1.0
+ResistCold = 1.0
+ResistAcid = 1.0
+ResistElectric = 1.0
+ResistHealthBoost = 1.0
+ResistStaminaDrain = 1.0
+ResistStaminaBoost = 1.0
+ResistManaDrain = 1.0
+ResistManaBoost = 1.0
+ObviousRadarRange = 10.0
+ResistHealthDrain = 1.0
+
+[weenie.string]
+Name = "Devastated Watcher"
+ShortDesc = "There is a small glint in the statue's right eye, but the left eye socket appears to be empty."
+
+[weenie.did]
+Setup = 0x020003B1
+MotionTable = 0x090000CB
+SoundTable = 0x20000014
+Icon = 0x060061B7
+
+[weenie.attribute]
+Strength = { init_level = 180 }
+Endurance = { init_level = 190 }
+Quickness = { init_level = 165 }
+Coordination = { init_level = 175 }
+Focus = { init_level = 150 }
+Self = { init_level = 160 }
+
+[weenie.vital]
+MaxHealth = { init_level = 100, current_level = 195 }
+MaxStamina = { init_level = 100, current_level = 290 }
+MaxMana = { init_level = 100, current_level = 260 }
+
+[weenie.skill]
+MeleeDefense = { sac = 2, init_level = 1, last_used_time = 446.262329101563 }
+MissileDefense = { sac = 2, init_level = 1, last_used_time = 446.262329101563 }
+UnarmedCombat = { sac = 2, init_level = 1, last_used_time = 446.262329101563 }
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 31879
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+delay = 1.0
+extent = 1.0
+message = "The light of the shard bathes the Watcher statue in light. You here a whisper in your mind, \"You must bring this to the Gatekeepers... I will send you to them...\""
+
+[[weenie.emote.action]]
+type = "CastSpell"
+order = 1
+delay = 2.0
+extent = 1.0
+spell_id = 3844
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 31880
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+delay = 1.0
+extent = 1.0
+message = "The light of the shard bathes the Watcher statue in light. You here a whisper in your mind, \"You must bring this to the Gatekeepers... I will send you to them...\""
+
+[[weenie.emote.action]]
+type = "CastSpell"
+order = 1
+delay = 2.0
+extent = 1.0
+spell_id = 3844
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 31881
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+delay = 1.0
+extent = 1.0
+message = "The light of the shard bathes the Watcher statue in light. You here a whisper in your mind, \"You must bring this to the Gatekeepers... I will send you to them...\""
+
+[[weenie.emote.action]]
+type = "CastSpell"
+order = 1
+delay = 2.0
+extent = 1.0
+spell_id = 3844
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 31872
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "RuinedWatcherTokenGiven"
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "RuinedWatcherFlagged"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "RuinedWatcherTokenGiven"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "VissFlagComplete"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "VissFlagComplete"
+
+[[weenie.emote.action]]
+type = "CastSpell"
+delay = 2.0
+extent = 1.0
+spell_id = 3841
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "RuinedWatcherFlagged"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+delay = 1.0
+extent = 1.0
+message = "The Watcher looks down on you, a glint in its one good eye. You sense you have angered this statue somehow."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "DevastatedWatcherFlagged"
+
+[[weenie.emote.action]]
+type = "CastSpell"
+extent = 1.0
+spell_id = 3841
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "VissFlagComplete"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+delay = 1.0
+extent = 1.0
+message = "The gem clicks into place within the Watcher's empty eye socket. The statue hums to life and looks down upon you, then all grows quiet. You sense you have angered this statue somehow."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "RuinedWatcherTokenGiven"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+extent = 1.0
+message = "DevastatedWatcherTokenGiven"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 1
+extent = 1.0
+message = "DevastatedWatcherFlagged"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "The gem clicks into place within the Watcher's empty eye socket. The statue hums to life and looks down upon you. You hear a whisper in your mind, \"Appease the Gatekeepers,\" then all grows quiet."
+
+[[weenie.emote.action]]
+type = "CastSpell"
+order = 3
+delay = 2.0
+extent = 1.0
+spell_id = 3841
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "RuinedWatcherFlagged"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "DevastatedWatcherFlagged"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "DevastatedWatcherFlagged"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+delay = 1.0
+extent = 1.0
+message = "The Watcher looks down on you, a glint in its one good eye. There appears to be something missing from the other eye socket."

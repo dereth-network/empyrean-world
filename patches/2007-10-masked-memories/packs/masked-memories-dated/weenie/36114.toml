@@ -1,0 +1,368 @@
+[[weenie]]
+class = 36114
+class_name = "ace36114-kehfire"
+type = "Creature"
+last_modified = "2022-08-22 03:09:27"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "by id: class id between classes named in 2007-10-masked-memories" }
+
+[weenie.int]
+ItemType = 16
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+PhysicsState = 6292504
+RadarBlipColor = 3
+
+[weenie.bool]
+Stuck = true
+AllowGive = true
+Attackable = false
+AiImmobile = true
+DontTurnOrMoveWhenGiving = true
+NpcLooksLikeObject = true
+
+[weenie.float]
+UseRadius = 3.0
+
+[weenie.string]
+Name = "Keh Fire"
+
+[weenie.did]
+Setup = 0x020006FA
+MotionTable = 0x0900013D
+SoundTable = 0x20000015
+Icon = 0x060030CC
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 36067
+
+[[weenie.emote.action]]
+type = "InqFellowQuest"
+extent = 1.0
+message = "VisionQuestAccess"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "VisionQuestAccess"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "CheckReady"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "VisionQuestAccess"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "CheckReady"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "InqYesNo"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "CheckArena"
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "InqYesNo"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+destination_type = 0
+weenie_class_id = 36067
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "EventSuccess"
+probability = 1.0
+quest = "ClaudeBusy1"
+
+[[weenie.emote.action]]
+type = "InqEvent"
+extent = 1.0
+message = "ClaudeBusy2"
+
+[[weenie.emote]]
+category = "EventSuccess"
+probability = 1.0
+quest = "ClaudeBusy2"
+
+[[weenie.emote.action]]
+type = "InqEvent"
+extent = 1.0
+message = "ClaudeBusy3"
+
+[[weenie.emote]]
+category = "EventSuccess"
+probability = 1.0
+quest = "ClaudeBusy3"
+
+[[weenie.emote.action]]
+type = "InqEvent"
+extent = 1.0
+message = "ClaudeBusy4"
+
+[[weenie.emote]]
+category = "EventSuccess"
+probability = 1.0
+quest = "ClaudeBusy4"
+
+[[weenie.emote.action]]
+type = "FellowBroadcast"
+extent = 1.0
+message = "It appears that others have already placed atuakeh dust within the fire."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 36067
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "EventFailure"
+probability = 1.0
+quest = "ClaudeBusy1"
+
+[[weenie.emote.action]]
+type = "StopEvent"
+extent = 1.0
+message = "ClaudeBoot1"
+
+[[weenie.emote.action]]
+type = "StartEvent"
+order = 1
+extent = 1.0
+message = "ClaudeBusy1"
+
+[[weenie.emote.action]]
+type = "LockFellow"
+order = 2
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "StampFellowQuest"
+order = 3
+extent = 1.0
+message = "VisionQuest1"
+
+[[weenie.emote.action]]
+type = "FellowBroadcast"
+order = 4
+extent = 1.0
+message = "Your fellowship member has placed atuakeh dust within the fire and subsequently vanished in a cloud of hazy smoke!"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 5
+extent = 1.0
+message = "You place the dust into the fire. A large cloud of smoke puffs up toward your face, and your vision goes purple. You find yourself in a strange alien landscape."
+
+[[weenie.emote.action]]
+type = "CastSpellInstant"
+order = 6
+extent = 1.0
+spell_id = 4151
+
+[[weenie.emote]]
+category = "EventFailure"
+probability = 1.0
+quest = "ClaudeBusy2"
+
+[[weenie.emote.action]]
+type = "StopEvent"
+extent = 1.0
+message = "ClaudeBoot2"
+
+[[weenie.emote.action]]
+type = "StartEvent"
+order = 1
+extent = 1.0
+message = "ClaudeBusy2"
+
+[[weenie.emote.action]]
+type = "LockFellow"
+order = 2
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "StampFellowQuest"
+order = 3
+extent = 1.0
+message = "VisionQuest2"
+
+[[weenie.emote.action]]
+type = "FellowBroadcast"
+order = 4
+extent = 1.0
+message = "Your fellowship member has placed atuakeh dust within the fire and subsequently vanished in a cloud of hazy smoke!"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 5
+extent = 1.0
+message = "You place the dust into the fire. A large cloud of smoke puffs up toward your face, and your vision goes purple. You find yourself in a strange alien landscape."
+
+[[weenie.emote.action]]
+type = "CastSpellInstant"
+order = 6
+extent = 1.0
+spell_id = 4152
+
+[[weenie.emote]]
+category = "EventFailure"
+probability = 1.0
+quest = "ClaudeBusy3"
+
+[[weenie.emote.action]]
+type = "StopEvent"
+extent = 1.0
+message = "ClaudeBoot3"
+
+[[weenie.emote.action]]
+type = "StartEvent"
+order = 1
+extent = 1.0
+message = "ClaudeBusy3"
+
+[[weenie.emote.action]]
+type = "LockFellow"
+order = 2
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "StampFellowQuest"
+order = 3
+extent = 1.0
+message = "VisionQuest3"
+
+[[weenie.emote.action]]
+type = "FellowBroadcast"
+order = 4
+extent = 1.0
+message = "Your fellowship member has placed atuakeh dust within the fire and subsequently vanished in a cloud of hazy smoke!"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 5
+extent = 1.0
+message = "You place the dust into the fire. A large cloud of smoke puffs up toward your face, and your vision goes purple. You find yourself in a strange alien landscape."
+
+[[weenie.emote.action]]
+type = "CastSpellInstant"
+order = 6
+extent = 1.0
+spell_id = 4153
+
+[[weenie.emote]]
+category = "EventFailure"
+probability = 1.0
+quest = "ClaudeBusy4"
+
+[[weenie.emote.action]]
+type = "StopEvent"
+extent = 1.0
+message = "ClaudeBoot4"
+
+[[weenie.emote.action]]
+type = "StartEvent"
+order = 1
+extent = 1.0
+message = "ClaudeBusy4"
+
+[[weenie.emote.action]]
+type = "LockFellow"
+order = 2
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "StampFellowQuest"
+order = 3
+extent = 1.0
+message = "VisionQuest4"
+
+[[weenie.emote.action]]
+type = "FellowBroadcast"
+order = 4
+extent = 1.0
+message = "Your fellowship member has placed atuakeh dust within the fire and subsequently vanished in a cloud of hazy smoke!"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 5
+extent = 1.0
+message = "You place the dust into the fire. A large cloud of smoke puffs up toward your face, and your vision goes purple. You find yourself in a strange alien landscape."
+
+[[weenie.emote.action]]
+type = "CastSpellInstant"
+order = 6
+extent = 1.0
+spell_id = 4154
+
+[[weenie.emote]]
+category = "QuestNoFellow"
+probability = 1.0
+quest = "VisionQuestAccess"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+destination_type = 0
+weenie_class_id = 36067
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+extent = 1.0
+message = "You must create a fellowship before attempting to place atuakeh dust within the fire."
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "CheckReady"
+
+[[weenie.emote.action]]
+type = "FellowBroadcast"
+extent = 1.0
+message = "A member of your fellowship is attempting to place atuakeh dust within the fire!"
+
+[[weenie.emote.action]]
+type = "InqYesNo"
+order = 1
+extent = 1.0
+message = "InqYesNo"
+test_string = "If you do this your fellowship will be locked. Do you wish to proceed?"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "CheckArena"
+
+[[weenie.emote.action]]
+type = "InqEvent"
+extent = 1.0
+message = "ClaudeBusy1"

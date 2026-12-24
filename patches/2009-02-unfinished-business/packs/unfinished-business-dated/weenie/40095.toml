@@ -1,0 +1,104 @@
+[[weenie]]
+class = 40095
+class_name = "ace40095-crystal"
+type = "Creature"
+last_modified = "2021-11-17 16:56:08"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/Unfinished_Business)" }
+
+[weenie.int]
+ItemType = 16
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+PhysicsState = 6292508
+RadarBlipColor = 8
+
+[weenie.bool]
+Stuck = true
+Attackable = false
+AiImmobile = true
+DontTurnOrMoveWhenGiving = true
+NpcLooksLikeObject = true
+
+[weenie.float]
+UseRadius = 3.0
+
+[weenie.string]
+Name = "Crystal"
+Use = "A crystal marking a special location."
+
+[weenie.did]
+Setup = 0x02001023
+MotionTable = 0x09000140
+SoundTable = 0x20000059
+Icon = 0x06000FFA
+PhysicsEffectTable = 0x34000074
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "CrystallineMarkerStart"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "CrystallineMarkerStart"
+
+[[weenie.emote.action]]
+type = "InqQuestBitsOn"
+extent = 1.0
+message = "CrystallineMarkersFound"
+amount = 8388608
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "CrystallineMarkersFound"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You have discovered this marker already."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "CrystallineMarkersFound"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You have found the 24th Marker!"
+
+[[weenie.emote.action]]
+type = "PhysScript"
+order = 1
+extent = 1.0
+p_script = 138
+
+[[weenie.emote.action]]
+type = "SetQuestBitsOn"
+order = 2
+extent = 1.0
+message = "CrystallineMarkersFound"
+amount = 8388608
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 3
+extent = 1.0
+message = "CrystallineMarkerCounter0109"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "CrystallineMarkerStart"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You examine the crystal, but are unsure what to do with it."

@@ -1,0 +1,211 @@
+[[weenie]]
+class = 33623
+class_name = "ace33623-biakamukkir"
+type = "Creature"
+last_modified = "2024-05-26 19:09:10"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/Toward_Ancient_Shores); it always drops its trophy until June 2011 (https://wiki.dereth.network/wiki/Relic_Armor)" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 89
+PaletteTemplate = 39
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 1
+Level = 200
+ArmorType = 0
+TargetingTactic = 13
+MaxGeneratedObjects = 2
+InitGeneratedObjects = 2
+PhysicsState = 1032
+GeneratorDestructionType = 3
+ShowableOnRadar = 2
+XpOverride = 1100000
+
+[weenie.bool]
+Stuck = true
+ReportCollisions = true
+GravityStatus = true
+Attackable = true
+
+[weenie.float]
+HeartbeatInterval = 5.0
+HeartbeatTimestamp = 0.0
+HealthRate = 10.0
+StaminaRate = 4.0
+ManaRate = 2.0
+ArmorModVsSlash = 1.0
+ArmorModVsPierce = 0.8
+ArmorModVsBludgeon = 0.8
+ArmorModVsCold = 1.0
+ArmorModVsFire = 1.0
+ArmorModVsAcid = 1.1
+ArmorModVsElectric = 1.0
+VisualAwarenessRange = 17.0
+PowerupTime = 0.5
+ChargeSpeed = 1.0
+DefaultScale = 1.4
+RegenerationInterval = 60.0
+GeneratorRadius = 4.0
+ResistSlash = 0.75
+ResistPierce = 1.0
+ResistBludgeon = 1.0
+ResistFire = 0.75
+ResistCold = 0.75
+ResistAcid = 0.42
+ResistElectric = 0.25
+ResistHealthBoost = 1.0
+ResistStaminaDrain = 1.0
+ResistStaminaBoost = 1.0
+ResistManaDrain = 1.0
+ResistManaBoost = 1.0
+PhysicsScriptIntensity = 1.0
+ObviousRadarRange = 10.0
+FocusedProbability = 0.6
+ResistHealthDrain = 1.0
+
+[weenie.string]
+Name = "Biaka Mukkir"
+
+[weenie.did]
+Setup = 0x020015B6
+MotionTable = 0x09000194
+SoundTable = 0x200000C3
+CombatTable = 0x3000001B
+PaletteBase = 0x04001EE3
+ClothingBase = 0x10000645
+Icon = 0x0600629E
+PhysicsEffectTable = 0x340000B9
+PhysicsScript = 0x00000056
+DeathTreasureType = 0x000003F4
+
+[weenie.attribute]
+Strength = { init_level = 460 }
+Endurance = { init_level = 410 }
+Quickness = { init_level = 365 }
+Coordination = { init_level = 400 }
+Focus = { init_level = 285 }
+Self = { init_level = 285 }
+
+[weenie.vital]
+MaxHealth = { init_level = 12000, current_level = 12205 }
+MaxStamina = { init_level = 3000, current_level = 3410 }
+MaxMana = { init_level = 220, current_level = 505 }
+
+[weenie.skill]
+MeleeDefense = { sac = 3, init_level = 465 }
+MissileDefense = { sac = 3, init_level = 520 }
+MagicDefense = { sac = 3, init_level = 300 }
+Deception = { sac = 2, init_level = 40 }
+CreatureEnchantment = { sac = 3, init_level = 200 }
+LifeMagic = { sac = 3, init_level = 200 }
+WarMagic = { sac = 3, init_level = 200 }
+UnarmedCombat = { sac = 3, init_level = 390 }
+
+[weenie.body_part]
+Head = { d_type = 4, d_val = 240, d_var = 0.75, base_armor = 310, armor_vs_slash = 310, armor_vs_pierce = 248, armor_vs_bludgeon = 248, armor_vs_cold = 310, armor_vs_fire = 310, armor_vs_acid = 341, armor_vs_electric = 310, bh = 1, hlf = 0.33, hrf = 0.33, hlb = 0.33, hrb = 0.33 }
+Chest = { base_armor = 330, armor_vs_slash = 330, armor_vs_pierce = 264, armor_vs_bludgeon = 264, armor_vs_cold = 330, armor_vs_fire = 330, armor_vs_acid = 363, armor_vs_electric = 330, bh = 2, hlf = 0.44, mlf = 0.17, hrf = 0.44, mrf = 0.17, hlb = 0.44, mlb = 0.17, hrb = 0.44, mrb = 0.17 }
+Abdomen = { base_armor = 320, armor_vs_slash = 320, armor_vs_pierce = 256, armor_vs_bludgeon = 256, armor_vs_cold = 320, armor_vs_fire = 320, armor_vs_acid = 352, armor_vs_electric = 320, bh = 3, mlf = 0.17, mrf = 0.17, mlb = 0.17, mrb = 0.17 }
+UpperArm = { base_armor = 310, armor_vs_slash = 310, armor_vs_pierce = 248, armor_vs_bludgeon = 248, armor_vs_cold = 310, armor_vs_fire = 310, armor_vs_acid = 341, armor_vs_electric = 310, bh = 1, hlf = 0.23, mlf = 0.03, hrf = 0.23, mrf = 0.03, hlb = 0.23, mlb = 0.03, hrb = 0.23, mrb = 0.03 }
+LowerArm = { base_armor = 330, armor_vs_slash = 330, armor_vs_pierce = 264, armor_vs_bludgeon = 264, armor_vs_cold = 330, armor_vs_fire = 330, armor_vs_acid = 363, armor_vs_electric = 330, bh = 2, mlf = 0.3, mrf = 0.3, mlb = 0.3, mrb = 0.3 }
+Hand = { d_type = 1, d_val = 240, d_var = 0.75, base_armor = 330, armor_vs_slash = 330, armor_vs_pierce = 264, armor_vs_bludgeon = 264, armor_vs_cold = 330, armor_vs_fire = 330, armor_vs_acid = 363, armor_vs_electric = 330, bh = 2, mlf = 0.2, mrf = 0.2, mlb = 0.2, mrb = 0.2 }
+UpperLeg = { base_armor = 310, armor_vs_slash = 310, armor_vs_pierce = 248, armor_vs_bludgeon = 248, armor_vs_cold = 310, armor_vs_fire = 310, armor_vs_acid = 341, armor_vs_electric = 310, bh = 3, mlf = 0.13, llf = 0.18, mrf = 0.13, lrf = 0.18, mlb = 0.13, llb = 0.18, mrb = 0.13, lrb = 0.18 }
+LowerLeg = { base_armor = 320, armor_vs_slash = 320, armor_vs_pierce = 256, armor_vs_bludgeon = 256, armor_vs_cold = 320, armor_vs_fire = 320, armor_vs_acid = 352, armor_vs_electric = 320, bh = 3, llf = 0.6, lrf = 0.6, llb = 0.6, lrb = 0.6 }
+Foot = { base_armor = 320, armor_vs_slash = 320, armor_vs_pierce = 256, armor_vs_bludgeon = 256, armor_vs_cold = 320, armor_vs_fire = 320, armor_vs_acid = 352, armor_vs_electric = 320, bh = 3, llf = 0.22, lrf = 0.22, llb = 0.22, lrb = 0.22 }
+Breath = { d_type = 32, d_val = 240, d_var = 0.5 }
+
+[weenie.spell_book]
+2074 = 2.04
+2122 = 2.07
+2146 = 2.06
+2162 = 2.05
+
+[[weenie.create_list]]
+destination_type = 9
+weenie_class_id = 1003005
+stack_size = 1
+
+[[weenie.create_list]]
+destination_type = 9
+shade = 0.98
+
+[[weenie.create_list]]
+destination_type = 9
+shade = 0.98
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.045
+style = 0x8000003C
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000053
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.095
+style = 0x8000003C
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000052
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.1
+style = 0x8000003C
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000051
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.05
+style = 0x8000003E
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000051
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.045
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000053
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.095
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000052
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.1
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000051

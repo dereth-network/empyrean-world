@@ -1,0 +1,174 @@
+[[weenie]]
+class = 35908
+class_name = "ace35908-sasha"
+type = "Creature"
+last_modified = "2022-08-22 03:09:27"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/Corrupted_Sovereigns)" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 31
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+Level = 150
+PhysicsState = 6292504
+RadarBlipColor = 8
+Gender = 2
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+HeritageGroup = 2
+
+[weenie.bool]
+Stuck = true
+AllowGive = true
+Attackable = false
+
+[weenie.float]
+UseRadius = 3.0
+
+[weenie.string]
+Name = "Sasha"
+Template = "Olthoi Sword Crafter"
+
+[weenie.did]
+Setup = 0x0200004E
+MotionTable = 0x09000001
+SoundTable = 0x20000002
+PaletteBase = 0x0400007E
+Icon = 0x06001036
+
+[weenie.attribute]
+Strength = { init_level = 165 }
+Endurance = { init_level = 90 }
+Quickness = { init_level = 165 }
+Coordination = { init_level = 165 }
+Focus = { init_level = 80 }
+Self = { init_level = 80 }
+
+[weenie.vital]
+MaxHealth = { init_level = 50, current_level = 95 }
+MaxStamina = { init_level = 50, current_level = 140 }
+MaxMana = { init_level = 50, current_level = 130 }
+
+[weenie.skill]
+MeleeDefense = { sac = 3, init_level = 500 }
+MissileDefense = { sac = 3, init_level = 500 }
+LifeMagic = { sac = 3, init_level = 500 }
+WarMagic = { sac = 3, init_level = 500 }
+UnarmedCombat = { sac = 3, init_level = 500 }
+Bow = { sac = 3, init_level = 500 }
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 35916
+stack_size = 1
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 25547
+stack_size = 1
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 24264
+stack_size = 1
+palette = 2
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 24268
+stack_size = 1
+palette = 2
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 24896
+stack_size = 1
+palette = 2
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 24904
+stack_size = 1
+palette = 2
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 24906
+stack_size = 1
+palette = 2
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 35890
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 0.2
+extent = 1.0
+message = "Here's a bug slayin' weapon for ya."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+delay = 0.2
+extent = 1.0
+destination_type = 1
+weenie_class_id = 35916
+stack_size = 1
+palette = 0
+shade = 1.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+delay = 0.2
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 0.2
+extent = 1.0
+message = "Greetings, I am Sasha."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 2
+delay = 0.2
+extent = 1.0
+message = "Sasha bows."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+delay = 0.2
+extent = 1.0
+message = "The Aluvian Queen sent her brave scouts to ask us for help. We's spent our whole lives trainin' and killin' the great bugs. We's have gotten a reputation of bein' the bestest at killin' the great bugs. Now there are the bugs and the Queen has called on us for help."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 4
+delay = 0.2
+extent = 1.0
+message = "We's also gotten a reputation for makin' the best weapons ya can out of the bugs. We's uses their body parts ta make some of best bug killin' weapons ya can get. Dat way some good comes from those horrors."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 5
+delay = 0.2
+extent = 1.0
+message = "Me? My peoples taught me to make swords. Ain't they fine killin' tools? They be killin' the new bugs just right and the old bugs right quick."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 6
+delay = 0.2
+extent = 1.0
+message = "Be a good addition to yar arsenal, no? Make a pact with ya. Ya go over above the valley were the new bugs are. There ya'll find one named Wintermaine. He's good and honorable folk. Ya help with a task he be needin' aid with. When's it done to his satisfaction, he'll be givin' ya a token. Brings dat token to me and I'll be givin' ya one of my swords."

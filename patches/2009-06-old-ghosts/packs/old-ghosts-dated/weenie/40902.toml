@@ -1,0 +1,96 @@
+[[weenie]]
+class = 40902
+class_name = "ace40902-essencelock"
+type = "Generic"
+last_modified = "2021-11-01 00:00:00"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/Old_Ghosts)" }
+
+[weenie.int]
+ItemType = 128
+EncumbranceVal = 500
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+MaxGeneratedObjects = 1
+InitGeneratedObjects = 0
+PhysicsState = 6292508
+RadarBlipColor = 8
+
+[weenie.bool]
+Stuck = true
+Attackable = false
+
+[weenie.float]
+GeneratorRadius = 4.5
+UseRadius = 2.0
+
+[weenie.string]
+Name = "Essence Lock"
+LongDesc = "An ancient Empyrean machine. It appears to be locking something."
+
+[weenie.did]
+Setup = 0x020018C6
+SoundTable = 0x20000014
+Icon = 0x06005A56
+PhysicsEffectTable = 0x3400002B
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "EssenceLockUsed"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "EssenceLockUsed"
+
+[[weenie.emote.action]]
+type = "Generate"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "The essense lock erupts into sound."
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 3
+extent = 1.0
+message = "EssenceLockUsed"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "EssenceLockUsed"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "The essense lock indicates that one or more of the essense locks have not been opened yet."
+
+[[weenie.generator]]
+probability = -1.0
+weenie_class_id = 40859
+delay = 0.0
+init_create = 1
+max_create = 1
+when_create = 1
+where_create = 2
+stack_size = -1
+palette_id = 0
+shade = 0.0
+obj_cell_id = 0x00000000
+origin_x = 0.0
+origin_y = 0.0
+origin_z = 0.0
+angles_w = 1.0
+angles_x = 0.0
+angles_y = 0.0
+angles_z = 0.0

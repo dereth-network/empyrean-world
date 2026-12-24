@@ -1,0 +1,150 @@
+[[weenie]]
+class = 35772
+class_name = "ace35772-jilnafullgood"
+type = "Creature"
+last_modified = "2024-07-15 02:34:18"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/Evolution)" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 31
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+Level = 142
+PhysicsState = 6292504
+RadarBlipColor = 8
+Gender = 2
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+HeritageGroup = 1
+
+[weenie.bool]
+Stuck = true
+AllowGive = true
+Attackable = false
+
+[weenie.float]
+UseRadius = 3.0
+
+[weenie.string]
+Name = "Jilna Fullgood"
+Template = "Tusker King's Healer"
+
+[weenie.did]
+Setup = 0x0200004E
+MotionTable = 0x09000001
+SoundTable = 0x20000002
+Icon = 0x06001036
+PhysicsEffectTable = 0x34000004
+WieldedTreasureType = 0x0000019F
+
+[weenie.attribute]
+Strength = { init_level = 220 }
+Endurance = { init_level = 225 }
+Quickness = { init_level = 185 }
+Coordination = { init_level = 190 }
+Focus = { init_level = 260 }
+Self = { init_level = 260 }
+
+[weenie.vital]
+MaxHealth = { init_level = 101, current_level = 213 }
+MaxStamina = { init_level = 100, current_level = 325 }
+MaxMana = { init_level = 150, current_level = 410 }
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 73198
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "It always amazes me how something so delicate and beautiful can also be so deadly."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+extent = 1.0
+message = "Take this to Kleeoh. She'll know what to do with it."
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 35769
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Yes, this looks perfect."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "Jilna places the white petals of the flower into a mortar and sprinkles a number of dried herbs over it. She then uses her pestle to grind the ingredients together and adds the resulting powder to a potion of blue liquid. The potion fizzes and its blue color swirls to a pearlescent white."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "Excellent, take this potion to Oolutanga and see that he drinks the whole thing."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 3
+delay = 1.0
+extent = 1.0
+destination_type = 0
+weenie_class_id = 35943
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "Now that King Oolutanga is free of Mudmouth's hold I can treat him for the Jungle Orchid poison Mudmouth gave him. It's amazing he survived really. That much poison would have killed any normal Tusker. To create more of the potion he needs I'll need more King's Crown."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+delay = 1.0
+extent = 1.0
+message = "You can find the King's Crown water lily at the base of a giant tree overlooking the Chapel of Xi Ru on the last of the Vesayen Islands. Be careful, I hear it is protected by Moarsmen."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 4
+delay = 1.0
+extent = 1.0
+message = "Oh, if you are able to find and destroy Mudmouth, I have been honored by Oolutanga to reward you in exchange for any befouled treasures he may have wrought."

@@ -1,0 +1,259 @@
+[[weenie]]
+class = 72624
+class_name = "ace72624-tanadananjoukutekei"
+type = "Creature"
+last_modified = "2022-08-22 03:09:27"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: the page has him, his note and his key come this month: https://wiki.dereth.network/wiki/Tanada_Intercept_and_Slaughter" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 31
+PaletteTemplate = 9
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+Level = 275
+PhysicsState = 6292504
+RadarBlipColor = 8
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+
+[weenie.bool]
+Stuck = true
+Attackable = false
+
+[weenie.float]
+Shade = 0.5
+UseRadius = 3.0
+
+[weenie.string]
+Name = "Tanada Nanjou Kutekei"
+Sex = "Male"
+HeritageGroup = "Sho"
+
+[weenie.did]
+Setup = 0x02000001
+MotionTable = 0x09000001
+SoundTable = 0x20000001
+CombatTable = 0x30000000
+ClothingBase = 0x100006C7
+Icon = 0x06001036
+PhysicsEffectTable = 0x34000004
+
+[weenie.iid]
+ActivationTarget = 0x76757106
+
+[weenie.attribute]
+Strength = { init_level = 500 }
+Endurance = { init_level = 350 }
+Quickness = { init_level = 380 }
+Coordination = { init_level = 380 }
+Focus = { init_level = 480 }
+Self = { init_level = 480 }
+
+[weenie.vital]
+MaxHealth = { init_level = 2500, current_level = 2675 }
+MaxStamina = { init_level = 3000, current_level = 3350 }
+MaxMana = { init_level = 4800, current_level = 5280 }
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 46729
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "TanadaSlaughterFinished_0912@17"
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 1
+extent = 1.0
+message = "TanadaSlaughterFinished_0912@16"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TanadaSlaughterFinished_0912@16"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Your task is complete. We have no further business."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TanadaSlaughterFinished_0912@17"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Your task is complete. We have no further business."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TanadaSlaughterKillTask_0912@KillTaskCompleted"
+
+[[weenie.emote.action]]
+type = "InqOwnsItems"
+extent = 1.0
+message = "OwnsItem-46729_8"
+destination_type = 0
+weenie_class_id = 46729
+stack_size = 6
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "TanadaSlaughterFinished_0912@16"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "I know why you are here. I know who sent you."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "I have no intention of stopping you or alerting the warriors within these walls to your presence."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "Although I will not allow the souls of the young to be manipulated to their side."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+extent = 1.0
+message = "I offer you a choice."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 4
+extent = 1.0
+message = "Complete your task as you were instructed, this will benefit everyone involved. But, return the masks to myself when you are finished."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 5
+extent = 1.0
+message = "I will reward you handsomely, far more than your current employer could hope to."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 6
+extent = 1.0
+message = "The decision is yours to make. I suggest you consider my offer, it is beyond fair."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "TanadaSlaughterFinished_0912@17"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "TanadaSlaughterKillTask_0912@KillTaskCompleted"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "TanadaSlaughterKillTask_0912@KillTaskCompleted"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You have not slaughtered enough recruits."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+extent = 1.0
+message = "You've killed %tqc out of %tqm Tanada Neophytes."
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "OwnsItem-46729_8"
+
+[[weenie.emote.action]]
+type = "TakeItems"
+extent = 1.0
+destination_type = 0
+weenie_class_id = 46729
+stack_size = -1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 1
+extent = 1.0
+message = "TanadaSlaughterFinished_0912"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 2
+extent = 1.0
+message = "TanadaSlaughterKillTask_0912"
+
+[[weenie.emote.action]]
+type = "Give"
+order = 3
+extent = 1.0
+destination_type = 0
+weenie_class_id = 72628
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Give"
+order = 4
+extent = 1.0
+destination_type = 0
+weenie_class_id = 72626
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 5
+extent = 1.0
+message = "Your reward, as promised, along with a note for your employer."
+
+[[weenie.emote.action]]
+type = "Activate"
+order = 6
+extent = 1.0
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "OwnsItem-46729_8"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You have not brought enough masks."

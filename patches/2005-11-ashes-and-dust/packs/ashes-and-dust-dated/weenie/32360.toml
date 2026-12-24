@@ -1,0 +1,554 @@
+[[weenie]]
+class = 32360
+class_name = "ace32360-londigulellicthearmorer"
+type = "Creature"
+last_modified = "2023-04-09 17:44:47"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/Ashes_and_Dust)" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 31
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+Level = 55
+PhysicsState = 6292504
+RadarBlipColor = 8
+Gender = 1
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+HeritageGroup = 1
+
+[weenie.bool]
+Stuck = true
+AllowGive = true
+IgnoreCollisions = true
+ReportCollisions = true
+GravityStatus = true
+Attackable = false
+ReportCollisionsAsEnvironment = true
+AllowEdgeSlide = true
+
+[weenie.float]
+UseRadius = 3.0
+
+[weenie.string]
+Name = "Londigul Ellic the Armorer"
+Template = "Armorer"
+TownName = "Glendon Wood"
+
+[weenie.did]
+Setup = 0x02000001
+MotionTable = 0x09000001
+SoundTable = 0x20000001
+PaletteBase = 0x0400007E
+Icon = 0x06001036
+
+[weenie.attribute]
+Strength = { init_level = 255 }
+Endurance = { init_level = 220 }
+Quickness = { init_level = 240 }
+Coordination = { init_level = 240 }
+Focus = { init_level = 90 }
+Self = { init_level = 90 }
+
+[weenie.vital]
+MaxHealth = { current_level = 110 }
+MaxStamina = { current_level = 220 }
+MaxMana = { current_level = 90 }
+
+[weenie.body_part]
+Head = { d_type = 4, bh = 1, hlf = 0.33, hrf = 0.33, hlb = 0.33, hrb = 0.33 }
+Chest = { d_type = 4, bh = 2, hlf = 0.44, mlf = 0.17, hrf = 0.44, mrf = 0.17, hlb = 0.44, mlb = 0.17, hrb = 0.44, mrb = 0.17 }
+Abdomen = { d_type = 4, bh = 3, mlf = 0.17, mrf = 0.17, mlb = 0.17, mrb = 0.17 }
+UpperArm = { d_type = 4, bh = 1, hlf = 0.23, mlf = 0.03, hrf = 0.23, mrf = 0.03, hlb = 0.23, mlb = 0.03, hrb = 0.23, mrb = 0.03 }
+LowerArm = { d_type = 4, bh = 2, mlf = 0.3, mrf = 0.3, mlb = 0.3, mrb = 0.3 }
+Hand = { d_type = 4, d_val = 2, d_var = 0.75, bh = 2, mlf = 0.2, mrf = 0.2, mlb = 0.2, mrb = 0.2 }
+UpperLeg = { d_type = 4, bh = 3, mlf = 0.13, llf = 0.18, mrf = 0.13, lrf = 0.18, mlb = 0.13, llb = 0.18, mrb = 0.13, lrb = 0.18 }
+LowerLeg = { d_type = 4, bh = 3, llf = 0.6, lrf = 0.6, llb = 0.6, lrb = 0.6 }
+Foot = { d_type = 4, d_val = 2, d_var = 0.75, bh = 3, llf = 0.22, lrf = 0.22, llb = 0.22, lrb = 0.22 }
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 352
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 124
+palette = 7
+shade = 0.33
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 117
+palette = 7
+shade = 0.33
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 115
+palette = 6
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 118
+palette = 18
+shade = 1.0
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 10696
+palette = 6
+shade = 0.8
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.085
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000051
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.1
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000052
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.15
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000053
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.15
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000054
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 70292
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "These appear to be secret messages to the Scrivener of War Magic. I can't decipher what they say, but they are definitely Viamontian. I'm afraid she may have helped the Viamonts plan the attack on the town."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+delay = 1.0
+extent = 1.0
+message = "Thank you for bringing these to me. I'll have Tomo take a look at them, perhaps she can decipher some of the text. Come talk to me if you are interested in helping protect the town."
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 2
+extent = 1.0
+message = "glendeninvaders@2"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "glendeninvaders@2"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "glendeninvadersblockadeguards@2"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "glendeninvadersblockadeguards@2"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You've helped greatly, but the Viamonts keep sending reinforcements. Return tomorrow and you can help clear out the blockades again."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "glendeninvadersblockadeguardstarted@2"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "glendeninvadersblockadeE@2"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "glendeninvadersblockadeE@2"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "glendeninvadersblockadeN@2"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "glendeninvadersblockadeN@2"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "glendeninvadersblockadeW@2"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "glendeninvadersblockadeW@2"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "glendenorbgiven@2"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "glendenorbgiven@2"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Thank you for clearing the blockades again. I'm glad we have people like you willing to help defend the town. Here's a small reward."
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 1
+extent = 1.0
+message = "glendeninvadersblockadeguards"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 2
+extent = 1.0
+message = "glendeninvadersblockadeguardstarted"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 3
+extent = 1.0
+message = "glendeninvadersblockadeE"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 4
+extent = 1.0
+message = "glendeninvadersblockadeN"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 5
+extent = 1.0
+message = "glendeninvadersblockadeW"
+
+[[weenie.emote.action]]
+type = "AwardLevelProportionalXP"
+order = 6
+extent = 1.0
+min_64 = 0
+max_64 = 3222643
+display = false
+percent = 0.2
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 7
+delay = 1.0
+extent = 1.0
+message = "If your looking to help out more. The Royal Guard may need you for a mission."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "glendeninvadersstarted@2"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "glendeninvaderskills@20-99999"
+min = 20
+max = 99999
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "glendeninvaderskills@20-99999"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Congratulations, you are officially a member of the Glenden Wood Militia!"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 1
+extent = 1.0
+message = "glendeninvaders"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 2
+extent = 1.0
+message = "glendeninvadersstarted"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 3
+extent = 1.0
+message = "glendeninvaderskills"
+
+[[weenie.emote.action]]
+type = "AwardNoShareXP"
+order = 4
+delay = 0.1
+extent = 1.0
+amount_64 = 260000
+hero_xp_64 = 0
+
+[[weenie.emote.action]]
+type = "AddCharacterTitle"
+order = 5
+delay = 1.0
+extent = 1.0
+amount = 60
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "glendeninvadersblockadeguards@2"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "glendeninvadersblockadeguardstarted@2"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "glendenorbgiven@2"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Well done. I'm afraid they may send more regiments to those blockades though. Come back tomorrow, the militia needs you."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "Here's a small reward."
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 2
+extent = 1.0
+message = "glendeninvadersblockadeguards"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 3
+extent = 1.0
+message = "glendeninvadersblockadeguardstarted"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 4
+extent = 1.0
+message = "glendeninvadersblockadeE"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 5
+extent = 1.0
+message = "glendeninvadersblockadeN"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 6
+extent = 1.0
+message = "glendeninvadersblockadeW"
+
+[[weenie.emote.action]]
+type = "AwardLevelProportionalXP"
+order = 7
+extent = 1.0
+min_64 = 0
+max_64 = 3222643
+display = false
+percent = 0.2
+
+[[weenie.emote.action]]
+type = "Give"
+order = 8
+extent = 1.0
+destination_type = 0
+weenie_class_id = 32359
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 9
+extent = 1.0
+message = "glendenorbgiven"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 10
+delay = 1.0
+extent = 1.0
+message = "If your looking to help out more. The Royal Guard may need you for a mission."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "glendeninvadersblockadeW@2"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You still need to take out the Blockade Regiments on the West road."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "glendeninvadersblockadeN@2"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "You still need to take out the Blockade Regiments on the North road."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "glendeninvadersblockadeE@2"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "You still need to take out the Blockade Regiments on the East road."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "glendeninvadersblockadeguardstarted@2"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "The Viamonts are trying to cut us off and prevent us from getting reinforcements. They have set up blockades on the three roads leading North, East and West out of town."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "Follow each of the roads out of town and eliminate the Viamont regiments stationed at each."
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 2
+extent = 1.0
+message = "glendeninvadersblockadeguardstarted"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "glendeninvaders@2"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "glendeninvadersstarted@2"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "glendeninvaderskills@20-99999"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Your doing well, but you need to kill twenty of the invaders before I make you a member of the militia. I have another task for you so please hurry and clear out the invaders. Show those Viamonts that Glenden Wood will not fall!"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "glendeninvadersstarted@2"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "We've driven the Viamontians out of town and back to where they have their blockades setup. Travel down any of the roads leading out of town to find the blockades and kill the invaders you find in that area. If you can kill twenty of the invaders I'll make you a member of the Glenden Wood Militia. Once you've proven you can fight we have more that you may be able to help us with."
+
+[[weenie.emote.action]]
+type = "SetQuestCompletions"
+order = 1
+extent = 1.0
+message = "glendeninvaderskills"
+amount = 0
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 2
+extent = 1.0
+message = "glendeninvadersstarted"

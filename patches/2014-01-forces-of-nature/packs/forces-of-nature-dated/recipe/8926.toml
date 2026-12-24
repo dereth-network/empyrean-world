@@ -1,0 +1,36 @@
+[[recipe]]
+id = 8926
+skill = 29
+difficulty = 400
+success_message = "You successfully imbue the item with the magics of the corrupted amber."
+fail_message = "You fail to imbue the item, destroying it in the process!"
+success_destroy_source_chance = 1.0
+success_destroy_source_amount = 1
+fail_destroy_source_chance = 1.0
+fail_destroy_source_amount = 1
+fail_destroy_target_chance = 1.0
+fail_destroy_target_amount = 1
+last_modified = "2022-01-08 18:29:57"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: with the last class it joins, 53023" }
+
+[[recipe.mod]]
+executes_on_success = true
+unknown_9 = 1
+
+[[recipe.mod.int]]
+stat = 384
+value = 1
+enum = 1
+source = 1
+
+[[recipe.require_int]]
+stat = 9
+value = 16384
+enum = 4
+message = "You can only apply this augmentaion to a greaves-slot item!"
+
+[[recipe.require_int]]
+stat = 384
+value = 1
+enum = 3
+message = "This item has already been imbued!"

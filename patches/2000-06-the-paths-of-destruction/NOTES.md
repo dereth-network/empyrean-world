@@ -1,6 +1,11 @@
 # The Paths of Destruction
 
 The update of June 2000. It went live on 2000-06-06.
+
+The [June build notes](https://www.bartleskeet.com/archives/acpedia/site/m/Announcements_-_2000-06_-_The_Paths_of_Destruction.html)
+give the killer 30 seconds to loot a monster, up from 15. The corpse
+still lasts 90 seconds and leaves unclaimed loot on the ground.
+
 New quests, as the wiki lists them: Composite Weapons Quest; Dansha-Ki's Rescue; Miyako's Moonstone Quest.
 New places: Abandoned House; Asuger Temple; Black Dominion; Black Spawn Den; and 14 more.
 

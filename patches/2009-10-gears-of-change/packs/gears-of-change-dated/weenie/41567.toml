@@ -1,0 +1,329 @@
+[[weenie]]
+class = 41567
+class_name = "ace41567-lieutenantgrenlin"
+type = "Creature"
+last_modified = "2022-08-22 03:09:27"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/Gears_of_Change)" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 31
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+Level = 85
+PhysicsState = 6292504
+RadarBlipColor = 8
+Gender = 1
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+HeritageGroup = 1
+DamageRating = 5
+
+[weenie.bool]
+Stuck = true
+IgnoreCollisions = true
+ReportCollisions = true
+GravityStatus = true
+Attackable = false
+ReportCollisionsAsEnvironment = true
+AllowEdgeSlide = true
+
+[weenie.float]
+UseRadius = 3.0
+
+[weenie.string]
+Name = "Lieutenant Grenlin"
+Template = "Royal Knight"
+
+[weenie.did]
+Setup = 0x02000001
+MotionTable = 0x09000001
+SoundTable = 0x20000001
+PaletteBase = 0x0400007E
+Icon = 0x06001036
+
+[weenie.attribute]
+Strength = { init_level = 290 }
+Endurance = { init_level = 260 }
+Quickness = { init_level = 290 }
+Coordination = { init_level = 290 }
+Focus = { init_level = 200 }
+Self = { init_level = 200 }
+
+[weenie.vital]
+MaxHealth = { init_level = 196 }
+MaxStamina = { init_level = 196 }
+MaxMana = { init_level = 196 }
+
+[weenie.skill]
+MeleeDefense = { sac = 2, init_level = 500 }
+MissileDefense = { sac = 2, init_level = 500 }
+MagicDefense = { sac = 2, init_level = 500 }
+TwoHandedCombat = { sac = 2, init_level = 500 }
+UnarmedCombat = { sac = 2, init_level = 500 }
+Bow = { sac = 2, init_level = 500 }
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 21150
+stack_size = 1
+palette = 21
+shade = 0.5
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 21155
+stack_size = 1
+palette = 21
+shade = 0.5
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 21159
+stack_size = 1
+palette = 21
+shade = 0.5
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 21154
+stack_size = 1
+palette = 21
+shade = 0.5
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 21152
+stack_size = 1
+palette = 21
+shade = 0.5
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 21157
+stack_size = 1
+palette = 21
+shade = 0.5
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 21151
+stack_size = 1
+palette = 21
+shade = 0.5
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 21153
+stack_size = 1
+palette = 21
+shade = 0.5
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 32698
+stack_size = 1
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 127
+stack_size = 1
+palette = 14
+shade = 0.4
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 130
+stack_size = 1
+palette = 14
+shade = 0.4
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 351
+stack_size = 1
+palette = 20
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.085
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000051
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.1
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000052
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.15
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000053
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+order = 2
+extent = 1.0
+message = "Level_30-999"
+min = 30
+max = 999
+stat = 25
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "BronzeGauntletTrooperKillTask"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Given the time it takes for these things to regroup, I'll have more work for you by this time tomorrow."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "You may complete this quest again in %tqt."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "bronzegauntlettrooperkillcount@KillTaskInProgress"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "bronzegauntlettrooperkillcount@KillTaskCompleted"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "bronzegauntlettrooperkillcount@KillTaskCompleted"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Congratulations, you survived and succeeded. Here, allow me to reward you for your assistance to our Queen."
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 1
+extent = 1.0
+message = "BronzeGauntletTrooperKillTask"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 2
+extent = 1.0
+message = "bronzegauntlettrooperkillcount"
+
+[[weenie.emote.action]]
+type = "AwardNoShareXP"
+order = 3
+extent = 1.0
+amount_64 = 1000000
+hero_xp_64 = 0
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "BronzeGauntletTrooperKillTask"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "bronzegauntlettrooperkillcount@KillTaskInProgress"
+min = 1
+max = 2147483647
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "bronzegauntlettrooperkillcount@KillTaskCompleted"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You've killed %tqc out of %tqm Bronze Gauntlet Troopers."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Return to me after you have killed %tqm Bronze Gauntlet Troopers and I will reward you."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "bronzegauntlettrooperkillcount@KillTaskInProgress"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "I am Lieutenant Grenlin of Queen Elysa's forces. I've been tasked to track information on the Bronze Gearknight units."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Return to me with anything you've learned after destroying 25 Bronze Gauntlet Troopers."
+
+[[weenie.emote.action]]
+type = "SetQuestCompletions"
+order = 2
+extent = 1.0
+message = "bronzegauntlettrooperkillcount"
+amount = 0
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "Level_30-999"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "BronzeGauntletTrooperKillTask"
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "Level_30-999"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You do not meet the requirements to do this task."

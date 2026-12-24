@@ -9,3 +9,8 @@ The patch notes themselves are the original game's text, so they are linked here
 - [The wiki's page for Discoveries](https://wiki.dereth.network/wiki/Discoveries)
 - [Announcements](https://wiki.dereth.network/wiki/Announcements_-_2003/05_-_Discoveries)
 - [Release notes](https://wiki.dereth.network/wiki/Announcements_-_2003/05_-_Discoveries#Release_Notes)
+
+## The gambling dens
+
+The gamesmasters give new rewards from this month (https://wiki.dereth.network/wiki/Dens_of_Iniquity). They also raised the price of a game, and no source
+has the older price, so the tokens cost the same before.

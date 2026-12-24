@@ -1,0 +1,221 @@
+[[weenie]]
+class = 40103
+class_name = "ace40103-oorjit"
+type = "Creature"
+last_modified = "2022-08-22 03:09:27"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/Unfinished_Business)" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 31
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+Level = 190
+PhysicsState = 6292504
+RadarBlipColor = 8
+Gender = 1
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+HeritageGroup = 2
+
+[weenie.bool]
+Stuck = true
+Attackable = false
+
+[weenie.float]
+UseRadius = 3.0
+
+[weenie.string]
+Name = "Oorjit"
+Template = "Wisp Hunter"
+
+[weenie.did]
+Setup = 0x02000001
+MotionTable = 0x09000001
+SoundTable = 0x20000001
+PaletteBase = 0x0400007E
+Icon = 0x06001036
+
+[weenie.attribute]
+Strength = { init_level = 290 }
+Endurance = { init_level = 290 }
+Quickness = { init_level = 200 }
+Coordination = { init_level = 290 }
+Focus = { init_level = 120 }
+Self = { init_level = 130 }
+
+[weenie.vital]
+MaxHealth = { init_level = 150, current_level = 295 }
+MaxStamina = { init_level = 150, current_level = 440 }
+MaxMana = { init_level = 100, current_level = 230 }
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 130
+palette = 8
+shade = 1.0
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 37189
+palette = 2
+shade = 0.75
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 37196
+palette = 2
+shade = 0.75
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 37201
+palette = 2
+shade = 0.75
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 37205
+palette = 2
+shade = 0.75
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 37209
+palette = 2
+shade = 0.75
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 37215
+palette = 2
+shade = 0.75
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 2
+extent = 1.0
+message = "KillTaskCrystallineWisps10109Wait"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "KillTaskCrystallineWisps10109Wait"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You've completed your quest already."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+extent = 1.0
+message = "You may complete this quest again in %tqt."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "KillTaskCrystallineWisps10109@KillTaskInProgress"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "KillTaskCrystallineWisps10109@KillTaskCompleted"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "KillTaskCrystallineWisps10109@KillTaskCompleted"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Excellent work in your hunt. We'll find your reports very useful."
+
+[[weenie.emote.action]]
+type = "AwardLevelProportionalXP"
+order = 1
+extent = 1.0
+min_64 = 0
+max_64 = 20000000
+display = false
+percent = 0.2
+
+[[weenie.emote.action]]
+type = "AddCharacterTitle"
+order = 2
+extent = 1.0
+amount = 669
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 3
+extent = 1.0
+message = "Congratulations! You are now truly a Wisp Whipper."
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 4
+extent = 1.0
+message = "KillTaskCrystallineWisps10109Wait"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 5
+extent = 1.0
+message = "KillTaskCrystallineWisps10109"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "KillTaskCrystallineWisps10109Wait"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "KillTaskCrystallineWisps10109@KillTaskInProgress"
+min = 1
+max = 2147483647
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "KillTaskCrystallineWisps10109@KillTaskCompleted"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You haven't made enough progress in your hunt yet. Return to me when you have killed 100 or more wisps in this region."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "KillTaskCrystallineWisps10109@KillTaskInProgress"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "I'm here as a hunter and to assist Ando in his research. Go out and kill 100 Wisps in this area and I will reward you."
+
+[[weenie.emote.action]]
+type = "SetQuestCompletions"
+order = 1
+extent = 1.0
+message = "KillTaskCrystallineWisps10109"
+amount = 0

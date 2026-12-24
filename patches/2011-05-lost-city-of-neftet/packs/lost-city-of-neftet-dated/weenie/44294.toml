@@ -1,0 +1,66 @@
+[[weenie]]
+class = 44294
+class_name = "ace44294-ancienttabletofthecrystalswordlevel180"
+type = "Gem"
+last_modified = "2022-12-28 05:57:21"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/Lost_City_of_Neftet)" }
+
+[weenie.int]
+ItemType = 2048
+EncumbranceVal = 0
+MaxStackSize = 1
+StackSize = 1
+StackUnitEncumbrance = 0
+StackUnitValue = 0
+ItemUseable = 8
+UiEffects = 2
+Value = 0
+Bonded = 1
+ActivationResponse = 2048
+PhysicsState = 1044
+TargetType = 16
+Attuned = 1
+SharedCooldown = 100
+UseCreatesContractId = 51
+
+[weenie.bool]
+Stuck = false
+IgnoreCollisions = true
+Ethereal = true
+GravityStatus = true
+Attackable = true
+Inscribable = true
+IsSellable = false
+
+[weenie.float]
+CooldownDuration = 2.0
+
+[weenie.string]
+Name = "Ancient Tablet of the Crystal Sword (Level 180+)"
+LongDesc = "An ancient contract with instructions to enter a Catacomb containing a crystal sword. (Recommended Levels 180+)"
+
+[weenie.did]
+Setup = 0x02000155
+SoundTable = 0x20000014
+Icon = 0x06006FF6
+PhysicsEffectTable = 0x3400002B
+
+[[weenie.emote]]
+category = "Activation"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "AddContract"
+extent = 1.0
+stat = 51
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 1
+extent = 1.0
+message = "SandMiniTwo_CanEnter_0511"
+
+[[weenie.emote.action]]
+type = "DeleteSelf"
+order = 2
+extent = 1.0

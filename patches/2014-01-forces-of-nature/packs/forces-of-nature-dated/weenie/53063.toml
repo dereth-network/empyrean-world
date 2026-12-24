@@ -1,0 +1,181 @@
+[[weenie]]
+class = 53063
+class_name = "ace53063-viridianportal"
+type = "Creature"
+last_modified = "2023-08-16 16:16:56"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "by id: class id between classes named in 2014-01-forces-of-nature; rewards as its month had them, inferred from the quest pages" }
+
+[weenie.int]
+ItemType = 16
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+PhysicsState = 6294556
+RadarBlipColor = 4
+ShowableOnRadar = 4
+Lifespan = 20
+
+[weenie.bool]
+Stuck = true
+IgnoreCollisions = true
+ReportCollisions = true
+Ethereal = true
+GravityStatus = true
+LightsStatus = true
+Attackable = false
+ReportCollisionsAsEnvironment = true
+AllowEdgeSlide = true
+AiImmobile = true
+DontTurnOrMoveWhenGiving = true
+NpcLooksLikeObject = true
+
+[weenie.float]
+UseRadius = 3.0
+
+[weenie.string]
+Name = "Viridian Portal"
+LongDesc = "A portal leading deeper into the Viridian Rise."
+
+[weenie.did]
+Setup = 0x0200169D
+MotionTable = 0x09000172
+SoundTable = 0x2000008C
+Icon = 0x0600106B
+PhysicsEffectTable = 0x3400002A
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "viridianRecharge"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "viridianRecharge"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You must wait %tqt before using this portal again."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "ViridianPortal4RewardWait"
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 52968
+stack_size = 12
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 2
+extent = 1.0
+message = "Teleport"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "viridianRecharge"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+extent = 1.0
+message = "viridianRecharge"
+
+[[weenie.emote.action]]
+type = "InqOwnsItems"
+order = 1
+extent = 1.0
+message = "OwnsItem-52970"
+destination_type = 0
+weenie_class_id = 52970
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "ViridianPortal4RewardWait"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "Teleport"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "OwnsItem-52970"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "Your Viridian Essence energies flare and burn up as you pass through the portal."
+
+[[weenie.emote.action]]
+type = "TakeItems"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 52970
+stack_size = -1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 2
+extent = 1.0
+message = "Reward"
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "OwnsItem-52970"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "Reward"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "Reward"
+
+[[weenie.emote.action]]
+type = "UpdateQuest"
+extent = 1.0
+message = "ViridianPortal4RewardWait"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "Teleport"
+
+[[weenie.emote.action]]
+type = "TeleportTarget"
+extent = 1.0
+obj_cell_id = 0xB64B0002
+origin_x = 9.97978
+origin_y = 28.5159
+origin_z = 112.381
+angles_w = -0.999591
+angles_x = 0.0
+angles_y = 0.0
+angles_z = 0.028581

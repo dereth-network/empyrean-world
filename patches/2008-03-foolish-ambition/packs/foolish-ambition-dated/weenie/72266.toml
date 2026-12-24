@@ -1,0 +1,39 @@
+[[weenie]]
+class = 72266
+class_name = "ace72266-jesternpcpart2gen"
+type = "Generic"
+last_modified = "2021-11-29 06:19:28"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "inferred: stands only in dungeon 00D7, first in the cell files at this patch" }
+
+[weenie.int]
+MaxGeneratedObjects = 1
+InitGeneratedObjects = 0
+PhysicsState = 1044
+GeneratorDestructionType = 2
+GeneratorEndDestructionType = 2
+HearLocalSignals = 1
+HearLocalSignalsRadius = 40
+
+[weenie.bool]
+Stuck = true
+IgnoreCollisions = true
+Visibility = true
+
+[weenie.float]
+RegenerationInterval = 0.0
+
+[weenie.string]
+Name = "Jester NPC Part 2 Gen"
+
+[weenie.did]
+Setup = 0x0200026B
+Icon = 0x06001066
+
+[[weenie.emote]]
+category = "ReceiveLocalSignal"
+probability = 1.0
+quest = "SpawnJester"
+
+[[weenie.emote.action]]
+type = "Generate"
+extent = 1.0

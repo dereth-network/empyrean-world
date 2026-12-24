@@ -1,0 +1,63 @@
+[[recipe]]
+id = 8415
+skill = 18
+salvage_type = 1
+success_message = "You apply the Diamond."
+fail_message = "You apply the Diamond, but in the process you destroy the target."
+success_destroy_source_chance = 1.0
+success_destroy_source_amount = 1
+fail_destroy_source_chance = 1.0
+fail_destroy_source_amount = 1
+fail_destroy_target_chance = 1.0
+fail_destroy_target_amount = 1
+last_modified = "2021-11-01 00:00:00"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: with the last class it joins, 41501" }
+
+[[recipe.mod]]
+executes_on_success = true
+
+[[recipe.mod.int]]
+stat = 92
+value = 100
+enum = 1
+source = 1
+
+[[recipe.mod.int]]
+stat = 105
+enum = 3
+source = 1
+
+[[recipe.mod.int]]
+stat = 170
+enum = 3
+source = 1
+
+[[recipe.mod]]
+executes_on_success = true
+
+[[recipe.mod.string]]
+index = 3
+stat = 40
+enum = 3
+
+[[recipe.mod]]
+executes_on_success = true
+
+[[recipe.mod.did]]
+stat = 52
+value = 0x0600335A
+enum = 1
+source = 1
+
+[[recipe.require_int]]
+index = 1
+stat = 92
+value = 100
+enum = 2
+message = "The material is not complete!"
+
+[[recipe.require_int]]
+stat = 92
+value = 100
+enum = 6
+message = "The armature has already been completed!"

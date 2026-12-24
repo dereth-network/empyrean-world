@@ -1,0 +1,217 @@
+[[weenie]]
+class = 37602
+class_name = "ace37602-candrussteadyhand"
+type = "Creature"
+last_modified = "2022-08-22 03:09:27"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/Introductions)" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 31
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+Level = 100
+PhysicsState = 6292504
+RadarBlipColor = 8
+Gender = 1
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+HeritageGroup = 1
+
+[weenie.bool]
+Stuck = true
+Attackable = false
+
+[weenie.float]
+UseRadius = 3.0
+
+[weenie.string]
+Name = "Candrus Steady-Hand"
+Template = "Scout of the Hand"
+
+[weenie.did]
+Setup = 0x02000001
+MotionTable = 0x09000001
+SoundTable = 0x20000001
+PaletteBase = 0x0400007E
+Icon = 0x06001036
+
+[weenie.attribute]
+Strength = { init_level = 180 }
+Endurance = { init_level = 180 }
+Quickness = { init_level = 200 }
+Coordination = { init_level = 220 }
+Focus = { init_level = 140 }
+Self = { init_level = 140 }
+
+[weenie.vital]
+MaxHealth = { init_level = 75, current_level = 165 }
+MaxStamina = { init_level = 110, current_level = 290 }
+MaxMana = { init_level = 55, current_level = 195 }
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 25641
+palette = 5
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 25645
+palette = 5
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 25651
+palette = 5
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 25661
+palette = 5
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 25642
+palette = 5
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 1
+extent = 1.0
+message = "SpokeToJondor"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "SpokeToJondor"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "KillTask-BlightSpiritWait"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "KillTask-BlightSpiritWait"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You must wait %tqt before attempting this quest again."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "KillTask-BlightSpirit@KillTaskInProgress"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "KillTask-BlightSpirit@KillTaskCompleted"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "KillTask-BlightSpirit@KillTaskCompleted"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+destination_type = 0
+weenie_class_id = 37618
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "AwardLevelProportionalXP"
+order = 1
+extent = 1.0
+min_64 = 0
+max_64 = 13782125
+display = false
+percent = 0.1
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "Excellent work! You have served Dereth well today, slaying those tainted spirits and freeing their corrupted energies to the mana streams once more. Allow me to reward you with some practical knowledge. I should also give you a letter of introduction to bring to my commander, Joku Shunja in Ayan Baqur. Some time in the future, you may find yourself joining the Celestial Hand in defense of the realm..."
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 3
+extent = 1.0
+message = "KillTask-BlightSpiritWait"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 4
+extent = 1.0
+message = "KillTask-BlightSpirit"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "KillTask-BlightSpiritWait"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "KillTask-BlightSpirit@KillTaskInProgress"
+min = 1
+max = 2147483647
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "KillTask-BlightSpirit@KillTaskCompleted"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You've killed %tqc out of %tqm Blight Spirits."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Return to me after you have killed %tqm Blight Spirits and I will reward you."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "KillTask-BlightSpirit@KillTaskInProgress"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Old Jondor sent you looking for me, eh? I have little to hide, and perhaps you would some day be a worthy compatriot in our service, but first I think you must prove your mettle, for we all face dangerous times. Down in this strange pit is a nest of revenants, foul even by the standards of the undead. These Blight Spirits are a symptom of the disease that is spreading across our beloved Dereth! Slay eight of them for me and I will write you a letter of introduction to bring to my superior."
+
+[[weenie.emote.action]]
+type = "SetQuestCompletions"
+order = 1
+extent = 1.0
+message = "KillTask-BlightSpirit"
+amount = 0
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "SpokeToJondor"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "I'm sorry, I am too busy to speak with you. I don't even think you're here on the business of that Arcanum scholar Jondor in Zaikhal, are you?"

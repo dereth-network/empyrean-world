@@ -1,0 +1,191 @@
+[[weenie]]
+class = 35906
+class_name = "ace35906-tikka"
+type = "Creature"
+last_modified = "2022-08-22 03:09:27"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/Corrupted_Sovereigns)" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 31
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+Level = 150
+PhysicsState = 6292504
+RadarBlipColor = 8
+Gender = 2
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+HeritageGroup = 1
+
+[weenie.bool]
+Stuck = true
+AllowGive = true
+Attackable = false
+
+[weenie.float]
+DefaultScale = 0.925
+UseRadius = 3.0
+
+[weenie.string]
+Name = "Tikka"
+Template = "Olthoi Shield Crafter"
+
+[weenie.did]
+Setup = 0x0200004E
+MotionTable = 0x09000001
+SoundTable = 0x20000002
+PaletteBase = 0x0400007E
+Icon = 0x06001036
+
+[weenie.attribute]
+Strength = { init_level = 145 }
+Endurance = { init_level = 105 }
+Quickness = { init_level = 150 }
+Coordination = { init_level = 160 }
+Focus = { init_level = 100 }
+Self = { init_level = 80 }
+
+[weenie.vital]
+MaxHealth = { init_level = 51, current_level = 103 }
+MaxStamina = { init_level = 50, current_level = 155 }
+MaxMana = { init_level = 50, current_level = 130 }
+
+[weenie.skill]
+MeleeDefense = { sac = 3, init_level = 500 }
+MissileDefense = { sac = 3, init_level = 500 }
+LifeMagic = { sac = 3, init_level = 500 }
+WarMagic = { sac = 3, init_level = 500 }
+UnarmedCombat = { sac = 3, init_level = 500 }
+Bow = { sac = 3, init_level = 500 }
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 35887
+stack_size = 1
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 24264
+stack_size = 1
+palette = 2
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 24266
+stack_size = 1
+palette = 2
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 24268
+stack_size = 1
+palette = 2
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 24892
+stack_size = 1
+palette = 2
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 24894
+stack_size = 1
+palette = 2
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 35890
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 0.2
+extent = 1.0
+message = "Back so soon? Welp, since yous done did yar part, I's do mine. Here's one of the best shields ya'll find."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+delay = 0.2
+extent = 1.0
+destination_type = 1
+weenie_class_id = 35887
+stack_size = 1
+palette = 0
+shade = 1.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 0.2
+extent = 1.0
+message = "Best to ya Upworlder. Take my advice though... crawling under an open sky just ain't healthy."
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+delay = 0.2
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 0.2
+extent = 1.0
+message = "Good day to ya! I'm Tikka."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 0.2
+extent = 1.0
+message = "So yar an Upworlder, huh? Do ya really crawl around up on the surface? Don't that make all weirded out with so much space?"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 3
+delay = 0.2
+extent = 1.0
+message = "Tikka shudders."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 4
+delay = 0.2
+extent = 1.0
+message = "Wes heard about you folks when the Aluvian Queen sent scouts to ask us to come up and help. Wasn't sure that the stories were true, but here yar are."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 5
+delay = 0.2
+extent = 1.0
+message = "So we's been spendin' most our time these days killing the new bugs. IT's what's we good at. But even the best bug killers need down time. I's uses my down time make shields. See, I's uses those bug hides back against them."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 6
+delay = 0.2
+extent = 1.0
+message = "Tikka knocks on her shield."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 7
+delay = 0.2
+extent = 1.0
+message = "See? Good sound stuff. Works great against the new buggies. Works even better against the old buggies."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 8
+delay = 0.2
+extent = 1.0
+message = "Interested? That Wintermaine fellow and I's have an agreement. Wes help each other out. I's know he's been needing some help lately, but I's too busy. Yous give him a hand and he'll give ya a token. Yous bring that token here and I'lls give ya one of my shields. He in the encampment over the new bug valley."

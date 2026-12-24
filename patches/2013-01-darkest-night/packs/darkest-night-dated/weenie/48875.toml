@@ -1,0 +1,116 @@
+[[weenie]]
+class = 48875
+class_name = "ace48875-mysterioushatch"
+type = "Creature"
+last_modified = "2021-11-29 06:19:28"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "by id: class id between classes named in 2013-01-darkest-night" }
+
+[weenie.int]
+ItemType = 16
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+PhysicsState = 6292504
+RadarBlipColor = 3
+
+[weenie.bool]
+Stuck = true
+Attackable = false
+AiImmobile = true
+DontTurnOrMoveWhenGiving = true
+NpcLooksLikeObject = true
+
+[weenie.float]
+DefaultScale = 1.5
+UseRadius = 2.5
+
+[weenie.string]
+Name = "Mysterious Hatch"
+
+[weenie.did]
+Setup = 0x02000BE6
+MotionTable = 0x090000CF
+SoundTable = 0x20000023
+Icon = 0x060023D4
+PhysicsEffectTable = 0x34000005
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+extent = 1.0
+message = "Level_200-999_3"
+min = 200
+max = 999
+stat = 25
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "HoshinoMnemosynesDone"
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000051
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+extent = 1.0
+message = "As you open the hatch, you feel the familiar tug of portalspace."
+
+[[weenie.emote.action]]
+type = "TeleportTarget"
+order = 2
+extent = 1.0
+obj_cell_id = 0x654D0593
+origin_x = 150.0
+origin_y = -170.0
+origin_z = 0.01
+angles_w = 1.0
+angles_x = 0.0
+angles_y = 0.0
+angles_z = 0.0
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "HoshinoMnemosynesDone"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "NoPortalForYou"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "Level_200-999_3"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "HoshinoMnemosynesDone"
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "Level_200-999_3"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "NoPortalForYou"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "NoPortalForYou"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "The hatch appears to be stuck."

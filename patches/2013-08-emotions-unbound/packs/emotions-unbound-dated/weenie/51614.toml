@@ -1,0 +1,283 @@
+[[weenie]]
+class = 51614
+class_name = "ace51614-visionofhorror"
+type = "Creature"
+last_modified = "2022-08-22 03:09:27"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: by its own page: https://wiki.dereth.network/wiki/Vision_of_Horror_(Emotions_Unbound)" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 19
+PaletteTemplate = 11
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+Level = 400
+PhysicsState = 6292504
+RadarBlipColor = 8
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+
+[weenie.bool]
+Stuck = true
+Attackable = false
+
+[weenie.float]
+Shade = 0.0
+UseRadius = 3.0
+
+[weenie.string]
+Name = "Vision of Horror"
+Template = "First General"
+
+[weenie.did]
+Setup = 0x02001A8A
+MotionTable = 0x09000028
+SoundTable = 0x20000012
+PaletteBase = 0x040009B2
+ClothingBase = 0x100007AF
+Icon = 0x06001227
+
+[weenie.attribute]
+Strength = { init_level = 500 }
+Endurance = { init_level = 500 }
+Quickness = { init_level = 300 }
+Coordination = { init_level = 300 }
+Focus = { init_level = 400 }
+Self = { init_level = 400 }
+
+[weenie.vital]
+MaxHealth = { init_level = 26100, current_level = 26250 }
+MaxStamina = { init_level = 14200, current_level = 14700 }
+MaxMana = { init_level = 8600, current_level = 9000 }
+
+[weenie.skill]
+MeleeDefense = { sac = 2, init_level = 233 }
+MissileDefense = { sac = 2, init_level = 250 }
+MagicDefense = { sac = 2, init_level = 271 }
+ManaConversion = { sac = 2, init_level = 250 }
+CreatureEnchantment = { sac = 2, init_level = 250 }
+LifeMagic = { sac = 2, init_level = 250 }
+WarMagic = { sac = 2, init_level = 250 }
+TwoHandedCombat = { sac = 2, init_level = 233 }
+VoidMagic = { sac = 2, init_level = 250 }
+HeavyWeapons = { sac = 2, init_level = 233 }
+LightWeapons = { sac = 2, init_level = 233 }
+FinesseWeapons = { sac = 2, init_level = 233 }
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+order = 1
+extent = 1.0
+message = "Level_180-999_2"
+min = 180
+max = 999
+stat = 25
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "GenesisCompleted_0813@2"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Your courage is unmatched friend. This entire land, not just the Council, owes you a sincere thanks."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+extent = 1.0
+message = "You may complete this quest again in %tqt."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "AvariceRewarded_0813@2"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Feeding on your emotions will do the Rynthid little good when they are being massacred by your hand."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Your courage is unmatched friend. This entire land, not just the Council, owes you a sincere thanks."
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 2
+extent = 1.0
+message = "GenesisCompleted_0813"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 3
+extent = 1.0
+message = "GenesisStarted_0813"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 4
+extent = 1.0
+message = "AvariceRewarded_0813"
+
+[[weenie.emote.action]]
+type = "AwardNoShareXP"
+order = 5
+extent = 1.0
+amount_64 = 750000000
+hero_xp_64 = 0
+
+[[weenie.emote.action]]
+type = "AwardLuminance"
+order = 6
+extent = 1.0
+amount_64 = 27500
+
+[[weenie.emote.action]]
+type = "AddCharacterTitle"
+order = 7
+extent = 1.0
+amount = 791
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 8
+extent = 1.0
+message = "You have been awarded the title of Emotional Wreck!"
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 9
+extent = 1.0
+spell_id = 6150
+
+[[weenie.emote.action]]
+type = "Give"
+order = 10
+extent = 1.0
+destination_type = 0
+weenie_class_id = 20630
+stack_size = 10
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "InqQuestBitsOn"
+order = 11
+extent = 1.0
+message = "LegendaryQuestsA@6"
+amount = 131072
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "GenesisStarted_0813@2"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Were you able to fight back the Rynthid invaders? We must not let them spread across Dereth."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "GenesisCompleted_0813@2"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "AvariceRewarded_0813@2"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "LegendaryQuestsA@6"
+
+[[weenie.emote.action]]
+type = "SetQuestBitsOn"
+extent = 1.0
+message = "LegendaryQuestsA"
+amount = 131072
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 1
+extent = 1.0
+message = "LegendaryQuestCounter_0913"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "AvariceRewarded_0813@2"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "GenesisStarted_0813@2"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "GenesisStarted_0813@2"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "These are dark hours friend. The new visitors bring an immense capacity for destruction to this land."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "It is imperative that we hold back their onslaught and contain these creatures before they spread across Dereth."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "These Virindi are unlike any you have battled against in the past. Gather your most powerful companions and venture into their newly created habitat."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+extent = 1.0
+message = "Destroy every living thing you come across. These beings will have no mercy as they unleash their fierce magics. You must show no quarter to these invaders."
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 4
+extent = 1.0
+message = "GenesisStarted_0813"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "Level_180-999_2"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "GenesisCompleted_0813@2"
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "Level_180-999_2"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "I suggest fleeing this area, it is far too dangerouns for one as inexperienced as yourself."

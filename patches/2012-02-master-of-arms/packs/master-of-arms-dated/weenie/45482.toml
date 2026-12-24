@@ -1,0 +1,1020 @@
+[[weenie]]
+class = 45482
+class_name = "ace45482-unarmedcombatmastery"
+type = "Creature"
+last_modified = "2022-08-22 03:09:27"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "by id: class id between classes named in 2012-02-master-of-arms" }
+
+[weenie.int]
+ItemType = 16
+EncumbranceVal = 8066
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+PhysicsState = 6292504
+RadarBlipColor = 8
+ShowableOnRadar = 4
+
+[weenie.bool]
+Stuck = true
+Attackable = false
+AiImmobile = true
+DontTurnOrMoveWhenGiving = true
+NpcLooksLikeObject = true
+
+[weenie.float]
+UseRadius = 3.0
+
+[weenie.string]
+Name = "Unarmed Combat Mastery"
+
+[weenie.did]
+Setup = 0x02001B50
+MotionTable = 0x090001F7
+SoundTable = 0x20000014
+Icon = 0x060069EE
+PhysicsEffectTable = 0x3400002B
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+extent = 1.0
+message = "MeleeMastery_1-1_2"
+min = 1
+max = 1
+stat = 354
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "UsedFreeMeleeMasteryReset"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "UsedMeleeMasteryReset"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "UsedMeleeMasteryReset"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You have changed your melee mastery too recently"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "OracleLuminanceRewardsAccess_1110"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "UsedMeleeMasteryReset@1-1"
+min = 1
+max = 1
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "UsedMeleeMasteryReset@1-1"
+
+[[weenie.emote.action]]
+type = "InqOwnsItems"
+extent = 1.0
+message = "OwnsItem-20630"
+destination_type = 0
+weenie_class_id = 20630
+stack_size = 10
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "UsedMeleeMasteryReset@2-2"
+
+[[weenie.emote.action]]
+type = "InqOwnsItems"
+extent = 1.0
+message = "OwnsItem-20630_3"
+destination_type = 0
+weenie_class_id = 20630
+stack_size = 20
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "UsedMeleeMasteryReset@3-3"
+
+[[weenie.emote.action]]
+type = "InqOwnsItems"
+extent = 1.0
+message = "OwnsItem-20630_5"
+destination_type = 0
+weenie_class_id = 20630
+stack_size = 30
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "UsedMeleeMasteryReset@4-4"
+
+[[weenie.emote.action]]
+type = "InqOwnsItems"
+extent = 1.0
+message = "OwnsItem-20630_7"
+destination_type = 0
+weenie_class_id = 20630
+stack_size = 40
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "UsedMeleeMasteryReset"
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+extent = 1.0
+message = "Level_200-9999"
+min = 200
+max = 9999
+stat = 25
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "UsedMeleeMasteryReset@1-1"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "UsedMeleeMasteryReset@2-2"
+min = 2
+max = 2
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "UsedMeleeMasteryReset@2-2"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "UsedMeleeMasteryReset@3-3"
+min = 3
+max = 3
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "UsedMeleeMasteryReset@3-3"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "UsedMeleeMasteryReset@4-4"
+min = 4
+max = 4
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "UsedMeleeMasteryReset@4-4"
+
+[[weenie.emote.action]]
+type = "InqOwnsItems"
+extent = 1.0
+message = "OwnsItem-20630_9"
+destination_type = 0
+weenie_class_id = 20630
+stack_size = 50
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "OracleLuminanceRewardsAccess_1110"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You must walk the Path of Light to change your mastery again."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "UsedFreeMeleeMasteryReset"
+
+[[weenie.emote.action]]
+type = "InqYesNo"
+extent = 1.0
+message = "InqYesNo_7"
+test_string = "Would you like to change your mastery to Unarmed Combat? You only get one free mastery change per character."
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "MeleeMastery_1-1"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You are already a Master of Unarmed Combat."
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "MeleeMastery_1-1_2"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You are already a Master of Unarmed Combat."
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "Level_200-9999"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "OracleLuminanceRewardsAccess_1110"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "OwnsItem-20630"
+
+[[weenie.emote.action]]
+type = "InqInt64Stat"
+extent = 1.0
+message = "AvailableLuminance_100000-1500000"
+min_64 = 100000
+max_64 = 1500000
+stat = 6
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "AvailableLuminance_100000-1500000"
+
+[[weenie.emote.action]]
+type = "InqYesNo"
+extent = 1.0
+message = "InqYesNo_2"
+test_string = "Would you like to change your mastery to Unarmed Combat for 10 MMDs and 100,000 luminance?"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "InqYesNo_2"
+
+[[weenie.emote.action]]
+type = "InqOwnsItems"
+extent = 1.0
+message = "OwnsItem-20630_2"
+destination_type = 0
+weenie_class_id = 20630
+stack_size = 10
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "OwnsItem-20630_2"
+
+[[weenie.emote.action]]
+type = "InqInt64Stat"
+extent = 1.0
+message = "AvailableLuminance_100000-1500000_2"
+min_64 = 100000
+max_64 = 1500000
+stat = 6
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "AvailableLuminance_100000-1500000_2"
+
+[[weenie.emote.action]]
+type = "TakeItems"
+extent = 1.0
+destination_type = 0
+weenie_class_id = 20630
+stack_size = 10
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "SpendLuminance"
+order = 1
+extent = 1.0
+amount_64 = 100000
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 2
+extent = 1.0
+message = "StampAndDoMasteryChange"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "OwnsItem-20630_3"
+
+[[weenie.emote.action]]
+type = "InqInt64Stat"
+extent = 1.0
+message = "AvailableLuminance_200000-1500000"
+min_64 = 200000
+max_64 = 1500000
+stat = 6
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "AvailableLuminance_200000-1500000"
+
+[[weenie.emote.action]]
+type = "InqYesNo"
+extent = 1.0
+message = "InqYesNo_3"
+test_string = "Would you like to change your mastery to Unarmed Combat for 20 MMDs and 200,000 luminance?"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "InqYesNo_3"
+
+[[weenie.emote.action]]
+type = "InqOwnsItems"
+extent = 1.0
+message = "OwnsItem-20630_4"
+destination_type = 0
+weenie_class_id = 20630
+stack_size = 20
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "OwnsItem-20630_4"
+
+[[weenie.emote.action]]
+type = "InqInt64Stat"
+extent = 1.0
+message = "AvailableLuminance_200000-1500000_2"
+min_64 = 200000
+max_64 = 1500000
+stat = 6
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "AvailableLuminance_200000-1500000_2"
+
+[[weenie.emote.action]]
+type = "TakeItems"
+extent = 1.0
+destination_type = 0
+weenie_class_id = 20630
+stack_size = 20
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "SpendLuminance"
+order = 1
+extent = 1.0
+amount_64 = 200000
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 2
+extent = 1.0
+message = "StampAndDoMasteryChange"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "OwnsItem-20630_5"
+
+[[weenie.emote.action]]
+type = "InqInt64Stat"
+extent = 1.0
+message = "AvailableLuminance_300000-1500000"
+min_64 = 300000
+max_64 = 1500000
+stat = 6
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "AvailableLuminance_300000-1500000"
+
+[[weenie.emote.action]]
+type = "InqYesNo"
+extent = 1.0
+message = "InqYesNo_4"
+test_string = "Would you like to change your mastery to Unarmed Combat for 30 MMDs and 300,000 luminance?"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "InqYesNo_4"
+
+[[weenie.emote.action]]
+type = "InqOwnsItems"
+extent = 1.0
+message = "OwnsItem-20630_6"
+destination_type = 0
+weenie_class_id = 20630
+stack_size = 30
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "OwnsItem-20630_6"
+
+[[weenie.emote.action]]
+type = "InqInt64Stat"
+extent = 1.0
+message = "AvailableLuminance_300000-1500000_2"
+min_64 = 300000
+max_64 = 1500000
+stat = 6
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "AvailableLuminance_300000-1500000_2"
+
+[[weenie.emote.action]]
+type = "TakeItems"
+extent = 1.0
+destination_type = 0
+weenie_class_id = 20630
+stack_size = 30
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "SpendLuminance"
+order = 1
+extent = 1.0
+amount_64 = 300000
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 2
+extent = 1.0
+message = "StampAndDoMasteryChange"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "OwnsItem-20630_7"
+
+[[weenie.emote.action]]
+type = "InqInt64Stat"
+extent = 1.0
+message = "AvailableLuminance_400000-1500000"
+min_64 = 400000
+max_64 = 1500000
+stat = 6
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "AvailableLuminance_400000-1500000"
+
+[[weenie.emote.action]]
+type = "InqYesNo"
+extent = 1.0
+message = "InqYesNo_5"
+test_string = "Would you like to change your mastery to Unarmed Combat for 40 MMDs and 400,000 luminance?"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "InqYesNo_5"
+
+[[weenie.emote.action]]
+type = "InqOwnsItems"
+extent = 1.0
+message = "OwnsItem-20630_8"
+destination_type = 0
+weenie_class_id = 20630
+stack_size = 40
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "OwnsItem-20630_8"
+
+[[weenie.emote.action]]
+type = "InqInt64Stat"
+extent = 1.0
+message = "AvailableLuminance_400000-1500000_2"
+min_64 = 400000
+max_64 = 1500000
+stat = 6
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "AvailableLuminance_400000-1500000_2"
+
+[[weenie.emote.action]]
+type = "TakeItems"
+extent = 1.0
+destination_type = 0
+weenie_class_id = 20630
+stack_size = 40
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "SpendLuminance"
+order = 1
+extent = 1.0
+amount_64 = 400000
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 2
+extent = 1.0
+message = "StampAndDoMasteryChange"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "OwnsItem-20630_9"
+
+[[weenie.emote.action]]
+type = "InqInt64Stat"
+extent = 1.0
+message = "AvailableLuminance_500000-1500000"
+min_64 = 500000
+max_64 = 1500000
+stat = 6
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "AvailableLuminance_500000-1500000"
+
+[[weenie.emote.action]]
+type = "InqYesNo"
+extent = 1.0
+message = "InqYesNo_6"
+test_string = "Would you like to change your mastery to Unarmed Combat for 50 MMDs and 500,000 luminance?"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "InqYesNo_6"
+
+[[weenie.emote.action]]
+type = "InqOwnsItems"
+extent = 1.0
+message = "OwnsItem-20630_10"
+destination_type = 0
+weenie_class_id = 20630
+stack_size = 50
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "OwnsItem-20630_10"
+
+[[weenie.emote.action]]
+type = "InqInt64Stat"
+extent = 1.0
+message = "AvailableLuminance_500000-1500000_2"
+min_64 = 500000
+max_64 = 1500000
+stat = 6
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "AvailableLuminance_500000-1500000_2"
+
+[[weenie.emote.action]]
+type = "TakeItems"
+extent = 1.0
+destination_type = 0
+weenie_class_id = 20630
+stack_size = 50
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "SpendLuminance"
+order = 1
+extent = 1.0
+amount_64 = 500000
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 2
+extent = 1.0
+message = "StampAndDoMasteryChange"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "InqYesNo_7"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+extent = 1.0
+message = "UsedFreeMeleeMasteryReset"
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 1
+extent = 1.0
+message = "StampAndDoMasteryChange"
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "MeleeMastery_1-1"
+
+[[weenie.emote.action]]
+type = "InqYesNo"
+extent = 1.0
+message = "InqYesNo"
+test_string = "Would you like to change your mastery to Unarmed Combat?"
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "InqYesNo"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "Give the Mastery Reset Certificate to the statue again if wish to change your mastery to Unarmed Combat."
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "MeleeMastery_1-1_2"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "UsedFreeMeleeMasteryReset"
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "AvailableLuminance_100000-1500000_2"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You need 100,000 luminance available to have your mastery changed."
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "OwnsItem-20630_2"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You need 10 MMDs available to have your mastery changed."
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "InqYesNo_2"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "UseAgain"
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "AvailableLuminance_100000-1500000"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You need 100,000 luminance available to have your mastery changed."
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "OwnsItem-20630"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You need 10 MMDs available to have your mastery changed."
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "AvailableLuminance_200000-1500000_2"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You need 200,000 luminance available to have your mastery changed."
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "OwnsItem-20630_4"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You need 20 MMDs available to have your mastery changed."
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "InqYesNo_3"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "UseAgain"
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "AvailableLuminance_200000-1500000"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You need 200,000 luminance available to have your mastery changed."
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "OwnsItem-20630_3"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You need 20 MMDs available to have your mastery changed."
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "AvailableLuminance_300000-1500000_2"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You need 300,000 luminance available to have your mastery changed."
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "OwnsItem-20630_6"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You need 30 MMDs available to have your mastery changed."
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "InqYesNo_4"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "UseAgain"
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "AvailableLuminance_300000-1500000"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You need 300,000 luminance available to have your mastery changed."
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "OwnsItem-20630_5"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You need 10 MMDs available to have your mastery changed."
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "AvailableLuminance_400000-1500000_2"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You need 400,000 luminance available to have your mastery changed."
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "OwnsItem-20630_8"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You need 40 MMDs available to have your mastery changed."
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "InqYesNo_5"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "UseAgain"
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "AvailableLuminance_400000-1500000"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You need 400,000 luminance available to have your mastery changed."
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "OwnsItem-20630_7"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You need 40 MMDs available to have your mastery changed."
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "AvailableLuminance_500000-1500000_2"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You need 500,000 luminance available to have your mastery changed."
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "OwnsItem-20630_10"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You need 50 MMDs available to have your mastery changed."
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "InqYesNo_6"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "UseAgain"
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "AvailableLuminance_500000-1500000"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You need 500,000 luminance available to have your mastery changed."
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "OwnsItem-20630_9"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You need 50 MMDs available to have your mastery changed."
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "Level_200-9999"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You must be at least level 200 to change your mastery again."
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "InqYesNo_7"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "UseAgain"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "UseAgain"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "Use the statue again if wish to change your mastery to Unarmed Combat."
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "StampAndDoMasteryChange"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+extent = 1.0
+message = "UsedMeleeMasteryReset"
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 1
+extent = 1.0
+message = "DoMasteryChange"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "DoMasteryChange"
+
+[[weenie.emote.action]]
+type = "SetIntStat"
+extent = 1.0
+stat = 354
+amount = 1
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+extent = 1.0
+message = "You are now a Master of Unarmed Combat."

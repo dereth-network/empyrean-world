@@ -1,0 +1,161 @@
+[[weenie]]
+class = 35904
+class_name = "ace35904-crusher"
+type = "Creature"
+last_modified = "2022-08-22 03:09:27"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/Corrupted_Sovereigns)" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 31
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+Level = 150
+PhysicsState = 6292504
+RadarBlipColor = 8
+Gender = 1
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+HeritageGroup = 2
+
+[weenie.bool]
+Stuck = true
+AllowGive = true
+Attackable = false
+
+[weenie.float]
+DefaultScale = 1.05
+UseRadius = 3.0
+
+[weenie.string]
+Name = "Crusher"
+Template = "Olthoi Axe Crafter"
+
+[weenie.did]
+Setup = 0x02000001
+MotionTable = 0x09000001
+SoundTable = 0x20000001
+PaletteBase = 0x0400007E
+Icon = 0x06001036
+
+[weenie.attribute]
+Strength = { init_level = 165 }
+Endurance = { init_level = 105 }
+Quickness = { init_level = 160 }
+Coordination = { init_level = 165 }
+Focus = { init_level = 50 }
+Self = { init_level = 50 }
+
+[weenie.vital]
+MaxHealth = { init_level = 51, current_level = 103 }
+MaxStamina = { init_level = 50, current_level = 155 }
+MaxMana = { init_level = 50, current_level = 100 }
+
+[weenie.skill]
+MeleeDefense = { sac = 3, init_level = 500 }
+MissileDefense = { sac = 3, init_level = 500 }
+LifeMagic = { sac = 3, init_level = 500 }
+WarMagic = { sac = 3, init_level = 500 }
+UnarmedCombat = { sac = 3, init_level = 500 }
+Bow = { sac = 3, init_level = 500 }
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 35913
+stack_size = 1
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 25547
+stack_size = 1
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 24265
+stack_size = 1
+palette = 2
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 24267
+stack_size = 1
+palette = 2
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 24268
+stack_size = 1
+palette = 2
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 25525
+stack_size = 1
+palette = 13
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 35890
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 0.2
+extent = 1.0
+message = "Here's a bug slayin' weapon for ya."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+delay = 0.2
+extent = 1.0
+destination_type = 1
+weenie_class_id = 35913
+stack_size = 1
+palette = 0
+shade = 1.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+delay = 0.2
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 0.2
+extent = 1.0
+message = "I'm called Crusher."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 0.2
+extent = 1.0
+message = "We came up when we heard about these new twisted bugs. The Aluvian Queen sent scouts to ask us to come up and help. We've been killin and watchin, but these bugs are damn twisted, and I think it'll take time to get to the bottom of this."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+delay = 0.2
+extent = 1.0
+message = "I also make weapons out of the ones I kill, and I've agreed to make one of these new weapons for those who aid in killin the new bugs. Axes, that's what I make. If you're looking for a sissy weapon like a sword, ask on of the others."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 4
+extent = 1.0
+message = "The good thing about these axes is, they kill the old regular bugs better than anything else I've ever made. And, since killing bugs is a lifestyle, I'm going to share the advantage."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 5
+delay = 0.2
+extent = 1.0
+message = "If you want one of these proven bug-killin weapons, I'll craft one for you if you bring me a token from that Wintermaine fellow, up in the encampment over the new bug valley."

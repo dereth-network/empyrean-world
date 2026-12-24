@@ -1,0 +1,370 @@
+[[weenie]]
+class = 33013
+class_name = "ace33013-melaverre"
+type = "Creature"
+last_modified = "2022-08-22 03:09:27"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/Shining_Runes_and_Shadowed_Hands)" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 31
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+Level = 100
+PhysicsState = 6292504
+RadarBlipColor = 8
+Gender = 2
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+HeritageGroup = 4
+
+[weenie.bool]
+Stuck = true
+AllowGive = true
+IgnoreCollisions = true
+ReportCollisions = true
+GravityStatus = true
+Attackable = false
+ReportCollisionsAsEnvironment = true
+AllowEdgeSlide = true
+
+[weenie.float]
+UseRadius = 3.0
+
+[weenie.string]
+Name = "Melaverre"
+Template = "Experimental Thaumaturgist"
+
+[weenie.did]
+Setup = 0x0200004E
+MotionTable = 0x09000001
+SoundTable = 0x20000002
+Icon = 0x06001036
+
+[weenie.attribute]
+Strength = { init_level = 120 }
+Endurance = { init_level = 180 }
+Quickness = { init_level = 120 }
+Coordination = { init_level = 200 }
+Focus = { init_level = 250 }
+Self = { init_level = 240 }
+
+[weenie.vital]
+MaxHealth = { current_level = 90 }
+MaxStamina = { current_level = 180 }
+MaxMana = { current_level = 240 }
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 28614
+palette = 85
+shade = 1.0
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 87523
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "This is part of what I need, but I want you to gather and assemble all three fragments. I need the complete Elder Spirit Tablet."
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 87524
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "This is part of what I need, but I want you to gather and assemble all three fragments. I need the complete Elder Spirit Tablet."
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 87525
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "This is part of what I need, but I want you to gather and assemble all three fragments. I need the complete Elder Spirit Tablet."
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 87527
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "A fascinating record of the mysterious Grael. Count Dardante and our King are both very interested. I thank you for your service."
+
+[[weenie.emote.action]]
+type = "AwardLevelProportionalXP"
+order = 2
+extent = 1.0
+min_64 = 0
+max_64 = 9647000
+display = false
+percent = 0.07
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 3
+extent = 1.0
+message = "RossuMortaChapterhouseAccess_Start"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 4
+extent = 1.0
+message = "RossuMortaChapterhouseAccess_Wait"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 5
+extent = 1.0
+message = "AccessRossuMortaChapterhouse"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 6
+extent = 1.0
+message = "ElderSpiritsSealStamp"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 7
+extent = 1.0
+message = "BlackSpearTempleUpperLevel_Flag"
+
+[[weenie.emote.action]]
+type = "Give"
+order = 8
+extent = 1.0
+destination_type = 0
+weenie_class_id = 33012
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Give"
+order = 9
+extent = 1.0
+destination_type = 0
+weenie_class_id = 87528
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+order = 1
+extent = 1.0
+message = "Level_100-999"
+min = 100
+max = 999
+stat = 25
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "AccessWhisperingBladeChapterhouse"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You can't fool me. You work for the rebels. Go away, you're tracking filth into my home."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "WhisperingBladeInfiltrationComplete"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "RossuMortaChapterhouseAccess_Wait"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "RossuMortaChapterhouseAccess_Wait"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You've done some work for me already, haven't you? Sorry, I don't have any more deep pits of eldritch magic to push you into at the moment."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "RossuMortaChapterhouseAccess_Start"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Have you found the Elder Spirit Seal in the Black Spear Temple yet? Remember, the temple is located in the Obsidian Plains, at 68.4 S, 66.1 W."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "AccessWhisperingBladeChapterhouse"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "WhisperingBladeInfiltrationComplete"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "RossuMortaChapterhouseAccess_Wait"
+
+[[weenie.emote.action]]
+type = "InqOwnsItems"
+extent = 1.0
+message = "OwnsItem-87525"
+destination_type = 0
+weenie_class_id = 87525
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "RossuMortaChapterhouseAccess_Start"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Ah, I'm glad you came to me. I can see that you have done some dangerous and unorthodox things in the service of our King. I would ask you to do more. In the Obsidian Plains, at 68.4 S, 66.1 W, there is an ancient temple that the Order of the Raven Hand has been using as some site of worship. It is called the Black Spear Temple."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "Within the depths of the temple complex, there is a pedestal which bears the seal of the Elder Spirits that serve the \"Living Darkness\" the Raven Hand is so infatuated with. The seal is broken, but I have the missing fragment. I would like you to take it and explore the levels that the cultists have not yet been able to penetrate."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "I seek a tablet of ancient knowledge, which has been split into three pieces. The three pieces are guarded by ancient Shadows known as Shonossoar, Kaihoatai, and Parfarrail. Take the fragments from these creatures of Shadow, assemble the tablet, and bring it to me."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 3
+extent = 1.0
+destination_type = 0
+weenie_class_id = 87522
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 4
+delay = 1.0
+extent = 1.0
+message = "There is one thing for you to remember. I know that there are ways of concealing one's service to the King. Just know that this is a sensitive enough task that there will be no way that your involvement can be forgotten by any simple raid on the Royal Archives. However, if you do this for me, I will grant you full membership in the Ordina Rossu Morta."
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 5
+extent = 1.0
+message = "RossuMortaChapterhouseAccess_Start"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 6
+extent = 1.0
+message = "BlackSpearTempleUpperLevel_Flag"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "WhisperingBladeInfiltrationComplete"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You have not yet chosen to serve our King... But neither are you a pawn of the Bloodless Queen. If you would serve Sanamar, speak first with the Grand Knight."
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "Level_100-999"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "AccessWhisperingBladeChapterhouse"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "OwnsItem-87525"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "So you've picked up the Parfarrail Fragment, have you? Combine it with the other two fragments and give me the complete tablet, if you would be so kind."
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "OwnsItem-87525"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "RossuMortaChapterhouseAccess_Start"
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "Level_100-999"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Please return to me when you have gained more experience."

@@ -1,0 +1,221 @@
+[[weenie]]
+class = 34037
+class_name = "ace34037-commanderrylanedicinghalle"
+type = "Creature"
+last_modified = "2022-08-22 03:09:27"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/Dance_of_the_Dead)" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 31
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+Level = 150
+Tolerance = 40
+PhysicsState = 6292504
+RadarBlipColor = 8
+Gender = 1
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+HeritageGroup = 4
+
+[weenie.bool]
+Stuck = true
+AllowGive = true
+IgnoreCollisions = true
+ReportCollisions = true
+GravityStatus = true
+Attackable = false
+ReportCollisionsAsEnvironment = true
+AllowEdgeSlide = true
+NeverAttack = true
+
+[weenie.float]
+UseRadius = 3.0
+
+[weenie.string]
+Name = "Commander Rylane di Cinghalle"
+Template = "Royal Hunter"
+
+[weenie.did]
+Setup = 0x02000001
+MotionTable = 0x09000001
+SoundTable = 0x20000001
+PaletteBase = 0x0400007E
+Icon = 0x06000FF1
+SkinPalette = 0x04001B7E
+
+[weenie.attribute]
+Strength = { init_level = 240 }
+Endurance = { init_level = 210 }
+Quickness = { init_level = 280 }
+Coordination = { init_level = 280 }
+Focus = { init_level = 170 }
+Self = { init_level = 170 }
+
+[weenie.vital]
+MaxHealth = { init_level = 150, current_level = 255 }
+MaxStamina = { init_level = 200, current_level = 410 }
+MaxMana = { init_level = 200, current_level = 370 }
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 30625
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 127
+palette = 93
+shade = 0.0909
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 130
+palette = 91
+shade = 0.1
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 25661
+palette = 84
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 25642
+palette = 84
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 25639
+palette = 84
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 34143
+palette = 8
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 25645
+palette = 84
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 87220
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Ahh, the Ice Totem. Thank you. My comrades will be much pleased to have one of these to study. Please, allow me to reward you for your efforts."
+
+[[weenie.emote.action]]
+type = "AwardXP"
+order = 2
+extent = 1.0
+amount_64 = 8700000
+hero_xp_64 = 0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+delay = 1.0
+extent = 1.0
+message = "Also, if you have the time to hunt more Ruschk, speak with me again, and I can set you another task or two."
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 4
+extent = 1.0
+message = "KillTaskRuschk_0301"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 5
+extent = 1.0
+message = "ReceivedSmallIceTotem"
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+order = 1
+extent = 1.0
+message = "KillTaskRuschk_0301@1-29"
+min = 1
+max = 29
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "KillTaskRuschk_0301@1-29"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You look like you've been busy. Have you completed the tasks I set before you?"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "KillTaskRuschk_0301@30"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Well, it looks like you've killed all of the Ruschk I set you to, they seem all stirred up like you poked a hornet's nest with a stick. Have you had any luck getting the Ice Totem from 95.5N, 42.3W?"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "KillTaskRuschk_0301@1-29"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "KillTaskRuschk_0301@30"
+min = 30
+max = 2147483647
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "KillTaskRuschk_0301@30"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Greetings. If you have the time, I have a set of tasks you could aid me with. I'm here to help thin out the number of Ruschk in the valley below, and to gain one of their Totems for further study."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "If you were to kill, say... 30 of the Ruschk in the valley, and then acquire one of their smaller Ice Totems from the encampment at 95.5N, 42.3W, I'd be more than happy to reward you for your efforts."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "I'd kill the Ruschk first. That should throw them into enough disarray that you should be able to grab the Totem unnoticed."
+
+[[weenie.emote.action]]
+type = "SetQuestCompletions"
+order = 3
+extent = 1.0
+message = "KillTaskRuschk_0301"
+amount = 0

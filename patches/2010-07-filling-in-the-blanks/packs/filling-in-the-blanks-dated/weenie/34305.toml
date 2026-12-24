@@ -1,0 +1,180 @@
+[[weenie]]
+class = 34305
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: the experience of this patch, as its page tells. https://wiki.dereth.network/wiki/Soul_Hunter_Quest" }
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 34310
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "I can't do anything with this. The cuneiform is certainly of the Falatacot script, but I haven't learned to read that yet. Please get it translated for me. I believe Fanzen San, the translator based near Hebian-To, would know what to make of this."
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 34316
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Oh my. Just as we feared. I will have to report back to the Queen with this dreadful news. Thank you for your help."
+
+[[weenie.emote.action]]
+type = "AwardLevelProportionalXP"
+order = 2
+extent = 1.0
+min_64 = 0
+max_64 = 15000000
+display = false
+percent = 1.0
+
+[[weenie.emote.action]]
+type = "Give"
+order = 3
+extent = 1.0
+destination_type = 0
+weenie_class_id = 34317
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 4
+extent = 1.0
+message = "SoulHunterQuestWait_1106"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 5
+extent = 1.0
+message = "SoulHunterQuestFlag_1106"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 6
+extent = 1.0
+message = "SoulHuntersChamberFlag_1106"
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+order = 1
+extent = 1.0
+message = "Level_60-999"
+min = 60
+max = 999
+stat = 25
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "SoulHunterQuestWait_1106"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You've found the Soul Hunter's Orders and brought them to me. This is all I can ask of you at the moment. I thank you for your service."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "SoulHunterQuestFlag_1106"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "I've asked you to find the Soul Hunter's Lair and bring me back whatever information you can. Remember, I asked you to search in the area of 28 S, 56 E. Please, go. I think something very important is happening there..."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "SoulHunterQuestWait_1106"
+
+[[weenie.emote.action]]
+type = "InqOwnsItems"
+extent = 1.0
+message = "OwnsItem-34316"
+destination_type = 0
+weenie_class_id = 34316
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "SoulHunterQuestFlag_1106"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "I would ask of you a favor, friend. I have received information that the one who protects us all is in some mortal peril himself. I'd rather not say more now. I'd just ask that you head into Blackmire Swamp and see if there is any strange Falatacot-related activity in the vicinity of 28 S, 56 E. Please go there, seek out a being called the Soul Hunter, and bring me back anything you find."
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 1
+extent = 1.0
+message = "SoulHunterQuestFlag_1106"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "Level_60-999"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "SoulHunterQuestWait_1106"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "OwnsItem-34316"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You have the Soul Hunter's Translated Orders? Please, give it to me. The noble lady whom I serve would be most curious to see them..."
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "OwnsItem-34316"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "SoulHunterQuestFlag_1106"
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "Level_60-999"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Please return to me when you are stronger."

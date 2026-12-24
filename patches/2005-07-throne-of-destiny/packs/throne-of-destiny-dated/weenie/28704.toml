@@ -1,0 +1,308 @@
+[[weenie]]
+class = 28704
+remove_fields = ["body_part.Abdomen", "body_part.Chest", "body_part.Foot", "body_part.Hand", "body_part.Head", "body_part.LowerArm", "body_part.LowerLeg", "body_part.UpperArm", "body_part.UpperLeg", "bool.AiImmobile", "bool.Ethereal", "did.ClothingBase", "did.CombatTable", "float.ArmorModVsAcid", "float.ArmorModVsBludgeon", "float.ArmorModVsCold", "float.ArmorModVsElectric", "float.ArmorModVsFire", "float.ArmorModVsPierce", "float.ArmorModVsSlash", "float.HealthRate", "float.ManaRate", "float.ObviousRadarRange", "float.ResistAcid", "float.ResistBludgeon", "float.ResistCold", "float.ResistElectric", "float.ResistFire", "float.ResistHealthBoost", "float.ResistHealthDrain", "float.ResistManaBoost", "float.ResistManaDrain", "float.ResistPierce", "float.ResistSlash", "float.ResistStaminaBoost", "float.ResistStaminaDrain", "float.Shade", "float.StaminaRate", "int.ArmorType", "int.Mass", "int.PaletteTemplate", "int.XpOverride", "string.HeritageGroup", "string.Sex"]
+class_name = "sanamarlorcasammel"
+type = "Creature"
+last_modified = "2022-08-22 03:09:27"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page; February 2005's database holds it unused (https://wiki.dereth.network/wiki/Throne_of_Destiny_(expansion))" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 31
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+Level = 3
+PhysicsState = 6292504
+RadarBlipColor = 8
+Gender = 1
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+HeritageGroup = 4
+
+[weenie.bool]
+Stuck = true
+AllowGive = true
+IgnoreCollisions = true
+ReportCollisions = true
+GravityStatus = true
+Attackable = false
+ReportCollisionsAsEnvironment = true
+AllowEdgeSlide = true
+
+[weenie.float]
+UseRadius = 3.0
+
+[weenie.string]
+Name = "Lorca Sammel"
+Template = "Historian"
+
+[weenie.did]
+Setup = 0x02000001
+MotionTable = 0x09000001
+SoundTable = 0x20000001
+PaletteBase = 0x0400007E
+Icon = 0x06000FF1
+
+[weenie.attribute]
+Strength = { init_level = 60 }
+Endurance = { init_level = 70 }
+Quickness = { init_level = 80 }
+Coordination = { init_level = 50 }
+Focus = { init_level = 120 }
+Self = { init_level = 130 }
+
+[weenie.vital]
+MaxHealth = { current_level = 45 }
+MaxStamina = { current_level = 80 }
+MaxMana = { current_level = 140 }
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 28609
+stack_size = 1
+palette = 16
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 127
+stack_size = 1
+palette = 11
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 31249
+stack_size = 1
+palette = 4
+shade = 0.666
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 28739
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Get that thing away from me! Get it away!"
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.085
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000051
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.1
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000052
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.15
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000053
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.18
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000054
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.25
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Say"
+extent = 20.0
+message = "If I had spent more time with the sword than with my books, perhaps I could have handled those wild beasts."
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.55
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Say"
+extent = 20.0
+message = "My necklace! If my mother were here, she'd strangle me!"
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.85
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Say"
+extent = 20.0
+message = "That's the last time I tangle with a colony of rabid penguins, I tell you."
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 28763
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You found it! You found my missing necklace! Thank you so much, my friend."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "Please accept this as a token of my deepest appreciation!"
+
+[[weenie.emote.action]]
+type = "AwardNoShareXP"
+order = 2
+extent = 1.0
+amount_64 = 20000
+hero_xp_64 = 0
+
+[[weenie.emote.action]]
+type = "Give"
+order = 3
+extent = 1.0
+destination_type = 0
+weenie_class_id = 28814
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Give"
+order = 4
+extent = 1.0
+destination_type = 0
+weenie_class_id = 273
+stack_size = 200
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 5
+delay = 1.0
+extent = 1.0
+message = "You should visit Elena du Furza next. She may have an interesting task for one of your abilities."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 6
+delay = 1.0
+extent = 1.0
+message = "And, umm, if you wouldn't mind, do you think you could just keep this whole penguin business to ourselves?"
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 1
+extent = 1.0
+message = "LorcaSammelNecklaceAcquired"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "LorcaSammelNecklaceAcquired"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You should visit Elena du Furza next. She may have an interesting task for one of your abilities."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "And, umm, if you wouldn't mind, do you think you could just keep this whole penguin business to ourselves?"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "LorcaSammelNecklaceAcquired"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Would you please help me? I have lost my most precious heirloom. And I am afraid that I have not the combat prowess required to obtain it."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "A group of wild beasts waylaid me as I wandered outside the city walls. If I had not run quickly to the town gates, I surely would have met my end."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "If you would, please explore the lair near 71.7N 60.4W. If you find my necklace, please return it to me. I will reward you as handsomely as I am able."
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+order = 3
+extent = 1.0
+message = "Level_1-20"
+min = 1
+max = 20
+stat = 25
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "Level_1-20"
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "Level_1-20"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "I realize that such a quest is beneath your abilities, but if you would help me, I would be most grateful."

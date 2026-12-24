@@ -2,11 +2,21 @@
 # captures each step names, by their ids in the archive's list. Generated from the month-by-month study;
 # regenerate it, never edit by hand.
 #
+# Portal: the crystal's motions from August 2000.
+# Portal: the Return to Frore icon from October 2000.
+# Rooms this month's buildings open onto, which its own captures lack.
+# Buildings and dungeons this month's rows stand in, from the first capture that has them.
+# Land this month had by the wiki's pages, from the first capture that shows it.
 
 [portal]
 base = 2112
 steps = [
   { whole = "portal-2000-07-26", removes = true },
+  { records = [
+    0x09000097, 0x030007C0, 0x030007C1, 0x09000098, 0x09000099, 0x030007C2, 0x030007C3, 0x030007C4,
+    0x030007C5,
+  ], from = "portal-2000-08-22" },
+  { records = [0x06001DFA], from = "portal-2000-10-08" },
 ]
 
 [cell]
@@ -14,4 +24,23 @@ base = 1593
 steps = [
   { whole = "cell-2000-02-29", removes = true },
   { partial = "cell-2000-07-26" },
+  { landblocks = [
+    0x0101, 0x0102, 0x0103, 0x0104, 0x0106, 0x0107, 0x0108, 0x0113, 0x0114, 0x02EE,
+    0x02F6, 0x02F7, 0x02F8, 0x02FB, 0x02FD,
+  ], from = "cell-2000-08-22" },
+  { records = [
+    0xEB1D0100, 0xEB1D0101, 0xF2280100, 0xF2280101, 0xF2280102, 0xF2280103, 0xF2280104, 0xF2280105,
+    0xF2280106, 0xF2280107, 0xF2280108, 0xF2280109, 0xF3280100, 0xF3280101, 0xF3280102, 0xF3280103,
+    0xF9240100, 0xF9240101, 0xF9240102, 0xF9240103, 0xF9240104, 0xF9240105, 0xF9240106, 0xF9240107,
+    0xF9250100, 0xF9250101, 0xF9250102, 0xF9250103, 0xF9250104, 0xF9250105,
+  ], from = "cell-2000-08-22" },
+  { landblocks = [
+    0x010A, 0x010B, 0x010C, 0x02F4, 0x02F5, 0x8B6E, 0x994F, 0xB099, 0xC79C, 0xD488,
+  ], from = "cell-2000-08-22" },
+  { landblocks = [
+    0x02F0, 0x02F2,
+  ], from = "cell-2000-08-22" },
+  { landblocks = [
+    0xC04B, 0xC04C, 0xC14B,
+  ], from = "cell-2000-08-22" },
 ]

@@ -1,0 +1,154 @@
+[[weenie]]
+class = 36651
+class_name = "ace36651-boulder"
+type = "Creature"
+last_modified = "2024-07-15 02:34:18"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "by id: class id between classes named in 2007-11-children-of-the-prodigal-lord" }
+
+[weenie.int]
+ItemType = 16
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+ArmorType = 0
+CombatMode = 1
+Tolerance = 1
+TargetingTactic = 5
+PhysicsState = 1032
+ShowableOnRadar = 4
+
+[weenie.bool]
+Stuck = true
+IgnoreCollisions = false
+ReportCollisions = true
+Ethereal = false
+GravityStatus = true
+Attackable = true
+NoCorpse = true
+AiImmobile = true
+DontTurnOrMoveWhenGiving = true
+NpcLooksLikeObject = true
+
+[weenie.float]
+HeartbeatInterval = 5.0
+HeartbeatTimestamp = 0.0
+HealthRate = 0.6
+StaminaRate = 0.5
+ManaRate = 2.0
+HealthUponResurrection = 0.1
+StaminaUponResurrection = 0.25
+ManaUponResurrection = 0.3
+Shade = 0.5
+ArmorModVsSlash = 0.75
+ArmorModVsPierce = 0.75
+ArmorModVsBludgeon = 1.0
+ArmorModVsCold = 100.0
+ArmorModVsFire = 1.0
+ArmorModVsAcid = 0.8
+ArmorModVsElectric = 0.89
+VisualAwarenessRange = 10.0
+PowerupTime = 3.3
+DefaultScale = 2.0
+UseRadius = 4.0
+ResistSlash = 0.5
+ResistPierce = 0.5
+ResistBludgeon = 0.89
+ResistFire = 0.65
+ResistCold = 0.0
+ResistAcid = 0.6
+ResistElectric = 0.6
+ResistHealthBoost = 1.0
+ResistStaminaDrain = 1.0
+ResistStaminaBoost = 1.0
+ResistManaDrain = 1.0
+ResistManaBoost = 1.0
+AiUseMagicDelay = 3.0
+ObviousRadarRange = 10.0
+AiAcquireHealth = 2.0
+ResistHealthDrain = 1.0
+
+[weenie.string]
+Name = "Boulder"
+
+[weenie.did]
+Setup = 0x02001761
+MotionTable = 0x090001E0
+SoundTable = 0x200000CB
+CombatTable = 0x30000004
+Icon = 0x0600106C
+PhysicsEffectTable = 0x34000060
+
+[weenie.attribute]
+Strength = { init_level = 500 }
+Endurance = { init_level = 500 }
+Quickness = { init_level = 500 }
+Coordination = { init_level = 500 }
+Focus = { init_level = 500 }
+Self = { init_level = 500 }
+
+[weenie.vital]
+MaxHealth = { init_level = 19750, current_level = 20000 }
+MaxStamina = { init_level = 500, current_level = 1000 }
+MaxMana = { init_level = 500, current_level = 1000 }
+
+[weenie.skill]
+MeleeDefense = { sac = 3, init_level = 1 }
+MissileDefense = { sac = 3, init_level = 1 }
+MagicDefense = { sac = 3, init_level = 1 }
+
+[weenie.body_part]
+Head = { d_type = 4, base_armor = 500, armor_vs_slash = 375, armor_vs_pierce = 375, armor_vs_bludgeon = 500, armor_vs_cold = 50000, armor_vs_fire = 500, armor_vs_acid = 400, armor_vs_electric = 445, bh = 1, hlf = 0.33, hrf = 0.33, hlb = 0.33, hrb = 0.33 }
+Chest = { d_type = 4, base_armor = 500, armor_vs_slash = 375, armor_vs_pierce = 375, armor_vs_bludgeon = 500, armor_vs_cold = 50000, armor_vs_fire = 500, armor_vs_acid = 400, armor_vs_electric = 445, bh = 2, hlf = 0.44, mlf = 0.17, hrf = 0.44, mrf = 0.17, hlb = 0.44, mlb = 0.17, hrb = 0.44, mrb = 0.17 }
+Abdomen = { d_type = 4, base_armor = 500, armor_vs_slash = 375, armor_vs_pierce = 375, armor_vs_bludgeon = 500, armor_vs_cold = 50000, armor_vs_fire = 500, armor_vs_acid = 400, armor_vs_electric = 445, bh = 3, mlf = 0.17, mrf = 0.17, mlb = 0.17, mrb = 0.17 }
+UpperArm = { d_type = 3, base_armor = 500, armor_vs_slash = 375, armor_vs_pierce = 375, armor_vs_bludgeon = 500, armor_vs_cold = 50000, armor_vs_fire = 500, armor_vs_acid = 400, armor_vs_electric = 445, bh = 1, hlf = 0.23, mlf = 0.03, hrf = 0.23, mrf = 0.03, hlb = 0.23, mlb = 0.03, hrb = 0.23, mrb = 0.03 }
+LowerArm = { d_type = 3, base_armor = 500, armor_vs_slash = 375, armor_vs_pierce = 375, armor_vs_bludgeon = 500, armor_vs_cold = 50000, armor_vs_fire = 500, armor_vs_acid = 400, armor_vs_electric = 445, bh = 2, mlf = 0.3, mrf = 0.3, mlb = 0.3, mrb = 0.3 }
+Hand = { d_type = 8, d_val = 60, d_var = 0.75, base_armor = 500, armor_vs_slash = 375, armor_vs_pierce = 375, armor_vs_bludgeon = 500, armor_vs_cold = 50000, armor_vs_fire = 500, armor_vs_acid = 400, armor_vs_electric = 445, bh = 2, mlf = 0.2, mrf = 0.2, mlb = 0.2, mrb = 0.2 }
+UpperLeg = { d_type = 4, base_armor = 500, armor_vs_slash = 375, armor_vs_pierce = 375, armor_vs_bludgeon = 500, armor_vs_cold = 50000, armor_vs_fire = 500, armor_vs_acid = 400, armor_vs_electric = 445, bh = 3, mlf = 0.13, llf = 0.18, mrf = 0.13, lrf = 0.18, mlb = 0.13, llb = 0.18, mrb = 0.13, lrb = 0.18 }
+LowerLeg = { d_type = 4, base_armor = 500, armor_vs_slash = 375, armor_vs_pierce = 375, armor_vs_bludgeon = 500, armor_vs_cold = 50000, armor_vs_fire = 500, armor_vs_acid = 400, armor_vs_electric = 445, bh = 3, llf = 0.6, lrf = 0.6, llb = 0.6, lrb = 0.6 }
+Foot = { d_type = 4, d_val = 60, d_var = 0.75, base_armor = 500, armor_vs_slash = 375, armor_vs_pierce = 375, armor_vs_bludgeon = 500, armor_vs_cold = 50000, armor_vs_fire = 500, armor_vs_acid = 400, armor_vs_electric = 445, bh = 3, llf = 0.22, lrf = 0.22, llb = 0.22, lrb = 0.22 }
+
+[[weenie.emote]]
+category = "Death"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You destroy the boulder revealing a hidden stairway."
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "InqRawAttributeStat"
+extent = 1.0
+message = "Strength_250-9999"
+min = 250
+max = 9999
+stat = 1
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "Strength_250-9999"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You effortlessly move the boulder out of the way."
+
+[[weenie.emote.action]]
+type = "DeleteSelf"
+order = 1
+extent = 1.0
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "Strength_250-9999"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You try to move the boulder but it won't budge."

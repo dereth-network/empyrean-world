@@ -1,0 +1,317 @@
+[[weenie]]
+class = 51987
+class_name = "ace51987-morgethais"
+type = "Creature"
+last_modified = "2022-08-22 03:09:27"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/Shattered_Masks)" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 31
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+Level = 275
+PhysicsState = 6292504
+RadarBlipColor = 8
+Gender = 1
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+HeritageGroup = 9
+DamageRating = 5
+
+[weenie.bool]
+Stuck = true
+Attackable = false
+
+[weenie.float]
+DefaultScale = 1.2
+UseRadius = 3.0
+
+[weenie.string]
+Name = "Morgethais"
+Template = "Royal Knight"
+
+[weenie.did]
+Setup = 0x02001A16
+MotionTable = 0x0900020E
+SoundTable = 0x20000001
+PaletteBase = 0x0400007E
+Icon = 0x06001036
+PhysicsEffectTable = 0x34000004
+
+[weenie.attribute]
+Strength = { init_level = 260 }
+Endurance = { init_level = 200 }
+Quickness = { init_level = 290 }
+Coordination = { init_level = 290 }
+Focus = { init_level = 290 }
+Self = { init_level = 200 }
+
+[weenie.vital]
+MaxHealth = { init_level = 196, current_level = 296 }
+MaxStamina = { init_level = 196, current_level = 396 }
+MaxMana = { init_level = 196, current_level = 396 }
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 39335
+stack_size = 1
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 33586
+palette = 21
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 33584
+palette = 21
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 33587
+palette = 21
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 33585
+palette = 21
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 33588
+palette = 21
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 44998
+palette = 17
+shade = 1.0
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 52008
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "TakeItems"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 52008
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 2
+extent = 1.0
+message = "RTWStarted_1013"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 3
+extent = 1.0
+message = "RTWCompleted_1013"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 4
+extent = 1.0
+message = "Impressive.  This could not have been easy to acquire."
+
+[[weenie.emote.action]]
+type = "AwardLevelProportionalXP"
+order = 5
+extent = 1.0
+min_64 = 0
+max_64 = 718000000
+display = false
+percent = 0.5
+
+[[weenie.emote.action]]
+type = "AwardLuminance"
+order = 6
+extent = 1.0
+amount_64 = 90000
+
+[[weenie.emote.action]]
+type = "Give"
+order = 7
+extent = 1.0
+destination_type = 0
+weenie_class_id = 20630
+stack_size = 35
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "InqQuestBitsOn"
+order = 8
+extent = 1.0
+message = "LegendaryQuestsA@3"
+amount = 256
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+order = 1
+extent = 1.0
+message = "Level_180-999"
+min = 180
+max = 999
+stat = 25
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "RTWCompleted_1013@3"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Come back later and I might have more work for you."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+extent = 1.0
+message = "You may complete this quest again in %tqt."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "RTWStarted_1013@3"
+
+[[weenie.emote.action]]
+type = "InqEvent"
+extent = 1.0
+message = "TormentCatacombsOpen@3"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "RTWCompleted_1013@3"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "RTWStarted_1013@3"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "RTWStarted_1013@3"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Greetings, I am known as Morgethais."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "I was wondering if you would assist me with my task.  I am seeking adventurers to hunt down and defeat the rogue 'Lothus' Virindi known as the Curator of Torment."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "Our investigation shows that he is the entity responsible for the invasion of the Obsidian Plains by the crazed Virindi known as the Rynthid."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+extent = 1.0
+message = "We know that his sanctum is hidden within the portalspace folds created by the Rynthid Area, and it is somehow warded by specific crystals within the area itself.  We believe if the crystals are destroyed, the magics sealing off the sanctum will fail, and brave souls such as yourself will be able to confront him directly."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 4
+extent = 1.0
+message = "Find him.  Bring back proof of his defeat, and I will reward you for your efforts."
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 5
+extent = 1.0
+message = "RTWStarted_1013"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "LegendaryQuestsA@3"
+
+[[weenie.emote.action]]
+type = "SetQuestBitsOn"
+extent = 1.0
+message = "LegendaryQuestsA"
+amount = 256
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 1
+extent = 1.0
+message = "LegendaryQuestCounter_0913"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "Level_180-999"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "RTWCompleted_1013@3"
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "Level_180-999"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "I suggest returning when you are stronger."
+
+[[weenie.emote]]
+category = "EventSuccess"
+probability = 1.0
+quest = "TormentCatacombsOpen@3"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "I've sensed a great disruption in the local portalspace field. Did you manage to drive off the Curator of Torment?"
+
+[[weenie.emote]]
+category = "EventFailure"
+probability = 1.0
+quest = "TormentCatacombsOpen@3"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "To access the Curator of Torment's sanctum, locate and destroy the 4 warding crystals that protect the entrance."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "You'll find the crystals scattered through the area controlled by the Rynthid."

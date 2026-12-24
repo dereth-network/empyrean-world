@@ -3,13 +3,28 @@
 # regenerate it, never edit by hand.
 #
 # Portal: no capture of 2004-05's own; the month before's, with what 2004-06's adds.
+# The next spell table has this month's healing, Defender and shorter harmful spells.
+# The next month's own changes to its spells are left out.
 # Cell: no capture of 2004-05's own; the month before's, with what 2004-06's adds.
+# Land this month had by the wiki's pages, from the first capture that shows it.
+# Land that had changed by this month and its own files lack, from the first capture that shows it.
+# Dungeons and buildings the month's own maps lack come from the first later map that holds them.
 
 [portal]
 base = 2112
 steps = [
   { whole = "portal-2004-05-10", removes = true },
   { adds = "portal-2004-06-27" },
+  { records = [0x0E00000E], from = "portal-2004-06-27" },
+  { take_spells = [
+    37, 51, 1482, 1483, 1484, 1485, 1486, 1493, 1494, 1495, 1496, 1497, 1498, 1511, 1512, 1513,
+    1514, 1515, 1516, 1523, 1524, 1525, 1526, 1527, 1528, 1535, 1536, 1537, 1538, 1539, 1540, 1547,
+    1548, 1549, 1550, 1551, 1552, 1558, 1559, 1560, 1561, 1562, 1569, 1570, 1571, 1572, 1573, 1574,
+    2092, 2094, 2098, 2102, 2104, 2108, 2110, 2113, 2385, 2440, 2441, 2442, 2443, 2444, 2445, 2446,
+    2447, 2448, 2449, 2450, 2451, 2452, 2453, 2454, 2455, 2456, 2457, 2458, 2459, 2460, 2461, 2462,
+    2463, 2464, 2465, 2466, 2467, 2468, 2469, 2470, 2471, 2472, 2473, 2474, 2475, 2970, 3127, 3128,
+    3129,
+  ], from = "portal-2004-05-10" },
 ]
 
 [cell]
@@ -20,4 +35,45 @@ steps = [
   { partial = "cell-2004-05-10" },
   { adds = "cell-2004-06-16" },
   { adds = "cell-2004-06-27" },
+  { landblocks = [
+    0x6F99, 0x6F9A,
+  ], from = "cell-2004-06-27" },
+  { records = [0x6E9AFFFF, 0x6E9BFFFF, 0x6F9BFFFF, 0x7099FFFF, 0x709AFFFF], from = "cell-2004-06-27" },
+  { records = [
+    0x2D5B0102, 0x2D5B0103, 0x2D5B0104, 0x2D5B0105, 0x2D5B0106, 0x2D5B0107, 0x2D5B0108, 0x2D5B0109,
+    0x2D5B010A, 0x2D5B010B, 0x2D5B010C, 0x2D5B010D, 0x2D5BFFFE, 0x2D5BFFFF, 0x2E5AFFFE, 0x2E5AFFFF,
+    0x2E5BFFFE, 0x2E5BFFFF,
+  ], from = "cell-2004-06-27" },
+  { records = [0x2D5B0100, 0x2D5B0101, 0x2D5B010E, 0x2D5B010F, 0x2E5A0100, 0x2E5A0101], from = "cell-2004-09-01" },
+  { landblocks = [
+    0x0157, 0x526C,
+  ], from = "cell-2004-06-27" },
+  { records = [0x5624FFFF, 0x5724FFFF], from = "cell-2004-06-27" },
+  { landblocks = [
+    0x5849, 0x6243,
+  ], from = "cell-2004-06-27" },
+  { landblocks = [
+    0x259D, 0x604B, 0x614C,
+  ], from = "cell-2004-09-01" },
+  { records = [
+    0xCE940100, 0xCE940101, 0xCE940102, 0xCE940103, 0xCE940104, 0xCE940105, 0xCE940106, 0xCE940107,
+    0xCE940108, 0xCE940109, 0xCE94010A, 0xCE94010B, 0xCE94FFFE, 0xCE94FFFF,
+  ], from = "cell-2004-06-16" },
+  { records = [
+    0x1F2A0100, 0x1F2A0101, 0x1F2A0102, 0x1F2A0103, 0x1F2A0104, 0x1F2AFFFE, 0x1F2AFFFF, 0x2D5A0100,
+    0x2D5A0101, 0x2D5A0102, 0x2D5A0103, 0x2D5A0104, 0x2D5A0105, 0x2D5A0106, 0x2D5A0107, 0x2D5A0108,
+    0x2D5A0109, 0x2D5A010A, 0x2D5A010B, 0x2D5A010C, 0x2D5A010D, 0x2D5A010E, 0x2D5A010F, 0x2D5A0110,
+    0x2D5A0111, 0x2D5A0112, 0x2D5A0113, 0x2D5A0114, 0x2D5A0115, 0x2D5A0116, 0x2D5A0117, 0x2D5A0118,
+    0x2D5A0119, 0x2D5A011A, 0x2D5A011B, 0x2D5A011C, 0x2D5A011D, 0x2D5A011E, 0x2D5A011F, 0x2D5A0120,
+    0x2D5A0121, 0x2D5A0122, 0x2D5A0123, 0x2D5A0124, 0x2D5A0125, 0x2D5A0126, 0x2D5A0127, 0x2D5A0128,
+    0x2D5A0129, 0x2D5A012A, 0x2D5A012B, 0x2D5A012C, 0x2D5A012D, 0x2D5A012E, 0x2D5A012F, 0x2D5A0130,
+    0x2D5A0131, 0x2D5A0132, 0x2D5A0133, 0x2D5A0134, 0x2D5A0135, 0x2D5A0136, 0x2D5A0137, 0x2D5A0138,
+    0x2D5A0139, 0x2D5A013A, 0x2D5A013B, 0x2D5A013C, 0x2D5A013D, 0x2D5A013E, 0x2D5A013F, 0x2D5A0140,
+    0x2D5A0141, 0x2D5A0142, 0x2D5A0143, 0x2D5A0144, 0x2D5A0145, 0x2D5A0146, 0x2D5A0147, 0x2D5A0148,
+    0x2D5A0149, 0x2D5A014A, 0x2D5A014B, 0x2D5A014C, 0x2D5A014D, 0x2D5A014E, 0x2D5A014F, 0x2D5A0150,
+    0x2D5A0151, 0x2D5A0152, 0x2D5A0153, 0x2D5A0154, 0x2D5A0155, 0x2D5A0156, 0x2D5A0157, 0x2D5A0158,
+    0x2D5A0159, 0x2D5A015A, 0x2D5A015B, 0x2D5A015C, 0x2D5A015D, 0x2D5A015E, 0x2D5A015F, 0x2D5A0160,
+    0x2D5A0161, 0x2D5A0162, 0x2D5AFFFE, 0x2D5AFFFF, 0xC25D0100, 0xC25D0101, 0xC25D0102, 0xC25D0103,
+    0xC25D0104, 0xC25DFFFE, 0xC25DFFFF,
+  ], from = "cell-2004-06-27" },
 ]

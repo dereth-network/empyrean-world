@@ -1,0 +1,149 @@
+[[weenie]]
+class = 32561
+class_name = "ace32561-bromordmorresten"
+type = "Creature"
+last_modified = "2021-11-17 16:56:08"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/Through_Sacrifice,_Strength)" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 31
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+Level = 100
+PhysicsState = 6292504
+RadarBlipColor = 8
+Gender = 1
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+HeritageGroup = 1
+
+[weenie.bool]
+Stuck = true
+IgnoreCollisions = true
+ReportCollisions = true
+Ethereal = false
+GravityStatus = true
+Attackable = false
+ReportCollisionsAsEnvironment = true
+AllowEdgeSlide = true
+
+[weenie.float]
+UseRadius = 3.0
+
+[weenie.string]
+Name = "Bromord Morresten"
+Template = "Honor Guard"
+
+[weenie.did]
+Setup = 0x02000001
+MotionTable = 0x09000001
+SoundTable = 0x20000001
+PaletteBase = 0x0400007E
+Icon = 0x06001036
+
+[weenie.attribute]
+Strength = { init_level = 200 }
+Endurance = { init_level = 240 }
+Quickness = { init_level = 150 }
+Coordination = { init_level = 160 }
+Focus = { init_level = 200 }
+Self = { init_level = 180 }
+
+[weenie.vital]
+MaxHealth = { init_level = 125, current_level = 245 }
+MaxStamina = { init_level = 110, current_level = 350 }
+MaxMana = { init_level = 55, current_level = 235 }
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 27222
+palette = 21
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 27220
+palette = 21
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 27224
+palette = 21
+shade = 0.5556
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 27221
+palette = 21
+shade = 0.5556
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 27225
+palette = 21
+shade = 0.5556
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.085
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000051
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.1
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000052
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.15
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000053
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.2
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000054
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "I am here to stand vigil at the memorial of brave Antius Blackmoor. The Queen has also charged me to reward those who helped slay his murderer, the traitor Kurth. If you have a shard of Kurth's armor or a shard from that loathsome sword he wielded, give it to me and I will reward you."

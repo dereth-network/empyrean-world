@@ -1,0 +1,73 @@
+[[weenie]]
+class = 31228
+class_name = "ace31228-runicdoorguardian"
+type = "Creature"
+last_modified = "2023-04-09 17:44:47"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "by id: class id between classes named in 2005-07-throne-of-destiny" }
+
+[weenie.int]
+ItemType = 16
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+Tolerance = 40
+PhysicsState = 6292504
+RadarBlipColor = 3
+
+[weenie.bool]
+Stuck = true
+AllowGive = true
+IgnoreCollisions = true
+ReportCollisions = true
+GravityStatus = true
+Attackable = false
+ReportCollisionsAsEnvironment = true
+AllowEdgeSlide = true
+AiImmobile = true
+DontTurnOrMoveWhenGiving = true
+NpcLooksLikeObject = true
+NeverAttack = true
+
+[weenie.float]
+UseRadius = 3.0
+
+[weenie.string]
+Name = "Runic Door Guardian"
+ShortDesc = "A Falatacot statue covered in runes. The only decipherable runes read \"Runic Skull\""
+
+[weenie.did]
+Setup = 0x02001055
+MotionTable = 0x090000A1
+SoundTable = 0x20000069
+Icon = 0x06002CF5
+PhysicsEffectTable = 0x34000089
+
+[weenie.attribute]
+Strength = {}
+Endurance = {}
+Quickness = {}
+Coordination = {}
+Focus = {}
+Self = {}
+
+[weenie.vital]
+MaxHealth = {}
+MaxStamina = {}
+MaxMana = {}
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 31226
+
+[[weenie.emote.action]]
+type = "LocalBroadcast"
+delay = 0.75
+extent = 1.0
+message = "You hear a low rumble and the clatter of a latch being let loose..."
+
+[[weenie.emote.action]]
+type = "Activate"
+order = 1
+delay = 1.25
+extent = 1.0

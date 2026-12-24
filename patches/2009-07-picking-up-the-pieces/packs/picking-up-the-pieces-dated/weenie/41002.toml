@@ -1,0 +1,64 @@
+[[weenie]]
+class = 41002
+class_name = "ace41002-enhancedtestportal"
+type = "Creature"
+last_modified = "2021-12-14 05:15:31"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "by id: class id between classes named in 2009-06-old-ghosts and 2009-07-picking-up-the-pieces, nearer this one" }
+
+[weenie.int]
+ItemType = 16
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+PhysicsState = 6294556
+RadarBlipColor = 4
+ShowableOnRadar = 4
+
+[weenie.bool]
+Stuck = true
+Attackable = false
+AiImmobile = true
+DontTurnOrMoveWhenGiving = true
+NpcLooksLikeObject = true
+
+[weenie.float]
+UseRadius = 0.1
+
+[weenie.string]
+Name = "Enhanced Test Portal"
+LongDesc = "This portal cannot be recalled, linked nor summoned."
+
+[weenie.did]
+Setup = 0x020006F4
+MotionTable = 0x09000003
+SoundTable = 0x20000014
+Icon = 0x0600106B
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "NoEntry"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.5
+quest = "NoEntry"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You try to enter the portal but there is no effect."
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "NoEntry"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "The Portal seems unstable."

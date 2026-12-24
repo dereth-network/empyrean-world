@@ -1,0 +1,297 @@
+[[weenie]]
+class = 28819
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: changed in place; what it pays from this patch (https://wiki.dereth.network/wiki/Learning_From_Experience/Quest_XP_Updates)" }
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.085
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000051
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.1
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000052
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.15
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000053
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.2
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000054
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 28818
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+extent = 1.0
+message = "You hand the Research Notes to Senior Sage Shibak and tell him of Abayar's fate."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "Grim tidings do you bring this day."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+delay = 1.0
+extent = 1.0
+message = "Let us hope that Abayar's sacrifice helps to undo the curse we Fiun have brought to Dereth."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 4
+delay = 1.0
+extent = 1.0
+message = "My thanks for your services."
+
+[[weenie.emote.action]]
+type = "AwardLevelProportionalXP"
+order = 5
+extent = 1.0
+min_64 = 15000000
+max_64 = 48300000
+display = false
+percent = 0.7
+
+[[weenie.emote.action]]
+type = "Give"
+order = 6
+extent = 1.0
+destination_type = 0
+weenie_class_id = 28852
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 7
+delay = 1.0
+extent = 1.0
+message = "Do not be saddened by Fiun Abayar's passing."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 8
+delay = 1.0
+extent = 1.0
+message = "The notes you have returned have provided much insight. Perhaps a solution may even be close."
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 9
+extent = 1.0
+message = "SpellCastingGloves"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 10
+extent = 1.0
+message = "spellcastingglovesactive"
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 1
+extent = 1.0
+message = "SpellCastingGloves"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "SpellCastingGloves"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Let us hope that Abayar's sacrifice helps to undo the curse we Fiun have brought to Dereth."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "My thanks for your services. Please return to me later as I may need your assistance again."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "spellcastingglovesactive"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You can find Fiun Abayar at 92.1N 46.3W. Return to me with what he has spoken."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "SpellCastingGloves"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "spellcastingglovesactive"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "spellcastingglovesactive"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "I am Senior Sage Shibak. I welcome you, Human."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "Tales of your great deeds have spread wide and far. Long have I awaited your arrival."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "Shibak stares at you silently then continues."
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+order = 3
+extent = 1.0
+message = "Level_1-89"
+min = 1
+max = 89
+stat = 25
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "Level_1-89"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "Please return to me when you gather more experience human."
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "Level_1-89"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "We of the Fiun have long labored to rectify that which we are the cause."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "To that end we have dedicated our lives so our fate does not become yours."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "That is why it is with great concern that those that would save this world have fallen silent."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+delay = 1.0
+extent = 1.0
+message = "Perhaps one such as yourself would help me?"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 4
+delay = 1.0
+extent = 1.0
+message = "Speak to Fiun Abayar and return with that which is spoken."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 5
+delay = 1.0
+extent = 1.0
+message = "The place of which you must seek lies at 92.1N 46.3W and is barred from those not invited."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 6
+delay = 1.0
+extent = 1.0
+message = "Shibak touches your forehead with one finger and whispers faintly."
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 7
+extent = 1.0
+message = "spellcastingglovesactive"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 8
+delay = 1.0
+extent = 1.0
+message = "I have opened the way for you."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 9
+delay = 1.0
+extent = 1.0
+message = "Hurry. Much importance is of the knowing."

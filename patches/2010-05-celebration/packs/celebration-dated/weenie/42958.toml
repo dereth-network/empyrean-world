@@ -1,0 +1,113 @@
+[[weenie]]
+class = 42958
+class_name = "ace42958-firstenchantedcandle"
+type = "Creature"
+last_modified = "2022-05-10 03:49:02"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "by id: class id between classes named in 2010-05-celebration" }
+
+[weenie.int]
+ItemType = 16
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+PhysicsState = 6292504
+RadarBlipColor = 3
+
+[weenie.bool]
+Stuck = true
+Attackable = false
+AiImmobile = true
+DontTurnOrMoveWhenGiving = true
+NpcLooksLikeObject = true
+
+[weenie.float]
+UseRadius = 3.0
+
+[weenie.string]
+Name = "First Enchanted Candle"
+Use = "Use this candle to gain the enchantment needed to continue the race."
+LongDesc = "An enchanted candle, used in the race celebrating the marriage of Borelean and Hoshino Kei."
+
+[weenie.did]
+Setup = 0x02001632
+MotionTable = 0x09000200
+SoundTable = 0x20000059
+Icon = 0x06001055
+PhysicsEffectTable = 0x34000074
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "InqEvent"
+extent = 1.0
+message = "ReceptionGames"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "CandleRunProgress@CheckTimer"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "CandleRunProgress@CheckProgress"
+min = 1
+max = 1
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "CandleRunProgress@CheckProgress"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You touch the candle, feeling the wash of enchantment fall over you. You now have 30 seconds to reach the next candle."
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 1
+extent = 1.0
+message = "CandleRunProgress"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "CandleRunProgress@CheckProgress"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You touch the candle, but nothing happens. You sense that have already touched this candle."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "CandleRunProgress@CheckTimer"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You touch the candle, but nothing happens. You sense that should talk to Hoshino Kiri."
+
+[[weenie.emote]]
+category = "EventSuccess"
+probability = 1.0
+quest = "ReceptionGames"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "CandleRunProgress@CheckTimer"
+
+[[weenie.emote]]
+category = "EventFailure"
+probability = 1.0
+quest = "ReceptionGames"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "This device is only active during the Spring Celebration"

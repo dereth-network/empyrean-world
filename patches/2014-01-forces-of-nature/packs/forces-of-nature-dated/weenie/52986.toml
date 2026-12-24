@@ -1,0 +1,363 @@
+[[weenie]]
+class = 52986
+class_name = "ace52986-blossomingnightbloom"
+type = "Creature"
+last_modified = "2022-08-22 03:09:27"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "inferred: class id between classes named in 2013-11-fowl-play and 2014-01-forces-of-nature, nearer this one" }
+
+[weenie.int]
+ItemType = 16
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+PhysicsState = 6294556
+RadarBlipColor = 8
+ShowableOnRadar = 1
+Lifespan = 3600
+
+[weenie.bool]
+Stuck = true
+Attackable = false
+AiImmobile = true
+DontTurnOrMoveWhenGiving = true
+NpcLooksLikeObject = true
+
+[weenie.float]
+DefaultScale = 0.9
+UseRadius = 3.0
+
+[weenie.string]
+Name = "Blossoming Nightbloom"
+LongDesc = "A rare dark flower infused with the magic of the Viridian Rise."
+
+[weenie.did]
+Setup = 0x02001702
+MotionTable = 0x090000CB
+SoundTable = 0x2000008C
+Icon = 0x0600668C
+PhysicsEffectTable = 0x3400002A
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "InqOwnsItems"
+extent = 1.0
+message = "OwnsItem-52970_2"
+destination_type = 0
+weenie_class_id = 52970
+stack_size = 5
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "OwnsItem-52970_2"
+
+[[weenie.emote.action]]
+type = "InqSkillSpecialized"
+extent = 1.0
+message = "CookingSpec"
+stat = 39
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "CookingSpec"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "goodHarvest"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "CookingTrained"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "badHarvest"
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "CookingSpec"
+
+[[weenie.emote.action]]
+type = "InqSkillTrained"
+extent = 1.0
+message = "CookingTrained"
+stat = 39
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "CookingTrained"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You'll only ruin the Nightbloom without appropriate training in Cooking."
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "OwnsItem-52970_2"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You'll need more Viridian Essences to harvest the flower."
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.25
+quest = "badHarvest"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "Being only trained in Cooking you harvest the blossoms improperly and ruin the Nightbloom."
+
+[[weenie.emote.action]]
+type = "TakeItems"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 52970
+stack_size = 5
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "DeleteSelf"
+order = 2
+extent = 1.0
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.5
+quest = "badHarvest"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "The blossoms of this Nightbloom can be used as a spice that will increase health! With your knowledge of cooking you harvest the blossoms."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 52982
+stack_size = 3
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "TakeItems"
+order = 2
+extent = 1.0
+destination_type = 0
+weenie_class_id = 52970
+stack_size = 5
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "DeleteSelf"
+order = 3
+extent = 1.0
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.75
+quest = "badHarvest"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "The blossoms of this Nightbloom can be used as a spice that will increase mana! With your knowledge of cooking you harvest the blossoms."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 52983
+stack_size = 3
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "TakeItems"
+order = 2
+extent = 1.0
+destination_type = 0
+weenie_class_id = 52970
+stack_size = 5
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "DeleteSelf"
+order = 3
+extent = 1.0
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "badHarvest"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "The blossoms of this Nightbloom can be used as a spice that will increase vigor! With your knowledge of cooking you harvest the blossoms."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 52984
+stack_size = 3
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "TakeItems"
+order = 2
+extent = 1.0
+destination_type = 0
+weenie_class_id = 52970
+stack_size = 5
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "DeleteSelf"
+order = 3
+extent = 1.0
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.33
+quest = "goodHarvest"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "The blossoms of this Nightbloom can be used as a spice that will increase health! With your knowledge of cooking you harvest the blossoms."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 52982
+stack_size = 5
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "TakeItems"
+order = 2
+extent = 1.0
+destination_type = 0
+weenie_class_id = 52970
+stack_size = 5
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "DeleteSelf"
+order = 3
+extent = 1.0
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.66
+quest = "goodHarvest"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "The blossoms of this Nightbloom can be used as a spice that will increase mana! With your knowledge of cooking you harvest the blossoms."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 52983
+stack_size = 5
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "TakeItems"
+order = 2
+extent = 1.0
+destination_type = 0
+weenie_class_id = 52970
+stack_size = 5
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "DeleteSelf"
+order = 3
+extent = 1.0
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "goodHarvest"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "The blossoms of this Nightbloom can be used as a spice that will increase vigor! With your knowledge of cooking you harvest the blossoms."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 52984
+stack_size = 5
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "TakeItems"
+order = 2
+extent = 1.0
+destination_type = 0
+weenie_class_id = 52970
+stack_size = 5
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "DeleteSelf"
+order = 3
+extent = 1.0

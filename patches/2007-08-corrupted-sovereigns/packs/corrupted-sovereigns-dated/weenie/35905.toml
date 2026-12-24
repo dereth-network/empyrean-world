@@ -1,0 +1,156 @@
+[[weenie]]
+class = 35905
+class_name = "ace35905-deena"
+type = "Creature"
+last_modified = "2022-08-22 03:09:27"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/Corrupted_Sovereigns)" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 31
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+Level = 150
+PhysicsState = 6292504
+RadarBlipColor = 8
+Gender = 2
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+HeritageGroup = 3
+
+[weenie.bool]
+Stuck = true
+AllowGive = true
+Attackable = false
+
+[weenie.float]
+UseRadius = 3.0
+
+[weenie.string]
+Name = "Deena"
+Template = "Olthoi Katar Crafter"
+
+[weenie.did]
+Setup = 0x0200004E
+MotionTable = 0x09000001
+SoundTable = 0x20000002
+PaletteBase = 0x0400007E
+Icon = 0x06001036
+
+[weenie.attribute]
+Strength = { init_level = 155 }
+Endurance = { init_level = 75 }
+Quickness = { init_level = 170 }
+Coordination = { init_level = 190 }
+Focus = { init_level = 80 }
+Self = { init_level = 80 }
+
+[weenie.vital]
+MaxHealth = { init_level = 51, current_level = 88 }
+MaxStamina = { init_level = 50, current_level = 125 }
+MaxMana = { init_level = 50, current_level = 130 }
+
+[weenie.skill]
+MeleeDefense = { sac = 3, init_level = 500 }
+MissileDefense = { sac = 3, init_level = 500 }
+LifeMagic = { sac = 3, init_level = 500 }
+WarMagic = { sac = 3, init_level = 500 }
+UnarmedCombat = { sac = 3, init_level = 500 }
+Bow = { sac = 3, init_level = 500 }
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 35914
+stack_size = 1
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 24264
+stack_size = 1
+palette = 2
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 24266
+stack_size = 1
+palette = 2
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 24268
+stack_size = 1
+palette = 2
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 24900
+stack_size = 1
+palette = 2
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 35890
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 0.2
+extent = 1.0
+message = "Here's a bug slayin' weapon for ya."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+delay = 0.2
+extent = 1.0
+destination_type = 1
+weenie_class_id = 35914
+stack_size = 1
+palette = 0
+shade = 1.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+delay = 0.2
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 0.2
+extent = 1.0
+message = "Make it fast, stranger. I's busy."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 0.2
+extent = 1.0
+message = "Call me Deena. We's came up from ours home whens these new bugs started comin' around. Then we's got the call from dat Aluvian Queen. Heard she sent scouts to asks us for our help. Which is whys we's been so busy and no time for chattin'. We's spends most of ours days killin' the new bugs."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+delay = 0.2
+extent = 1.0
+message = "Blasted things just keep coming'. Gonna take some time to get a good strong foothold. Gotta come up with news ways to get these critters good. I's came up with a new type of katar that is just the thing for these blasted bugs."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 4
+delay = 0.2
+extent = 1.0
+message = "Now, look at the construction of these babies. They's perfect for killin' da critters. Just right for the new bugs and even better for da old ones."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 5
+delay = 0.2
+extent = 1.0
+message = "Would they's help ya in some bug killin'. Words come down from the encampment set up in the valley over there. The ones where the new bugs are. There's this bloke, Wintermaine, he's been needin' a hand. I's owe him a few favors, but can't leaves my post. You's do me the's favor of helpin' him out and I'll's let yous take one of these in trade."

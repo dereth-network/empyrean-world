@@ -1,0 +1,57 @@
+[[weenie]]
+class = 40877
+class_name = "ace40877-essencelock"
+type = "Generic"
+last_modified = "2021-11-01 00:00:00"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/Old_Ghosts)" }
+
+[weenie.int]
+ItemType = 128
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+PhysicsState = 6292508
+RadarBlipColor = 8
+
+[weenie.bool]
+Stuck = true
+Attackable = false
+
+[weenie.string]
+Name = "Essence Lock"
+LongDesc = "An ancient Empyrean machine. It appears to be locking something."
+
+[weenie.did]
+Setup = 0x020018C6
+SoundTable = 0x20000014
+Icon = 0x06005A56
+PhysicsEffectTable = 0x3400002B
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "As you touch the Essence Lock mechanical bits move into place. It seems to now be in its open position."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "The final essence lock has been opened."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "An alarm chimes indicating an event occuring in the crater above."
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 3
+extent = 1.0
+message = "EssenceLockUsed"

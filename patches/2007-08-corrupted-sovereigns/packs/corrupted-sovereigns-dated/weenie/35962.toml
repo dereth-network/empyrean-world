@@ -1,0 +1,420 @@
+[[weenie]]
+class = 35962
+class_name = "ace35962-havalabintmylos"
+type = "Creature"
+last_modified = "2022-08-22 03:09:27"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/Corrupted_Sovereigns)" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 31
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+Level = 24
+PhysicsState = 6292504
+RadarBlipColor = 8
+Gender = 2
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+HeritageGroup = 2
+DamageRating = 5
+
+[weenie.bool]
+Stuck = true
+AllowGive = true
+Attackable = false
+
+[weenie.float]
+HeartbeatInterval = 5.0
+HeartbeatTimestamp = 0.0
+HealthRate = 0.16
+StaminaRate = 5.0
+ManaRate = 1.0
+ArmorModVsSlash = 0.9
+ArmorModVsPierce = 1.0
+ArmorModVsBludgeon = 1.1
+ArmorModVsCold = 0.4
+ArmorModVsFire = 0.4
+ArmorModVsAcid = 1.0
+ArmorModVsElectric = 0.6
+UseRadius = 3.0
+ResistSlash = 1.0
+ResistPierce = 1.0
+ResistBludgeon = 1.0
+ResistFire = 1.0
+ResistCold = 1.0
+ResistAcid = 1.0
+ResistElectric = 1.0
+ResistHealthBoost = 1.0
+ResistStaminaDrain = 1.0
+ResistStaminaBoost = 1.0
+ResistManaDrain = 1.0
+ResistManaBoost = 1.0
+ObviousRadarRange = 10.0
+ResistHealthDrain = 1.0
+
+[weenie.string]
+Name = "Havala bint Mylos"
+Template = "Master Atlatl Crafter"
+
+[weenie.did]
+Setup = 0x0200004E
+MotionTable = 0x09000001
+SoundTable = 0x20000002
+PaletteBase = 0x0400007E
+Icon = 0x06001036
+
+[weenie.attribute]
+Strength = { init_level = 180 }
+Endurance = { init_level = 100 }
+Quickness = { init_level = 180 }
+Coordination = { init_level = 260 }
+Focus = { init_level = 110 }
+Self = { init_level = 110 }
+
+[weenie.vital]
+MaxHealth = { init_level = 5, current_level = 55 }
+MaxStamina = { init_level = 110, current_level = 210 }
+MaxMana = { init_level = 5, current_level = 115 }
+
+[weenie.skill]
+MeleeDefense = { sac = 2, init_level = 1 }
+MissileDefense = { sac = 2, init_level = 1 }
+UnarmedCombat = { sac = 2, init_level = 1 }
+
+[weenie.body_part]
+Head = { d_type = 4, bh = 1, hlf = 0.33, hrf = 0.33, hlb = 0.33, hrb = 0.33 }
+Chest = { d_type = 4, bh = 2, hlf = 0.44, mlf = 0.17, hrf = 0.44, mrf = 0.17, hlb = 0.44, mlb = 0.17, hrb = 0.44, mrb = 0.17 }
+Abdomen = { d_type = 4, bh = 3, mlf = 0.17, mrf = 0.17, mlb = 0.17, mrb = 0.17 }
+UpperArm = { d_type = 4, bh = 1, hlf = 0.23, mlf = 0.03, hrf = 0.23, mrf = 0.03, hlb = 0.23, mlb = 0.03, hrb = 0.23, mrb = 0.03 }
+LowerArm = { d_type = 4, bh = 2, mlf = 0.3, mrf = 0.3, mlb = 0.3, mrb = 0.3 }
+Hand = { d_type = 4, d_val = 2, d_var = 0.75, bh = 2, mlf = 0.2, mrf = 0.2, mlb = 0.2, mrb = 0.2 }
+UpperLeg = { d_type = 4, bh = 3, mlf = 0.13, llf = 0.18, mrf = 0.13, lrf = 0.18, mlb = 0.13, llb = 0.18, mrb = 0.13, lrb = 0.18 }
+LowerLeg = { d_type = 4, bh = 3, llf = 0.6, lrf = 0.6, llb = 0.6, lrb = 0.6 }
+Foot = { d_type = 4, d_val = 2, d_var = 0.75, bh = 3, llf = 0.22, lrf = 0.22, llb = 0.22, lrb = 0.22 }
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 2590
+palette = 7
+shade = 1.0
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 2597
+palette = 7
+shade = 0.4909
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 115
+palette = 4
+shade = 0.3333
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 12463
+shade = 1.0
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.08
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x13000087
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.16
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x13000094
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 33987
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Yes, these bones make good handles."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "Havala deftly carves the Ancient Bone into a Fine Atlatl Handle."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+delay = 1.0
+extent = 1.0
+message = "Here you are. This can be used on Composite Atlatls to increase their effectiveness."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 4
+extent = 1.0
+destination_type = 0
+weenie_class_id = 87737
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 5
+delay = 1.0
+extent = 1.0
+message = "I wouldn't use that to upgrade your atlatl unless you are sure you can handle a more powerful weapon. It may prove to be more than you can wield. If you decide you would rather have a different reward I can pass along a little experience I've learned in hunting."
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 87737
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Alright, I'll just take that then. Here are a few pointers in tracking your target."
+
+[[weenie.emote.action]]
+type = "AwardLevelProportionalXP"
+order = 2
+extent = 1.0
+min_64 = 0
+max_64 = 2250000
+display = false
+percent = 0.05
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 33989
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Yes, this bone has the kind of tensile strength that comes from proper aging. It will make a wonderful handle."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "Havala deftly carves the Hardened Bone into a Superb Atlatl Handle."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+delay = 1.0
+extent = 1.0
+message = "Here you are. This can be used on Composite Atlatls to increase their effectiveness."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 4
+extent = 1.0
+destination_type = 0
+weenie_class_id = 87738
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 5
+delay = 1.0
+extent = 1.0
+message = "I wouldn't use that to upgrade your atlatl unless you are sure you can handle a more powerful weapon. It may prove to be more than you can wield. If you decide you would rather have a different reward I can pass along a little experience I've learned in hunting."
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 87738
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Alright, I'll just take that then. Here are a few pointers in tracking your target."
+
+[[weenie.emote.action]]
+type = "AwardLevelProportionalXP"
+order = 2
+extent = 1.0
+min_64 = 0
+max_64 = 5100000
+display = false
+percent = 0.05
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 33988
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "My yes, this bone will make an astoundingly good handle. The texture and weight of fossilized bone... Nothing beats it, really."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "Havala deftly carves the Fossilized Bone into an Exquisite Atlatl Handle."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+delay = 1.0
+extent = 1.0
+message = "Here you are. This can be used on Composite Atlatls to increase their effectiveness."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 4
+extent = 1.0
+destination_type = 0
+weenie_class_id = 87739
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 5
+delay = 1.0
+extent = 1.0
+message = "I wouldn't use that to upgrade your atlatl unless you are sure you can handle a more powerful weapon. It may prove to be more than you can wield. If you decide you would rather have a different reward I can pass along a little experience I've learned in hunting."
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 87739
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Alright, I'll just take that then. Here are a few pointers in tracking your target."
+
+[[weenie.emote.action]]
+type = "AwardLevelProportionalXP"
+order = 2
+extent = 1.0
+min_64 = 0
+max_64 = 10500000
+display = false
+percent = 0.05
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 7044
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "Yes, this will be suitable. I can carve this into a shape suitable for atlatl construction."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 2
+delay = 1.0
+extent = 1.0
+destination_type = 0
+weenie_class_id = 87740
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "Have you read my work on composite atlatls?"
+
+[[weenie.emote.action]]
+type = "Give"
+order = 3
+extent = 1.0
+destination_type = 0
+weenie_class_id = 35963
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 4
+delay = 1.0
+extent = 1.0
+message = "I can help you by carving pieces of horn to go into the atlatl's stave. Later, if your skills have outgrown your Composite Atlatl I might have a way to upgrade it."

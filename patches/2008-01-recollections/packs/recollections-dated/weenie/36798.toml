@@ -1,0 +1,90 @@
+[[weenie]]
+class = 36798
+class_name = "ace36798-thorstencragstone"
+type = "Creature"
+last_modified = "2025-06-22 19:05:31"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "by id: class id between classes named in 2008-01-recollections" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 31
+PaletteTemplate = 20
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 1
+Level = 75
+PhysicsState = 2098196
+RadarBlipColor = 8
+Gender = 1
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+HeritageGroup = 1
+
+[weenie.bool]
+Stuck = true
+Attackable = false
+
+[weenie.float]
+Shade = 0.933
+Translucency = 0.5
+
+[weenie.string]
+Name = "Thorsten Cragstone"
+Template = "Soldier"
+
+[weenie.did]
+Setup = 0x02000001
+MotionTable = 0x09000001
+SoundTable = 0x20000001
+PaletteBase = 0x0400007E
+ClothingBase = 0x100006F5
+Icon = 0x06001036
+PhysicsEffectTable = 0x34000004
+
+[weenie.skill]
+Deception = { sac = 2, init_level = 999 }
+
+[[weenie.emote]]
+category = "Generation"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "Say"
+delay = 5.0
+extent = 25.0
+message = "Lass, ye've returned! I was worried for ye, but I dinna know how ta enter..."
+
+[[weenie.emote.action]]
+type = "Say"
+order = 1
+delay = 5.0
+extent = 25.0
+message = "What did he say, lass?"
+
+[[weenie.emote.action]]
+type = "Say"
+order = 2
+delay = 5.0
+extent = 25.0
+message = "And how d'we do that?"
+
+[[weenie.emote.action]]
+type = "Say"
+order = 3
+delay = 5.0
+extent = 25.0
+message = "What be that?"
+
+[[weenie.emote.action]]
+type = "Say"
+order = 4
+delay = 5.0
+extent = 25.0
+message = "I dinna think we're ready for an open confrontation quite yet...but if it be true, if it be the first step, maybe..."
+
+[[weenie.emote.action]]
+type = "LocalSignal"
+order = 5
+delay = 6.0
+extent = 1.0
+message = "StopScene2"

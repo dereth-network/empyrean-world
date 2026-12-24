@@ -1,0 +1,347 @@
+[[weenie]]
+class = 35401
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "set again as what its lists name comes" }
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 1.0
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "InqMyQuest"
+extent = 1.0
+message = "GYColoRewardGiverInProgress@Countdown"
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 72265
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 1
+extent = 1.0
+message = "GavePleadingLetter"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 2
+extent = 1.0
+message = "Lord Cynreft carefully reads the letter."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+extent = 1.0
+message = "I wish that things were different for this poor woman. But, there is no chance of the Jester's release."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 4
+extent = 1.0
+message = "Long ago my house fled the vile corruption of Geraine and his court. I sought to protect my family and my people from the unnatural magics spreading through the other noble houses."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 5
+extent = 1.0
+message = "We came to this small island, an ancient and little used retreat of my people. Here I hid my house from the un-death spreading through our empire. Here I hoped to plan a means of stopping Geraine and his dark reign."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 6
+extent = 1.0
+message = "Then we were betrayed!"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 7
+extent = 1.0
+message = "Lord Cynreft's ephemeral form suddenly coalesces and becomes almost solid. Grief and unspeakable anger rage within his eyes. Then he sags and fades almost from view."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 8
+extent = 1.0
+message = "My Court Jester, sharp of wit and nimble of foot, and lifelong friend, the last person I would expect to betray me, snuck away in the night. He met with Rytheran to bargain my house's secret location in exchange for power. I suppose he got his reward. I still don't know how that dark mage Rytheran did it, but he drove that treacherous fool mad with the power he instilled in him."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 9
+extent = 1.0
+message = "His mind broken, he returned to my court where he caused havoc and insanity. We finally trapped him, but the death he so richly deserved was now impossible. My most deadly spells had nearly no effect on him. He had grown so powerful he was no longer empyrean. He had become something horrible and everlasting."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 10
+extent = 1.0
+message = "I ordered him entombed for all eternity. And set guardians to watch over him."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 11
+extent = 1.0
+message = "I fear that I cannot grant the Maiden Laylana's request. It would be unthinkable to release him."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 12
+extent = 1.0
+message = "I do feel for her loss all the same. I myself lost those closest to me following the Jester's betrayal. I will let you deliver her Love Letter to the Jester, although it will surely mean nothing to his deranged mind."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 13
+extent = 1.0
+destination_type = 0
+weenie_class_id = 72264
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 14
+extent = 1.0
+message = "Take this key. It will grant you limited access to the Jester. Be sure that you do not listen to his rantings. He may be insane, but he remains as clever a trickster as ever he was. Above all do not try to free him. I took great measures to insure he will never be released and you would surely die in the attempt."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 15
+extent = 1.0
+message = "I thank you again for your bravery in destroying my corrupted form."
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 1
+extent = 1.0
+message = "GavePleadingLetter"
+
+[[weenie.emote]]
+category = "Generation"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "LocalBroadcast"
+extent = 1.0
+message = "His corrupted form destroyed, the spirit of Lord Cynreft appears."
+
+[[weenie.emote.action]]
+type = "LocalBroadcast"
+order = 1
+extent = 1.0
+message = "Lord Cynreft says, \"My time on this world is brief! Speak with me quickly heroes.\""
+
+[[weenie.emote.action]]
+type = "StampMyQuest"
+order = 2
+extent = 1.0
+message = "GYColoRewardGiverInProgress"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "GavePleadingLetter"
+
+[[weenie.emote.action]]
+type = "TakeItems"
+extent = 1.0
+destination_type = 0
+weenie_class_id = 72264
+stack_size = -1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 72264
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 2
+extent = 1.0
+message = "CheckReward"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "GYColoWinRewardReceived"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "I thank you again for your bravery in destroying my corrupted form."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "GYColoRewardGiven"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+extent = 1.0
+message = "GYColoWinRewardReceived"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "You have my thanks. My spirit is free from the corruption of this place. I feel at peace. I can only hope that I am not drawn once again into the corruption."
+
+[[weenie.emote.action]]
+type = "AddCharacterTitle"
+order = 2
+extent = 1.0
+amount = 504
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 3
+extent = 1.0
+message = "Lord Cynreft Mhoire bestows to you the title \"Hero of House Mhoire.\""
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 4
+extent = 1.0
+message = "I can only assume I have you to thank for this brief respite. Take this key. It will open a hidden cache of royal treasure hidden in the graveyard. Search for it."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 5
+extent = 1.0
+message = "Again I thank you for what you have obviously done."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 6
+extent = 1.0
+destination_type = 0
+weenie_class_id = 35402
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 7
+extent = 1.0
+message = "RollForCoins"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "GYColoRewardGiverInProgress@Countdown"
+
+[[weenie.emote.action]]
+type = "LocalSignal"
+extent = 1.0
+message = "GYColoRewardNPCDead"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "GavePleadingLetter"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "CheckReward"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "GYColoWinRewardReceived"
+
+[[weenie.emote.action]]
+type = "UpdateMyQuest"
+extent = 1.0
+message = "GYColoRewardGiven"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "GYColoRewardGiven"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "I thank you again for your bravery in destroying my corrupted form."
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "CheckReward"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "GYColoWinRewardReceived"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.33
+quest = "RollForCoins"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+destination_type = 0
+weenie_class_id = 35383
+stack_size = 3
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.66
+quest = "RollForCoins"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+destination_type = 0
+weenie_class_id = 35383
+stack_size = 4
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "RollForCoins"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+destination_type = 0
+weenie_class_id = 35383
+stack_size = 5
+palette = 0
+shade = 0.0
+try_to_bond = false

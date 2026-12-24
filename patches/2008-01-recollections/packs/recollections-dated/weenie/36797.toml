@@ -1,0 +1,62 @@
+[[weenie]]
+class = 36797
+class_name = "ace36797-thorstencragstone"
+type = "Creature"
+last_modified = "2025-06-22 19:05:31"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "by id: class id between classes named in 2008-01-recollections" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 31
+PaletteTemplate = 20
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 1
+Level = 75
+PhysicsState = 2098196
+RadarBlipColor = 8
+Gender = 1
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+HeritageGroup = 1
+
+[weenie.bool]
+Stuck = true
+Attackable = false
+
+[weenie.float]
+Shade = 0.067
+Translucency = 0.5
+
+[weenie.string]
+Name = "Thorsten Cragstone"
+Template = "Soldier"
+
+[weenie.did]
+Setup = 0x02000001
+MotionTable = 0x09000001
+SoundTable = 0x20000001
+PaletteBase = 0x0400007E
+ClothingBase = 0x100006F5
+Icon = 0x06001036
+PhysicsEffectTable = 0x34000004
+
+[weenie.skill]
+Deception = { sac = 2, init_level = 999 }
+
+[[weenie.emote]]
+category = "Generation"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "Say"
+delay = 7.0
+extent = 25.0
+message = "I think we be wastin' our time, m'dear. If whoever be inside be at all interested in talkin', they be doin' a good job o' hidin' it."
+
+[[weenie.emote.action]]
+type = "LocalSignal"
+order = 1
+delay = 5.0
+extent = 1.0
+message = "StopScene1"

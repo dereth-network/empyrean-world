@@ -1,0 +1,49 @@
+[[weenie]]
+class = 52397
+class_name = "ace52397-packmax"
+type = "Hooker"
+last_modified = "2024-05-26 19:09:10"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/The_Holiday_Rush)" }
+
+[weenie.int]
+ItemType = 128
+PaletteTemplate = 4
+EncumbranceVal = 10
+ItemUseable = 1
+Value = 10
+PhysicsState = 1044
+HookPlacement = 103
+HookType = 9
+HookGroup = 1
+
+[weenie.bool]
+Inscribable = true
+
+[weenie.string]
+Name = "Pack Max"
+Use = "Pack Max can be placed on floor and yard hooks. You hope he is housebroken."
+LongDesc = "A young rat with an unnatural hatred for the holiday spirit."
+
+[weenie.did]
+Setup = 0x0200003D
+MotionTable = 0x090001DD
+PaletteBase = 0x040001B4
+ClothingBase = 0x10000063
+Icon = 0x0600103B
+PhysicsEffectTable = 0x34000023
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x40000011
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 1
+delay = 0.5
+extent = 1.0
+motion = 0x41000003

@@ -1,0 +1,266 @@
+[[weenie]]
+class = 34499
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: the experience of this patch, as its page tells. https://wiki.dereth.network/wiki/Asheron%27s_Departure" }
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 34460
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "At last! The item we seek!"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+delay = 0.5
+extent = 1.0
+message = "Shan Zhen looks closely at the book."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "Yet I fear that it doesn't have any new information. Still, you've done as I asked, so I shall assist you."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 3
+delay = 1.5
+extent = 1.0
+message = "Shan Zhen touches your forehead and mutters a few words."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 4
+delay = 2.0
+extent = 1.0
+message = "Now it will be possible to pass through Prince Borelean's portal to Bur. You have my thanks, Queen Elysa's thanks, and the thanks of my mistress, whom I should not name."
+
+[[weenie.emote.action]]
+type = "AwardXP"
+order = 5
+extent = 1.0
+amount_64 = 11500000
+hero_xp_64 = 0
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 6
+extent = 1.0
+message = "AsheronsDepartureJournal"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 7
+extent = 1.0
+message = "BurFlagged(Permanent)"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 8
+extent = 1.0
+message = "RealaidainEasternVault"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 9
+extent = 1.0
+message = "RealaidainNorthernVault"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 10
+extent = 1.0
+message = "RealaidainWesternVault"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 11
+extent = 1.0
+message = "BurPortalServitor"
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+order = 1
+extent = 1.0
+message = "TestLevel"
+min = 80
+max = 999
+stat = 25
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "BurPortalServitor"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "I asked you to seek out the Portal Servitor Golem at 67.4 N, 30.5 E. Have you done so? If the Portal Servitor makes a strange request of you, come back to me and I may be able to help you... I am well studied in the ways of Asheron."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "RealaidainWesternVault"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "So now, the Portal Servitor seeks a goblet of the House of Realaidain? I think I have a note that would help this search..."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 34500
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "RealaidainNorthernVault"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "The Portal Servitor demands a ring of the House of Realaidain? Fair enough, I believe I have a piece of information that would illuminate your search..."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 34501
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "RealaidainEasternVault"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Ah, you've made contact with the Portal Servitor? Excellent. But it demands some kind of family heirloom of Asheron's? A necklace that once belonged to House Realaidain? I half-expected some kind of test like this. Here, this note may illuminate your search for such a necklace..."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 34502
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "AsheronsDepartureJournal"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You have completed this task too recently."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+extent = 1.0
+message = "AsheronsDepartureJournal@You must wait %CDtime to complete this task again."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "BurPortalServitor"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "I need to ask your help, and you may possibly even need my help. We still seek much information about Asheron before he left Dereth. The Portal Servitor Golem that kept track of Asheron's last movements prior to his departure to Bur still maintains a very tight security and refuses to divulge its master's secrets! Please travel to the Empyrean temple at 67.4N 30.5E and see if you can get the Golem to reveal what it knows! If you do this, I think I can attune you to be able to pass to Bur, despite Asheron's wards."
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 1
+extent = 1.0
+message = "BurPortalServitor"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "RealaidainWesternVault"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "RealaidainNorthernVault"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "RealaidainNorthernVault"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "RealaidainEasternVault"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "RealaidainEasternVault"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "BurPortalServitor"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "AsheronsDepartureJournal"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "RealaidainWesternVault"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "TestLevel"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "AsheronsDepartureJournal"
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "TestLevel"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Please return to me once you are stronger."

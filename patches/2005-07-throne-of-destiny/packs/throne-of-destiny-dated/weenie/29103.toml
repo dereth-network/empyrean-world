@@ -1,0 +1,46 @@
+[[weenie]]
+class = 29103
+class_name = "portalhookknathlair"
+type = "Hooker"
+last_modified = "2021-11-01 00:00:00"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page; February 2005's database holds it unused (https://wiki.dereth.network/wiki/Throne_of_Destiny_(expansion))" }
+
+[weenie.int]
+ItemType = 128
+EncumbranceVal = 150
+Mass = 25
+ValidLocations = 0
+ItemUseable = 32
+Value = 0
+Bonded = 1
+PhysicsState = 1044
+Attuned = 0
+HookPlacement = 103
+HookType = 9
+HookGroup = 4
+
+[weenie.bool]
+Ethereal = true
+Inscribable = true
+
+[weenie.float]
+DefaultScale = 1.0
+UseRadius = 3.0
+
+[weenie.string]
+Name = "K'nath Lair Portal"
+Use = "This item can be used on mansion floor and yard hooks."
+LongDesc = "A small portal lives inside the body of this hibernating K'nath. When used, the portal will send the caster to a K'nath lair."
+
+[weenie.did]
+Setup = 0x02001338
+Icon = 0x06005A64
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "CastSpellInstant"
+extent = 1.0
+spell_id = 3534

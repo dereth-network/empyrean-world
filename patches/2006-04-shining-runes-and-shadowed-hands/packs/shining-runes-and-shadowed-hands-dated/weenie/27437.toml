@@ -1,0 +1,63 @@
+[[weenie]]
+class = 27437
+remove_fields = ["int.Mass", "int.ValidLocations", "int.HookGroup", "bool.Ethereal"]
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: Dark Monolith, whose page has it from this patch; before it the source has the Head of the Homunculus on this class" }
+
+[weenie.int]
+ItemType = 128
+EncumbranceVal = 6000
+ItemUseable = 32
+Value = 6000
+PhysicsState = 1044
+HookPlacement = 103
+HookType = 9
+
+[weenie.bool]
+Inscribable = true
+
+[weenie.float]
+DefaultScale = 0.0
+UseRadius = 3.0
+
+[weenie.string]
+Name = "Dark Monolith"
+LongDesc = "A dark obsidian stone. It hums in a low and ominous way."
+
+[weenie.did]
+Setup = 0x020010A0
+SoundTable = 0x20000014
+Icon = 0x06003341
+PhysicsEffectTable = 0x3400002B
+
+[weenie.spell_book]
+3894 = 2.0
+3895 = 2.0
+3896 = 2.0
+3897 = 2.0
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "CastSpellInstant"
+extent = 1.0
+spell_id = 3896
+
+[[weenie.emote.action]]
+type = "CastSpellInstant"
+order = 1
+extent = 1.0
+spell_id = 3894
+
+[[weenie.emote.action]]
+type = "CastSpellInstant"
+order = 2
+extent = 1.0
+spell_id = 3897
+
+[[weenie.emote.action]]
+type = "CastSpellInstant"
+order = 3
+extent = 1.0
+spell_id = 3895

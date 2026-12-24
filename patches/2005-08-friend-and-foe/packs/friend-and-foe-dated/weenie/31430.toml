@@ -1,0 +1,326 @@
+[[weenie]]
+class = 31430
+class_name = "ace31430-ssavish"
+type = "Creature"
+last_modified = "2021-11-01 00:00:00"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/Friend_and_Foe)" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 26
+ItemsCapacity = -1
+ContainersCapacity = -1
+Mass = 120
+ItemUseable = 32
+Level = 60
+ArmorType = 0
+PhysicsState = 6292504
+RadarBlipColor = 8
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+XpOverride = 61341
+
+[weenie.bool]
+Stuck = true
+AllowGive = true
+IgnoreCollisions = true
+ReportCollisions = true
+Ethereal = false
+GravityStatus = true
+Attackable = false
+ReportCollisionsAsEnvironment = true
+AllowEdgeSlide = true
+AiImmobile = true
+
+[weenie.float]
+UseRadius = 3.0
+
+[weenie.string]
+Name = "Ssavish"
+Template = "Scholar"
+
+[weenie.did]
+Setup = 0x02000498
+MotionTable = 0x09000068
+SoundTable = 0x20000041
+CombatTable = 0x30000019
+PaletteBase = 0x04000C00
+ClothingBase = 0x1000010F
+Icon = 0x060016C0
+PhysicsEffectTable = 0x34000030
+
+[weenie.attribute]
+Strength = { init_level = 180 }
+Endurance = { init_level = 240 }
+Quickness = { init_level = 170 }
+Coordination = { init_level = 180 }
+Focus = { init_level = 280 }
+Self = { init_level = 280 }
+
+[weenie.vital]
+MaxHealth = { init_level = 100, current_level = 220 }
+MaxStamina = { init_level = 200, current_level = 440 }
+MaxMana = { init_level = 300, current_level = 580 }
+
+[weenie.body_part]
+Head = { d_type = 4, bh = 1, hlf = 0.33, hrf = 0.33, hlb = 0.33, hrb = 0.33 }
+Chest = { d_type = 4, bh = 2, hlf = 0.44, mlf = 0.17, hrf = 0.44, mrf = 0.17, hlb = 0.44, mlb = 0.17, hrb = 0.44, mrb = 0.17 }
+Abdomen = { d_type = 4, bh = 3, mlf = 0.17, mrf = 0.17, mlb = 0.17, mrb = 0.17 }
+UpperArm = { d_type = 4, bh = 1, hlf = 0.23, mlf = 0.03, hrf = 0.23, mrf = 0.03, hlb = 0.23, mlb = 0.03, hrb = 0.23, mrb = 0.03 }
+LowerArm = { d_type = 4, bh = 2, mlf = 0.3, mrf = 0.3, mlb = 0.3, mrb = 0.3 }
+Hand = { d_type = 4, d_val = 2, d_var = 0.75, bh = 2, mlf = 0.2, mrf = 0.2, mlb = 0.2, mrb = 0.2 }
+UpperLeg = { d_type = 4, bh = 3, mlf = 0.13, llf = 0.18, mrf = 0.13, lrf = 0.18, mlb = 0.13, llb = 0.18, mrb = 0.13, lrb = 0.18 }
+LowerLeg = { d_type = 4, bh = 3, llf = 0.6, lrf = 0.6, llb = 0.6, lrb = 0.6 }
+Foot = { d_type = 4, d_val = 2, d_var = 0.75, bh = 3, llf = 0.22, lrf = 0.22, llb = 0.22, lrb = 0.22 }
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.085
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000051
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.1
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000052
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.15
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000053
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.15
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000054
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 31426
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "This book is most precious... Mistress will reward Ssavish. I cannot share translation with you, warmblood. This knowledge is too powerful for all warmbloods except Mistress. But with the information in this book, I shall make for you a reward that echoes the mighty Grael."
+
+[[weenie.emote.action]]
+type = "AwardNoShareXP"
+order = 1
+extent = 1.0
+amount_64 = 400000
+hero_xp_64 = 0
+
+[[weenie.emote.action]]
+type = "Give"
+order = 2
+extent = 1.0
+destination_type = 0
+weenie_class_id = 31425
+stack_size = 5
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 3
+delay = 1.0
+extent = 1.0
+message = "GraelsRage"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 4
+delay = 1.0
+extent = 1.0
+message = "SpokeToSsavish"
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 31427
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "At last, the Grael Rebellion... Mistress will be pleased. I thank you, warmblood. I will translate this text for you and share its knowledge with you."
+
+[[weenie.emote.action]]
+type = "AwardNoShareXP"
+order = 1
+extent = 1.0
+amount_64 = 400000
+hero_xp_64 = 0
+
+[[weenie.emote.action]]
+type = "Give"
+order = 2
+extent = 1.0
+destination_type = 0
+weenie_class_id = 31440
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 31428
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "At last, the Song of Grael... Mistress will be pleased. I thank you, warmblood. I will translate this text for you and share its knowledge with you."
+
+[[weenie.emote.action]]
+type = "AwardNoShareXP"
+order = 1
+extent = 1.0
+amount_64 = 400000
+hero_xp_64 = 0
+
+[[weenie.emote.action]]
+type = "Give"
+order = 2
+extent = 1.0
+destination_type = 0
+weenie_class_id = 31441
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 2
+extent = 1.0
+message = "SpokeToSsavish"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "SpokeToSsavish"
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "I have told you where to find the archives, yes? Go forth and bring me the books, warmblood."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+extent = 1.0
+message = "If you need a reminder, the Lost Coastal archive is at 37.4 N, 67.0 E."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 4
+extent = 1.0
+message = "The Lost Desert Archive is at 4.0 N, 2.4W."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 5
+extent = 1.0
+message = "The Frozen Cenotaph is on the Halaetan Islands, at 90.6 N, 66.7 W."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "SpokeToSsavish"
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "Help me, human! My mistress seeks books of Grael! Three books in three places, find them and bring them to me!"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+extent = 1.0
+message = "Seek the tome of the Song of Grael in the Lost Coastal Archive of the Dericostians, at 37.4 N, 67.0 E, and bring it to me."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 4
+extent = 1.0
+message = "Seek the tome of the Grael Rebellion in the Lost Desert Archive of the vanished Yalain, at 4.0 N, 2.4 W, and bring it to me."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 5
+extent = 1.0
+message = "Seek the tome of the Dreams of Salt and Ash in the Frozen Cenotaph of the Ruschk, at 90.6 N, 66.7 W on the Halaetan Islands, and bring it to me."
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 6
+extent = 1.0
+message = "GraelsRage"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 7
+extent = 1.0
+message = "SpokeToSsavish"

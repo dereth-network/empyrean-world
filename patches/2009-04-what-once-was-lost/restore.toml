@@ -1,0 +1,34 @@
+# How this layer's month's data files are built: every record at its newest version delivered before
+# 2009-05-secrets-of-the-apostates (2009-05-19), up to portal iteration 679 and cell iteration 330,
+# from the end-of-retail pair (portal 2072, cell 982) and captures that cover every required version.
+# Generated from the month-by-month study; regenerate it, never edit it by hand.
+# The spells this month brings come from the next captured spell table, in portal-2009-06-10.
+# This month's index of landblocks 0x8603, 0x8604 is lost, only rooms survive: taken whole from a later month, cell-2009-09-16.
+# This month's index of landblocks 0x3D0B, 0x472D is lost, only rooms survive: taken whole from a later month, cell-2010-06-09.
+# A later patch sent landblocks 0x492D, 0x8802, 0x8803 again, and this month's own is lost, whole or in part: taken from cell-2010-06-09.
+
+[portal]
+base = 2072
+steps = [
+  { up_to = 679, held = ["portal-2009-04-22", "portal-2009-08-01", "portal-2009-09-16"] },
+  { take_spells = [
+    4981, 4982, 4983, 4984, 4985, 4986, 4987, 4988, 4989, 4990, 4991, 4992, 4993, 4994, 4995, 4996,
+    4997, 4998, 4999, 5000, 5001,
+  ], from = "portal-2009-06-10" },
+]
+
+[cell]
+base = 982
+steps = [
+  { up_to = 330, held = ["cell-2006-09-23", "cell-2008-11-14", "cell-2009-08-18", "cell-2009-09-16", "cell-2010-06-09"] },
+  { landblocks = [0x8603, 0x8604], from = "cell-2009-09-16" },
+  { landblocks = [0x3D0B, 0x472D], from = "cell-2010-06-09" },
+  { landblocks = [0x492D, 0x8802, 0x8803], from = "cell-2010-06-09" },
+]
+
+[local]
+base = 994
+steps = [
+  { layout = 0x21000001, picture = 0x06006EBC, becomes = 0x060069E3 },
+  { layout = 0x21000004, picture = 0x06007576, becomes = 0x06006876 },
+]

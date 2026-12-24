@@ -1,0 +1,1016 @@
+[[weenie]]
+class = 38017
+class_name = "ace38017-jester"
+type = "Creature"
+last_modified = "2024-03-15 04:03:05"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "by id: class id between classes named in 2008-06-dispatch; rewards as its month had them, inferred from the quest pages" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 51
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+Level = 999
+ResistItemAppraisal = 9999
+PhysicsState = 6292504
+RadarBlipColor = 8
+ShowableOnRadar = 4
+PlayerKillerStatus = 2
+Lifespan = 60
+
+[weenie.bool]
+Stuck = true
+AllowGive = true
+Attackable = false
+
+[weenie.float]
+HeartbeatInterval = 3.0
+HeartbeatTimestamp = 0.0
+DefaultScale = 1.3
+UseRadius = 3.0
+
+[weenie.string]
+Name = "Jester"
+
+[weenie.did]
+Setup = 0x020017D6
+MotionTable = 0x090001E6
+SoundTable = 0x200000CD
+PaletteBase = 0x0400007E
+ClothingBase = 0x10000729
+Icon = 0x06003447
+PhysicsEffectTable = 0x340000AB
+
+[weenie.attribute]
+Strength = { init_level = 250 }
+Endurance = { init_level = 400 }
+Quickness = { init_level = 300 }
+Coordination = { init_level = 330 }
+Focus = { init_level = 370 }
+Self = { init_level = 450 }
+
+[weenie.vital]
+MaxHealth = { init_level = 200050, current_level = 200250 }
+MaxStamina = { init_level = 4600, current_level = 5000 }
+MaxMana = { init_level = 4550, current_level = 5000 }
+
+[weenie.skill]
+MeleeDefense = { sac = 3, init_level = 390, last_used_time = 1456.42746068635 }
+MissileDefense = { sac = 3, init_level = 490, last_used_time = 1456.42746068635 }
+UnarmedCombat = { sac = 3, init_level = 370, last_used_time = 1456.42746068635 }
+MagicDefense = { sac = 3, init_level = 260, last_used_time = 1456.42746068635 }
+Deception = { sac = 3, init_level = 999, last_used_time = 1456.42746068635 }
+Run = { sac = 3, init_level = 40, last_used_time = 1456.42746068635 }
+LifeMagic = { sac = 3, init_level = 200, last_used_time = 1456.42746068635 }
+WarMagic = { sac = 3, init_level = 200, last_used_time = 1456.42746068635 }
+
+[weenie.body_part]
+Head = { d_type = 4, d_val = 80, d_var = 0.3, base_armor = 260, armor_vs_slash = 260, armor_vs_pierce = 260, armor_vs_bludgeon = 260, armor_vs_cold = 260, armor_vs_fire = 260, armor_vs_acid = 260, armor_vs_electric = 260, bh = 1, hlf = 0.2, mlf = 0.2, llf = 0.2, hrf = 0.2, mrf = 0.2, lrf = 0.2, hlb = 0.2, mlb = 0.2, llb = 0.2, hrb = 0.2, mrb = 0.2, lrb = 0.2 }
+Abdomen = { d_type = 4, base_armor = 260, armor_vs_slash = 260, armor_vs_pierce = 260, armor_vs_bludgeon = 260, armor_vs_cold = 260, armor_vs_fire = 260, armor_vs_acid = 260, armor_vs_electric = 260, bh = 3, hlf = 0.2, mlf = 0.2, llf = 0.2, hrf = 0.2, mrf = 0.2, lrf = 0.2, hlb = 0.2, mlb = 0.2, llb = 0.2, hrb = 0.2, mrb = 0.2, lrb = 0.2 }
+UpperLeg = { d_type = 4, base_armor = 260, armor_vs_slash = 260, armor_vs_pierce = 260, armor_vs_bludgeon = 260, armor_vs_cold = 260, armor_vs_fire = 260, armor_vs_acid = 260, armor_vs_electric = 260, bh = 3, hlf = 0.2, mlf = 0.2, llf = 0.2, hrf = 0.2, mrf = 0.2, lrf = 0.2, hlb = 0.2, mlb = 0.2, llb = 0.2, hrb = 0.2, mrb = 0.2, lrb = 0.2 }
+Torso = { d_type = 4, base_armor = 260, armor_vs_slash = 260, armor_vs_pierce = 260, armor_vs_bludgeon = 260, armor_vs_cold = 260, armor_vs_fire = 260, armor_vs_acid = 260, armor_vs_electric = 260, bh = 2, hlf = 0.4, mlf = 0.4, llf = 0.4, hrf = 0.4, mrf = 0.4, lrf = 0.4, hlb = 0.4, mlb = 0.4, llb = 0.4, hrb = 0.4, mrb = 0.4, lrb = 0.4 }
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 38013
+
+[[weenie.emote.action]]
+type = "TakeItems"
+extent = 1.0
+destination_type = 0
+weenie_class_id = 38013
+stack_size = -1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 87213
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 0.5
+extent = 1.0
+message = "Hey! This is what I need! How did you know? Oh wait, I sent you to get this didn't I?"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 3
+delay = 0.5
+extent = 1.0
+message = "The Jester holds the core in front of himself and begins to move his hands in alternating circles. The core slowly spins between his palms and you see lines of power pulse over it like a burning spider web."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 4
+delay = 0.5
+extent = 1.0
+message = "Here, I need you to take this to a place I heard your people just broke into. Rythy's Private Library may have something he kept the Book of Eibhil in. I need you to get the sphere as close to whatever he kept it in."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 5
+delay = 0.5
+extent = 1.0
+message = "AHahahahahaha! You should see the look on your face! You remind me of a pet Grobbit I had when I was little. Yes you do! Roll over! You can't have a treat if you don't roll over lalala!"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 6
+delay = 0.5
+extent = 1.0
+message = "The Jester stares into the distance with his head cocked to one side listening to something. Then he shakes his head and looks at you again."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 7
+delay = 0.5
+extent = 1.0
+message = "Ooo, what's over there?"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 8
+delay = 0.5
+extent = 1.0
+message = "The core should be able to absorb a small amount of the radiant energy the book gave off during it's stay in Rythy's Book Hole. Return to me if you are successful."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 9
+delay = 0.5
+extent = 1.0
+message = "The Jester smiles and holds his arms out charitably."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 10
+delay = 0.5
+extent = 1.0
+message = "I'll understand if you're captured and tortured, being still kept alive in a state of anguish for the rest of your brief life, and you're unable to bring back my K'nath Core."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 11
+delay = 0.5
+extent = 1.0
+message = "I'm told you may need a seal to access his Library. I remember seeing something like a seal in a tomb's chest south of here."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 12
+delay = 0.5
+extent = 1.0
+message = "Good Luck. Oh, and maybe if your really helpful I'll give you some cake."
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 13
+extent = 1.0
+message = "HasGemKnathCore1"
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 87214
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+destination_type = 0
+weenie_class_id = 87215
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+delay = 0.5
+extent = 1.0
+message = "The Jester takes the core from you and begins to juggle it with a bunch of colorful balls. His dexterity is nothing short of amazing."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 2
+delay = 0.5
+extent = 1.0
+message = "Suddenly he grasps the K'nath Core and stares at it as colorful balls fall to the floor around him."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+delay = 0.5
+extent = 1.0
+message = "The core. You found where the book was kept."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 4
+delay = 0.5
+extent = 1.0
+message = "He closes his eyes breaks out into a fit of giggles before getting himself under control and holding the K'nath Core before him."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 5
+delay = 0.5
+extent = 1.0
+message = "Slowly a peaceful green light spreads through the core, overtaking its malignant red glow. The core's light now reminds you of sunlight seen through a canopy of rustling green leaves."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 6
+delay = 0.5
+extent = 1.0
+message = "For the first time since you met him the Jester looks exhausted."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 7
+delay = 0.5
+extent = 1.0
+message = "I must ask one more favor of you. Take the core to the ancient gardens beneath Rytheran's Tower and gather the final energy emanating from the deep places there. Humans from... Y-chew have been investigating the garden entrance lately, they may be of some help."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 8
+delay = 0.5
+extent = 1.0
+message = "The Jester begins stumbling about and mumbling to himself. He casts a glance over his shoulder at you and spins, somehow seeming to vanish behind himself."
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 87216
+
+[[weenie.emote.action]]
+type = "AwardLevelProportionalXP"
+extent = 1.0
+min_64 = 0
+max_64 = 710250000
+display = false
+percent = 0.3
+
+[[weenie.emote.action]]
+type = "AwardLuminance"
+order = 1
+extent = 1.0
+amount_64 = 15000
+
+[[weenie.emote.action]]
+type = "AddCharacterTitle"
+order = 2
+extent = 1.0
+amount = 582
+
+[[weenie.emote.action]]
+type = "Give"
+order = 4
+extent = 1.0
+destination_type = 0
+weenie_class_id = 38023
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 5
+extent = 1.0
+message = "Rewards"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 6
+delay = 0.5
+extent = 1.0
+message = "The Jester opens his mouth impossibly wide and swallows the core. The shifting green light begins to radiate from his eyes then from behind the teeth of his smile. As he begins to laugh insanely it spreads along his arms to his hands, bursting in green beams of light from his fingertips."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 7
+delay = 0.5
+extent = 1.0
+message = "With a bright flash of light the Jester's laughter subsides and he raises his head. Calmly, almost lovingly, he looks at you with a weary smile on his face."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 8
+delay = 0.5
+extent = 1.0
+message = "Thank you friend. I have forgotten how peaceful it was without the voice of T'thuun in my mind."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 9
+delay = 0.5
+extent = 1.0
+message = "A sparkling green tear falls from the Jester's right eye."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 10
+delay = 0.5
+extent = 1.0
+message = "I must hurry. I'm not sure how long I have before the voices return."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 11
+delay = 0.5
+extent = 1.0
+message = "First I will reward you for the gift you have given me."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 12
+delay = 0.5
+extent = 1.0
+message = "The Jester chuckles kindly and awards you the Title \"Jester's Little Helper.\""
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 13
+delay = 0.5
+extent = 1.0
+message = "The green light fades from the Jester's eyes and he begins to laugh hysterically."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 14
+delay = 0.5
+extent = 1.0
+message = "Now I will tell you as much as I know before it floods my thoughts with its will."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 15
+delay = 0.5
+extent = 1.0
+message = "The Jester produces a book and places a hand over its closed cover. You hear a furious scratching come from the book and you see thin lines of color appear on it's pages ends."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 16
+delay = 0.5
+extent = 1.0
+message = "Take this book. I hope it will answer some of your questions and help prepare your people for what is coming. Take this bookmark as well."
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 17
+extent = 1.0
+message = "JesterFocusesWait"
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 1
+extent = 1.0
+message = "JesterFocusesWait"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "JesterFocusesWait"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "Conversation"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "HasGemKnathCore1"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Couldn't you find Rythy's Library? I need you to place the K'nath Core in whatever Rythy was using to store the Book of Eibhil in."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "The Jester holds out an open hand and closes a finger for every statement."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "Southern Graveyard. Ancient Chest. Seal."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+delay = 1.0
+extent = 1.0
+message = "Sentinel Statue next to Mage Academy Portal."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 4
+delay = 1.0
+extent = 1.0
+message = "Find where the book was kept. This is important! Repeat these words, \"Klatoo Veranda Nec#%@!"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 5
+delay = 1.0
+extent = 1.0
+message = "The rmaining word is difficult to hear as the Jester covers his mouth with his other hand."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 6
+delay = 1.0
+extent = 1.0
+message = "Place core where book was."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 7
+delay = 1.0
+extent = 1.0
+message = "Return core to grateful Jester who will give you some cake."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 8
+delay = 1.0
+extent = 1.0
+message = "The Jester holds his now closed fist to his chest in a salute."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "JesterFocusesWait"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "HasGemKnathCore1"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "HasGemKnathCore1"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "Conversation"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.12
+quest = "Conversation"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "The lalalas are back. They're playing games behind my eyes. Go away! I don't want to do that! I just want to be alone for awhile."
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.24
+quest = "Conversation"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "Have you ever been in a crowded room with so many people talking loudly that you feel the sound close in on your thoughts like a heavy uncomfortable blanket?"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "That's what its like for me all the time."
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.36
+quest = "Conversation"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "Laylana! Where did you go? I think this is where I'm supposed to meet you. Shut up all you lalas! I need to warn her. So close! Just beneath us."
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.48
+quest = "Conversation"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "Old Rythy's a slave to his curiosity. The book has corrupted him and he doesn't even realize it. It wants him to read the spells. If he does, all is lost and I will sing to what remains as it eats its fill."
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.6
+quest = "Conversation"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "The floating tower was where Rytheran cursed me so long ago. He must have moved it here after my imprisonment to perform his experiments on my people."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "He will pay for what he has done."
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.72
+quest = "Conversation"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "Oho! Rythy doesn't know what he's playing with. But I know. I KNOW! AHahahahahaha!"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.84
+quest = "Conversation"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "Why won't you leave me alone? Let me die. Please! Please stop talking! Lalalalalalalalalalala! I can't hear you! LALALA!"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.98
+quest = "Conversation"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "I can't think with all these lalalas in my head. I had an idea that might shut them out, for awhile at least. I believe that one of the mana suckers feeding on the exposed ley line may have the first thing I need."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 0.5
+extent = 1.0
+message = "The ley line is North of here. It's quite dangerous having it exposed like that, be careful."
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.04
+quest = "Rewards"
+
+[[weenie.emote.action]]
+type = "Give"
+delay = 1.0
+extent = 1.0
+destination_type = 0
+weenie_class_id = 37247
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.08
+quest = "Rewards"
+
+[[weenie.emote.action]]
+type = "Give"
+delay = 1.0
+extent = 1.0
+destination_type = 0
+weenie_class_id = 37248
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.12
+quest = "Rewards"
+
+[[weenie.emote.action]]
+type = "Give"
+delay = 1.0
+extent = 1.0
+destination_type = 0
+weenie_class_id = 37249
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.16
+quest = "Rewards"
+
+[[weenie.emote.action]]
+type = "Give"
+delay = 1.0
+extent = 1.0
+destination_type = 0
+weenie_class_id = 37250
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.2
+quest = "Rewards"
+
+[[weenie.emote.action]]
+type = "Give"
+delay = 1.0
+extent = 1.0
+destination_type = 0
+weenie_class_id = 37251
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.24
+quest = "Rewards"
+
+[[weenie.emote.action]]
+type = "Give"
+delay = 1.0
+extent = 1.0
+destination_type = 0
+weenie_class_id = 37252
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.28
+quest = "Rewards"
+
+[[weenie.emote.action]]
+type = "Give"
+delay = 1.0
+extent = 1.0
+destination_type = 0
+weenie_class_id = 37253
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.32
+quest = "Rewards"
+
+[[weenie.emote.action]]
+type = "Give"
+delay = 1.0
+extent = 1.0
+destination_type = 0
+weenie_class_id = 37254
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.36
+quest = "Rewards"
+
+[[weenie.emote.action]]
+type = "Give"
+delay = 1.0
+extent = 1.0
+destination_type = 0
+weenie_class_id = 37255
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.4
+quest = "Rewards"
+
+[[weenie.emote.action]]
+type = "Give"
+delay = 1.0
+extent = 1.0
+destination_type = 0
+weenie_class_id = 37256
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.44
+quest = "Rewards"
+
+[[weenie.emote.action]]
+type = "Give"
+delay = 1.0
+extent = 1.0
+destination_type = 0
+weenie_class_id = 37257
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.48
+quest = "Rewards"
+
+[[weenie.emote.action]]
+type = "Give"
+delay = 1.0
+extent = 1.0
+destination_type = 0
+weenie_class_id = 37258
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.52
+quest = "Rewards"
+
+[[weenie.emote.action]]
+type = "Give"
+delay = 1.0
+extent = 1.0
+destination_type = 0
+weenie_class_id = 37259
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.56
+quest = "Rewards"
+
+[[weenie.emote.action]]
+type = "Give"
+delay = 1.0
+extent = 1.0
+destination_type = 0
+weenie_class_id = 37234
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.6
+quest = "Rewards"
+
+[[weenie.emote.action]]
+type = "Give"
+delay = 1.0
+extent = 1.0
+destination_type = 0
+weenie_class_id = 37235
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.64
+quest = "Rewards"
+
+[[weenie.emote.action]]
+type = "Give"
+delay = 1.0
+extent = 1.0
+destination_type = 0
+weenie_class_id = 37236
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.68
+quest = "Rewards"
+
+[[weenie.emote.action]]
+type = "Give"
+delay = 1.0
+extent = 1.0
+destination_type = 0
+weenie_class_id = 37237
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.72
+quest = "Rewards"
+
+[[weenie.emote.action]]
+type = "Give"
+delay = 1.0
+extent = 1.0
+destination_type = 0
+weenie_class_id = 37238
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.76
+quest = "Rewards"
+
+[[weenie.emote.action]]
+type = "Give"
+delay = 1.0
+extent = 1.0
+destination_type = 0
+weenie_class_id = 37239
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.8
+quest = "Rewards"
+
+[[weenie.emote.action]]
+type = "Give"
+delay = 1.0
+extent = 1.0
+destination_type = 0
+weenie_class_id = 37240
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.84
+quest = "Rewards"
+
+[[weenie.emote.action]]
+type = "Give"
+delay = 1.0
+extent = 1.0
+destination_type = 0
+weenie_class_id = 37241
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.86
+quest = "Rewards"
+
+[[weenie.emote.action]]
+type = "Give"
+delay = 1.0
+extent = 1.0
+destination_type = 0
+weenie_class_id = 37242
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.89
+quest = "Rewards"
+
+[[weenie.emote.action]]
+type = "Give"
+delay = 1.0
+extent = 1.0
+destination_type = 0
+weenie_class_id = 37243
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.92
+quest = "Rewards"
+
+[[weenie.emote.action]]
+type = "Give"
+delay = 1.0
+extent = 1.0
+destination_type = 0
+weenie_class_id = 37244
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.96
+quest = "Rewards"
+
+[[weenie.emote.action]]
+type = "Give"
+delay = 1.0
+extent = 1.0
+destination_type = 0
+weenie_class_id = 37245
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.99
+quest = "Rewards"
+
+[[weenie.emote.action]]
+type = "Give"
+delay = 1.0
+extent = 1.0
+destination_type = 0
+weenie_class_id = 37246
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 37540
+stack_size = 1

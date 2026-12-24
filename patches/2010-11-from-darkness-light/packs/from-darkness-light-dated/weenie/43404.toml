@@ -1,0 +1,1799 @@
+[[weenie]]
+class = 43404
+class_name = "ace43404-kahiri"
+type = "Creature"
+last_modified = "2022-09-20 00:15:08"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/From_Darkness,_Light)" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 14
+PaletteTemplate = 70
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+Level = 425
+PhysicsState = 6292504
+RadarBlipColor = 8
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+
+[weenie.bool]
+Stuck = true
+Attackable = false
+
+[weenie.float]
+DefaultScale = 1.4
+UseRadius = 3.0
+
+[weenie.string]
+Name = "Ka'hiri"
+Template = "Seer of the Dark Falatacot"
+
+[weenie.did]
+Setup = 0x020016A8
+MotionTable = 0x09000017
+SoundTable = 0x20000016
+PaletteBase = 0x040015F0
+ClothingBase = 0x100006BD
+Icon = 0x06002CF5
+
+[weenie.attribute]
+Strength = { init_level = 600 }
+Endurance = { init_level = 400 }
+Quickness = { init_level = 400 }
+Coordination = { init_level = 400 }
+Focus = { init_level = 350 }
+Self = { init_level = 500 }
+
+[weenie.vital]
+MaxHealth = { init_level = 149800, current_level = 150000 }
+MaxStamina = { init_level = 4600, current_level = 5000 }
+MaxMana = { init_level = 500, current_level = 1000 }
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 20630
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+extent = 1.0
+message = "Level_200-999_2"
+min = 200
+max = 999
+stat = 25
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 43522
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 1
+extent = 1.0
+message = "LoyalToKahiri@4"
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 43436
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 1
+extent = 1.0
+message = "LoyalToKahiri@5"
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.085
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000051
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.1
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000052
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+order = 1
+extent = 1.0
+message = "Level_200-999"
+min = 200
+max = 999
+stat = 25
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "OracleLuminanceRewardsAccess_1110"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "LoyalToKahiri"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "LoyalToKahiri"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "LoyalToKahiri"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "LoyalToLiamOfGelid"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "ForfeitSeerLuminance"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "LoyalToShadeOfLadyAdja"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "ForfeitSeerLuminance"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "LoyalToLordTyragar"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "ForfeitSeerLuminance"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "LoyalToKahiri@2"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 0.5
+extent = 1.0
+message = "You have returned to me."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 0.5
+extent = 1.0
+message = "If you wish me to further empower you, simply take one of the tokens here beside me, and give me the one that corresponds to the enhancement you wish."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 0.5
+extent = 1.0
+message = "If all is as it should be, and you are filled with the Luminance necessary to grow, we shall make you stronger."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "OracleLuminanceRewardsAccess_1110@2"
+
+[[weenie.emote.action]]
+type = "TakeItems"
+extent = 1.0
+destination_type = 0
+weenie_class_id = 20630
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 1
+extent = 1.0
+message = "LoyalToKahiri"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 0.5
+extent = 1.0
+message = "I am Ka'hiri, Seer of the Dark Falatacot. I see you, and I see your worth."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+delay = 0.5
+extent = 1.0
+message = "It is time to set your feet upon the Path of the Dark Falatacot. If you are prepared?"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 4
+extent = 1.0
+message = "You feel the Light flood over you, and the Path of the Dark Falatacot opens to you."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 5
+delay = 0.5
+extent = 1.0
+message = "You have chosen well. You may now gain the greater Luminance augmentations that our Path offers, once you meet any requirements the powers may have."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 6
+delay = 0.5
+extent = 1.0
+message = "You may also continue to gain the more basic Luminance augmentations from Nalicana. As the youngest of the Seers, she treats with those upon any Path."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "LoyalToKahiri@3"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 0.5
+extent = 1.0
+message = "You have returned to me."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 0.5
+extent = 1.0
+message = "If you wish me to further empower you, simply take one of the tokens here beside me, and give me the one that corresponds to the enhancement you wish."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 0.5
+extent = 1.0
+message = "If all is as it should be, and you are filled with the Luminance necessary to grow, we shall make you stronger."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "LoyalToKahiri@4"
+
+[[weenie.emote.action]]
+type = "TakeItems"
+extent = 1.0
+destination_type = 0
+weenie_class_id = 43522
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 1
+extent = 1.0
+message = "43522_5"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "LoyalToKahiri@5"
+
+[[weenie.emote.action]]
+type = "TakeItems"
+extent = 1.0
+destination_type = 0
+weenie_class_id = 43436
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 1
+extent = 1.0
+message = "LumAugDamageRatingPreRequisite"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "LoyalToKahiri"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 0.5
+extent = 1.0
+message = "Greetings. I am Ka'hiri, Seer of the Dark Falatacot."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 0.5
+extent = 1.0
+message = "I can smell the touch of the Light upon you. This is good. That touch can give those determined enough to use it great strength."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 0.5
+extent = 1.0
+message = "The Light is what chose me, of all my sisters, to be the Seer of the Dark Falatacot."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+delay = 0.5
+extent = 1.0
+message = "Do you find it strange that one such as myself can still touch the Light, let alone wield it? It is not. The blood of the Empyrean still flows through these long-dead veins. It is the call of blood to which the Light speaks."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 4
+delay = 0.5
+extent = 1.0
+message = "It is by that power that I can set you upon the same Path that I walked, so very long ago, and then use that shared bond to empower you."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 5
+delay = 0.5
+extent = 1.0
+message = "If this is your desire, then give to me one of these new tradenotes of yours. I believe it is called an 'MMD Note', and I will set your feet upon the Path."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "OracleLuminanceRewardsAccess_1110"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 0.5
+extent = 1.0
+message = "I can sense great potential in you.  Potential you have not yet tapped.  Go to the isle of the one called Asheron.  In his castle, you will find Nalicana, the Seer of the Yalain.  She can set you upon the Path of Paths."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "LoyalToLiamOfGelid"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "LoyalToShadeOfLadyAdja"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "LoyalToShadeOfLadyAdja"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "LoyalToLordTyragar"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "LoyalToLordTyragar"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "LoyalToKahiri"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "LoyalToKahiri@2"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "OracleLuminanceRewardsAccess_1110@2"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "OracleLuminanceRewardsAccess_1110@2"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 0.5
+extent = 1.0
+message = "I can sense great potential in you.  Potential you have not yet tapped.  Go to the isle of the one called Asheron.  In his castle, you will find Nalicana, the Seer of the Yalain.  She can set you upon the Path of Paths."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "LoyalToKahiri@3"
+
+[[weenie.emote.action]]
+type = "InqYesNo"
+extent = 1.0
+message = "InqYesNo"
+test_string = "You have already chosen another path. Are you willing to be stripped of the enhancements granted by the Light by all others save Nalicana's gifts?"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "LoyalToKahiri@4"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "Sensing that you do not yet walk the path, %n refuses your gesture."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "LoyalToKahiri@5"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "Sensing that you do not yet walk the path, %n refuses your gesture."
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "Level_200-999"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "OracleLuminanceRewardsAccess_1110"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "Level_200-999_2"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "LoyalToLiamOfGelid"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "InqYesNo"
+
+[[weenie.emote.action]]
+type = "TakeItems"
+extent = 1.0
+destination_type = 0
+weenie_class_id = 20630
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 1
+extent = 1.0
+message = "LoyalToLordTyragar"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 2
+extent = 1.0
+message = "LoyalToShadeOfLadyAdja"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 3
+extent = 1.0
+message = "LoyalToLiamOfGelid"
+
+[[weenie.emote.action]]
+type = "SetIntStat"
+order = 4
+extent = 1.0
+stat = 344
+amount = 0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 5
+extent = 1.0
+message = "Your Seer Auras have been removed."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 6
+extent = 1.0
+message = "Present me with another MMD note as tribute to walk my path."
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 7
+extent = 1.0
+message = "LumAugCritReductionRatingReset"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "LumAugCritReductionRating_6"
+
+[[weenie.emote.action]]
+type = "SetIntStat"
+extent = 1.0
+stat = 336
+amount = 5
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 1
+extent = 1.0
+message = "LumAugDamageReductionRatingReset"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "LumAugDamageReductionRating_6"
+
+[[weenie.emote.action]]
+type = "SetIntStat"
+extent = 1.0
+stat = 334
+amount = 5
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 1
+extent = 1.0
+message = "LumAugDamageRatingReset"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "LumAugDamageRating_6"
+
+[[weenie.emote.action]]
+type = "SetIntStat"
+extent = 1.0
+stat = 333
+amount = 5
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 1
+extent = 1.0
+message = "LumAugCritDamageRatingReset"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "LumAugCritDamageRating_6"
+
+[[weenie.emote.action]]
+type = "SetIntStat"
+extent = 1.0
+stat = 335
+amount = 5
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "LumAugSkilledSpec_5"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You have maxxed out increases to Aura of Specialization."
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "LumAugSkilledSpec_4"
+
+[[weenie.emote.action]]
+type = "InqInt64Stat"
+extent = 1.0
+message = "AvailableLuminance_550000"
+min_64 = 550000
+max_64 = 9223372036854775807
+stat = 6
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "AvailableLuminance_550000"
+
+[[weenie.emote.action]]
+type = "InqYesNo"
+extent = 1.0
+message = "InqYesNo_2"
+test_string = "This is the fifth time you augmented Aura of Specialization. Your cost is 550,000 Luminance. Do you want to continue?"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "InqYesNo_2"
+
+[[weenie.emote.action]]
+type = "SpendLuminance"
+extent = 1.0
+amount_64 = 550000
+
+[[weenie.emote.action]]
+type = "IncrementIntStat"
+order = 1
+extent = 1.0
+stat = 344
+amount = 1
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "Your Aura of Specialization has been augmented the fifth time."
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "LumAugSkilledSpec_3"
+
+[[weenie.emote.action]]
+type = "InqInt64Stat"
+extent = 1.0
+message = "AvailableLuminance_500000"
+min_64 = 500000
+max_64 = 9223372036854775807
+stat = 6
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "AvailableLuminance_500000"
+
+[[weenie.emote.action]]
+type = "InqYesNo"
+extent = 1.0
+message = "InqYesNo_3"
+test_string = "This is the forth time you augmented Aura of Specialization. Your cost is 500,000 Luminance. Do you want to continue?"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "InqYesNo_3"
+
+[[weenie.emote.action]]
+type = "SpendLuminance"
+extent = 1.0
+amount_64 = 500000
+
+[[weenie.emote.action]]
+type = "IncrementIntStat"
+order = 1
+extent = 1.0
+stat = 344
+amount = 1
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "Your Aura of Specialization has been augmented the fourth time."
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "LumAugSkilledSpec_2"
+
+[[weenie.emote.action]]
+type = "InqInt64Stat"
+extent = 1.0
+message = "AvailableLuminance_450000"
+min_64 = 450000
+max_64 = 9223372036854775807
+stat = 6
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "AvailableLuminance_450000"
+
+[[weenie.emote.action]]
+type = "InqYesNo"
+extent = 1.0
+message = "InqYesNo_4"
+test_string = "This is the third time you augmented Aura of Specialization. Your cost is 450,000 Luminance. Do you want to continue?"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "InqYesNo_4"
+
+[[weenie.emote.action]]
+type = "SpendLuminance"
+extent = 1.0
+amount_64 = 450000
+
+[[weenie.emote.action]]
+type = "IncrementIntStat"
+order = 1
+extent = 1.0
+stat = 344
+amount = 1
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "Your Aura of Specialization has been augmented the third time."
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "LumAugSkilledSpec_1"
+
+[[weenie.emote.action]]
+type = "InqInt64Stat"
+extent = 1.0
+message = "AvailableLuminance_400000"
+min_64 = 400000
+max_64 = 9223372036854775807
+stat = 6
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "AvailableLuminance_400000"
+
+[[weenie.emote.action]]
+type = "InqYesNo"
+extent = 1.0
+message = "InqYesNo_5"
+test_string = "This is the second time you augmented Aura of Specialization. Your cost is 400,000 Luminance. Do you want to continue?"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "InqYesNo_5"
+
+[[weenie.emote.action]]
+type = "SpendLuminance"
+extent = 1.0
+amount_64 = 400000
+
+[[weenie.emote.action]]
+type = "IncrementIntStat"
+order = 1
+extent = 1.0
+stat = 344
+amount = 1
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "Your Aura of Specialization has been augmented the second time."
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "LumAugSkilledSpec_0"
+
+[[weenie.emote.action]]
+type = "InqInt64Stat"
+extent = 1.0
+message = "AvailableLuminance_350000"
+min_64 = 350000
+max_64 = 9223372036854775807
+stat = 6
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "AvailableLuminance_350000"
+
+[[weenie.emote.action]]
+type = "InqYesNo"
+extent = 1.0
+message = "InqYesNo_6"
+test_string = "This is the first time you augmented Aura of Specialization. Your cost is 350,000 Luminance. Do you want to continue?"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "InqYesNo_6"
+
+[[weenie.emote.action]]
+type = "SpendLuminance"
+extent = 1.0
+amount_64 = 350000
+
+[[weenie.emote.action]]
+type = "IncrementIntStat"
+order = 1
+extent = 1.0
+stat = 344
+amount = 1
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "Your Aura of Specialization has been augmented the first time."
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "LumAugDamageRating_0-4"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "PreRequisiteFailed"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "LumAugDamageRating_5-5"
+
+[[weenie.emote.action]]
+type = "InqInt64Stat"
+extent = 1.0
+message = "AvailableLuminance_350000_2"
+min_64 = 350000
+max_64 = 9223372036854775807
+stat = 6
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "AvailableLuminance_350000_2"
+
+[[weenie.emote.action]]
+type = "InqYesNo"
+extent = 1.0
+message = "InqYesNo_7"
+test_string = "This is the first time you augmented Aura of Destruction. Your cost is 350,000 Luminance. Do you want to continue?"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "InqYesNo_7"
+
+[[weenie.emote.action]]
+type = "SpendLuminance"
+extent = 1.0
+amount_64 = 350000
+
+[[weenie.emote.action]]
+type = "IncrementIntStat"
+order = 1
+extent = 1.0
+stat = 333
+amount = 1
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "Your Aura of Destruction has been augmented the first time."
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "LumAugDamageRating_6-6"
+
+[[weenie.emote.action]]
+type = "InqInt64Stat"
+extent = 1.0
+message = "AvailableLuminance_400000_2"
+min_64 = 400000
+max_64 = 9223372036854775807
+stat = 6
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "AvailableLuminance_400000_2"
+
+[[weenie.emote.action]]
+type = "InqYesNo"
+extent = 1.0
+message = "InqYesNo_8"
+test_string = "This is the second time you augmented Aura of Destruction. Your cost is 400,000 Luminance. Do you want to continue?"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "InqYesNo_8"
+
+[[weenie.emote.action]]
+type = "SpendLuminance"
+extent = 1.0
+amount_64 = 400000
+
+[[weenie.emote.action]]
+type = "IncrementIntStat"
+order = 1
+extent = 1.0
+stat = 333
+amount = 1
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "Your Aura of Destruction has been augmented the second time."
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "LumAugDamageRating_7-7"
+
+[[weenie.emote.action]]
+type = "InqInt64Stat"
+extent = 1.0
+message = "AvailableLuminance_450000_2"
+min_64 = 450000
+max_64 = 9223372036854775807
+stat = 6
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "AvailableLuminance_450000_2"
+
+[[weenie.emote.action]]
+type = "InqYesNo"
+extent = 1.0
+message = "InqYesNo_9"
+test_string = "This is the third time you augmented Aura of Destruction. Your cost is 450,000 Luminance. Do you want to continue?"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "InqYesNo_9"
+
+[[weenie.emote.action]]
+type = "SpendLuminance"
+extent = 1.0
+amount_64 = 450000
+
+[[weenie.emote.action]]
+type = "IncrementIntStat"
+order = 1
+extent = 1.0
+stat = 333
+amount = 1
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "Your Aura of Destruction has been augmented the third time."
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "LumAugDamageRating_8-8"
+
+[[weenie.emote.action]]
+type = "InqInt64Stat"
+extent = 1.0
+message = "AvailableLuminance_500000_2"
+min_64 = 500000
+max_64 = 9223372036854775807
+stat = 6
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "AvailableLuminance_500000_2"
+
+[[weenie.emote.action]]
+type = "InqYesNo"
+extent = 1.0
+message = "InqYesNo_10"
+test_string = "This is the forth time you augmented Aura of Destruction. Your cost is 500,000 Luminance. Do you want to continue?"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "InqYesNo_10"
+
+[[weenie.emote.action]]
+type = "SpendLuminance"
+extent = 1.0
+amount_64 = 500000
+
+[[weenie.emote.action]]
+type = "IncrementIntStat"
+order = 1
+extent = 1.0
+stat = 333
+amount = 1
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "Your Aura of Destruction has been augmented the fourth time."
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "LumAugDamageRating_9-9"
+
+[[weenie.emote.action]]
+type = "InqInt64Stat"
+extent = 1.0
+message = "AvailableLuminance_550000_2"
+min_64 = 550000
+max_64 = 9223372036854775807
+stat = 6
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "AvailableLuminance_550000_2"
+
+[[weenie.emote.action]]
+type = "InqYesNo"
+extent = 1.0
+message = "InqYesNo_11"
+test_string = "This is the fifth time you augmented Aura of Destruction. Your cost is 550,000 Luminance. Do you want to continue?"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "InqYesNo_11"
+
+[[weenie.emote.action]]
+type = "SpendLuminance"
+extent = 1.0
+amount_64 = 550000
+
+[[weenie.emote.action]]
+type = "IncrementIntStat"
+order = 1
+extent = 1.0
+stat = 333
+amount = 1
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "Your Aura of Destruction has been augmented the fifth time."
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "LumAugDamageRating_10"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You have maxxed out increases to Aura of Destruction."
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "Level_200-999"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "%n looks you over carefully."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 0.5
+extent = 1.0
+message = "Greetings to you, young one.  If you are looking to embrace the Path of the Dark Falatacot, you must first gain in skill, and then be attuned to the Light by the Seer, Nalicana, who resides in Asheron's Castle."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 0.5
+extent = 1.0
+message = "Go now.  When you are ready, perhaps we shall meet again."
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "Level_200-999_2"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "%n looks you over carefully."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 0.5
+extent = 1.0
+message = "Greetings to you, young one.  If you are looking to embrace the Path of the Dark Falatacot, you must first gain in skill, and then be attuned to the Light by the Seer, Nalicana, who resides in Asheron's Castle."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 0.5
+extent = 1.0
+message = "Go now.  When you are ready, perhaps we shall meet again."
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "InqYesNo"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Come back when you are ready to make a decision."
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "LumAugCritReductionRating_6"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "LumAugDamageReductionRatingReset"
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "LumAugDamageReductionRating_6"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "LumAugDamageRatingReset"
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "LumAugDamageRating_6"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "LumAugCritDamageRatingReset"
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "LumAugCritDamageRating_6"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "%n grumbles.."
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "LumAugSkilledSpec_5"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "43522_4"
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "LumAugSkilledSpec_4"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "43522_3"
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "InqYesNo_2"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Come back when you are ready to make a decision."
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "AvailableLuminance_550000"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You do not have enough Luminance."
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "LumAugSkilledSpec_3"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "43522_2"
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "InqYesNo_3"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Come back when you are ready to make a decision."
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "AvailableLuminance_500000"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You do not have enough Luminance."
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "LumAugSkilledSpec_2"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "43522_1"
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "InqYesNo_4"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Come back when you are ready to make a decision."
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "AvailableLuminance_450000"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You do not have enough Luminance."
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "LumAugSkilledSpec_1"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "43522_0"
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "InqYesNo_5"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Come back when you are ready to make a decision."
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "AvailableLuminance_400000"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You do not have enough Luminance."
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "InqYesNo_6"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Come back when you are ready to make a decision."
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "AvailableLuminance_350000"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You do not have enough Luminance."
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "LumAugDamageRating_0-4"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "43436_5"
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "LumAugDamageRating_5-5"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "43436_6"
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "InqYesNo_7"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Come back when you are ready to make a decision."
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "AvailableLuminance_350000_2"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You do not have enough Luminance."
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "LumAugDamageRating_6-6"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "43436_7"
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "InqYesNo_8"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Come back when you are ready to make a decision."
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "AvailableLuminance_400000_2"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You do not have enough Luminance."
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "LumAugDamageRating_7-7"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "43436_8"
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "InqYesNo_9"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Come back when you are ready to make a decision."
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "AvailableLuminance_450000_2"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You do not have enough Luminance."
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "LumAugDamageRating_8-8"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "43436_9"
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "InqYesNo_10"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Come back when you are ready to make a decision."
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "AvailableLuminance_500000_2"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You do not have enough Luminance."
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "LumAugDamageRating_9-9"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "43436_Done"
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "InqYesNo_11"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Come back when you are ready to make a decision."
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "AvailableLuminance_550000_2"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You do not have enough Luminance."
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "LumAugDamageRating_10"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "LumAugDamageRatingPreRequisite"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "LoyalToShadeOfLadyAdja"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "LoyalToShadeOfLadyAdja"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "LoyalToLordTyragar"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "LoyalToLordTyragar"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "LoyalToKahiri"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "LoyalToKahiri@2"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "ForfeitSeerLuminance"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "LoyalToKahiri@3"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "LumAugCritReductionRatingReset"
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+extent = 1.0
+message = "LumAugCritReductionRating_6"
+min = 6
+max = 2147483647
+stat = 336
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "LumAugDamageReductionRatingReset"
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+extent = 1.0
+message = "LumAugDamageReductionRating_6"
+min = 6
+max = 2147483647
+stat = 334
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "LumAugDamageRatingReset"
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+extent = 1.0
+message = "LumAugDamageRating_6"
+min = 6
+max = 2147483647
+stat = 333
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "LumAugCritDamageRatingReset"
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+extent = 1.0
+message = "LumAugCritDamageRating_6"
+min = 6
+max = 2147483647
+stat = 335
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "43522_5"
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+extent = 1.0
+message = "LumAugSkilledSpec_5"
+min = 5
+max = 2147483647
+stat = 344
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "43522_4"
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+extent = 1.0
+message = "LumAugSkilledSpec_4"
+min = 4
+max = 2147483647
+stat = 344
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "43522_3"
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+extent = 1.0
+message = "LumAugSkilledSpec_3"
+min = 3
+max = 2147483647
+stat = 344
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "43522_2"
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+extent = 1.0
+message = "LumAugSkilledSpec_2"
+min = 2
+max = 2147483647
+stat = 344
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "43522_1"
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+extent = 1.0
+message = "LumAugSkilledSpec_1"
+min = 1
+max = 2147483647
+stat = 344
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "43522_0"
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+extent = 1.0
+message = "LumAugSkilledSpec_0"
+min = 0
+max = 2147483647
+stat = 344
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "LumAugDamageRatingPreRequisite"
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+extent = 1.0
+message = "LumAugDamageRating_0-4"
+min = 0
+max = 4
+stat = 333
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "43436_5"
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+extent = 1.0
+message = "LumAugDamageRating_5-5"
+min = 5
+max = 5
+stat = 333
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "43436_6"
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+extent = 1.0
+message = "LumAugDamageRating_6-6"
+min = 6
+max = 6
+stat = 333
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "43436_7"
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+extent = 1.0
+message = "LumAugDamageRating_7-7"
+min = 7
+max = 7
+stat = 333
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "43436_8"
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+extent = 1.0
+message = "LumAugDamageRating_8-8"
+min = 8
+max = 8
+stat = 333
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "43436_9"
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+extent = 1.0
+message = "LumAugDamageRating_9-9"
+min = 9
+max = 9
+stat = 333
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "43436_Done"
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+extent = 1.0
+message = "LumAugDamageRating_10"
+min = 10
+max = 2147483647
+stat = 333
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "PreRequisiteFailed"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Greetings young one. I sense you are not fully schooled in Nalicana's teachings. Return to me after you have studied all she has to offer you."

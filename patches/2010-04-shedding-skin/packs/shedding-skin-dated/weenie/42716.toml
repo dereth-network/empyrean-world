@@ -1,0 +1,344 @@
+[[weenie]]
+class = 42716
+class_name = "ace42716-cyphertheapprentice"
+type = "Creature"
+last_modified = "2021-11-01 00:00:00"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/Shedding_Skin)" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 31
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+Level = 87
+PhysicsState = 6292504
+RadarBlipColor = 8
+Gender = 1
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+HeritageGroup = 1
+
+[weenie.bool]
+Stuck = true
+IgnoreCollisions = true
+ReportCollisions = true
+Ethereal = false
+GravityStatus = true
+Attackable = false
+ReportCollisionsAsEnvironment = true
+AllowEdgeSlide = true
+
+[weenie.float]
+UseRadius = 3.0
+
+[weenie.string]
+Name = "Cypher the Apprentice"
+Template = "Apprentice Alchemist"
+
+[weenie.did]
+Setup = 0x02000001
+MotionTable = 0x09000001
+SoundTable = 0x20000001
+PaletteBase = 0x0400007E
+Icon = 0x06001036
+EyesTexture = 0x05001154
+NoseTexture = 0x05001159
+MouthTexture = 0x050011CF
+EyesPalette = 0x040004AE
+SkinPalette = 0x040002B7
+
+[weenie.attribute]
+Strength = { init_level = 120 }
+Endurance = { init_level = 130 }
+Quickness = { init_level = 120 }
+Coordination = { init_level = 195 }
+Focus = { init_level = 260 }
+Self = { init_level = 260 }
+
+[weenie.vital]
+MaxHealth = { current_level = 65 }
+MaxStamina = { init_level = 10, current_level = 140 }
+MaxMana = { current_level = 260 }
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 5852
+palette = 5
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 42644
+
+[[weenie.emote.action]]
+type = "InqOwnsItems"
+extent = 1.0
+message = "RedAetheriaPowder"
+destination_type = 0
+weenie_class_id = 42644
+stack_size = 10
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+order = 1
+extent = 1.0
+message = "Test_Level"
+min = 75
+max = 999
+stat = 25
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "EFLLCenterManaFieldUsed"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "Cypher marks off your completion of the lower level."
+
+[[weenie.emote.action]]
+type = "InqOwnsItems"
+order = 1
+extent = 1.0
+message = "AlignedManaStone"
+destination_type = 0
+weenie_class_id = 42710
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "EFMLCenterManaFieldUsed"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "Cypher marks off your completion of the middle level."
+
+[[weenie.emote.action]]
+type = "InqOwnsItems"
+order = 1
+extent = 1.0
+message = "AlignedManaStone"
+destination_type = 0
+weenie_class_id = 42710
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "EFULCenterManaFieldUsed"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "Cypher marks off your completion of the upper level."
+
+[[weenie.emote.action]]
+type = "InqOwnsItems"
+order = 1
+extent = 1.0
+message = "AlignedManaStone"
+destination_type = 0
+weenie_class_id = 42710
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "EFLLCenterManaFieldUsed"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "EFMLCenterManaFieldUsed"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "EFMLCenterManaFieldUsed"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "EFULCenterManaFieldUsed"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "EFULCenterManaFieldUsed"
+
+[[weenie.emote.action]]
+type = "InqOwnsItems"
+extent = 1.0
+message = "AlignedManaStone"
+destination_type = 0
+weenie_class_id = 42710
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "RedAetheriaPowder"
+
+[[weenie.emote.action]]
+type = "TakeItems"
+extent = 1.0
+destination_type = 0
+weenie_class_id = 42644
+stack_size = 10
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+delay = 1.0
+extent = 1.0
+destination_type = 0
+weenie_class_id = 38456
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "A stack of ten Aetheria Powder, that must have taken quite a bit of work to gather."
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "Test_Level"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "EFLLCenterManaFieldUsed"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "AlignedManaStone"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You already have what you need to align yourself with Dereth's mana field."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Go to the facility at 46.2S, 71.8W and use the stone if you have not already."
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "Test_Level"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "I am sorry, You are not powerful enough to help us with what is needed at this time."
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "AlignedManaStone"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 0.5
+extent = 1.0
+message = "With our research into the Menhir Mana Fields we've been able to triangulate the source of the altered mana signatures."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 0.5
+extent = 1.0
+message = "This source appears to be the home to an ancient Empyrean facility used to strengthen their connections with the world's mana flow."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 0.5
+extent = 1.0
+message = "Our use of magics without understanding the proper connection to the ley lines and Dereth has left each of our personal mana fields in disarray."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+delay = 0.5
+extent = 1.0
+message = "Research indicates that the only way to access the power of Aetheria, as we believe the ancient Empyreans did, is to align your mana field with that of the world."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 4
+extent = 1.0
+destination_type = 0
+weenie_class_id = 42710
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 5
+delay = 0.5
+extent = 1.0
+message = "This device is used to form a conduit between yourself and certain pure mana fields. Other mana drawing creatures in the area of a mana field will prevent purity."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 6
+delay = 0.5
+extent = 1.0
+message = "Use this modified mana stone when you're in the presence of a cleansed mana field in the facility."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 7
+delay = 0.5
+extent = 1.0
+message = "You will need to align yourself with the mana flow of each floor first and then the central mana field of that floor."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 8
+delay = 0.5
+extent = 1.0
+message = "The entrance of the facility can be located at 46.2S, 71.8W where recent exploration exposed a previously inert portal."

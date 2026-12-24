@@ -1,0 +1,341 @@
+[[weenie]]
+class = 38462
+class_name = "ace38462-gastonshadowbound"
+type = "Creature"
+last_modified = "2022-08-22 03:09:27"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/Ancient_Powers)" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 31
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+Level = 200
+PhysicsState = 6292504
+RadarBlipColor = 8
+Gender = 1
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+HeritageGroup = 4
+
+[weenie.bool]
+Stuck = true
+Attackable = false
+
+[weenie.float]
+UseRadius = 3.0
+
+[weenie.string]
+Name = "Gaston Shadowbound"
+Template = "Vagabond"
+
+[weenie.did]
+Setup = 0x02000001
+MotionTable = 0x09000001
+SoundTable = 0x20000001
+PaletteBase = 0x0400007E
+Icon = 0x06000FF1
+
+[weenie.attribute]
+Strength = { init_level = 240 }
+Endurance = { init_level = 200 }
+Quickness = { init_level = 290 }
+Coordination = { init_level = 290 }
+Focus = { init_level = 250 }
+Self = { init_level = 200 }
+
+[weenie.vital]
+MaxHealth = { init_level = 196, current_level = 296 }
+MaxStamina = { init_level = 196, current_level = 396 }
+MaxMana = { init_level = 196, current_level = 396 }
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 25639
+palette = 93
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 25645
+palette = 93
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 25661
+palette = 93
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 25642
+palette = 93
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 127
+palette = 92
+shade = 0.0909
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 130
+palette = 92
+shade = 0.1
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 20630
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 1
+extent = 1.0
+message = "SocietyResetWait"
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Shhhhh... Not so loud. What do you think I am, a minstrel?"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "If you're talking to me, I guess you're interested in the 'services' I provide for those who wish to sever their ties to the 'Societies' that are so wrapped up in everything these days."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+extent = 1.0
+message = "For a fee, I could possibly be persuaded to go in, remove any records of your involvement, and get you a fresh start in said 'Societies'. Let's call that fee, say, 100 MMD Notes."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 4
+extent = 1.0
+message = "If you're in a Society and want out, or want a fresh start so you can join another one, bring me 100 MMD notes, and I'll see what I can do."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 5
+extent = 1.0
+message = "As a warning though, I won't do this for anyone more than once a month. Too risky to be worth the pay."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "SocietyResetWait"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Scram kid, I already told you I wouldn't do this again so soon."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+extent = 1.0
+message = "You must wait %tqt before attempting this action again."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "SocietyResetWait"
+
+[[weenie.emote.action]]
+type = "InqOwnsItems"
+extent = 1.0
+message = "OwnsItem-20630"
+destination_type = 0
+weenie_class_id = 20630
+stack_size = 100
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "OwnsItem-20630"
+
+[[weenie.emote.action]]
+type = "TakeItems"
+extent = 1.0
+destination_type = 0
+weenie_class_id = 20630
+stack_size = 100
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "SetIntStat"
+order = 1
+extent = 1.0
+stat = 281
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 2
+extent = 1.0
+message = "SocietyMember"
+
+[[weenie.emote.action]]
+type = "SetIntStat"
+order = 3
+extent = 1.0
+stat = 287
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 4
+extent = 1.0
+message = "CelestialHandMember"
+
+[[weenie.emote.action]]
+type = "SetIntStat"
+order = 5
+extent = 1.0
+stat = 288
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 6
+extent = 1.0
+message = "EldrytchWebMember"
+
+[[weenie.emote.action]]
+type = "SetIntStat"
+order = 7
+extent = 1.0
+stat = 289
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 8
+extent = 1.0
+message = "RadiantBloodMember"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 9
+extent = 1.0
+message = "Very well. Consider all of those records gone. Now, we just check you over to make sure there's nothing on you that will give you away..."
+
+[[weenie.emote.action]]
+type = "TakeItems"
+order = 10
+extent = 1.0
+destination_type = 0
+weenie_class_id = 80306
+stack_size = -1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "TakeItems"
+order = 11
+extent = 1.0
+destination_type = 0
+weenie_class_id = 38621
+stack_size = -1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "TakeItems"
+order = 12
+extent = 1.0
+destination_type = 0
+weenie_class_id = 38327
+stack_size = -1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "TakeItems"
+order = 13
+extent = 1.0
+destination_type = 0
+weenie_class_id = 38328
+stack_size = -1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "TakeItems"
+order = 14
+extent = 1.0
+destination_type = 0
+weenie_class_id = 38329
+stack_size = -1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "TakeItems"
+order = 15
+extent = 1.0
+destination_type = 0
+weenie_class_id = 38374
+stack_size = -1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "TakeItems"
+order = 16
+extent = 1.0
+destination_type = 0
+weenie_class_id = 38375
+stack_size = -1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "TakeItems"
+order = 17
+extent = 1.0
+destination_type = 0
+weenie_class_id = 80307
+stack_size = -1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 18
+extent = 1.0
+message = "SocietyResetWait"
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "OwnsItem-20630"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You don't have 100 MMD notes... Come back to me when you do."

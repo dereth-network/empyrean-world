@@ -1,6 +1,13 @@
 # The Iron Coast
 
 The update of November 2002. It went live on 2002-11-12.
+The skill temples count both training and specialization toward a limit of
+50 credits spent on specialized skills.
+
+The [November release notes](https://www.drunkenfell.com/index.php?title=Announcements_-_2002%2F11_-_The_Iron_Coast)
+keep 30 seconds of exclusive looting. A monster corpse now lasts five
+minutes and takes any unclaimed items with it when it decays.
+
 New quests, as the wiki lists them: Harbinger Quest; Attribute and Skill Redistribution; Tusker Tusks.
 New places: Olthoi Arcade Central; Temple of Forgetfulness; Temple of Enlightenment; New Chess Boards.
 

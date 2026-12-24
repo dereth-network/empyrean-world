@@ -1,0 +1,70 @@
+[[weenie]]
+class = 194
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: changed in place; its own page says it changed at this patch and its page gives this number from this patch" }
+
+[weenie.attribute]
+Coordination = { init_level = 60 }
+Endurance = { init_level = 160 }
+Focus = { init_level = 110 }
+Quickness = { init_level = 40 }
+Self = { init_level = 110 }
+Strength = { init_level = 120 }
+
+[weenie.bool]
+Attackable = true
+GravityStatus = true
+
+[weenie.int]
+Level = 40
+XpOverride = 7000
+
+[weenie.vital]
+MaxHealth = { init_level = 70, current_level = 150 }
+MaxMana = { init_level = 200, current_level = 310 }
+MaxStamina = { init_level = 150, current_level = 310 }
+
+[[weenie.emote]]
+category = "Death"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "LocalSignal"
+extent = 1.0
+message = "ColoCritterKilled"
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.075
+style = 0x8000003C
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000051
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 1.0
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 1
+extent = 1.0
+motion = 0x41000014
+
+[[weenie.emote]]
+category = "Generation"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "LocalSignal"
+extent = 1.0
+message = "ColoCritterSpawned"

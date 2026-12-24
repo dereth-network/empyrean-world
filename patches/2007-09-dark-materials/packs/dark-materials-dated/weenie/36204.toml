@@ -1,0 +1,127 @@
+[[weenie]]
+class = 36204
+class_name = "ace36204-hollow"
+type = "Creature"
+last_modified = "2022-01-08 18:29:57"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "by id: class id between classes named in 2007-09-dark-materials" }
+
+[weenie.int]
+ItemType = 16
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+PhysicsState = 6292508
+RadarBlipColor = 3
+ShowableOnRadar = 1
+
+[weenie.bool]
+Stuck = true
+Attackable = false
+AiImmobile = true
+DontTurnOrMoveWhenGiving = true
+NpcLooksLikeObject = true
+
+[weenie.float]
+UseRadius = 2.0
+Translucency = 0.3
+
+[weenie.string]
+Name = "Hollow"
+LongDesc = "A hollow in the wall."
+
+[weenie.did]
+Setup = 0x02001728
+MotionTable = 0x090001D8
+SoundTable = 0x20000014
+Icon = 0x060066C6
+PhysicsEffectTable = 0x340000C6
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 36200
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "HollowsUsed@15"
+min = 15
+max = 2147483647
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "HollowsUsed@15"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+extent = 1.0
+message = "HollowsUsed"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 1
+extent = 1.0
+message = "HarbingerProdigal"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 2
+extent = 1.0
+message = "As you place the Elemental Talisman into the hollow you hear a distant unearthly cry. The wall quakes gelatinously and you are suddenly pulled through its horrible fleshy surface."
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 3
+extent = 1.0
+message = "RandoTeleport"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "HollowsUsed@15"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "Nothing Happens."
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.25
+quest = "RandoTeleport"
+
+[[weenie.emote.action]]
+type = "CastSpellInstant"
+extent = 1.0
+spell_id = 4177
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.5
+quest = "RandoTeleport"
+
+[[weenie.emote.action]]
+type = "CastSpellInstant"
+extent = 1.0
+spell_id = 4178
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.75
+quest = "RandoTeleport"
+
+[[weenie.emote.action]]
+type = "CastSpellInstant"
+extent = 1.0
+spell_id = 4179
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "RandoTeleport"
+
+[[weenie.emote.action]]
+type = "CastSpellInstant"
+extent = 1.0
+spell_id = 4180

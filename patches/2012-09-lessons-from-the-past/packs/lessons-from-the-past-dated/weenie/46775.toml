@@ -1,0 +1,381 @@
+[[weenie]]
+class = 46775
+class_name = "ace46775-kinchou"
+type = "Creature"
+last_modified = "2022-12-04 19:04:52"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/Lessons_from_the_Past)" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 77
+PaletteTemplate = 39
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+Level = 275
+PhysicsState = 6292504
+RadarBlipColor = 8
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+XpOverride = 0
+
+[weenie.bool]
+Stuck = true
+Attackable = false
+
+[weenie.float]
+Shade = 0.333
+ArmorModVsSlash = 1.0
+ArmorModVsPierce = 1.0
+ArmorModVsBludgeon = 1.0
+ArmorModVsCold = 1.0
+ArmorModVsFire = 1.0
+ArmorModVsAcid = 1.0
+ArmorModVsElectric = 1.0
+VisualAwarenessRange = 16.0
+PowerupTime = 1.0
+ChargeSpeed = 1.0
+UseRadius = 3.0
+ResistSlash = 1.0
+ResistPierce = 1.0
+ResistBludgeon = 1.0
+ResistFire = 1.0
+ResistCold = 1.0
+ResistAcid = 1.0
+ResistElectric = 1.0
+AiUseMagicDelay = 3.0
+ObviousRadarRange = 10.0
+AiAcquireHealth = 2.0
+ResistHealthDrain = 1.0
+
+[weenie.string]
+Name = "Kinchou"
+Template = "Recruiter of Souls"
+
+[weenie.did]
+Setup = 0x02001B87
+MotionTable = 0x09000001
+SoundTable = 0x20000001
+CombatTable = 0x30000000
+PaletteBase = 0x0400007E
+ClothingBase = 0x1000083B
+Icon = 0x060016C4
+
+[weenie.attribute]
+Strength = { init_level = 350 }
+Endurance = { init_level = 300 }
+Quickness = { init_level = 380 }
+Coordination = { init_level = 400 }
+Focus = { init_level = 350 }
+Self = { init_level = 290 }
+
+[weenie.vital]
+MaxHealth = { init_level = 17385, current_level = 17410 }
+MaxStamina = { init_level = 9700, current_level = 10000 }
+MaxMana = { init_level = 4710, current_level = 5000 }
+
+[weenie.skill]
+MeleeDefense = { sac = 2, init_level = 132 }
+MissileDefense = { sac = 2, init_level = 149 }
+MagicDefense = { sac = 2, init_level = 170 }
+ManaConversion = { sac = 2, init_level = 149 }
+CreatureEnchantment = { sac = 2, init_level = 149 }
+LifeMagic = { sac = 2, init_level = 149 }
+WarMagic = { sac = 2, init_level = 149 }
+TwoHandedCombat = { sac = 2, init_level = 132 }
+VoidMagic = { sac = 2, init_level = 149 }
+HeavyWeapons = { sac = 2, init_level = 132 }
+LightWeapons = { sac = 2, init_level = 132 }
+FinesseWeapons = { sac = 2, init_level = 132 }
+
+[weenie.body_part]
+Head = { d_type = 4, base_armor = 400, armor_vs_slash = 400, armor_vs_pierce = 400, armor_vs_bludgeon = 400, armor_vs_cold = 400, armor_vs_fire = 400, armor_vs_acid = 400, armor_vs_electric = 400, bh = 1, hlf = 0.33, hrf = 0.33, hlb = 0.33, hrb = 0.33 }
+Chest = { d_type = 4, base_armor = 400, armor_vs_slash = 400, armor_vs_pierce = 400, armor_vs_bludgeon = 400, armor_vs_cold = 400, armor_vs_fire = 400, armor_vs_acid = 400, armor_vs_electric = 400, bh = 2, hlf = 0.44, mlf = 0.17, hrf = 0.44, mrf = 0.17, hlb = 0.44, mlb = 0.17, hrb = 0.44, mrb = 0.17 }
+Abdomen = { d_type = 4, base_armor = 400, armor_vs_slash = 400, armor_vs_pierce = 400, armor_vs_bludgeon = 400, armor_vs_cold = 400, armor_vs_fire = 400, armor_vs_acid = 400, armor_vs_electric = 400, bh = 3, mlf = 0.17, mrf = 0.17, mlb = 0.17, mrb = 0.17 }
+UpperArm = { d_type = 4, base_armor = 400, armor_vs_slash = 400, armor_vs_pierce = 400, armor_vs_bludgeon = 400, armor_vs_cold = 400, armor_vs_fire = 400, armor_vs_acid = 400, armor_vs_electric = 400, bh = 1, hlf = 0.23, mlf = 0.03, hrf = 0.23, mrf = 0.03, hlb = 0.23, mlb = 0.03, hrb = 0.23, mrb = 0.03 }
+LowerArm = { d_type = 4, base_armor = 400, armor_vs_slash = 400, armor_vs_pierce = 400, armor_vs_bludgeon = 400, armor_vs_cold = 400, armor_vs_fire = 400, armor_vs_acid = 400, armor_vs_electric = 400, bh = 2, mlf = 0.3, mrf = 0.3, mlb = 0.3, mrb = 0.3 }
+Hand = { d_type = 4, d_val = 600, d_var = 0.75, base_armor = 400, armor_vs_slash = 400, armor_vs_pierce = 400, armor_vs_bludgeon = 400, armor_vs_cold = 400, armor_vs_fire = 400, armor_vs_acid = 400, armor_vs_electric = 400, bh = 2, mlf = 0.2, mrf = 0.2, mlb = 0.2, mrb = 0.2 }
+UpperLeg = { d_type = 4, base_armor = 400, armor_vs_slash = 400, armor_vs_pierce = 400, armor_vs_bludgeon = 400, armor_vs_cold = 400, armor_vs_fire = 400, armor_vs_acid = 400, armor_vs_electric = 400, bh = 3, mlf = 0.13, llf = 0.18, mrf = 0.13, lrf = 0.18, mlb = 0.13, llb = 0.18, mrb = 0.13, lrb = 0.18 }
+LowerLeg = { d_type = 4, base_armor = 400, armor_vs_slash = 400, armor_vs_pierce = 400, armor_vs_bludgeon = 400, armor_vs_cold = 400, armor_vs_fire = 400, armor_vs_acid = 400, armor_vs_electric = 400, bh = 3, llf = 0.6, lrf = 0.6, llb = 0.6, lrb = 0.6 }
+Foot = { d_type = 4, d_val = 600, d_var = 0.75, base_armor = 400, armor_vs_slash = 400, armor_vs_pierce = 400, armor_vs_bludgeon = 400, armor_vs_cold = 400, armor_vs_fire = 400, armor_vs_acid = 400, armor_vs_electric = 400, bh = 3, llf = 0.22, lrf = 0.22, llb = 0.22, lrb = 0.22 }
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 72625
+
+[[weenie.emote.action]]
+type = "InqOwnsItems"
+extent = 1.0
+message = "OwnsItem-72625"
+destination_type = 0
+weenie_class_id = 72625
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+order = 1
+extent = 1.0
+message = "Level_200-999_4"
+min = 200
+max = 999
+stat = 25
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "NinjaAcademyFinished_0812@1-9999_4"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "Intro"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TanadaSlaughterScrollFinished_0912@7"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You have already completed your task. We have no further need for your services at this time."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TanadaSlaughterScrollStarted_0912"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Do you have any news? If you have found the information I requested, hand it to me."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TanadaSlaughterFinished_0912@15"
+
+[[weenie.emote.action]]
+type = "InqQuestBitsOn"
+extent = 1.0
+message = "LegendaryQuestsB@7"
+amount = 4096
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "NinjaAcademyFinished_0812@1-9999_4"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You wish to join our cause? All new recruits must first prove themselves to Darviss."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "TanadaSlaughterScrollFinished_0912@7"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "TanadaSlaughterScrollStarted_0912"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "TanadaSlaughterScrollStarted_0912"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+extent = 1.0
+message = "TanadaSlaughterScrollStarted_0912"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 1
+extent = 1.0
+message = "TanadaToresenTempleCanEnter"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "Darviss tells me you have great potential. I have my doubts about that, but I have been instructed to enlist you for a mission of great importance."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+extent = 1.0
+message = "Inside of the temple in the distant south near 42.5S, 72.3E you will find the Tanada training their newest recruits. It is here where the Tanada are hiding valuable information we seek."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 4
+extent = 1.0
+message = "Our spies tell us that several Jogensha Shou-Jen are within these walls and carry vital information we must possess."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 5
+extent = 1.0
+message = "A mortal would not be my first choice to bestow such a crucial task, but the decision was not mine to make. We cannot risk an all out war with the Tanada if my kind are discovered raiding a Tanada temple...not yet."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 6
+extent = 1.0
+message = "Do not disappoint us. We do not deal well with failure."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "LegendaryQuestsB@7"
+
+[[weenie.emote.action]]
+type = "SetQuestBitsOn"
+extent = 1.0
+message = "LegendaryQuestsB"
+amount = 4096
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 1
+extent = 1.0
+message = "LegendaryQuestCounter_0913"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "Level_200-999_4"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "CheckPrereq"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "OwnsItem-72625"
+
+[[weenie.emote.action]]
+type = "TakeItems"
+extent = 1.0
+destination_type = 0
+weenie_class_id = 72625
+stack_size = -1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 1
+extent = 1.0
+message = "TanadaSlaughterScrollFinished_0912"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 2
+extent = 1.0
+message = "TanadaSlaughterScrollStarted_0912"
+
+[[weenie.emote.action]]
+type = "AwardNoShareXP"
+order = 3
+extent = 1.0
+amount_64 = 300000000
+hero_xp_64 = 0
+
+[[weenie.emote.action]]
+type = "AwardLuminance"
+order = 4
+extent = 1.0
+amount_64 = 15000
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 5
+extent = 1.0
+message = "Fine work for a mortal. I was sure you would fail and the Tanada would be torturing you as we speak."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 6
+extent = 1.0
+message = "Perhaps Darviss was correct."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 7
+extent = 1.0
+message = "Perhaps he was not."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 8
+extent = 1.0
+message = "Only time will tell."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 9
+extent = 1.0
+message = "Kinchou begins studying the scroll."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 10
+extent = 1.0
+message = "I require nothing further from you. You are dismissed."
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 11
+extent = 1.0
+message = "TanadaSlaughterFinished_0912@15"
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "Level_200-999_4"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You are far too weak to be of use."
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "CheckPrereq"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "NinjaAcademyFinished_0812@1-9999_4"
+min = 1
+max = 9999
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "Intro"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "TanadaSlaughterScrollFinished_0912@7"

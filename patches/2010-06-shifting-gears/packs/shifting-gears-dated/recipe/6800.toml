@@ -1,0 +1,43 @@
+[[recipe]]
+id = 6800
+success_message = "Your integrator forges the piece into gear plating for a Gear Knight."
+fail_message = ""
+success_destroy_source_message = ""
+success_destroy_target_message = ""
+fail_destroy_source_message = ""
+fail_destroy_target_message = ""
+last_modified = "2021-11-01 00:00:00"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "inferred: with the last class it joins, a hand-made pack" }
+
+[[recipe.mod]]
+executes_on_success = true
+unknown_9 = 1
+
+[[recipe.mod.did]]
+stat = 50
+value = 0x06006D70
+enum = 1
+source = 1
+
+[[recipe.mod.int]]
+stat = 324
+value = 6
+enum = 1
+source = 1
+
+[[recipe.mod.string]]
+stat = 14
+value = "This Aetherium core plating installs into the frame of a Gear Knight to strengthen it."
+enum = 1
+source = 1
+
+[[recipe.mod.string]]
+stat = 52
+value = "Core Plating"
+enum = 1
+source = 1
+
+[[recipe.require_int]]
+stat = 324
+enum = 4
+message = "This armor has already been integrated into gear plating."

@@ -1,0 +1,844 @@
+[[weenie]]
+class = 53412
+class_name = "ace53412-fontofenlightenmentandrebirth"
+type = "Creature"
+last_modified = "2021-11-17 16:56:08"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "by id: class id between classes named in 2014-03-spring-2014" }
+
+[weenie.int]
+ItemType = 16
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+PhysicsState = 6292504
+RadarBlipColor = 3
+ShowableOnRadar = 4
+
+[weenie.bool]
+Stuck = true
+Attackable = false
+AiImmobile = true
+DontTurnOrMoveWhenGiving = true
+NpcLooksLikeObject = true
+
+[weenie.float]
+UseRadius = 2.0
+Translucency = 0.99
+
+[weenie.string]
+Name = "Font of Enlightenment and Rebirth"
+
+[weenie.did]
+Setup = 0x020011AA
+MotionTable = 0x090000CB
+SoundTable = 0x20000001
+Icon = 0x06001036
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "EnlightenmentCheck"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "OracleLuminanceRewardsAccess_1110"
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+extent = 1.0
+message = "LumAugAllSkills_10-10"
+min = 10
+max = 10
+stat = 365
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "LoyalToShadeOfLadyAdja"
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+extent = 1.0
+message = "LumAugSkilledSpec_5-5"
+min = 5
+max = 5
+stat = 344
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "LoyalToKahiri"
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+extent = 1.0
+message = "LumAugSkilledSpec_5-5_2"
+min = 5
+max = 5
+stat = 344
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "LoyalToLiamOfGelid"
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+extent = 1.0
+message = "LumAugDamageRating_10-10_2"
+min = 10
+max = 10
+stat = 333
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "LoyalToLordTyragar"
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+extent = 1.0
+message = "LumAugCritReductionRating_10-10"
+min = 10
+max = 10
+stat = 336
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "CelestialHandMember"
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+extent = 1.0
+message = "SocietyRankCelhan_1001-1001"
+min = 1001
+max = 1001
+stat = 287
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "EldrytchWebMember"
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+extent = 1.0
+message = "SocietyRankEldweb_1001-1001"
+min = 1001
+max = 1001
+stat = 288
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "RadiantBloodMember"
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+extent = 1.0
+message = "SocietyRankRadblo_1001-1001"
+min = 1001
+max = 1001
+stat = 289
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "LoyalToShadeOfLadyAdja"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "LoyalToKahiri"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "LoyalToKahiri"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "LoyalToLiamOfGelid"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "LoyalToLiamOfGelid"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "LoyalToLordTyragar"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "LoyalToLordTyragar"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "LumCheckFail"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "OracleLuminanceRewardsAccess_1110"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "LumCheckFail"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "CelestialHandMember"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "EldrytchWebMember"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "EldrytchWebMember"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "RadiantBloodMember"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "RadiantBloodMember"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "SocietyCheckFail"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "Enlightenment_0-4"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "LevelCheck"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "Level_275-275"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "LumCheck"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "LumAugAllSkills_10-10"
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+extent = 1.0
+message = "LumAugSurgeChanceRating_5-5"
+min = 5
+max = 5
+stat = 338
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "LumAugSurgeChanceRating_5-5"
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+extent = 1.0
+message = "LumAugCritDamageRating_5-10"
+min = 5
+max = 10
+stat = 335
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "LumAugCritDamageRating_5-10"
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+extent = 1.0
+message = "LumAugCritReductionRating_5-10"
+min = 5
+max = 10
+stat = 336
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "LumAugCritReductionRating_5-10"
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+extent = 1.0
+message = "LumAugDamageRating_5-10"
+min = 5
+max = 10
+stat = 333
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "LumAugDamageRating_5-10"
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+extent = 1.0
+message = "LumAugDamageReductionRating_5-10"
+min = 5
+max = 10
+stat = 334
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "LumAugDamageReductionRating_5-10"
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+extent = 1.0
+message = "LumAugItemManaUsage_5-5"
+min = 5
+max = 5
+stat = 339
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "LumAugItemManaUsage_5-5"
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+extent = 1.0
+message = "LumAugItemManaGain_5-5"
+min = 5
+max = 5
+stat = 340
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "LumAugItemManaGain_5-5"
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+extent = 1.0
+message = "LumAugHealingRating_5-5"
+min = 5
+max = 5
+stat = 342
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "LumAugHealingRating_5-5"
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+extent = 1.0
+message = "LumAugSkilledCraft_5-5"
+min = 5
+max = 5
+stat = 343
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "LumAugSkilledCraft_5-5"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "LoyalToShadeOfLadyAdja"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "LumAugSkilledSpec_5-5"
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+extent = 1.0
+message = "LumAugDamageReductionRating_10-10"
+min = 10
+max = 10
+stat = 334
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "LumAugDamageReductionRating_10-10"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "SocietyCheck"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "LumAugSkilledSpec_5-5_2"
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+extent = 1.0
+message = "LumAugDamageRating_10-10"
+min = 10
+max = 10
+stat = 333
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "LumAugDamageRating_10-10"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "SocietyCheck"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "LumAugDamageRating_10-10_2"
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+extent = 1.0
+message = "LumAugCritDamageRating_10-10"
+min = 10
+max = 10
+stat = 335
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "LumAugCritDamageRating_10-10"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "SocietyCheck"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "LumAugCritReductionRating_10-10"
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+extent = 1.0
+message = "LumAugDamageReductionRating_10-10_2"
+min = 10
+max = 10
+stat = 334
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "LumAugDamageReductionRating_10-10_2"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "SocietyCheck"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "SocietyRankCelhan_1001-1001"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "PackSpaceCheck"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "SocietyRankEldweb_1001-1001"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "PackSpaceCheck"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "SocietyRankRadblo_1001-1001"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "PackSpaceCheck"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "PackSpace"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "AbleToEnlighten"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "InqYesNo"
+
+[[weenie.emote.action]]
+type = "Enlightenment"
+extent = 1.0
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "Enlightenment_0-4"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You have already reached the highest level of Enlightenment."
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "Level_275-275"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You must have acheived the pinnacle of experience, and be of the 275th circle of experience."
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "LumAugDamageReductionRating_10-10"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "LumCheckFail"
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "LumAugSkilledSpec_5-5"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "LumCheckFail"
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "LumAugDamageRating_10-10"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "LumCheckFail"
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "LumAugSkilledSpec_5-5_2"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "LumCheckFail"
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "LumAugCritDamageRating_10-10"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "LumCheckFail"
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "LumAugDamageRating_10-10_2"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "LumCheckFail"
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "LumAugDamageReductionRating_10-10_2"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "LumCheckFail"
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "LumAugCritReductionRating_10-10"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "LumCheckFail"
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "LumAugSkilledCraft_5-5"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "LumCheckFail"
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "LumAugHealingRating_5-5"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "LumCheckFail"
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "LumAugItemManaGain_5-5"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "LumCheckFail"
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "LumAugItemManaUsage_5-5"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "LumCheckFail"
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "LumAugDamageReductionRating_5-10"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "LumCheckFail"
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "LumAugDamageRating_5-10"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "LumCheckFail"
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "LumAugCritReductionRating_5-10"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "LumCheckFail"
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "LumAugCritDamageRating_5-10"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "LumCheckFail"
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "LumAugSurgeChanceRating_5-5"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "LumCheckFail"
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "LumAugAllSkills_10-10"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "LumCheckFail"
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "SocietyRankCelhan_1001-1001"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "SocietyCheckFail"
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "SocietyRankEldweb_1001-1001"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "SocietyCheckFail"
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "SocietyRankRadblo_1001-1001"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "SocietyCheckFail"
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "PackSpace"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You must have at least 25 spaces free in your main pack."
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "EnlightenmentCheck"
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+extent = 1.0
+message = "Enlightenment_0-4"
+min = 0
+max = 4
+stat = 390
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "LevelCheck"
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+extent = 1.0
+message = "Level_275-275"
+min = 275
+max = 275
+stat = 25
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "LumCheck"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "OracleLuminanceRewardsAccess_1110"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "LumCheckFail"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You must have learned all there is of Luminance, being one who has trained in all of the Luminance Auras, to their maximum capacity."
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "SocietyCheck"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "CelestialHandMember"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "SocietyCheckFail"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You must be a Master of one of the Societies of Dereth."
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "PackSpaceCheck"
+
+[[weenie.emote.action]]
+type = "InqPackSpace"
+extent = 1.0
+message = "PackSpace"
+amount = 25
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "AbleToEnlighten"
+
+[[weenie.emote.action]]
+type = "InqYesNo"
+extent = 1.0
+message = "InqYesNo"
+test_string = "Would you like to become enlightened and revert your mortal form to its most basic form?"

@@ -1,0 +1,454 @@
+[[weenie]]
+class = 41986
+class_name = "ace41986-guardianofmhoire"
+type = "Creature"
+last_modified = "2022-12-04 19:04:52"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "by id: class id between classes named in 2009-12-gaining-ground" }
+
+[weenie.int]
+ItemType = 16
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+PhysicsState = 2098200
+RadarBlipColor = 8
+ShowableOnRadar = 4
+
+[weenie.bool]
+Stuck = true
+Attackable = false
+AiImmobile = true
+DontTurnOrMoveWhenGiving = true
+NpcLooksLikeObject = true
+
+[weenie.float]
+DefaultScale = 1.2
+
+[weenie.string]
+Name = "Guardian of Mhoire"
+
+[weenie.did]
+Setup = 0x0200101A
+MotionTable = 0x090001CC
+SoundTable = 0x200000A8
+ClothingBase = 0x10000728
+Icon = 0x0600304D
+PhysicsEffectTable = 0x340000A9
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "mhoireSWpass"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "mhoireSWpass"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "Defender, you have succeeded in the Test of the Southwest Tower."
+
+[[weenie.emote.action]]
+type = "LocalSignal"
+order = 1
+extent = 1.0
+message = "openportal"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "CleansingTheThroneStart_1209"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "CheckStatus"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "mhoireSWcounter@8-8"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "The Sword of Virtue is pure. You have succeeded in the Test of Virtue."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+extent = 1.0
+message = "The Brand of Mhoire burns with blue flame."
+
+[[weenie.emote.action]]
+type = "TakeItems"
+order = 2
+extent = 1.0
+destination_type = 0
+weenie_class_id = 72204
+stack_size = -1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 3
+extent = 1.0
+message = "mhoireSWcounter"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 4
+extent = 1.0
+message = "mhoireSWportalflag"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 5
+extent = 1.0
+message = "mhoireSWpass"
+
+[[weenie.emote.action]]
+type = "AddCharacterTitle"
+order = 6
+extent = 1.0
+amount = 693
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 7
+extent = 1.0
+message = "You have been granted the title Knight of the Southwest Tower!"
+
+[[weenie.emote.action]]
+type = "LocalSignal"
+order = 8
+extent = 1.0
+message = "openportal"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "mhoireSWpass"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "CleansingTheThroneStart_1209"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "CleansingTheThroneStart_1209"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "The guardian remains inert."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "mhoireSWcounter@8-8"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "The sword is not yet pure."
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "OwnsItem-72204"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "mhoireSWcounter@8-8"
+min = 8
+max = 8
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "InqYesNo"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You have five minutes before the sword turns to dust."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Burn the corruption from the sword until it is pure and return it to me."
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 2
+extent = 1.0
+message = "mhoireSWcounter"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 3
+extent = 1.0
+message = "mhoireSWflame1"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 4
+extent = 1.0
+message = "mhoireSWflame2"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 5
+extent = 1.0
+message = "mhoireSWflame3"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 6
+extent = 1.0
+message = "mhoireSWflame4"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 7
+extent = 1.0
+message = "mhoireSWflame5"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 8
+extent = 1.0
+message = "mhoireSWflame6"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 9
+extent = 1.0
+message = "mhoireSWflame7"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 10
+extent = 1.0
+message = "mhoireSWflame8"
+
+[[weenie.emote.action]]
+type = "Give"
+order = 11
+extent = 1.0
+destination_type = 0
+weenie_class_id = 72204
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 12
+extent = 1.0
+message = "PickFlame"
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "OwnsItem-72204"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "As you disturb the statue its eyes burn with flame. It's voice whispers in your head."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "As Lord Cynreft Mhoire looked for eight virtues in his knights, so will you seek purity in the flames of those virtues."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "To pass this test, you must purify the Sword of Virtue eight times before the sword crumbles to dust."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+extent = 1.0
+message = "The sword must be purified only in the flames specified by the test. It will bear no flame out of order."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 4
+extent = 1.0
+message = "As you purify the sword in each flame, you will hear the name of a virtue where you must bring the sword next."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 5
+extent = 1.0
+message = "Bring the purified sword back to me before it crumbles in five minutes."
+
+[[weenie.emote.action]]
+type = "InqYesNo"
+order = 6
+extent = 1.0
+message = "InqYesNo"
+test_string = "Are you prepared to receive the Sword of Virtue and begin the 5 minutes for the test?"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "CheckStatus"
+
+[[weenie.emote.action]]
+type = "InqOwnsItems"
+extent = 1.0
+message = "OwnsItem-72204"
+destination_type = 0
+weenie_class_id = 72204
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.125
+quest = "PickFlame"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "Purify the Sword of Virtue in the Flames of Patience."
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 1
+extent = 1.0
+message = "mhoireSWflame1"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.25
+quest = "PickFlame"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "Purify the Sword of Virtue in the Flames of Honesty."
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 1
+extent = 1.0
+message = "mhoireSWflame2"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.375
+quest = "PickFlame"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "Purify the Sword of Virtue in the Flames of Charity."
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 1
+extent = 1.0
+message = "mhoireSWflame3"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.5
+quest = "PickFlame"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "Purify the Sword of Virtue in the Flames of Temperance."
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 1
+extent = 1.0
+message = "mhoireSWflame4"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.625
+quest = "PickFlame"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "Purify the Sword of Virtue in the Flames of Honor."
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 1
+extent = 1.0
+message = "mhoireSWflame5"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.75
+quest = "PickFlame"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "Purify the Sword of Virtue in the Flames of Loyalty."
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 1
+extent = 1.0
+message = "mhoireSWflame6"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.875
+quest = "PickFlame"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "Purify the Sword of Virtue in the Flames of Courage."
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 1
+extent = 1.0
+message = "mhoireSWflame7"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "PickFlame"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "Purify the Sword of Virtue in the Flames of Humility."
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 1
+extent = 1.0
+message = "mhoireSWflame8"

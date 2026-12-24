@@ -1,0 +1,135 @@
+[[weenie]]
+class = 45711
+class_name = "ace45711-ember"
+type = "Creature"
+last_modified = "2024-05-26 19:09:10"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "by id: class id between classes named in 2012-04-retributions" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 38
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 1
+Level = 28
+Tolerance = 1
+PhysicsState = 6292504
+RadarBlipColor = 8
+PlayerKillerStatus = 16
+
+[weenie.bool]
+Stuck = true
+AiUsesMana = false
+ReportCollisions = true
+Ethereal = true
+Attackable = false
+ReportCollisionsAsEnvironment = true
+AllowEdgeSlide = true
+AiImmobile = true
+
+[weenie.float]
+DefaultScale = 0.5
+UseRadius = 3.0
+
+[weenie.string]
+Name = "Ember"
+
+[weenie.did]
+Setup = 0x020006A3
+MotionTable = 0x0900008F
+SoundTable = 0x20000056
+Icon = 0x06001B42
+
+[weenie.attribute]
+Strength = { init_level = 90 }
+Endurance = { init_level = 100 }
+Quickness = { init_level = 75 }
+Coordination = { init_level = 120 }
+Focus = { init_level = 140 }
+Self = { init_level = 130 }
+
+[weenie.vital]
+MaxHealth = { init_level = 10, current_level = 60 }
+MaxStamina = { init_level = 10, current_level = 110 }
+MaxMana = { init_level = 10, current_level = 140 }
+
+[weenie.skill]
+CreatureEnchantment = { sac = 3, init_level = 999 }
+ItemEnchantment = { sac = 3, init_level = 999 }
+LifeMagic = { sac = 3, init_level = 999 }
+WarMagic = { sac = 3, init_level = 999 }
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 1.0
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "PickDelay"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.2
+quest = "PickDelay"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "CastSpell"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.4
+quest = "PickDelay"
+
+[[weenie.emote.action]]
+type = "Goto"
+delay = 5.0
+extent = 1.0
+message = "CastSpell"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.6
+quest = "PickDelay"
+
+[[weenie.emote.action]]
+type = "Goto"
+delay = 10.0
+extent = 1.0
+message = "CastSpell"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.8
+quest = "PickDelay"
+
+[[weenie.emote.action]]
+type = "Goto"
+delay = 15.0
+extent = 1.0
+message = "CastSpell"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "PickDelay"
+
+[[weenie.emote.action]]
+type = "Goto"
+delay = 20.0
+extent = 1.0
+message = "CastSpell"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "CastSpell"
+
+[[weenie.emote.action]]
+type = "CastSpellInstant"
+extent = 1.0
+spell_id = 3948

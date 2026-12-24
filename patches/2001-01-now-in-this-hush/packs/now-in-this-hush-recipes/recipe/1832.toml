@@ -1,0 +1,52 @@
+[[recipe]]
+id = 1832
+success_message = "You attach the Bandit Hilt to the Acid Yaoji."
+fail_message = "You fail."
+success_destroy_source_chance = 1.0
+success_destroy_source_amount = 1
+fail_destroy_source_chance = 1.0
+fail_destroy_source_amount = 1
+prov = { from = "source", source = "ACE-World-16PY", revision = "v0.8.8", note = "inferred: the first month with its tool, target and product; it can have come later" }
+
+[[recipe.mod]]
+executes_on_success = true
+
+[[recipe.mod.int]]
+stat = 47
+value = 166
+enum = 1
+source = 1
+
+[[recipe.mod.int]]
+stat = 33
+value = 1
+enum = 1
+source = 1
+
+[[recipe.mod.int]]
+stat = 114
+value = 1
+enum = 1
+source = 1
+
+[[recipe.mod.int]]
+stat = 19
+enum = 1
+source = 1
+
+[[recipe.mod.string]]
+stat = 1
+value = "Acid Bandit Yaoji"
+enum = 1
+source = 1
+
+[[recipe.require_int]]
+stat = 171
+enum = 4
+message = "You can't hilt a weapon that has been tinkered."
+
+[[recipe.require_int]]
+stat = 47
+value = 32
+enum = 3
+message = "This weapon has already been hilted!"

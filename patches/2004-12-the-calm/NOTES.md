@@ -9,3 +9,7 @@ The patch notes themselves are the original game's text, so they are linked here
 - [The wiki's page for The Calm](https://wiki.dereth.network/wiki/The_Calm)
 - [Announcements](https://wiki.dereth.network/wiki/Announcements_-_2004/12_-_The_Calm)
 - [Release notes](https://wiki.dereth.network/wiki/Announcements_-_2004/12_-_The_Calm#Release_Notes)
+
+## The gambling dens
+
+The dens move from the open air into houses by Holtburg, Shoushi and Yaraq. The month's files take the old tables away.

@@ -1,0 +1,112 @@
+[[weenie]]
+class = 87212
+class_name = "ace87212-masterslectern"
+type = "Creature"
+last_modified = "2022-08-22 03:09:27"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "inferred: stands only in dungeon 00D8, whose dated classes are of this patch" }
+
+[weenie.int]
+ItemType = 16
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+MaxGeneratedObjects = 4
+InitGeneratedObjects = 0
+PhysicsState = 1040
+RadarBlipColor = 8
+ShowableOnRadar = 4
+
+[weenie.bool]
+Stuck = true
+AllowGive = true
+Ethereal = false
+Attackable = false
+AiImmobile = true
+DontTurnOrMoveWhenGiving = true
+NpcLooksLikeObject = true
+
+[weenie.float]
+GeneratorRadius = 6.0
+UseRadius = 3.0
+
+[weenie.string]
+Name = "Master's Lectern"
+
+[weenie.did]
+Setup = 0x02000969
+MotionTable = 0x0900019B
+SoundTable = 0x20000001
+Icon = 0x0600134F
+
+[weenie.skill]
+CreatureEnchantment = { sac = 3, init_level = 700 }
+LifeMagic = { sac = 3, init_level = 700 }
+WarMagic = { sac = 3, init_level = 700 }
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "The lectern pulses with a malign intelligence as you touch it, and it almost feels like it is examining you... Suddenly, a discordant shriek echoes in your mind, and the pedestal makes its displeasure known."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "Thief! Impostor! Master has already removed the Book of Eibhil!"
+
+[[weenie.emote.action]]
+type = "Generate"
+order = 2
+delay = 1.0
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "CastSpell"
+order = 3
+extent = 1.0
+spell_id = 3915
+
+[[weenie.generator]]
+probability = -1.0
+weenie_class_id = 37179
+delay = 3.0
+init_create = 2
+max_create = 2
+when_create = 1
+where_create = 2
+stack_size = -1
+palette_id = 0
+shade = 0.0
+obj_cell_id = 0x00000000
+origin_x = 0.0
+origin_y = 0.0
+origin_z = 0.0
+angles_w = 1.0
+angles_x = 0.0
+angles_y = 0.0
+angles_z = 0.0
+
+[[weenie.generator]]
+probability = -1.0
+weenie_class_id = 37180
+delay = 3.0
+init_create = 2
+max_create = 2
+when_create = 1
+where_create = 2
+stack_size = -1
+palette_id = 0
+shade = 0.0
+obj_cell_id = 0x00000000
+origin_x = 0.0
+origin_y = 0.0
+origin_z = 0.0
+angles_w = 1.0
+angles_x = 0.0
+angles_y = 0.0
+angles_z = 0.0

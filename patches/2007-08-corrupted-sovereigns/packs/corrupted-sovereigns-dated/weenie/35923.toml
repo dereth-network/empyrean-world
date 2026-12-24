@@ -1,0 +1,90 @@
+[[weenie]]
+class = 35923
+class_name = "ace35923-dirtpile"
+type = "Creature"
+last_modified = "2022-08-22 03:09:27"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "by id: class id between classes named in 2007-08-corrupted-sovereigns" }
+
+[weenie.int]
+ItemType = 16
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+PhysicsState = 4195348
+RadarBlipColor = 8
+ShowableOnRadar = 4
+Lifespan = 30
+
+[weenie.bool]
+Stuck = true
+Attackable = false
+AiImmobile = true
+DontTurnOrMoveWhenGiving = true
+NpcLooksLikeObject = true
+
+[weenie.float]
+DefaultScale = 0.7
+UseRadius = 3.0
+
+[weenie.string]
+Name = "Dirt Pile"
+
+[weenie.did]
+Setup = 0x02000D4F
+MotionTable = 0x0900019B
+SoundTable = 0x20000001
+Icon = 0x06001066
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "AmeliaToysInProgress"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "AmeliaToysInProgress"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You dig through the turned dirt."
+
+[[weenie.emote.action]]
+type = "InqQuestBitsOn"
+order = 1
+extent = 1.0
+message = "AmeliaToysFound"
+amount = 1
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "AmeliaToysFound"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You find a strange ghostly toy!"
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 35917
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "SetQuestBitsOn"
+order = 2
+extent = 1.0
+message = "AmeliaToysFound"
+amount = 1

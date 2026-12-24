@@ -1,0 +1,267 @@
+[[weenie]]
+class = 46018
+class_name = "ace46018-royalguard"
+type = "Creature"
+last_modified = "2024-05-26 19:09:10"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: by its own page; rewards as its month had them, inferred from the quest pages" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 31
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+Level = 275
+PhysicsState = 6292504
+RadarBlipColor = 8
+Gender = 2
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+HeritageGroup = 4
+DamageRating = 5
+
+[weenie.bool]
+Stuck = true
+Attackable = false
+
+[weenie.float]
+UseRadius = 3.0
+
+[weenie.string]
+Name = "Royal Guard"
+Template = "Void Lord Hunter"
+
+[weenie.did]
+Setup = 0x0200004E
+MotionTable = 0x09000001
+SoundTable = 0x20000002
+PaletteBase = 0x0400007E
+Icon = 0x06001036
+
+[weenie.attribute]
+Strength = { init_level = 290 }
+Endurance = { init_level = 260 }
+Quickness = { init_level = 290 }
+Coordination = { init_level = 290 }
+Focus = { init_level = 200 }
+Self = { init_level = 200 }
+
+[weenie.vital]
+MaxHealth = { init_level = 196, current_level = 326 }
+MaxStamina = { init_level = 196, current_level = 456 }
+MaxMana = { init_level = 196, current_level = 396 }
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 2
+extent = 1.0
+message = "KillTaskTouTouKnightsCompleted0812@2"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "KillTaskTouTouKnightsCompleted0812@2"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Come back tomorrow and we will plan another attack."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "For now, the Void Lords have withdrawn, and we do not wish to press them into more drastic actions."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "KillTaskTouTouKnights0812@KillTaskInProgress"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "KillTaskTouTouKnights0812@KillTaskCompleted"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "KillTaskTouTouKnights0812@KillTaskCompleted"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Well done! That should help me sleep at night."
+
+[[weenie.emote.action]]
+type = "AwardLevelProportionalXP"
+order = 1
+extent = 1.0
+min_64 = 1
+max_64 = 80000000
+display = false
+percent = 0.1
+
+[[weenie.emote.action]]
+type = "AwardLuminance"
+order = 2
+extent = 1.0
+amount_64 = 2500
+
+[[weenie.emote.action]]
+type = "Give"
+order = 9
+extent = 1.0
+destination_type = 0
+weenie_class_id = 20630
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 10
+extent = 1.0
+message = "KillTaskTouTouKnightsCompleted0812"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 11
+extent = 1.0
+message = "KillTaskTouTouKnights0812"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "KillTaskTouTouKnightsCompleted0812@2"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "KillTaskTouTouKnights0812@KillTaskInProgress"
+min = 1
+max = 2147483647
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "KillTaskTouTouKnights0812@KillTaskCompleted"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You've killed %tqc out of %tqm Void Lords."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "Once you've killed 15 Void Lords, I will reward you. Keep up the good work."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "KillTaskTouTouKnights0812@KillTaskInProgress"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "I have made it my mission to rid the land of those shadowy nightmares."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "Kill 15 Void Lords and I will reward you for your efforts."
+
+[[weenie.emote.action]]
+type = "SetQuestCompletions"
+order = 2
+extent = 1.0
+message = "KillTaskTouTouKnights0812"
+amount = 0
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 42717
+stack_size = 1
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 24611
+stack_size = 1
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 130
+palette = 14
+shade = 0.5
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 127
+palette = 14
+shade = 0.4909
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 21150
+palette = 93
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 21151
+palette = 93
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 21152
+palette = 93
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 21153
+palette = 93
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 21154
+palette = 93
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 21155
+palette = 93
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 21156
+palette = 93
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 21157
+palette = 93
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 21159
+palette = 93

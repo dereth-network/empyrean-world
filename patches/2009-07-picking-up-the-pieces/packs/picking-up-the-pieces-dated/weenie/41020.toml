@@ -1,0 +1,44 @@
+[[weenie]]
+class = 41020
+class_name = "ace41020-door"
+type = "Door"
+last_modified = "2023-03-23 00:00:00"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "by id: class id between classes named in 2009-07-picking-up-the-pieces" }
+
+[weenie.int]
+ItemType = 128
+ItemUseable = 1
+Value = 0
+PhysicsState = 24
+HearLocalSignals = 1
+HearLocalSignalsRadius = 10
+
+[weenie.bool]
+Stuck = true
+Open = false
+UiHidden = true
+DefaultOpen = false
+
+[weenie.float]
+ResetInterval = 5400.0
+UseRadius = 2.0
+
+[weenie.string]
+Name = "Door"
+Use = "This door cannot be activated from here."
+
+[weenie.did]
+Setup = 0x020018CC
+MotionTable = 0x090001F9
+SoundTable = 0x200000D2
+Icon = 0x06001317
+PhysicsEffectTable = 0x3400002B
+
+[[weenie.emote]]
+category = "ReceiveLocalSignal"
+probability = 1.0
+quest = "CloseDoor"
+
+[[weenie.emote.action]]
+type = "CloseMe"
+extent = 1.0

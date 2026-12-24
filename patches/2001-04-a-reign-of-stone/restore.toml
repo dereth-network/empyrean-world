@@ -3,13 +3,20 @@
 # regenerate it, never edit by hand.
 #
 # Portal: no capture of 2001-04's own; the month before's, with what 2001-06's adds.
+# The spells this month's rows name come from the next table.
 # Cell: no capture of 2001-04's own; the month before's, with what 2001-06's adds.
+# Buildings and dungeons this month's rows stand in, from the first capture that has them.
+# Land this month had by the wiki's pages, from the first capture that shows it.
 
 [portal]
 base = 2112
 steps = [
   { whole = "portal-2001-03-26", removes = true },
   { adds = "portal-2001-07-05" },
+  { take_spells = [
+    2382, 2383, 2384, 2385, 2386, 2387, 2388, 2389, 2390, 2391, 2392, 2393, 2394, 2395, 2396, 2397,
+    2398, 2399, 2400, 2401,
+  ], from = "portal-2001-07-05" },
 ]
 
 [cell]
@@ -17,4 +24,13 @@ base = 1593
 steps = [
   { whole = "cell-2001-03-26", removes = true },
   { adds = "cell-2001-07-05" },
+  { landblocks = [
+    0x0299, 0x029A, 0x029B, 0x029C, 0x884F, 0x8850, 0x9EB4, 0x9EB5, 0xA21E, 0xBD59,
+    0xBD5A,
+  ], from = "cell-2001-09-12" },
+  { records = [0x9FB4FFFF, 0x9FB5FFFF], from = "cell-2001-09-12" },
+  { landblocks = [
+    0x8091, 0x8191, 0xA82A, 0xBC9D, 0xE84D, 0xE94C, 0xE94D,
+  ], from = "cell-2001-09-12" },
+  { records = [0xE84CFFFF], from = "cell-2001-09-12" },
 ]

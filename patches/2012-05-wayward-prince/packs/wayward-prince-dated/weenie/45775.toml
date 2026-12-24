@@ -1,0 +1,278 @@
+[[weenie]]
+class = 45775
+class_name = "ace45775-apparitionofboreleanstrathelar"
+type = "Creature"
+last_modified = "2023-05-15 03:25:02"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/Wayward_Prince)" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 31
+PaletteTemplate = 39
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 1
+Level = 217
+PhysicsState = 6292504
+RadarBlipColor = 8
+Gender = 1
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+HeritageGroup = 1
+HearLocalSignals = 1
+HearLocalSignalsRadius = 20
+
+[weenie.bool]
+Stuck = true
+Attackable = false
+
+[weenie.float]
+UseRadius = 3.0
+
+[weenie.string]
+Name = "Apparition of Borelean Strathelar"
+Template = "Prince of New Aluvia"
+
+[weenie.did]
+Setup = 0x02000001
+MotionTable = 0x09000001
+SoundTable = 0x20000001
+PaletteBase = 0x0400007E
+ClothingBase = 0x100007A1
+Icon = 0x06001036
+EyesTexture = 0x05001130
+NoseTexture = 0x05001173
+MouthTexture = 0x050011D1
+HairPalette = 0x04001FB3
+EyesPalette = 0x040004B0
+SkinPalette = 0x040002B7
+
+[weenie.iid]
+ActivationTarget = 0x7594E013
+
+[weenie.attribute]
+Strength = { init_level = 290 }
+Endurance = { init_level = 200 }
+Quickness = { init_level = 290 }
+Coordination = { init_level = 290 }
+Focus = { init_level = 240 }
+Self = { init_level = 200 }
+
+[weenie.vital]
+MaxHealth = { init_level = 196, current_level = 296 }
+MaxStamina = { init_level = 196, current_level = 396 }
+MaxMana = { init_level = 196, current_level = 396 }
+
+[[weenie.emote]]
+category = "ReceiveLocalSignal"
+probability = 1.0
+quest = "StartScene"
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x13000092
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 1
+delay = 3.0
+extent = 1.0
+motion = 0x13000083
+
+[[weenie.emote.action]]
+type = "Say"
+order = 2
+delay = 1.0
+message = "So many have answered the call, so many have come. With so many volunteers, the cost to each should be small. This will work."
+
+[[weenie.emote.action]]
+type = "LocalBroadcast"
+order = 3
+delay = 2.0
+extent = 1.0
+message = "A seductive female voice echoes in your mind, \"Yes, my love. Each will only have to offer a small shard of their spirit into the ritual itself.\""
+
+[[weenie.emote.action]]
+type = "Say"
+order = 4
+delay = 2.0
+message = "All have sworn to you, by blood and spirit, as you asked. Let's do this."
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 5
+extent = 1.0
+motion = 0x430000EB
+
+[[weenie.emote.action]]
+type = "LocalBroadcast"
+order = 6
+delay = 2.0
+extent = 1.0
+message = "The Book begins to glow more brightly, and a chant fills your mind, seeming to echo off the walls."
+
+[[weenie.emote.action]]
+type = "LocalBroadcast"
+order = 7
+delay = 2.0
+extent = 1.0
+message = "After a moment, a red light begins to slowly emanate from Hoshino Kei's body. As the light slowly grows in intensity, the chanting grows louder, and voices seem to join in, until it seems an entire chorus is calling her back."
+
+[[weenie.emote.action]]
+type = "Say"
+order = 8
+delay = 2.0
+message = "Rise, My love! Come back to me!"
+
+[[weenie.emote.action]]
+type = "LocalSignal"
+order = 9
+delay = 1.0
+extent = 1.0
+message = "spawnhoshino"
+
+[[weenie.emote.action]]
+type = "LocalBroadcast"
+order = 10
+delay = 1.0
+extent = 1.0
+message = "With a loud crack, a new body forms over the old."
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 11
+delay = 2.0
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "LocalSignal"
+order = 12
+delay = 1.0
+extent = 1.0
+message = "hoshinotalk1"
+
+[[weenie.emote]]
+category = "ReceiveLocalSignal"
+probability = 1.0
+quest = "princereply1"
+
+[[weenie.emote.action]]
+type = "Say"
+delay = 2.0
+message = "My love? Is that you?"
+
+[[weenie.emote.action]]
+type = "LocalSignal"
+order = 1
+delay = 2.0
+extent = 1.0
+message = "hoshinotalk2"
+
+[[weenie.emote]]
+category = "ReceiveLocalSignal"
+probability = 1.0
+quest = "princereply2"
+
+[[weenie.emote.action]]
+type = "Say"
+delay = 2.0
+message = "What's wrong?"
+
+[[weenie.emote.action]]
+type = "LocalBroadcast"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "Borelean reaches out, but stops when he feels the cold radiating from Hoshino Kei."
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 2
+delay = 1.0
+extent = 1.0
+motion = 0x13000084
+
+[[weenie.emote.action]]
+type = "Turn"
+order = 3
+delay = 2.0
+extent = 1.0
+origin_x = 0.0
+origin_y = 0.0
+origin_z = 0.0
+angles_w = 0.707107
+angles_x = 0.0
+angles_y = 0.0
+angles_z = 0.707107
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 4
+delay = 2.0
+extent = 1.0
+motion = 0x13000079
+
+[[weenie.emote.action]]
+type = "Say"
+order = 5
+delay = 2.0
+message = "You told me I could bring her back! What did you do to her!"
+
+[[weenie.emote.action]]
+type = "LocalBroadcast"
+order = 6
+delay = 2.0
+extent = 1.0
+message = "An amused, mocking female voice echoes in your mind, \"Foolish boy. I told her you could get her back, and you have. I never said I would return her to life.\""
+
+[[weenie.emote.action]]
+type = "LocalBroadcast"
+order = 7
+delay = 2.0
+extent = 1.0
+message = "An amused, mocking female voice echoes in your mind, \"She is to be my new Avatar in this world, and I have you to thank for wakening her. Moreso, thank you for all of these fine sacrifices. I will enjoy them slowly, and leave you for last, my love.\""
+
+[[weenie.emote.action]]
+type = "LocalSignal"
+order = 8
+delay = 2.0
+extent = 1.0
+message = "hoshinotalk3"
+
+[[weenie.emote.action]]
+type = "Turn"
+order = 9
+delay = 1.0
+extent = 1.0
+origin_x = 0.0
+origin_y = 0.0
+origin_z = 0.0
+angles_w = -0.707107
+angles_x = 0.0
+angles_y = 0.0
+angles_z = 0.707107
+
+[[weenie.emote]]
+category = "ReceiveLocalSignal"
+probability = 1.0
+quest = "princereply3"
+
+[[weenie.emote.action]]
+type = "Say"
+delay = 2.0
+message = "NO!!!"
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 1
+delay = 1.0
+extent = 1.0
+motion = 0x13000084
+
+[[weenie.emote.action]]
+type = "Activate"
+order = 2
+delay = 2.0
+extent = 1.0

@@ -1,0 +1,66 @@
+[[weenie]]
+class = 12050
+prov = { from = "source", source = "ACE-World-16PY", revision = "v0.8.8", note = "dated: the first greeting; he takes nothing before the writs are there (https://wiki.dereth.network/wiki/Agent_of_the_Arcanum)" }
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 1090519043
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "Greetings, adventurer. I have been sent here by the Arcanum to provide Writs of Refuge in return for various items needed to prepare for any coming turmoil that threatens the Isparian presence here on Ispar. Nuhmudira has informed us that creatures of old may soon be stalking the earth. And these creatures hold items of value. Items that we can use. If you come across a Crest of the Falatacot, a Ring of Mummified Skin, or a Quiddity Crystal, I am able to exchange a Writ of Refuge for any one of these items. What we need may change at any time, so be prepared."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+delay = 1.0
+extent = 1.0
+message = "Apparently the creatures who hold these items may not be abroad in the land quite yet. When they first appear, we shall herald their presence and repeat our warning for as long as they stalk the earth."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 4
+delay = 1.0
+extent = 1.0
+message = "Once you possess the Writ of Refuge, then you have satisfied the main requirements for acquiring a home. The Covenant Crystals also require money and other minor items, but those items should not be in short supply. Enjoy your homestead! One note: Nuhmudira has set aside a small number of palatial estates for those allegiances thought to be most worthy of their ownership, and the most generous with their resources. She has not opened them up yet, but she will soon."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "NuhmudiraTokenQuestComplete"
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "I already informed you that we no longer need any tokens from you.  We will however still take the other trophies I mentioned to you."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "GaerlanSwordTurnin"
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+extent = 1.0
+message = "Test_Level"
+min = 1
+max = 125
+stat = 25

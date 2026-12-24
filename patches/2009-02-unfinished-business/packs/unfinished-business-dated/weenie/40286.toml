@@ -1,0 +1,132 @@
+[[weenie]]
+class = 40286
+class_name = "ace40286-parfalsleech"
+type = "Creature"
+last_modified = "2023-06-05 00:31:03"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "by id: class id between classes named in 2009-02-unfinished-business and 2009-03-who-watches-the-virindi, nearer this one" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 45
+PaletteTemplate = 82
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 1
+Level = 185
+ArmorType = 0
+CombatMode = 2
+TargetingTactic = 9
+PhysicsState = 1032
+AiAllowedCombatStyle = 131
+ShowableOnRadar = 2
+XpOverride = 290000
+
+[weenie.bool]
+Stuck = true
+AiUsesMana = true
+IgnoreCollisions = false
+ReportCollisions = true
+Ethereal = false
+NeverFailCasting = true
+
+[weenie.float]
+HeartbeatInterval = 5.0
+HeartbeatTimestamp = 0.0
+HealthRate = 0.6
+StaminaRate = 3.0
+ManaRate = 1.0
+Shade = 0.5
+ArmorModVsSlash = 1.0
+ArmorModVsPierce = 0.95
+ArmorModVsBludgeon = 0.95
+ArmorModVsCold = 1.0
+ArmorModVsFire = 1.0
+ArmorModVsAcid = 1.0
+ArmorModVsElectric = 1.0
+VisualAwarenessRange = 18.0
+PowerupTime = 1.0
+ChargeSpeed = 1.0
+DefaultScale = 0.8
+ResistSlash = 0.6
+ResistPierce = 0.6
+ResistBludgeon = 0.7
+ResistFire = 0.5
+ResistCold = 0.5
+ResistAcid = 0.5
+ResistElectric = 0.5
+ResistHealthBoost = 1.0
+ResistStaminaDrain = 1.0
+ResistStaminaBoost = 1.0
+ResistManaDrain = 1.0
+ResistManaBoost = 1.0
+AiUseMagicDelay = 2.0
+ObviousRadarRange = 10.0
+ResistHealthDrain = 1.0
+ResistNether = 0.6
+
+[weenie.string]
+Name = "Parfal Sleech"
+
+[weenie.did]
+Setup = 0x020014A0
+MotionTable = 0x09000193
+SoundTable = 0x20000062
+CombatTable = 0x3000002A
+PaletteBase = 0x04001EDC
+ClothingBase = 0x10000639
+Icon = 0x06001DF1
+PhysicsEffectTable = 0x340000B8
+DeathTreasureType = 0x000003F3
+
+[weenie.attribute]
+Strength = { init_level = 360 }
+Endurance = { init_level = 360 }
+Quickness = { init_level = 320 }
+Coordination = { init_level = 340 }
+Focus = { init_level = 430 }
+Self = { init_level = 480 }
+
+[weenie.vital]
+MaxHealth = { init_level = 435, current_level = 615 }
+MaxStamina = { init_level = 500, current_level = 860 }
+MaxMana = { init_level = 1000, current_level = 1480 }
+
+[weenie.skill]
+MeleeDefense = { sac = 2, init_level = 458 }
+MissileDefense = { sac = 2, init_level = 554 }
+MagicDefense = { sac = 2, init_level = 247 }
+LifeMagic = { sac = 2, init_level = 155 }
+WarMagic = { sac = 2, init_level = 155 }
+UnarmedCombat = { sac = 2, init_level = 435 }
+
+[weenie.body_part]
+Head = { d_type = 4, d_val = 100, d_var = 0.75, base_armor = 600, armor_vs_slash = 600, armor_vs_pierce = 570, armor_vs_bludgeon = 570, armor_vs_cold = 600, armor_vs_fire = 600, armor_vs_acid = 600, armor_vs_electric = 600, bh = 1, hlf = 0.44, mlf = 0.3, hrf = 0.4, mrf = 0.1, hlb = 0.44, mlb = 0.3, hrb = 0.4, mrb = 0.1 }
+Torso = { d_type = 4, d_val = 100, base_armor = 600, armor_vs_slash = 600, armor_vs_pierce = 570, armor_vs_bludgeon = 570, armor_vs_cold = 600, armor_vs_fire = 600, armor_vs_acid = 600, armor_vs_electric = 600, bh = 2, hlf = 0.5, mlf = 0.48, llf = 0.1, hrf = 0.5, mrf = 0.6, lrf = 0.1, hlb = 0.5, mlb = 0.48, llb = 0.1, hrb = 0.5, mrb = 0.6, lrb = 0.22 }
+Wings = { d_type = 4, d_val = 100, base_armor = 600, armor_vs_slash = 600, armor_vs_pierce = 570, armor_vs_bludgeon = 570, armor_vs_cold = 600, armor_vs_fire = 600, armor_vs_acid = 600, armor_vs_electric = 600, bh = 2, llf = 0.3, lrf = 0.3, llb = 0.3, lrb = 0.28 }
+UpperTentacle = { d_type = 4, d_val = 100, base_armor = 600, armor_vs_slash = 600, armor_vs_pierce = 570, armor_vs_bludgeon = 570, armor_vs_cold = 600, armor_vs_fire = 600, armor_vs_acid = 600, armor_vs_electric = 600, bh = 2, hlf = 0.06, mlf = 0.22, llf = 0.3, hrf = 0.1, mrf = 0.2, lrf = 0.3, hlb = 0.06, mlb = 0.22, llb = 0.3, hrb = 0.1, mrb = 0.2, lrb = 0.22 }
+LowerTentacle = { d_type = 4, d_val = 100, d_var = 0.5, base_armor = 600, armor_vs_slash = 600, armor_vs_pierce = 570, armor_vs_bludgeon = 570, armor_vs_cold = 600, armor_vs_fire = 600, armor_vs_acid = 600, armor_vs_electric = 600, bh = 3, llf = 0.3, mrf = 0.1, lrf = 0.3, llb = 0.3, mrb = 0.1, lrb = 0.28 }
+
+[weenie.spell_book]
+2074 = 2.15
+2122 = 2.15
+2162 = 2.02
+
+[[weenie.create_list]]
+destination_type = 9
+weenie_class_id = 38459
+stack_size = 1
+shade = 0.02
+
+[[weenie.create_list]]
+destination_type = 9
+shade = 0.98
+
+[[weenie.create_list]]
+destination_type = 9
+weenie_class_id = 34277
+stack_size = 1
+shade = 0.02
+
+[[weenie.create_list]]
+destination_type = 9
+shade = 0.98

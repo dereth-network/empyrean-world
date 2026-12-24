@@ -1,0 +1,67 @@
+[[weenie]]
+class = 44138
+class_name = "ace44138-nephthys"
+type = "Creature"
+last_modified = "2024-10-29 16:22:18"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/Lost_City_of_Neftet)" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 101
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+Level = 220
+RadarBlipColor = 8
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+Lifespan = 780
+
+[weenie.bool]
+Stuck = true
+IgnoreCollisions = true
+ReportCollisions = true
+Ethereal = false
+GravityStatus = true
+Attackable = false
+ReportCollisionsAsEnvironment = true
+AllowEdgeSlide = true
+
+[weenie.float]
+UseRadius = 3.0
+
+[weenie.string]
+Name = "Nephthys"
+
+[weenie.did]
+Setup = 0x02001AA4
+MotionTable = 0x09000001
+SoundTable = 0x20000002
+Icon = 0x06001036
+
+[weenie.attribute]
+Strength = { init_level = 90 }
+Endurance = { init_level = 85 }
+Quickness = { init_level = 75 }
+Coordination = { init_level = 85 }
+Focus = { init_level = 160 }
+Self = { init_level = 180 }
+
+[weenie.vital]
+MaxHealth = { init_level = 91, current_level = 133 }
+MaxStamina = { init_level = 100, current_level = 185 }
+MaxMana = { init_level = 40, current_level = 220 }
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Excellent work on destabilizing the device. Now we must find a way into the temple."

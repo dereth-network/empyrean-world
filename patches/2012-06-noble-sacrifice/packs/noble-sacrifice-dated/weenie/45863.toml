@@ -1,0 +1,147 @@
+[[weenie]]
+class = 45863
+class_name = "ace45863-virindicaptive"
+type = "Creature"
+last_modified = "2021-11-01 00:00:00"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/Noble_Sacrifice)" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 19
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+Level = 105
+PhysicsState = 6292504
+RadarBlipColor = 8
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+
+[weenie.bool]
+Stuck = true
+Attackable = false
+
+[weenie.float]
+ArmorModVsSlash = 0.8
+ArmorModVsPierce = 1.0
+ArmorModVsBludgeon = 1.0
+ArmorModVsCold = 1.4
+ArmorModVsFire = 0.8
+ArmorModVsAcid = 1.0
+ArmorModVsElectric = 1.4
+UseRadius = 1.5
+ResistSlash = 1.2
+ResistPierce = 1.0
+ResistBludgeon = 1.0
+ResistFire = 1.2
+ResistCold = 0.6
+ResistAcid = 1.0
+ResistElectric = 0.6
+ArmorModVsNether = 1.0
+ResistNether = 1.0
+
+[weenie.string]
+Name = "Virindi Captive"
+
+[weenie.did]
+Setup = 0x02000041
+MotionTable = 0x09000028
+SoundTable = 0x20000012
+PaletteBase = 0x040009B2
+Icon = 0x06001227
+
+[weenie.attribute]
+Strength = { init_level = 240 }
+Endurance = { init_level = 200 }
+Quickness = { init_level = 250 }
+Coordination = { init_level = 200 }
+Focus = { init_level = 290 }
+Self = { init_level = 290 }
+
+[weenie.vital]
+MaxHealth = { init_level = 96, current_level = 196 }
+MaxStamina = { init_level = 295, current_level = 95 }
+MaxMana = { init_level = 156, current_level = 446 }
+
+[weenie.skill]
+MeleeDefense = { sac = 2, init_level = 133 }
+MissileDefense = { sac = 2, init_level = 150 }
+MagicDefense = { sac = 2, init_level = 171 }
+ManaConversion = { sac = 2, init_level = 150 }
+CreatureEnchantment = { sac = 2, init_level = 150 }
+LifeMagic = { sac = 2, init_level = 150 }
+WarMagic = { sac = 2, init_level = 150 }
+TwoHandedCombat = { sac = 2, init_level = 133 }
+VoidMagic = { sac = 2, init_level = 150 }
+HeavyWeapons = { sac = 2, init_level = 133 }
+LightWeapons = { sac = 2, init_level = 133 }
+FinesseWeapons = { sac = 2, init_level = 133 }
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+extent = 1.0
+message = "As you approach the Virindi the energy surrounding it is disturbed momentarily."
+
+[[weenie.emote.action]]
+type = "LocalSignal"
+order = 2
+extent = 1.0
+message = "OpenDoor3"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+delay = 2.0
+extent = 1.0
+message = "I have sensed this time approaching. We will not fail!"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 4
+delay = 2.0
+extent = 1.0
+message = "One final obstacle stands in your way before we can assault the ones responsible for our suffering."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 5
+delay = 2.0
+extent = 1.0
+message = "You must defeat the one known as the Keeper. It possesses a key which unlocks the way to the Curator. Kill this Keeper and take the key."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 6
+delay = 2.0
+extent = 1.0
+message = "A strange sound eminates from the Virindi for a moment."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 7
+delay = 2.0
+extent = 1.0
+message = "We are ready."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 8
+delay = 2.0
+extent = 1.0
+message = "We are weakened from the Reavers' experiments but this will not hinder the enlightened from joining with you on the final assault. We will fight to the death for our freedom and to stop the Reaver's plan."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 9
+delay = 2.0
+extent = 1.0
+message = "This ends today!"

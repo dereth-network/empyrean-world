@@ -1,0 +1,47 @@
+[[weenie]]
+class = 53011
+class_name = "ace53011-ambercrystal"
+type = "Creature"
+last_modified = "2022-08-22 03:09:27"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "inferred: class id between classes named in 2013-11-fowl-play and 2014-01-forces-of-nature, nearer this one" }
+
+[weenie.int]
+ItemType = 16
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+PhysicsState = 6294556
+RadarBlipColor = 8
+ShowableOnRadar = 1
+Lifespan = 3600
+
+[weenie.bool]
+Stuck = true
+Attackable = false
+AiImmobile = true
+DontTurnOrMoveWhenGiving = true
+NpcLooksLikeObject = true
+
+[weenie.float]
+DefaultScale = 2.5
+UseRadius = 3.0
+
+[weenie.string]
+Name = "Amber Crystal"
+LongDesc = "Fallen shards of amber imbedded in the ground. You will need to infuse the shards with Viridian Essence to harvest the infused amber within."
+
+[weenie.did]
+Setup = 0x02000EB9
+MotionTable = 0x090000CB
+SoundTable = 0x2000008C
+PhysicsEffectTable = 0x3400002A
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "OwnsItem-52970"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You need more Viridian Essences to harvest amber from the crystal."

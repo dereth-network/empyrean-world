@@ -1,0 +1,116 @@
+[[weenie]]
+class = 35507
+class_name = "ace35507-shadeofparieth"
+type = "Creature"
+last_modified = "2023-04-09 17:44:47"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/Ancient_Enemies)" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 77
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+Level = 80
+PhysicsState = 2098200
+RadarBlipColor = 8
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+
+[weenie.bool]
+Stuck = true
+Attackable = false
+
+[weenie.float]
+DefaultScale = 1.2
+Translucency = 0.8
+
+[weenie.string]
+Name = "Shade of Parieth"
+Template = "Gravekeeper"
+
+[weenie.did]
+Setup = 0x02000001
+MotionTable = 0x09000001
+SoundTable = 0x200000B6
+PaletteBase = 0x040018F3
+Icon = 0x06003447
+PhysicsEffectTable = 0x340000AB
+
+[weenie.attribute]
+Strength = { init_level = 140 }
+Endurance = { init_level = 200 }
+Quickness = { init_level = 160 }
+Coordination = { init_level = 160 }
+Focus = { init_level = 290 }
+Self = { init_level = 290 }
+
+[weenie.vital]
+MaxHealth = { init_level = 100, current_level = 200 }
+MaxStamina = { init_level = 150, current_level = 350 }
+MaxMana = { init_level = 150, current_level = 440 }
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 5905
+stack_size = 1
+palette = 9
+shade = 1.0
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 22123
+stack_size = 1
+palette = 2
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "GYColoOrnateBoneKeyTurnedIn"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "GYColoOrnateBoneKeyTurnedIn"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Lord Cynreft has summoned me here to warn off those who would disturb him. I hope you are prepared!"
+
+[[weenie.emote.action]]
+type = "Say"
+order = 1
+message = "Prepare yourselves! The Royal Guard of Lord Cynreft come forth to protect him! You have one hour to defeat the guard and battle Lord Cynreft Mhoire!"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 2
+extent = 1.0
+message = "GYColoOrnateBoneKeyTurnedIn"
+
+[[weenie.emote.action]]
+type = "StartEvent"
+order = 3
+extent = 1.0
+message = "GYColoInProgress"
+
+[[weenie.emote.action]]
+type = "StopEvent"
+order = 4
+extent = 1.0
+message = "GYColoShadeofParieth"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "GYColoOrnateBoneKeyTurnedIn"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "I await the one who used Lord Cynreft's key. If the one is not among you then begone."

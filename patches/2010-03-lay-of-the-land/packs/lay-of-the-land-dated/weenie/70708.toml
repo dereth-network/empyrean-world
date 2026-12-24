@@ -1,0 +1,276 @@
+[[weenie]]
+class = 70708
+class_name = "ace70708-bronzegauntletknightcommander"
+type = "Creature"
+last_modified = "2022-08-22 03:09:27"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/Lay_of_the_Land)" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 99
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+Level = 195
+PhysicsState = 6292504
+RadarBlipColor = 8
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+
+[weenie.bool]
+Stuck = true
+IgnoreCollisions = true
+ReportCollisions = true
+GravityStatus = true
+Attackable = false
+ReportCollisionsAsEnvironment = true
+AllowEdgeSlide = true
+
+[weenie.float]
+DefaultScale = 1.7
+UseRadius = 3.0
+
+[weenie.string]
+Name = "Bronze Gauntlet Knight-Commander"
+Template = "Invasion Officer"
+
+[weenie.did]
+Setup = 0x0200191A
+MotionTable = 0x090001A8
+SoundTable = 0x20000015
+Icon = 0x06002B2E
+PhysicsEffectTable = 0x34000025
+
+[weenie.attribute]
+Strength = { init_level = 465 }
+Endurance = { init_level = 450 }
+Quickness = { init_level = 370 }
+Coordination = { init_level = 405 }
+Focus = { init_level = 85 }
+Self = { init_level = 85 }
+
+[weenie.vital]
+MaxHealth = { current_level = 7500 }
+MaxStamina = { current_level = 1400 }
+MaxMana = { current_level = 185 }
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 70711
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 1
+extent = 1.0
+message = "AtamarrBronze@Refuse"
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 1
+extent = 1.0
+message = "AtamarrBronzeDone"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "AtamarrBronzeDone"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Tell the Gold Gear Primus what has transpired between us, and that we may be seeing him soon, under a banner of truce, to hear his words on this."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "AtamarrBronze@Use"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 0.5
+extent = 1.0
+message = "I do not know why you have come. Speak quickly, lest I call down the guard."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+delay = 0.5
+extent = 1.0
+message = "You quickly explain about the Gold Gear Primus, the Apostate Virindi and the Simulacra, and how the Apostates are endeavoring to frame the Isparians for the deaths and disappearances of the initial Gear Knights through the Gate."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 0.5
+extent = 1.0
+message = "I do not know if I believe your words, even though your voice rings of truth. However, there may be a chance for you to prove it."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+delay = 0.5
+extent = 1.0
+message = "There are a group of beings that appear to be of your race, camped out over a set of excavated ruins, north of here. They have been cutting down our soldiers, and carting off the bodies."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 4
+delay = 0.5
+extent = 1.0
+message = "I would send my own forces to deal with them, but the Iron Blade are preventing those from outside their house from engaging that camp, and they will not answer as to why."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 5
+delay = 0.5
+extent = 1.0
+message = "If these beings are Simulacra, as you say, then I wish for you to go and kill their leader. I am told he is called General Takaris."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 6
+delay = 0.5
+extent = 1.0
+message = "Bring me proof of his death, as well as proof that he is not one of your own, and I will trust your words."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "AtamarrBronze@Refuse"
+
+[[weenie.emote.action]]
+type = "InqOwnsItems"
+extent = 1.0
+message = "OwnsItem-70711"
+destination_type = 0
+weenie_class_id = 70711
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "AtamarrBronzeDone"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "AtamarrBronze@Use"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "AtamarrBronze@Use"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "Our defenses have been breached! To arms! To arms!"
+
+[[weenie.emote.action]]
+type = "Generate"
+order = 1
+extent = 1.0
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "AtamarrBronze@Refuse"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "Our defenses have been breached! To arms! To arms!"
+
+[[weenie.emote.action]]
+type = "Generate"
+order = 1
+extent = 1.0
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "OwnsItem-70711"
+
+[[weenie.emote.action]]
+type = "TakeItems"
+extent = 1.0
+destination_type = 0
+weenie_class_id = 70711
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 0.5
+extent = 1.0
+message = "What is this? Some sort of bag?"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 2
+delay = 0.5
+extent = 1.0
+message = "You explain to the Gear Knight that it is the outer skin of General Takaris, and it is how the Simulacra are formed."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+delay = 0.5
+extent = 1.0
+message = "Well, this is indeed something unexpected and profound. Thank you. I will take this to my brethren, and we will discuss how to proceed. My guess is that we will confront the Iron Blade Commander about this, but if there is duplicity at work here, I am not sure what that will cause in response."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 4
+delay = 0.5
+extent = 1.0
+message = "It may be that some of us will be leaving here soon, and seeking out Primus Atamarr, to offer our apologies and support to his endeavors."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 5
+delay = 0.5
+extent = 1.0
+message = "Tell the Primus what has transpired between us, and that we may be seeing him soon, under a banner of truce, to hear his words."
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 6
+extent = 1.0
+message = "AtamarrBronzeDone"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 7
+extent = 1.0
+message = "AtamarrBronze"
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "OwnsItem-70711"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 0.1
+extent = 1.0
+message = "Come back when you have the mask of the apostate overseer."

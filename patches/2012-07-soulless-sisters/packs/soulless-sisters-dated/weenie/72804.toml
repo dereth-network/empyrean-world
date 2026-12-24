@@ -1,0 +1,136 @@
+[[weenie]]
+class = 72804
+class_name = "ace72804-wardingcrystal"
+type = "Creature"
+last_modified = "2022-12-04 19:04:52"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/Soulless_Sisters)" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 47
+PaletteTemplate = 8
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 1
+Level = 180
+ArmorType = 0
+CombatMode = 2
+Tolerance = 1
+MaxGeneratedObjects = 4
+InitGeneratedObjects = 4
+PhysicsState = 1032
+AiAllowedCombatStyle = 1
+GeneratorDestructionType = 2
+ShowableOnRadar = 4
+
+[weenie.bool]
+Stuck = true
+AiUsesMana = true
+NoCorpse = true
+AiImmobile = true
+DontTurnOrMoveWhenGiving = true
+
+[weenie.float]
+HeartbeatInterval = 5.0
+HealthRate = 4.0
+StaminaRate = 5.0
+ManaRate = 2.0
+Shade = 0.0
+ArmorModVsSlash = 0.6
+ArmorModVsPierce = 1.0
+ArmorModVsBludgeon = 1.0
+ArmorModVsCold = 1.0
+ArmorModVsFire = 1.0
+ArmorModVsAcid = 1.0
+ArmorModVsElectric = 1.0
+VisualAwarenessRange = 12.0
+PowerupTime = 1.0
+ChargeSpeed = 1.0
+RegenerationInterval = 60.0
+GeneratorRadius = 4.0
+ResistSlash = 1.1
+ResistPierce = 0.7
+ResistBludgeon = 0.7
+ResistFire = 0.7
+ResistCold = 0.7
+ResistAcid = 0.7
+ResistElectric = 0.7
+ResistHealthBoost = 1.0
+ResistStaminaDrain = 0.0
+ResistStaminaBoost = 1.0
+ResistManaDrain = 0.0
+ResistManaBoost = 1.0
+AiUseMagicDelay = 2.0
+ObviousRadarRange = 10.0
+ResistHealthDrain = 0.0
+
+[weenie.string]
+Name = "Warding Crystal"
+
+[weenie.did]
+Setup = 0x020010A2
+MotionTable = 0x0900015A
+SoundTable = 0x20000059
+PaletteBase = 0x04001394
+ClothingBase = 0x100003DB
+Icon = 0x06003344
+PhysicsEffectTable = 0x3400009D
+
+[weenie.iid]
+ActivationTarget = 0x7584E005
+
+[weenie.attribute]
+Strength = { init_level = 500 }
+Endurance = { init_level = 1 }
+Quickness = { init_level = 1 }
+Coordination = { init_level = 1 }
+Focus = { init_level = 500 }
+Self = { init_level = 500 }
+
+[weenie.vital]
+MaxHealth = { init_level = 35001, current_level = 35001 }
+MaxStamina = { current_level = 1 }
+MaxMana = { current_level = 500 }
+
+[weenie.skill]
+MeleeDefense = { sac = 3, init_level = 169 }
+MissileDefense = { sac = 3, init_level = 225 }
+MagicDefense = { sac = 3, init_level = 300 }
+Deception = { sac = 3, init_level = 100 }
+
+[weenie.body_part]
+Head = { d_type = 4, d_val = 50, d_var = 0.75, base_armor = 350, armor_vs_slash = 210, armor_vs_pierce = 350, armor_vs_bludgeon = 350, armor_vs_cold = 350, armor_vs_fire = 350, armor_vs_acid = 350, armor_vs_electric = 350, bh = 1, hlf = 0.5, mlf = 0.2, hrf = 0.5, mrf = 0.2 }
+FrontLeg = { d_type = 4, base_armor = 350, armor_vs_slash = 210, armor_vs_pierce = 350, armor_vs_bludgeon = 350, armor_vs_cold = 350, armor_vs_fire = 350, armor_vs_acid = 350, armor_vs_electric = 350, bh = 2, hlf = 0.2, mlf = 0.4, llf = 0.5, hrf = 0.2, mrf = 0.4, lrf = 0.5 }
+FrontFoot = { d_type = 4, d_val = 50, d_var = 0.75, base_armor = 350, armor_vs_slash = 210, armor_vs_pierce = 350, armor_vs_bludgeon = 350, armor_vs_cold = 350, armor_vs_fire = 350, armor_vs_acid = 350, armor_vs_electric = 350, bh = 3, llf = 0.25, lrf = 0.25 }
+RearLeg = { d_type = 4, base_armor = 350, armor_vs_slash = 210, armor_vs_pierce = 350, armor_vs_bludgeon = 350, armor_vs_cold = 350, armor_vs_fire = 350, armor_vs_acid = 350, armor_vs_electric = 350, bh = 2, hlb = 0.3, mlb = 0.4, llb = 0.5, hrb = 0.3, mrb = 0.4, lrb = 0.5 }
+RearFoot = { d_type = 4, d_val = 50, d_var = 0.75, base_armor = 350, armor_vs_slash = 210, armor_vs_pierce = 350, armor_vs_bludgeon = 350, armor_vs_cold = 350, armor_vs_fire = 350, armor_vs_acid = 350, armor_vs_electric = 350, bh = 3, llb = 0.25, lrb = 0.25 }
+Torso = { d_type = 4, base_armor = 350, armor_vs_slash = 210, armor_vs_pierce = 350, armor_vs_bludgeon = 350, armor_vs_cold = 350, armor_vs_fire = 350, armor_vs_acid = 350, armor_vs_electric = 350, bh = 2, hlf = 0.3, mlf = 0.4, llf = 0.25, hrf = 0.3, mrf = 0.4, lrf = 0.25, hlb = 0.6, mlb = 0.5, llb = 0.25, hrb = 0.6, mrb = 0.5, lrb = 0.25 }
+Tail = { d_type = 4, d_val = 50, d_var = 0.75, base_armor = 350, armor_vs_slash = 210, armor_vs_pierce = 350, armor_vs_bludgeon = 350, armor_vs_cold = 350, armor_vs_fire = 350, armor_vs_acid = 350, armor_vs_electric = 350, bh = 2, hlb = 0.1, mlb = 0.1, hrb = 0.1, mrb = 0.1 }
+
+[[weenie.emote]]
+category = "Death"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "Activate"
+extent = 1.0
+
+[[weenie.generator]]
+probability = 1.0
+weenie_class_id = 72802
+delay = 20.0
+init_create = 4
+max_create = 4
+when_create = 1
+where_create = 2
+stack_size = 0
+palette_id = 0
+shade = 0.0
+obj_cell_id = 0x00000000
+origin_x = 0.0
+origin_y = 0.0
+origin_z = 0.0
+angles_w = 1.0
+angles_x = 0.0
+angles_y = 0.0
+angles_z = 0.0

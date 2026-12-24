@@ -1,0 +1,286 @@
+[[weenie]]
+class = 34826
+class_name = "ace34826-kuuru"
+type = "Creature"
+last_modified = "2022-08-22 03:09:27"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/Bridging_the_Vast_Divide)" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 75
+PaletteTemplate = 70
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+Level = 180
+PhysicsState = 6292504
+RadarBlipColor = 8
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+DamageRating = 5
+
+[weenie.bool]
+Stuck = true
+AllowGive = true
+Attackable = false
+
+[weenie.float]
+HeartbeatInterval = 5.0
+HeartbeatTimestamp = 0.0
+Shade = 0.0
+UseRadius = 3.0
+
+[weenie.string]
+Name = "Kuuru"
+Template = "King Toad Hunter"
+
+[weenie.did]
+Setup = 0x02001036
+MotionTable = 0x09000148
+SoundTable = 0x200000AB
+PaletteBase = 0x040017A7
+ClothingBase = 0x10000535
+Icon = 0x060030B1
+PhysicsEffectTable = 0x340000AA
+
+[weenie.attribute]
+Strength = { init_level = 200 }
+Endurance = { init_level = 260 }
+Quickness = { init_level = 320 }
+Coordination = { init_level = 140 }
+Focus = { init_level = 100 }
+Self = { init_level = 100 }
+
+[weenie.vital]
+MaxHealth = { init_level = 150, current_level = 280 }
+MaxStamina = { init_level = 160, current_level = 420 }
+MaxMana = { current_level = 100 }
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 26055
+stack_size = 1
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 26051
+stack_size = 1
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 26046
+stack_size = 1
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 26034
+stack_size = 1
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 26025
+stack_size = 1
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.045
+style = 0x8000003C
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000053
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.095
+style = 0x8000003C
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000052
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.1
+style = 0x8000003C
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000051
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.05
+style = 0x8000003E
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000051
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.045
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000053
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.095
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000052
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.1
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000051
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 87311
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "You... You did it!"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "Thank you!"
+
+[[weenie.emote.action]]
+type = "AwardXP"
+order = 3
+extent = 1.0
+amount_64 = 98674000
+hero_xp_64 = 0
+
+[[weenie.emote.action]]
+type = "AddCharacterTitle"
+order = 4
+extent = 1.0
+amount = 481
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 5
+extent = 1.0
+message = "You have been awarded the title \"Bosh Bosh Kibosh\"."
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 6
+extent = 1.0
+message = "KillBoshBosh_Start"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 7
+extent = 1.0
+message = "KillBoshBosh_Wait"
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 1
+extent = 1.0
+message = "KillBoshBosh_Wait"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "KillBoshBosh_Wait"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Please return to me later I may need your assistance again."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "KillBoshBosh_Start"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Have you had any luck in locating Bosh Bosh?"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "KillBoshBosh_Wait"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "KillBoshBosh_Start"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "KillBoshBosh_Start"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Prepare to hunt down the most degenerate boil this land has ever been afflicted with. A Kukuur named Bosh Bosh has been stealing into our town at night and taking our young! He... eats them."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "He must pay for every innocent life he has taken! He makes the Deep Guruk Caverns below the Southern Catacombs his home. Do not rest until you have hunted that filthy scum down and made him pay."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "Do not fail me on this. Bring me proof of his demise and I will reward you well for your help."
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 3
+extent = 1.0
+message = "KillBoshBosh_Start"

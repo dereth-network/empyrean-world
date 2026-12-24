@@ -1,0 +1,987 @@
+[[weenie]]
+class = 33675
+class_name = "ace33675-francoisditerli"
+type = "Creature"
+last_modified = "2025-05-11 01:41:51"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/Toward_Ancient_Shores); takes the trophies of its month one by one until June 2011 (https://wiki.dereth.network/wiki/Relic_Armor): the words and the count are those of the later essences" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 31
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+Level = 151
+PhysicsState = 6292504
+RadarBlipColor = 8
+Gender = 1
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+HeritageGroup = 4
+
+[weenie.bool]
+Stuck = true
+IgnoreCollisions = true
+ReportCollisions = true
+GravityStatus = true
+Attackable = false
+ReportCollisionsAsEnvironment = true
+AllowEdgeSlide = true
+
+[weenie.float]
+UseRadius = 3.0
+
+[weenie.string]
+Name = "Francois di Terli"
+Template = "Soldier"
+
+[weenie.did]
+Setup = 0x02000001
+MotionTable = 0x09000001
+SoundTable = 0x20000001
+Icon = 0x06000FF1
+
+[weenie.attribute]
+Strength = { init_level = 270 }
+Endurance = { init_level = 250 }
+Quickness = { init_level = 230 }
+Coordination = { init_level = 250 }
+Focus = { init_level = 190 }
+Self = { init_level = 190 }
+
+[weenie.vital]
+MaxHealth = { current_level = 125 }
+MaxStamina = { current_level = 250 }
+MaxMana = { current_level = 190 }
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 33574
+palette = 14
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 33575
+palette = 14
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 33576
+palette = 14
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 33577
+palette = 14
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 33578
+palette = 14
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.085
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000051
+
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.1
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000052
+
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.15
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000053
+
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "King Varicci wishes to reward any who defeat the servants of this foul Grael. Bring any remains to me, that he shall know of your deeds."
+
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "FrancoisCorruptedEssenceArmorCount@100-300"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "King Varicci would have you accept this as a reward for your continued efforts to cleanse this isle of its corrupted denizens."
+
+[[weenie.emote.action]]
+type = "DecrementQuest"
+order = 1
+extent = 1.0
+message = "FrancoisCorruptedEssenceArmorCount"
+amount = 100
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 2
+extent = 1.0
+message = "RollForArmor"
+
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "CheckArmorTurnInCount"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "FrancoisCorruptedEssenceArmorCount@100-300"
+min = 100
+max = 300
+
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.2
+quest = "RollForArmor"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+destination_type = 0
+weenie_class_id = 33574
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.4
+quest = "RollForArmor"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+destination_type = 0
+weenie_class_id = 33575
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.6
+quest = "RollForArmor"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+destination_type = 0
+weenie_class_id = 33576
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.8
+quest = "RollForArmor"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+destination_type = 0
+weenie_class_id = 33577
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "RollForArmor"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+destination_type = 0
+weenie_class_id = 33578
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 1003005
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+order = 1
+extent = 1.0
+message = "Level_150-999_1003005"
+min = 150
+max = 999
+stat = 25
+
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "Level_150-999_1003005"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "The King shall know of your valiance. Bring more remains and you may receive a greater reward."
+
+[[weenie.emote.action]]
+type = "IncrementQuest"
+order = 1
+extent = 1.0
+message = "FrancoisCorruptedEssenceArmorCount"
+amount = 1
+
+[[weenie.emote.action]]
+type = "AwardLevelProportionalXP"
+order = 2
+extent = 1.0
+min_64 = 0
+max_64 = 16672000
+percent = 0.04
+display = false
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 3
+extent = 1.0
+message = "CheckArmorTurnInCount"
+
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "Level_150-999_1003005"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You are not powerful enough to claim a reward."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 1003005
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 33677
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+order = 1
+extent = 1.0
+message = "Level_150-999_33677"
+min = 150
+max = 999
+stat = 25
+
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "Level_150-999_33677"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "The King shall know of your valiance. Bring more remains and you may receive a greater reward."
+
+[[weenie.emote.action]]
+type = "IncrementQuest"
+order = 1
+extent = 1.0
+message = "FrancoisCorruptedEssenceArmorCount"
+amount = 1
+
+[[weenie.emote.action]]
+type = "AwardLevelProportionalXP"
+order = 2
+extent = 1.0
+min_64 = 0
+max_64 = 13000000
+percent = 0.04
+display = false
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 3
+extent = 1.0
+message = "CheckArmorTurnInCount"
+
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "Level_150-999_33677"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You are not powerful enough to claim a reward."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 33677
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 33678
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+order = 1
+extent = 1.0
+message = "Level_150-999_33678"
+min = 150
+max = 999
+stat = 25
+
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "Level_150-999_33678"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "The King shall know of your valiance. Bring more remains and you may receive a greater reward."
+
+[[weenie.emote.action]]
+type = "IncrementQuest"
+order = 1
+extent = 1.0
+message = "FrancoisCorruptedEssenceArmorCount"
+amount = 1
+
+[[weenie.emote.action]]
+type = "AwardLevelProportionalXP"
+order = 2
+extent = 1.0
+min_64 = 0
+max_64 = 16672000
+percent = 0.04
+display = false
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 3
+extent = 1.0
+message = "CheckArmorTurnInCount"
+
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "Level_150-999_33678"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You are not powerful enough to claim a reward."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 33678
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 33679
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+order = 1
+extent = 1.0
+message = "Level_150-999_33679"
+min = 150
+max = 999
+stat = 25
+
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "Level_150-999_33679"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "The King shall know of your valiance. Bring more remains and you may receive a greater reward."
+
+[[weenie.emote.action]]
+type = "IncrementQuest"
+order = 1
+extent = 1.0
+message = "FrancoisCorruptedEssenceArmorCount"
+amount = 1
+
+[[weenie.emote.action]]
+type = "AwardLevelProportionalXP"
+order = 2
+extent = 1.0
+min_64 = 0
+max_64 = 13000000
+percent = 0.04
+display = false
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 3
+extent = 1.0
+message = "CheckArmorTurnInCount"
+
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "Level_150-999_33679"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You are not powerful enough to claim a reward."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 33679
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 33680
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+order = 1
+extent = 1.0
+message = "Level_150-999_33680"
+min = 150
+max = 999
+stat = 25
+
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "Level_150-999_33680"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "The King shall know of your valiance. Bring more remains and you may receive a greater reward."
+
+[[weenie.emote.action]]
+type = "IncrementQuest"
+order = 1
+extent = 1.0
+message = "FrancoisCorruptedEssenceArmorCount"
+amount = 1
+
+[[weenie.emote.action]]
+type = "AwardLevelProportionalXP"
+order = 2
+extent = 1.0
+min_64 = 0
+max_64 = 13000000
+percent = 0.04
+display = false
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 3
+extent = 1.0
+message = "CheckArmorTurnInCount"
+
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "Level_150-999_33680"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You are not powerful enough to claim a reward."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 33680
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 33681
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+order = 1
+extent = 1.0
+message = "Level_150-999_33681"
+min = 150
+max = 999
+stat = 25
+
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "Level_150-999_33681"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "The King shall know of your valiance. Bring more remains and you may receive a greater reward."
+
+[[weenie.emote.action]]
+type = "IncrementQuest"
+order = 1
+extent = 1.0
+message = "FrancoisCorruptedEssenceArmorCount"
+amount = 1
+
+[[weenie.emote.action]]
+type = "AwardLevelProportionalXP"
+order = 2
+extent = 1.0
+min_64 = 0
+max_64 = 16672000
+percent = 0.04
+display = false
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 3
+extent = 1.0
+message = "CheckArmorTurnInCount"
+
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "Level_150-999_33681"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You are not powerful enough to claim a reward."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 33681
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 33682
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+order = 1
+extent = 1.0
+message = "Level_150-999_33682"
+min = 150
+max = 999
+stat = 25
+
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "Level_150-999_33682"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "The King shall know of your valiance. Bring more remains and you may receive a greater reward."
+
+[[weenie.emote.action]]
+type = "IncrementQuest"
+order = 1
+extent = 1.0
+message = "FrancoisCorruptedEssenceArmorCount"
+amount = 1
+
+[[weenie.emote.action]]
+type = "AwardLevelProportionalXP"
+order = 2
+extent = 1.0
+min_64 = 0
+max_64 = 13000000
+percent = 0.04
+display = false
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 3
+extent = 1.0
+message = "CheckArmorTurnInCount"
+
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "Level_150-999_33682"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You are not powerful enough to claim a reward."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 33682
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 1003006
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+order = 1
+extent = 1.0
+message = "Level_150-999_1003006"
+min = 150
+max = 999
+stat = 25
+
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "Level_150-999_1003006"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "The King shall know of your valiance. Bring more remains and you may receive a greater reward."
+
+[[weenie.emote.action]]
+type = "IncrementQuest"
+order = 1
+extent = 1.0
+message = "FrancoisCorruptedEssenceArmorCount"
+amount = 1
+
+[[weenie.emote.action]]
+type = "AwardLevelProportionalXP"
+order = 2
+extent = 1.0
+min_64 = 0
+max_64 = 16672000
+percent = 0.04
+display = false
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 3
+extent = 1.0
+message = "CheckArmorTurnInCount"
+
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "Level_150-999_1003006"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You are not powerful enough to claim a reward."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 1003006
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 33684
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+order = 1
+extent = 1.0
+message = "Level_150-999_33684"
+min = 150
+max = 999
+stat = 25
+
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "Level_150-999_33684"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "The King shall know of your valiance. Bring more remains and you may receive a greater reward."
+
+[[weenie.emote.action]]
+type = "IncrementQuest"
+order = 1
+extent = 1.0
+message = "FrancoisCorruptedEssenceArmorCount"
+amount = 1
+
+[[weenie.emote.action]]
+type = "AwardLevelProportionalXP"
+order = 2
+extent = 1.0
+min_64 = 0
+max_64 = 16672000
+percent = 0.04
+display = false
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 3
+extent = 1.0
+message = "CheckArmorTurnInCount"
+
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "Level_150-999_33684"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You are not powerful enough to claim a reward."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 33684
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 33685
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+order = 1
+extent = 1.0
+message = "Level_150-999_33685"
+min = 150
+max = 999
+stat = 25
+
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "Level_150-999_33685"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "The King shall know of your valiance. Bring more remains and you may receive a greater reward."
+
+[[weenie.emote.action]]
+type = "IncrementQuest"
+order = 1
+extent = 1.0
+message = "FrancoisCorruptedEssenceArmorCount"
+amount = 1
+
+[[weenie.emote.action]]
+type = "AwardLevelProportionalXP"
+order = 2
+extent = 1.0
+min_64 = 0
+max_64 = 13000000
+percent = 0.04
+display = false
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 3
+extent = 1.0
+message = "CheckArmorTurnInCount"
+
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "Level_150-999_33685"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You are not powerful enough to claim a reward."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 33685
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false

@@ -1,0 +1,215 @@
+[[weenie]]
+class = 52628
+class_name = "ace52628-corruptedguardianwisp"
+type = "Creature"
+last_modified = "2022-12-04 19:04:52"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: by its own page" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 20
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 1
+Level = 320
+ArmorType = 0
+CombatMode = 2
+TargetingTactic = 9
+MaxGeneratedObjects = 5
+InitGeneratedObjects = 0
+PhysicsState = 4195336
+ShowableOnRadar = 4
+XpOverride = 0
+LuminanceAward = 360
+Overpower = 5
+
+[weenie.bool]
+Stuck = true
+AiUsesMana = true
+IgnoreCollisions = false
+ReportCollisions = true
+Ethereal = false
+AllowEdgeSlide = true
+TreasureCorpse = true
+
+[weenie.float]
+HeartbeatInterval = 5.0
+HeartbeatTimestamp = 0.0
+HealthRate = 0.4
+StaminaRate = 5.0
+ManaRate = 1.0
+ArmorModVsSlash = 0.8
+ArmorModVsPierce = 0.9
+ArmorModVsBludgeon = 0.9
+ArmorModVsCold = 1.0
+ArmorModVsFire = 1.0
+ArmorModVsAcid = 1.0
+ArmorModVsElectric = 0.8
+VisualAwarenessRange = 30.0
+PowerupTime = 1.0
+ChargeSpeed = 1.0
+DefaultScale = 1.3
+ResistSlash = 0.7
+ResistPierce = 0.6
+ResistBludgeon = 0.6
+ResistFire = 0.4
+ResistCold = 0.4
+ResistAcid = 0.4
+ResistElectric = 0.7
+AiUseMagicDelay = 3.0
+ObviousRadarRange = 10.0
+ResistHealthDrain = 1.0
+ArmorModVsNether = 1.0
+ResistNether = 1.0
+
+[weenie.string]
+Name = "Corrupted Guardian Wisp"
+
+[weenie.did]
+Setup = 0x020009DB
+MotionTable = 0x0900008F
+SoundTable = 0x20000049
+CombatTable = 0x3000001E
+Icon = 0x060020C3
+PhysicsEffectTable = 0x3400002A
+DeathTreasureType = 0x00000849
+
+[weenie.attribute]
+Strength = { init_level = 400 }
+Endurance = { init_level = 400 }
+Quickness = { init_level = 400 }
+Coordination = { init_level = 400 }
+Focus = { init_level = 500 }
+Self = { init_level = 500 }
+
+[weenie.vital]
+MaxHealth = { init_level = 20000, current_level = 5 }
+MaxStamina = { init_level = 4600 }
+MaxMana = { init_level = 4500 }
+
+[weenie.skill]
+MeleeDefense = { sac = 2, init_level = 520 }
+MissileDefense = { sac = 2, init_level = 550 }
+MagicDefense = { sac = 2, init_level = 380 }
+ManaConversion = { sac = 2, init_level = 235 }
+CreatureEnchantment = { sac = 2, init_level = 235 }
+LifeMagic = { sac = 2, init_level = 235 }
+WarMagic = { sac = 2, init_level = 235 }
+TwoHandedCombat = { sac = 2, init_level = 428 }
+VoidMagic = { sac = 2, init_level = 235 }
+HeavyWeapons = { sac = 2, init_level = 428 }
+LightWeapons = { sac = 2, init_level = 428 }
+FinesseWeapons = { sac = 2, init_level = 428 }
+
+[weenie.body_part]
+Head = { d_type = 16, d_val = 1100, d_var = 0.5, base_armor = 450, armor_vs_slash = 360, armor_vs_pierce = 405, armor_vs_bludgeon = 405, armor_vs_cold = 450, armor_vs_fire = 450, armor_vs_acid = 450, armor_vs_electric = 360, armor_vs_nether = 450, bh = 1, hlf = 0.2, mlf = 0.2, llf = 0.2, hrf = 0.2, mrf = 0.2, lrf = 0.2, hlb = 0.2, mlb = 0.2, llb = 0.2, hrb = 0.2, mrb = 0.2, lrb = 0.2 }
+Torso = { d_type = 16, base_armor = 450, armor_vs_slash = 360, armor_vs_pierce = 405, armor_vs_bludgeon = 405, armor_vs_cold = 450, armor_vs_fire = 450, armor_vs_acid = 450, armor_vs_electric = 360, armor_vs_nether = 450, bh = 2, hlf = 0.4, mlf = 0.4, llf = 0.4, hrf = 0.4, mrf = 0.4, lrf = 0.4, hlb = 0.4, mlb = 0.4, llb = 0.4, hrb = 0.4, mrb = 0.4, lrb = 0.4 }
+Tail = { d_type = 16, d_val = 1100, d_var = 0.75, base_armor = 450, armor_vs_slash = 360, armor_vs_pierce = 405, armor_vs_bludgeon = 405, armor_vs_cold = 450, armor_vs_fire = 450, armor_vs_acid = 450, armor_vs_electric = 360, armor_vs_nether = 450, bh = 2, hlf = 0.2, mlf = 0.2, llf = 0.2, hrf = 0.2, mrf = 0.2, lrf = 0.2, hlb = 0.2, mlb = 0.2, llb = 0.2, hrb = 0.2, mrb = 0.2, lrb = 0.2 }
+Wings = { d_type = 16, base_armor = 450, armor_vs_slash = 360, armor_vs_pierce = 405, armor_vs_bludgeon = 405, armor_vs_cold = 450, armor_vs_fire = 450, armor_vs_acid = 450, armor_vs_electric = 360, armor_vs_nether = 450, bh = 2, hlf = 0.2, mlf = 0.2, llf = 0.2, hrf = 0.2, mrf = 0.2, lrf = 0.2, hlb = 0.2, mlb = 0.2, llb = 0.2, hrb = 0.2, mrb = 0.2, lrb = 0.2 }
+
+[weenie.spell_book]
+3878 = 2.15
+3882 = 2.176
+4481 = 2.214
+
+[[weenie.create_list]]
+destination_type = 9
+weenie_class_id = 52970
+stack_size = 1
+shade = 0.8
+
+[[weenie.create_list]]
+destination_type = 9
+shade = 0.2
+
+[[weenie.create_list]]
+destination_type = 9
+weenie_class_id = 52970
+stack_size = 1
+shade = 0.8
+
+[[weenie.create_list]]
+destination_type = 9
+shade = 0.2
+
+[[weenie.create_list]]
+destination_type = 9
+weenie_class_id = 52970
+stack_size = 1
+shade = 0.8
+
+[[weenie.create_list]]
+destination_type = 9
+shade = 0.2
+
+[[weenie.create_list]]
+destination_type = 9
+weenie_class_id = 52969
+stack_size = 1
+shade = 0.2
+
+[[weenie.create_list]]
+destination_type = 9
+shade = 0.8
+
+[[weenie.create_list]]
+destination_type = 9
+weenie_class_id = 52969
+stack_size = 1
+shade = 0.2
+
+[[weenie.create_list]]
+destination_type = 9
+shade = 0.8
+
+[[weenie.emote]]
+category = "Death"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "Generate"
+extent = 1.0
+amount = 1
+
+[[weenie.emote]]
+category = "Taunt"
+probability = 0.1
+
+[[weenie.emote.action]]
+type = "PhysScript"
+delay = 1.0
+extent = 1.0
+p_script = 161
+
+[[weenie.emote.action]]
+type = "LocalBroadcast"
+order = 1
+extent = 1.0
+message = "The Guardian Wisp creates a cloud of poisonous gas!"
+
+[[weenie.emote.action]]
+type = "CastSpell"
+order = 2
+delay = 2.0
+extent = 1.0
+spell_id = 3881
+
+[[weenie.generator]]
+probability = 1.0
+weenie_class_id = 52466
+delay = 0.0
+init_create = 1
+max_create = 1
+when_create = 1
+where_create = 1
+stack_size = 0
+palette_id = 0
+shade = 0.0
+obj_cell_id = 0x00000000
+origin_x = 0.0
+origin_y = 0.0
+origin_z = 0.0
+angles_w = 1.0
+angles_x = 0.0
+angles_y = 0.0
+angles_z = 0.0

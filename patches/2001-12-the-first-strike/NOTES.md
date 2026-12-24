@@ -4,6 +4,8 @@ The update of December 2001. It went live on 2001-12-18.
 New quests, as the wiki lists them: Bunny Slippers Quest; Sculpting a Snowman; Training Academy Quest.
 New places: Training Academy.
 
+The portal from Samsur to Redspire is missing this month, as January's letter says.
+
 The patch notes themselves are the original game's text, so they are linked here, not copied:
 
 - [The wiki's page for The First Strike](https://wiki.dereth.network/wiki/The_First_Strike)

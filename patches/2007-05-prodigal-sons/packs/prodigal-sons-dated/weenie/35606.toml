@@ -1,0 +1,195 @@
+[[weenie]]
+class = 35606
+class_name = "ace35606-corporalmassein"
+type = "Creature"
+last_modified = "2022-08-22 03:09:27"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/Prodigal_Sons)" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 31
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+Level = 43
+PhysicsState = 6292504
+RadarBlipColor = 8
+Gender = 2
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+HeritageGroup = 2
+DamageRating = 5
+
+[weenie.bool]
+Stuck = true
+Attackable = false
+
+[weenie.float]
+UseRadius = 3.0
+
+[weenie.string]
+Name = "Corporal Massein"
+Template = "Guard"
+
+[weenie.did]
+Setup = 0x0200004E
+MotionTable = 0x09000001
+SoundTable = 0x20000001
+PaletteBase = 0x0400007E
+Icon = 0x06001036
+
+[weenie.attribute]
+Strength = { init_level = 60 }
+Endurance = { init_level = 60 }
+Quickness = { init_level = 150 }
+Coordination = { init_level = 150 }
+Focus = { init_level = 100 }
+Self = { init_level = 100 }
+
+[weenie.vital]
+MaxHealth = { init_level = 40, current_level = 70 }
+MaxStamina = { init_level = 50, current_level = 110 }
+MaxMana = { init_level = 55, current_level = 155 }
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 10870
+stack_size = 1
+palette = 17
+shade = 0.7019
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 23736
+stack_size = 1
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+order = 1
+extent = 1.0
+message = "KilltaskMosswartTownsfolk_0507@1-39"
+min = 1
+max = 39
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "KilltaskMosswartTownsfolk_0507@1-39"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Return to me when you have fought fourty of these creatures."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "KilltaskMosswartTownsfolk_0507@40"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Well done, warrior. You have slain all the Mosswarts that I requested of you."
+
+[[weenie.emote.action]]
+type = "AwardXP"
+order = 1
+extent = 1.0
+amount_64 = 1022688
+hero_xp_64 = 0
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "You have been granted the title Defender of Kryst"
+
+[[weenie.emote.action]]
+type = "AddCharacterTitle"
+order = 3
+extent = 1.0
+amount = 516
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 4
+extent = 1.0
+message = "KilltaskMosswartTownsfolk_0507"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 5
+extent = 1.0
+message = "KilltaskMosswartTownsfolkWait_0507"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "KilltaskMosswartTownsfolkWait_0507"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Some warriors have helped drive the Mosswarts back for now.  Still, they remain out there in the jungle - tread carefully."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "KilltaskMosswartTownsfolk_0507@1-39"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "KilltaskMosswartTownsfolk_0507@40"
+min = 40
+max = 2147483647
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "KilltaskMosswartTownsfolk_0507@40"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "KilltaskMosswartTownsfolkWait_0507"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "KilltaskMosswartTownsfolkWait_0507"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Hail, warrior. Have you come to help the defense of Kryst? The sheer number of Mosswarts in the jungle and assaulting the town are overwhelming us."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "I have a specific way that you might help. We need warriors who are willing to strike a blow at the heart of the Mosswart holding."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "Slay forty of the Mosswart Townsfolk who live in the Mosswart holding, then return back to me.  Good luck, warrior."
+
+[[weenie.emote.action]]
+type = "SetQuestCompletions"
+order = 3
+extent = 1.0
+message = "KilltaskMosswartTownsfolk_0507"
+amount = 0

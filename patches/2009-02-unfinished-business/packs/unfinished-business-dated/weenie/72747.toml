@@ -1,0 +1,236 @@
+[[weenie]]
+class = 72747
+class_name = "ace72747-marcusmanfried"
+type = "Creature"
+last_modified = "2022-08-22 03:09:27"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/Unfinished_Business)" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 31
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+Level = 118
+PhysicsState = 6292504
+RadarBlipColor = 8
+Gender = 1
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+HeritageGroup = 1
+
+[weenie.bool]
+Stuck = true
+Attackable = false
+
+[weenie.float]
+UseRadius = 3.0
+
+[weenie.string]
+Name = "Marcus Manfried"
+Template = "Portal Researcher"
+
+[weenie.did]
+Setup = 0x02000001
+MotionTable = 0x09000001
+SoundTable = 0x20000001
+PaletteBase = 0x0400007E
+Icon = 0x06001036
+
+[weenie.attribute]
+Strength = { init_level = 212 }
+Endurance = { init_level = 170 }
+Quickness = { init_level = 120 }
+Coordination = { init_level = 195 }
+Focus = { init_level = 230 }
+Self = { init_level = 230 }
+
+[weenie.vital]
+MaxHealth = { current_level = 85 }
+MaxStamina = { init_level = 10, current_level = 180 }
+MaxMana = { current_level = 230 }
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 5852
+palette = 5
+shade = 0.0139
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+order = 1
+extent = 1.0
+message = "Level_120-999"
+min = 120
+max = 999
+stat = 25
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "PortalSpaceRiftsDone"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Any further exposure may cause catastrophic consequences."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "My calculations say that you'll have to wait at least a day from your last exposure to the elemental planes."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "Adventurers into the elemental planes act as an anchor, rooting it. Any one individual spending too much time in the elemental planes will cause it to become coterminous with our own plane."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+extent = 1.0
+message = "Trust me, that's something we don't want but we must close these rifts..."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 4
+extent = 1.0
+message = "Luckily we stopped our experiments before we tapped into any planes beyond the four basic elemental planes."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 5
+extent = 1.0
+message = "You may complete this quest again in %tqt."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "AcidZenithDead"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "FireZenithDead"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "FireZenithDead"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "FrostZenithDead"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "FrostZenithDead"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "ElectricZenithDead"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "PortalSpaceRiftsDone"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "AcidZenithDead"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "AcidZenithDead"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Our experiments opened rifts to the elemental planes."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "We need to seal these rifts..."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "I've commissioned the creation of several items to my specifications."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+extent = 1.0
+message = "Go see Kaywin and she'll provide you with what you need."
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 4
+extent = 1.0
+message = "PortalSpaceRiftsStarted"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "PortalSpaceRiftsStarted"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+extent = 1.0
+message = "PortalSpaceRiftsStarted"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "Level_120-999"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "PortalSpaceRiftsDone"
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "Level_120-999"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Our experiments opened rifts to the elemental planes."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "We need to seal these rifts..."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "However, the exposure of someone such as yourself to the elemental planes might have catastrophic consequences."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+extent = 1.0
+message = "You should come back when you are more powerful."

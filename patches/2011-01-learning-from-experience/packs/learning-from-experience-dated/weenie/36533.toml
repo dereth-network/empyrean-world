@@ -1,0 +1,152 @@
+[[weenie]]
+class = 36533
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: changed in place; what it pays from this patch (https://wiki.dereth.network/wiki/Learning_From_Experience/Quest_XP_Updates)" }
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+order = 2
+extent = 1.0
+message = "TestLevel"
+min = 100
+max = 999
+stat = 25
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "virindiparadoxkillcount@KillTaskInProgress"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "virindiparadoxkillcount@KillTaskCompleted"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "virindiparadoxkillcount@KillTaskCompleted"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "As the hero Yaziq al-Tazar returned triumphant, so do you return to me now. I reward you with this brass banding, which may help in the creation of a new scepter, should you have other appropriate components. May your path continue to be so triumphant."
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 1
+extent = 1.0
+message = "VirindiParadoxKillTask"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 2
+extent = 1.0
+message = "virindiparadoxkillcount"
+
+[[weenie.emote.action]]
+type = "AwardNoShareXP"
+order = 3
+extent = 1.0
+amount_64 = 46000000
+hero_xp_64 = 0
+
+[[weenie.emote.action]]
+type = "Give"
+order = 4
+extent = 1.0
+destination_type = 0
+weenie_class_id = 36550
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "VirindiParadoxKillTask"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+delay = 1.0
+extent = 1.0
+message = "VirindiParadoxKillTask@%tqt"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "VirindiParadoxKillTask"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "virindiparadoxkillcount@KillTaskInProgress"
+min = 1
+max = 2147483647
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "virindiparadoxkillcount@KillTaskInProgress"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Greetings, brave one. Fate has brought you this way, for Queen Elysa has need of those who would aid her and their homeland. The one known as Aerbax has many servants who trouble the land, and I would seek you aid against those known as Virindi Paradoxes."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "If you slay 75 of these strange beings, come to me. You shall be rewarded."
+
+[[weenie.emote.action]]
+type = "SetQuestCompletions"
+order = 2
+extent = 1.0
+message = "virindiparadoxkillcount"
+amount = 0
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "virindiparadoxkillcount@KillTaskCompleted"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "I see you haven't completed your task. Return to me when you've killed 75 Virindi Paradox."
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "TestLevel"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "VirindiParadoxKillTask"
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "TestLevel"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You do not meet the requirements to do this task."

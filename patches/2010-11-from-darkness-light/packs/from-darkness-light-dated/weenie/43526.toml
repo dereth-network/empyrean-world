@@ -1,0 +1,422 @@
+[[weenie]]
+class = 43526
+class_name = "ace43526-fayza"
+type = "Creature"
+last_modified = "2025-03-16 03:42:04"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: by its own page; inferred: takes the pair found in the Gurog Ice Cave, as no second one exists before July 2013" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 31
+PaletteTemplate = 5
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+Level = 100
+PhysicsState = 6292488
+RadarBlipColor = 8
+Gender = 2
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+HeritageGroup = 3
+
+[weenie.bool]
+Stuck = true
+Attackable = false
+
+[weenie.string]
+Name = "Fayza"
+Template = "Arcanum Knowledge Seeker "
+
+[weenie.did]
+Setup = 0x0200004E
+MotionTable = 0x09000025
+SoundTable = 0x20000002
+PaletteBase = 0x0400007E
+ClothingBase = 0x1000018F
+Icon = 0x06001036
+
+[weenie.attribute]
+Strength = { init_level = 51 }
+Endurance = { init_level = 33 }
+Quickness = { init_level = 41 }
+Coordination = { init_level = 52 }
+Focus = { init_level = 37 }
+Self = { init_level = 48 }
+
+[weenie.vital]
+MaxHealth = { init_level = 1, current_level = 17 }
+MaxStamina = { current_level = 33 }
+MaxMana = { current_level = 48 }
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 2
+extent = 1.0
+message = "GurogCreationCompleted_1110"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "GurogCreationCompleted_1110"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "I am still working with the information you brought me to try and figure out some more on those Gurogs."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+extent = 1.0
+message = "You may complete this quest again in %tqt."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "GurogCreationStarted_1110"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Have you found anything out about those strange new creatures known as Gurogs? If you have, I would be most interested to learn what you have found."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "GurogCreationCompleted_1110@2"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You may complete this quest again in %tqt."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "DeewainCompleted0211"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "I am still examining the last sample you gave me."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "GurogCreationCompleted_1110"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "GurogCreationStarted_1110"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "GurogCreationStarted_1110"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "I have been hearing rumors that a strange new creature has been spotted up in the icy north. Rumors have that it walks on two legs but has hair like an animal."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Perhaps you could investigate for me and bring me back some information about where these creatures may have come from? I would be most appreciative if you would."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "I would look around 7.1W 84.9N, as that is where I have heard of sightings."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+extent = 1.0
+message = "Best of luck, and be careful."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "LegendaryQuestsA"
+
+[[weenie.emote.action]]
+type = "SetQuestBitsOn"
+extent = 1.0
+message = "LegendaryQuestsA"
+amount = 64
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 1
+extent = 1.0
+message = "LegendaryQuestCounter_0913"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "LegendaryQuestsA@2"
+
+[[weenie.emote.action]]
+type = "SetQuestBitsOn"
+extent = 1.0
+message = "LegendaryQuestsA"
+amount = 32768
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 1
+extent = 1.0
+message = "LegendaryQuestCounter_0913"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "GurogCreationCompleted_1110@2"
+
+[[weenie.emote.action]]
+type = "TakeItems"
+extent = 1.0
+destination_type = 0
+weenie_class_id = 43520
+stack_size = -1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "TakeItems"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 43517
+stack_size = -1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 2
+extent = 1.0
+message = "GurogCreationStarted_1110"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 3
+extent = 1.0
+message = "GurogCreationCompleted_1110"
+
+[[weenie.emote.action]]
+type = "AwardNoShareXP"
+order = 4
+extent = 1.0
+amount_64 = 150000000
+hero_xp_64 = 0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 5
+extent = 1.0
+message = "Ahh now this is fascinating stuff, terrifying, but fascinating none the less."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 6
+extent = 1.0
+message = "We at the Arcanum will have to figure out what all this means, and what Geraine is planning."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 7
+extent = 1.0
+message = "Thank you for bringing this to me."
+
+[[weenie.emote.action]]
+type = "AwardLuminance"
+order = 8
+extent = 1.0
+amount_64 = 10000
+
+[[weenie.emote.action]]
+type = "Give"
+order = 9
+extent = 1.0
+destination_type = 0
+weenie_class_id = 38456
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "OwnsItem-43517"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "OwnsAB"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "OwnsItem-43520_2"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "OwnsAB"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "OwnsItem-43520"
+
+[[weenie.emote.action]]
+type = "InqOwnsItems"
+extent = 1.0
+message = "OwnsItem-43517"
+destination_type = 0
+weenie_class_id = 43517
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "OwnsItem-43517_2"
+
+[[weenie.emote.action]]
+type = "InqOwnsItems"
+extent = 1.0
+message = "OwnsItem-43520_2"
+destination_type = 0
+weenie_class_id = 43520
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "OwnsItem-43517"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "OwnsA"
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "OwnsItem-43520"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "Is this all the information you've found.. there has to be more.."
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "OwnsItem-43520_2"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "OwnsA"
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "OwnsItem-43517_2"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "Is this all the information you've found.. there has to be more.."
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "OwnsItem-43792"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "This is not the correct sample!"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "OwnsAB"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "GurogCreationCompleted_1110@2"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "OwnsA"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Is this all the information you've found.. there has to be more.. If you have, I would be most interested to learn what you have found."
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 43520
+
+[[weenie.emote.action]]
+type = "InqOwnsItems"
+extent = 1.0
+message = "OwnsItem-43520"
+destination_type = 0
+weenie_class_id = 43520
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 43517
+
+[[weenie.emote.action]]
+type = "InqOwnsItems"
+extent = 1.0
+message = "OwnsItem-43517_2"
+destination_type = 0
+weenie_class_id = 43517
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false

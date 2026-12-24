@@ -1,0 +1,217 @@
+[[weenie]]
+class = 48716
+class_name = "ace48716-david"
+type = "Creature"
+last_modified = "2022-08-22 03:09:27"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/A_Growing_Twilight)" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 39
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+Level = 31
+PhysicsState = 6292488
+RadarBlipColor = 8
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+
+[weenie.bool]
+Stuck = true
+AllowGive = true
+Attackable = false
+
+[weenie.float]
+DefaultScale = 0.9
+UseRadius = 3.0
+
+[weenie.string]
+Name = "David"
+
+[weenie.did]
+Setup = 0x02000FF8
+MotionTable = 0x09000090
+SoundTable = 0x20000058
+Icon = 0x060016C5
+
+[weenie.attribute]
+Strength = { init_level = 25 }
+Endurance = { init_level = 1 }
+Quickness = { init_level = 5 }
+Coordination = { init_level = 1 }
+Focus = { init_level = 50 }
+Self = { init_level = 50 }
+
+[weenie.vital]
+MaxHealth = { init_level = 10, current_level = 10 }
+MaxStamina = { init_level = 70, current_level = 71 }
+MaxMana = { init_level = 10, current_level = 60 }
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 48714
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 2
+extent = 1.0
+message = "You allow David to examine your Blazing Shard."
+
+[[weenie.emote.action]]
+type = "TakeItems"
+order = 3
+extent = 1.0
+destination_type = 0
+weenie_class_id = 48714
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 4
+extent = 1.0
+message = "You hand the Blazing Shard to David. He abruptly drops the shard into the snow and it instantly turns to ice and shatters."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 5
+extent = 1.0
+message = "You found this near the crystals? It all makes sense now!"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 6
+delay = 1.0
+extent = 1.0
+message = "Reflecting the light and heat through the crystals at the mountain to the north would surely cause an avalanche and bury the village in snow."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 7
+delay = 1.0
+extent = 1.0
+message = "Why melt the town when you can cover it in a mountain of snow and ice? The thought of being buried alive like that is chilling!"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 8
+delay = 1.0
+extent = 1.0
+message = "Your bravery will never be forgotten. Please take this as our way of saying thanks."
+
+[[weenie.emote.action]]
+type = "AwardNoShareXP"
+order = 9
+extent = 1.0
+amount_64 = 10000000
+hero_xp_64 = 0
+
+[[weenie.emote.action]]
+type = "Give"
+order = 10
+extent = 1.0
+destination_type = 0
+weenie_class_id = 48707
+stack_size = 3
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "AddCharacterTitle"
+order = 11
+extent = 1.0
+amount = 777
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 12
+extent = 1.0
+message = "BuriedAliveStarted1212"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 13
+extent = 1.0
+message = "You have been awarded the title of \"Avalanche Avoider\""
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 2
+extent = 1.0
+message = "BuriedAliveStarted1212"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "BuriedAliveStarted1212"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Welcome back. What have you learned about the strange crystals forming around the village?"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "BuriedAliveStarted1212"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Did you notice the odd crystals forming around the edge of the village? They seem to grow larger each day."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "My frozen gut tells me that fiend Scold is behind this. We need to find out the meaning of this before it is too late."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "Search the area to the north of the village where the largest crystal formations have appeared. Anything you could do to help our frosty little abode would be greatly appreciated."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+delay = 1.0
+extent = 1.0
+message = "Return to me with any news and I will inform the Mayor of the situation."
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 4
+extent = 1.0
+message = "BuriedAliveStarted1212"

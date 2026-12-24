@@ -1,0 +1,107 @@
+[[weenie]]
+class = 40529
+class_name = "ace40529-skeleton"
+type = "Creature"
+last_modified = "2024-05-26 19:09:10"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "by id: class id between classes named in 2009-04-what-once-was-lost" }
+
+[weenie.int]
+ItemType = 16
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+PhysicsState = 6292504
+RadarBlipColor = 3
+
+[weenie.bool]
+Stuck = true
+Attackable = false
+AiImmobile = true
+DontTurnOrMoveWhenGiving = true
+NpcLooksLikeObject = true
+
+[weenie.float]
+DefaultScale = 1.2
+UseRadius = 3.0
+
+[weenie.string]
+Name = "Skeleton"
+ShortDesc = "The skeletal remains of poor deceased soul."
+
+[weenie.did]
+Setup = 0x02000059
+MotionTable = 0x09000025
+SoundTable = 0x2000001E
+Icon = 0x060016C4
+PhysicsEffectTable = 0x34000025
+
+[weenie.iid]
+ActivationTarget = 0x731D602D
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 1.0
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000014
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuestBitsOn"
+extent = 1.0
+message = "RoostSignProgress_0904"
+amount = 1
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "RoostSignProgress_0904"
+
+[[weenie.emote.action]]
+type = "SetQuestBitsOn"
+extent = 1.0
+message = "RoostSignProgress_0904"
+amount = 2
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+extent = 1.0
+message = "You kneel next to the piles of bones. As you do you hear a voice."
+
+[[weenie.emote.action]]
+type = "Activate"
+order = 2
+delay = 1.0
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 3
+delay = 1.0
+extent = 1.0
+message = "As you look up at Lieutenant Dialossa he pays you no heed."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 4
+delay = 1.0
+extent = 1.0
+message = "You think you've learned all you can here."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "RoostSignProgress_0904"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You think, \"A gruesome scene. I should leave before I meet such an end.\""

@@ -1,0 +1,1644 @@
+[[weenie]]
+class = 72205
+class_name = "ace72205-guardianofmhoire"
+type = "Creature"
+last_modified = "2022-11-25 00:00:00"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "inferred: shares its quest flags with classes of this patch" }
+
+[weenie.int]
+ItemType = 16
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+PhysicsState = 2098200
+RadarBlipColor = 8
+ShowableOnRadar = 4
+
+[weenie.bool]
+Stuck = true
+Attackable = false
+AiImmobile = true
+DontTurnOrMoveWhenGiving = true
+NpcLooksLikeObject = true
+
+[weenie.float]
+ManaRate = 2.0
+DefaultScale = 1.2
+
+[weenie.string]
+Name = "Guardian of Mhoire"
+
+[weenie.did]
+Setup = 0x0200101A
+MotionTable = 0x090001CC
+SoundTable = 0x200000A8
+ClothingBase = 0x10000728
+Icon = 0x0600304D
+PhysicsEffectTable = 0x340000A9
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "mhoireNWpass"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "mhoireNWpass"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "Defender, you have succeeded in the Test of the Northwest Tower."
+
+[[weenie.emote.action]]
+type = "LocalSignal"
+order = 1
+extent = 1.0
+message = "openportal"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "CleansingTheThroneStart_1209@3"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "Your Mhoire Defender's mark burns with blue flame, and the eyes on this ancient statue burn with that same flame."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+extent = 1.0
+message = "You hear a whisper in your head that says \"Your test has begun.\""
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 2
+extent = 1.0
+message = "Burning letters appear at the base of the statue that read:"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 3
+extent = 1.0
+message = "DJZZKKE FBKV PTJ EKZCABKN MTNK"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 4
+extent = 1.0
+message = "KLZB OJLNE CV TNEKN CD PTJN ZBTNK"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 5
+extent = 1.0
+message = "mhoireNWfail"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 6
+extent = 1.0
+message = "mhoireNWn1"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 7
+extent = 1.0
+message = "mhoireNWn2"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 8
+extent = 1.0
+message = "mhoireNWn3"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 9
+extent = 1.0
+message = "mhoireNWn4"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 10
+extent = 1.0
+message = "mhoireNWs1"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 11
+extent = 1.0
+message = "mhoireNWs2"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 12
+extent = 1.0
+message = "mhoireNWs3"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 13
+extent = 1.0
+message = "mhoireNWs4"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 14
+extent = 1.0
+message = "mhoireNWe1"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 15
+extent = 1.0
+message = "mhoireNWe2"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 16
+extent = 1.0
+message = "mhoireNWe3"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 17
+extent = 1.0
+message = "mhoireNWe4"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 18
+extent = 1.0
+message = "mhoireNWw1"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 19
+extent = 1.0
+message = "mhoireNWw2"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 20
+extent = 1.0
+message = "mhoireNWw3"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 21
+extent = 1.0
+message = "mhoireNWw4"
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 22
+extent = 1.0
+message = "PickOrder"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "mhoireNWpass"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "CleansingTheThroneStart_1209@3"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "CleansingTheThroneStart_1209@3"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "The guardian remains inert."
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.04
+quest = "PickOrder"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+extent = 1.0
+message = "mhoireNWn1"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 1
+extent = 1.0
+message = "mhoireNWs2"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 2
+extent = 1.0
+message = "mhoireNWe3"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 3
+extent = 1.0
+message = "mhoireNWw4"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 4
+extent = 1.0
+message = "XBK XBCNE DKKQ ELIZCVO WMLIKD XBLX NTLN"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 5
+extent = 1.0
+message = "XBK VKUX BKLN ZNLDBCVO FLHKD TV DBTNK"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 6
+extent = 1.0
+message = "XBK MLDX WCVE DXNTVOKDX ITJVXLCV ZTNK"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 7
+extent = 1.0
+message = "XBK WCNDX XTJZB FCVED FBKNK WLMZTVD DTLN"
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 8
+extent = 1.0
+message = "Ending"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.08
+quest = "PickOrder"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+extent = 1.0
+message = "mhoireNWn1"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 1
+extent = 1.0
+message = "mhoireNWs2"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 2
+extent = 1.0
+message = "mhoireNWw3"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 3
+extent = 1.0
+message = "mhoireNWe4"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 4
+extent = 1.0
+message = "XBK XBCNE DKKQ ELIZCVO WMLIKD XBLX NTLN"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 5
+extent = 1.0
+message = "XBK VKUX BKLN ZNLDBCVO FLHKD TV DBTNK"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 6
+extent = 1.0
+message = "XBK WCNDX XTJZB FCVED FBKNK WLMZTVD DTLN"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 7
+extent = 1.0
+message = "XBK MLDX WCVE DXNTVOKDX ITJVXLCV ZTNK"
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 8
+extent = 1.0
+message = "Ending"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.12
+quest = "PickOrder"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+extent = 1.0
+message = "mhoireNWn1"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 1
+extent = 1.0
+message = "mhoireNWe2"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 2
+extent = 1.0
+message = "mhoireNWs3"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 3
+extent = 1.0
+message = "mhoireNWw4"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 4
+extent = 1.0
+message = "XBK XBCNE DKKQ ELIZCVO WMLIKD XBLX NTLN"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 5
+extent = 1.0
+message = "XBK MLDX WCVE DXNTVOKDX ITJVXLCV ZTNK"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 6
+extent = 1.0
+message = "XBK VKUX BKLN ZNLDBCVO FLHKD TV DBTNK"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 7
+extent = 1.0
+message = "XBK WCNDX XTJZB FCVED FBKNK WLMZTVD DTLN"
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 8
+extent = 1.0
+message = "Ending"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.17
+quest = "PickOrder"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+extent = 1.0
+message = "mhoireNWn1"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 1
+extent = 1.0
+message = "mhoireNWe2"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 2
+extent = 1.0
+message = "mhoireNWw3"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 3
+extent = 1.0
+message = "mhoireNWs4"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 4
+extent = 1.0
+message = "XBK XBCNE DKKQ ELIZCVO WMLIKD XBLX NTLN"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 5
+extent = 1.0
+message = "XBK MLDX WCVE DXNTVOKDX ITJVXLCV ZTNK"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 6
+extent = 1.0
+message = "XBK WCNDX XTJZB FCVED FBKNK WLMZTVD DTLN"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 7
+extent = 1.0
+message = "XBK VKUX BKLN ZNLDBCVO FLHKD TV DBTNK"
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 8
+extent = 1.0
+message = "Ending"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.21
+quest = "PickOrder"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+extent = 1.0
+message = "mhoireNWn1"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 1
+extent = 1.0
+message = "mhoireNWw2"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 2
+extent = 1.0
+message = "mhoireNWs3"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 3
+extent = 1.0
+message = "mhoireNWe4"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 4
+extent = 1.0
+message = "XBK XBCNE DKKQ ELIZCVO WMLIKD XBLX NTLN"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 5
+extent = 1.0
+message = "XBK WCNDX XTJZB FCVED FBKNK WLMZTVD DTLN"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 6
+extent = 1.0
+message = "XBK VKUX BKLN ZNLDBCVO FLHKD TV DBTNK"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 7
+extent = 1.0
+message = "XBK MLDX WCVE DXNTVOKDX ITJVXLCV ZTNK"
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 8
+extent = 1.0
+message = "Ending"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.25
+quest = "PickOrder"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+extent = 1.0
+message = "mhoireNWn1"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 1
+extent = 1.0
+message = "mhoireNWw2"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 2
+extent = 1.0
+message = "mhoireNWe3"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 3
+extent = 1.0
+message = "mhoireNWs4"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 4
+extent = 1.0
+message = "XBK XBCNE DKKQ ELIZCVO WMLIKD XBLX NTLN"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 5
+extent = 1.0
+message = "XBK WCNDX XTJZB FCVED FBKNK WLMZTVD DTLN"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 6
+extent = 1.0
+message = "XBK MLDX WCVE DXNTVOKDX ITJVXLCV ZTNK"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 7
+extent = 1.0
+message = "XBK VKUX BKLN ZNLDBCVO FLHKD TV DBTNK"
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 8
+extent = 1.0
+message = "Ending"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.29
+quest = "PickOrder"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+extent = 1.0
+message = "mhoireNWs1"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 1
+extent = 1.0
+message = "mhoireNWn2"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 2
+extent = 1.0
+message = "mhoireNWe3"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 3
+extent = 1.0
+message = "mhoireNWw4"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 4
+extent = 1.0
+message = "XBK VKUX BKLN ZNLDBCVO FLHKD TV DBTNK"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 5
+extent = 1.0
+message = "XBK XBCNE DKKQ ELIZCVO WMLIKD XBLX NTLN"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 6
+extent = 1.0
+message = "XBK MLDX WCVE DXNTVOKDX ITJVXLCV ZTNK"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 7
+extent = 1.0
+message = "XBK WCNDX XTJZB FCVED FBKNK WLMZTVD DTLN"
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 8
+extent = 1.0
+message = "Ending"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.33
+quest = "PickOrder"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+extent = 1.0
+message = "mhoireNWs1"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 1
+extent = 1.0
+message = "mhoireNWn2"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 2
+extent = 1.0
+message = "mhoireNWw3"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 3
+extent = 1.0
+message = "mhoireNWe4"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 4
+extent = 1.0
+message = "XBK VKUX BKLN ZNLDBCVO FLHKD TV DBTNK"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 5
+extent = 1.0
+message = "XBK XBCNE DKKQ ELIZCVO WMLIKD XBLX NTLN"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 6
+extent = 1.0
+message = "XBK WCNDX XTJZB FCVED FBKNK WLMZTVD DTLN"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 7
+extent = 1.0
+message = "XBK MLDX WCVE DXNTVOKDX ITJVXLCV ZTNK"
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 8
+extent = 1.0
+message = "Ending"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.38
+quest = "PickOrder"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+extent = 1.0
+message = "mhoireNWs1"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 1
+extent = 1.0
+message = "mhoireNWe2"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 2
+extent = 1.0
+message = "mhoireNWn3"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 3
+extent = 1.0
+message = "mhoireNWw4"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 4
+extent = 1.0
+message = "XBK VKUX BKLN ZNLDBCVO FLHKD TV DBTNK"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 5
+extent = 1.0
+message = "XBK MLDX WCVE DXNTVOKDX ITJVXLCV ZTNK"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 6
+extent = 1.0
+message = "XBK XBCNE DKKQ ELIZCVO WMLIKD XBLX NTLN"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 7
+extent = 1.0
+message = "XBK WCNDX XTJZB FCVED FBKNK WLMZTVD DTLN"
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 8
+extent = 1.0
+message = "Ending"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.42
+quest = "PickOrder"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+extent = 1.0
+message = "mhoireNWs1"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 1
+extent = 1.0
+message = "mhoireNWe2"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 2
+extent = 1.0
+message = "mhoireNWw3"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 3
+extent = 1.0
+message = "mhoireNWn4"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 4
+extent = 1.0
+message = "XBK VKUX BKLN ZNLDBCVO FLHKD TV DBTNK"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 5
+extent = 1.0
+message = "XBK MLDX WCVE DXNTVOKDX ITJVXLCV ZTNK"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 6
+extent = 1.0
+message = "XBK WCNDX XTJZB FCVED FBKNK WLMZTVD DTLN"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 7
+extent = 1.0
+message = "XBK XBCNE DKKQ ELIZCVO WMLIKD XBLX NTLN"
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 8
+extent = 1.0
+message = "Ending"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.46
+quest = "PickOrder"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+extent = 1.0
+message = "mhoireNWs1"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 1
+extent = 1.0
+message = "mhoireNWw2"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 2
+extent = 1.0
+message = "mhoireNWn3"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 3
+extent = 1.0
+message = "mhoireNWe4"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 4
+extent = 1.0
+message = "XBK VKUX BKLN ZNLDBCVO FLHKD TV DBTNK"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 5
+extent = 1.0
+message = "XBK WCNDX XTJZB FCVED FBKNK WLMZTVD DTLN"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 6
+extent = 1.0
+message = "XBK XBCNE DKKQ ELIZCVO WMLIKD XBLX NTLN"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 7
+extent = 1.0
+message = "XBK MLDX WCVE DXNTVOKDX ITJVXLCV ZTNK"
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 8
+extent = 1.0
+message = "Ending"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.5
+quest = "PickOrder"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+extent = 1.0
+message = "mhoireNWs1"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 1
+extent = 1.0
+message = "mhoireNWw2"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 2
+extent = 1.0
+message = "mhoireNWe3"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 3
+extent = 1.0
+message = "mhoireNWn4"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 4
+extent = 1.0
+message = "XBK VKUX BKLN ZNLDBCVO FLHKD TV DBTNK"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 5
+extent = 1.0
+message = "XBK WCNDX XTJZB FCVED FBKNK WLMZTVD DTLN"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 6
+extent = 1.0
+message = "XBK MLDX WCVE DXNTVOKDX ITJVXLCV ZTNK"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 7
+extent = 1.0
+message = "XBK XBCNE DKKQ ELIZCVO WMLIKD XBLX NTLN"
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 8
+extent = 1.0
+message = "Ending"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.54
+quest = "PickOrder"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+extent = 1.0
+message = "mhoireNWe1"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 1
+extent = 1.0
+message = "mhoireNWn2"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 2
+extent = 1.0
+message = "mhoireNWs3"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 3
+extent = 1.0
+message = "mhoireNWw4"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 4
+extent = 1.0
+message = "XBK MLDX WCVE DXNTVOKDX ITJVXLCV ZTNK"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 5
+extent = 1.0
+message = "XBK XBCNE DKKQ ELIZCVO WMLIKD XBLX NTLN"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 6
+extent = 1.0
+message = "XBK VKUX BKLN ZNLDBCVO FLHKD TV DBTNK"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 7
+extent = 1.0
+message = "XBK WCNDX XTJZB FCVED FBKNK WLMZTVD DTLN"
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 8
+extent = 1.0
+message = "Ending"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.59
+quest = "PickOrder"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+extent = 1.0
+message = "mhoireNWe1"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 1
+extent = 1.0
+message = "mhoireNWn2"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 2
+extent = 1.0
+message = "mhoireNWw3"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 3
+extent = 1.0
+message = "mhoireNWs4"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 4
+extent = 1.0
+message = "XBK MLDX WCVE DXNTVOKDX ITJVXLCV ZTNK"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 5
+extent = 1.0
+message = "XBK XBCNE DKKQ ELIZCVO WMLIKD XBLX NTLN"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 6
+extent = 1.0
+message = "XBK WCNDX XTJZB FCVED FBKNK WLMZTVD DTLN"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 7
+extent = 1.0
+message = "XBK VKUX BKLN ZNLDBCVO FLHKD TV DBTNK"
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 8
+extent = 1.0
+message = "Ending"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.63
+quest = "PickOrder"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+extent = 1.0
+message = "mhoireNWe1"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 1
+extent = 1.0
+message = "mhoireNWs2"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 2
+extent = 1.0
+message = "mhoireNWn3"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 3
+extent = 1.0
+message = "mhoireNWw4"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 4
+extent = 1.0
+message = "XBK MLDX WCVE DXNTVOKDX ITJVXLCV ZTNK"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 5
+extent = 1.0
+message = "XBK VKUX BKLN ZNLDBCVO FLHKD TV DBTNK"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 6
+extent = 1.0
+message = "XBK XBCNE DKKQ ELIZCVO WMLIKD XBLX NTLN"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 7
+extent = 1.0
+message = "XBK WCNDX XTJZB FCVED FBKNK WLMZTVD DTLN"
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 8
+extent = 1.0
+message = "Ending"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.67
+quest = "PickOrder"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+extent = 1.0
+message = "mhoireNWe1"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 1
+extent = 1.0
+message = "mhoireNWs2"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 2
+extent = 1.0
+message = "mhoireNWw3"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 3
+extent = 1.0
+message = "mhoireNWn4"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 4
+extent = 1.0
+message = "XBK MLDX WCVE DXNTVOKDX ITJVXLCV ZTNK"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 5
+extent = 1.0
+message = "XBK VKUX BKLN ZNLDBCVO FLHKD TV DBTNK"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 6
+extent = 1.0
+message = "XBK WCNDX XTJZB FCVED FBKNK WLMZTVD DTLN"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 7
+extent = 1.0
+message = "XBK XBCNE DKKQ ELIZCVO WMLIKD XBLX NTLN"
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 8
+extent = 1.0
+message = "Ending"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.71
+quest = "PickOrder"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+extent = 1.0
+message = "mhoireNWe1"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 1
+extent = 1.0
+message = "mhoireNWw2"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 2
+extent = 1.0
+message = "mhoireNWn3"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 3
+extent = 1.0
+message = "mhoireNWs4"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 4
+extent = 1.0
+message = "XBK MLDX WCVE DXNTVOKDX ITJVXLCV ZTNK"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 5
+extent = 1.0
+message = "XBK WCNDX XTJZB FCVED FBKNK WLMZTVD DTLN"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 6
+extent = 1.0
+message = "XBK XBCNE DKKQ ELIZCVO WMLIKD XBLX NTLN"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 7
+extent = 1.0
+message = "XBK VKUX BKLN ZNLDBCVO FLHKD TV DBTNK"
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 8
+extent = 1.0
+message = "Ending"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.75
+quest = "PickOrder"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+extent = 1.0
+message = "mhoireNWe1"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 1
+extent = 1.0
+message = "mhoireNWw2"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 2
+extent = 1.0
+message = "mhoireNWs3"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 3
+extent = 1.0
+message = "mhoireNWn4"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 4
+extent = 1.0
+message = "XBK MLDX WCVE DXNTVOKDX ITJVXLCV ZTNK"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 5
+extent = 1.0
+message = "XBK WCNDX XTJZB FCVED FBKNK WLMZTVD DTLN"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 6
+extent = 1.0
+message = "XBK VKUX BKLN ZNLDBCVO FLHKD TV DBTNK"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 7
+extent = 1.0
+message = "XBK XBCNE DKKQ ELIZCVO WMLIKD XBLX NTLN"
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 8
+extent = 1.0
+message = "Ending"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.8
+quest = "PickOrder"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+extent = 1.0
+message = "mhoireNWw1"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 1
+extent = 1.0
+message = "mhoireNWn2"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 2
+extent = 1.0
+message = "mhoireNWs3"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 3
+extent = 1.0
+message = "mhoireNWe4"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 4
+extent = 1.0
+message = "XBK WCNDX XTJZB FCVED FBKNK WLMZTVD DTLN"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 5
+extent = 1.0
+message = "XBK XBCNE DKKQ ELIZCVO WMLIKD XBLX NTLN"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 6
+extent = 1.0
+message = "XBK VKUX BKLN ZNLDBCVO FLHKD TV DBTNK"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 7
+extent = 1.0
+message = "XBK MLDX WCVE DXNTVOKDX ITJVXLCV ZTNK"
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 8
+extent = 1.0
+message = "Ending"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.84
+quest = "PickOrder"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+extent = 1.0
+message = "mhoireNWw1"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 1
+extent = 1.0
+message = "mhoireNWn2"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 2
+extent = 1.0
+message = "mhoireNWe3"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 3
+extent = 1.0
+message = "mhoireNWs4"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 4
+extent = 1.0
+message = "XBK WCNDX XTJZB FCVED FBKNK WLMZTVD DTLN"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 5
+extent = 1.0
+message = "XBK XBCNE DKKQ ELIZCVO WMLIKD XBLX NTLN"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 6
+extent = 1.0
+message = "XBK MLDX WCVE DXNTVOKDX ITJVXLCV ZTNK"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 7
+extent = 1.0
+message = "XBK VKUX BKLN ZNLDBCVO FLHKD TV DBTNK"
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 8
+extent = 1.0
+message = "Ending"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.88
+quest = "PickOrder"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+extent = 1.0
+message = "mhoireNWw1"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 1
+extent = 1.0
+message = "mhoireNWs2"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 2
+extent = 1.0
+message = "mhoireNWn3"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 3
+extent = 1.0
+message = "mhoireNWe4"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 4
+extent = 1.0
+message = "XBK WCNDX XTJZB FCVED FBKNK WLMZTVD DTLN"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 5
+extent = 1.0
+message = "XBK VKUX BKLN ZNLDBCVO FLHKD TV DBTNK"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 6
+extent = 1.0
+message = "XBK XBCNE DKKQ ELIZCVO WMLIKD XBLX NTLN"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 7
+extent = 1.0
+message = "XBK MLDX WCVE DXNTVOKDX ITJVXLCV ZTNK"
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 8
+extent = 1.0
+message = "Ending"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.92
+quest = "PickOrder"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+extent = 1.0
+message = "mhoireNWw1"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 1
+extent = 1.0
+message = "mhoireNWs2"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 2
+extent = 1.0
+message = "mhoireNWe3"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 3
+extent = 1.0
+message = "mhoireNWn4"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 4
+extent = 1.0
+message = "XBK WCNDX XTJZB FCVED FBKNK WLMZTVD DTLN"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 5
+extent = 1.0
+message = "XBK VKUX BKLN ZNLDBCVO FLHKD TV DBTNK"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 6
+extent = 1.0
+message = "XBK MLDX WCVE DXNTVOKDX ITJVXLCV ZTNK"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 7
+extent = 1.0
+message = "XBK XBCNE DKKQ ELIZCVO WMLIKD XBLX NTLN"
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 8
+extent = 1.0
+message = "Ending"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.96
+quest = "PickOrder"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+extent = 1.0
+message = "mhoireNWw1"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 1
+extent = 1.0
+message = "mhoireNWe2"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 2
+extent = 1.0
+message = "mhoireNWn3"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 3
+extent = 1.0
+message = "mhoireNWs4"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 4
+extent = 1.0
+message = "XBK WCNDX XTJZB FCVED FBKNK WLMZTVD DTLN"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 5
+extent = 1.0
+message = "XBK MLDX WCVE DXNTVOKDX ITJVXLCV ZTNK"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 6
+extent = 1.0
+message = "XBK XBCNE DKKQ ELIZCVO WMLIKD XBLX NTLN"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 7
+extent = 1.0
+message = "XBK VKUX BKLN ZNLDBCVO FLHKD TV DBTNK"
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 8
+extent = 1.0
+message = "Ending"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "PickOrder"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+extent = 1.0
+message = "mhoireNWw1"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 1
+extent = 1.0
+message = "mhoireNWe2"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 2
+extent = 1.0
+message = "mhoireNWs3"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 3
+extent = 1.0
+message = "mhoireNWn4"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 4
+extent = 1.0
+message = "XBK WCNDX XTJZB FCVED FBKNK WLMZTVD DTLN"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 5
+extent = 1.0
+message = "XBK MLDX WCVE DXNTVOKDX ITJVXLCV ZTNK"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 6
+extent = 1.0
+message = "XBK VKUX BKLN ZNLDBCVO FLHKD TV DBTNK"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 7
+extent = 1.0
+message = "XBK XBCNE DKKQ ELIZCVO WMLIKD XBLX NTLN"
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 8
+extent = 1.0
+message = "Ending"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "Ending"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "RLVCDBIKVX WTN L ZBTCZK ITDX ATTN"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+extent = 1.0
+message = "DJZZKDD LVE XBKV C ILNQ XBK ETTN"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 2
+extent = 1.0
+message = "mhoireNWcounter"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 3
+extent = 1.0
+message = "mhoireNWcounter"

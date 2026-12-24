@@ -1,0 +1,27 @@
+[[weenie]]
+class = 31061
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "Exploration Society academy, reconstructed from the later world. https://asheron.info/wiki/index.php/Training_Academy_Quest" }
+class_name = "ace31061-centralcourtyard"
+remove_fields = ["bool.IgnoreCollisions", "position.Destination"]
+
+[weenie.int]
+PortalBitmask = 49
+
+[weenie.bool]
+GravityStatus = true
+Attackable = true
+
+[weenie.string]
+Name = "Central Courtyard"
+LongDesc = "Walk into this portal to enter the Central Courtyard. You must finish the Training Master's task before you can use this portal."
+QuestRestriction = "AcademyTokenGiven"
+
+[[weenie.emote]]
+category = "Portal"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "PopUp"
+delay = 0.25
+extent = 1.0
+message = "Portals will take you from one location to another. Some portals are only usable if you meet certain requirements. These requirements are usually listed on the portal's ID panel."

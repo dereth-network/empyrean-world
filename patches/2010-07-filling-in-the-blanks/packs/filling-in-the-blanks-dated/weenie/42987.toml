@@ -1,0 +1,147 @@
+[[weenie]]
+class = 42987
+class_name = "ace42987-messengerforthestranger"
+type = "Creature"
+last_modified = "2022-08-22 03:09:27"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/Filling_in_the_Blanks)" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 31
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+Level = 100
+PhysicsState = 6292504
+RadarBlipColor = 8
+Gender = 1
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+HeritageGroup = 1
+
+[weenie.bool]
+Stuck = true
+Attackable = false
+
+[weenie.float]
+UseRadius = 3.0
+
+[weenie.string]
+Name = "Messenger for The Stranger"
+
+[weenie.did]
+Setup = 0x02000001
+MotionTable = 0x09000001
+SoundTable = 0x20000001
+PaletteBase = 0x0400007E
+Icon = 0x06001036
+
+[weenie.attribute]
+Strength = { init_level = 290 }
+Endurance = { init_level = 200 }
+Quickness = { init_level = 290 }
+Coordination = { init_level = 290 }
+Focus = { init_level = 240 }
+Self = { init_level = 200 }
+
+[weenie.vital]
+MaxHealth = { init_level = 196, current_level = 296 }
+MaxStamina = { init_level = 196, current_level = 396 }
+MaxMana = { init_level = 196, current_level = 396 }
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 5850
+stack_size = 1
+palette = 4
+shade = 0.5
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 1
+extent = 1.0
+message = "QueenElysaInDangerStart"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "QueenElysaInDangerStart"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "QueenElysaInDangerTalkYuudai"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "QueenElysaInDangerTalkYuudai"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You brought all the information to him as planned?"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Quickly follow out his instructions and bring him back the proof of your efforts."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "QueenElysaInDangerTalkMessenger"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "As I have said before, go to Rithwic and pass along the information to the man there."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "He should direct you to dispatch with a certain female warrior, he will want proof that you have done so."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "Do not worry, for murder is all part of Master's plan and it is more important then you could possibly understand."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "QueenElysaInDangerTalkYuudai"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "QueenElysaInDangerTalkMessenger"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "QueenElysaInDangerStart"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "If it is adventure you seek, then go meet with The Prince of this fine land."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Should he decide you are both skilled and trustworthy, he will likely send you back my way."

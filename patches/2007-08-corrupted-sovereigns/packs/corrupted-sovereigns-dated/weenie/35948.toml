@@ -1,0 +1,72 @@
+[[weenie]]
+class = 35948
+class_name = "ace35948-darktuskershrine"
+type = "Vendor"
+last_modified = "2021-11-01 00:00:00"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/Corrupted_Sovereigns)" }
+
+[weenie.int]
+ItemType = 16
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+MerchandiseItemTypes = 0
+MerchandiseMinValue = 0
+MerchandiseMaxValue = 100000
+PhysicsState = 6292504
+RadarBlipColor = 3
+
+[weenie.bool]
+Stuck = true
+Attackable = false
+DealMagicalItems = true
+NpcLooksLikeObject = true
+
+[weenie.float]
+BuyPrice = 1.0
+SellPrice = 1.0
+DefaultScale = 0.8
+UseRadius = 3.0
+
+[weenie.string]
+Name = "Dark Tusker Shrine"
+LongDesc = "A menacing Tusker Shrine. An impression in the shape of a tusker paw can be clearly seen in the stones on the base of the shrine."
+
+[weenie.did]
+Setup = 0x02001718
+MotionTable = 0x090000CB
+SoundTable = 0x2000008C
+Icon = 0x06002927
+PhysicsEffectTable = 0x3400002A
+AlternateCurrency = 0x00008C66
+
+[[weenie.create_list]]
+destination_type = 4
+weenie_class_id = 35938
+stack_size = -1
+
+[[weenie.create_list]]
+destination_type = 4
+weenie_class_id = 35949
+stack_size = -1
+
+[[weenie.create_list]]
+destination_type = 4
+weenie_class_id = 35950
+stack_size = -1
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "The Dark Tusker Shrine grants you the item you desire from it."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+delay = 0.5
+extent = 1.0
+message = "You hear the quiet scraping of stone on stone as the Dark Tusker Shrine stops focusing on you."

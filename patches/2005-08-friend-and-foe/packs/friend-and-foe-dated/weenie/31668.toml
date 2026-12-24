@@ -1,0 +1,51 @@
+[[weenie]]
+class = 31668
+class_name = "ace31668-tomeofbloodandbone"
+type = "Hooker"
+last_modified = "2021-11-01 00:00:00"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/Friend_and_Foe)" }
+
+[weenie.int]
+ItemType = 128
+EncumbranceVal = 200
+ItemUseable = 32
+Value = 0
+PhysicsState = 1044
+HookType = 9
+
+[weenie.bool]
+IgnoreCollisions = true
+Ethereal = true
+GravityStatus = true
+Attackable = true
+Inscribable = true
+IsSellable = false
+
+[weenie.float]
+UseRadius = 3.0
+
+[weenie.string]
+Name = "Tome of Blood and Bone"
+LongDesc = "This is an ancient book of Falatacot origin.  It casts the spell Master's Voice, which raises the user's Focus by 10."
+
+[weenie.did]
+Setup = 0x02001414
+MotionTable = 0x0900018B
+SoundTable = 0x20000014
+Icon = 0x06005FE9
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You hear the whispering voice of Adhorix."
+
+[[weenie.emote.action]]
+type = "CastSpellInstant"
+order = 1
+delay = 0.5
+extent = 1.0
+spell_id = 3832

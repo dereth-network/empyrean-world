@@ -1,0 +1,140 @@
+[[weenie]]
+class = 36767
+class_name = "ace36767-asheron"
+type = "Creature"
+last_modified = "2022-08-22 03:09:27"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/Recollections)" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 51
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+Level = 710
+PhysicsState = 6292504
+RadarBlipColor = 8
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+DamageRating = 5
+
+[weenie.bool]
+Stuck = true
+Attackable = false
+SuppressGenerateEffect = true
+
+[weenie.float]
+DefaultScale = 1.2
+UseRadius = 3.0
+
+[weenie.string]
+Name = "Asheron"
+Template = "Master of the Lyceum"
+
+[weenie.did]
+Setup = 0x020009C8
+MotionTable = 0x09000001
+SoundTable = 0x20000001
+Icon = 0x06001F11
+PhysicsEffectTable = 0x34000004
+
+[weenie.attribute]
+Strength = { init_level = 400 }
+Endurance = { init_level = 600 }
+Quickness = { init_level = 100 }
+Coordination = { init_level = 300 }
+Focus = { init_level = 500 }
+Self = { init_level = 600 }
+
+[weenie.vital]
+MaxHealth = { init_level = 600, current_level = 900 }
+MaxStamina = { init_level = 390, current_level = 990 }
+MaxMana = { init_level = 4400, current_level = 5000 }
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "knorrquiddityseedwait"
+
+[[weenie.emote]]
+category = "Generation"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "Say"
+extent = 25.0
+message = "We have but a short time before the nightmare begins again."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "knorrquiddityseedwait"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You must wait %tqt to receive the reward."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "knorrquiddityseedwait"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "Asheron sighs deeply. \"The Beast with Many Heads turns its minds from our thoughts and dreams to our physical forms. He is coming. I am but a memory of a minor player in the battle between the light and the darkness.\""
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 2
+delay = 0.5
+extent = 1.0
+message = "Asheron turns dreamily to look at you."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 3
+delay = 0.5
+extent = 1.0
+message = "Asheron looks down at his hand as he pulls something from his pocket."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 4
+delay = 0.5
+extent = 1.0
+message = "I remember the people of your world. We have been watching your race with great hope. You have so much potential. Your people are among the few in the known worlds that may be able to save mine."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 5
+extent = 1.0
+destination_type = 0
+weenie_class_id = 36757
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 6
+delay = 0.5
+extent = 1.0
+message = "Give this to me in the waking world. It will help me remember. I often wish to forget the horrors I have seen which is why Aerbax has had so much success in invading my mind. I must not forget. My people are depending on me."
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 7
+extent = 1.0
+message = "knorrquiddityseedwait"

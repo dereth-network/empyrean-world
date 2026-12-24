@@ -9,3 +9,8 @@ The patch notes themselves are the original game's text, so they are linked here
 - [The wiki's page for On Bended Knee](https://wiki.dereth.network/wiki/On_Bended_Knee)
 - [Announcements](https://wiki.dereth.network/wiki/Announcements_-_2004/11_-_On_Bended_Knee)
 - [Release notes](https://wiki.dereth.network/wiki/Announcements_-_2004/11_-_On_Bended_Knee#Release_Notes)
+
+## Qin Xikit's Temple
+
+The temple at 42.4S, 91.1W came with this month by its page. October's file has other rooms there, so its landblock is the one of
+January 5, 2005.

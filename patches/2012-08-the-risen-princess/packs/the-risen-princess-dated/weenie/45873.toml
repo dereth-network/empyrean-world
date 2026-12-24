@@ -1,0 +1,354 @@
+[[weenie]]
+class = 45873
+class_name = "ace45873-masterrhan"
+type = "Creature"
+last_modified = "2022-08-22 03:09:27"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/The_Risen_Princess)" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 31
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+Level = 200
+PhysicsState = 6292504
+RadarBlipColor = 8
+Gender = 1
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+HeritageGroup = 10
+Faction1Bits = 4
+SocietyRankRadblo = 1001
+
+[weenie.bool]
+Stuck = true
+Attackable = false
+
+[weenie.float]
+UseRadius = 3.0
+
+[weenie.string]
+Name = "Master Rhan"
+Template = "Society Stipend Officer"
+
+[weenie.did]
+Setup = 0x0200196E
+MotionTable = 0x09000001
+SoundTable = 0x20000001
+PaletteBase = 0x0400007E
+Icon = 0x06000FF1
+
+[weenie.attribute]
+Strength = { init_level = 240 }
+Endurance = { init_level = 200 }
+Quickness = { init_level = 250 }
+Coordination = { init_level = 200 }
+Focus = { init_level = 290 }
+Self = { init_level = 290 }
+
+[weenie.vital]
+MaxHealth = { init_level = 196, current_level = 296 }
+MaxStamina = { init_level = 196, current_level = 396 }
+MaxMana = { init_level = 196, current_level = 486 }
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 2588
+palette = 85
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 2597
+palette = 85
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 38481
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 38482
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 38483
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 38484
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 38485
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 38486
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 38487
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 38488
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 38489
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+order = 1
+extent = 1.0
+message = "SocietyRankRadblo_1001-1001"
+min = 1001
+max = 1001
+stat = 289
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "SocietyMasterStipendCollectionTimer"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You've already collected a stipend from me this week. We do not give out advances on pay, and we do not hold back payments if you forget."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+extent = 1.0
+message = "You may collect your next stipend in %tqt."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "SocietyMasterStipendCollectionCounter@1-1"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "I don't believe I've spoken to you before. Very well, I'll explain how this works."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Now that you're a Master, you're entitled to a stipend from the Society's coffers. We pay out stipends once a week."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "If you miss your paytime, we'll pay out when you do get here, and then count out your next payment from that point. So, if you want to be paid regularly, it's up to you to come see me every week."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+extent = 1.0
+message = "When you reach certain milestones, such as collecting a year's worth of pay, we'll give out bonuses to commemorate the occasion."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 4
+extent = 1.0
+message = "That covers the basics. Here's your first stipend."
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 5
+extent = 1.0
+message = "give_stipend"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "SocietyMasterStipendCollectionCounter@52-52"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Ah, according to the logs, this is your 52nd stipend payment. Congratulations on making it through your first year as a Master."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "I have a little something extra for you, to commemorate this fine occasion..."
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 2
+extent = 1.0
+message = "give_stipend"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "SocietyMasterStipendCollectionCounter@52-52_2"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+destination_type = 0
+weenie_class_id = 38992
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Don't get too carried away out there."
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 2
+extent = 1.0
+message = "SocietyMasterStipendCollectionCounter"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "SocietyMasterStipendCollectionTimer"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+extent = 1.0
+message = "SocietyMasterStipendCollectionTimer"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 1
+extent = 1.0
+message = "SocietyMasterStipendCollectionCounter"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+order = 2
+extent = 1.0
+message = "SocietyMasterStipendCollectionCounter@1-1"
+min = 1
+max = 1
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "SocietyMasterStipendCollectionCounter@1-1"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "SocietyMasterStipendCollectionCounter@52-52"
+min = 52
+max = 52
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "SocietyMasterStipendCollectionCounter@52-52"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Everything looks in order, here's your stipend for the week."
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 1
+extent = 1.0
+message = "give_stipend"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "SocietyMasterStipendCollectionCounter@52-52_2"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Remember, we do not give out advances on pay, and we do not hold back payments if you forget."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Make sure to return promptly at this time next week."
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "SocietyRankRadblo_1001-1001"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "SocietyMasterStipendCollectionTimer"
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "SocietyRankRadblo_1001-1001"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You must be a Master of our Society before you may collect a stipend."
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "give_stipend"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+destination_type = 0
+weenie_class_id = 38236
+stack_size = 5
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 38546
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Give"
+order = 2
+extent = 1.0
+destination_type = 0
+weenie_class_id = 46454
+stack_size = 2
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+order = 3
+extent = 1.0
+message = "SocietyMasterStipendCollectionCounter@52-52_2"
+min = 52
+max = 52

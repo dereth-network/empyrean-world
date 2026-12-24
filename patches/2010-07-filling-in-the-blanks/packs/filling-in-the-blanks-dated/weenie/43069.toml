@@ -1,0 +1,629 @@
+[[weenie]]
+class = 43069
+class_name = "ace43069-guardianstatue"
+type = "Creature"
+last_modified = "2022-08-22 03:09:27"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "by id: class id between classes named in 2010-07-filling-in-the-blanks" }
+
+[weenie.int]
+ItemType = 16
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+PhysicsState = 2098200
+RadarBlipColor = 8
+ShowableOnRadar = 4
+
+[weenie.bool]
+Stuck = true
+Attackable = false
+AiImmobile = true
+DontTurnOrMoveWhenGiving = true
+NpcLooksLikeObject = true
+
+[weenie.float]
+ManaRate = 2.0
+DefaultScale = 1.2
+
+[weenie.string]
+Name = "Guardian Statue"
+
+[weenie.did]
+Setup = 0x0200101A
+MotionTable = 0x090001CC
+SoundTable = 0x200000A8
+ClothingBase = 0x10000728
+Icon = 0x0600304D
+PhysicsEffectTable = 0x340000A9
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 41932
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "MhoireCastleFlagStarted@10"
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 41933
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "MhoireCastleFlagStarted@11"
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 41934
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "MhoireCastleFlagStarted@12"
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "MhoireCastleGotAccess@6"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "MhoireCastleGotAccess@6"
+
+[[weenie.emote.action]]
+type = "LocalSignal"
+extent = 1.0
+message = "OpenMhoireCastle"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "MhoireCastleFlagStarted@10"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "MhoireBrand1@4"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "MhoireBrand1@4"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "The brand briefly flickers with blue flame, but nothing else happens."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "MhoireCastleFlagCounter@2-2_4"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "As the brand flares with blue flame, so do the eyes of the statue. The blue flame burns a third part of a mark onto your flesh, completing the Defender's Mark of House Mhoire."
+
+[[weenie.emote.action]]
+type = "TakeItems"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 41932
+stack_size = -1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 2
+extent = 1.0
+message = "Reward"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "MhoireCastleFlagCounter@1-1_4"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "As the brand flares with blue flame, so do the eyes of the statue. The blue flame burns a second part of a mark onto your flesh."
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 1
+extent = 1.0
+message = "MhoireBrand1"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 2
+extent = 1.0
+message = "MhoireCastleFlagCounter"
+
+[[weenie.emote.action]]
+type = "TakeItems"
+order = 3
+extent = 1.0
+destination_type = 0
+weenie_class_id = 41932
+stack_size = -1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "MhoireCastleFlagStarted@11"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "MhoireBrand2@4"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "MhoireBrand2@4"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "The brand briefly flickers with blue flame, but nothing else happens."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "MhoireCastleFlagCounter@2-2_5"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "As the brand flares with blue flame, so do the eyes of the statue. The blue flame burns a third part of a mark onto your flesh, completing the Defender's Mark of House Mhoire."
+
+[[weenie.emote.action]]
+type = "TakeItems"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 41933
+stack_size = -1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 2
+extent = 1.0
+message = "Reward"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "MhoireCastleFlagCounter@1-1_5"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "As the brand flares with blue flame, so do the eyes of the statue. The blue flame burns a second part of a mark onto your flesh."
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 1
+extent = 1.0
+message = "MhoireBrand2"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 2
+extent = 1.0
+message = "MhoireCastleFlagCounter"
+
+[[weenie.emote.action]]
+type = "TakeItems"
+order = 3
+extent = 1.0
+destination_type = 0
+weenie_class_id = 41933
+stack_size = -1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "MhoireCastleFlagStarted@12"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "MhoireBrand3@4"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "MhoireBrand3@4"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "The brand briefly flickers with blue flame, but nothing else happens."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "MhoireCastleFlagCounter@2-2_6"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "As the brand flares with blue flame, so do the eyes of the statue. The blue flame burns a third part of a mark onto your flesh, completing the Defender's Mark of House Mhoire."
+
+[[weenie.emote.action]]
+type = "TakeItems"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 41934
+stack_size = -1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 2
+extent = 1.0
+message = "Reward"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "MhoireCastleFlagCounter@1-1_6"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "As the brand flares with blue flame, so do the eyes of the statue. The blue flame burns a second part of a mark onto your flesh."
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 1
+extent = 1.0
+message = "MhoireBrand3"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 2
+extent = 1.0
+message = "MhoireCastleFlagCounter"
+
+[[weenie.emote.action]]
+type = "TakeItems"
+order = 3
+extent = 1.0
+destination_type = 0
+weenie_class_id = 41934
+stack_size = -1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "MhoireCastleGotAccess@6"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You examine the statue but notice nothing out of the ordinary."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "MhoireBrand1@4"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "MhoireCastleFlagCounter@2-2_4"
+min = 2
+max = 2
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "MhoireCastleFlagCounter@2-2_4"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "MhoireCastleFlagCounter@1-1_4"
+min = 1
+max = 1
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "MhoireCastleFlagCounter@1-1_4"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "As the brand flares with blue flame, so do the eyes of the statue. The blue flame burns part of a mark onto your flesh."
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 1
+extent = 1.0
+message = "MhoireBrand1"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 2
+extent = 1.0
+message = "MhoireCastleFlagCounter"
+
+[[weenie.emote.action]]
+type = "TakeItems"
+order = 3
+extent = 1.0
+destination_type = 0
+weenie_class_id = 41932
+stack_size = -1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "MhoireCastleFlagStarted@10"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "DidNotStart"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "MhoireBrand2@4"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "MhoireCastleFlagCounter@2-2_5"
+min = 2
+max = 2
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "MhoireCastleFlagCounter@2-2_5"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "MhoireCastleFlagCounter@1-1_5"
+min = 1
+max = 1
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "MhoireCastleFlagCounter@1-1_5"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "As the brand flares with blue flame, so do the eyes of the statue. The blue flame burns part of a mark onto your flesh."
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 1
+extent = 1.0
+message = "MhoireBrand2"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 2
+extent = 1.0
+message = "MhoireCastleFlagCounter"
+
+[[weenie.emote.action]]
+type = "TakeItems"
+order = 3
+extent = 1.0
+destination_type = 0
+weenie_class_id = 41933
+stack_size = -1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "MhoireCastleFlagStarted@11"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "DidNotStart"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "MhoireBrand3@4"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "MhoireCastleFlagCounter@2-2_6"
+min = 2
+max = 2
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "MhoireCastleFlagCounter@2-2_6"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "MhoireCastleFlagCounter@1-1_6"
+min = 1
+max = 1
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "MhoireCastleFlagCounter@1-1_6"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "As the brand flares with blue flame, so do the eyes of the statue. The blue flame burns part of a mark onto your flesh."
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 1
+extent = 1.0
+message = "MhoireBrand3"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 2
+extent = 1.0
+message = "MhoireCastleFlagCounter"
+
+[[weenie.emote.action]]
+type = "TakeItems"
+order = 3
+extent = 1.0
+destination_type = 0
+weenie_class_id = 41934
+stack_size = -1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "MhoireCastleFlagStarted@12"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "DidNotStart"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "DidNotStart"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You hold the brand expectantly up to the statue, but nothing happens."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+extent = 1.0
+message = "You suspect that the magic only works for those who start at the beginning."
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "Reward"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+extent = 1.0
+message = "MhoireBrand1"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 1
+extent = 1.0
+message = "MhoireBrand2"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 2
+extent = 1.0
+message = "MhoireBrand3"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 3
+extent = 1.0
+message = "MhoireCastleFlagStarted"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 4
+extent = 1.0
+message = "MhoireCastleFlagCounter"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 5
+extent = 1.0
+message = "MhoireCastleFlagWait"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 6
+extent = 1.0
+message = "MhoireCastleGotAccess"
+
+[[weenie.emote.action]]
+type = "AwardNoShareXP"
+order = 7
+extent = 1.0
+amount_64 = 100000000
+hero_xp_64 = 0
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 8
+extent = 1.0
+message = "The gargoyle drops a coin from its mouth!"
+
+[[weenie.emote.action]]
+type = "Give"
+order = 9
+extent = 1.0
+destination_type = 0
+weenie_class_id = 35383
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "LocalSignal"
+order = 10
+extent = 1.0
+message = "OpenMhoireCastle"

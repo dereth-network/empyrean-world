@@ -1,0 +1,115 @@
+[[weenie]]
+class = 36125
+class_name = "ace36125-human"
+type = "Creature"
+last_modified = "2021-11-17 16:56:08"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "by id: class id between classes named in 2007-10-masked-memories" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 31
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+Level = 1
+MaxGeneratedObjects = 1
+InitGeneratedObjects = 0
+PhysicsState = 4195348
+RadarBlipColor = 8
+GeneratorDestructionType = 2
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+
+[weenie.bool]
+Stuck = true
+AllowGive = true
+Attackable = false
+
+[weenie.float]
+UseRadius = 3.0
+Translucency = 0.5
+
+[weenie.string]
+Name = "Human"
+
+[weenie.did]
+Setup = 0x02000041
+MotionTable = 0x09000028
+SoundTable = 0x20000012
+Icon = 0x06001227
+
+[weenie.skill]
+Deception = { sac = 2, init_level = 999 }
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 36054
+
+[[weenie.emote.action]]
+type = "InqMyQuest"
+extent = 1.0
+message = "ClaudeGotReflection@16"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "ClaudeGotReflection@16"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "It does not react to the interaction."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "ClaudeGotReflection@16"
+
+[[weenie.emote.action]]
+type = "StampMyQuest"
+extent = 1.0
+message = "ClaudeGotReflection"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+extent = 1.0
+message = "You hold the gem up, and its energy flashes from it to the Virindi."
+
+[[weenie.emote.action]]
+type = "Say"
+order = 2
+extent = 80.0
+message = "I bring relief for those have been wounded and come to this sanctuary. I am a healer."
+
+[[weenie.emote.action]]
+type = "LocalSignal"
+order = 3
+extent = 1.0
+message = "ClaudeCount"
+
+[[weenie.emote.action]]
+type = "Generate"
+order = 4
+extent = 1.0
+
+[[weenie.generator]]
+probability = -1.0
+weenie_class_id = 36577
+delay = 0.0
+init_create = 1
+max_create = 1
+when_create = 1
+where_create = 1
+stack_size = -1
+palette_id = 0
+shade = 0.0
+obj_cell_id = 0x00000000
+origin_x = 0.0
+origin_y = 0.0
+origin_z = 0.0
+angles_w = 1.0
+angles_x = 0.0
+angles_y = 0.0
+angles_z = 0.0

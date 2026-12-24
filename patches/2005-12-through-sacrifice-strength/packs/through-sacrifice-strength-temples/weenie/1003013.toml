@@ -1,0 +1,690 @@
+[[weenie]]
+class = 1003013
+class_name = "staffwardenofforgetfulness"
+type = "Creature"
+prov = { from = "authored", by = "Dereth Network", note = "inferred: its gem was to be had until February 2012 (https://wiki.dereth.network/wiki/Staff_Gem_of_Forgetfulness), and from December 2005 only from a Warden (https://wiki.dereth.network/wiki/Attribute_and_Skill_Redistribution); named and made as the others are, under a number of our own" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 66
+ItemsCapacity = -1
+ContainersCapacity = -1
+Mass = 120
+ItemUseable = 32
+ArmorType = 0
+PhysicsState = 6292504
+RadarBlipColor = 3
+ShowableOnRadar = 1
+PlayerKillerStatus = 16
+XpOverride = 78
+
+[weenie.bool]
+AllowGive = true
+Stuck = true
+IgnoreCollisions = true
+ReportCollisions = true
+GravityStatus = true
+Attackable = false
+ReportCollisionsAsEnvironment = true
+AllowEdgeSlide = true
+AiImmobile = true
+DontTurnOrMoveWhenGiving = true
+NpcLooksLikeObject = true
+
+[weenie.float]
+DefaultScale = 0.5
+UseRadius = 3.0
+
+[weenie.string]
+Name = "Staff Warden of Forgetfulness"
+
+[weenie.did]
+Setup = 0x02000398
+MotionTable = 0x090000CB
+SoundTable = 0x2000008C
+Icon = 0x060010E8
+PhysicsEffectTable = 0x3400002A
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 0.1
+extent = 1.0
+message = "Yield to me your token, that your memories may be washed away. Seek the Servant of Forgetfulness."
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 32399
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+delay = 0.1
+extent = 1.0
+message = "ForgetfulnessGemsTaken@1"
+min = 0
+max = 2
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "ForgetfulnessGemsTaken@1"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 0.1
+extent = 1.0
+message = "May you find peace with yourself and your memories."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+delay = 0.1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 22344
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 2
+delay = 0.1
+extent = 1.0
+message = "ForgetfulnessGemsTaken"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 3
+delay = 0.1
+extent = 1.0
+message = "Forgetfulness6days"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 4
+delay = 0.1
+extent = 1.0
+message = "Forgetfulness13days"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 5
+delay = 0.1
+extent = 1.0
+message = "Forgetfulness20days"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 6
+delay = 0.1
+extent = 1.0
+message = "You may receive up to four total Gems of Forgetfulness before you must then wait a week."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "ForgetfulnessGemsTaken@1"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+delay = 0.1
+extent = 1.0
+message = "ForgetfulnessGemsTaken@2"
+min = 3
+max = 3
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "ForgetfulnessGemsTaken@2"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 0.1
+extent = 1.0
+message = "May you find peace with yourself and your memories."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+delay = 0.1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 22344
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 2
+delay = 0.1
+extent = 1.0
+message = "ForgetfulnessGemsTaken"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 3
+delay = 0.1
+extent = 1.0
+message = "Forgetfulness6days"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 4
+delay = 0.1
+extent = 1.0
+message = "Forgetfulness13days"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 5
+delay = 0.1
+extent = 1.0
+message = "Forgetfulness20days"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 6
+delay = 0.1
+extent = 1.0
+message = "You must now wait a week before receiving another Gem of Forgetfulness."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 7
+delay = 0.1
+extent = 1.0
+message = "Once you have received more than eight total, your waiting time will lengthen to two weeks."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "ForgetfulnessGemsTaken@2"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+delay = 0.1
+extent = 1.0
+message = "ForgetfulnessGemsTaken@3"
+min = 4
+max = 6
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "ForgetfulnessGemsTaken@3"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+delay = 0.1
+extent = 1.0
+message = "Forgetfulness6days@3"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "Forgetfulness6days@3"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 0.1
+extent = 1.0
+message = "You may not receive another gem for %tqt."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "Forgetfulness6days@3"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 0.1
+extent = 1.0
+message = "May you find peace with yourself and your memories."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+delay = 0.1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 22344
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 2
+delay = 0.1
+extent = 1.0
+message = "ForgetfulnessGemsTaken"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 3
+delay = 0.1
+extent = 1.0
+message = "Forgetfulness6days"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 4
+delay = 0.1
+extent = 1.0
+message = "Forgetfulness13days"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 5
+delay = 0.1
+extent = 1.0
+message = "Forgetfulness20days"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 6
+delay = 0.1
+extent = 1.0
+message = "You must now wait a week before receiving another Gem of Forgetfulness."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 7
+delay = 0.1
+extent = 1.0
+message = "Once you have received more than eight total, your waiting time will lengthen to two weeks."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "ForgetfulnessGemsTaken@3"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+delay = 0.1
+extent = 1.0
+message = "ForgetfulnessGemsTaken@4"
+min = 7
+max = 7
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "ForgetfulnessGemsTaken@4"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+delay = 0.1
+extent = 1.0
+message = "Forgetfulness6days@4"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "Forgetfulness6days@4"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 0.1
+extent = 1.0
+message = "You may not receive another gem for %tqt."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "Forgetfulness6days@4"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 0.1
+extent = 1.0
+message = "May you find peace with yourself and your memories."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+delay = 0.1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 22344
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 2
+delay = 0.1
+extent = 1.0
+message = "ForgetfulnessGemsTaken"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 3
+delay = 0.1
+extent = 1.0
+message = "Forgetfulness6days"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 4
+delay = 0.1
+extent = 1.0
+message = "Forgetfulness13days"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 5
+delay = 0.1
+extent = 1.0
+message = "Forgetfulness20days"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 6
+delay = 0.1
+extent = 1.0
+message = "You must now wait two weeks before receiving another Gem of Forgetfulness."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 7
+delay = 0.1
+extent = 1.0
+message = "Once you have received more than sixteen total, your waiting time will lengthen to three weeks."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "ForgetfulnessGemsTaken@4"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+delay = 0.1
+extent = 1.0
+message = "ForgetfulnessGemsTaken@5"
+min = 8
+max = 14
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "ForgetfulnessGemsTaken@5"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+delay = 0.1
+extent = 1.0
+message = "Forgetfulness13days@5"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "Forgetfulness13days@5"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 0.1
+extent = 1.0
+message = "You may not receive another gem for %tqt."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "Forgetfulness13days@5"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 0.1
+extent = 1.0
+message = "May you find peace with yourself and your memories."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+delay = 0.1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 22344
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 2
+delay = 0.1
+extent = 1.0
+message = "ForgetfulnessGemsTaken"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 3
+delay = 0.1
+extent = 1.0
+message = "Forgetfulness6days"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 4
+delay = 0.1
+extent = 1.0
+message = "Forgetfulness13days"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 5
+delay = 0.1
+extent = 1.0
+message = "Forgetfulness20days"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 6
+delay = 0.1
+extent = 1.0
+message = "You must now wait two weeks before receiving another Gem of Forgetfulness."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 7
+delay = 0.1
+extent = 1.0
+message = "Once you have received more than sixteen total, your waiting time will lengthen to three weeks."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "ForgetfulnessGemsTaken@5"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+delay = 0.1
+extent = 1.0
+message = "ForgetfulnessGemsTaken@6"
+min = 15
+max = 15
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "ForgetfulnessGemsTaken@6"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+delay = 0.1
+extent = 1.0
+message = "Forgetfulness13days@6"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "Forgetfulness13days@6"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 0.1
+extent = 1.0
+message = "You may not receive another gem for %tqt."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "Forgetfulness13days@6"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 0.1
+extent = 1.0
+message = "May you find peace with yourself and your memories."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+delay = 0.1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 22344
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 2
+delay = 0.1
+extent = 1.0
+message = "ForgetfulnessGemsTaken"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 3
+delay = 0.1
+extent = 1.0
+message = "Forgetfulness6days"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 4
+delay = 0.1
+extent = 1.0
+message = "Forgetfulness13days"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 5
+delay = 0.1
+extent = 1.0
+message = "Forgetfulness20days"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 6
+delay = 0.1
+extent = 1.0
+message = "You must now wait three weeks before receiving another Gem of Forgetfulness."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "ForgetfulnessGemsTaken@6"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+delay = 0.1
+extent = 1.0
+message = "ForgetfulnessGemsTaken@7"
+min = 16
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "ForgetfulnessGemsTaken@7"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+delay = 0.1
+extent = 1.0
+message = "Forgetfulness20days@7"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "Forgetfulness20days@7"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 0.1
+extent = 1.0
+message = "You may not receive another gem for %tqt."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "Forgetfulness20days@7"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 0.1
+extent = 1.0
+message = "May you find peace with yourself and your memories."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+delay = 0.1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 22344
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 2
+delay = 0.1
+extent = 1.0
+message = "ForgetfulnessGemsTaken"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 3
+delay = 0.1
+extent = 1.0
+message = "Forgetfulness6days"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 4
+delay = 0.1
+extent = 1.0
+message = "Forgetfulness13days"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 5
+delay = 0.1
+extent = 1.0
+message = "Forgetfulness20days"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 6
+delay = 0.1
+extent = 1.0
+message = "You must now wait three weeks before receiving another Gem of Forgetfulness."

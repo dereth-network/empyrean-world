@@ -1,0 +1,61 @@
+[[weenie]]
+class = 73182
+class_name = "ace73182-wardedportal"
+type = "Creature"
+last_modified = "2024-07-15 02:34:18"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "inferred: every newer class it names is of this patch" }
+
+[weenie.int]
+ItemType = 16
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+PhysicsState = 6294556
+RadarBlipColor = 4
+ShowableOnRadar = 4
+
+[weenie.bool]
+Stuck = true
+AllowGive = true
+Attackable = false
+AiImmobile = true
+DontTurnOrMoveWhenGiving = true
+NpcLooksLikeObject = true
+
+[weenie.float]
+UseRadius = -0.1
+
+[weenie.string]
+Name = "Warded Portal"
+LongDesc = "This portal cannot be recalled, linked nor summoned."
+
+[weenie.did]
+Setup = 0x020006F4
+MotionTable = 0x09000003
+SoundTable = 0x20000014
+Icon = 0x0600106B
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 36401
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "The skeletal remains of the zombie disrupts the wards on the portal just long enough for you to step in."
+
+[[weenie.emote.action]]
+type = "CastSpellInstant"
+order = 1
+extent = 1.0
+spell_id = 4200
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "The portal is warded with powerful magic."

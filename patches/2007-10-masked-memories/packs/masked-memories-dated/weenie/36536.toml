@@ -1,0 +1,300 @@
+[[weenie]]
+class = 36536
+class_name = "ace36536-guardli"
+type = "Creature"
+last_modified = "2022-08-22 03:09:27"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/Masked_Memories)" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 31
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+Level = 109
+PhysicsState = 6292504
+RadarBlipColor = 8
+Gender = 2
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+HeritageGroup = 3
+DamageRating = 5
+
+[weenie.bool]
+Stuck = true
+IgnoreCollisions = true
+ReportCollisions = true
+GravityStatus = true
+Attackable = false
+ReportCollisionsAsEnvironment = true
+AllowEdgeSlide = true
+
+[weenie.float]
+UseRadius = 3.0
+
+[weenie.string]
+Name = "Guard Li"
+Template = "Soldier"
+
+[weenie.did]
+Setup = 0x0200004E
+MotionTable = 0x09000001
+SoundTable = 0x20000001
+PaletteBase = 0x0400007E
+Icon = 0x06001036
+EyesTexture = 0x0500106B
+NoseTexture = 0x0500107D
+MouthTexture = 0x050010A0
+EyesPalette = 0x040004AE
+SkinPalette = 0x040004A4
+
+[weenie.attribute]
+Strength = { init_level = 150 }
+Endurance = { init_level = 150 }
+Quickness = { init_level = 200 }
+Coordination = { init_level = 200 }
+Focus = { init_level = 90 }
+Self = { init_level = 90 }
+
+[weenie.vital]
+MaxHealth = { init_level = 50, current_level = 125 }
+MaxStamina = { init_level = 70, current_level = 220 }
+MaxMana = { init_level = 10, current_level = 100 }
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 23698
+stack_size = 1
+shade = 1.0
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 32698
+stack_size = 1
+shade = 1.0
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 21150
+stack_size = 1
+palette = 21
+shade = 0.5
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 21151
+stack_size = 1
+palette = 21
+shade = 0.5
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 21152
+stack_size = 1
+palette = 21
+shade = 0.5
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 21153
+stack_size = 1
+palette = 21
+shade = 0.5
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 21154
+stack_size = 1
+palette = 21
+shade = 0.5
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 21155
+stack_size = 1
+palette = 21
+shade = 0.5
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 21156
+stack_size = 1
+palette = 21
+shade = 0.5
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 21157
+stack_size = 1
+palette = 21
+shade = 0.5
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 21159
+stack_size = 1
+palette = 21
+shade = 0.5
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 127
+stack_size = 1
+palette = 14
+shade = 0.4
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 130
+stack_size = 1
+palette = 14
+shade = 0.4
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+order = 2
+extent = 1.0
+message = "TestLevel"
+min = 100
+max = 999
+stat = 25
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "shadowtouchedvirindiparadoxkillcount@KillTaskInProgress"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "shadowtouchedvirindiparadoxkillcount@KillTaskCompleted"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "shadowtouchedvirindiparadoxkillcount@KillTaskCompleted"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Your task was effectively done. Here is your reward. This shaft can serve as the heartwood of a new scepter, should you have other appropriate pieces."
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 1
+extent = 1.0
+message = "ShadowTouchedVirindiParadoxKillTask"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 2
+extent = 1.0
+message = "shadowtouchedvirindiparadoxkillcount"
+
+[[weenie.emote.action]]
+type = "AwardNoShareXP"
+order = 3
+extent = 1.0
+amount_64 = 32000000
+hero_xp_64 = 0
+
+[[weenie.emote.action]]
+type = "Give"
+order = 4
+extent = 1.0
+destination_type = 0
+weenie_class_id = 36546
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "ShadowTouchedVirindiParadoxKillTask"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+delay = 1.0
+extent = 1.0
+message = "ShadowTouchedVirindiParadoxKillTask@%tqt"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "ShadowTouchedVirindiParadoxKillTask"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "shadowtouchedvirindiparadoxkillcount@KillTaskInProgress"
+min = 1
+max = 2147483647
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "shadowtouchedvirindiparadoxkillcount@KillTaskInProgress"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Greetings, wanderer. I have been stationed in this ill-begotten place to seek those who would aid against one of Aerbax's more recent creations - the Shadow-touched Virindi Paradox. Who could know that the Virindi Paradox could corrupt itself even further..."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Slay 75 of these things and return to me, and I shall reward you."
+
+[[weenie.emote.action]]
+type = "SetQuestCompletions"
+order = 2
+extent = 1.0
+message = "shadowtouchedvirindiparadoxkillcount"
+amount = 0
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "shadowtouchedvirindiparadoxkillcount@KillTaskCompleted"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "I see you haven't completed your task. Return to me when you've killed 75 Shadow-touched Virindi Paradox."
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "TestLevel"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "ShadowTouchedVirindiParadoxKillTask"
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "TestLevel"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You do not meet the requirements to do this task."

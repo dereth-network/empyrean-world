@@ -1,0 +1,148 @@
+[[weenie]]
+class = 44630
+class_name = "ace44630-shadowsoldier"
+type = "Creature"
+last_modified = "2023-05-15 03:25:02"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/A_Rising_Darkness)" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 31
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+Level = 275
+MaxGeneratedObjects = 5
+InitGeneratedObjects = 0
+PhysicsState = 6292504
+RadarBlipColor = 8
+Gender = 2
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+HeritageGroup = 5
+
+[weenie.bool]
+Stuck = true
+Attackable = false
+
+[weenie.float]
+GeneratorRadius = 10.0
+UseRadius = 3.0
+
+[weenie.string]
+Name = "Shadow Soldier"
+
+[weenie.did]
+Setup = 0x02001970
+MotionTable = 0x090001FF
+SoundTable = 0x20000002
+PaletteBase = 0x0400007E
+Icon = 0x06001036
+EyesTexture = 0x05001063
+NoseTexture = 0x05001086
+MouthTexture = 0x050010B3
+HairPalette = 0x0400200F
+EyesPalette = 0x04001F39
+SkinPalette = 0x04001F2E
+
+[weenie.attribute]
+Strength = { init_level = 290 }
+Endurance = { init_level = 260 }
+Quickness = { init_level = 290 }
+Coordination = { init_level = 290 }
+Focus = { init_level = 200 }
+Self = { init_level = 200 }
+
+[weenie.vital]
+MaxHealth = { init_level = 196, current_level = 326 }
+MaxStamina = { init_level = 196, current_level = 456 }
+MaxMana = { init_level = 196, current_level = 396 }
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 6046
+palette = 14
+shade = 0.5
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 55
+palette = 93
+shade = 1.0
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 2587
+palette = 93
+shade = 1.0
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 1
+extent = 1.0
+message = "TalkShadowSoldier@3"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TalkShadowSoldier@3"
+
+[[weenie.emote.action]]
+type = "InqMyQuest"
+extent = 1.0
+message = "GYColoRewardGiverInProgress@3"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "GYColoRewardGiverInProgress@3"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Our other forces in the area could use your help."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "GYColoRewardGiverInProgress@3"
+
+[[weenie.emote.action]]
+type = "StampMyQuest"
+extent = 1.0
+message = "GYColoRewardGiverInProgress"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Come to help with the siege?"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "You'd better be ready for this."
+
+[[weenie.emote.action]]
+type = "Generate"
+order = 3
+extent = 1.0
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "TalkShadowSoldier@3"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "The Shadow Soldier gives you a cold stare."

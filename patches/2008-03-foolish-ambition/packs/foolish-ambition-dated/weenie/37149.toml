@@ -1,0 +1,177 @@
+[[weenie]]
+class = 37149
+class_name = "ace37149-jestersprisonportal"
+type = "Creature"
+last_modified = "2021-11-29 06:19:28"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "by id: class id between classes named in 2008-03-foolish-ambition" }
+
+[weenie.int]
+ItemType = 16
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+PhysicsState = 6294556
+RadarBlipColor = 4
+ShowableOnRadar = 1
+
+[weenie.bool]
+Stuck = true
+Attackable = false
+AiImmobile = true
+DontTurnOrMoveWhenGiving = true
+NpcLooksLikeObject = true
+
+[weenie.float]
+UseRadius = 1.0
+
+[weenie.string]
+Name = "Jester's Prison Portal"
+Use = "Restricted to characters of Level 160 or greater."
+LongDesc = "This portal cannot be recalled, linked nor summoned."
+
+[weenie.did]
+Setup = 0x020005D5
+MotionTable = 0x09000003
+SoundTable = 0x20000014
+Icon = 0x0600106B
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "CheckCell"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "JesterReachedCell@2"
+
+[[weenie.emote.action]]
+type = "InqYesNo"
+extent = 1.0
+message = "InqYesNo_5"
+test_string = "Return to the Jester's cell?"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "OnJesterPart2@2"
+
+[[weenie.emote.action]]
+type = "CastSpellInstant"
+extent = 1.0
+spell_id = 4253
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "JesterReachedHallway"
+
+[[weenie.emote.action]]
+type = "InqYesNo"
+extent = 1.0
+message = "InqYesNo_6"
+test_string = "Return to the prison hallway?"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "OnJesterPart2@2"
+
+[[weenie.emote.action]]
+type = "CastSpellInstant"
+extent = 1.0
+spell_id = 4252
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "JesterReachedCell@2"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "CheckHallway"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "JesterReachedHallway"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "Entrance"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "InqYesNo_5"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "OnJesterPart2@2"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "InqYesNo_6"
+
+[[weenie.emote.action]]
+type = "CastSpellInstant"
+extent = 1.0
+spell_id = 4254
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "InqYesNo_5"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "Entrance"
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "InqYesNo_6"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "Entrance"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "CheckCell"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "JesterReachedCell@2"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "CheckHallway"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "JesterReachedHallway"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "Entrance"
+
+[[weenie.emote.action]]
+type = "CastSpellInstant"
+extent = 1.0
+spell_id = 4255

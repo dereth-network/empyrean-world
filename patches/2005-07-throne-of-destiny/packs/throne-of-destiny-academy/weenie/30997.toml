@@ -1,0 +1,124 @@
+[[weenie]]
+class = 30997
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "Exploration Society academy, reconstructed from the later world. https://asheron.info/wiki/index.php/Training_Academy_Quest Use the heritage's hair colors until the fixed palette exists." }
+type = "Vendor"
+remove_fields = ["did.CombatTable"]
+
+[weenie.int]
+MerchandiseItemTypes = 0
+MerchandiseMinValue = 0
+MerchandiseMaxValue = 10000
+PhysicsState = 2098200
+Gender = 1
+HeritageGroup = 1
+
+[weenie.bool]
+IgnoreCollisions = true
+GravityStatus = true
+DealMagicalItems = true
+
+[weenie.float]
+BuyPrice = 0.9
+SellPrice = 1.0
+
+[weenie.string]
+Name = "Academy Researcher"
+Sex = "Male"
+HeritageGroup = "Aluvian"
+Template = "Exploration Society Agent"
+
+[weenie.did]
+Setup = 0x02000001
+SoundTable = 0x20000001
+EyesTexture = 0x0500112F
+NoseTexture = 0x05001177
+MouthTexture = 0x050011C6
+EyesPalette = 0x040004AE
+SkinPalette = 0x040002BA
+
+[weenie.vital]
+MaxHealth = { current_level = 35 }
+MaxStamina = { current_level = 70 }
+MaxMana = { current_level = 130 }
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 118
+palette = 9
+shade = 0.6667
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 130
+palette = 4
+shade = 0.333333
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 10696
+palette = 9
+shade = 0.5
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 127
+palette = 14
+shade = 1.0
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 133
+palette = 2
+shade = 0.25
+
+[[weenie.create_list]]
+destination_type = 4
+weenie_class_id = 12711
+stack_size = -1
+
+[[weenie.emote]]
+category = "Vendor"
+probability = 1.0
+vendor_type = 1
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "You wish to purchase the Oil of Rendering? Please do! It's the only thing I have left!"
+
+[[weenie.emote.action]]
+type = "PopUp"
+order = 2
+extent = 1.0
+message = "To purchase items, select an item in the vendor's inventory and click on the 'Buy Item' button. If you want to sell something, drag the item from your inventory onto the vendor's inventory panel, then click the 'Sell Item\" Button."
+
+[[weenie.emote]]
+category = "Vendor"
+probability = 1.0
+vendor_type = 2
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Walk upstairs and visit the Senior Guard. I hear he has a job for you. While you're up there, you may want to pay a visit to the Wordsmith, Shopkeep, and Academy Crier as well."
+
+[[weenie.emote]]
+category = "Vendor"
+probability = 1.0
+vendor_type = 4
+
+[[weenie.emote.action]]
+type = "PopUp"
+extent = 1.0
+message = "Use the Oil of Rendering to improve your Training Weapon.Double click the Oil, then click on your weapon."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Excellent choice, my friend!"

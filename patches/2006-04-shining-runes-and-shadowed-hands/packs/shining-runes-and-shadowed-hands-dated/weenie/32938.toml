@@ -1,0 +1,171 @@
+[[weenie]]
+class = 32938
+class_name = "ace32938-guardianofthemonolith"
+type = "Creature"
+last_modified = "2021-11-01 00:00:00"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/Shining_Runes_and_Shadowed_Hands)" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 38
+PaletteTemplate = 14
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 1
+Level = 165
+ArmorType = 0
+CombatMode = 2
+TargetingTactic = 9
+PhysicsState = 4195336
+RadarBlipColor = 2
+ShowableOnRadar = 4
+XpOverride = 0
+
+[weenie.bool]
+Stuck = true
+AiUsesMana = true
+LightsStatus = true
+NeverFailCasting = true
+IgnoreMagicArmor = true
+
+[weenie.float]
+HeartbeatInterval = 5.0
+HeartbeatTimestamp = 0.0
+HealthRate = 0.067
+StaminaRate = 5.0
+ManaRate = 2.0
+Shade = 0.5
+ArmorModVsSlash = 1.0
+ArmorModVsPierce = 0.75
+ArmorModVsBludgeon = 0.75
+ArmorModVsCold = 1.0
+ArmorModVsFire = 100.0
+ArmorModVsAcid = 0.75
+ArmorModVsElectric = 0.75
+VisualAwarenessRange = 17.0
+PowerupTime = 2.3
+ChargeSpeed = 1.0
+DefaultScale = 3.0
+RegenerationInterval = 300.0
+GeneratorRadius = 15.0
+ResistSlash = 0.5
+ResistPierce = 0.5
+ResistBludgeon = 0.5
+ResistFire = 1.0
+ResistCold = 0.0
+ResistAcid = 0.5
+ResistElectric = 0.5
+ResistHealthBoost = 1.0
+ResistStaminaDrain = 0.15
+ResistStaminaBoost = 1.0
+ResistManaDrain = 0.15
+ResistManaBoost = 1.0
+PhysicsScriptIntensity = 1.0
+AiUseMagicDelay = 3.0
+SpellGestureSpeedMod = 1.0
+SpellStanceSpeedMod = 1.0
+ObviousRadarRange = 10.0
+FocusedProbability = 0.6
+ResistHealthDrain = 0.15
+
+[weenie.string]
+Name = "Guardian of the Monolith"
+
+[weenie.did]
+Setup = 0x02000A0B
+MotionTable = 0x09000006
+SoundTable = 0x20000015
+CombatTable = 0x30000008
+PaletteBase = 0x0400141E
+ClothingBase = 0x1000067F
+Icon = 0x06001224
+PhysicsEffectTable = 0x3400005D
+
+[weenie.attribute]
+Strength = { init_level = 280 }
+Endurance = { init_level = 280 }
+Quickness = { init_level = 180 }
+Coordination = { init_level = 180 }
+Focus = { init_level = 180 }
+Self = { init_level = 180 }
+
+[weenie.vital]
+MaxHealth = { init_level = 74860, current_level = 75000 }
+MaxStamina = { init_level = 2720, current_level = 3000 }
+MaxMana = { init_level = 1020, current_level = 200 }
+
+[weenie.skill]
+MeleeDefense = { sac = 3, init_level = 397 }
+MissileDefense = { sac = 3, init_level = 489 }
+MagicDefense = { sac = 3, init_level = 394 }
+ManaConversion = { sac = 3, init_level = 285 }
+Jump = { sac = 3, init_level = 295 }
+Run = { sac = 3, init_level = 260 }
+LifeMagic = { sac = 3, init_level = 285 }
+WarMagic = { sac = 3, init_level = 285 }
+UnarmedCombat = { sac = 3, init_level = 384 }
+
+[weenie.body_part]
+Head = { d_type = 4, base_armor = 300, armor_vs_slash = 300, armor_vs_pierce = 225, armor_vs_bludgeon = 225, armor_vs_cold = 300, armor_vs_fire = 30000, armor_vs_acid = 225, armor_vs_electric = 225, bh = 1, hlf = 0.33, hrf = 0.33, hlb = 0.33, hrb = 0.33 }
+Chest = { d_type = 4, base_armor = 300, armor_vs_slash = 300, armor_vs_pierce = 225, armor_vs_bludgeon = 225, armor_vs_cold = 300, armor_vs_fire = 30000, armor_vs_acid = 225, armor_vs_electric = 225, bh = 2, hlf = 0.44, mlf = 0.17, hrf = 0.44, mrf = 0.17, hlb = 0.44, mlb = 0.17, hrb = 0.44, mrb = 0.17 }
+Abdomen = { d_type = 4, base_armor = 300, armor_vs_slash = 300, armor_vs_pierce = 225, armor_vs_bludgeon = 225, armor_vs_cold = 300, armor_vs_fire = 30000, armor_vs_acid = 225, armor_vs_electric = 225, bh = 3, mlf = 0.17, mrf = 0.17, mlb = 0.17, mrb = 0.17 }
+UpperArm = { d_type = 4, base_armor = 300, armor_vs_slash = 300, armor_vs_pierce = 225, armor_vs_bludgeon = 225, armor_vs_cold = 300, armor_vs_fire = 30000, armor_vs_acid = 225, armor_vs_electric = 225, bh = 1, hlf = 0.23, mlf = 0.03, hrf = 0.23, mrf = 0.03, hlb = 0.23, mlb = 0.03, hrb = 0.23, mrb = 0.03 }
+LowerArm = { d_type = 4, base_armor = 300, armor_vs_slash = 300, armor_vs_pierce = 225, armor_vs_bludgeon = 225, armor_vs_cold = 300, armor_vs_fire = 30000, armor_vs_acid = 225, armor_vs_electric = 225, bh = 2, mlf = 0.3, mrf = 0.3, mlb = 0.3, mrb = 0.3 }
+Hand = { d_type = 4, d_val = 200, d_var = 0.75, base_armor = 300, armor_vs_slash = 300, armor_vs_pierce = 225, armor_vs_bludgeon = 225, armor_vs_cold = 300, armor_vs_fire = 30000, armor_vs_acid = 225, armor_vs_electric = 225, bh = 2, mlf = 0.2, mrf = 0.2, mlb = 0.2, mrb = 0.2 }
+UpperLeg = { d_type = 4, base_armor = 300, armor_vs_slash = 300, armor_vs_pierce = 225, armor_vs_bludgeon = 225, armor_vs_cold = 300, armor_vs_fire = 30000, armor_vs_acid = 225, armor_vs_electric = 225, bh = 3, mlf = 0.13, llf = 0.18, mrf = 0.13, lrf = 0.18, mlb = 0.13, llb = 0.18, mrb = 0.13, lrb = 0.18 }
+LowerLeg = { d_type = 4, base_armor = 300, armor_vs_slash = 300, armor_vs_pierce = 225, armor_vs_bludgeon = 225, armor_vs_cold = 300, armor_vs_fire = 30000, armor_vs_acid = 225, armor_vs_electric = 225, bh = 3, llf = 0.6, lrf = 0.6, llb = 0.6, lrb = 0.6 }
+Foot = { d_type = 4, d_val = 200, d_var = 0.75, base_armor = 300, armor_vs_slash = 300, armor_vs_pierce = 225, armor_vs_bludgeon = 225, armor_vs_cold = 300, armor_vs_fire = 30000, armor_vs_acid = 225, armor_vs_electric = 225, bh = 3, llf = 0.22, lrf = 0.22, llb = 0.22, lrb = 0.22 }
+
+[weenie.spell_book]
+2129 = 2.05
+2141 = 2.05
+
+[[weenie.create_list]]
+destination_type = 9
+weenie_class_id = 32941
+shade = 1.0
+
+[[weenie.create_list]]
+destination_type = 9
+weenie_class_id = 32941
+shade = 1.0
+
+[[weenie.create_list]]
+destination_type = 9
+weenie_class_id = 32941
+shade = 1.0
+
+[[weenie.create_list]]
+destination_type = 9
+weenie_class_id = 32941
+shade = 1.0
+
+[[weenie.create_list]]
+destination_type = 9
+weenie_class_id = 32941
+shade = 1.0
+
+[[weenie.create_list]]
+destination_type = 9
+weenie_class_id = 32941
+shade = 1.0
+
+[[weenie.create_list]]
+destination_type = 9
+weenie_class_id = 32941
+shade = 1.0
+
+[[weenie.create_list]]
+destination_type = 9
+weenie_class_id = 32941
+shade = 1.0
+
+[[weenie.create_list]]
+destination_type = 9
+weenie_class_id = 32941
+shade = 1.0
+
+[[weenie.create_list]]
+destination_type = 9
+weenie_class_id = 32941
+shade = 1.0

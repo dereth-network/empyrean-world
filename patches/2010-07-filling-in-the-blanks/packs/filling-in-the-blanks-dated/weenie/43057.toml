@@ -1,0 +1,161 @@
+[[weenie]]
+class = 43057
+class_name = "ace43057-lash"
+type = "Creature"
+last_modified = "2022-08-22 03:09:27"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/Filling_in_the_Blanks)" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 31
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+Level = 150
+PhysicsState = 6292504
+RadarBlipColor = 8
+Gender = 1
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+HeritageGroup = 3
+
+[weenie.bool]
+Stuck = true
+AllowGive = true
+Attackable = false
+
+[weenie.float]
+DefaultScale = 0.95
+UseRadius = 3.0
+
+[weenie.string]
+Name = "Lash"
+Template = "Olthoi Dagger Crafter"
+
+[weenie.did]
+Setup = 0x02000001
+MotionTable = 0x09000001
+SoundTable = 0x20000001
+PaletteBase = 0x0400007E
+Icon = 0x06001036
+
+[weenie.attribute]
+Strength = { init_level = 185 }
+Endurance = { init_level = 75 }
+Quickness = { init_level = 170 }
+Coordination = { init_level = 190 }
+Focus = { init_level = 100 }
+Self = { init_level = 60 }
+
+[weenie.vital]
+MaxHealth = { init_level = 51, current_level = 88 }
+MaxStamina = { init_level = 50, current_level = 125 }
+MaxMana = { init_level = 50, current_level = 110 }
+
+[weenie.skill]
+MeleeDefense = { sac = 3, init_level = 500 }
+MissileDefense = { sac = 3, init_level = 500 }
+LifeMagic = { sac = 3, init_level = 500 }
+WarMagic = { sac = 3, init_level = 500 }
+TwoHandedCombat = { sac = 3, init_level = 500 }
+UnarmedCombat = { sac = 3, init_level = 500 }
+Bow = { sac = 3, init_level = 500 }
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 43046
+stack_size = 1
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 24265
+stack_size = 1
+palette = 2
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 24267
+stack_size = 1
+palette = 2
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 24268
+stack_size = 1
+palette = 2
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 24898
+stack_size = 1
+palette = 2
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 24904
+stack_size = 1
+palette = 2
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 35890
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 0.2
+extent = 1.0
+message = "So you got the guts, do ya? Now, get out there and lash 'em good."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+delay = 0.2
+extent = 1.0
+destination_type = 1
+weenie_class_id = 43046
+stack_size = 1
+palette = 0
+shade = 1.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+delay = 0.2
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 0.2
+extent = 1.0
+message = "Yah. I'm Lash. You got a problem with that? Do ya?"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 0.2
+extent = 1.0
+message = "Forget all those long distance weapons these other guys use, I like to get in there where I can lash out at these bugs face to face."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+extent = 1.0
+message = "Never have been much of a cower back away from the action kind of guy, how about you? Are you a coward or a fearless fighter like myself?"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 4
+extent = 1.0
+message = "Well if you've got the stomach for it, bring me a token from Wintermaine and I'll give you your own in your face blade. If not then get away from me before I try this dagger on a different type of target."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 5
+extent = 1.0
+message = "Would they's help ya in some bug killin'. Words come down from the encampment set up in the valley over there. The ones where the new bugs are. There's this bloke, Wintermaine, he's been needin' a hand. I's owe him a few favors, but can't leaves my post. You's do me the's favor of helpin' him out and I'll's let yous take one of these in trade."

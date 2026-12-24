@@ -1,0 +1,427 @@
+[[weenie]]
+class = 29325
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "Exploration Society academy, reconstructed from the later world. https://asheron.info/wiki/index.php/Training_Academy_Quest No Facility Hub reward at the expansion." }
+
+[weenie.int]
+Level = 9
+XpOverride = 154
+
+[weenie.string]
+Name = "Jonathan"
+HeritageGroup = "Aluvian"
+Template = "Exploration Society Agent"
+
+[weenie.attribute]
+Strength = { init_level = 90 }
+Endurance = { init_level = 85 }
+Quickness = { init_level = 90 }
+Focus = { init_level = 70 }
+Self = { init_level = 60 }
+
+[weenie.vital]
+MaxHealth = { init_level = 10, current_level = 53 }
+MaxStamina = { init_level = 10, current_level = 95 }
+MaxMana = { init_level = 10, current_level = 70 }
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 12309
+stack_size = 1
+palette = 2
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 12310
+stack_size = 1
+palette = 2
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.001
+style = 2147483709
+substyle = 1090519043
+
+[[weenie.emote.action]]
+type = "Say"
+extent = 100.0
+message = "Double-click on me to hear what I have to say."
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 29335
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+order = 0
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 1
+extent = 1.0
+message = "pick_coat_color"
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+delay = 0.1
+extent = 1.0
+message = "AcademeyExitTokenGiven"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "AcademeyExitTokenGiven"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 0.1
+extent = 1.0
+message = "I already gave you an Exit Token. If you want to leave the Training Academy early, give the Exit Token back to me."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 0.2
+extent = 1.0
+message = "But beware, once you leave the Training Academy, you cannot come back!"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "AcademeyExitTokenGiven"
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 1090519043
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 0.1
+extent = 1.0
+message = "If you want to skip your training and leave the Academy early, give this token back to me."
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 3
+delay = 0.2
+extent = 1.0
+message = "AcademeyExitTokenGiven"
+
+[[weenie.emote.action]]
+type = "Give"
+order = 4
+delay = 0.3
+extent = 1.0
+destination_type = 0
+weenie_class_id = 29335
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 5
+delay = 0.3
+extent = 1.0
+message = "But beware, once you leave the Training Academy, you cannot come back!"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "RecallsDisabled"
+
+[[weenie.emote.action]]
+type = "SetSanctuaryPosition"
+order = 0
+extent = 1.0
+obj_cell_id = 0x33D90008
+origin_x = 5.7036
+origin_y = 186.283
+origin_z = 52.005
+angles_w = 0.300286
+angles_x = 0.0
+angles_y = 0.0
+angles_z = -0.953849
+
+[[weenie.emote.action]]
+type = "SetBoolStat"
+order = 1
+extent = 1.0
+stat = 107
+amount = 0
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 2
+extent = 1.0
+message = "AcademeyExitTokenGiven"
+
+[[weenie.emote.action]]
+type = "CastSpellInstant"
+order = 3
+delay = 0.1
+extent = 1.0
+spell_id = 3535
+
+[[weenie.emote.action]]
+type = "AwardNoShareXP"
+order = 4
+extent = 1.0
+amount_64 = 11000
+hero_xp_64 = 0
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "RecallsDisabled"
+
+[[weenie.emote.action]]
+type = "CastSpellInstant"
+delay = 0.1
+extent = 1.0
+spell_id = 3535
+
+[[weenie.emote]]
+category = "TestNoQuality"
+probability = 1.0
+quest = "RecallsDisabled"
+
+[[weenie.emote.action]]
+type = "CastSpellInstant"
+delay = 0.1
+extent = 1.0
+spell_id = 3535
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "finalize_exit"
+
+[[weenie.emote.action]]
+type = "InqBoolStat"
+extent = 1.0
+message = "RecallsDisabled"
+stat = 107
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.1
+quest = "pick_coat_color"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+destination_type = 0
+weenie_class_id = 13210
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 1
+extent = 1.0
+message = "finalize_exit"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.2
+quest = "pick_coat_color"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+destination_type = 0
+weenie_class_id = 13211
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 1
+extent = 1.0
+message = "finalize_exit"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.3
+quest = "pick_coat_color"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+destination_type = 0
+weenie_class_id = 13212
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 1
+extent = 1.0
+message = "finalize_exit"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.4
+quest = "pick_coat_color"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+destination_type = 0
+weenie_class_id = 13213
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 1
+extent = 1.0
+message = "finalize_exit"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.5
+quest = "pick_coat_color"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+destination_type = 0
+weenie_class_id = 13214
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 1
+extent = 1.0
+message = "finalize_exit"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.6
+quest = "pick_coat_color"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+destination_type = 0
+weenie_class_id = 13215
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 1
+extent = 1.0
+message = "finalize_exit"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.7
+quest = "pick_coat_color"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+destination_type = 0
+weenie_class_id = 13216
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 1
+extent = 1.0
+message = "finalize_exit"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.8
+quest = "pick_coat_color"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+destination_type = 0
+weenie_class_id = 13217
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 1
+extent = 1.0
+message = "finalize_exit"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.9
+quest = "pick_coat_color"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+destination_type = 0
+weenie_class_id = 13218
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 1
+extent = 1.0
+message = "finalize_exit"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "pick_coat_color"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+destination_type = 0
+weenie_class_id = 13219
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 1
+extent = 1.0
+message = "finalize_exit"

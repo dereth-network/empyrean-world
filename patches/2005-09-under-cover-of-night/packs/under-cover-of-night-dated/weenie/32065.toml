@@ -1,0 +1,90 @@
+[[weenie]]
+class = 32065
+class_name = "ace32065-turinoribini"
+type = "Creature"
+last_modified = "2022-08-22 03:09:27"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/Under_Cover_of_Night)" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 31
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+Level = 17
+PhysicsState = 6292504
+RadarBlipColor = 8
+Gender = 1
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+HeritageGroup = 4
+
+[weenie.bool]
+Stuck = true
+IgnoreCollisions = true
+ReportCollisions = true
+GravityStatus = true
+Attackable = false
+ReportCollisionsAsEnvironment = true
+AllowEdgeSlide = true
+
+[weenie.float]
+UseRadius = 3.0
+
+[weenie.string]
+Name = "Turino Ribini"
+Template = "Tax Collector"
+
+[weenie.did]
+Setup = 0x02000001
+MotionTable = 0x09000001
+SoundTable = 0x20000001
+PaletteBase = 0x0400007E
+Icon = 0x06001036
+
+[weenie.attribute]
+Strength = { init_level = 60 }
+Endurance = { init_level = 145 }
+Quickness = { init_level = 168 }
+Coordination = { init_level = 50 }
+Focus = { init_level = 40 }
+Self = { init_level = 15 }
+
+[weenie.vital]
+MaxHealth = { init_level = 10, current_level = 83 }
+MaxStamina = { init_level = 10, current_level = 155 }
+MaxMana = { init_level = 10, current_level = 25 }
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 28606
+stack_size = 1
+palette = 4
+shade = 0.0179
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 28607
+stack_size = 1
+palette = 8
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 28610
+stack_size = 1
+palette = 4
+shade = 0.25
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "The King has commissioned me with the most important of tasks. I am to tax the life out of the Bloodless on this island. They have many pyreals squirreled away in chests and mattresses. But soon that will change. We will bleed these dogs dry."

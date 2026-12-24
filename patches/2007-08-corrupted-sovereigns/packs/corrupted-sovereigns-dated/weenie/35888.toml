@@ -1,0 +1,277 @@
+[[weenie]]
+class = 35888
+class_name = "ace35888-paradoxtouchedolthoiqueen"
+type = "Creature"
+last_modified = "2024-05-26 19:09:10"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/Corrupted_Sovereigns)" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 92
+PaletteTemplate = 13
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 1
+Level = 999
+TargetingTactic = 13
+PhysicsState = 1032
+ShowableOnRadar = 2
+XpOverride = 4000000
+
+[weenie.bool]
+Stuck = true
+IgnoreMagicResist = true
+IgnoreMagicArmor = true
+
+[weenie.float]
+HeartbeatInterval = 5.0
+HeartbeatTimestamp = 0.0
+HealthRate = 400.0
+StaminaRate = 4.0
+ManaRate = 2.0
+ArmorModVsSlash = 1.15
+ArmorModVsPierce = 1.1
+ArmorModVsBludgeon = 1.1
+ArmorModVsCold = 1.25
+ArmorModVsFire = 1.25
+ArmorModVsAcid = 1.25
+ArmorModVsElectric = 1.25
+VisualAwarenessRange = 24.0
+PowerupTime = 1.0
+ChargeSpeed = 1.0
+ResistSlash = 0.15
+ResistPierce = 0.65
+ResistBludgeon = 0.75
+ResistFire = 0.1
+ResistCold = 0.05
+ResistAcid = 0.05
+ResistElectric = 0.5
+PhysicsScriptIntensity = 1.0
+ObviousRadarRange = 10.0
+ResistHealthDrain = 1.0
+IgnoreShield = 1.0
+
+[weenie.string]
+Name = "Paradox-touched Olthoi Queen"
+
+[weenie.did]
+Setup = 0x0200170D
+MotionTable = 0x090001D3
+SoundTable = 0x2000007D
+CombatTable = 0x30000033
+PaletteBase = 0x04001148
+ClothingBase = 0x100006DA
+Icon = 0x060010E7
+PhysicsEffectTable = 0x34000093
+PhysicsScript = 0x00000056
+
+[weenie.attribute]
+Strength = { init_level = 800 }
+Endurance = { init_level = 800 }
+Quickness = { init_level = 800 }
+Coordination = { init_level = 800 }
+Focus = { init_level = 800 }
+Self = { init_level = 800 }
+
+[weenie.vital]
+MaxHealth = { init_level = 199600, current_level = 200000 }
+MaxStamina = { init_level = 89200, current_level = 90000 }
+MaxMana = { init_level = 199200, current_level = 200000 }
+
+[weenie.skill]
+MeleeDefense = { sac = 2, init_level = 120 }
+MissileDefense = { sac = 2, init_level = 340 }
+MagicDefense = { sac = 2, init_level = 200 }
+CreatureEnchantment = { sac = 2, init_level = 65 }
+LifeMagic = { sac = 2, init_level = 65 }
+WarMagic = { sac = 2, init_level = 65 }
+UnarmedCombat = { sac = 2, init_level = 50 }
+
+[weenie.body_part]
+Head = { d_type = 2, d_val = 450, d_var = 0.75, base_armor = 700, armor_vs_slash = 805, armor_vs_pierce = 770, armor_vs_bludgeon = 770, armor_vs_cold = 875, armor_vs_fire = 875, armor_vs_acid = 875, armor_vs_electric = 875, bh = 1, hlf = 0.1, hrf = 0.1, hlb = 0.1, hrb = 0.1 }
+Torso = { d_type = 4, base_armor = 700, armor_vs_slash = 805, armor_vs_pierce = 770, armor_vs_bludgeon = 770, armor_vs_cold = 875, armor_vs_fire = 875, armor_vs_acid = 875, armor_vs_electric = 875, bh = 2, hlf = 0.45, mlf = 0.4, llf = 0.45, hrf = 0.45, mrf = 0.4, lrf = 0.45, hlb = 0.45, mlb = 0.4, llb = 0.45, hrb = 0.45, mrb = 0.4, lrb = 0.45 }
+Arm = { d_type = 1, d_val = 350, d_var = 0.5, base_armor = 700, armor_vs_slash = 805, armor_vs_pierce = 770, armor_vs_bludgeon = 770, armor_vs_cold = 875, armor_vs_fire = 875, armor_vs_acid = 875, armor_vs_electric = 875, bh = 2, mlf = 0.2, llf = 0.1, mrf = 0.2, lrf = 0.1, mlb = 0.2, llb = 0.1, mrb = 0.2, lrb = 0.1 }
+Leg = { d_type = 1, base_armor = 700, armor_vs_slash = 805, armor_vs_pierce = 770, armor_vs_bludgeon = 770, armor_vs_cold = 875, armor_vs_fire = 875, armor_vs_acid = 875, armor_vs_electric = 875, bh = 3, mlf = 0.2, llf = 0.45, mrf = 0.2, lrf = 0.45, mlb = 0.2, llb = 0.45, mrb = 0.2, lrb = 0.45 }
+Claw = { d_type = 1, d_val = 500, d_var = 0.75, base_armor = 700, armor_vs_slash = 805, armor_vs_pierce = 770, armor_vs_bludgeon = 770, armor_vs_cold = 875, armor_vs_fire = 875, armor_vs_acid = 875, armor_vs_electric = 875, bh = 2, hlf = 0.45, mlf = 0.2, hrf = 0.45, mrf = 0.2, hlb = 0.45, mlb = 0.2, hrb = 0.45, mrb = 0.2 }
+Breath = { d_type = 32, d_val = 475, d_var = 0.5, base_armor = 700, armor_vs_slash = 805, armor_vs_pierce = 770, armor_vs_bludgeon = 770, armor_vs_cold = 875, armor_vs_fire = 875, armor_vs_acid = 875, armor_vs_electric = 875, hlf = 0.45, mlf = 0.2, hrf = 0.45, mrf = 0.2, hlb = 0.45, mlb = 0.2, hrb = 0.45, mrb = 0.2 }
+
+[[weenie.create_list]]
+destination_type = 9
+weenie_class_id = 35910
+shade = 1.0
+
+[[weenie.create_list]]
+destination_type = 9
+weenie_class_id = 35910
+shade = 1.0
+
+[[weenie.create_list]]
+destination_type = 9
+weenie_class_id = 35910
+shade = 1.0
+
+[[weenie.create_list]]
+destination_type = 9
+weenie_class_id = 35910
+shade = 1.0
+
+[[weenie.create_list]]
+destination_type = 9
+weenie_class_id = 35910
+shade = 1.0
+
+[[weenie.create_list]]
+destination_type = 9
+weenie_class_id = 35910
+shade = 1.0
+
+[[weenie.create_list]]
+destination_type = 9
+weenie_class_id = 35910
+shade = 1.0
+
+[[weenie.create_list]]
+destination_type = 9
+weenie_class_id = 35910
+shade = 1.0
+
+[[weenie.create_list]]
+destination_type = 9
+weenie_class_id = 35910
+shade = 1.0
+
+[[weenie.create_list]]
+destination_type = 9
+weenie_class_id = 35910
+shade = 1.0
+
+[[weenie.create_list]]
+destination_type = 9
+weenie_class_id = 35910
+shade = 1.0
+
+[[weenie.create_list]]
+destination_type = 9
+weenie_class_id = 35910
+shade = 1.0
+
+[[weenie.create_list]]
+destination_type = 9
+weenie_class_id = 35910
+shade = 1.0
+
+[[weenie.create_list]]
+destination_type = 9
+weenie_class_id = 35910
+shade = 1.0
+
+[[weenie.create_list]]
+destination_type = 9
+weenie_class_id = 35910
+shade = 1.0
+
+[[weenie.create_list]]
+destination_type = 9
+weenie_class_id = 35910
+shade = 1.0
+
+[[weenie.create_list]]
+destination_type = 9
+weenie_class_id = 35910
+shade = 1.0
+
+[[weenie.create_list]]
+destination_type = 9
+weenie_class_id = 35910
+shade = 1.0
+
+[[weenie.create_list]]
+destination_type = 9
+weenie_class_id = 35910
+shade = 1.0
+
+[[weenie.create_list]]
+destination_type = 9
+weenie_class_id = 35910
+shade = 1.0
+
+[[weenie.create_list]]
+destination_type = 9
+weenie_class_id = 72091
+shade = 1.0
+
+[[weenie.emote]]
+category = "Death"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "WorldBroadcast"
+extent = 1.0
+message = "As %s strikes the final blow against the Paradox-touched Olthoi Queen, a piercing howl fills your mind. Amidst the horrifying noise in your skull, you hear the following words, \"You may have stopped me for a time, but you will never be rid of me. I am no simple insect that can be driven off or so simply destroyed. My Master will rid the world of you pathetic meatbags, and we will usher a new age into this reality.\""
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.15
+style = 0x8000003C
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000051
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.15
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000051
+
+[[weenie.emote]]
+category = "ReceiveCritical"
+probability = 0.4
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "In your mind you hear the Paradox-touched Olthoi Queen say, \"Enough of that...\""
+
+[[weenie.emote.action]]
+type = "CastSpellInstant"
+order = 1
+extent = 1.0
+spell_id = 3870
+
+[[weenie.emote]]
+category = "ResistSpell"
+probability = 0.4
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "In your mind you hear the Paradox-touched Olthoi Queen say, \"Since you're working so hard to harm me with your small magics, allow me to return the favor...\""
+
+[[weenie.emote.action]]
+type = "CastSpellInstant"
+order = 1
+extent = 1.0
+spell_id = 3877
+
+[[weenie.emote]]
+category = "ResistSpell"
+probability = 0.6
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "In your mind you hear the Paradox-touched Olthoi Queen say, \"Enough of that...\""
+
+[[weenie.emote.action]]
+type = "CastSpellInstant"
+order = 1
+extent = 1.0
+spell_id = 1991

@@ -1,0 +1,194 @@
+[[weenie]]
+class = 52248
+class_name = "ace52248-lingeringspiritoftherecluse"
+type = "Creature"
+last_modified = "2023-05-15 03:25:02"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/Fowl_Play)" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 14
+PaletteTemplate = 77
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+Level = 500
+PhysicsState = 2098200
+RadarBlipColor = 8
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+
+[weenie.bool]
+Stuck = true
+Attackable = false
+
+[weenie.float]
+HeartbeatInterval = 5.0
+HeartbeatTimestamp = 0.0
+HealthRate = 0.9
+StaminaRate = 4.0
+ManaRate = 2.0
+Shade = 0.5
+ArmorModVsSlash = 0.75
+ArmorModVsPierce = 0.57
+ArmorModVsBludgeon = 0.75
+ArmorModVsCold = 0.5
+ArmorModVsFire = 0.75
+ArmorModVsAcid = 0.86
+ArmorModVsElectric = 0.5
+VisualAwarenessRange = 23.0
+PowerupTime = 3.0
+ChargeSpeed = 1.0
+UseRadius = 2.0
+ResistSlash = 0.66
+ResistPierce = 0.85
+ResistBludgeon = 0.66
+ResistFire = 0.25
+ResistCold = 0.45
+ResistAcid = 0.65
+ResistElectric = 0.95
+ResistHealthBoost = 1.0
+ResistStaminaDrain = 1.0
+ResistStaminaBoost = 1.0
+ResistManaDrain = 1.0
+ResistManaBoost = 1.0
+Translucency = 0.7
+ObviousRadarRange = 10.0
+FocusedProbability = 0.5
+ResistHealthDrain = 1.0
+
+[weenie.string]
+Name = "Lingering Spirit of the Recluse"
+
+[weenie.did]
+Setup = 0x02000001
+MotionTable = 0x09000025
+SoundTable = 0x2000001E
+PaletteBase = 0x0400007E
+ClothingBase = 0x100000BD
+Icon = 0x060016C2
+
+[weenie.attribute]
+Strength = { init_level = 400 }
+Endurance = { init_level = 400 }
+Quickness = { init_level = 400 }
+Coordination = { init_level = 400 }
+Focus = { init_level = 400 }
+Self = { init_level = 400 }
+
+[weenie.vital]
+MaxHealth = { init_level = 85000, current_level = 85200 }
+MaxStamina = { init_level = 6500, current_level = 6900 }
+MaxMana = { init_level = 4000, current_level = 4400 }
+
+[weenie.skill]
+MeleeDefense = { sac = 2, init_level = 1 }
+MissileDefense = { sac = 2, init_level = 1 }
+UnarmedCombat = { sac = 2, init_level = 1 }
+
+[weenie.body_part]
+Head = { d_type = 4, bh = 1, hlf = 0.33, hrf = 0.33, hlb = 0.33, hrb = 0.33 }
+Chest = { d_type = 4, bh = 2, hlf = 0.44, mlf = 0.17, hrf = 0.44, mrf = 0.17, hlb = 0.44, mlb = 0.17, hrb = 0.44, mrb = 0.17 }
+Abdomen = { d_type = 4, bh = 3, mlf = 0.17, mrf = 0.17, mlb = 0.17, mrb = 0.17 }
+UpperArm = { d_type = 4, bh = 1, hlf = 0.23, mlf = 0.03, hrf = 0.23, mrf = 0.03, hlb = 0.23, mlb = 0.03, hrb = 0.23, mrb = 0.03 }
+LowerArm = { d_type = 4, bh = 2, mlf = 0.3, mrf = 0.3, mlb = 0.3, mrb = 0.3 }
+Hand = { d_type = 4, d_val = 2, d_var = 0.75, bh = 2, mlf = 0.2, mrf = 0.2, mlb = 0.2, mrb = 0.2 }
+UpperLeg = { d_type = 4, bh = 3, mlf = 0.13, llf = 0.18, mrf = 0.13, lrf = 0.18, mlb = 0.13, llb = 0.18, mrb = 0.13, lrb = 0.18 }
+LowerLeg = { d_type = 4, bh = 3, llf = 0.6, lrf = 0.6, llb = 0.6, lrb = 0.6 }
+Foot = { d_type = 4, d_val = 2, d_var = 0.75, bh = 3, llf = 0.22, lrf = 0.22, llb = 0.22, lrb = 0.22 }
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 1
+extent = 1.0
+message = "FourCornersCompleted_1113"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "FourCornersCompleted_1113"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "I have asked to be left undisturbed."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "FourCornersCompleted_1113"
+
+[[weenie.emote.action]]
+type = "InqOwnsItems"
+extent = 1.0
+message = "OwnsItem-52264"
+destination_type = 0
+weenie_class_id = 52264
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "OwnsItem-52264"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Be gone!"
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "OwnsItem-52264"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "I hope your thirst for blood and treasures have been sated and you will leave this place."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "Please leave my sanctuary and do not return. I only desire solitude and wish harm to none."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "The idol is surely what you seek. I give this to you and ask only to be left undisturbed."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 3
+extent = 1.0
+destination_type = 0
+weenie_class_id = 52264
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Give"
+order = 4
+extent = 1.0
+destination_type = 0
+weenie_class_id = 48747
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false

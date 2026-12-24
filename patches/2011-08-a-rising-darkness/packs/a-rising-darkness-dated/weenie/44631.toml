@@ -1,0 +1,225 @@
+[[weenie]]
+class = 44631
+class_name = "ace44631-shadowcaptain"
+type = "Creature"
+last_modified = "2023-05-15 03:25:02"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/A_Rising_Darkness)" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 31
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+Level = 275
+PhysicsState = 6292504
+RadarBlipColor = 8
+Gender = 2
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+HeritageGroup = 5
+
+[weenie.bool]
+Stuck = true
+Attackable = false
+
+[weenie.float]
+UseRadius = 3.0
+
+[weenie.string]
+Name = "Shadow Captain"
+
+[weenie.did]
+Setup = 0x02001970
+MotionTable = 0x090001FF
+SoundTable = 0x20000002
+PaletteBase = 0x0400007E
+Icon = 0x06001036
+EyesTexture = 0x05001054
+NoseTexture = 0x0500108D
+MouthTexture = 0x050010B1
+HairPalette = 0x04002003
+EyesPalette = 0x04001F3A
+SkinPalette = 0x04001F31
+
+[weenie.attribute]
+Strength = { init_level = 290 }
+Endurance = { init_level = 260 }
+Quickness = { init_level = 290 }
+Coordination = { init_level = 290 }
+Focus = { init_level = 200 }
+Self = { init_level = 200 }
+
+[weenie.vital]
+MaxHealth = { init_level = 196, current_level = 326 }
+MaxStamina = { init_level = 196, current_level = 456 }
+MaxMana = { init_level = 196, current_level = 396 }
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 6046
+palette = 14
+shade = 0.5
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 55
+palette = 93
+shade = 1.0
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 2587
+palette = 93
+shade = 1.0
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 1
+extent = 1.0
+message = "KillTaskSoldierCompleted@2"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "KillTaskSoldierCompleted@2"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Inform Ler Rhan that the resistance has been dealt with."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "KillTaskSoldier@KillTaskInProgress"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "KillTaskSoldier@KillTaskCompleted"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "KillTaskSoldier@KillTaskCompleted"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Inform Ler Rhan that the resistance has been dealt with."
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 1
+extent = 1.0
+message = "KillTaskSoldierCompleted"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 2
+extent = 1.0
+message = "KillTaskSoldier"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TalkShadowCaptain@2"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+extent = 1.0
+message = "TalkShadowSoldier"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Black Ferah sent you to assist in the siege efforts?"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "We are working on bringing Shadow Vortexes to the surface."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+extent = 1.0
+message = "You may want to stand back. These things have a mind of their own."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 4
+extent = 1.0
+message = "As you can see, I am all set over here. However, the other Shadow Soldiers have been encountering resistance."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 5
+extent = 1.0
+message = "Go assist them and kill off anyone that tries to stop them."
+
+[[weenie.emote.action]]
+type = "SetQuestCompletions"
+order = 6
+extent = 1.0
+message = "KillTaskSoldier"
+amount = 0
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "KillTaskSoldierCompleted@2"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "KillTaskSoldier@KillTaskInProgress"
+min = 1
+max = 15
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "KillTaskSoldier@KillTaskCompleted"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You've killed %tqc out of %tqm Soldiers."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Report to Ler Rhan after you have killed %tqm Soldiers."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "KillTaskSoldier@KillTaskInProgress"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "TalkShadowCaptain@2"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "TalkShadowCaptain@2"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Go away."

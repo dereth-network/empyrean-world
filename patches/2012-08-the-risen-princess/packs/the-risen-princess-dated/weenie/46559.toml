@@ -1,0 +1,169 @@
+[[weenie]]
+class = 46559
+class_name = "ace46559-darviss"
+type = "Creature"
+last_modified = "2022-01-08 18:29:57"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/The_Risen_Princess)" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 77
+PaletteTemplate = 39
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+Level = 275
+PhysicsState = 6292504
+RadarBlipColor = 8
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+DamageRating = 30
+DamageResistRating = 30
+CritDamageRating = 30
+CritDamageResistRating = 30
+
+[weenie.bool]
+Stuck = true
+Attackable = false
+
+[weenie.float]
+Shade = 0.333
+UseRadius = 3.0
+
+[weenie.string]
+Name = "Darviss"
+Template = "Recruiter of Souls"
+
+[weenie.did]
+Setup = 0x02001B87
+MotionTable = 0x09000001
+SoundTable = 0x20000001
+PaletteBase = 0x0400007E
+ClothingBase = 0x1000083B
+Icon = 0x060016C4
+
+[weenie.attribute]
+Strength = { init_level = 250 }
+Endurance = { init_level = 270 }
+Quickness = { init_level = 280 }
+Coordination = { init_level = 200 }
+Focus = { init_level = 220 }
+Self = { init_level = 220 }
+
+[weenie.vital]
+MaxHealth = { init_level = 14275, current_level = 14410 }
+MaxStamina = { init_level = 15210, current_level = 15480 }
+MaxMana = { init_level = 11175, current_level = 11395 }
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+order = 1
+extent = 1.0
+message = "Level_200-999_4"
+min = 200
+max = 999
+stat = 25
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "NinjaAcademyFinished_0812@5"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "I have nothing more for you at this time. If you seek further tasks find Kousha, they may have more work for you."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "NinjaAcademyStarted_0812@5"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "I will await you in the final room of the Academy. You must present the blade to me inside of the Academy to pass my test."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "NinjaAcademyFinished_0812@5"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "NinjaAcademyStarted_0812@5"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "NinjaAcademyStarted_0812@5"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+extent = 1.0
+message = "NinjaAcademyStarted_0812"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Stay your weapons warrior, I mean you no harm."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "If we had wanted you dead you would already be at your lifestone, make no mistake about that."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+extent = 1.0
+message = "This is not our goal, quite the opposite actually. Hoshino Kei can always find a use for the strongest, bravest, and mightiest of travellers. Are you among the elite of your kind?"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 4
+extent = 1.0
+message = "Perhaps. Perhaps you will make a fine addition for her. Enter the dungeon behind me and bring me a blade from one of my Masters within...if you can survive and endure the challenge. Only the most powerful of creature could perform such a deed. This will go far in showing her you may be worthy of attention."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 5
+extent = 1.0
+message = "There is no shame if you refuse this offer or fail in your attempt. My kind inhabit this Academy where their Masters train them in the ways of death and the destruction of their enemy. Be warned, they will be fierce and unrelenting in defending their chosen Masters, especially in groups."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 6
+extent = 1.0
+message = "I will await you in the final room of the Academy. You must present the blade to me inside of the Academy to pass my test."
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "Level_200-999_4"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "NinjaAcademyFinished_0812@5"
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "Level_200-999_4"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "I only have a use for the strongest, bravest, and mightiest of travellers."

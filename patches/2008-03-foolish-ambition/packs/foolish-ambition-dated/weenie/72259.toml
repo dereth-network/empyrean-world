@@ -1,0 +1,108 @@
+[[weenie]]
+class = 72259
+class_name = "ace72259-lever"
+type = "Creature"
+last_modified = "2021-11-29 06:19:28"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "inferred: shares its quest flags with classes of this patch" }
+
+[weenie.int]
+ItemType = 16
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+PhysicsState = 16
+RadarBlipColor = 3
+Active = 1
+
+[weenie.bool]
+Stuck = true
+Attackable = false
+AiImmobile = true
+DontTurnOrMoveWhenGiving = true
+NpcLooksLikeObject = true
+
+[weenie.float]
+UseRadius = 1.0
+
+[weenie.string]
+Name = "Lever"
+
+[weenie.did]
+Setup = 0x0200031F
+MotionTable = 0x0900006F
+SoundTable = 0x20000045
+Icon = 0x060010E8
+PhysicsEffectTable = 0x3400002B
+
+[weenie.iid]
+ActivationTarget = 0x700D700C
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "GaveJesterLetter@2"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "GaveJesterLetter@2"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "Respond"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "JesterCanDoPart2@2"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "Respond"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "GaveJesterLetter@2"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "JesterCanDoPart2@2"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "JesterCanDoPart2@2"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "The lever appears to be stuck."
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "Respond"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "The lever responds to your touch."
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 1
+extent = 1.0
+motion = 0x10000051
+
+[[weenie.emote.action]]
+type = "Activate"
+order = 2
+extent = 1.0

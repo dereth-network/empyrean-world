@@ -1,0 +1,43 @@
+[[recipe]]
+id = 9232
+success_amount = 1
+success_message = "You augment your armor with the Spectral Shield Armor Augmentation!"
+fail_amount = 1
+fail_message = ""
+success_destroy_source_chance = 1.0
+success_destroy_source_amount = 1
+success_destroy_source_message = ""
+success_destroy_target_message = ""
+fail_destroy_source_chance = 1.0
+fail_destroy_source_amount = 1
+fail_destroy_source_message = ""
+fail_destroy_target_message = ""
+last_modified = "2025-05-11 01:41:51"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: with the last class it joins, 36629" }
+
+[[recipe.mod]]
+executes_on_success = true
+
+[[recipe.mod.float]]
+stat = 16
+value = 0.4
+enum = 2
+source = 1
+
+[[recipe.mod.int]]
+stat = 311
+value = 16
+enum = 8
+source = 1
+
+[[recipe.require_int]]
+stat = 105
+value = 1
+enum = 2
+message = "You can only apply this augmentation to a treasure-generated piece of armor."
+
+[[recipe.require_int]]
+stat = 311
+value = 16
+enum = 10
+message = "This item already has an armor augmentation."

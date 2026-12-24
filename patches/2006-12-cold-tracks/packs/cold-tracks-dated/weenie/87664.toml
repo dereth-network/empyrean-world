@@ -1,0 +1,242 @@
+[[weenie]]
+class = 87664
+class_name = "ace87664-masterseijuro"
+type = "Creature"
+last_modified = "2022-08-22 03:09:27"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/Cold_Tracks)" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 31
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+Level = 275
+ArmorType = 0
+PhysicsState = 6292504
+RadarBlipColor = 8
+Gender = 1
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+HeritageGroup = 3
+
+[weenie.bool]
+Stuck = true
+AllowGive = true
+IgnoreCollisions = true
+ReportCollisions = true
+Ethereal = false
+GravityStatus = true
+Attackable = false
+ReportCollisionsAsEnvironment = true
+AllowEdgeSlide = true
+
+[weenie.float]
+UseRadius = 3.0
+
+[weenie.string]
+Name = "Master Seijuro"
+Template = "Enlightened Master of the Tanada"
+
+[weenie.did]
+Setup = 0x02000001
+MotionTable = 0x09000001
+SoundTable = 0x20000001
+Icon = 0x06001036
+
+[weenie.attribute]
+Strength = { init_level = 290 }
+Endurance = { init_level = 200 }
+Quickness = { init_level = 290 }
+Coordination = { init_level = 290 }
+Focus = { init_level = 250 }
+Self = { init_level = 200 }
+
+[weenie.vital]
+MaxHealth = { init_level = 196, current_level = 296 }
+MaxStamina = { init_level = 196, current_level = 396 }
+MaxMana = { init_level = 196, current_level = 396 }
+
+[weenie.skill]
+Deception = { sac = 3, init_level = 10 }
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 33973
+shade = 1.0
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 33975
+shade = 1.0
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 33974
+shade = 1.0
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 33977
+shade = 1.0
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 33976
+shade = 1.0
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 4197
+shade = 1.0
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.085
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000051
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.1
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000052
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.15
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000053
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.2
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000054
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 87656
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 1
+extent = 1.0
+motion = 0x4000001C
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "As Master Seijuro reads the letter, a look of mild surprise passes over his face."
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 3
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 4
+delay = 1.0
+extent = 1.0
+message = "Well, I honestly never thought I'd see a letter in this handwriting ever again..."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 5
+delay = 1.0
+extent = 1.0
+message = "It's been years since the battle at Yanshi, and she's been gone ever since. Now, she resurfaces, with such dire words, requesting my help..."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 6
+delay = 1.0
+extent = 1.0
+message = "Were these words to have come from any but the one who sent you, I'd have killed you on the spot for such an accusation. But, I owe her my life, and I trust her judgment."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 7
+delay = 1.0
+extent = 1.0
+message = "Here, take this token to the one who sent you. She will know what it means, and will know how to respond to it. Consider it my final test of you, to ensure that this letter is real. If this letter is a fake, and your Mistress is not whom I think it is, then you will know the wrath of the Tanada Clan. Now, go."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 8
+extent = 1.0
+destination_type = 0
+weenie_class_id = 87670
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqOwnsItems"
+order = 1
+extent = 1.0
+message = "OwnsItem-87670"
+destination_type = 0
+weenie_class_id = 87670
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "OwnsItem-87670"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "I see you have not yet delivered my reply to the one who sent you. You should do so with haste."
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "OwnsItem-87670"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You have fought well to come here. Why have you come?"

@@ -1,0 +1,150 @@
+[[weenie]]
+class = 53063
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "set again as what its lists name comes" }
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "viridianRecharge"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "viridianRecharge"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You must wait %tqt before using this portal again."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "ViridianPortal4RewardWait"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+destination_type = 0
+weenie_class_id = 53482
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 52968
+stack_size = 12
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 2
+extent = 1.0
+message = "Teleport"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "viridianRecharge"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+extent = 1.0
+message = "viridianRecharge"
+
+[[weenie.emote.action]]
+type = "InqOwnsItems"
+order = 1
+extent = 1.0
+message = "OwnsItem-52970"
+destination_type = 0
+weenie_class_id = 52970
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "ViridianPortal4RewardWait"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "Teleport"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "OwnsItem-52970"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "Your Viridian Essence energies flare and burn up as you pass through the portal."
+
+[[weenie.emote.action]]
+type = "TakeItems"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 52970
+stack_size = -1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 2
+extent = 1.0
+message = "Reward"
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "OwnsItem-52970"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "Reward"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "Reward"
+
+[[weenie.emote.action]]
+type = "UpdateQuest"
+extent = 1.0
+message = "ViridianPortal4RewardWait"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "Teleport"
+
+[[weenie.emote.action]]
+type = "TeleportTarget"
+extent = 1.0
+obj_cell_id = 0xB64B0002
+origin_x = 9.97978
+origin_y = 28.5159
+origin_z = 112.381
+angles_w = -0.999591
+angles_x = 0.0
+angles_y = 0.0
+angles_z = 0.028581

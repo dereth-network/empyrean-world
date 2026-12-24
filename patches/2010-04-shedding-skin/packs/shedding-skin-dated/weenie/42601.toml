@@ -1,0 +1,739 @@
+[[weenie]]
+class = 42601
+class_name = "ace42601-kaytin"
+type = "Creature"
+last_modified = "2022-08-22 03:09:27"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page; not before 2010-04-shedding-skin, whose files first have its model, destination or skill (https://wiki.dereth.network/wiki/Shedding_Skin)" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 99
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+Level = 550
+PhysicsState = 6292504
+RadarBlipColor = 8
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+
+[weenie.bool]
+Stuck = true
+AllowGive = true
+IgnoreCollisions = true
+ReportCollisions = true
+GravityStatus = true
+Attackable = false
+ReportCollisionsAsEnvironment = true
+AllowEdgeSlide = true
+
+[weenie.float]
+DefaultScale = 1.7
+UseRadius = 3.0
+
+[weenie.string]
+Name = "Kaytin"
+Template = "Copper Cog Supply Officer"
+
+[weenie.did]
+Setup = 0x0200194E
+MotionTable = 0x090001A8
+SoundTable = 0x20000015
+Icon = 0x06002B2E
+PhysicsEffectTable = 0x34000025
+
+[weenie.attribute]
+Strength = { init_level = 800 }
+Endurance = { init_level = 800 }
+Quickness = { init_level = 400 }
+Coordination = { init_level = 800 }
+Focus = { init_level = 600 }
+Self = { init_level = 600 }
+
+[weenie.vital]
+MaxHealth = { init_level = 49600, current_level = 400 }
+MaxStamina = { init_level = 3200, current_level = 800 }
+MaxMana = { init_level = 3100, current_level = 600 }
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 42111
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Ahh, that's what I hoped for."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+delay = 0.5
+extent = 1.0
+message = "Kaytin sifts through the box quickly, pulling out several innocuous looking parts, and assembles them together into something reminiscent of a key. He then plugs the key into his torso."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 0.5
+extent = 1.0
+message = "It will take some time to decode this information, but I thank you for retrieving it for me. Allow me to reward you. I am told it is customary here, and the good Master Crafter has provided me with the means to do so."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 3
+extent = 1.0
+destination_type = 0
+weenie_class_id = 38456
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "AwardXP"
+order = 4
+extent = 1.0
+amount_64 = 20000000
+hero_xp_64 = 0
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 41528
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "TurnInFive"
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 41540
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "TurnInFive"
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 42114
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "TurnInFive"
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 41564
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "TurnInThree"
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 41565
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "TurnInThree"
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 41566
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "TurnInOne"
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 42113
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "TurnInOne"
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 41563
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "TurnInOne"
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 0.5
+extent = 1.0
+message = "It is an honor to speak with you, small one. I am Kaytin, one of Atamarr's entourage, as well as his acting supply officer."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 0.5
+extent = 1.0
+message = "In Atamarr's quest to rebuild and maintain the rest of our companions, I have been given the task of collecting parts retrieved from those Gear Knights who are acting against this place and its people."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+delay = 0.5
+extent = 1.0
+message = "To this end, I am rewarding adventurers for the collection of Aetherium Power Cores, Aetherium Ore, and Gears from the invading Gear Knights found in either the Direlands, or along the coast of the eastern shore of the Inner Sea. If they wish to present themselves as enemies to the peoples of this land, they can at least be put to more productive use in deactivation."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 4
+delay = 0.5
+extent = 1.0
+message = "If you wish to assist us, just bring me whatever Aetherium Cores, pieces of Aetherium Ore, or Gear Knight Gears you find, and we will reward you when you've contributed different set amounts of parts."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 5
+delay = 0.5
+extent = 1.0
+message = "Also, if you are willing, I have a secondary task for you. The Iron Blade invasion in the Direlands will have a storage box placed deep in their defenses. It is common for their House to hide updates, orders, etc. in these boxes, where they will go unnoticed by invading forces."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 6
+delay = 0.5
+extent = 1.0
+message = "Acquisition for me one of these boxes, and I will see what we can learn about their plans and reasonings in this invasion."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "GearKnightConstructionCompletedKaytin"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "DefaultText"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "GearKnightConstructionTurnInsKaytin@200-204_5"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "Award200"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "GearKnightConstructionTurnInsKaytin@150-154_5"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "Award150"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "GearKnightConstructionTurnInsKaytin@100-104_5"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "Award100"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "GearKnightConstructionTurnInsKaytin@50-54_5"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "Award50"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "GearKnightConstructionCompletedKaytin@2"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "DefaultText"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "GearKnightConstructionTurnInsKaytin@200-202_5"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "Award200"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "GearKnightConstructionTurnInsKaytin@150-152_5"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "Award150"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "GearKnightConstructionTurnInsKaytin@100-102_5"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "Award100"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "GearKnightConstructionTurnInsKaytin@50-52_5"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "Award50"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "GearKnightConstructionCompletedKaytin@3"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "DefaultText"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "GearKnightConstructionTurnInsKaytin@200-200_5"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "Award200"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "GearKnightConstructionTurnInsKaytin@150-150_5"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "Award150"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "GearKnightConstructionTurnInsKaytin@100-100_5"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "Award100"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "GearKnightConstructionTurnInsKaytin@50-50_5"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "Award50"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "GearKnightConstructionCompletedKaytin"
+
+[[weenie.emote.action]]
+type = "IncrementQuest"
+extent = 1.0
+message = "GearKnightConstructionTurnInsKaytin"
+amount = 5
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Thank you for your assistance."
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+order = 2
+extent = 1.0
+message = "GearKnightConstructionTurnInsKaytin@200-204_5"
+min = 200
+max = 204
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "GearKnightConstructionTurnInsKaytin@200-204_5"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "GearKnightConstructionTurnInsKaytin@150-154_5"
+min = 150
+max = 154
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "GearKnightConstructionTurnInsKaytin@150-154_5"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "GearKnightConstructionTurnInsKaytin@100-104_5"
+min = 100
+max = 104
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "GearKnightConstructionTurnInsKaytin@100-104_5"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "GearKnightConstructionTurnInsKaytin@50-54_5"
+min = 50
+max = 54
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "GearKnightConstructionTurnInsKaytin@50-54_5"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "DefaultText"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "GearKnightConstructionCompletedKaytin@2"
+
+[[weenie.emote.action]]
+type = "IncrementQuest"
+extent = 1.0
+message = "GearKnightConstructionTurnInsKaytin"
+amount = 3
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Thank you for your assistance."
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+order = 2
+extent = 1.0
+message = "GearKnightConstructionTurnInsKaytin@200-202_5"
+min = 200
+max = 202
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "GearKnightConstructionTurnInsKaytin@200-202_5"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "GearKnightConstructionTurnInsKaytin@150-152_5"
+min = 150
+max = 152
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "GearKnightConstructionTurnInsKaytin@150-152_5"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "GearKnightConstructionTurnInsKaytin@100-102_5"
+min = 100
+max = 102
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "GearKnightConstructionTurnInsKaytin@100-102_5"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "GearKnightConstructionTurnInsKaytin@50-52_5"
+min = 50
+max = 52
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "GearKnightConstructionTurnInsKaytin@50-52_5"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "DefaultText"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "GearKnightConstructionCompletedKaytin@3"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+extent = 1.0
+message = "GearKnightConstructionTurnInsKaytin"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Thank you for your assistance."
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+order = 2
+extent = 1.0
+message = "GearKnightConstructionTurnInsKaytin@200-200_5"
+min = 200
+max = 200
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "GearKnightConstructionTurnInsKaytin@200-200_5"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "GearKnightConstructionTurnInsKaytin@150-150_5"
+min = 150
+max = 150
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "GearKnightConstructionTurnInsKaytin@150-150_5"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "GearKnightConstructionTurnInsKaytin@100-100_5"
+min = 100
+max = 100
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "GearKnightConstructionTurnInsKaytin@100-100_5"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "GearKnightConstructionTurnInsKaytin@50-50_5"
+min = 50
+max = 50
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "GearKnightConstructionTurnInsKaytin@50-50_5"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "DefaultText"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "TurnInFive"
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 1
+extent = 1.0
+message = "GearKnightConstructionCompletedKaytin"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "TurnInThree"
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 1
+extent = 1.0
+message = "GearKnightConstructionCompletedKaytin@2"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "TurnInOne"
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 1
+extent = 1.0
+message = "GearKnightConstructionCompletedKaytin@3"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "DefaultText"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "The stockpiling progresses well. Please find me more Aetherium Ore, Power Cores and parts from the Gear Knights invading Dereth."
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "Award50"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You've handed in at least fifty Aetherium Ore pieces, Aetherium Power Cores, or Gear Knight Gears. Here's your reward."
+
+[[weenie.emote.action]]
+type = "AwardLevelProportionalXP"
+order = 1
+extent = 1.0
+min_64 = 0
+max_64 = 99078618
+display = false
+percent = 0.1
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "Award100"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You've handed in at least a hundred Aetherium Ore pieces, Aetherium Power Cores, or Gear Knight Gears. Here's your reward."
+
+[[weenie.emote.action]]
+type = "AwardLevelProportionalXP"
+order = 1
+extent = 1.0
+min_64 = 0
+max_64 = 99078618
+display = false
+percent = 0.1
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "Award150"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You've handed in at least a hundred and fifty Aetherium Ore pieces, Aetherium Power Cores, or Gear Knight Gears. Here's your reward."
+
+[[weenie.emote.action]]
+type = "AwardLevelProportionalXP"
+order = 1
+extent = 1.0
+min_64 = 0
+max_64 = 99078618
+display = false
+percent = 0.1
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "Award200"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+extent = 1.0
+message = "GearKnightConstructionCompletedKaytin"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "You have been of great assistance to me in this endeavor. May you always be known as an ally of Primus Atamarr's House, for the assistance you have imparted to him this day."
+
+[[weenie.emote.action]]
+type = "AddCharacterTitle"
+order = 2
+extent = 1.0
+amount = 702
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 3
+extent = 1.0
+message = "You have been awarded the title, \"Ally of the Gold Primus\"."
+
+[[weenie.emote.action]]
+type = "AwardLevelProportionalXP"
+order = 4
+extent = 1.0
+min_64 = 0
+max_64 = 297235854
+display = false
+percent = 0.3

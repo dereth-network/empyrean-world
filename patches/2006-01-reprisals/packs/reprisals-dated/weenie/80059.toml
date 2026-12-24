@@ -1,0 +1,187 @@
+[[weenie]]
+class = 80059
+class_name = "ace80059-adeptoflightning"
+type = "Creature"
+last_modified = "2024-05-26 19:09:10"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: by its own page, which is this class's by its name and numbers" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 83
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 1
+Level = 135
+ArmorType = 1
+CombatMode = 2
+TargetingTactic = 13
+FriendType = 83
+PhysicsState = 1032
+AiAllowedCombatStyle = 131
+Gender = 1
+ShowableOnRadar = 2
+AiOptions = 1
+XpOverride = 250000
+HeritageGroup = 4
+
+[weenie.bool]
+Stuck = true
+AiUsesMana = false
+
+[weenie.float]
+HeartbeatInterval = 5.0
+HeartbeatTimestamp = 0.0
+HealthRate = 0.067
+StaminaRate = 3.0
+ManaRate = 1.0
+ArmorModVsSlash = 1.2
+ArmorModVsPierce = 1.2
+ArmorModVsBludgeon = 1.0
+ArmorModVsCold = 1.0
+ArmorModVsFire = 0.8
+ArmorModVsAcid = 1.0
+ArmorModVsElectric = 0.8
+VisualAwarenessRange = 20.0
+DefaultScale = 1.0
+ResistSlash = 0.8
+ResistPierce = 0.8
+ResistBludgeon = 0.9
+ResistFire = 1.15
+ResistCold = 0.9
+ResistAcid = 0.9
+ResistElectric = 1.2
+ResistHealthBoost = 1.0
+ResistStaminaDrain = 1.0
+ResistStaminaBoost = 1.0
+ResistManaDrain = 1.0
+ResistManaBoost = 1.0
+AiUseMagicDelay = 4.0
+ObviousRadarRange = 12.0
+ResistHealthDrain = 1.0
+
+[weenie.string]
+Name = "Adept of Lightning"
+
+[weenie.did]
+Setup = 0x02000001
+MotionTable = 0x09000001
+SoundTable = 0x20000001
+Icon = 0x06001036
+SkinPalette = 0x04001B7F
+PhysicsEffectTable = 0x34000004
+DeathTreasureType = 0x000001C1
+
+[weenie.attribute]
+Strength = { init_level = 245 }
+Endurance = { init_level = 185 }
+Quickness = { init_level = 295 }
+Coordination = { init_level = 285 }
+Focus = { init_level = 445 }
+Self = { init_level = 445 }
+
+[weenie.vital]
+MaxHealth = { init_level = 421, current_level = 513 }
+MaxStamina = { init_level = 375, current_level = 560 }
+MaxMana = { init_level = 375, current_level = 820 }
+
+[weenie.skill]
+MeleeDefense = { sac = 3, init_level = 260 }
+MissileDefense = { sac = 3, init_level = 300 }
+MagicDefense = { sac = 3, init_level = 250 }
+Deception = { sac = 2, init_level = 30 }
+LifeMagic = { sac = 3, init_level = 235 }
+WarMagic = { sac = 3, init_level = 235 }
+UnarmedCombat = { sac = 3, init_level = 290 }
+
+[weenie.body_part]
+Head = { d_type = 4, base_armor = 544, armor_vs_slash = 653, armor_vs_pierce = 653, armor_vs_bludgeon = 544, armor_vs_cold = 544, armor_vs_fire = 435, armor_vs_acid = 544, armor_vs_electric = 435, bh = 1, hlf = 0.33, hrf = 0.33, hlb = 0.33, hrb = 0.33 }
+Chest = { d_type = 4, base_armor = 544, armor_vs_slash = 653, armor_vs_pierce = 653, armor_vs_bludgeon = 544, armor_vs_cold = 544, armor_vs_fire = 435, armor_vs_acid = 544, armor_vs_electric = 435, bh = 2, hlf = 0.44, mlf = 0.17, hrf = 0.44, mrf = 0.17, hlb = 0.44, mlb = 0.17, hrb = 0.44, mrb = 0.17 }
+Abdomen = { d_type = 4, base_armor = 544, armor_vs_slash = 653, armor_vs_pierce = 653, armor_vs_bludgeon = 544, armor_vs_cold = 544, armor_vs_fire = 435, armor_vs_acid = 544, armor_vs_electric = 435, bh = 3, mlf = 0.17, mrf = 0.17, mlb = 0.17, mrb = 0.17 }
+UpperArm = { d_type = 4, base_armor = 544, armor_vs_slash = 653, armor_vs_pierce = 653, armor_vs_bludgeon = 544, armor_vs_cold = 544, armor_vs_fire = 435, armor_vs_acid = 544, armor_vs_electric = 435, bh = 1, hlf = 0.23, mlf = 0.03, hrf = 0.23, mrf = 0.03, hlb = 0.23, mlb = 0.03, hrb = 0.23, mrb = 0.03 }
+LowerArm = { d_type = 4, base_armor = 544, armor_vs_slash = 653, armor_vs_pierce = 653, armor_vs_bludgeon = 544, armor_vs_cold = 544, armor_vs_fire = 435, armor_vs_acid = 544, armor_vs_electric = 435, bh = 2, mlf = 0.3, mrf = 0.3, mlb = 0.3, mrb = 0.3 }
+Hand = { d_type = 4, d_val = 125, d_var = 0.4, base_armor = 544, armor_vs_slash = 653, armor_vs_pierce = 653, armor_vs_bludgeon = 544, armor_vs_cold = 544, armor_vs_fire = 435, armor_vs_acid = 544, armor_vs_electric = 435, bh = 2, mlf = 0.2, mrf = 0.2, mlb = 0.2, mrb = 0.2 }
+UpperLeg = { d_type = 4, base_armor = 544, armor_vs_slash = 653, armor_vs_pierce = 653, armor_vs_bludgeon = 544, armor_vs_cold = 544, armor_vs_fire = 435, armor_vs_acid = 544, armor_vs_electric = 435, bh = 3, mlf = 0.13, llf = 0.18, mrf = 0.13, lrf = 0.18, mlb = 0.13, llb = 0.18, mrb = 0.13, lrb = 0.18 }
+LowerLeg = { d_type = 4, base_armor = 544, armor_vs_slash = 653, armor_vs_pierce = 653, armor_vs_bludgeon = 544, armor_vs_cold = 544, armor_vs_fire = 435, armor_vs_acid = 544, armor_vs_electric = 435, bh = 3, llf = 0.6, lrf = 0.6, llb = 0.6, lrb = 0.6 }
+Foot = { d_type = 4, d_val = 125, d_var = 0.4, base_armor = 544, armor_vs_slash = 653, armor_vs_pierce = 653, armor_vs_bludgeon = 544, armor_vs_cold = 544, armor_vs_fire = 435, armor_vs_acid = 544, armor_vs_electric = 435, bh = 3, llf = 0.22, lrf = 0.22, llb = 0.22, lrb = 0.22 }
+
+[weenie.spell_book]
+234 = 2.02
+574 = 2.47
+628 = 2.02
+652 = 2.11
+1089 = 2.02
+1327 = 2.5
+2139 = 2.071
+2140 = 2.02
+2141 = 2.077
+2738 = 3.0
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 28614
+palette = 13
+shade = 0.1429
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 28632
+palette = 13
+
+[[weenie.create_list]]
+destination_type = 9
+shade = 0.97
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.025
+style = 0x8000003C
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000052
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.03
+style = 0x8000003C
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000051
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.05
+style = 0x8000003E
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000051
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.025
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000052
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.03
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000051

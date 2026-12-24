@@ -17,7 +17,27 @@ format_version = 1
 
 [base]
 # The systems the base has: the ones a later patch takes away.
-features_on = ["creation_skill_bonus_as_experience", "spell_charge", "spell_economy", "spell_research", "swear_xp_cost"]
+features_on = ["creation_skill_bonus_as_experience", "fellowship_bonus", "spell_charge", "spell_economy", "spell_research", "still_creatures_on_radar", "swear_xp_cost"]
+
+[[feature]]
+name = "still_creatures_on_radar"
+change = "off"
+patch = "1999-12-sudden-season"
+date = "1999-12-16"
+evidence = "https://wiki.dereth.network/wiki/Announcements_-_2002/03_-_Persuasion"
+confidence = "dated"
+eras = { launch = true, infiltration = true, eor = true }
+notes = "A creature that stands still is off the radar until March 2002, by that letter's words: \"Prior to this Event, almost all creatures were only visible on radar when moving in some way.\" The base keeps it on."
+
+[[feature]]
+name = "fellowship_bonus"
+change = "off"
+patch = "1999-12-sudden-season"
+date = "1999-12-16"
+evidence = "https://wiki.dereth.network/wiki/Announcements_-_2001/11_-_The_Gathering_Storm"
+confidence = "dated"
+eras = { launch = true, infiltration = true, eor = true }
+notes = "Fellows who share evenly split the experience until November 2001: \"2 players in fellowship earn 75% of normal experience (previously 50%).\" The base keeps the bonus."
 
 [[feature]]
 name = "lifestone_protection"
@@ -170,6 +190,16 @@ eras = { launch = false, infiltration = true, eor = true }
 notes = "Player-owned housing, the expansion's headline feature. Allegiance mansions followed 2001-11-09. The client has housing text in its 2001-09-13 build, a month before the expansion, and not in its 2001-06-15 build."
 
 [[feature]]
+name = "fellowship_bonus"
+change = "on"
+patch = "2001-11-the-gathering-storm"
+date = "2001-11-09"
+evidence = "https://wiki.dereth.network/wiki/Announcements_-_2001/11_-_The_Gathering_Storm"
+confidence = "dated"
+eras = { launch = true, infiltration = true, eor = true }
+notes = "From 50% to 75% each for two and from 11% to 30% for nine."
+
+[[feature]]
 name = "cantrips"
 change = "on"
 patch = "2002-01-flesh-and-blood"
@@ -180,6 +210,16 @@ eras = { launch = false, infiltration = true, eor = true }
 notes = "Cantrips on high-level loot."
 
 [[feature]]
+name = "mansion_recall"
+change = "on"
+patch = "2002-02-fever-dreams"
+date = "2002-02-14"
+evidence = "https://wiki.dereth.network/wiki/Announcements_-_2002/02_-_Fever_Dreams"
+confidence = "dated"
+eras = { launch = false, infiltration = true, eor = true }
+notes = "@house mansion_recall, to the monarch's mansion."
+
+[[feature]]
 name = "allegiance_oath_confirmation"
 change = "on"
 patch = "2002-03-persuasion"
@@ -188,6 +228,26 @@ evidence = "https://wiki.dereth.network/wiki/Persuasion#New_UI_and_Game_Changes"
 confidence = "dated"
 eras = { launch = false, infiltration = true, eor = true }
 notes = "The allegiance confirmation dialog."
+
+[[feature]]
+name = "house_available"
+change = "on"
+patch = "2002-03-persuasion"
+date = "2002-03-13"
+evidence = "https://wiki.dereth.network/wiki/Announcements_-_2002/03_-_Persuasion"
+confidence = "dated"
+eras = { launch = false, infiltration = true, eor = true }
+notes = "@house available, the list of houses for sale, at most 400."
+
+[[feature]]
+name = "still_creatures_on_radar"
+change = "on"
+patch = "2002-03-persuasion"
+date = "2002-03-13"
+evidence = "https://wiki.dereth.network/wiki/Announcements_-_2002/03_-_Persuasion"
+confidence = "dated"
+eras = { launch = true, infiltration = true, eor = true }
+notes = "\"This has been changed so that they are now visible on radar always.\""
 
 [[feature]]
 name = "apartments"
@@ -428,6 +488,16 @@ evidence = "https://wiki.dereth.network/wiki/Mired_Hearts#New_UI_and_Game_Change
 confidence = "dated"
 eras = { launch = false, infiltration = true, eor = true }
 notes = "Allegiance officers and account bans. The client has the allegiance room's boot in its 2004-05-04 build, a week before the patch, and not in its 2004-02-16 build."
+
+[[feature]]
+name = "allegiance_storage"
+change = "on"
+patch = "2004-05-mired-hearts"
+date = "2004-05-12"
+evidence = "https://wiki.dereth.network/wiki/Announcements_-_2004/05_-_Mired_Hearts"
+confidence = "dated"
+eras = { launch = false, infiltration = true, eor = true }
+notes = "@house storage add_allegiance: a house's storage opened to the whole allegiance."
 
 [[feature]]
 name = "salvaging"

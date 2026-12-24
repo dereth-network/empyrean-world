@@ -1,0 +1,545 @@
+[[weenie]]
+class = 42027
+class_name = "ace42027-shadeofantemy"
+type = "Creature"
+last_modified = "2022-12-04 19:04:52"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/Gaining_Ground); rewards as its month had them, inferred from the quest pages" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 77
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+Level = 200
+PhysicsState = 2098200
+RadarBlipColor = 8
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+
+[weenie.bool]
+Stuck = true
+Attackable = false
+
+[weenie.float]
+ArmorModVsSlash = 1.0
+ArmorModVsPierce = 1.0
+ArmorModVsBludgeon = 1.0
+ArmorModVsCold = 1.0
+ArmorModVsFire = 1.0
+ArmorModVsAcid = 1.0
+ArmorModVsElectric = 1.0
+DefaultScale = 1.2
+ResistSlash = 1.0
+ResistPierce = 1.0
+ResistBludgeon = 1.0
+ResistFire = 1.0
+ResistCold = 1.0
+ResistAcid = 1.0
+ResistElectric = 1.0
+Translucency = 0.5
+
+[weenie.string]
+Name = "Shade of Antemy"
+Template = "Seneschal of House Mhoire"
+
+[weenie.did]
+Setup = 0x02000001
+MotionTable = 0x09000001
+SoundTable = 0x200000B6
+PaletteBase = 0x040018F3
+Icon = 0x06003447
+PhysicsEffectTable = 0x340000AB
+
+[weenie.attribute]
+Strength = { init_level = 140 }
+Endurance = { init_level = 200 }
+Quickness = { init_level = 160 }
+Coordination = { init_level = 160 }
+Focus = { init_level = 290 }
+Self = { init_level = 290 }
+
+[weenie.vital]
+MaxHealth = { init_level = 100, current_level = 200 }
+MaxStamina = { init_level = 150, current_level = 350 }
+MaxMana = { init_level = 150, current_level = 440 }
+
+[weenie.skill]
+MeleeDefense = { sac = 2, init_level = 132 }
+MissileDefense = { sac = 2, init_level = 149 }
+MagicDefense = { sac = 2, init_level = 170 }
+ManaConversion = { sac = 2, init_level = 149 }
+CreatureEnchantment = { sac = 2, init_level = 149 }
+LifeMagic = { sac = 2, init_level = 149 }
+WarMagic = { sac = 2, init_level = 149 }
+TwoHandedCombat = { sac = 2, init_level = 132 }
+UnarmedCombat = { sac = 2, init_level = 132 }
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 1
+extent = 1.0
+message = "CleansingTheThroneWaiting_1209"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "CleansingTheThroneWaiting_1209"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "The destruction of the corrupt spirit of the throne was a great task. My thanks go out to you."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+extent = 1.0
+message = "You may repeat this quest in %tqt."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "CleansingTheThroneStart_1209"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "CheckThrone"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "UsedMhoireThrone"
+
+[[weenie.emote.action]]
+type = "InqOwnsItems"
+extent = 1.0
+message = "OwnsItem-41982"
+destination_type = 0
+weenie_class_id = 41982
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "mhoireNWpass"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "mhoireSWpass"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "mhoireSWpass"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "mhoireSEpass"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "mhoireSEpass"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You have completed all three tests of the Champions of Mhoire! The guardians have imbued you with the purest magical flame."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "I can grant you passage to the inner halls of Mhoire Castle. Make your way into the throne room and use this flame on the Mhoire Throne."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "The corruption will not be able to bear the purity and will reveal itself. Destroy it and bring one of its corrupt signet rings to me as proof of your deed."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 3
+extent = 1.0
+message = "The corrupted spirit is very powerful. You might want to bring a group."
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 4
+extent = 1.0
+message = "MhoireGreatHall"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 5
+extent = 1.0
+message = "MhoireTrialsComplete"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "CleansingTheThroneWaiting_1209"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "CleansingTheThroneStart_1209"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "CleansingTheThroneStart_1209"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+extent = 1.0
+message = "mhoireNWpass"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 1
+extent = 1.0
+message = "mhoireSWpass"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 2
+extent = 1.0
+message = "mhoireSEpass"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 3
+extent = 1.0
+message = "MhoireTrialsComplete"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 4
+extent = 1.0
+message = "In life I was the Seneschal of House Mhoire. In ancient times I walked these halls and served Lord Cynreft Mhoire."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 5
+extent = 1.0
+message = "When the vile Rytheran rained destruction on these halls he used the dark magic of his foul tome to corrupt the throne of House Mhoire."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 6
+extent = 1.0
+message = "This corruption is bound to the throne and bears his likeness to mock us. This aberration brings despair to the spirits of this place."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 7
+extent = 1.0
+message = "To destroy this corruption you must earn the purest flame by completing all three tests to prove your worth as a champion of House Mhoire."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 8
+extent = 1.0
+message = "Fight your way to the top of each castle tower and complete the tests there. When you have completed all three return to me."
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 9
+extent = 1.0
+message = "CleansingTheThroneStart_1209"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "UsedMhoireThrone"
+
+[[weenie.emote.action]]
+type = "InqOwnsItems"
+extent = 1.0
+message = "OwnsItem-41982_2"
+destination_type = 0
+weenie_class_id = 41982
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "mhoireSEpass"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You have not yet proved yourself in the test of the southeast tower."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "mhoireSWpass"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You have not yet proved yourself in the test of the southwest tower."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "mhoireNWpass"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You have not yet proved yourself in the test of the northwest tower."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "LegendaryQuestsA@5"
+
+[[weenie.emote.action]]
+type = "SetQuestBitsOn"
+extent = 1.0
+message = "LegendaryQuestsA"
+amount = 262144
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 1
+extent = 1.0
+message = "LegendaryQuestCounter_0913"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "OwnsItem-41982"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "Reward"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "InqYesNo"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+extent = 1.0
+message = "CleansingTheThroneWaiting_1209"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 1
+extent = 1.0
+message = "CleansingTheThroneStart_1209"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 2
+extent = 1.0
+message = "UsedMhoireThrone"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "OwnsItem-41982_2"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "Reward"
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "OwnsItem-41982"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You have used the pure flame on the throne yet you do not bear the ring of the corrupt spirit that bears Rytheran's visage."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "The flames granted by the tests have been consumed, and yet the throne remains corrupted for the spirit bears all the rings."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "Although you have failed in your attempt you may still yet succeed by joining another champion who bears the power of the three tests of Mhoire."
+
+[[weenie.emote.action]]
+type = "InqYesNo"
+order = 3
+extent = 1.0
+message = "InqYesNo"
+test_string = "Mark the quest failed and try again tomorrow?"
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "OwnsItem-41982_2"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "CheckTrials"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "CheckThrone"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "UsedMhoireThrone"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "CheckTrials"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "mhoireNWpass"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "Reward"
+
+[[weenie.emote.action]]
+type = "TakeItems"
+extent = 1.0
+destination_type = 0
+weenie_class_id = 41982
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 1
+extent = 1.0
+message = "CleansingTheThroneWaiting_1209"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 2
+extent = 1.0
+message = "CleansingTheThroneStart_1209"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 3
+extent = 1.0
+message = "UsedMhoireThrone"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 4
+extent = 1.0
+message = "Well done, champion and defender of House Mhoire. You have cleansed the throne of House Mhoire, and countless spirits within these halls rest peacefully."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 5
+extent = 1.0
+message = "You have proven yourself a hundred fold, and I am in your debt. The corruption will remain clear of the throne for some time. Take these items as thanks."
+
+[[weenie.emote.action]]
+type = "AddCharacterTitle"
+order = 6
+extent = 1.0
+amount = 696
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 7
+extent = 1.0
+message = "You have been awarded the title Champion of House Mhoire!"
+
+[[weenie.emote.action]]
+type = "AwardLevelProportionalXP"
+order = 8
+extent = 1.0
+min_64 = 0
+max_64 = 1695225700
+display = false
+percent = 0.5
+
+[[weenie.emote.action]]
+type = "AwardLuminance"
+order = 9
+extent = 1.0
+amount_64 = 15000
+
+[[weenie.emote.action]]
+type = "Give"
+order = 10
+extent = 1.0
+destination_type = 0
+weenie_class_id = 35383
+stack_size = 2
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Give"
+order = 11
+extent = 1.0
+destination_type = 0
+weenie_class_id = 41957
+stack_size = 1
+
+[[weenie.emote.action]]
+type = "Give"
+order = 12
+extent = 1.0
+destination_type = 0
+weenie_class_id = 20630
+stack_size = 6
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "InqQuestBitsOn"
+order = 13
+extent = 1.0
+message = "LegendaryQuestsA@5"
+amount = 262144
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 21374
+stack_size = 1
+palette = 2

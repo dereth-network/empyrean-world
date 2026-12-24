@@ -1,0 +1,327 @@
+[[weenie]]
+class = 31709
+class_name = "ace31709-heakassoka"
+type = "Creature"
+last_modified = "2022-08-22 03:09:27"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/Friend_and_Foe)" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 58
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+Level = 40
+PhysicsState = 6292504
+RadarBlipColor = 8
+Gender = 1
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+DamageRating = 5
+
+[weenie.bool]
+Stuck = true
+AllowGive = true
+IgnoreCollisions = true
+ReportCollisions = true
+GravityStatus = true
+Attackable = false
+ReportCollisionsAsEnvironment = true
+AllowEdgeSlide = true
+
+[weenie.float]
+UseRadius = 3.0
+
+[weenie.string]
+Name = "Hea Kassoka"
+Template = "Hunter"
+
+[weenie.did]
+Setup = 0x02001401
+MotionTable = 0x0900000A
+SoundTable = 0x20000013
+Icon = 0x0600103C
+
+[weenie.attribute]
+Strength = { init_level = 220 }
+Endurance = { init_level = 220 }
+Quickness = { init_level = 180 }
+Coordination = { init_level = 190 }
+Focus = { init_level = 120 }
+Self = { init_level = 120 }
+
+[weenie.vital]
+MaxHealth = { current_level = 110 }
+MaxStamina = { current_level = 220 }
+MaxMana = { current_level = 120 }
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.085
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000051
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.1
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000052
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.15
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000053
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.2
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000054
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.08
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Say"
+extent = 20.0
+message = "This is the second time since moon-turn that those ugly little green thieves have stolen my supplies."
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 70057
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 1
+extent = 1.0
+message = "HeaBoneTreatyTurnin"
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 70007
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 1
+extent = 1.0
+message = "HeaBoneHeadTurnin"
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 1
+extent = 1.0
+message = "HeaBoneFlagTimer"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "HeaBoneTreatyTurnin"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You brought me Hagra's treaty, and I was well pleased. The situation was resolved without bloodshed. Why, then, would you bring me his head? While I appreciate a good beheading as much as the next Hea, this seems... wasteful. You will get no additional reward from me. Begone."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "HeaBoneHeadTurnin"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You brought me the head, and that was fine. Well done. Now you give me this treaty? What good is the treaty if you have shown bad faith and slain their chieftain? I had a better opinion of you when you had given me his head, before you tried this craven trick. Be off with you."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "HeaBoneFlagTimer"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Please return to me later human, you have done all that I asked."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "HeaBoneFlag"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "We have discussed this, have we not? Go into Hagra's Holdfast at 48.2 N, 88.5 W and confront their chief. Put an end to their theft of my supplies, one way or the other."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "HeaBoneTreatyTurnin"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Ah, the ugly little beast's head. This will do. It is fair and right that I reward you, human. This is an armored shirt of my own making."
+
+[[weenie.emote.action]]
+type = "AwardNoShareXP"
+order = 1
+extent = 1.0
+amount_64 = 1500000
+hero_xp_64 = 0
+
+[[weenie.emote.action]]
+type = "Give"
+order = 2
+extent = 1.0
+destination_type = 0
+weenie_class_id = 31708
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 3
+extent = 1.0
+message = "HeaBoneHeadTurnin"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 4
+extent = 1.0
+message = "HeaBoneFlagTimer"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 5
+extent = 1.0
+message = "HeaBoneFlag"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "HeaBoneHeadTurnin"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "So the little beggar would trade peacefully with me, eh? Still, it is an interesting proposal, and I think they may prove useful to me..."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "Very well. I thank you for resolving this situation without undue bloodshed. It does not surprise me that you weakling humans always seek peaceful solutions. I will reward you with an armored shirt of my own making..."
+
+[[weenie.emote.action]]
+type = "AwardNoShareXP"
+order = 2
+extent = 1.0
+amount_64 = 2000000
+hero_xp_64 = 0
+
+[[weenie.emote.action]]
+type = "Give"
+order = 3
+extent = 1.0
+destination_type = 0
+weenie_class_id = 31708
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 4
+extent = 1.0
+message = "HeaBoneTreatyTurnin"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 5
+extent = 1.0
+message = "HeaBoneFlagTimer"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 6
+extent = 1.0
+message = "HeaBoneFlag"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "HeaBoneFlagTimer"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "HeaBoneFlag"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "HeaBoneFlag"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Much as it shames me, human, I would ask for your help. A group of filthy, smelly creatures known as Mosswarts have made a home on my island and are raiding my supplies. I am but one warrior and cannot attend to my duties and guard my supplies all the time."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "I would like for you to go into Hagra's Holdfast at 48.2 N, 88.5 W and confront their chief. Whether you must negotiate with him or just kill him, put an end to their thievery."
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 2
+extent = 1.0
+message = "HeaBoneFlag"

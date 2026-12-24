@@ -1,0 +1,347 @@
+[[weenie]]
+class = 41561
+class_name = "ace41561-damealistra"
+type = "Creature"
+last_modified = "2022-08-22 03:09:27"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/Gears_of_Change)" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 31
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+Level = 90
+PhysicsState = 6292504
+RadarBlipColor = 8
+Gender = 2
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+HeritageGroup = 2
+
+[weenie.bool]
+Stuck = true
+IgnoreCollisions = true
+ReportCollisions = true
+GravityStatus = true
+Attackable = false
+ReportCollisionsAsEnvironment = true
+AllowEdgeSlide = true
+
+[weenie.float]
+UseRadius = 3.0
+
+[weenie.string]
+Name = "Dame Alistra"
+Template = "Royal Knight"
+
+[weenie.did]
+Setup = 0x0200004E
+MotionTable = 0x09000001
+SoundTable = 0x20000002
+PaletteBase = 0x0400007E
+Icon = 0x06001036
+
+[weenie.attribute]
+Strength = { init_level = 290 }
+Endurance = { init_level = 200 }
+Quickness = { init_level = 290 }
+Coordination = { init_level = 290 }
+Focus = { init_level = 260 }
+Self = { init_level = 200 }
+
+[weenie.vital]
+MaxHealth = { init_level = 196 }
+MaxStamina = { init_level = 196 }
+MaxMana = { init_level = 196 }
+
+[weenie.skill]
+MeleeDefense = { sac = 2, init_level = 500 }
+MissileDefense = { sac = 2, init_level = 500 }
+MagicDefense = { sac = 2, init_level = 500 }
+TwoHandedCombat = { sac = 2, init_level = 500 }
+UnarmedCombat = { sac = 2, init_level = 500 }
+Bow = { sac = 2, init_level = 500 }
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 21150
+stack_size = 1
+palette = 21
+shade = 0.5
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 21155
+stack_size = 1
+palette = 21
+shade = 0.5
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 21159
+stack_size = 1
+palette = 21
+shade = 0.5
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 21154
+stack_size = 1
+palette = 21
+shade = 0.5
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 21152
+stack_size = 1
+palette = 21
+shade = 0.5
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 21157
+stack_size = 1
+palette = 21
+shade = 0.5
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 21151
+stack_size = 1
+palette = 21
+shade = 0.5
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 21153
+stack_size = 1
+palette = 21
+shade = 0.5
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 32698
+stack_size = 1
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 127
+stack_size = 1
+palette = 14
+shade = 0.4
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 130
+stack_size = 1
+palette = 14
+shade = 0.4
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 24611
+stack_size = 1
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.085
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000051
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.1
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000052
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.15
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000053
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+order = 2
+extent = 1.0
+message = "Level_30-999"
+min = 30
+max = 999
+stat = 25
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "GearknightLesserLordKillTask"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "It'll take their leaders time to regroup. Return tomorrow and I should have another task for you."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "You may complete this quest again in %tqt."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "GearknightLesserLordKillCount@KillTaskInProgress"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "GearknightLesserLordKillCount@KillTaskCompleted"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "GearknightLesserLordKillCount@KillTaskCompleted"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 0.2
+extent = 1.0
+message = "I see that you've destroyed six Lesser Lords. I shall reward you for your assistance to the Crown."
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 1
+extent = 1.0
+message = "GearknightLesserLordKillTask"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 2
+extent = 1.0
+message = "GearknightLesserLordKillCount"
+
+[[weenie.emote.action]]
+type = "AwardLevelProportionalXP"
+order = 3
+delay = 0.1
+extent = 1.0
+min_64 = 0
+max_64 = 2000000
+display = false
+percent = 0.2
+
+[[weenie.emote.action]]
+type = "AddCharacterTitle"
+order = 4
+delay = 0.1
+extent = 1.0
+amount = 687
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "GearknightLesserLordKillTask"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "GearknightLesserLordKillCount@KillTaskInProgress"
+min = 1
+max = 2147483647
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "GearknightLesserLordKillCount@KillTaskCompleted"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You've killed %tqc out of %tqm Gearknight Lesser Lords."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Return to me after you have killed %tqm Gearknight Lesser Lords and I will reward you."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "GearknightLesserLordKillCount@KillTaskInProgress"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 0.1
+extent = 1.0
+message = "I am Dame Alistra, one of Queen Elysa's Knights. It is my charge to disrupt the Gearknight's command structure."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 0.1
+extent = 1.0
+message = "Atop the six towers sit six Gearknight Lesser Lords. Destroy six Lesser Lords atop their towers and return to me once you have."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 0.1
+extent = 1.0
+message = "To reach the six Lesser Lords you must first make sure their gauntlet of six guardians is destroyed, only then will a portal open to the tower of the first lord."
+
+[[weenie.emote.action]]
+type = "SetQuestCompletions"
+order = 3
+extent = 1.0
+message = "GearknightLesserLordKillCount"
+amount = 0
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "Level_30-999"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "GearknightLesserLordKillTask"
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "Level_30-999"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You do not meet the requirements to do this task."

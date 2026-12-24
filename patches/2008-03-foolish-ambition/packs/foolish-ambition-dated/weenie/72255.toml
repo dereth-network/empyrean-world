@@ -1,0 +1,112 @@
+[[weenie]]
+class = 72255
+class_name = "ace72255-jestersprisondoor"
+type = "Creature"
+last_modified = "2021-11-29 06:19:28"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "inferred: shares its quest flags with classes of this patch" }
+
+[weenie.int]
+ItemType = 16
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+PhysicsState = 6294552
+RadarBlipColor = 4
+ShowableOnRadar = 4
+
+[weenie.bool]
+Stuck = true
+IgnoreCollisions = true
+ReportCollisions = true
+Ethereal = false
+GravityStatus = true
+LightsStatus = true
+Attackable = false
+ReportCollisionsAsEnvironment = true
+AllowEdgeSlide = true
+AiImmobile = true
+DontTurnOrMoveWhenGiving = true
+NpcLooksLikeObject = true
+
+[weenie.float]
+UseRadius = 0.1
+
+[weenie.string]
+Name = "Jester's Prison Door"
+
+[weenie.did]
+Setup = 0x02001651
+MotionTable = 0x0900016F
+SoundTable = 0x20000014
+Icon = 0x060035CE
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 72264
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+extent = 1.0
+message = "OnJesterPart2"
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 1
+extent = 1.0
+message = "Portal"
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 72280
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "OnJesterPart2"
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You notice a marker on the door. \"This door sealed by order of Lord Cynreft.\""
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "OnJesterPart2"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "Portal"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "OnJesterPart2"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+extent = 1.0
+message = "OnJesterPart2"
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 1
+extent = 1.0
+message = "Portal"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "Portal"
+
+[[weenie.emote.action]]
+type = "CastSpellInstant"
+extent = 1.0
+spell_id = 4277

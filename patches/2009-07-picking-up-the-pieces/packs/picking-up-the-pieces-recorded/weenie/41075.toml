@@ -1,0 +1,134 @@
+[[weenie]]
+class = 41075
+class_name = "dozaitheweaponsmith"
+type = "Creature"
+prov = { from = "source", source = "retail captures", revision = "2017", note = "seen in January 2017: looks, attributes, clothes, place and what he says when used; the month and what he says to the necklace are of the page (https://wiki.dereth.network/wiki/Do_Za-I_the_Weaponsmith)" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 31
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+Level = 8
+PhysicsState = 2098200
+Gender = 1
+RadarBlipColor = 8
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+HeritageGroup = 3
+
+[weenie.bool]
+Stuck = true
+Attackable = false
+AllowGive = true
+
+[weenie.float]
+UseRadius = 3.0
+
+[weenie.string]
+Name = "Do Za-I the Weaponsmith"
+Template = "Weaponsmith"
+
+[weenie.did]
+Setup = 0x02000001
+MotionTable = 0x09000001
+SoundTable = 0x20000001
+PaletteBase = 0x0400007E
+Icon = 0x06001036
+
+[weenie.attribute]
+Strength = { init_level = 110 }
+Endurance = { init_level = 90 }
+Quickness = { init_level = 50 }
+Coordination = { init_level = 65 }
+Focus = { init_level = 40 }
+Self = { init_level = 45 }
+
+[weenie.vital]
+MaxHealth = { init_level = 10, current_level = 55 }
+MaxStamina = { init_level = 20, current_level = 110 }
+MaxMana = { init_level = 10, current_level = 55 }
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 336
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 130
+palette = 6
+shade = 1.0
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 117
+palette = 8
+shade = 0.67
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 2606
+palette = 6
+shade = 0.0
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 10696
+palette = 6
+shade = 1.0
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Ries Woron?"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "All I know about him is the trouble he brings with him."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "Do you know how much pyreal we lost in weapons that were stolen by those Thugs?"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+extent = 1.0
+message = "And all of that is because of that no good Ries Woron who hid here instead of facing his problems head on."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 4
+extent = 1.0
+message = "As far as I'm concerned if you're asking questions about him you're bringing the same trouble he did, so get out and don't return."
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 40816
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "This looks like it might fetch a bit of money, it is kind of you to help us get back on our feet."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "You got this from defending the townsfolk of Baishi from these same Thugs?"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "In that case, I don't know if this will be much help but Ries Woron was staying in the scribe's house. Perhaps you can find something that will help you there."

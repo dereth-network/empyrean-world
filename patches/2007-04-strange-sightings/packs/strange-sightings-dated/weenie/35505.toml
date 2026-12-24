@@ -1,0 +1,157 @@
+[[weenie]]
+class = 35505
+class_name = "ace35505-guardianstatue"
+type = "Creature"
+last_modified = "2022-08-22 03:09:27"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "inferred: class id between classes named in 2007-04-strange-sightings and 2007-07-intelligent-designs, nearer this one" }
+
+[weenie.int]
+ItemType = 16
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+PhysicsState = 2098200
+RadarBlipColor = 8
+ShowableOnRadar = 4
+
+[weenie.bool]
+Stuck = true
+Attackable = false
+AiImmobile = true
+DontTurnOrMoveWhenGiving = true
+NpcLooksLikeObject = true
+
+[weenie.float]
+ManaRate = 2.0
+DefaultScale = 1.2
+
+[weenie.string]
+Name = "Guardian Statue"
+
+[weenie.did]
+Setup = 0x0200101A
+MotionTable = 0x090001CC
+SoundTable = 0x200000A8
+Icon = 0x0600304D
+PhysicsEffectTable = 0x340000A9
+LinkedPortalOne = 0x000115DA
+
+[weenie.position]
+PortalSummonLoc = { cell = 0x482E0130, at = [59.9, 134.34, 17.937], rotation = [1.0, 0.0, 0.0, 0.0] }
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 35504
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "Use the statue to insert the key into the keyhole."
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "InqEvent"
+extent = 1.0
+message = "GYColoInProgress"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "OwnsItem-35504"
+
+[[weenie.emote.action]]
+type = "InqYesNo"
+extent = 1.0
+message = "InqYesNo"
+test_string = "Insert the Ornate Bone Key into the keyhole?"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "InqYesNo"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "As the bone key slides into the keyhole you hear a whispered voice."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+extent = 1.0
+message = "This key will lead you to my tomb. I await you, if you believe your group has the strength to defeat me. Use this key and you will have only a short time to pass through into my final resting place."
+
+[[weenie.emote.action]]
+type = "TakeItems"
+order = 2
+extent = 1.0
+destination_type = 0
+weenie_class_id = 35504
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 3
+extent = 1.0
+message = "GYColoOrnateBoneKeyTurnedIn"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 4
+extent = 1.0
+message = "The bone key turns with a loud click and crumbles to dust."
+
+[[weenie.emote.action]]
+type = "CastSpell"
+order = 5
+extent = 1.0
+spell_id = 157
+
+[[weenie.emote.action]]
+type = "StartEvent"
+order = 6
+extent = 1.0
+message = "GYColoShadeofParieth"
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "OwnsItem-35504"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You examine the statue and notice what looks like a small keyhole in its mouth."
+
+[[weenie.emote]]
+category = "EventSuccess"
+probability = 1.0
+quest = "GYColoInProgress"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "The mouth of the gargoyle is closed, sealing the keyhole. Someone must currently be in the tomb."
+
+[[weenie.emote]]
+category = "EventFailure"
+probability = 1.0
+quest = "GYColoInProgress"
+
+[[weenie.emote.action]]
+type = "InqOwnsItems"
+extent = 1.0
+message = "OwnsItem-35504"
+destination_type = 0
+weenie_class_id = 35504
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false

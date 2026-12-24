@@ -1,0 +1,37 @@
+[[recipe]]
+id = 4269
+success_message = "You add the key to the keyring."
+fail_message = "You fail to add the key to the keyring. Impossible!"
+success_destroy_target_chance = 1.0
+success_destroy_target_amount = 1
+fail_destroy_target_chance = 1.0
+fail_destroy_target_amount = 1
+prov = { from = "source", source = "ACE-World-16PY", revision = "v0.8.8", note = "inferred: the first month with its tool, target and product; it can have come later" }
+
+[[recipe.mod]]
+executes_on_success = true
+
+[[recipe.mod.int]]
+index = 1
+stat = 92
+value = -1
+enum = 2
+
+[[recipe.mod.int]]
+index = 1
+stat = 193
+value = 1
+enum = 2
+
+[[recipe.require_int]]
+index = 1
+stat = 193
+value = 24
+enum = 3
+message = "This keyring is full."
+
+[[recipe.require_int]]
+index = 1
+stat = 92
+enum = 1
+message = "This keyring has been used so many times that it has become very fragile. You cannot force another key onto it without breaking the ring."

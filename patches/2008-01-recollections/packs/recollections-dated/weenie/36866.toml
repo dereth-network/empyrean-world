@@ -1,0 +1,1855 @@
+[[weenie]]
+class = 36866
+class_name = "ace36866-aunjavhalreathegamewarden"
+type = "Creature"
+last_modified = "2022-09-20 00:15:08"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/Recollections)" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 57
+PaletteTemplate = 8
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+Level = 111
+PhysicsState = 6292504
+RadarBlipColor = 8
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+
+[weenie.bool]
+Stuck = true
+Attackable = false
+
+[weenie.float]
+HeartbeatInterval = 5.0
+HeartbeatTimestamp = 0.0
+HealthRate = 0.16
+StaminaRate = 5.0
+ManaRate = 1.0
+ResetInterval = 300.0
+Shade = 0.5
+ArmorModVsSlash = 1.0
+ArmorModVsPierce = 1.0
+ArmorModVsBludgeon = 1.0
+ArmorModVsCold = 1.0
+ArmorModVsFire = 1.0
+ArmorModVsAcid = 1.0
+ArmorModVsElectric = 1.0
+DefaultScale = 1.3
+UseRadius = 30.0
+ResistSlash = 1.0
+ResistPierce = 1.0
+ResistBludgeon = 1.0
+ResistFire = 1.0
+ResistCold = 1.0
+ResistAcid = 1.0
+ResistElectric = 1.0
+ResistHealthBoost = 1.0
+ResistStaminaDrain = 1.0
+ResistStaminaBoost = 1.0
+ResistManaDrain = 1.0
+ResistManaBoost = 1.0
+ObviousRadarRange = 10.0
+ResistHealthDrain = 1.0
+
+[weenie.string]
+Name = "Aun Javhalrea, the Game Warden"
+Template = "Game Warden"
+
+[weenie.did]
+Setup = 0x02000A7D
+MotionTable = 0x09000001
+SoundTable = 0x20000013
+PaletteBase = 0x04001140
+ClothingBase = 0x100002E1
+Icon = 0x0600210C
+
+[weenie.attribute]
+Strength = { init_level = 300 }
+Endurance = { init_level = 330 }
+Quickness = { init_level = 330 }
+Coordination = { init_level = 300 }
+Focus = { init_level = 324 }
+Self = { init_level = 360 }
+
+[weenie.vital]
+MaxHealth = { init_level = 360, current_level = 525 }
+MaxStamina = { init_level = 120, current_level = 450 }
+MaxMana = { init_level = 120, current_level = 480 }
+
+[weenie.skill]
+MeleeDefense = { sac = 2, init_level = 2 }
+MissileDefense = { sac = 2, init_level = 2 }
+UnarmedCombat = { sac = 2, init_level = 2 }
+
+[weenie.body_part]
+Head = { d_type = 4, bh = 1, hlf = 0.33, hrf = 0.33, hlb = 0.33, hrb = 0.33 }
+Chest = { d_type = 4, bh = 2, hlf = 0.44, mlf = 0.17, hrf = 0.44, mrf = 0.17, hlb = 0.44, mlb = 0.17, hrb = 0.44, mrb = 0.17 }
+Abdomen = { d_type = 4, bh = 3, mlf = 0.17, mrf = 0.17, mlb = 0.17, mrb = 0.17 }
+UpperArm = { d_type = 4, bh = 1, hlf = 0.23, mlf = 0.03, hrf = 0.23, mrf = 0.03, hlb = 0.23, mlb = 0.03, hrb = 0.23, mrb = 0.03 }
+LowerArm = { d_type = 4, bh = 2, mlf = 0.3, mrf = 0.3, mlb = 0.3, mrb = 0.3 }
+Hand = { d_type = 4, d_val = 2, d_var = 0.75, bh = 2, mlf = 0.2, mrf = 0.2, mlb = 0.2, mrb = 0.2 }
+UpperLeg = { d_type = 4, bh = 3, mlf = 0.13, llf = 0.18, mrf = 0.13, lrf = 0.18, mlb = 0.13, llb = 0.18, mrb = 0.13, lrb = 0.18 }
+LowerLeg = { d_type = 4, bh = 3, llf = 0.6, lrf = 0.6, llb = 0.6, lrb = 0.6 }
+Foot = { d_type = 4, d_val = 2, d_var = 0.75, bh = 3, llf = 0.22, lrf = 0.22, llb = 0.22, lrb = 0.22 }
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 36867
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 1
+extent = 1.0
+message = "DireChampTokenWait"
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 1
+extent = 1.0
+message = "DireChampStart"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "DireChampStart"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Have you found any of the Dire Champion Tokens? I'll reward you if you have any for me."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "DireChampTokenWait"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "I have all the tokens I need right now."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+extent = 1.0
+message = "You must wait %tqt to turn in more tokens."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "DireChampToken_First"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Here is a small reward for your service."
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 1
+extent = 1.0
+message = "CheckLevel"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "DireChampBanderling"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "Banderling"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "DireChampDrudge"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "Drudge"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "DireChampGolem"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "Golem"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "DireChampLugian"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "Lugian"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "DireChampMonouga"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "Monouga"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "DireChampShadow"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "Shadow"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "DireChampSkeleton"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "Skeleton"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "DireChampVirindi"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "Virindi"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "DireBanderlingTitle"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "CheckTurnIns"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "DireDrudgeTitle"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "CheckTurnIns"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "DireGolemTitle"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "CheckTurnIns"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "DireLugianTitle"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "CheckTurnIns"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "DireMonougaTitle"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "CheckTurnIns"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "DireShadowTitle"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "CheckTurnIns"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "DireSkeletonTitle"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "CheckTurnIns"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "DireVirindiTitle"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "CheckTurnIns"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "DireChampTokenCounter@8"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "DireChampDireHuntTitle"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "DireChampDireHuntTitle"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "CheckFifty"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "DireChampTokenCounter@50"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "DireChampGameWardenTitle"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "DireChampGameWardenTitle"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "CheckHundred"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "DireChampTokenCounter@100"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "DireChampHonoraryReaTitle"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "DireChampHonoraryReaTitle"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "CheckDailyCounter"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "DireChampDailyTokenCounter@100"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+extent = 1.0
+message = "DireChampDailyTokenCounter"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 1
+extent = 1.0
+message = "DireChampTokenWait"
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 2
+extent = 1.0
+message = "Cleanup"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "DireChampStart"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Your Queen, Ispar Elysatah, has asked me to help control of the growing threat of certain creatures here in the Direlands."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "Atuakawa, or enemy warriors, called Dire Champions have been killing the unwary or unprepared who travel the Direlands. These atuakawa seem well trained and exceptionally difficult to kill."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "It is my belief the creatures we fight in the Colosseum grow stronger from those battles, much as we do. These new atuakawa could be the result."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+delay = 1.0
+extent = 1.0
+message = "If you are able to kill one of the Dire Champions they usually have a orange coin on them. Bring me this coin as proof of your kill and I will reward your for helping to thin their number."
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 4
+extent = 1.0
+message = "DireChampStart"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "DireChampTokenWait"
+
+[[weenie.emote.action]]
+type = "InqOwnsItems"
+extent = 1.0
+message = "OwnsItem-36867"
+destination_type = 0
+weenie_class_id = 36867
+stack_size = 100
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "DireChampToken_First"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "FirstTurnIn"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "DireChampBanderling"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "DireChampDrudge"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "DireChampDrudge"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "DireChampGolem"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "DireChampGolem"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "DireChampLugian"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "DireChampLugian"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "DireChampMonouga"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "DireChampMonouga"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "DireChampShadow"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "DireChampShadow"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "DireChampSkeleton"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "DireChampSkeleton"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "DireChampVirindi"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "DireChampVirindi"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "CheckTurnIns"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "DireBanderlingTitle"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "I see that you have killed your first Dire Champion Banderling."
+
+[[weenie.emote.action]]
+type = "AddCharacterTitle"
+order = 1
+extent = 1.0
+amount = 566
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 2
+extent = 1.0
+message = "DireBanderlingTitle"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+delay = 1.0
+extent = 1.0
+message = "Congratulations! I award you the title Banderling Bully."
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 4
+extent = 1.0
+message = "CheckTurnIns"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "DireDrudgeTitle"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "I see that you have killed your first Dire Champion Drudge."
+
+[[weenie.emote.action]]
+type = "AddCharacterTitle"
+order = 1
+extent = 1.0
+amount = 564
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 2
+extent = 1.0
+message = "DireDrudgeTitle"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+delay = 1.0
+extent = 1.0
+message = "Congratulations! I award you the title Dire Drudge Decapitator."
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 4
+extent = 1.0
+message = "CheckTurnIns"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "DireGolemTitle"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "I see that you have killed your first Dire Champion Golem."
+
+[[weenie.emote.action]]
+type = "AddCharacterTitle"
+order = 1
+extent = 1.0
+amount = 562
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 2
+extent = 1.0
+message = "DireGolemTitle"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+delay = 1.0
+extent = 1.0
+message = "Congratulations! I award you the title Gold Farmer."
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 4
+extent = 1.0
+message = "CheckTurnIns"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "DireLugianTitle"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "I see that you have killed your first Dire Champion Lugian."
+
+[[weenie.emote.action]]
+type = "AddCharacterTitle"
+order = 1
+extent = 1.0
+amount = 565
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 2
+extent = 1.0
+message = "DireLugianTitle"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+delay = 1.0
+extent = 1.0
+message = "Congratulations! I award you the title Renegade Hunter."
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 4
+extent = 1.0
+message = "CheckTurnIns"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "DireMonougaTitle"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "I see that you have killed your first Dire Champion Monouga."
+
+[[weenie.emote.action]]
+type = "AddCharacterTitle"
+order = 1
+extent = 1.0
+amount = 563
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 2
+extent = 1.0
+message = "DireMonougaTitle"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+delay = 1.0
+extent = 1.0
+message = "Congratulations! I award you the title Third Eye Blinder."
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 4
+extent = 1.0
+message = "CheckTurnIns"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "DireShadowTitle"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "I see that you have killed your first Dire Champion Shadow."
+
+[[weenie.emote.action]]
+type = "AddCharacterTitle"
+order = 1
+extent = 1.0
+amount = 568
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 2
+extent = 1.0
+message = "DireShadowTitle"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+delay = 1.0
+extent = 1.0
+message = "Congratulations! I award you the title Shadow Sunderer."
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 4
+extent = 1.0
+message = "CheckTurnIns"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "DireSkeletonTitle"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "I see that you have killed your first Dire Champion Skeleton."
+
+[[weenie.emote.action]]
+type = "AddCharacterTitle"
+order = 1
+extent = 1.0
+amount = 561
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 2
+extent = 1.0
+message = "DireSkeletonTitle"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+delay = 1.0
+extent = 1.0
+message = "Congratulations! I award you the title Anthropologist."
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 4
+extent = 1.0
+message = "CheckTurnIns"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "DireVirindiTitle"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "I see that you have killed your first Dire Champion Virindi."
+
+[[weenie.emote.action]]
+type = "AddCharacterTitle"
+order = 1
+extent = 1.0
+amount = 567
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 2
+extent = 1.0
+message = "DireVirindiTitle"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+delay = 1.0
+extent = 1.0
+message = "Congratulations! I award you the title Xenophobic."
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 4
+extent = 1.0
+message = "CheckTurnIns"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "DireChampDireHuntTitle"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You have achieved much prowess in your hunts."
+
+[[weenie.emote.action]]
+type = "AddCharacterTitle"
+order = 1
+extent = 1.0
+amount = 569
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "Aun Javhalrea waves a feathered ceremonial stick to your left and right and taps you on the chest."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+delay = 1.0
+extent = 1.0
+message = "You are now a Dire Huntsman and must uphold this honor by killing only those who threaten you or the thoughtless beasts you must hunt for food."
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 4
+extent = 1.0
+message = "DireChampDireHuntTitle"
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 5
+extent = 1.0
+message = "CheckFifty"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "DireChampTokenCounter@8"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "CheckFifty"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "DireChampGameWardenTitle"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You have exceeded my expectations. You hunt like a true child of the Tanae. With the Queen's authority power invested in me by your Queen, I grant you the Title of Game Warden."
+
+[[weenie.emote.action]]
+type = "AddCharacterTitle"
+order = 1
+extent = 1.0
+amount = 570
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "You have been awarded the title of \"Game Warden\""
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+delay = 1.0
+extent = 1.0
+message = "The Queen will be informed of your great achievement."
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 4
+extent = 1.0
+message = "DireChampGameWardenTitle"
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 5
+extent = 1.0
+message = "CheckHundred"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "DireChampTokenCounter@50"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "CheckHundred"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "DireChampHonoraryReaTitle"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You have exceeded my expectations. You hunt as a Tumerok Hunter hunts. Your name is inappropriate for the Rea honorary so I will make you an Honorary Rea of the Aun."
+
+[[weenie.emote.action]]
+type = "AddCharacterTitle"
+order = 1
+extent = 1.0
+amount = 571
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "You have been awarded the title of \"Honorary Rea of the Aun\""
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+delay = 1.0
+extent = 1.0
+message = "This is the greatest honor an Aun Hunter can achieve. Show your new Title with pride."
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 4
+extent = 1.0
+message = "DireChampHonoraryReaTitle"
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 5
+extent = 1.0
+message = "CheckDailyCounter"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "DireChampTokenCounter@100"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "CheckDailyCounter"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "DireChampDailyTokenCounter@100"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "Cleanup"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "OwnsItem-36867"
+
+[[weenie.emote.action]]
+type = "InqYesNo"
+extent = 1.0
+message = "InqYesNo"
+test_string = "Would you like to turn in 100 tokens?"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "InqYesNo"
+
+[[weenie.emote.action]]
+type = "IncrementQuest"
+extent = 1.0
+message = "DireChampDailyTokenCounter"
+amount = 100
+
+[[weenie.emote.action]]
+type = "IncrementQuest"
+order = 1
+extent = 1.0
+message = "DireChampTokenCounter"
+amount = 100
+
+[[weenie.emote.action]]
+type = "TakeItems"
+order = 2
+extent = 1.0
+destination_type = 0
+weenie_class_id = 36867
+stack_size = 100
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+extent = 1.0
+message = "Here is a small reward for your service."
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 4
+extent = 1.0
+message = "CheckHundredTurnIn"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "OwnsItem-36867_2"
+
+[[weenie.emote.action]]
+type = "InqYesNo"
+extent = 1.0
+message = "InqYesNo_2"
+test_string = "Would you like to turn in 10 tokens?"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "InqYesNo_2"
+
+[[weenie.emote.action]]
+type = "IncrementQuest"
+extent = 1.0
+message = "DireChampDailyTokenCounter"
+amount = 10
+
+[[weenie.emote.action]]
+type = "IncrementQuest"
+order = 1
+extent = 1.0
+message = "DireChampTokenCounter"
+amount = 10
+
+[[weenie.emote.action]]
+type = "TakeItems"
+order = 2
+extent = 1.0
+destination_type = 0
+weenie_class_id = 36867
+stack_size = 10
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+extent = 1.0
+message = "Here is a small reward for your service."
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 4
+extent = 1.0
+message = "CheckTenTurnIn"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "Level_5-79"
+
+[[weenie.emote.action]]
+type = "AwardXP"
+extent = 1.0
+amount_64 = 1000000
+hero_xp_64 = 0
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 1
+extent = 1.0
+message = "CheckKill"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "Level_80-99"
+
+[[weenie.emote.action]]
+type = "AwardXP"
+extent = 1.0
+amount_64 = 2000000
+hero_xp_64 = 0
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 1
+extent = 1.0
+message = "CheckKill"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "Level_100-119"
+
+[[weenie.emote.action]]
+type = "AwardXP"
+extent = 1.0
+amount_64 = 2667000
+hero_xp_64 = 0
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 1
+extent = 1.0
+message = "CheckKill"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "Level_120-139"
+
+[[weenie.emote.action]]
+type = "AwardXP"
+extent = 1.0
+amount_64 = 3333000
+hero_xp_64 = 0
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 1
+extent = 1.0
+message = "CheckKill"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "Level_140-999"
+
+[[weenie.emote.action]]
+type = "AwardXP"
+extent = 1.0
+amount_64 = 5000000
+hero_xp_64 = 0
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 1
+extent = 1.0
+message = "CheckKill"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "Level_5-79_2"
+
+[[weenie.emote.action]]
+type = "AwardXP"
+extent = 1.0
+amount_64 = 100000000
+hero_xp_64 = 0
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 1
+extent = 1.0
+message = "CheckKill"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "Level_80-99_2"
+
+[[weenie.emote.action]]
+type = "AwardXP"
+extent = 1.0
+amount_64 = 200000000
+hero_xp_64 = 0
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 1
+extent = 1.0
+message = "CheckKill"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "Level_100-119_2"
+
+[[weenie.emote.action]]
+type = "AwardXP"
+extent = 1.0
+amount_64 = 266700000
+hero_xp_64 = 0
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 1
+extent = 1.0
+message = "CheckKill"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "Level_120-139_2"
+
+[[weenie.emote.action]]
+type = "AwardXP"
+extent = 1.0
+amount_64 = 333300000
+hero_xp_64 = 0
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 1
+extent = 1.0
+message = "CheckKill"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "Level_140-999_2"
+
+[[weenie.emote.action]]
+type = "AwardXP"
+extent = 1.0
+amount_64 = 500000000
+hero_xp_64 = 0
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 1
+extent = 1.0
+message = "CheckKill"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "Level_5-79_3"
+
+[[weenie.emote.action]]
+type = "AwardXP"
+extent = 1.0
+amount_64 = 10000000
+hero_xp_64 = 0
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 1
+extent = 1.0
+message = "CheckKill"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "Level_80-99_3"
+
+[[weenie.emote.action]]
+type = "AwardXP"
+extent = 1.0
+amount_64 = 20000000
+hero_xp_64 = 0
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 1
+extent = 1.0
+message = "CheckKill"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "Level_100-119_3"
+
+[[weenie.emote.action]]
+type = "AwardXP"
+extent = 1.0
+amount_64 = 26670000
+hero_xp_64 = 0
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 1
+extent = 1.0
+message = "CheckKill"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "Level_120-139_3"
+
+[[weenie.emote.action]]
+type = "AwardXP"
+extent = 1.0
+amount_64 = 33330000
+hero_xp_64 = 0
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 1
+extent = 1.0
+message = "CheckKill"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "Level_140-999_3"
+
+[[weenie.emote.action]]
+type = "AwardXP"
+extent = 1.0
+amount_64 = 50000000
+hero_xp_64 = 0
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 1
+extent = 1.0
+message = "CheckKill"
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "InqYesNo"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Very well then."
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "OwnsItem-36867"
+
+[[weenie.emote.action]]
+type = "InqOwnsItems"
+extent = 1.0
+message = "OwnsItem-36867_2"
+destination_type = 0
+weenie_class_id = 36867
+stack_size = 10
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "InqYesNo_2"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Very well then."
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "OwnsItem-36867_2"
+
+[[weenie.emote.action]]
+type = "TakeItems"
+extent = 1.0
+destination_type = 0
+weenie_class_id = 36867
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "IncrementQuest"
+order = 1
+extent = 1.0
+message = "DireChampDailyTokenCounter"
+amount = 1
+
+[[weenie.emote.action]]
+type = "IncrementQuest"
+order = 2
+extent = 1.0
+message = "DireChampTokenCounter"
+amount = 1
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 3
+extent = 1.0
+message = "DireChampToken_First"
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "Level_5-79"
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+extent = 1.0
+message = "Level_80-99"
+min = 80
+max = 99
+stat = 25
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "Level_80-99"
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+extent = 1.0
+message = "Level_100-119"
+min = 100
+max = 119
+stat = 25
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "Level_100-119"
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+extent = 1.0
+message = "Level_120-139"
+min = 120
+max = 139
+stat = 25
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "Level_120-139"
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+extent = 1.0
+message = "Level_140-999"
+min = 140
+max = 999
+stat = 25
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "Level_5-79_2"
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+extent = 1.0
+message = "Level_80-99_2"
+min = 80
+max = 99
+stat = 25
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "Level_80-99_2"
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+extent = 1.0
+message = "Level_100-119_2"
+min = 100
+max = 119
+stat = 25
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "Level_100-119_2"
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+extent = 1.0
+message = "Level_120-139_2"
+min = 120
+max = 139
+stat = 25
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "Level_120-139_2"
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+extent = 1.0
+message = "Level_140-999_2"
+min = 140
+max = 999
+stat = 25
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "Level_5-79_3"
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+extent = 1.0
+message = "Level_80-99_3"
+min = 80
+max = 99
+stat = 25
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "Level_80-99_3"
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+extent = 1.0
+message = "Level_100-119_3"
+min = 100
+max = 119
+stat = 25
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "Level_100-119_3"
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+extent = 1.0
+message = "Level_120-139_3"
+min = 120
+max = 139
+stat = 25
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "Level_120-139_3"
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+extent = 1.0
+message = "Level_140-999_3"
+min = 140
+max = 999
+stat = 25
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "FirstTurnIn"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "These tokens seem to represent the Dire Champions prowess."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "Do you see the resemblance the token bears to the coins found in the Colosseum? I think that the Colosseum has been as instructive to the other inhabitants of Dereth as it has been for us."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "Here is a small reward for your service."
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 3
+extent = 1.0
+message = "DireChampToken_First"
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 4
+extent = 1.0
+message = "CheckLevel"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "CheckLevel"
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+extent = 1.0
+message = "Level_5-79"
+min = 5
+max = 79
+stat = 25
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "CheckHundredTurnIn"
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+extent = 1.0
+message = "Level_5-79_2"
+min = 5
+max = 79
+stat = 25
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "CheckTenTurnIn"
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+extent = 1.0
+message = "Level_5-79_3"
+min = 5
+max = 79
+stat = 25
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "CheckKill"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "DireChampBanderling"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "Banderling"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "DireBanderlingTitle"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "Drudge"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "DireDrudgeTitle"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "Golem"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "DireGolemTitle"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "Lugian"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "DireLugianTitle"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "Monouga"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "DireMonougaTitle"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "Shadow"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "DireShadowTitle"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "Skeleton"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "DireSkeletonTitle"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "Virindi"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "DireVirindiTitle"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "CheckTurnIns"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "DireChampTokenCounter@8"
+min = 8
+max = 2147483647
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "CheckFifty"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "DireChampTokenCounter@50"
+min = 50
+max = 2147483647
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "CheckHundred"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "DireChampTokenCounter@100"
+min = 100
+max = 2147483647
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "CheckDailyCounter"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "DireChampDailyTokenCounter@100"
+min = 100
+max = 2147483647
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "Cleanup"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+extent = 1.0
+message = "DireChampBanderling"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 1
+extent = 1.0
+message = "DireChampDrudge"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 2
+extent = 1.0
+message = "DireChampGolem"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 3
+extent = 1.0
+message = "DireChampLugian"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 4
+extent = 1.0
+message = "DireChampLugian"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 5
+extent = 1.0
+message = "DireChampMonouga"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 6
+extent = 1.0
+message = "DireChampShadow"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 7
+extent = 1.0
+message = "DireChampSkeleton"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 8
+extent = 1.0
+message = "DireChampVirindi"

@@ -1,0 +1,300 @@
+[[weenie]]
+class = 36533
+class_name = "ace36533-guardtaziq"
+type = "Creature"
+last_modified = "2022-08-22 03:09:27"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/Masked_Memories)" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 31
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+Level = 105
+PhysicsState = 6292504
+RadarBlipColor = 8
+Gender = 1
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+HeritageGroup = 2
+DamageRating = 5
+
+[weenie.bool]
+Stuck = true
+IgnoreCollisions = true
+ReportCollisions = true
+GravityStatus = true
+Attackable = false
+ReportCollisionsAsEnvironment = true
+AllowEdgeSlide = true
+
+[weenie.float]
+UseRadius = 3.0
+
+[weenie.string]
+Name = "Guard Taziq"
+Template = "Soldier"
+
+[weenie.did]
+Setup = 0x02000001
+MotionTable = 0x09000001
+SoundTable = 0x20000001
+PaletteBase = 0x0400007E
+Icon = 0x06001036
+EyesTexture = 0x0500112B
+NoseTexture = 0x05001163
+MouthTexture = 0x050011A7
+EyesPalette = 0x040004AF
+SkinPalette = 0x040002B5
+
+[weenie.attribute]
+Strength = { init_level = 250 }
+Endurance = { init_level = 180 }
+Quickness = { init_level = 160 }
+Coordination = { init_level = 200 }
+Focus = { init_level = 60 }
+Self = { init_level = 60 }
+
+[weenie.vital]
+MaxHealth = { init_level = 60, current_level = 150 }
+MaxStamina = { init_level = 70, current_level = 250 }
+MaxMana = { init_level = 10, current_level = 70 }
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 23698
+stack_size = 1
+shade = 1.0
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 32698
+stack_size = 1
+shade = 1.0
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 21150
+stack_size = 1
+palette = 21
+shade = 0.5
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 21151
+stack_size = 1
+palette = 21
+shade = 0.5
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 21152
+stack_size = 1
+palette = 21
+shade = 0.5
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 21153
+stack_size = 1
+palette = 21
+shade = 0.5
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 21154
+stack_size = 1
+palette = 21
+shade = 0.5
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 21155
+stack_size = 1
+palette = 21
+shade = 0.5
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 21156
+stack_size = 1
+palette = 21
+shade = 0.5
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 21157
+stack_size = 1
+palette = 21
+shade = 0.5
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 21159
+stack_size = 1
+palette = 21
+shade = 0.5
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 127
+stack_size = 1
+palette = 14
+shade = 0.4
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 130
+stack_size = 1
+palette = 14
+shade = 0.4
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+order = 2
+extent = 1.0
+message = "TestLevel"
+min = 100
+max = 999
+stat = 25
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "virindiparadoxkillcount@KillTaskInProgress"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "virindiparadoxkillcount@KillTaskCompleted"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "virindiparadoxkillcount@KillTaskCompleted"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "As the hero Yaziq al-Tazar returned triumphant, so do you return to me now. I reward you with this brass banding, which may help in the creation of a new scepter, should you have other appropriate components. May your path continue to be so triumphant."
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 1
+extent = 1.0
+message = "VirindiParadoxKillTask"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 2
+extent = 1.0
+message = "virindiparadoxkillcount"
+
+[[weenie.emote.action]]
+type = "AwardNoShareXP"
+order = 3
+extent = 1.0
+amount_64 = 32000000
+hero_xp_64 = 0
+
+[[weenie.emote.action]]
+type = "Give"
+order = 4
+extent = 1.0
+destination_type = 0
+weenie_class_id = 36550
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "VirindiParadoxKillTask"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+delay = 1.0
+extent = 1.0
+message = "VirindiParadoxKillTask@%tqt"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "VirindiParadoxKillTask"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "virindiparadoxkillcount@KillTaskInProgress"
+min = 1
+max = 2147483647
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "virindiparadoxkillcount@KillTaskInProgress"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Greetings, brave one. Fate has brought you this way, for Queen Elysa has need of those who would aid her and their homeland. The one known as Aerbax has many servants who trouble the land, and I would seek you aid against those known as Virindi Paradoxes."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "If you slay 75 of these strange beings, come to me. You shall be rewarded."
+
+[[weenie.emote.action]]
+type = "SetQuestCompletions"
+order = 2
+extent = 1.0
+message = "virindiparadoxkillcount"
+amount = 0
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "virindiparadoxkillcount@KillTaskCompleted"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "I see you haven't completed your task. Return to me when you've killed 75 Virindi Paradox."
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "TestLevel"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "VirindiParadoxKillTask"
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "TestLevel"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You do not meet the requirements to do this task."

@@ -2,6 +2,24 @@
 
 The update of February 2012. It went live on 2012-02-21.
 
+The March 1 capture has the first surviving character creation table with
+52 credits and free Arcane Lore. Its revision falls after the cutoff used
+for the rest of February's files. The recipe takes that table separately.
+
+At login, paid Sword training takes priority for Heavy Weapons, followed by
+paid Dagger training for Finesse Weapons, then the other paid melee skills
+for Light Weapons. Missile Weapons carries over separately. Within one group
+the choice favors specialization, then experience. That tie breaker is an
+estimate. Free heritage weapon training does not select a replacement.
+Characters get new masteries, free Arcane Lore and two more credits.
+The limit for specialized skills rises from 64 to 70 credits.
+The server returns unused credits and XP, including the cost of a saved
+Gearcraft specialization augmentation. The Gearcraft refund leaves any
+separate Item Tinkering investment to the usual heritage rules.
+
+- [Changes for returning characters](https://www.bartleskeet.com/archives/acpedia/site/m/Some_Changes_for_February_2012.html)
+- [Weapon skill questions](https://www.bartleskeet.com/archives/acpedia/site/m/Weapon_Skills_Update_2012-FAQ.html)
+
 The patch notes themselves are the original game's text, so they are linked here, not copied:
 
 - [The wiki's page for Master of Arms](https://wiki.dereth.network/wiki/Master_of_Arms)

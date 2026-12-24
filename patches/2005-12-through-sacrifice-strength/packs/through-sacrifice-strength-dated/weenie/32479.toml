@@ -1,0 +1,225 @@
+[[weenie]]
+class = 32479
+class_name = "ace32479-wardenofloweringstrength"
+type = "Creature"
+last_modified = "2021-11-17 16:56:08"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: both temples got their Wardens in December 2005 (https://wiki.dereth.network/wiki/Through_Sacrifice,_Strength), and their rooms changed on 2005-12-08" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 66
+ItemsCapacity = -1
+ContainersCapacity = -1
+Mass = 120
+ItemUseable = 32
+ArmorType = 0
+PhysicsState = 6292504
+RadarBlipColor = 3
+ShowableOnRadar = 1
+PlayerKillerStatus = 16
+XpOverride = 78
+
+[weenie.bool]
+Stuck = true
+IgnoreCollisions = true
+ReportCollisions = true
+GravityStatus = true
+Attackable = false
+ReportCollisionsAsEnvironment = true
+AllowEdgeSlide = true
+AiImmobile = true
+DontTurnOrMoveWhenGiving = true
+NpcLooksLikeObject = true
+
+[weenie.float]
+DefaultScale = 0.5
+UseRadius = 3.0
+
+[weenie.string]
+Name = "Warden of Lowering Strength"
+
+[weenie.did]
+Setup = 0x02000398
+MotionTable = 0x090000CB
+SoundTable = 0x2000008C
+Icon = 0x060010E8
+PhysicsEffectTable = 0x3400002A
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+delay = 0.1
+extent = 1.0
+message = "AttributeGems1"
+min = 0
+max = 7
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "AttributeGems1"
+
+[[weenie.emote.action]]
+type = "Give"
+delay = 0.1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 22942
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 1
+delay = 0.1
+extent = 1.0
+message = "AttributeGems1"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 0.1
+extent = 1.0
+message = "You may receive up to nine total Attribute Lowering Gems before you must then wait a week."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "Attribute6days"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 0.1
+extent = 1.0
+message = "It has not yet been a week."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "AttributeGems2"
+
+[[weenie.emote.action]]
+type = "Give"
+delay = 0.1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 22942
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 1
+delay = 0.1
+extent = 1.0
+message = "AttributeGems2"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 2
+delay = 0.1
+extent = 1.0
+message = "Attribute6days"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+delay = 0.1
+extent = 1.0
+message = "You may receive up to eightteen total Attribute Lowering Gems before you must then wait two weeks."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "Attribute13days"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 0.1
+extent = 1.0
+message = "It has not yet been two weeks."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "AttributeGems3"
+
+[[weenie.emote.action]]
+type = "Give"
+delay = 0.1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 22942
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 1
+delay = 0.1
+extent = 1.0
+message = "AttributeGems3"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 2
+delay = 0.1
+extent = 1.0
+message = "Attribute13days"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "AttributeGems1"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+delay = 0.1
+extent = 1.0
+message = "Attribute6days"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "Attribute6days"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+delay = 0.1
+extent = 1.0
+message = "AttributeGems2"
+min = 0
+max = 8
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "AttributeGems2"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+delay = 0.1
+extent = 1.0
+message = "Attribute13days"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "Attribute13days"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+delay = 0.1
+extent = 1.0
+message = "AttributeGems3"
+min = 0
+max = 9999999

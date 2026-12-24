@@ -1,0 +1,351 @@
+[[weenie]]
+class = 36178
+class_name = "ace36178-harbinger"
+type = "Creature"
+last_modified = "2024-05-26 19:09:10"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/Dark_Materials)" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 62
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 1
+Level = 999
+ArmorType = 0
+CombatMode = 1
+TargetingTactic = 13
+CombatTactic = 30
+FriendType = 62
+MaxGeneratedObjects = 1
+InitGeneratedObjects = 0
+PhysicsState = 1032
+AiAllowedCombatStyle = 183
+GeneratorDestructionType = 2
+ShowableOnRadar = 2
+XpOverride = 4000000
+
+[weenie.bool]
+Stuck = true
+AiUsesMana = true
+NoCorpse = true
+
+[weenie.float]
+HeartbeatInterval = 5.0
+HeartbeatTimestamp = 0.0
+HealthRate = 0.0
+StaminaRate = 200.0
+ManaRate = 200.0
+ArmorModVsSlash = 1.0
+ArmorModVsPierce = 1.0
+ArmorModVsBludgeon = 1.0
+ArmorModVsCold = 100.0
+ArmorModVsFire = 100.0
+ArmorModVsAcid = 100.0
+ArmorModVsElectric = 100.0
+VisualAwarenessRange = 20.0
+PowerupTime = 0.3
+ChargeSpeed = 1.0
+DefaultScale = 3.0
+RegenerationInterval = 0.0
+GeneratorRadius = 10.0
+ResistSlash = 0.65
+ResistPierce = 0.65
+ResistBludgeon = 0.65
+ResistFire = 0.0
+ResistCold = 0.0
+ResistAcid = 0.0
+ResistElectric = 0.0
+ResistHealthBoost = 1.0
+ResistStaminaDrain = 1.0
+ResistStaminaBoost = 1.0
+ResistManaDrain = 1.0
+ResistManaBoost = 1.0
+AiUseMagicDelay = 0.0
+ObviousRadarRange = 10.0
+FocusedProbability = 0.7
+ResistHealthDrain = 1.0
+
+[weenie.string]
+Name = "Harbinger"
+
+[weenie.did]
+Setup = 0x02001731
+MotionTable = 0x09000111
+SoundTable = 0x20000093
+CombatTable = 0x30000000
+ClothingBase = 0x100003ED
+Icon = 0x060027CB
+PhysicsEffectTable = 0x34000063
+LinkedPortalOne = 0x000156E1
+
+[weenie.position]
+PortalSummonLoc = { cell = 0x00BC0105, at = [23.1745, -30.9981, -35.995], rotation = [1.0, 0.0, 0.0, 0.0] }
+
+[weenie.attribute]
+Strength = { init_level = 800 }
+Endurance = { init_level = 800 }
+Quickness = { init_level = 800 }
+Coordination = { init_level = 800 }
+Focus = { init_level = 800 }
+Self = { init_level = 800 }
+
+[weenie.vital]
+MaxHealth = { init_level = 599600, current_level = 600000 }
+MaxStamina = { init_level = 89200, current_level = 90000 }
+MaxMana = { init_level = 199200, current_level = 200000 }
+
+[weenie.skill]
+MeleeDefense = { sac = 3, init_level = 19 }
+MissileDefense = { sac = 3, init_level = 270 }
+MagicDefense = { sac = 3, init_level = 185 }
+ManaConversion = { sac = 3, init_level = 350 }
+Jump = { sac = 3, init_level = 100 }
+Run = { sac = 3, init_level = 100 }
+CreatureEnchantment = { sac = 3, init_level = 250 }
+LifeMagic = { sac = 3, init_level = 250 }
+WarMagic = { sac = 3, init_level = 250 }
+UnarmedCombat = { sac = 3, init_level = 200 }
+
+[weenie.body_part]
+Head = { d_type = 4, base_armor = 450, armor_vs_slash = 450, armor_vs_pierce = 450, armor_vs_bludgeon = 450, armor_vs_cold = 45000, armor_vs_fire = 45000, armor_vs_acid = 45000, armor_vs_electric = 45000, bh = 1, hlf = 0.33, hrf = 0.33, hlb = 0.33, hrb = 0.33 }
+Chest = { d_type = 4, base_armor = 450, armor_vs_slash = 450, armor_vs_pierce = 450, armor_vs_bludgeon = 450, armor_vs_cold = 45000, armor_vs_fire = 45000, armor_vs_acid = 45000, armor_vs_electric = 45000, bh = 2, hlf = 0.44, mlf = 0.17, hrf = 0.44, mrf = 0.17, hlb = 0.44, mlb = 0.17, hrb = 0.44, mrb = 0.17 }
+Abdomen = { d_type = 4, base_armor = 450, armor_vs_slash = 450, armor_vs_pierce = 450, armor_vs_bludgeon = 450, armor_vs_cold = 45000, armor_vs_fire = 45000, armor_vs_acid = 45000, armor_vs_electric = 45000, bh = 3, mlf = 0.17, mrf = 0.17, mlb = 0.17, mrb = 0.17 }
+UpperArm = { d_type = 4, base_armor = 450, armor_vs_slash = 450, armor_vs_pierce = 450, armor_vs_bludgeon = 450, armor_vs_cold = 45000, armor_vs_fire = 45000, armor_vs_acid = 45000, armor_vs_electric = 45000, bh = 1, hlf = 0.23, mlf = 0.03, hrf = 0.23, mrf = 0.03, hlb = 0.23, mlb = 0.03, hrb = 0.23, mrb = 0.03 }
+LowerArm = { d_type = 4, base_armor = 450, armor_vs_slash = 450, armor_vs_pierce = 450, armor_vs_bludgeon = 450, armor_vs_cold = 45000, armor_vs_fire = 45000, armor_vs_acid = 45000, armor_vs_electric = 45000, bh = 2, mlf = 0.3, mrf = 0.3, mlb = 0.3, mrb = 0.3 }
+Hand = { d_type = 4, d_val = 400, d_var = 0.75, base_armor = 450, armor_vs_slash = 450, armor_vs_pierce = 450, armor_vs_bludgeon = 450, armor_vs_cold = 45000, armor_vs_fire = 45000, armor_vs_acid = 45000, armor_vs_electric = 45000, bh = 2, mlf = 0.2, mrf = 0.2, mlb = 0.2, mrb = 0.2 }
+UpperLeg = { d_type = 4, base_armor = 450, armor_vs_slash = 450, armor_vs_pierce = 450, armor_vs_bludgeon = 450, armor_vs_cold = 45000, armor_vs_fire = 45000, armor_vs_acid = 45000, armor_vs_electric = 45000, bh = 3, mlf = 0.13, llf = 0.18, mrf = 0.13, lrf = 0.18, mlb = 0.13, llb = 0.18, mrb = 0.13, lrb = 0.18 }
+LowerLeg = { d_type = 4, base_armor = 450, armor_vs_slash = 450, armor_vs_pierce = 450, armor_vs_bludgeon = 450, armor_vs_cold = 45000, armor_vs_fire = 45000, armor_vs_acid = 45000, armor_vs_electric = 45000, bh = 3, llf = 0.6, lrf = 0.6, llb = 0.6, lrb = 0.6 }
+Foot = { d_type = 4, d_val = 400, d_var = 0.75, base_armor = 450, armor_vs_slash = 450, armor_vs_pierce = 450, armor_vs_bludgeon = 450, armor_vs_cold = 45000, armor_vs_fire = 45000, armor_vs_acid = 45000, armor_vs_electric = 45000, bh = 3, llf = 0.22, lrf = 0.22, llb = 0.22, lrb = 0.22 }
+
+[weenie.spell_book]
+2029 = 2.01
+2788 = 2.01
+2791 = 2.005
+2792 = 2.005
+2793 = 2.005
+2794 = 2.005
+2996 = 2.01
+3041 = 2.02
+3460 = 2.02
+3462 = 2.02
+3463 = 2.02
+3464 = 2.02
+3870 = 2.005
+3871 = 2.005
+3877 = 2.02
+3878 = 2.02
+3879 = 2.02
+3880 = 2.02
+3881 = 2.02
+3882 = 2.02
+3883 = 2.02
+3884 = 2.02
+3885 = 2.02
+3904 = 2.01
+3905 = 2.01
+3906 = 2.01
+3907 = 2.01
+3910 = 2.01
+3916 = 2.02
+3927 = 2.02
+3928 = 2.01
+3946 = 2.02
+3948 = 2.02
+3950 = 2.02
+3951 = 2.02
+
+[[weenie.create_list]]
+destination_type = 9
+weenie_class_id = 36184
+stack_size = 1
+shade = 1.0
+
+[[weenie.create_list]]
+destination_type = 9
+weenie_class_id = 36184
+stack_size = 1
+shade = 1.0
+
+[[weenie.create_list]]
+destination_type = 9
+weenie_class_id = 36184
+stack_size = 1
+shade = 1.0
+
+[[weenie.create_list]]
+destination_type = 9
+weenie_class_id = 36184
+stack_size = 1
+shade = 1.0
+
+[[weenie.create_list]]
+destination_type = 9
+weenie_class_id = 36184
+stack_size = 1
+shade = 1.0
+
+[[weenie.create_list]]
+destination_type = 9
+weenie_class_id = 36184
+stack_size = 1
+shade = 1.0
+
+[[weenie.create_list]]
+destination_type = 9
+weenie_class_id = 36184
+stack_size = 1
+shade = 1.0
+
+[[weenie.create_list]]
+destination_type = 9
+weenie_class_id = 36184
+stack_size = 1
+shade = 1.0
+
+[[weenie.create_list]]
+destination_type = 9
+weenie_class_id = 36184
+stack_size = 1
+shade = 1.0
+
+[[weenie.create_list]]
+destination_type = 9
+weenie_class_id = 36184
+stack_size = 1
+shade = 1.0
+
+[[weenie.create_list]]
+destination_type = 9
+weenie_class_id = 36184
+stack_size = 1
+shade = 1.0
+
+[[weenie.create_list]]
+destination_type = 9
+weenie_class_id = 36184
+stack_size = 1
+shade = 1.0
+
+[[weenie.create_list]]
+destination_type = 9
+weenie_class_id = 36184
+stack_size = 1
+shade = 1.0
+
+[[weenie.create_list]]
+destination_type = 9
+weenie_class_id = 36184
+stack_size = 1
+shade = 1.0
+
+[[weenie.create_list]]
+destination_type = 9
+weenie_class_id = 36184
+stack_size = 1
+shade = 1.0
+
+[[weenie.create_list]]
+destination_type = 9
+weenie_class_id = 36184
+stack_size = 1
+shade = 1.0
+
+[[weenie.create_list]]
+destination_type = 9
+weenie_class_id = 36184
+stack_size = 1
+shade = 1.0
+
+[[weenie.create_list]]
+destination_type = 9
+weenie_class_id = 36184
+stack_size = 1
+shade = 1.0
+
+[[weenie.emote]]
+category = "Death"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "StampQuest"
+extent = 1.0
+message = "ProdigalHarbyKillShot"
+
+[[weenie.emote.action]]
+type = "CastSpellInstant"
+order = 1
+extent = 1.0
+spell_id = 157
+
+[[weenie.emote.action]]
+type = "LocalBroadcast"
+order = 2
+extent = 1.0
+message = "The Prodigal Harbinger's death cry shakes the walls of the chamber, threatening to cave it in."
+
+[[weenie.emote.action]]
+type = "LocalBroadcast"
+order = 3
+delay = 1.0
+extent = 1.0
+message = "%tn has destroyed the Prodigal Harbinger!"
+
+[[weenie.emote]]
+category = "WoundedTaunt"
+probability = 1.0
+min_health = 0.24
+max_health = 0.27
+
+[[weenie.emote.action]]
+type = "Generate"
+extent = 1.0
+
+[[weenie.emote]]
+category = "WoundedTaunt"
+probability = 1.0
+min_health = 0.74
+max_health = 0.77
+
+[[weenie.emote.action]]
+type = "Generate"
+extent = 1.0
+
+[[weenie.emote]]
+category = "WoundedTaunt"
+probability = 1.0
+min_health = 0.97
+max_health = 1.0
+
+[[weenie.emote.action]]
+type = "Generate"
+extent = 1.0
+
+[[weenie.emote]]
+category = "KillTaunt"
+probability = 0.75
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "Inhuman eyes stare at you from the blackness. An impossibly cold hand grips your heart and squeezes. Your being fills with pain, there is nothing else. Suddenly it stops and you are falling toward your lifestone."
+
+[[weenie.generator]]
+probability = -1.0
+weenie_class_id = 87778
+delay = 1.0
+init_create = 1
+max_create = 1
+when_create = 1
+where_create = 4
+stack_size = 0
+palette_id = 0
+shade = 0.0
+obj_cell_id = 0x00BC0104
+origin_x = 20.0
+origin_y = -20.0
+origin_z = -35.985
+angles_w = 1.0
+angles_x = 0.0
+angles_y = 0.0
+angles_z = 0.0

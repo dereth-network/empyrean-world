@@ -1,0 +1,123 @@
+[[weenie]]
+class = 34720
+class_name = "ace34720-arenabell"
+type = "Creature"
+last_modified = "2021-11-01 00:00:00"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "by id: class id between classes named in 2007-01-bridging-the-vast-divide and 2007-02-rekindling-the-light, nearer this one; not before 2007-02-rekindling-the-light, whose files first have its model, destination or skill" }
+
+[weenie.int]
+ItemType = 16
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+MaxGeneratedObjects = 1
+InitGeneratedObjects = 1
+PhysicsState = 6292508
+RadarBlipColor = 8
+GeneratorDestructionType = 2
+GeneratorEndDestructionType = 2
+HearLocalSignals = 1
+HearLocalSignalsRadius = 21
+
+[weenie.bool]
+Stuck = true
+IgnoreCollisions = true
+ReportCollisions = true
+Ethereal = true
+GravityStatus = true
+Attackable = false
+ReportCollisionsAsEnvironment = true
+AllowEdgeSlide = true
+AiImmobile = true
+DontTurnOrMoveWhenGiving = true
+NpcLooksLikeObject = true
+
+[weenie.float]
+RegenerationInterval = 1.0
+UseRadius = 3.0
+
+[weenie.string]
+Name = "Arena Bell"
+Use = "Use this bell to begin the battle."
+
+[weenie.did]
+Setup = 0x02001696
+MotionTable = 0x090001C2
+SoundTable = 0x200000A4
+Icon = 0x06002150
+PhysicsEffectTable = 0x3400002B
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "Sound"
+extent = 1.0
+sound = 1
+
+[[weenie.emote.action]]
+type = "Sound"
+order = 1
+delay = 1.0
+extent = 1.0
+sound = 1
+
+[[weenie.emote.action]]
+type = "Sound"
+order = 2
+delay = 1.0
+extent = 1.0
+sound = 1
+
+[[weenie.emote.action]]
+type = "InqMyQuest"
+order = 3
+extent = 1.0
+message = "ColoArenaRoomStarted"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "ColoArenaRoomStarted"
+
+[[weenie.emote.action]]
+type = "StampMyQuest"
+extent = 1.0
+message = "ColoArenaRoomStarted"
+
+[[weenie.emote.action]]
+type = "LocalSignal"
+order = 1
+extent = 1.0
+message = "ColoStartArenaRoom"
+
+[[weenie.emote]]
+category = "ReceiveLocalSignal"
+probability = 1.0
+quest = "ColoSelfDestruct"
+
+[[weenie.emote.action]]
+type = "DeleteSelf"
+delay = 10.0
+extent = 1.0
+
+[[weenie.generator]]
+probability = -1.0
+weenie_class_id = 71701
+delay = 0.0
+init_create = 1
+max_create = 1
+when_create = 1
+where_create = 4
+stack_size = -1
+palette_id = 0
+shade = 0.0
+obj_cell_id = 0x00000000
+origin_x = 0.0
+origin_y = 0.0
+origin_z = 0.1
+angles_w = 1.0
+angles_x = 0.0
+angles_y = 0.0
+angles_z = 0.0

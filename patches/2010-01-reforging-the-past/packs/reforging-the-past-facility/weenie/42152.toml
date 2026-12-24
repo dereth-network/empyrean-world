@@ -1,0 +1,38 @@
+[[weenie]]
+class = 42152
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "Facility Hub or equipment used by its wardens. https://asheron.info/wiki/index.php/Facility_Hub" }
+class_name = "ace42152-mitemaze"
+type = "Portal"
+
+[weenie.int]
+ItemType = 65536
+ItemUseable = 32
+MinLevel = 30
+PhysicsState = 3084
+PortalBitmask = 49
+ShowableOnRadar = 4
+
+[weenie.bool]
+Stuck = true
+ReportCollisions = true
+Ethereal = true
+GravityStatus = true
+LightsStatus = true
+Attackable = true
+
+[weenie.float]
+DefaultScale = 0.8
+UseRadius = -0.1
+
+[weenie.string]
+Name = "Mite Maze"
+LongDesc = "A portal leading to the the Lost Wish Mountains near the Mite Maze where Branith's stolen possessions may be found."
+QuestRestriction = "fachubmitemazeportal_flag"
+
+[weenie.did]
+Setup = 0x020001B3
+MotionTable = 0x09000003
+Icon = 0x0600106B
+
+[weenie.position]
+Destination = { cell = 0xC6B2002F, at = [139.533, 150.284, 292.087], rotation = [1.0, 0.0, 0.0, 0.0] }

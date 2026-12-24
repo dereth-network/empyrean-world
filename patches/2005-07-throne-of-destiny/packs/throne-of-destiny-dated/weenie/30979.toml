@@ -1,0 +1,477 @@
+[[weenie]]
+class = 30979
+remove_fields = ["bool.AllowEdgeSlide", "bool.Ethereal", "bool.ReportCollisions", "bool.ReportCollisionsAsEnvironment", "create_list", "int.XpOverride"]
+class_name = "hermitsuicidal"
+type = "Creature"
+last_modified = "2023-04-09 17:44:47"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page; February 2005's database holds it unused (https://wiki.dereth.network/wiki/Throne_of_Destiny_(expansion))" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 31
+PaletteTemplate = 18
+ItemsCapacity = -1
+ContainersCapacity = -1
+Mass = 120
+ItemUseable = 32
+Level = 200
+ArmorType = 0
+PhysicsState = 6292504
+RadarBlipColor = 8
+Gender = 2
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+HeritageGroup = 4
+
+[weenie.bool]
+Stuck = true
+AllowGive = true
+Attackable = false
+AiImmobile = false
+AiAcceptEverything = true
+
+[weenie.float]
+HealthRate = 0.25
+StaminaRate = 5.0
+ManaRate = 1.0
+Shade = 0.6
+ArmorModVsSlash = 0.9
+ArmorModVsPierce = 1.0
+ArmorModVsBludgeon = 1.1
+ArmorModVsCold = 0.4
+ArmorModVsFire = 0.4
+ArmorModVsAcid = 1.0
+ArmorModVsElectric = 0.6
+UseRadius = 3.0
+ResistSlash = 1.0
+ResistPierce = 1.0
+ResistBludgeon = 1.0
+ResistFire = 1.0
+ResistCold = 1.0
+ResistAcid = 1.0
+ResistElectric = 1.0
+ResistHealthBoost = 1.0
+ResistStaminaDrain = 1.0
+ResistStaminaBoost = 1.0
+ResistManaDrain = 1.0
+ResistManaBoost = 1.0
+ObviousRadarRange = 10.0
+ResistHealthDrain = 1.0
+
+[weenie.string]
+Name = "Hermit"
+Sex = "Female"
+HeritageGroup = "Viamontian"
+Template = "Tormented Soul"
+
+[weenie.did]
+Setup = 0x0200004E
+MotionTable = 0x09000001
+SoundTable = 0x20000002
+CombatTable = 0x30000000
+PaletteBase = 0x0400007E
+ClothingBase = 0x100005BA
+Icon = 0x06001036
+
+[weenie.attribute]
+Strength = { init_level = 60 }
+Endurance = { init_level = 70 }
+Quickness = { init_level = 80 }
+Coordination = { init_level = 50 }
+Focus = { init_level = 120 }
+Self = { init_level = 130 }
+
+[weenie.vital]
+MaxHealth = { init_level = 10, current_level = 45 }
+MaxStamina = { init_level = 10, current_level = 80 }
+MaxMana = { init_level = 10, current_level = 140 }
+
+[weenie.body_part]
+Head = { d_type = 4, bh = 1, hlf = 0.33, hrf = 0.33, hlb = 0.33, hrb = 0.33 }
+Chest = { d_type = 4, bh = 2, hlf = 0.44, mlf = 0.17, hrf = 0.44, mrf = 0.17, hlb = 0.44, mlb = 0.17, hrb = 0.44, mrb = 0.17 }
+Abdomen = { d_type = 4, bh = 3, mlf = 0.17, mrf = 0.17, mlb = 0.17, mrb = 0.17 }
+UpperArm = { d_type = 4, bh = 1, hlf = 0.23, mlf = 0.03, hrf = 0.23, mrf = 0.03, hlb = 0.23, mlb = 0.03, hrb = 0.23, mrb = 0.03 }
+LowerArm = { d_type = 4, bh = 2, mlf = 0.3, mrf = 0.3, mlb = 0.3, mrb = 0.3 }
+Hand = { d_type = 4, d_val = 2, d_var = 0.75, bh = 2, mlf = 0.2, mrf = 0.2, mlb = 0.2, mrb = 0.2 }
+UpperLeg = { d_type = 4, bh = 3, mlf = 0.13, llf = 0.18, mrf = 0.13, lrf = 0.18, mlb = 0.13, llb = 0.18, mrb = 0.13, lrb = 0.18 }
+LowerLeg = { d_type = 4, bh = 3, llf = 0.6, lrf = 0.6, llb = 0.6, lrb = 0.6 }
+Foot = { d_type = 4, d_val = 2, d_var = 0.75, bh = 3, llf = 0.22, lrf = 0.22, llb = 0.22, lrb = 0.22 }
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.085
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000051
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.1
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000052
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.15
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000053
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.15
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000054
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 30972
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "Seek me out if you should need more of these."
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 1
+extent = 1.0
+message = "DeathsAllureQuestFinished"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "DeathsAllureQuestFinished"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Thanks to you I now have a means to put end to my torment and yet I now lack the courage to use it. Does my life mean so little that I can throw it away so carelessly? Was I put here on this land for a purpose? So many questions to be answered."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "ThrungusFeedings"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Yes! This is it!"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "Hermit carefully collects the Thrungus Dust from your clothes and then suddenly her smile turns to one of sadness."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "You deserve to know the truth. It is my belief that this dust will sever my ties to the Life Stones so when next I die I will not be brought back. My heart aches for having to deceive you, but I feared you would not help me had I told you the truth."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+delay = 1.0
+extent = 1.0
+message = "But do not despair my friend. For while you were gone I started to have misgivings about my actions. Perhaps death is not the answer I should seek."
+
+[[weenie.emote.action]]
+type = "AwardNoShareXP"
+order = 4
+delay = 1.0
+extent = 1.0
+amount_64 = 150000000
+hero_xp_64 = 0
+
+[[weenie.emote.action]]
+type = "AwardLuminance"
+order = 5
+delay = 1.0
+extent = 1.0
+amount_64 = 12000
+
+[[weenie.emote.action]]
+type = "Give"
+order = 6
+extent = 1.0
+destination_type = 0
+weenie_class_id = 20630
+stack_size = 5
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 7
+delay = 1.0
+extent = 1.0
+message = "I bestow upon you the title of \"Thrungus Reaper\"."
+
+[[weenie.emote.action]]
+type = "AddCharacterTitle"
+order = 8
+extent = 1.0
+amount = 141
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 9
+extent = 1.0
+message = "DeathsAllureQuestFinished"
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 10
+extent = 1.0
+message = "Reward"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "ThrungusFeedings@1-5"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Please hurry! The pain I suffer is unbearable."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "Hermit removes her hood to reveal a face that is half melted away."
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 2
+extent = 1.0
+message = "CheckChips"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "DeathsAllureQuestFinished"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "ThrungusFeedings"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "ThrungusFeedings"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "ThrungusFeedings@1-5"
+min = 1
+max = 5
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "ThrungusFeedings@1-5"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Stranger! Hear my words."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "Long ago I stumbled upon an ancient Falatacot tomb. In my foolish quest for riches I defiled the tomb only to trigger an ancient curse that causes my flesh to melt. Behold!"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "Hermit removes her hood to reveal a face that is half melted away."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+delay = 1.0
+extent = 1.0
+message = "This melting of my body will continue until I die in twisted agony. My peace lasts but a moment as those accursed life stones will bring me back to life whereupon the cycle will begin anew."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 4
+delay = 1.0
+extent = 1.0
+message = "My search for a cure has brought me here. Will you not help me find solace? The Thrungus within this cave possess a unique ability to process rocks by digesting them. Take these and feed them to the Thrungus. Bring me back a sample of the processed stones."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 5
+extent = 1.0
+destination_type = 0
+weenie_class_id = 30972
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "OwnsItem-30972"
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "OwnsItem-30972"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Feed these Life Stone Chips to the Thrungus and return with the processed stones."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 30972
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.5
+quest = "Reward"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+destination_type = 0
+weenie_class_id = 11710
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 1
+extent = 1.0
+message = "Cleanup"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "CheckChips"
+
+[[weenie.emote.action]]
+type = "InqOwnsItems"
+extent = 1.0
+message = "OwnsItem-30972"
+destination_type = 0
+weenie_class_id = 30972
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "Cleanup"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+extent = 1.0
+message = "ThrungusFeedings"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 1
+extent = 1.0
+message = "babythrungus1"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 2
+extent = 1.0
+message = "babythrungus2"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 3
+extent = 1.0
+message = "babythrungus3"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 4
+extent = 1.0
+message = "babythrungus4"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 5
+extent = 1.0
+message = "babythrungus5"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 6
+extent = 1.0
+message = "babythrungus6"

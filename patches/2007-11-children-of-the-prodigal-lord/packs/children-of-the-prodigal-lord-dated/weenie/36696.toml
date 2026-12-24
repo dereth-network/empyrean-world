@@ -1,0 +1,813 @@
+[[weenie]]
+class = 36696
+class_name = "ace36696-pillarofthemind"
+type = "Creature"
+last_modified = "2024-07-15 02:34:18"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "by id: class id between classes named in 2007-11-children-of-the-prodigal-lord" }
+
+[weenie.int]
+ItemType = 16
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+MaxGeneratedObjects = 1
+InitGeneratedObjects = 0
+PhysicsState = 2098200
+RadarBlipColor = 8
+ShowableOnRadar = 4
+
+[weenie.bool]
+Stuck = true
+Attackable = false
+AiImmobile = true
+DontTurnOrMoveWhenGiving = true
+NpcLooksLikeObject = true
+
+[weenie.float]
+RegenerationInterval = 0.0
+GeneratorRadius = 5.0
+UseRadius = 2.0
+
+[weenie.string]
+Name = "Pillar of the Mind"
+Use = "Red Stone = 3, Yellow Stone = 2, White Stone = 1"
+LongDesc = "To prove your clarity of mind you must use the stones provided to make each bag contain one color and you must use the remaining stones to balance the scales correctly."
+
+[weenie.did]
+Setup = 0x0200175B
+MotionTable = 0x090000CB
+SoundTable = 0x2000008C
+Icon = 0x06006734
+PhysicsEffectTable = 0x3400002A
+
+[weenie.iid]
+ActivationTarget = 0x7009F052
+
+[weenie.attribute]
+Strength = { init_level = 10 }
+Endurance = { init_level = 10 }
+Quickness = { init_level = 10 }
+Coordination = { init_level = 10 }
+Focus = { init_level = 10 }
+Self = { init_level = 10 }
+
+[weenie.vital]
+MaxHealth = {}
+MaxStamina = {}
+MaxMana = {}
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "TrialoftheHeart_Flag@2"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TrialoftheHeart_Flag@2"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You have already completed this trial."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "BucketsBalancedComplete@31_2"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+extent = 1.0
+message = "TrialoftheHeart_Flag"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 1
+extent = 1.0
+message = "BucketsBalancedComplete"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 2
+extent = 1.0
+message = "GaveColoredStoneExcess"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 3
+extent = 1.0
+message = "StoneBagComplete"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 4
+extent = 1.0
+message = "TotMBucketBalanced"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 5
+extent = 1.0
+message = "TrialoftheMind_Attempts"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 6
+extent = 1.0
+message = "GaveWhiteStone"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 7
+extent = 1.0
+message = "GaveYellowStone"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 8
+extent = 1.0
+message = "GaveRedStone"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 9
+extent = 1.0
+message = "GaveNBucketWhiteStone"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 10
+extent = 1.0
+message = "GaveNBucketYellowStone"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 11
+extent = 1.0
+message = "GaveNBucketRedStone"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 12
+extent = 1.0
+message = "GaveSBucketWhiteStone"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 13
+extent = 1.0
+message = "GaveSBucketYellowStone"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 14
+extent = 1.0
+message = "GaveSBucketRedStone"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 15
+extent = 1.0
+message = "You may continue to the Trial of the Heart."
+
+[[weenie.emote.action]]
+type = "Activate"
+order = 16
+extent = 1.0
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TrialoftheMind_Attempts@3_2"
+
+[[weenie.emote.action]]
+type = "TakeItems"
+extent = 1.0
+destination_type = 0
+weenie_class_id = 36672
+stack_size = -1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "TakeItems"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 36673
+stack_size = -1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "TakeItems"
+order = 2
+extent = 1.0
+destination_type = 0
+weenie_class_id = 36674
+stack_size = -1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 3
+extent = 1.0
+message = "TrialoftheMind_Attempts"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 4
+extent = 1.0
+message = "BucketsBalancedComplete"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 5
+extent = 1.0
+message = "GaveColoredStoneExcess"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 6
+extent = 1.0
+message = "StoneBagComplete"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 7
+extent = 1.0
+message = "TotMBucketBalanced"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 8
+extent = 1.0
+message = "GaveWhiteStone"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 9
+extent = 1.0
+message = "GaveYellowStone"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 10
+extent = 1.0
+message = "GaveRedStone"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 11
+extent = 1.0
+message = "GaveNBucketWhiteStone"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 12
+extent = 1.0
+message = "GaveNBucketYellowStone"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 13
+extent = 1.0
+message = "GaveNBucketRedStone"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 14
+extent = 1.0
+message = "GaveSBucketWhiteStone"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 15
+extent = 1.0
+message = "GaveSBucketYellowStone"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 16
+extent = 1.0
+message = "GaveSBucketRedStone"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 17
+extent = 1.0
+message = "You have failed. You must return to the Trial of the Arm."
+
+[[weenie.emote.action]]
+type = "CastSpellInstant"
+order = 18
+extent = 1.0
+spell_id = 4219
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TrialoftheMind_Attempts@2_2"
+
+[[weenie.emote.action]]
+type = "TakeItems"
+extent = 1.0
+destination_type = 0
+weenie_class_id = 36672
+stack_size = -1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "TakeItems"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 36673
+stack_size = -1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "TakeItems"
+order = 2
+extent = 1.0
+destination_type = 0
+weenie_class_id = 36674
+stack_size = -1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 3
+extent = 1.0
+message = "BucketsBalancedComplete"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 4
+extent = 1.0
+message = "GaveColoredStoneExcess"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 5
+extent = 1.0
+message = "StoneBagComplete"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 6
+extent = 1.0
+message = "TotMBucketBalanced"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 7
+extent = 1.0
+message = "GaveWhiteStone"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 8
+extent = 1.0
+message = "GaveYellowStone"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 9
+extent = 1.0
+message = "GaveRedStone"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 10
+extent = 1.0
+message = "GaveNBucketWhiteStone"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 11
+extent = 1.0
+message = "GaveNBucketYellowStone"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 12
+extent = 1.0
+message = "GaveNBucketRedStone"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 13
+extent = 1.0
+message = "GaveSBucketWhiteStone"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 14
+extent = 1.0
+message = "GaveSBucketYellowStone"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 15
+extent = 1.0
+message = "GaveSBucketRedStone"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 16
+extent = 1.0
+message = "You may attempt to solve the puzzle one last time."
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 17
+extent = 1.0
+message = "TrialoftheMind_Attempts"
+
+[[weenie.emote.action]]
+type = "Generate"
+order = 18
+extent = 1.0
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TrialoftheMind_Attempts@1_2"
+
+[[weenie.emote.action]]
+type = "TakeItems"
+extent = 1.0
+destination_type = 0
+weenie_class_id = 36672
+stack_size = -1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "TakeItems"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 36673
+stack_size = -1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "TakeItems"
+order = 2
+extent = 1.0
+destination_type = 0
+weenie_class_id = 36674
+stack_size = -1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 3
+extent = 1.0
+message = "BucketsBalancedComplete"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 4
+extent = 1.0
+message = "GaveColoredStoneExcess"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 5
+extent = 1.0
+message = "StoneBagComplete"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 6
+extent = 1.0
+message = "TotMBucketBalanced"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 7
+extent = 1.0
+message = "GaveWhiteStone"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 8
+extent = 1.0
+message = "GaveYellowStone"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 9
+extent = 1.0
+message = "GaveRedStone"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 10
+extent = 1.0
+message = "GaveNBucketWhiteStone"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 11
+extent = 1.0
+message = "GaveNBucketYellowStone"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 12
+extent = 1.0
+message = "GaveNBucketRedStone"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 13
+extent = 1.0
+message = "GaveSBucketWhiteStone"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 14
+extent = 1.0
+message = "GaveSBucketYellowStone"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 15
+extent = 1.0
+message = "GaveSBucketRedStone"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 16
+extent = 1.0
+message = "You may attempt to solve the puzzle another 2 times."
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 17
+extent = 1.0
+message = "TrialoftheMind_Attempts"
+
+[[weenie.emote.action]]
+type = "Generate"
+order = 18
+extent = 1.0
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "TrialoftheHeart_Flag@2"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "BucketsBalancedComplete@31_2"
+min = 31
+max = 2147483647
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "BucketsBalancedComplete@31_2"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "TrialoftheMind_Attempts@3_2"
+min = 3
+max = 2147483647
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "TrialoftheMind_Attempts@3_2"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "TrialoftheMind_Attempts@2_2"
+min = 2
+max = 2147483647
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "TrialoftheMind_Attempts@2_2"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "TrialoftheMind_Attempts@1_2"
+min = 1
+max = 2147483647
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "TrialoftheMind_Attempts@1_2"
+
+[[weenie.emote.action]]
+type = "TakeItems"
+extent = 1.0
+destination_type = 0
+weenie_class_id = 36672
+stack_size = -1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "TakeItems"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 36673
+stack_size = -1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "TakeItems"
+order = 2
+extent = 1.0
+destination_type = 0
+weenie_class_id = 36674
+stack_size = -1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 3
+extent = 1.0
+message = "BucketsBalancedComplete"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 4
+extent = 1.0
+message = "GaveColoredStoneExcess"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 5
+extent = 1.0
+message = "StoneBagComplete"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 6
+extent = 1.0
+message = "TotMBucketBalanced"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 7
+extent = 1.0
+message = "GaveWhiteStone"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 8
+extent = 1.0
+message = "GaveYellowStone"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 9
+extent = 1.0
+message = "GaveRedStone"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 10
+extent = 1.0
+message = "GaveNBucketWhiteStone"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 11
+extent = 1.0
+message = "GaveNBucketYellowStone"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 12
+extent = 1.0
+message = "GaveNBucketRedStone"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 13
+extent = 1.0
+message = "GaveSBucketWhiteStone"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 14
+extent = 1.0
+message = "GaveSBucketYellowStone"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 15
+extent = 1.0
+message = "GaveSBucketRedStone"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 16
+extent = 1.0
+message = "To prove your clarity of mind you must use the stones provided to make each bag contain one color and you must use the remaining stones to balance the scales correctly."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 17
+delay = 1.0
+extent = 1.0
+message = ".   Red Stones weigh three stone."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 18
+delay = 1.0
+extent = 1.0
+message = ".   Yellow Stones weigh two stone."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 19
+delay = 1.0
+extent = 1.0
+message = ".   White Stones weigh one stone."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 20
+delay = 1.0
+extent = 1.0
+message = "You have three attempts to accomplish the task."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 21
+delay = 1.0
+extent = 1.0
+message = "You have five minutes to solve the puzzle. Speak to me again when you believe that you have solved the puzzle."
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 22
+extent = 1.0
+message = "TrialoftheMind_Attempts"
+
+[[weenie.emote.action]]
+type = "Generate"
+order = 23
+extent = 1.0
+
+[[weenie.generator]]
+probability = -1.0
+weenie_class_id = 87444
+delay = 1.0
+init_create = 1
+max_create = 1
+when_create = 1
+where_create = 2
+stack_size = 0
+palette_id = 0
+shade = 0.0
+obj_cell_id = 0x00000000
+origin_x = 0.0
+origin_y = 0.0
+origin_z = 0.0
+angles_w = 1.0
+angles_x = 0.0
+angles_y = 0.0
+angles_z = 0.0

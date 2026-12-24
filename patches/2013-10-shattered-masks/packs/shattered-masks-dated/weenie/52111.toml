@@ -1,0 +1,57 @@
+[[weenie]]
+class = 52111
+class_name = "ace52111-door"
+type = "Door"
+last_modified = "2022-06-21 15:22:25"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "by id: class id between classes named in 2013-10-shattered-masks" }
+
+[weenie.int]
+ItemType = 128
+ItemUseable = 1
+Value = 0
+PhysicsState = 24
+HearLocalSignals = 1
+HearLocalSignalsRadius = 20
+
+[weenie.bool]
+Stuck = true
+Open = false
+DefaultOpen = false
+
+[weenie.float]
+ResetInterval = 300.0
+UseRadius = 2.0
+
+[weenie.string]
+Name = "Door"
+
+[weenie.did]
+Setup = 0x0200024F
+MotionTable = 0x09000016
+SoundTable = 0x20000022
+Icon = 0x06001317
+PhysicsEffectTable = 0x3400002B
+
+[[weenie.emote]]
+category = "ReceiveLocalSignal"
+probability = 1.0
+quest = "CloseDoor"
+
+[[weenie.emote.action]]
+type = "CloseMe"
+extent = 1.0
+
+[[weenie.emote]]
+category = "ReceiveLocalSignal"
+probability = 1.0
+quest = "OpenDoor"
+
+[[weenie.emote.action]]
+type = "LocalBroadcast"
+extent = 1.0
+message = "A voice whispers in your head, \"Well done. You may continue.\""
+
+[[weenie.emote.action]]
+type = "OpenMe"
+order = 1
+extent = 1.0

@@ -1,0 +1,330 @@
+[[weenie]]
+class = 51923
+class_name = "ace51923-raksaa"
+type = "Creature"
+last_modified = "2024-01-20 19:21:17"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/The_Quest_for_Freedom)" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 5
+PaletteTemplate = 39
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+Level = 275
+PhysicsState = 6292504
+RadarBlipColor = 8
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+
+[weenie.bool]
+Stuck = true
+Attackable = false
+
+[weenie.float]
+Shade = 0.0
+UseRadius = 3.0
+
+[weenie.string]
+Name = "Raksaa"
+Template = "Linvak Tukal Envoy"
+
+[weenie.did]
+Setup = 0x02000A0B
+MotionTable = 0x09000006
+SoundTable = 0x2000000A
+PaletteBase = 0x040010C6
+ClothingBase = 0x10000498
+Icon = 0x06001037
+
+[weenie.attribute]
+Strength = { init_level = 400 }
+Endurance = { init_level = 360 }
+Quickness = { init_level = 350 }
+Coordination = { init_level = 420 }
+Focus = { init_level = 250 }
+Self = { init_level = 270 }
+
+[weenie.vital]
+MaxHealth = { init_level = 790, current_level = 970 }
+MaxStamina = { init_level = 390, current_level = 750 }
+MaxMana = { init_level = 50, current_level = 320 }
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 51922
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "TakeItems"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 51922
+stack_size = -1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 2
+extent = 1.0
+message = "Raksaa takes the sealed scroll and begins to read the contents."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+extent = 1.0
+message = "Good, good. Commander Presk has agreed that working with the \"vermin\" of Linvak is an acceptable solution to destroy the oppressive stranglehold of the Rynthid. This is a far better response than I expected."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 4
+extent = 1.0
+message = "It is a small step, but it is a step forward in ridding the Plains of these vile creatures. Your courage is most impressive, a lesser creature could never have hoped to survive Commander Presk's warriors."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 5
+extent = 1.0
+message = "This stone feels too light for throwing, perhaps you can find a use for it."
+
+[[weenie.emote.action]]
+type = "AwardNoShareXP"
+order = 6
+extent = 1.0
+amount_64 = 500000000
+hero_xp_64 = 0
+
+[[weenie.emote.action]]
+type = "AwardLuminance"
+order = 7
+extent = 1.0
+amount_64 = 20000
+
+[[weenie.emote.action]]
+type = "Give"
+order = 8
+extent = 1.0
+destination_type = 0
+weenie_class_id = 51899
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Give"
+order = 9
+extent = 1.0
+destination_type = 0
+weenie_class_id = 20630
+stack_size = 8
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "InqQuestBitsOn"
+order = 10
+extent = 1.0
+message = "LegendaryQuestsA"
+amount = 32
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+order = 1
+extent = 1.0
+message = "Level_180-999"
+min = 180
+max = 999
+stat = 25
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "LugianAssaultCompleted_0913"
+
+[[weenie.emote.action]]
+type = "InqOwnsItems"
+extent = 1.0
+message = "OwnsItem-51922"
+destination_type = 0
+weenie_class_id = 51922
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "LugianAssaultStarted_0913"
+
+[[weenie.emote.action]]
+type = "InqOwnsItems"
+extent = 1.0
+message = "OwnsItem-51921"
+destination_type = 0
+weenie_class_id = 51921
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "LegendaryQuestsA"
+
+[[weenie.emote.action]]
+type = "SetQuestBitsOn"
+extent = 1.0
+message = "LegendaryQuestsA"
+amount = 32
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 1
+extent = 1.0
+message = "LegendaryQuestCounter_0913"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "LugianAssaultCompleted_0913"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "LugianAssaultStarted_0913"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "LugianAssaultStarted_0913"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "We have heard rumors that one of the corrupted Lugians named Commander Presk is seeking to break free from the control that the Rynthid are trying to impose. We must take advantage of this!"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "If he is willing to accept aid from Linvak, we may be able to swing the war against these Rynthid in our favor."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "Be wary of his minions. They will not recognize you as friend or ally and will attack you on sight, but if you can reach Commander Presk within his bunker, he may be willing to consider our offer."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+extent = 1.0
+message = "Deliver this sealed scroll that contains our proposal to the Commander inside his bunker to the Southwest and return to me right away with his response...that is, if you survive Presk's forces and he doesn't crush you into jelly."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 4
+extent = 1.0
+destination_type = 0
+weenie_class_id = 51921
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 5
+extent = 1.0
+message = "LugianAssaultStarted_0913"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "Level_180-999"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "LugianAssaultCompleted_0913"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "OwnsItem-51922"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "What news do you have from Commander Presk?"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "OwnsItem-51921"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "What was the Commander's response to our offer?"
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "OwnsItem-51922"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Come back later and I might have more work for you."
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "OwnsItem-51921"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "This is a matter of the utmost importance. Try not to lose the parchment this time."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 51921
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "Level_180-999"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "I suggest returning when you are stronger."

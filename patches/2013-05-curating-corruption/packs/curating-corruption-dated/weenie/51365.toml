@@ -1,0 +1,190 @@
+[[weenie]]
+class = 51365
+class_name = "ace51365-prototypebloodstone"
+type = "Creature"
+last_modified = "2024-03-15 04:03:05"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "inferred: its dungeon opens this month by its page (https://wiki.dereth.network/wiki/Frozen_Fortress_Laboratory_Quest)" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 47
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+Level = 260
+PhysicsState = 6292504
+RadarBlipColor = 3
+
+[weenie.bool]
+Stuck = true
+Attackable = false
+AiImmobile = true
+DontTurnOrMoveWhenGiving = true
+NpcLooksLikeObject = true
+
+[weenie.float]
+UseRadius = 3.0
+
+[weenie.string]
+Name = "Prototype Bloodstone"
+
+[weenie.did]
+Setup = 0x02001BD2
+MotionTable = 0x09000098
+SoundTable = 0x20000059
+Icon = 0x06006E2B
+PhysicsEffectTable = 0x34000073
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+order = 2
+extent = 1.0
+message = "Level_200-999"
+min = 200
+max = 999
+stat = 25
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "FrozenFortressTestingGroundsCompleted_0513"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "As you reach for a bloodstone fragment from the prototype a feeling of dread causes you to withdraw your hand."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "You may complete this quest again in %tqt."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "FrozenFortressTestingGroundsKilltask_0513@KillTaskInProgress"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "FrozenFortressTestingGroundsKilltask_0513@KillTaskCompleted"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "FrozenFortressTestingGroundsKilltask_0513@KillTaskCompleted"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You quickly remove a small fragment from the Prototype Bloodstone."
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 1
+extent = 1.0
+message = "FrozenFortressTestingGroundsCompleted_0513"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 2
+extent = 1.0
+message = "FrozenFortressTestingGroundsKilltask_0513"
+
+[[weenie.emote.action]]
+type = "Give"
+order = 3
+extent = 1.0
+destination_type = 0
+weenie_class_id = 51366
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "FrozenFortressTestingGroundsCompleted_0513"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "FrozenFortressTestingGroundsKilltask_0513@KillTaskInProgress"
+min = 1
+max = 2147483647
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "FrozenFortressTestingGroundsKilltask_0513@KillTaskCompleted"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You've killed %tqc out of %tqm frozen guardians."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "FrozenFortressTestingGroundsKilltask_0513@KillTaskInProgress"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "As you reach for a bloodstone fragment from the prototype a feeling of dread causes you to withdraw your hand."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+extent = 1.0
+message = "There seem to be too many Guardians in the area for your act to go unnoticed."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 2
+extent = 1.0
+message = "Defeat 20 Guardians or Testing Grounds Bloodstones in order to retrieve a shard from the Prototype Bloodstone."
+
+[[weenie.emote.action]]
+type = "SetQuestCompletions"
+order = 3
+extent = 1.0
+message = "FrozenFortressTestingGroundsKilltask_0513"
+amount = 0
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "Level_200-999"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "FrozenFortressTestingGroundsCompleted_0513"
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "Level_200-999"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You try and remove a piece of the Prototype Bloodstone but fail. Grow in strength and return."

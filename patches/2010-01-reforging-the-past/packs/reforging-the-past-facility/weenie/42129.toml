@@ -1,0 +1,307 @@
+[[weenie]]
+class = 42129
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "Facility Hub or equipment used by its wardens. https://asheron.info/wiki/index.php/Facility_Hub" }
+class_name = "ace42129-warden"
+type = "Creature"
+
+[weenie.int]
+ItemType = 16
+CreatureType = 31
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+Level = 180
+PhysicsState = 6292504
+RadarBlipColor = 8
+Gender = 1
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+HeritageGroup = 4
+
+[weenie.bool]
+Stuck = true
+IgnoreCollisions = true
+ReportCollisions = true
+GravityStatus = true
+Attackable = false
+ReportCollisionsAsEnvironment = true
+AllowEdgeSlide = true
+
+[weenie.float]
+UseRadius = 3.0
+
+[weenie.string]
+Name = "Warden"
+Template = "Portal Warden"
+
+[weenie.did]
+Setup = 0x02000001
+MotionTable = 0x09000001
+SoundTable = 0x20000001
+PaletteBase = 0x0400007E
+Icon = 0x06001036
+
+[weenie.attribute]
+Strength = { init_level = 180 }
+Endurance = { init_level = 190 }
+Quickness = { init_level = 165 }
+Coordination = { init_level = 175 }
+Focus = { init_level = 150 }
+Self = { init_level = 160 }
+
+[weenie.vital]
+MaxHealth = { init_level = 100, current_level = 195 }
+MaxStamina = { init_level = 100, current_level = 290 }
+MaxMana = { init_level = 100, current_level = 260 }
+
+[weenie.skill]
+MeleeDefense = { sac = 3, init_level = 410 }
+
+[weenie.body_part]
+Head = { d_type = 4, bh = 1, hlf = 0.33, hrf = 0.33, hlb = 0.33, hrb = 0.33 }
+Chest = { d_type = 4, bh = 2, hlf = 0.44, mlf = 0.17, hrf = 0.44, mrf = 0.17, hlb = 0.44, mlb = 0.17, hrb = 0.44, mrb = 0.17 }
+Abdomen = { d_type = 4, bh = 3, mlf = 0.17, mrf = 0.17, mlb = 0.17, mrb = 0.17 }
+UpperArm = { d_type = 4, bh = 1, hlf = 0.23, mlf = 0.03, hrf = 0.23, mrf = 0.03, hlb = 0.23, mlb = 0.03, hrb = 0.23, mrb = 0.03 }
+LowerArm = { d_type = 4, bh = 2, mlf = 0.3, mrf = 0.3, mlb = 0.3, mrb = 0.3 }
+Hand = { d_type = 4, d_val = 2, d_var = 0.75, bh = 2, mlf = 0.2, mrf = 0.2, mlb = 0.2, mrb = 0.2 }
+UpperLeg = { d_type = 4, bh = 3, mlf = 0.13, llf = 0.18, mrf = 0.13, lrf = 0.18, mlb = 0.13, llb = 0.18, mrb = 0.13, lrb = 0.18 }
+LowerLeg = { d_type = 4, bh = 3, llf = 0.6, lrf = 0.6, llb = 0.6, lrb = 0.6 }
+Foot = { d_type = 4, d_val = 2, d_var = 0.75, bh = 3, llf = 0.22, lrf = 0.22, llb = 0.22, lrb = 0.22 }
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 28618
+palette = 20
+shade = 0.0909
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 31026
+palette = 20
+shade = 0.0909
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 28622
+palette = 20
+shade = 0.0909
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 28624
+palette = 20
+shade = 0.0909
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 107
+palette = 39
+shade = 0.0139
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 57
+palette = 39
+shade = 0.0139
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 29050
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+order = 1
+extent = 1.0
+message = "Level_25-999"
+min = 25
+max = 999
+stat = 25
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 1090519043
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+order = 2
+extent = 1.0
+message = "Level_25-999_2"
+min = 25
+max = 999
+stat = 25
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "fachubfledgemasterscamp"
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 1090519043
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 1.8
+extent = 1.0
+message = "I have already rewarded you for the Ruschk Hunter Leggings. I'm only able to reward you once for this."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "fachubfledgemasterscamp@2"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "I have already rewarded you for the Ruschk Hunter Leggings."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "fachubfledgemasterscamp"
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 1090519043
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 1.8
+extent = 1.0
+message = "Excellent work proving yourself against the Ruschk."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+delay = 1.8
+extent = 1.0
+message = "As promised here's your reward."
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 4
+delay = 1.8
+extent = 1.0
+message = "fachubfledgemasterscamp"
+
+[[weenie.emote.action]]
+type = "AwardNoShareXP"
+order = 5
+extent = 1.0
+amount_64 = 550000
+hero_xp_64 = 0
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "fachubfledgemasterscamp@2"
+
+[[weenie.emote.action]]
+type = "Motion"
+delay = 1.0
+extent = 1.0
+motion = 318767242
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "To the North of the Viamontian town of Sanamar the Ruschk make camps along the icy beaches."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "The portal behind me will allow you to gain quick access to their camps near 77.5N, 59.8W."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+delay = 1.0
+extent = 1.0
+message = "Kill one of the Ruschk Fledgemasters and take one of his tusks to Seneschal Dalmour outside of Sanamar at 71.3N, 61.0W."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 4
+delay = 1.0
+extent = 1.0
+message = "He'll reward you with a pair of Ruschk Hunter Leggings. Bring these leggings to me and I'll reward you."
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "Level_25-999"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "fachubfledgemasterscamp"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "Level_25-999_2"
+
+[[weenie.emote.action]]
+type = "SetQuestCompletions"
+extent = 1.0
+message = "fachubfledgemasterscampportal_flag"
+amount = 1
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 1
+extent = 1.0
+message = "fachubfledgemasterscamp@2"
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "Level_25-999"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You're not yet strong enough to do the quest I require. Ask one of the others."
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "Level_25-999_2"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You're not yet strong enough to do the quest I require. Ask one of the others."

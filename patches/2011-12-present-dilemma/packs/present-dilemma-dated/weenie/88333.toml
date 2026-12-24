@@ -1,0 +1,309 @@
+[[weenie]]
+class = 88333
+class_name = "ace88333-present"
+type = "Creature"
+last_modified = "2022-10-19 15:43:32"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "inferred: has the name of a class of this patch" }
+
+[weenie.int]
+ItemType = 16
+ItemsCapacity = -1
+ContainersCapacity = -1
+Mass = 120
+ItemUseable = 32
+Level = 710
+PhysicsState = 6292504
+RadarBlipColor = 3
+ShowableOnRadar = 0
+HearLocalSignals = 1
+HearLocalSignalsRadius = 25
+
+[weenie.bool]
+Attackable = false
+AiImmobile = true
+DontTurnOrMoveWhenGiving = true
+NpcLooksLikeObject = true
+NpcInteractsSilently = true
+
+[weenie.float]
+DefaultScale = 0.5
+
+[weenie.string]
+Name = "Present"
+
+[weenie.did]
+Setup = 0x02001B35
+MotionTable = 0x09000215
+SoundTable = 0x20000014
+Icon = 0x06002975
+PhysicsEffectTable = 0x3400002B
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "SclavusPresentStart"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "SclavusPresentStart"
+
+[[weenie.emote.action]]
+type = "InqQuestBitsOn"
+extent = 1.0
+message = "SclavusPresentsOpened"
+amount = 4
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "SclavusPresentsOpened"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You have already opened this present."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "SclavusPresentFirstGuess"
+
+[[weenie.emote.action]]
+type = "InqQuestBitsOn"
+extent = 1.0
+message = "SclavusPresentsOpened@2"
+amount = 8
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "SclavusPresentsOpened@2"
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x4000000B
+
+[[weenie.emote.action]]
+type = "SetQuestBitsOn"
+order = 1
+extent = 1.0
+message = "SclavusPresentsOpened"
+amount = 4
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 2
+extent = 1.0
+message = "You matched the ball!"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 3
+extent = 1.0
+message = "SclavusPresentFirstGuess"
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 4
+extent = 1.0
+message = "CheckEnd"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "SclavusPresentWrongGuess@3-3"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You made too many mistakes!"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 1
+extent = 1.0
+message = "SclavusPresentsOpened"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 2
+extent = 1.0
+message = "SclavusPresentWrongGuess"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 3
+extent = 1.0
+message = "SclavusPresentFirstGuess"
+
+[[weenie.emote.action]]
+type = "LocalSignal"
+order = 4
+extent = 1.0
+message = "ResetAll"
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 5
+extent = 1.0
+motion = 0x4000000C
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "SclavusPresentsOpened@3"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You solved the puzzle!"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 1
+extent = 1.0
+message = "SclavusPresentStart"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 2
+extent = 1.0
+message = "SclavusPresentsOpened"
+
+[[weenie.emote.action]]
+type = "LocalSignal"
+order = 3
+extent = 1.0
+message = "OpenSantaDoor"
+
+[[weenie.emote.action]]
+type = "StartEvent"
+order = 4
+extent = 1.0
+message = "SclavusPresentsCompletedEvent"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "SclavusPresentsOpened"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "SclavusPresentFirstGuess"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "SclavusPresentsOpened@2"
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x4000000B
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+extent = 1.0
+message = "Sorry this was not a match."
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 2
+extent = 1.0
+message = "SclavusPresentWrongGuess"
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 3
+extent = 1.0
+message = "CheckWrongs"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "SclavusPresentFirstGuess"
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x4000000B
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+extent = 1.0
+message = "You have found a ball. Find its match."
+
+[[weenie.emote.action]]
+type = "SetQuestBitsOn"
+order = 2
+extent = 1.0
+message = "SclavusPresentsOpened"
+amount = 4
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 3
+extent = 1.0
+message = "SclavusPresentFirstGuess"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "SclavusPresentStart"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "Nothing Happens."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "SclavusPresentWrongGuess@3-3"
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x4000000C
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "CheckWrongs"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "SclavusPresentWrongGuess@3-3"
+min = 3
+max = 3
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "CheckEnd"
+
+[[weenie.emote.action]]
+type = "InqQuestBitsOn"
+extent = 1.0
+message = "SclavusPresentsOpened@3"
+amount = 65535
+
+[[weenie.emote]]
+category = "ReceiveLocalSignal"
+probability = 1.0
+quest = "ResetAll"
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x4000000C

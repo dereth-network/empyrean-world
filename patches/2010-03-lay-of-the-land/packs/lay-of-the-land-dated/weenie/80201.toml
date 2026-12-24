@@ -1,0 +1,141 @@
+[[weenie]]
+class = 80201
+class_name = "ace80201-menhirringtwo"
+type = "Generic"
+last_modified = "2021-11-01 00:00:00"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "inferred: shares its quest flags with classes of this patch" }
+
+[weenie.int]
+ItemType = 128
+EncumbranceVal = 1
+Mass = 1
+ValidLocations = 0
+ItemUseable = 1
+Value = 1
+PhysicsState = 12
+Active = 0
+HearLocalSignals = 1
+HearLocalSignalsRadius = 3
+
+[weenie.bool]
+Stuck = true
+IgnoreCollisions = false
+Ethereal = true
+GravityStatus = false
+Visibility = true
+UiHidden = true
+
+[weenie.float]
+DefaultScale = 1.0
+
+[weenie.string]
+Name = "Menhir Ring Two"
+
+[weenie.did]
+Setup = 0x02000638
+SoundTable = 0x20000060
+Icon = 0x06001049
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "MenhirResearchRingsComplete"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "This signature has already been lit."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "MenhirResearchNPCCounter"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "%tqc of %tqm rings have been lit."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "MehirResearchComplete0310"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "Mana flows across the surface of the stone."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+extent = 1.0
+message = "Your fingers tingle as waves of energy coruscate across them."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 2
+extent = 1.0
+message = "The stone suddenly returns to its inert state."
+
+[[weenie.emote.action]]
+type = "InqQuestBitsOn"
+order = 3
+extent = 1.0
+message = "MenhirResearchRingsComplete"
+amount = 2
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "MenhirResearchRingsComplete"
+
+[[weenie.emote.action]]
+type = "SetQuestBitsOn"
+extent = 1.0
+message = "MenhirResearchRingsComplete"
+amount = 2
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+extent = 1.0
+message = "This signature lights the second ring of the mana stone."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 2
+extent = 1.0
+message = "This mana signature is unique."
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 3
+extent = 1.0
+message = "MenhirResearchNPCCounter"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 4
+extent = 1.0
+message = "MenhirResearchNPCCounter"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "MenhirResearchNPCCounter"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "%tqc of %tqm rings have been lit."
+
+[[weenie.emote]]
+category = "ReceiveLocalSignal"
+probability = 1.0
+quest = "UseEnchantedManaStone"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "MehirResearchComplete0310"

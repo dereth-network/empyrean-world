@@ -1,0 +1,118 @@
+[[weenie]]
+class = 40098
+class_name = "ace40098-boundwisp"
+type = "Creature"
+last_modified = "2024-09-16 04:28:34"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/Unfinished_Business)" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 47
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+Level = 500
+PhysicsState = 6292504
+RadarBlipColor = 8
+ShowableOnRadar = 4
+
+[weenie.bool]
+Stuck = true
+Attackable = false
+
+[weenie.float]
+UseRadius = 3.0
+
+[weenie.string]
+Name = "Bound Wisp"
+
+[weenie.did]
+Setup = 0x02001124
+MotionTable = 0x0900008F
+SoundTable = 0x20000049
+Icon = 0x060020C3
+
+[weenie.attribute]
+Strength = { init_level = 205 }
+Endurance = { init_level = 150 }
+Quickness = { init_level = 155 }
+Coordination = { init_level = 205 }
+Focus = { init_level = 115 }
+Self = { init_level = 115 }
+
+[weenie.vital]
+MaxHealth = { init_level = 120, current_level = 195 }
+MaxStamina = { init_level = 135, current_level = 285 }
+MaxMana = { init_level = 50, current_level = 165 }
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 2
+extent = 1.0
+message = "CrystallineSkillTest10109Wait"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "CrystallineSkillTest10109Wait"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You may complete this quest again in %tqt."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "CrystallineSkillTest10109Wait"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You have reached the bound wisp!"
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 39984
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "AwardLevelProportionalXP"
+order = 2
+extent = 1.0
+min_64 = 0
+max_64 = 10000000
+display = false
+percent = 0.35
+
+[[weenie.emote.action]]
+type = "CastSpellInstant"
+order = 3
+extent = 1.0
+spell_id = 4954
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 4
+extent = 1.0
+message = "CrystallineSkillTest10109Wait"

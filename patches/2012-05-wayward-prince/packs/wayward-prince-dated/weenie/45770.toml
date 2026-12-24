@@ -1,0 +1,326 @@
+[[weenie]]
+class = 45770
+class_name = "ace45770-emissaryofasheron"
+type = "Creature"
+last_modified = "2023-05-15 03:25:02"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "by id: class id between classes named in 2012-05-wayward-prince" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 62
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+Level = 180
+PhysicsState = 6292504
+RadarBlipColor = 8
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+
+[weenie.bool]
+Stuck = true
+Attackable = false
+
+[weenie.float]
+UseRadius = 3.0
+
+[weenie.string]
+Name = "Emissary of Asheron"
+Template = "Emissary"
+
+[weenie.did]
+Setup = 0x020009BB
+MotionTable = 0x0900008F
+SoundTable = 0x20000056
+Icon = 0x06001B42
+
+[weenie.attribute]
+Strength = { init_level = 245 }
+Endurance = { init_level = 220 }
+Quickness = { init_level = 210 }
+Coordination = { init_level = 215 }
+Focus = { init_level = 235 }
+Self = { init_level = 230 }
+
+[weenie.vital]
+MaxHealth = { init_level = 80, current_level = 190 }
+MaxStamina = { init_level = 110, current_level = 330 }
+MaxMana = { init_level = 40, current_level = 270 }
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 43894
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "ShadowInvasion@1-1_2"
+min = 1
+max = 1
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 1
+extent = 1.0
+message = "DuleMiddleMan@2"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "ShadowInvasion@1-1_2"
+
+[[weenie.emote.action]]
+type = "InqOwnsItems"
+extent = 1.0
+message = "OwnsItem-43895_3"
+destination_type = 0
+weenie_class_id = 43895
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "DuleMiddleMan@2"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+extent = 1.0
+message = "ShadowInvasion"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 1
+extent = 1.0
+message = "ShadowInvasionWait"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 2
+extent = 1.0
+message = "DuleCounter"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 3
+extent = 1.0
+message = "DuleMiddleMan"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 4
+extent = 1.0
+message = "ShadowAssaultDule"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 5
+extent = 1.0
+message = "KillTaskShadowVortexCompleted"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 6
+extent = 1.0
+message = "The shadows are surrounding Tou-Tou and beginning an assault?"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 7
+delay = 0.5
+extent = 1.0
+message = "Isin Dule is correct. We must form a plan for action and end the madness that has gone on for far too long."
+
+[[weenie.emote.action]]
+type = "AwardNoShareXP"
+order = 8
+extent = 1.0
+amount_64 = 350000000
+hero_xp_64 = 0
+
+[[weenie.emote.action]]
+type = "AwardLuminance"
+order = 9
+extent = 1.0
+amount_64 = 30000
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 10
+extent = 1.0
+message = "You have been awarded the title of Bright Knight."
+
+[[weenie.emote.action]]
+type = "AddCharacterTitle"
+order = 11
+extent = 1.0
+amount = 728
+
+[[weenie.emote.action]]
+type = "Give"
+order = 12
+extent = 1.0
+destination_type = 0
+weenie_class_id = 38919
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "ShadowInvasion@1-1_2"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You already delivered the note and crystal sample."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "DuleMiddleMan@2"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Bael'zharon will not stop trying to destroy these lands."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "We will have to remain vigilant and strong."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "As long as we have powerful forces on our side, Dereth shall remain safe."
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "OwnsItem-43895_3"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+extent = 1.0
+message = "ShadowInvasion"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 1
+extent = 1.0
+message = "DuleCounter"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 2
+extent = 1.0
+message = "ShadowInvasionWait"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 3
+extent = 1.0
+message = "StrangeCrystalStart"
+
+[[weenie.emote.action]]
+type = "TakeItems"
+order = 4
+extent = 1.0
+destination_type = 0
+weenie_class_id = 43894
+stack_size = -1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "TakeItems"
+order = 5
+extent = 1.0
+destination_type = 0
+weenie_class_id = 43895
+stack_size = -1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 6
+extent = 1.0
+message = "The Emissary of Asheron reads the note and then examines the crystal briefly."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 7
+delay = 0.5
+extent = 1.0
+message = "This is troubling news indeed."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 8
+extent = 1.0
+message = "I will get to work on studying this crystal right away. Thank you for bringing me this."
+
+[[weenie.emote.action]]
+type = "AwardNoShareXP"
+order = 9
+extent = 1.0
+amount_64 = 350000000
+hero_xp_64 = 0
+
+[[weenie.emote.action]]
+type = "AwardLuminance"
+order = 10
+extent = 1.0
+amount_64 = 30000
+
+[[weenie.emote.action]]
+type = "AddCharacterTitle"
+order = 11
+extent = 1.0
+amount = 719
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 12
+extent = 1.0
+message = "You have been awarded the title of Illuminating the Shadows."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 13
+extent = 1.0
+destination_type = 0
+weenie_class_id = 38919
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "OwnsItem-43895_3"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "The Emissary of Asheron appears busy. Perhaps you should come back when you have a sample of the crystal."

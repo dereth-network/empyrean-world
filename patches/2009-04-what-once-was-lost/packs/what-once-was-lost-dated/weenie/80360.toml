@@ -1,0 +1,209 @@
+[[weenie]]
+class = 80360
+class_name = "ace80360-mitsuhararyuhi"
+type = "Creature"
+last_modified = "2022-08-22 03:09:27"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/What_Once_was_Lost)" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 31
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+Level = 200
+PhysicsState = 6292504
+RadarBlipColor = 8
+Gender = 1
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+HeritageGroup = 3
+Faction1Bits = 4
+SocietyRankRadblo = 1001
+
+[weenie.bool]
+Stuck = true
+Attackable = false
+
+[weenie.float]
+UseRadius = 3.0
+
+[weenie.string]
+Name = "Mitsuhara Ryuhi"
+Template = "PK Rewards Officer"
+
+[weenie.did]
+Setup = 0x02000001
+MotionTable = 0x09000001
+SoundTable = 0x20000001
+PaletteBase = 0x0400007E
+Icon = 0x06001036
+
+[weenie.attribute]
+Strength = { init_level = 290 }
+Endurance = { init_level = 200 }
+Quickness = { init_level = 290 }
+Coordination = { init_level = 290 }
+Focus = { init_level = 200 }
+Self = { init_level = 200 }
+
+[weenie.vital]
+MaxHealth = { init_level = 196, current_level = 296 }
+MaxStamina = { init_level = 196, current_level = 396 }
+MaxMana = { init_level = 196, current_level = 396 }
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 2588
+palette = 85
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 2597
+palette = 85
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 38481
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 38482
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 38483
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 38484
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 38485
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 38486
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 38487
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 38488
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 38489
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 38853
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 24200
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+order = 1
+extent = 1.0
+message = "PlayerKillerStatus_4-4"
+min = 4
+max = 4
+stat = 134
+
+[[weenie.emote]]
+category = "Generation"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "LocalBroadcast"
+extent = 1.0
+message = "%n of the Radiant Blood has arrived to reward those members of the Radiant Blood who have forsaken Asheron's protection and risked themselves in the taking of this keep."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "KeepRewardsWait"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "My records indicate I have already rewarded you for aid to our Society with the taking of this keep."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "KeepRewardsWait"
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+extent = 1.0
+message = "Faction1Bits_4"
+min = 4
+max = 2147483647
+stat = 281
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "PlayerKillerStatus_4-4"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "KeepRewardsWait"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "Faction1Bits_4"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Well done. Very well done indeed. You have aided our Society with the taking of this keep, and helped gain us access to both the Nexus and the Market beneath our feet. Take this, from our Masters, with their gratitude."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 38917
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 2
+extent = 1.0
+message = "KeepRewardsWait"
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "PlayerKillerStatus_4-4"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "I am sorry. I only have rewards for those who have truly endangered themselves in all ways in the taking of this Ley Line Nexus."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+extent = 1.0
+message = "You must be a Player Killer to receive any rewards from this Officer."

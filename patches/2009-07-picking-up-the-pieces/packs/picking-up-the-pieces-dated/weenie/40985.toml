@@ -1,0 +1,289 @@
+[[weenie]]
+class = 40985
+class_name = "ace40985-jean"
+type = "Creature"
+last_modified = "2022-08-22 03:09:27"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "by id: class id between classes named in 2009-06-old-ghosts and 2009-07-picking-up-the-pieces, nearer this one" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 19
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+Level = 196
+PhysicsState = 6292504
+RadarBlipColor = 8
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+
+[weenie.bool]
+Stuck = true
+AllowGive = true
+Attackable = false
+
+[weenie.float]
+UseRadius = 3.0
+
+[weenie.string]
+Name = "Jean"
+
+[weenie.did]
+Setup = 0x02000041
+MotionTable = 0x09000028
+SoundTable = 0x20000012
+PaletteBase = 0x040009B2
+Icon = 0x06001227
+
+[weenie.attribute]
+Strength = { init_level = 40 }
+Endurance = { init_level = 150 }
+Quickness = { init_level = 220 }
+Coordination = { init_level = 190 }
+Focus = { init_level = 250 }
+Self = { init_level = 250 }
+
+[weenie.vital]
+MaxHealth = { init_level = 70, current_level = 145 }
+MaxStamina = { init_level = 150, current_level = 300 }
+MaxMana = { init_level = 300, current_level = 550 }
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 41022
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "It seems the Arcanum has a shipment of aetherium intended for Mar'uun."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "My human podmate and I think this could cause a problem."
+
+[[weenie.emote.action]]
+type = "AwardNoShareXP"
+order = 3
+extent = 1.0
+amount_64 = 250000
+hero_xp_64 = 0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 4
+extent = 1.0
+message = "We are going to keep this note, it could prove useful."
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 5
+extent = 1.0
+message = "MaruunVirindiConfronted@10"
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 1
+extent = 1.0
+message = "MaruunVirindiConfronted@9"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "MaruunVirindiConfronted@9"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "IntroB"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "MaruunInformer1@5"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "MaruunInformer2@5"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "MaruunInformer2@5"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "MaruunInformer3@5"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "MaruunInformer3@5"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+extent = 1.0
+message = "MaruunInformer1"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 1
+extent = 1.0
+message = "MaruunInformer2"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 2
+extent = 1.0
+message = "MaruunInformer3"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+extent = 1.0
+message = "Our human pod has found you very useful."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 4
+extent = 1.0
+message = "We have learned much more about this Aetherium and Marcus's research."
+
+[[weenie.emote.action]]
+type = "AddCharacterTitle"
+order = 5
+extent = 1.0
+amount = 685
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 6
+extent = 1.0
+message = "You are an informer of the Virindi in Mar'uun. You have been given the Virindi Informer title."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "MaruunVirindiConfronted@9"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "IntroA"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "MaruunVirindiConfronted@10"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "MaruunInformer1@5"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.5
+quest = "IntroA"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Fellow normal human, how is it being human today? My flesh is healthy and I am well."
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "IntroA"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "I have come here in order to exchange metals and promissory notes for goods from the locals. I also look to imbibe liquid substances in order to forget my pains and bond with my fellow humans over eccentric tales."
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.25
+quest = "IntroB"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "As humans Jean and I are very similar. There is no reason for suspicion. Our humanity makes our stories very similar."
+
+[[weenie.emote.action]]
+type = "LocalSignal"
+order = 1
+extent = 1.0
+message = "jean1"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.5
+quest = "IntroB"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Fellow normal human, how is it being human today? My flesh is healthy and I am well."
+
+[[weenie.emote.action]]
+type = "LocalSignal"
+order = 1
+extent = 1.0
+message = "jean2"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.75
+quest = "IntroB"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Hello fellow Human Adventurer. We also are adventurers who have come to this town. We have had many human adventures just like you."
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "IntroB"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "I have come here in order to exchange metals and promissory notes for goods from the locals. I also look to imbibe liquid substances in order to forget my pains and bond with my fellow humans over eccentric tales."
+
+[[weenie.emote]]
+category = "ReceiveLocalSignal"
+probability = 1.0
+quest = "jean1"
+
+[[weenie.emote.action]]
+type = "Say"
+message = "Yes, Luc and I come from the same human pod. We are indeed very similar."
+
+[[weenie.emote]]
+category = "ReceiveLocalSignal"
+probability = 1.0
+quest = "jean2"
+
+[[weenie.emote.action]]
+type = "Say"
+message = "Yes, our flesh is good."

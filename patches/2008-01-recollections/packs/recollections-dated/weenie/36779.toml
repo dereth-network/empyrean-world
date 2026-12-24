@@ -1,0 +1,60 @@
+[[weenie]]
+class = 36779
+class_name = "ace36779-strangedevice"
+type = "Creature"
+last_modified = "2025-06-22 19:05:31"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "by id: class id between classes named in 2008-01-recollections" }
+
+[weenie.int]
+ItemType = 16
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+PhysicsState = 2098196
+
+[weenie.bool]
+Stuck = true
+Attackable = false
+AiImmobile = true
+DontTurnOrMoveWhenGiving = true
+NpcLooksLikeObject = true
+
+[weenie.float]
+Translucency = 0.9
+
+[weenie.string]
+Name = "Strange Device"
+
+[weenie.did]
+Setup = 0x02000A09
+MotionTable = 0x090000B1
+SoundTable = 0x2000006F
+ClothingBase = 0x100002B5
+Icon = 0x06001FE9
+PhysicsEffectTable = 0x3400002B
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.022
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "LocalBroadcast"
+extent = 1.0
+message = "The device gives off an unearthly hum, and you feel your sense of reality itself shift."
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You touch the device, and immediately your sense of reality begins to swirl."
+
+[[weenie.emote.action]]
+type = "LocalSignal"
+order = 1
+extent = 1.0
+message = "StartScene1"

@@ -1,0 +1,1734 @@
+[[weenie]]
+class = 39746
+class_name = "ace39746-seanthespeedy"
+type = "Creature"
+last_modified = "2026-03-26 05:59:29"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/Shifting_Tactics); rewards as its month had them, inferred from the quest pages" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 31
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+Level = 15
+ArmorType = 0
+PhysicsState = 6292504
+RadarBlipColor = 8
+Gender = 1
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+HeritageGroup = 1
+
+[weenie.bool]
+Stuck = true
+AllowGive = true
+Attackable = false
+AiImmobile = true
+
+[weenie.float]
+HeartbeatInterval = 5.0
+HeartbeatTimestamp = 0.0
+HealthRate = 0.16
+StaminaRate = 5.0
+ManaRate = 1.0
+ArmorModVsSlash = 0.9
+ArmorModVsPierce = 1.0
+ArmorModVsBludgeon = 1.1
+ArmorModVsCold = 0.4
+ArmorModVsFire = 0.4
+ArmorModVsAcid = 1.0
+ArmorModVsElectric = 0.6
+UseRadius = 3.0
+ResistSlash = 1.0
+ResistPierce = 1.0
+ResistBludgeon = 1.0
+ResistFire = 1.0
+ResistCold = 1.0
+ResistAcid = 1.0
+ResistElectric = 1.0
+ResistHealthBoost = 1.0
+ResistStaminaDrain = 1.0
+ResistStaminaBoost = 1.0
+ResistManaDrain = 1.0
+ResistManaBoost = 1.0
+ObviousRadarRange = 10.0
+ResistHealthDrain = 1.0
+
+[weenie.string]
+Name = "Sean the Speedy"
+Template = "Society Explorer"
+
+[weenie.did]
+Setup = 0x02000001
+MotionTable = 0x09000001
+SoundTable = 0x20000001
+PaletteBase = 0x0400007E
+Icon = 0x06001036
+
+[weenie.attribute]
+Strength = { init_level = 85 }
+Endurance = { init_level = 75 }
+Quickness = { init_level = 100 }
+Coordination = { init_level = 50 }
+Focus = { init_level = 160 }
+Self = { init_level = 180 }
+
+[weenie.vital]
+MaxHealth = { init_level = 1, current_level = 38 }
+MaxStamina = { current_level = 75 }
+MaxMana = { current_level = 180 }
+
+[weenie.skill]
+MeleeDefense = { sac = 2, init_level = 1, last_used_time = 1687.47761207598 }
+MissileDefense = { sac = 2, init_level = 1, last_used_time = 1687.47761207598 }
+UnarmedCombat = { sac = 2, init_level = 1, last_used_time = 1687.47761207598 }
+
+[weenie.body_part]
+Head = { d_type = 4, bh = 1, hlf = 0.33, hrf = 0.33, hlb = 0.33, hrb = 0.33 }
+Chest = { d_type = 4, bh = 2, hlf = 0.44, mlf = 0.17, hrf = 0.44, mrf = 0.17, hlb = 0.44, mlb = 0.17, hrb = 0.44, mrb = 0.17 }
+Abdomen = { d_type = 4, bh = 3, mlf = 0.17, mrf = 0.17, mlb = 0.17, mrb = 0.17 }
+UpperArm = { d_type = 4, bh = 1, hlf = 0.23, mlf = 0.03, hrf = 0.23, mrf = 0.03, hlb = 0.23, mlb = 0.03, hrb = 0.23, mrb = 0.03 }
+LowerArm = { d_type = 4, bh = 2, mlf = 0.3, mrf = 0.3, mlb = 0.3, mrb = 0.3 }
+Hand = { d_type = 4, d_val = 2, d_var = 0.75, bh = 2, mlf = 0.2, mrf = 0.2, mlb = 0.2, mrb = 0.2 }
+UpperLeg = { d_type = 4, bh = 3, mlf = 0.13, llf = 0.18, mrf = 0.13, lrf = 0.18, mlb = 0.13, llb = 0.18, mrb = 0.13, lrb = 0.18 }
+LowerLeg = { d_type = 4, bh = 3, llf = 0.6, lrf = 0.6, llb = 0.6, lrb = 0.6 }
+Foot = { d_type = 4, d_val = 2, d_var = 0.75, bh = 3, llf = 0.22, lrf = 0.22, llb = 0.22, lrb = 0.22 }
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 1
+extent = 1.0
+message = "ExplorationMarkersGroups"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "ExplorationMarkersGroups"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You've already found all 100 of my markers. You are truly a Master among Master Explorers."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "ExplorationMarkersFound@1-100"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "Found_10x"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "ExplorationMarkersGroups@10x"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "Found_MountainClimber"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "ExplorationMarkersFound@10-100"
+
+[[weenie.emote.action]]
+type = "SetQuestBitsOn"
+extent = 1.0
+message = "ExplorationMarkersGroups"
+amount = 1
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Congratulations! You found your first 10 Exploration Markers! Let's see, I have your reward right here."
+
+[[weenie.emote.action]]
+type = "AwardLevelProportionalXP"
+order = 2
+extent = 1.0
+min_64 = 1
+max_64 = 186837005
+display = false
+percent = 0.2
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 3
+extent = 1.0
+message = "Found_MountainClimber"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "ExplorationMarkersThemes@MountainClimber"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "Found_20x"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "ExplorationMarkersMountainClimberFound"
+
+[[weenie.emote.action]]
+type = "SetQuestBitsOn"
+extent = 1.0
+message = "ExplorationMarkersThemes"
+amount = 1
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Well done! You found all of the Mountain Climber markers!"
+
+[[weenie.emote.action]]
+type = "AddCharacterTitle"
+order = 2
+extent = 1.0
+amount = 658
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 3
+extent = 1.0
+message = "You have earned the title, \"Mountain Climber\"."
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 4
+extent = 1.0
+message = "Found_20x"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "ExplorationMarkersGroups@20x"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "Found_PartyGoer"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "ExplorationMarkersFound@20-100"
+
+[[weenie.emote.action]]
+type = "SetQuestBitsOn"
+extent = 1.0
+message = "ExplorationMarkersGroups"
+amount = 2
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Congratulations! You've found 20 Exploration Markers! You've proven your interest in being a full fledged Explorer, so let's make it official, shall we?"
+
+[[weenie.emote.action]]
+type = "AwardLevelProportionalXP"
+order = 2
+extent = 1.0
+min_64 = 1
+max_64 = 186837005
+display = false
+percent = 0.2
+
+[[weenie.emote.action]]
+type = "AddCharacterTitle"
+order = 3
+extent = 1.0
+amount = 653
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 4
+extent = 1.0
+message = "You have earned the title, \"Amateur Explorer\"."
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 5
+extent = 1.0
+message = "Found_PartyGoer"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "ExplorationMarkersThemes@PartyGoer"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "Found_30x"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "ExplorationMarkersPartyGoerFound"
+
+[[weenie.emote.action]]
+type = "SetQuestBitsOn"
+extent = 1.0
+message = "ExplorationMarkersThemes"
+amount = 2
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Well done! You found all of the Party-Goer markers!"
+
+[[weenie.emote.action]]
+type = "AddCharacterTitle"
+order = 2
+extent = 1.0
+amount = 662
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 3
+extent = 1.0
+message = "You have earned the title, \"Party Goer\"."
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 4
+extent = 1.0
+message = "Found_30x"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "ExplorationMarkersGroups@30x"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "Found_40x"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "ExplorationMarkersFound@30-100"
+
+[[weenie.emote.action]]
+type = "SetQuestBitsOn"
+extent = 1.0
+message = "ExplorationMarkersGroups"
+amount = 4
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Congratulations! You've found 30 Exploration Markers! Let's see, I have your reward right here."
+
+[[weenie.emote.action]]
+type = "AwardLevelProportionalXP"
+order = 2
+extent = 1.0
+min_64 = 1
+max_64 = 186837005
+display = false
+percent = 0.2
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 3
+extent = 1.0
+message = "Found_40x"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "ExplorationMarkersGroups@40x"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "Found_CraterCrasher"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "ExplorationMarkersFound@40-100"
+
+[[weenie.emote.action]]
+type = "SetQuestBitsOn"
+extent = 1.0
+message = "ExplorationMarkersGroups"
+amount = 8
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Congratulations! You've found 40 Exploration Markers! You've gained much experience in exploring Dereth. This will best acknowledge your experience as an Explorer of Dereth!"
+
+[[weenie.emote.action]]
+type = "AwardLevelProportionalXP"
+order = 2
+extent = 1.0
+min_64 = 1
+max_64 = 186837005
+display = false
+percent = 0.2
+
+[[weenie.emote.action]]
+type = "AddCharacterTitle"
+order = 3
+extent = 1.0
+amount = 654
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 4
+extent = 1.0
+message = "You have earned the title, \"Experienced Explorer\"."
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 5
+extent = 1.0
+message = "Found_CraterCrasher"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "ExplorationMarkersThemes@CraterCrasher"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "Found_50x"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "ExplorationMarkersCraterCrasherFound"
+
+[[weenie.emote.action]]
+type = "SetQuestBitsOn"
+extent = 1.0
+message = "ExplorationMarkersThemes"
+amount = 4
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Well done! You found all of the Crater Crasher markers!"
+
+[[weenie.emote.action]]
+type = "AddCharacterTitle"
+order = 2
+extent = 1.0
+amount = 663
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 3
+extent = 1.0
+message = "You have earned the title, \"Crater Crasher\"."
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 4
+extent = 1.0
+message = "Found_50x"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "ExplorationMarkersGroups@50x"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "Found_60x"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "ExplorationMarkersFound@50-100"
+
+[[weenie.emote.action]]
+type = "SetQuestBitsOn"
+extent = 1.0
+message = "ExplorationMarkersGroups"
+amount = 16
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Congratulations! You've found 50 Exploration Markers! Let's see, I have your reward right here."
+
+[[weenie.emote.action]]
+type = "AwardLevelProportionalXP"
+order = 2
+extent = 1.0
+min_64 = 1
+max_64 = 186837005
+display = false
+percent = 0.2
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 3
+extent = 1.0
+message = "Found_60x"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "ExplorationMarkersGroups@60x"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "Found_Spelunker"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "ExplorationMarkersFound@60-100"
+
+[[weenie.emote.action]]
+type = "SetQuestBitsOn"
+extent = 1.0
+message = "ExplorationMarkersGroups"
+amount = 32
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Congratulations! You've found 60 Exploration Markers! You've proven quite adept at finding these markers. I believe I have the perfect way to display that skill to your peers."
+
+[[weenie.emote.action]]
+type = "AwardLevelProportionalXP"
+order = 2
+extent = 1.0
+min_64 = 1
+max_64 = 186837005
+display = false
+percent = 0.2
+
+[[weenie.emote.action]]
+type = "AddCharacterTitle"
+order = 3
+extent = 1.0
+amount = 655
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 4
+extent = 1.0
+message = "You have earned the title, \"Adept Explorer\"."
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 5
+extent = 1.0
+message = "Found_Spelunker"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "ExplorationMarkersThemes@Spelunker"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "Found_70x"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "ExplorationMarkersSpelunkerFound"
+
+[[weenie.emote.action]]
+type = "SetQuestBitsOn"
+extent = 1.0
+message = "ExplorationMarkersThemes"
+amount = 8
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Well done! You found all of the Spelunker markers!"
+
+[[weenie.emote.action]]
+type = "AddCharacterTitle"
+order = 2
+extent = 1.0
+amount = 661
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 3
+extent = 1.0
+message = "You have earned the title, \"Spelunker\"."
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 4
+extent = 1.0
+message = "Found_70x"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "ExplorationMarkersGroups@70x"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "Found_80x"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "ExplorationMarkersFound@70-100"
+
+[[weenie.emote.action]]
+type = "SetQuestBitsOn"
+extent = 1.0
+message = "ExplorationMarkersGroups"
+amount = 64
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Congratulations! You've found 70 Exploration Markers! Let's see, I have your reward right here."
+
+[[weenie.emote.action]]
+type = "AwardLevelProportionalXP"
+order = 2
+extent = 1.0
+min_64 = 1
+max_64 = 186837005
+display = false
+percent = 0.2
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 3
+extent = 1.0
+message = "Found_80x"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "ExplorationMarkersGroups@80x"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "Found_SkyDiver"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "ExplorationMarkersFound@80-100"
+
+[[weenie.emote.action]]
+type = "SetQuestBitsOn"
+extent = 1.0
+message = "ExplorationMarkersGroups"
+amount = 128
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Congratulations! You've found 80 Exploration Markers! You've become quite the Master Explorer!  It's time to honor that accomplishment appropriately."
+
+[[weenie.emote.action]]
+type = "AwardLevelProportionalXP"
+order = 2
+extent = 1.0
+min_64 = 1
+max_64 = 186837005
+display = false
+percent = 0.2
+
+[[weenie.emote.action]]
+type = "AddCharacterTitle"
+order = 3
+extent = 1.0
+amount = 656
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 4
+extent = 1.0
+message = "You have earned the title, \"Master Explorer\"."
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 5
+extent = 1.0
+message = "Found_SkyDiver"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "ExplorationMarkersThemes@SkyDiver"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "Found_90x"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "ExplorationMarkersSkyDiverFound"
+
+[[weenie.emote.action]]
+type = "SetQuestBitsOn"
+extent = 1.0
+message = "ExplorationMarkersThemes"
+amount = 16
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Well done! You found all of the Sky Diver markers!"
+
+[[weenie.emote.action]]
+type = "AddCharacterTitle"
+order = 2
+extent = 1.0
+amount = 660
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 3
+extent = 1.0
+message = "You have earned the title, \"Sky Diver\"."
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 4
+extent = 1.0
+message = "Found_90x"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "ExplorationMarkersGroups@90x"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "Found_Daredevil"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "ExplorationMarkersFound@90-100"
+
+[[weenie.emote.action]]
+type = "SetQuestBitsOn"
+extent = 1.0
+message = "ExplorationMarkersGroups"
+amount = 256
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Congratulations! You've found 90 Exploration Markers! Let's see, I have your reward right here."
+
+[[weenie.emote.action]]
+type = "AwardLevelProportionalXP"
+order = 2
+extent = 1.0
+min_64 = 1
+max_64 = 186837005
+display = false
+percent = 0.2
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 3
+extent = 1.0
+message = "Found_Daredevil"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "ExplorationMarkersThemes@Daredevil"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "Found_100x"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "ExplorationMarkersDaredevilFound"
+
+[[weenie.emote.action]]
+type = "SetQuestBitsOn"
+extent = 1.0
+message = "ExplorationMarkersThemes"
+amount = 32
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Well done! You found all of the Daredevil markers!"
+
+[[weenie.emote.action]]
+type = "AddCharacterTitle"
+order = 2
+extent = 1.0
+amount = 659
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 3
+extent = 1.0
+message = "You have earned the title, \"Daredevil\"."
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 4
+extent = 1.0
+message = "Found_100x"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "ExplorationMarkersFound"
+
+[[weenie.emote.action]]
+type = "SetQuestBitsOn"
+extent = 1.0
+message = "ExplorationMarkersGroups"
+amount = 512
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Congratulations! You've found all 100 Exploration Markers! This calls for something special.."
+
+[[weenie.emote.action]]
+type = "WorldBroadcast"
+order = 3
+extent = 1.0
+message = "%tn has proven to be a true Master of Exploration, having found all 100 markers, hidden over, under and around Dereth! Let it be henseforth known that %tn is truly an Elite Explorer!"
+
+[[weenie.emote.action]]
+type = "AwardLevelProportionalXP"
+order = 4
+extent = 1.0
+min_64 = 1
+max_64 = 186837005
+display = false
+percent = 0.2
+
+[[weenie.emote.action]]
+type = "AddCharacterTitle"
+order = 5
+extent = 1.0
+amount = 657
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 6
+extent = 1.0
+message = "You have earned the title, \"Elite Explorer\"."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "ExplorationMarkersFound@1-9"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You have found a total of %tqc out of %tqm Exploration Markers."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "ExplorationMarkersFound@11-19"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You have found a total of %tqc out of %tqm Exploration Markers."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "ExplorationMarkersFound@21-29"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You have found a total of %tqc out of %tqm Exploration Markers."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "ExplorationMarkersFound@31-39"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You have found a total of %tqc out of %tqm Exploration Markers."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "ExplorationMarkersFound@41-49"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You have found a total of %tqc out of %tqm Exploration Markers."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "ExplorationMarkersFound@51-59"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You have found a total of %tqc out of %tqm Exploration Markers."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "ExplorationMarkersFound@61-69"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You have found a total of %tqc out of %tqm Exploration Markers."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "ExplorationMarkersFound@71-79"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You have found a total of %tqc out of %tqm Exploration Markers."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "ExplorationMarkersFound@81-89"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You have found a total of %tqc out of %tqm Exploration Markers."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "ExplorationMarkersFound@91-99"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You have found a total of %tqc out of %tqm Exploration Markers."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "ExplorationMarkersFound@1-99"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You have found a total of %tqc out of %tqm Exploration Markers."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "ExplorationMarkersGroups"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "ExplorationMarkersFound@1-100"
+min = 1
+max = 100
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "ExplorationMarkersFound@1-100"
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x1300008A
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Hello traveler, my name is Sean, I'm a member of the Explorers Society. I've spent years exploring the wonders of Dereth. There are many interesting corners of Dereth that sadly go unvisited, but that's why I'm here."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "In order to introduce others to the joy of exploration I've placed markers on, above and below Dereth. If you feel the urge to explore you may come across a few of these Exploration Markers like the one next to me here. Come see me when you've found at least 10 of them and I'll reward you."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+extent = 1.0
+message = "Go ahead and use this marker. I hope it will be the first of many you find while exploring the majesty of this world."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 4
+extent = 1.0
+message = "Over the past several months, I have been hiding more and more markers across this wondrous land. There are now a grand total of 100 markers hidden in the world, some of which are linked by theme. If you find all 100 markers, I may have something special for you."
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 5
+extent = 1.0
+message = "FoundSeantheSpeedy"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "ExplorationMarkersGroups@10x"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "ExplorationMarkersFound@10-100"
+min = 10
+max = 100
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "ExplorationMarkersFound@10-100"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "Found_MountainClimber"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "ExplorationMarkersThemes@MountainClimber"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "ExplorationMarkersMountainClimberFound"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "ExplorationMarkersMountainClimberFound"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "Found_20x"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "ExplorationMarkersGroups@20x"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "ExplorationMarkersFound@20-100"
+min = 20
+max = 100
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "ExplorationMarkersFound@20-100"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "Found_PartyGoer"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "ExplorationMarkersThemes@PartyGoer"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "ExplorationMarkersPartyGoerFound"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "ExplorationMarkersPartyGoerFound"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "Found_30x"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "ExplorationMarkersGroups@30x"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "ExplorationMarkersFound@30-100"
+min = 30
+max = 100
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "ExplorationMarkersFound@30-100"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "Found_40x"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "ExplorationMarkersGroups@40x"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "ExplorationMarkersFound@40-100"
+min = 40
+max = 100
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "ExplorationMarkersFound@40-100"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "Found_CraterCrasher"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "ExplorationMarkersThemes@CraterCrasher"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "ExplorationMarkersCraterCrasherFound"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "ExplorationMarkersCraterCrasherFound"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "Found_50x"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "ExplorationMarkersGroups@50x"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "ExplorationMarkersFound@50-100"
+min = 50
+max = 100
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "ExplorationMarkersFound@50-100"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "Found_60x"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "ExplorationMarkersGroups@60x"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "ExplorationMarkersFound@60-100"
+min = 60
+max = 100
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "ExplorationMarkersFound@60-100"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "Found_Spelunker"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "ExplorationMarkersThemes@Spelunker"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "ExplorationMarkersSpelunkerFound"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "ExplorationMarkersSpelunkerFound"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "Found_70x"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "ExplorationMarkersGroups@70x"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "ExplorationMarkersFound@70-100"
+min = 70
+max = 100
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "ExplorationMarkersFound@70-100"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "Found_80x"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "ExplorationMarkersGroups@80x"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "ExplorationMarkersFound@80-100"
+min = 80
+max = 100
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "ExplorationMarkersFound@80-100"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "Found_SkyDiver"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "ExplorationMarkersThemes@SkyDiver"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "ExplorationMarkersSkyDiverFound"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "ExplorationMarkersSkyDiverFound"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "Found_90x"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "ExplorationMarkersGroups@90x"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "ExplorationMarkersFound@90-100"
+min = 90
+max = 100
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "ExplorationMarkersFound@90-100"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "Found_Daredevil"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "ExplorationMarkersThemes@Daredevil"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "ExplorationMarkersDaredevilFound"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "ExplorationMarkersDaredevilFound"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "Found_100x"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "ExplorationMarkersGroups@100x"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "ExplorationMarkersFound"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "ExplorationMarkersFound"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "Found_CatchAll"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "ExplorationMarkersFound@1-9"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "ExplorationMarkersFound@11-19"
+min = 11
+max = 19
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "ExplorationMarkersFound@11-19"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "ExplorationMarkersFound@21-29"
+min = 21
+max = 29
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "ExplorationMarkersFound@21-29"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "ExplorationMarkersFound@31-39"
+min = 31
+max = 39
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "ExplorationMarkersFound@31-39"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "ExplorationMarkersFound@41-49"
+min = 41
+max = 49
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "ExplorationMarkersFound@41-49"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "ExplorationMarkersFound@51-59"
+min = 51
+max = 59
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "ExplorationMarkersFound@51-59"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "ExplorationMarkersFound@61-69"
+min = 61
+max = 69
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "ExplorationMarkersFound@61-69"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "ExplorationMarkersFound@71-79"
+min = 71
+max = 79
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "ExplorationMarkersFound@71-79"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "ExplorationMarkersFound@81-89"
+min = 81
+max = 89
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "ExplorationMarkersFound@81-89"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "ExplorationMarkersFound@91-99"
+min = 91
+max = 99
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "ExplorationMarkersFound@91-99"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You have found a total of %tqc out of %tqm Exploration Markers."
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "PackSpace"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You need at least 1 pack spot free to trade this token for the backpack."
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "Found_10x"
+
+[[weenie.emote.action]]
+type = "InqQuestBitsOn"
+extent = 1.0
+message = "ExplorationMarkersGroups@10x"
+amount = 1
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "Found_MountainClimber"
+
+[[weenie.emote.action]]
+type = "InqQuestBitsOn"
+extent = 1.0
+message = "ExplorationMarkersThemes@MountainClimber"
+amount = 1
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "Found_20x"
+
+[[weenie.emote.action]]
+type = "InqQuestBitsOn"
+extent = 1.0
+message = "ExplorationMarkersGroups@20x"
+amount = 2
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "Found_PartyGoer"
+
+[[weenie.emote.action]]
+type = "InqQuestBitsOn"
+extent = 1.0
+message = "ExplorationMarkersThemes@PartyGoer"
+amount = 2
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "Found_30x"
+
+[[weenie.emote.action]]
+type = "InqQuestBitsOn"
+extent = 1.0
+message = "ExplorationMarkersGroups@30x"
+amount = 4
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "Found_40x"
+
+[[weenie.emote.action]]
+type = "InqQuestBitsOn"
+extent = 1.0
+message = "ExplorationMarkersGroups@40x"
+amount = 8
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "Found_CraterCrasher"
+
+[[weenie.emote.action]]
+type = "InqQuestBitsOn"
+extent = 1.0
+message = "ExplorationMarkersThemes@CraterCrasher"
+amount = 4
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "Found_50x"
+
+[[weenie.emote.action]]
+type = "InqQuestBitsOn"
+extent = 1.0
+message = "ExplorationMarkersGroups@50x"
+amount = 16
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "Found_60x"
+
+[[weenie.emote.action]]
+type = "InqQuestBitsOn"
+extent = 1.0
+message = "ExplorationMarkersGroups@60x"
+amount = 32
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "Found_Spelunker"
+
+[[weenie.emote.action]]
+type = "InqQuestBitsOn"
+extent = 1.0
+message = "ExplorationMarkersThemes@Spelunker"
+amount = 8
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "Found_70x"
+
+[[weenie.emote.action]]
+type = "InqQuestBitsOn"
+extent = 1.0
+message = "ExplorationMarkersGroups@70x"
+amount = 64
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "Found_80x"
+
+[[weenie.emote.action]]
+type = "InqQuestBitsOn"
+extent = 1.0
+message = "ExplorationMarkersGroups@80x"
+amount = 128
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "Found_SkyDiver"
+
+[[weenie.emote.action]]
+type = "InqQuestBitsOn"
+extent = 1.0
+message = "ExplorationMarkersThemes@SkyDiver"
+amount = 16
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "Found_90x"
+
+[[weenie.emote.action]]
+type = "InqQuestBitsOn"
+extent = 1.0
+message = "ExplorationMarkersGroups@90x"
+amount = 256
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "Found_Daredevil"
+
+[[weenie.emote.action]]
+type = "InqQuestBitsOn"
+extent = 1.0
+message = "ExplorationMarkersThemes@Daredevil"
+amount = 32
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "Found_100x"
+
+[[weenie.emote.action]]
+type = "InqQuestBitsOn"
+extent = 1.0
+message = "ExplorationMarkersGroups@100x"
+amount = 512
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "Found_OddsAndEnds"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Let's see what you've found so far.."
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+order = 1
+extent = 1.0
+message = "ExplorationMarkersFound@1-9"
+min = 1
+max = 9
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "Found_CatchAll"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Let's see what you've found so far.."
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+order = 1
+extent = 1.0
+message = "ExplorationMarkersFound@1-99"
+min = 1
+max = 99
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 12309
+palette = 14
+shade = 0.7143
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 2590
+palette = 7
+shade = 0.5455
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 2598
+palette = 85
+shade = 0.6071
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 115
+palette = 6
+shade = 0.5

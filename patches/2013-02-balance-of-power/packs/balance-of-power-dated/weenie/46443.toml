@@ -1,0 +1,102 @@
+[[weenie]]
+class = 46443
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "set again as what its lists name comes" }
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 46447
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "HoshinoFortPart2"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "HoshinoFortPart2"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You must wait %tqt before completing this quest again."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "HoshinoFortPart2"
+
+[[weenie.emote.action]]
+type = "TakeItems"
+extent = 1.0
+destination_type = 0
+weenie_class_id = 46447
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 1
+extent = 1.0
+message = "HoshinoFortPart2"
+
+[[weenie.emote.action]]
+type = "Give"
+order = 2
+extent = 1.0
+destination_type = 0
+weenie_class_id = 46461
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "AwardNoShareXP"
+order = 3
+extent = 1.0
+amount_64 = 300000000
+hero_xp_64 = 0
+
+[[weenie.emote.action]]
+type = "AwardLuminance"
+order = 4
+extent = 1.0
+amount_64 = 12000
+
+[[weenie.emote.action]]
+type = "Give"
+order = 5
+extent = 1.0
+destination_type = 0
+weenie_class_id = 48746
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "AddCharacterTitle"
+order = 6
+extent = 1.0
+amount = 764
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 7
+extent = 1.0
+message = "You have earned the title of \"Vanquisher of the Titan\"."
+
+[[weenie.emote.action]]
+type = "Generate"
+order = 8
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "LocalSignal"
+order = 9
+extent = 1.0
+message = "StartScene"

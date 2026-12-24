@@ -1,0 +1,198 @@
+[[weenie]]
+class = 72230
+class_name = "ace72230-ladytairlamhoire"
+type = "Creature"
+last_modified = "2022-08-22 03:09:27"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "inferred: the one page of its name gives this patch" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 77
+PaletteTemplate = 61
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+Level = 300
+ResistItemAppraisal = 9999
+PhysicsState = 6292508
+RadarBlipColor = 8
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+
+[weenie.bool]
+Stuck = true
+Attackable = false
+
+[weenie.float]
+Shade = 1.0
+DefaultScale = 1.3
+UseRadius = 3.0
+Translucency = 0.4
+
+[weenie.string]
+Name = "Lady Tairla Mhoire"
+Template = "Shade of the Lady of House Mhoire"
+
+[weenie.did]
+Setup = 0x0200004E
+MotionTable = 0x09000001
+SoundTable = 0x200000B6
+PaletteBase = 0x0400007E
+Icon = 0x06003447
+PhysicsEffectTable = 0x340000AB
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 1.0
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "InqMyQuest"
+extent = 1.0
+message = "GYColoRewardGiverInProgress@Countdown"
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+order = 1
+extent = 1.0
+message = "GYColoRewardGiven@10-10"
+min = 10
+max = 10
+
+[[weenie.emote]]
+category = "Generation"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "LocalBroadcast"
+extent = 1.0
+message = "Her corrupted form destroyed, the spirit of Lady Tairla appears."
+
+[[weenie.emote.action]]
+type = "LocalBroadcast"
+order = 1
+extent = 1.0
+message = "Lady Tairla says, \"I can linger in this place for only a short time. Come speak gentlefolk.\""
+
+[[weenie.emote.action]]
+type = "StampMyQuest"
+order = 2
+extent = 1.0
+message = "GYColoRewardGiverInProgress"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "GYColoRewardGiven@10-10"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "I am sorry hero, but I have no more keys to give."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "LadyMhoireRewardWait"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "I am sorry hero, but I have no more keys to give."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "GYColoRewardGiverInProgress@Countdown"
+
+[[weenie.emote.action]]
+type = "LocalSignal"
+extent = 1.0
+message = "SpawnRemains"
+
+[[weenie.emote.action]]
+type = "StopEvent"
+order = 1
+extent = 1.0
+message = "LadyMhoireWin"
+
+[[weenie.emote.action]]
+type = "DeleteSelf"
+order = 2
+extent = 1.0
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "GYColoRewardGiven@10-10"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "LadyMhoireRewardWait"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "LadyMhoireRewardWait"
+
+[[weenie.emote.action]]
+type = "StampMyQuest"
+extent = 1.0
+message = "GYColoRewardGiven"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 1
+extent = 1.0
+message = "LadyMhoireRewardWait"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "The endless dance of madness caused by this... corruption had ended, at least for a time."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+extent = 1.0
+message = "I can not thank those who have given me this peace enough, however brief. Take my key and seek my hidden vault. The treasures there are yours."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 4
+extent = 1.0
+destination_type = 0
+weenie_class_id = 35403
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 5
+extent = 1.0
+message = "I thank you for your grace and bravery."
+
+[[weenie.emote.action]]
+type = "AddCharacterTitle"
+order = 6
+extent = 1.0
+amount = 505
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 7
+extent = 1.0
+message = "Lady Tairla Mhoire bestows to you the title \"Lady Tairla's Champion.\""

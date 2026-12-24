@@ -1,0 +1,127 @@
+[[weenie]]
+class = 51753
+class_name = "ace51753-rynthidravager"
+type = "Creature"
+last_modified = "2024-07-15 02:34:18"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/Emotions_Unbound)" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 19
+PaletteTemplate = 39
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 1
+Level = 500
+TargetingTactic = 3
+PhysicsState = 4195336
+ShowableOnRadar = 2
+XpOverride = 50000000
+LuminanceAward = 1000
+
+[weenie.bool]
+Stuck = true
+AiUsesMana = false
+IgnoreCollisions = false
+ReportCollisions = true
+Ethereal = false
+GravityStatus = true
+Attackable = true
+
+[weenie.float]
+HeartbeatInterval = 5.0
+HeartbeatTimestamp = 0.0
+HealthRate = 0.6
+StaminaRate = 0.5
+ManaRate = 2.0
+Shade = 0.667
+ArmorModVsSlash = 0.9
+ArmorModVsPierce = 1.0
+ArmorModVsBludgeon = 1.0
+ArmorModVsCold = 1.0
+ArmorModVsFire = 0.9
+ArmorModVsAcid = 0.9
+ArmorModVsElectric = 1.0
+VisualAwarenessRange = 18.0
+PowerupTime = 1.0
+ChargeSpeed = 1.0
+ResistSlash = 0.7
+ResistPierce = 0.6
+ResistBludgeon = 0.6
+ResistFire = 0.7
+ResistCold = 0.4
+ResistAcid = 0.7
+ResistElectric = 0.4
+AiUseMagicDelay = 3.0
+ObviousRadarRange = 10.0
+AiAcquireHealth = 2.0
+ResistHealthDrain = 1.0
+
+[weenie.string]
+Name = "Rynthid Ravager"
+KillQuest = "KillTaskRynthidRares0813"
+
+[weenie.did]
+Setup = 0x02001BCD
+MotionTable = 0x0900021F
+SoundTable = 0x20000012
+CombatTable = 0x3000000D
+PaletteBase = 0x040009B2
+ClothingBase = 0x10000854
+Icon = 0x06001227
+PhysicsEffectTable = 0x34000029
+DeathTreasureType = 0x0000083E
+
+[weenie.attribute]
+Strength = { init_level = 440 }
+Endurance = { init_level = 480 }
+Quickness = { init_level = 340 }
+Coordination = { init_level = 340 }
+Focus = { init_level = 480 }
+Self = { init_level = 480 }
+
+[weenie.vital]
+MaxHealth = { init_level = 99760, current_level = 100000 }
+MaxStamina = { init_level = 9020, current_level = 9500 }
+MaxMana = { init_level = 4040, current_level = 4520 }
+
+[weenie.skill]
+MeleeDefense = { sac = 2, init_level = 540 }
+MissileDefense = { sac = 2, init_level = 560 }
+MagicDefense = { sac = 2, init_level = 340 }
+CreatureEnchantment = { sac = 2, init_level = 250 }
+LifeMagic = { sac = 2, init_level = 250 }
+WarMagic = { sac = 2, init_level = 250 }
+VoidMagic = { sac = 2, init_level = 250 }
+LightWeapons = { sac = 2, init_level = 560 }
+
+[weenie.body_part]
+Head = { d_type = 64, base_armor = 500, armor_vs_slash = 450, armor_vs_pierce = 500, armor_vs_bludgeon = 500, armor_vs_cold = 500, armor_vs_fire = 450, armor_vs_acid = 450, armor_vs_electric = 500, bh = 1, hlf = 0.33, hrf = 0.33, hlb = 0.33, hrb = 0.33 }
+Chest = { d_type = 64, base_armor = 500, armor_vs_slash = 450, armor_vs_pierce = 500, armor_vs_bludgeon = 500, armor_vs_cold = 500, armor_vs_fire = 450, armor_vs_acid = 450, armor_vs_electric = 500, bh = 2, hlf = 0.44, mlf = 0.17, hrf = 0.44, mrf = 0.17, hlb = 0.44, mlb = 0.17, hrb = 0.44, mrb = 0.17 }
+Abdomen = { d_type = 64, base_armor = 500, armor_vs_slash = 450, armor_vs_pierce = 500, armor_vs_bludgeon = 500, armor_vs_cold = 500, armor_vs_fire = 450, armor_vs_acid = 450, armor_vs_electric = 500, bh = 3, mlf = 0.17, mrf = 0.17, mlb = 0.17, mrb = 0.17 }
+UpperArm = { d_type = 64, base_armor = 500, armor_vs_slash = 450, armor_vs_pierce = 500, armor_vs_bludgeon = 500, armor_vs_cold = 500, armor_vs_fire = 450, armor_vs_acid = 450, armor_vs_electric = 500, bh = 1, hlf = 0.23, mlf = 0.03, hrf = 0.23, mrf = 0.03, hlb = 0.23, mlb = 0.03, hrb = 0.23, mrb = 0.03 }
+LowerArm = { d_type = 64, base_armor = 500, armor_vs_slash = 450, armor_vs_pierce = 500, armor_vs_bludgeon = 500, armor_vs_cold = 500, armor_vs_fire = 450, armor_vs_acid = 450, armor_vs_electric = 500, bh = 2, mlf = 0.3, mrf = 0.3, mlb = 0.3, mrb = 0.3 }
+Hand = { d_type = 64, d_val = 240, d_var = 0.5, base_armor = 500, armor_vs_slash = 450, armor_vs_pierce = 500, armor_vs_bludgeon = 500, armor_vs_cold = 500, armor_vs_fire = 450, armor_vs_acid = 450, armor_vs_electric = 500, bh = 2, mlf = 0.12, mrf = 0.12, mlb = 0.12, mrb = 0.12 }
+UpperLeg = { d_type = 64, base_armor = 500, armor_vs_slash = 450, armor_vs_pierce = 500, armor_vs_bludgeon = 500, armor_vs_cold = 500, armor_vs_fire = 450, armor_vs_acid = 450, armor_vs_electric = 500, bh = 3, mlf = 0.13, llf = 0.18, mrf = 0.13, lrf = 0.18, mlb = 0.13, llb = 0.18, mrb = 0.13, lrb = 0.18 }
+LowerLeg = { d_type = 64, base_armor = 500, armor_vs_slash = 450, armor_vs_pierce = 500, armor_vs_bludgeon = 500, armor_vs_cold = 500, armor_vs_fire = 450, armor_vs_acid = 450, armor_vs_electric = 500, bh = 3, llf = 0.6, lrf = 0.6, llb = 0.6, lrb = 0.6 }
+Foot = { d_type = 64, d_val = 240, d_var = 0.5, base_armor = 500, armor_vs_slash = 450, armor_vs_pierce = 500, armor_vs_bludgeon = 500, armor_vs_cold = 500, armor_vs_fire = 450, armor_vs_acid = 450, armor_vs_electric = 500, bh = 3, llf = 0.22, lrf = 0.22, llb = 0.22, lrb = 0.22 }
+
+[weenie.spell_book]
+2992 = 2.08
+3941 = 2.13
+3989 = 2.15
+4292 = 2.118
+4312 = 2.133
+4483 = 2.154
+4633 = 2.182
+4643 = 2.222
+
+[[weenie.create_list]]
+destination_type = 8
+weenie_class_id = 51857
+stack_size = 1
+shade = 0.05
+
+[[weenie.create_list]]
+destination_type = 9
+shade = 0.95

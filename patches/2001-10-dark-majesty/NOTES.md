@@ -9,3 +9,31 @@ The patch notes themselves are the original game's text, so they are linked here
 
 - [The wiki's page for Dark Majesty](https://wiki.dereth.network/wiki/Dark_Majesty_(expansion))
 - [Announcements](https://wiki.dereth.network/wiki/Announcements_-_2001/10_-_Dark_Majesty_(expansion))
+
+## Two settlements' rooms
+
+The expansion's disc has other rooms in two housing settlements (A3BB and C0DD) than every file from January 15, 2002 on. The
+rows are for the later rooms, so this month and November take both landblocks from that file.
+
+## Marae Lassel's land
+
+The expansion's disc is of September 12, 2001, six weeks before the island opened. The pages of the
+[Olthoi Dam Structure](https://wiki.dereth.network/wiki/Olthoi_Dam_Structure), its Rusty Chest and Hea Arantah have them there from
+this month, on ground that only the file of January 15, 2002 has. So this month and November take the island's 105 changed
+landblocks from that file.
+
+## Marae Lassel around the plateau
+
+No source has the spots where the island's creatures lived outside the plateau before June 2004, only the lists of what
+lived on the beach, in the forest, in the marsh and in the north. Until June 2004 they stand on that month's 1,819
+spots, in the pack `dark-majesty-marae-lassel`, and the list for each spot is inferred:
+
+- north of the plateau: the north lists, the stronger one on June 2004's high spots;
+- within 48 meters of the sea: the beach lists;
+- the rest of June 2004's marsh spots, and its newbie spots on mud: the marsh lists;
+- everywhere else: the forest lists.
+
+June 2004's mid spots have the stronger list of each pair and its low and newbie spots the weaker. The island may have
+had fewer spots than this. A ninth list, for an "impossible island", isn't used, since no spot is plainly on one.
+
+[Hea Tuperea](https://wiki.dereth.network/wiki/Hunt_for_Hea_Tuperea) and his pack come with the lists.

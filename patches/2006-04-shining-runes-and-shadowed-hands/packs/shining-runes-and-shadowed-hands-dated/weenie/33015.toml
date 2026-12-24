@@ -1,0 +1,384 @@
+[[weenie]]
+class = 33015
+class_name = "ace33015-meeranadurenari"
+type = "Creature"
+last_modified = "2023-09-08 17:32:38"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/Shining_Runes_and_Shadowed_Hands)" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 31
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+Level = 100
+PhysicsState = 6292504
+RadarBlipColor = 8
+Gender = 2
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+HeritageGroup = 4
+
+[weenie.bool]
+Stuck = true
+AllowGive = true
+Attackable = false
+
+[weenie.float]
+HeartbeatInterval = 5.0
+HeartbeatTimestamp = 0.0
+HealthRate = 0.16
+StaminaRate = 5.0
+ManaRate = 1.0
+ResetInterval = 300.0
+ArmorModVsSlash = 0.9
+ArmorModVsPierce = 1.0
+ArmorModVsBludgeon = 1.1
+ArmorModVsCold = 0.4
+ArmorModVsFire = 0.4
+ArmorModVsAcid = 1.0
+ArmorModVsElectric = 0.6
+UseRadius = 3.0
+ResistSlash = 1.0
+ResistPierce = 1.0
+ResistBludgeon = 1.0
+ResistFire = 1.0
+ResistCold = 1.0
+ResistAcid = 1.0
+ResistElectric = 1.0
+ResistHealthBoost = 1.0
+ResistStaminaDrain = 1.0
+ResistStaminaBoost = 1.0
+ResistManaDrain = 1.0
+ResistManaBoost = 1.0
+ObviousRadarRange = 10.0
+ResistHealthDrain = 1.0
+
+[weenie.string]
+Name = "Meerana du Renari"
+Template = "Chapterhouse Chamberlain"
+
+[weenie.did]
+Setup = 0x0200004E
+MotionTable = 0x09000001
+SoundTable = 0x20000002
+Icon = 0x06000FF1
+
+[weenie.attribute]
+Strength = { init_level = 260 }
+Endurance = { init_level = 250 }
+Quickness = { init_level = 260 }
+Coordination = { init_level = 320 }
+Focus = { init_level = 210 }
+Self = { init_level = 200 }
+
+[weenie.vital]
+MaxHealth = { current_level = 125 }
+MaxStamina = { current_level = 250 }
+MaxMana = { current_level = 200 }
+
+[weenie.skill]
+MeleeDefense = { sac = 2, init_level = 2 }
+MissileDefense = { sac = 2, init_level = 2 }
+UnarmedCombat = { sac = 2, init_level = 2 }
+
+[weenie.body_part]
+Head = { d_type = 4, bh = 1, hlf = 0.33, hrf = 0.33, hlb = 0.33, hrb = 0.33 }
+Chest = { d_type = 4, bh = 2, hlf = 0.44, mlf = 0.17, hrf = 0.44, mrf = 0.17, hlb = 0.44, mlb = 0.17, hrb = 0.44, mrb = 0.17 }
+Abdomen = { d_type = 4, bh = 3, mlf = 0.17, mrf = 0.17, mlb = 0.17, mrb = 0.17 }
+UpperArm = { d_type = 4, bh = 1, hlf = 0.23, mlf = 0.03, hrf = 0.23, mrf = 0.03, hlb = 0.23, mlb = 0.03, hrb = 0.23, mrb = 0.03 }
+LowerArm = { d_type = 4, bh = 2, mlf = 0.3, mrf = 0.3, mlb = 0.3, mrb = 0.3 }
+Hand = { d_type = 4, d_val = 2, d_var = 0.75, bh = 2, mlf = 0.2, mrf = 0.2, mlb = 0.2, mrb = 0.2 }
+UpperLeg = { d_type = 4, bh = 3, mlf = 0.13, llf = 0.18, mrf = 0.13, lrf = 0.18, mlb = 0.13, llb = 0.18, mrb = 0.13, lrb = 0.18 }
+LowerLeg = { d_type = 4, bh = 3, llf = 0.6, lrf = 0.6, llb = 0.6, lrb = 0.6 }
+Foot = { d_type = 4, d_val = 2, d_var = 0.75, bh = 3, llf = 0.22, lrf = 0.22, llb = 0.22, lrb = 0.22 }
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 25641
+palette = 85
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 25651
+palette = 85
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 25642
+palette = 93
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 25645
+palette = 93
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 32687
+palette = 1
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.08
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Say"
+extent = 20.0
+message = "Dirty deeds, dirty hands..."
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 1
+extent = 1.0
+message = "PlayerReceivedRossuMortaToken"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "PlayerReceivedRossuMortaToken"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You have earned a high honor, to be granted a Silveran Weapon from the King's own armory. Wield it well."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "PlayerReceivedRossuMortaToken@2"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "How did you get this?"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "PlayerReceivedRossuMortaToken@3"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "How did you get this?"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "PlayerReceivedRossuMortaToken@4"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "How did you get this?"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "PlayerReceivedRossuMortaToken@5"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "How did you get this?"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "PlayerReceivedRossuMortaToken@6"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "How did you get this?"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "PlayerReceivedRossuMortaToken@7"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "How did you get this?"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "PlayerReceivedRossuMortaToken@8"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "How did you get this?"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "PlayerReceivedRossuMortaToken@9"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "How did you get this?"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "PlayerReceivedRossuMortaToken@10"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "How did you get this?"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "PlayerReceivedRossuMortaToken@11"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "How did you get this?"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "PlayerReceivedRossuMortaToken@12"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "How did you get this?"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "PlayerReceivedRossuMortaToken"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Well met, friend. I welcome you to the Chapterhouse of the Ordina Rossu Morta. I am glad to count you as a true ally against the Bloodless Queen's dogs. I have no urgent business for you now, but I may in the future."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "PlayerReceivedRossuMortaToken@2"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "RossuMortaToken"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "PlayerReceivedRossuMortaToken@3"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "RossuMortaToken"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "PlayerReceivedRossuMortaToken@4"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "RossuMortaToken"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "PlayerReceivedRossuMortaToken@5"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "RossuMortaToken"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "PlayerReceivedRossuMortaToken@6"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "RossuMortaToken"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "PlayerReceivedRossuMortaToken@7"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "RossuMortaToken"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "PlayerReceivedRossuMortaToken@8"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "RossuMortaToken"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "PlayerReceivedRossuMortaToken@9"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "RossuMortaToken"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "PlayerReceivedRossuMortaToken@10"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "RossuMortaToken"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "PlayerReceivedRossuMortaToken@11"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "RossuMortaToken"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "PlayerReceivedRossuMortaToken@12"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "RossuMortaToken"

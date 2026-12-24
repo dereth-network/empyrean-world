@@ -1,0 +1,57 @@
+[[weenie]]
+class = 38038
+class_name = "ace38038-corpseofelitezharalimagent"
+type = "Creature"
+last_modified = "2022-01-20 04:53:49"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "by id: class id between classes named in 2008-06-dispatch" }
+
+[weenie.int]
+ItemType = 16
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+PhysicsState = 6292492
+RadarBlipColor = 8
+ShowableOnRadar = 4
+Lifespan = 300
+
+[weenie.bool]
+Stuck = true
+Attackable = false
+AiImmobile = true
+DontTurnOrMoveWhenGiving = true
+NpcLooksLikeObject = true
+
+[weenie.float]
+UseRadius = 2.0
+
+[weenie.string]
+Name = "Corpse of Elite Zharalim Agent"
+LongDesc = "This item expires in 5 minutes. Killed by adventurers."
+
+[weenie.did]
+Setup = 0x02000001
+MotionTable = 0x090001A0
+SoundTable = 0x20000001
+PaletteBase = 0x0400007E
+Icon = 0x06001070
+PhysicsEffectTable = 0x34000025
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 12192
+shade = 1.0
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 12193
+palette = 11
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You search the body again, but you find nothing new."

@@ -1,0 +1,63 @@
+[[weenie]]
+class = 51341
+class_name = "ace51341-frozenfortresslaboratoryattunementshardlevel180"
+type = "Gem"
+last_modified = "2022-12-28 05:57:21"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "inferred: its dungeon opens this month by its page (https://wiki.dereth.network/wiki/Frozen_Fortress_Laboratory_Quest)" }
+
+[weenie.int]
+ItemType = 2048
+EncumbranceVal = 0
+MaxStackSize = 1
+StackSize = 1
+StackUnitEncumbrance = 0
+StackUnitValue = 0
+ItemUseable = 8
+Value = 0
+ActivationResponse = 2048
+PhysicsState = 1044
+TargetType = 16
+SharedCooldown = 100
+UseCreatesContractId = 296
+
+[weenie.bool]
+Stuck = false
+IgnoreCollisions = true
+Ethereal = true
+GravityStatus = true
+Attackable = true
+Inscribable = true
+IsSellable = false
+
+[weenie.float]
+CooldownDuration = 2.0
+
+[weenie.string]
+Name = "Frozen Fortress Laboratory Attunement Shard (Level 180+)"
+LongDesc = "A small bloodstone shard attuned to the Frozen Fortress Laboratory Portal. (Recommended Levels 180+)"
+
+[weenie.did]
+Setup = 0x02001A4F
+SoundTable = 0x20000014
+Icon = 0x06006E2B
+PhysicsEffectTable = 0x3400002B
+
+[[weenie.emote]]
+category = "Activation"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "AddContract"
+extent = 1.0
+stat = 296
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 1
+extent = 1.0
+message = "FrozenFortressLabAccess_0513"
+
+[[weenie.emote.action]]
+type = "DeleteSelf"
+order = 2
+extent = 1.0

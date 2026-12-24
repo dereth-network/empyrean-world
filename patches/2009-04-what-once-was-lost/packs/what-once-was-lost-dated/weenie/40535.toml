@@ -1,0 +1,141 @@
+[[weenie]]
+class = 40535
+class_name = "ace40535-eldrytchwebbuffingarray"
+type = "Creature"
+last_modified = "2021-11-01 00:00:00"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "by id: class id between classes named in 2009-04-what-once-was-lost" }
+
+[weenie.int]
+ItemType = 16
+PaletteTemplate = 39
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+PhysicsState = 6292504
+RadarBlipColor = 8
+ShowableOnRadar = 4
+
+[weenie.bool]
+Stuck = true
+Attackable = false
+NoCorpse = true
+NeverFailCasting = true
+AiImmobile = true
+DontTurnOrMoveWhenGiving = true
+NpcLooksLikeObject = true
+
+[weenie.float]
+DefaultScale = 1.5
+UseRadius = 5.0
+
+[weenie.string]
+Name = "Eldrytch Web Buffing Array"
+ShortDesc = "A small Crystal Array, designed to strengthen the defenses of those within the Society of the Eldrytch Web that use it."
+
+[weenie.did]
+Setup = 0x020008FA
+MotionTable = 0x09000099
+SoundTable = 0x20000059
+PaletteBase = 0x04000BEF
+ClothingBase = 0x10000193
+Icon = 0x06001B4B
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "KeepBuffingArrayWait"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "KeepBuffingArrayWait"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You must wait another %tqt before you can this array again."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "KeepBuffingArrayWait"
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+extent = 1.0
+message = "Faction1Bits_2-2"
+min = 2
+max = 2
+stat = 281
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "Faction1Bits_2-2"
+
+[[weenie.emote.action]]
+type = "CastSpell"
+extent = 1.0
+spell_id = 4290
+
+[[weenie.emote.action]]
+type = "CastSpell"
+order = 1
+extent = 1.0
+spell_id = 4459
+
+[[weenie.emote.action]]
+type = "CastSpell"
+order = 2
+extent = 1.0
+spell_id = 4469
+
+[[weenie.emote.action]]
+type = "CastSpell"
+order = 3
+extent = 1.0
+spell_id = 4467
+
+[[weenie.emote.action]]
+type = "CastSpell"
+order = 4
+extent = 1.0
+spell_id = 4465
+
+[[weenie.emote.action]]
+type = "CastSpell"
+order = 5
+extent = 1.0
+spell_id = 4461
+
+[[weenie.emote.action]]
+type = "CastSpell"
+order = 6
+extent = 1.0
+spell_id = 4463
+
+[[weenie.emote.action]]
+type = "CastSpell"
+order = 7
+extent = 1.0
+spell_id = 4471
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 8
+extent = 1.0
+message = "KeepBuffingArrayWait"
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "Faction1Bits_2-2"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You must be a member of the Society of Eldrytch Web to use this array."

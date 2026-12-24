@@ -1,0 +1,638 @@
+[[weenie]]
+class = 46356
+class_name = "ace46356-popkinofthegate"
+type = "Creature"
+last_modified = "2024-01-20 19:21:17"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/Soulless_Sisters); rewards as its month had them, inferred from the quest pages" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 101
+PaletteTemplate = 14
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+Level = 275
+PhysicsState = 6292504
+RadarBlipColor = 8
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+
+[weenie.bool]
+Stuck = true
+AllowGive = true
+Attackable = false
+AiImmobile = true
+
+[weenie.float]
+HeartbeatInterval = 5.0
+HeartbeatTimestamp = 0.0
+HealthRate = 0.16
+StaminaRate = 5.0
+ManaRate = 1.0
+ResetInterval = 300.0
+Shade = 0.0
+ArmorModVsSlash = 0.9
+ArmorModVsPierce = 1.0
+ArmorModVsBludgeon = 1.1
+ArmorModVsCold = 0.4
+ArmorModVsFire = 0.4
+ArmorModVsAcid = 1.0
+ArmorModVsElectric = 0.6
+UseRadius = 3.0
+ResistSlash = 1.0
+ResistPierce = 1.0
+ResistBludgeon = 1.0
+ResistFire = 1.0
+ResistCold = 1.0
+ResistAcid = 1.0
+ResistElectric = 1.0
+ResistHealthBoost = 1.0
+ResistStaminaDrain = 1.0
+ResistStaminaBoost = 1.0
+ResistManaDrain = 1.0
+ResistManaBoost = 1.0
+ObviousRadarRange = 10.0
+ResistHealthDrain = 1.0
+
+[weenie.string]
+Name = "Popkin of the Gate"
+Template = "Researcher"
+
+[weenie.did]
+Setup = 0x02001AA4
+MotionTable = 0x09000001
+SoundTable = 0x20000015
+PaletteBase = 0x0400007E
+ClothingBase = 0x100007D0
+Icon = 0x06001B42
+PhysicsEffectTable = 0x34000004
+
+[weenie.attribute]
+Strength = { init_level = 200 }
+Endurance = { init_level = 260 }
+Quickness = { init_level = 290 }
+Coordination = { init_level = 200 }
+Focus = { init_level = 290 }
+Self = { init_level = 290 }
+
+[weenie.vital]
+MaxHealth = { init_level = 196, current_level = 326 }
+MaxStamina = { init_level = 196, current_level = 456 }
+MaxMana = { init_level = 196, current_level = 486 }
+
+[weenie.skill]
+MeleeDefense = { sac = 2, init_level = 2 }
+MissileDefense = { sac = 2, init_level = 2 }
+LightWeapons = { sac = 2, init_level = 2 }
+
+[weenie.body_part]
+Head = { d_type = 4, bh = 1, hlf = 0.33, hrf = 0.33, hlb = 0.33, hrb = 0.33 }
+Chest = { d_type = 4, bh = 2, hlf = 0.44, mlf = 0.17, hrf = 0.44, mrf = 0.17, hlb = 0.44, mlb = 0.17, hrb = 0.44, mrb = 0.17 }
+Abdomen = { d_type = 4, bh = 3, mlf = 0.17, mrf = 0.17, mlb = 0.17, mrb = 0.17 }
+UpperArm = { d_type = 4, bh = 1, hlf = 0.23, mlf = 0.03, hrf = 0.23, mrf = 0.03, hlb = 0.23, mlb = 0.03, hrb = 0.23, mrb = 0.03 }
+LowerArm = { d_type = 4, bh = 2, mlf = 0.3, mrf = 0.3, mlb = 0.3, mrb = 0.3 }
+Hand = { d_type = 4, d_val = 2, d_var = 0.75, bh = 2, mlf = 0.2, mrf = 0.2, mlb = 0.2, mrb = 0.2 }
+UpperLeg = { d_type = 4, bh = 3, mlf = 0.13, llf = 0.18, mrf = 0.13, lrf = 0.18, mlb = 0.13, llb = 0.18, mrb = 0.13, lrb = 0.18 }
+LowerLeg = { d_type = 4, bh = 3, llf = 0.6, lrf = 0.6, llb = 0.6, lrb = 0.6 }
+Foot = { d_type = 4, d_val = 2, d_var = 0.75, bh = 3, llf = 0.22, lrf = 0.22, llb = 0.22, lrb = 0.22 }
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 46346
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "I may be a researcher, but I'm not an expert in ancient Falatacot texts. Find a translator for this, and we'll see if it's useful."
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 46360
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 1
+extent = 1.0
+message = "LostLorePageCompleted_0712@2"
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 46361
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 1
+extent = 1.0
+message = "LostLorePageCompleted_0712@3"
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 46362
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 1
+extent = 1.0
+message = "LostLorePageCompleted_0712@4"
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 87467
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 1
+extent = 1.0
+message = "LostLorePageCompleted_0712@5"
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 87468
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 1
+extent = 1.0
+message = "LostLorePageCompleted_0712@6"
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.085
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000051
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.1
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000052
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.15
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000053
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+order = 1
+extent = 1.0
+message = "Level_150-999"
+min = 150
+max = 999
+stat = 25
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "LostLorePageCompleted_0712"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Please return to me later. I may need more assistance."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "LostLoreStarted_0712"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Remember, the portal we found is east of Sanctuary, on the Vesayen Isles."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "LostLorePageCompleted_0712@2"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Please return to me later. I may need more assistance."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "LostLorePageCompleted_0712@3"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Please return to me later. I may need more assistance."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "LostLorePageCompleted_0712@4"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Please return to me later. I may need more assistance."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "LostLorePageCompleted_0712@5"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Please return to me later. I may need more assistance."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "LostLorePageCompleted_0712@6"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Please return to me later. I may need more assistance."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "LostLorePageCompleted_0712"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "LostLoreStarted_0712"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "LostLoreStarted_0712"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Greetings!"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "I wonder if you'd be interested in helping me."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "I've been assisting the ladies here with their research. While they focus on the rituals, I've been digging into the history behind them."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+delay = 1.0
+extent = 1.0
+message = "I believe I've located a location that could be beneficial to this research. Alas, it's no place for an A'nekshay like me, so I'm looking to hire a few strong adventurers to help me out."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 4
+delay = 1.0
+extent = 1.0
+message = "I managed to uncover a portal to the east of the Cathedral of Ithaenc, which a lot of people seem to refer to as 'Sanctuary'."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 5
+delay = 1.0
+extent = 1.0
+message = "If you could go there and recover any full pieces of lore, something big enough to translate, I'd be eternally grateful."
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 6
+extent = 1.0
+message = "LostLoreStarted_0712"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "LostLorePageCompleted_0712@2"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Beautiful!"
+
+[[weenie.emote.action]]
+type = "TakeItems"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 46360
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 2
+extent = 1.0
+message = "Reward"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "LostLorePageCompleted_0712@3"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Beautiful!"
+
+[[weenie.emote.action]]
+type = "TakeItems"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 46361
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 2
+extent = 1.0
+message = "Reward"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "LostLorePageCompleted_0712@4"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Beautiful!"
+
+[[weenie.emote.action]]
+type = "TakeItems"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 46362
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 2
+extent = 1.0
+message = "Reward"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "LostLorePageCompleted_0712@5"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Beautiful!"
+
+[[weenie.emote.action]]
+type = "TakeItems"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 87467
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 2
+extent = 1.0
+message = "Reward"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "LostLorePageCompleted_0712@6"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Beautiful!"
+
+[[weenie.emote.action]]
+type = "TakeItems"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 87468
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 2
+extent = 1.0
+message = "Reward"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "LegendaryQuestsB"
+
+[[weenie.emote.action]]
+type = "SetQuestBitsOn"
+extent = 1.0
+message = "LegendaryQuestsB"
+amount = 32
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 1
+extent = 1.0
+message = "LegendaryQuestCounter_0913"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "Level_150-999"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "LostLorePageCompleted_0712"
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "Level_150-999"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "I'm sorry, but the help I need would take one more experienced than yourself.  Come back when you've gained in experience."
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "Reward"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "This is exactly what I was looking for!"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "It's clearly only a small part of a larger story, but if I can assemble enough parts, I may be able to piece the whole thing together."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "I hope this'll do for compensation for your skills and time.  If you're interested, I'll be able to reward you for your assistance again in a day."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+delay = 1.0
+extent = 1.0
+message = "Also, one of my researchers, a female A'nekshay named Shah-hi, is camped out next to a dig site in the Vesayen Isles, at 77.7S, 97.0E.  She's sent me some disturbing reports of issues at her dig site, and I'm sure she'd appreciate the help."
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 4
+extent = 1.0
+message = "LostLorePageCompleted_0712"
+
+[[weenie.emote.action]]
+type = "AwardNoShareXP"
+order = 5
+extent = 1.0
+amount_64 = 190000000
+hero_xp_64 = 0
+
+[[weenie.emote.action]]
+type = "AwardLuminance"
+order = 6
+extent = 1.0
+amount_64 = 20000
+
+[[weenie.emote.action]]
+type = "Give"
+order = 7
+extent = 1.0
+destination_type = 0
+weenie_class_id = 38456
+stack_size = 1
+
+[[weenie.emote.action]]
+type = "Give"
+order = 8
+extent = 1.0
+destination_type = 0
+weenie_class_id = 20630
+stack_size = 6
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 9
+delay = 1.0
+extent = 1.0
+message = "And now, to send you to a place prepared for you to use that key..."
+
+[[weenie.emote.action]]
+type = "TeleportTarget"
+order = 10
+extent = 1.0
+obj_cell_id = 0x654C068A
+origin_x = 112.337
+origin_y = -176.554
+origin_z = 0.005
+angles_w = 0.917966
+angles_x = 0.0
+angles_y = 0.0
+angles_z = -0.39666
+
+[[weenie.emote.action]]
+type = "InqQuestBitsOn"
+order = 11
+extent = 1.0
+message = "LegendaryQuestsB"
+amount = 32

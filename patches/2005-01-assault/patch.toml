@@ -2,5 +2,32 @@ id = "2005-01-assault"
 title = "Assault"
 date = "2005-01-12"
 after = "2004-12-the-calm"
-packs = ["assault-dated"]
+packs = [
+  "assault-dated",
+  "assault-recipes",
+  "assault-links",
+  "assault-placed",
+  "assault-placed-by-land",
+  "assault-rumors",
+  "assault-timers",
+  "assault-updates",
+  "assault-lists",
+  "assault-answers",
+  "assault-limits",
+]
 status = "unwritten"
+
+[[override]]
+pack = "assault-placed"
+over = "assault-links"
+items = ["spawn 0x700100DD", "spawn 0x71D13004", "spawn 0x764D5020", "spawn 0x777DAFFF"]
+
+[[override]]
+pack = "assault-placed-by-land"
+over = "assault-links"
+items = ["spawn 0x764D5020"]
+
+[[override]]
+pack = "assault-placed-by-land"
+over = "assault-placed"
+items = ["spawn 0x70B70017", "spawn 0x764D5020"]

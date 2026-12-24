@@ -1,0 +1,376 @@
+[[weenie]]
+class = 47052
+class_name = "ace47052-fahneph"
+type = "Creature"
+last_modified = "2022-08-22 03:09:27"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/The_Reaping)" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 101
+PaletteTemplate = 9
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+Level = 250
+PhysicsState = 6292504
+RadarBlipColor = 8
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+
+[weenie.bool]
+Stuck = true
+AllowGive = true
+Attackable = false
+
+[weenie.float]
+HeartbeatInterval = 5.0
+HeartbeatTimestamp = 0.0
+HealthRate = 0.16
+StaminaRate = 5.0
+ManaRate = 1.0
+Shade = 0.74
+ArmorModVsSlash = 0.9
+ArmorModVsPierce = 1.0
+ArmorModVsBludgeon = 1.1
+ArmorModVsCold = 0.4
+ArmorModVsFire = 0.4
+ArmorModVsAcid = 1.0
+ArmorModVsElectric = 0.6
+UseRadius = 3.0
+ResistSlash = 1.0
+ResistPierce = 1.0
+ResistBludgeon = 1.0
+ResistFire = 1.0
+ResistCold = 1.0
+ResistAcid = 1.0
+ResistElectric = 1.0
+ResistHealthBoost = 1.0
+ResistStaminaDrain = 1.0
+ResistStaminaBoost = 1.0
+ResistManaDrain = 1.0
+ResistManaBoost = 1.0
+ObviousRadarRange = 10.0
+ResistHealthDrain = 1.0
+
+[weenie.string]
+Name = "Fahneph"
+
+[weenie.did]
+Setup = 0x02001AA3
+MotionTable = 0x09000001
+SoundTable = 0x20000001
+PaletteBase = 0x0400007E
+ClothingBase = 0x100007D0
+Icon = 0x06001036
+
+[weenie.attribute]
+Strength = { init_level = 340 }
+Endurance = { init_level = 310 }
+Quickness = { init_level = 350 }
+Coordination = { init_level = 380 }
+Focus = { init_level = 375 }
+Self = { init_level = 280 }
+
+[weenie.vital]
+MaxHealth = { init_level = 8275, current_level = 8430 }
+MaxStamina = { init_level = 12110, current_level = 12420 }
+MaxMana = { init_level = 9075, current_level = 9355 }
+
+[weenie.skill]
+MeleeDefense = { sac = 2, init_level = 2 }
+MissileDefense = { sac = 2, init_level = 2 }
+LightWeapons = { sac = 2, init_level = 2 }
+
+[weenie.body_part]
+Head = { d_type = 4, bh = 1, hlf = 0.33, hrf = 0.33, hlb = 0.33, hrb = 0.33 }
+Chest = { d_type = 4, bh = 2, hlf = 0.44, mlf = 0.17, hrf = 0.44, mrf = 0.17, hlb = 0.44, mlb = 0.17, hrb = 0.44, mrb = 0.17 }
+Abdomen = { d_type = 4, bh = 3, mlf = 0.17, mrf = 0.17, mlb = 0.17, mrb = 0.17 }
+UpperArm = { d_type = 4, bh = 1, hlf = 0.23, mlf = 0.03, hrf = 0.23, mrf = 0.03, hlb = 0.23, mlb = 0.03, hrb = 0.23, mrb = 0.03 }
+LowerArm = { d_type = 4, bh = 2, mlf = 0.3, mrf = 0.3, mlb = 0.3, mrb = 0.3 }
+Hand = { d_type = 4, d_val = 2, d_var = 0.75, bh = 2, mlf = 0.2, mrf = 0.2, mlb = 0.2, mrb = 0.2 }
+UpperLeg = { d_type = 4, bh = 3, mlf = 0.13, llf = 0.18, mrf = 0.13, lrf = 0.18, mlb = 0.13, llb = 0.18, mrb = 0.13, lrb = 0.18 }
+LowerLeg = { d_type = 4, bh = 3, llf = 0.6, lrf = 0.6, llb = 0.6, lrb = 0.6 }
+Foot = { d_type = 4, d_val = 2, d_var = 0.75, bh = 3, llf = 0.22, lrf = 0.22, llb = 0.22, lrb = 0.22 }
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 47152
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "TakeItems"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 47152
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 2
+extent = 1.0
+message = "You explain to Fahneph what you saw within the Foundry."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+delay = 1.0
+extent = 1.0
+message = "This Falatacot stole the souls from my kind and through her blood rituals was able to transfer the energy into metal and wood?"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 4
+delay = 1.0
+extent = 1.0
+message = "A powerful foe indeed! This symbol you found...I will take this to our elders so they can decipher the magics within. We must know its secrets if we are to protect ourselves."
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 5
+extent = 1.0
+message = "FoundryofIzexiCompleted_1212"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 6
+extent = 1.0
+message = "FoundryofIzexiStarted_1212"
+
+[[weenie.emote.action]]
+type = "AwardLevelProportionalXP"
+order = 7
+extent = 1.0
+min_64 = 0
+max_64 = 150000000
+display = false
+percent = 1.0
+
+[[weenie.emote.action]]
+type = "AwardLuminance"
+order = 8
+extent = 1.0
+amount_64 = 15000
+
+[[weenie.emote.action]]
+type = "Give"
+order = 9
+extent = 1.0
+destination_type = 0
+weenie_class_id = 44240
+stack_size = 5
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Give"
+order = 10
+extent = 1.0
+destination_type = 0
+weenie_class_id = 47055
+stack_size = 3
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Give"
+order = 11
+extent = 1.0
+destination_type = 0
+weenie_class_id = 20630
+stack_size = 10
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "InqQuestBitsOn"
+order = 12
+extent = 1.0
+message = "LegendaryQuestsB"
+amount = 131072
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+order = 1
+extent = 1.0
+message = "Level_200-999"
+min = 200
+max = 999
+stat = 25
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "FoundryofIzexiCompleted_1212"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "While many of my kind would never believe or understand what transpired on this day, we owe you our gratitude."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "FoundryofIzexiStarted_1212"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "No news? I can feel the lack of discovery emanating from you. Please return to me when you have information on the strange activities happening in the area."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "LegendaryQuestsB"
+
+[[weenie.emote.action]]
+type = "SetQuestBitsOn"
+extent = 1.0
+message = "LegendaryQuestsB"
+amount = 131072
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 1
+extent = 1.0
+message = "LegendaryQuestCounter_0913"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "FoundryofIzexiCompleted_1212"
+
+[[weenie.emote.action]]
+type = "InqOwnsItems"
+extent = 1.0
+message = "OwnsItem-47152"
+destination_type = 0
+weenie_class_id = 47152
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "FoundryofIzexiStarted_1212"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Strange activities have been happening around Neftet recently. Many of my kinsmen have just up and vanished without a trace."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "With Isparians eagerly seeking our treasures, an experienced A'nekshay disappearing is hardly unheard of."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "As I hunted the nearby desert several nights ago, I was disturbed by the strangest of sights."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+delay = 1.0
+extent = 1.0
+message = "An ancient of the Falatacot approached. Her hands were empty but she was more armed than any I have ever seen. Weapons were dancing and darting in the air of their own will all around her. No master wielding them!"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 4
+delay = 1.0
+extent = 1.0
+message = "She beckoned, calling for me to join with my brothers and sisters within the Foundry. I felt my will fading and an irresistible force pulling me to this stranger."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 5
+delay = 1.0
+extent = 1.0
+message = "Fortunately, a brief but timely windstorm suddenly kicked up the desert sands which was enough of a distraction for the connection to be broken. I then was able to use the swirling sands and slip away into the darkness."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 6
+delay = 1.0
+extent = 1.0
+message = "Hunt this fiendish being down and discover what she has done with my kind. I fear if she is not stopped that our race will be in grave peril."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 7
+delay = 1.0
+extent = 1.0
+message = "Search the area to the north of Neftet. This is where I encountered the being."
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 8
+extent = 1.0
+message = "FoundryofIzexiStarted_1212"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "Level_200-999"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "FoundryofIzexiCompleted_1212"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "OwnsItem-47152"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "What have you discovered brave one? I could sense a foul presence as you approached. Please give me any artifacts or writings you uncovered. Our elders will find the truth within."
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "OwnsItem-47152"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "FoundryofIzexiStarted_1212"
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "Level_200-999"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Please return to me when you are more experienced."

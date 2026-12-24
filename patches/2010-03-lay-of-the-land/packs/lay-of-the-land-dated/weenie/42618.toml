@@ -1,0 +1,127 @@
+[[weenie]]
+class = 42618
+class_name = "ace42618-merkitzibnakadh"
+type = "Creature"
+last_modified = "2022-08-22 03:09:27"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/Lay_of_the_Land)" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 31
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+Level = 275
+PhysicsState = 6292504
+RadarBlipColor = 8
+Gender = 1
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+HeritageGroup = 2
+
+[weenie.bool]
+Stuck = true
+AllowGive = true
+IgnoreCollisions = true
+ReportCollisions = true
+GravityStatus = true
+Attackable = false
+ReportCollisionsAsEnvironment = true
+AllowEdgeSlide = true
+
+[weenie.float]
+UseRadius = 3.0
+
+[weenie.string]
+Name = "Merkitz ibn'Akadh"
+Template = "Arcanum Portalmancer"
+
+[weenie.did]
+Setup = 0x02000001
+MotionTable = 0x09000001
+SoundTable = 0x20000001
+PaletteBase = 0x0400007E
+Icon = 0x06001036
+PhysicsEffectTable = 0x34000004
+LinkedPortalOne = 0x0001143A
+
+[weenie.position]
+PortalSummonLoc = { cell = 0x934B000B, at = [26.5825, 55.0663, 14.5939], rotation = [-0.146865, 0.0, 0.0, -0.989157] }
+
+[weenie.attribute]
+Strength = { init_level = 290 }
+Endurance = { init_level = 200 }
+Quickness = { init_level = 200 }
+Coordination = { init_level = 260 }
+Focus = { init_level = 290 }
+Self = { init_level = 290 }
+
+[weenie.vital]
+MaxHealth = { init_level = 196, current_level = 100 }
+MaxStamina = { init_level = 196, current_level = 200 }
+MaxMana = { init_level = 196, current_level = 290 }
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 5852
+stack_size = 1
+palette = 5
+shade = 0.0139
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 5894
+stack_size = 1
+palette = 91
+shade = 0.0139
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 56
+stack_size = 1
+palette = 91
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 20630
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "One portal summoning, coming up!"
+
+[[weenie.emote.action]]
+type = "CastSpell"
+order = 1
+extent = 1.0
+spell_id = 157
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 0.5
+extent = 1.0
+message = "Good day to you. I have managed to craft a portal spell to the Invasion area in the Direlands."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 0.5
+extent = 1.0
+message = "If you wish, for the small fee of an MMD note, i can summon a portal to that location for you."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+delay = 0.5
+extent = 1.0
+message = "Be warned, however, you must be at least 150th level to use the portal I crafted."

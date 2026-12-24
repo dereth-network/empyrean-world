@@ -1,0 +1,29 @@
+# How this layer's month's data files are built: every record at its newest version delivered before
+# 2006-12-cold-tracks (2006-12-19), up to portal iteration 274 and cell iteration 119,
+# from the end-of-retail pair (portal 2072, cell 982) and captures that cover every required version.
+# Generated from the month-by-month study; regenerate it, never edit it by hand.
+# The spells this month brings come from the next captured spell table, in portal-2007-01-07.
+# This month's index of landblock 0xCAEC is lost, only rooms survive: taken whole from a later month, cell-2010-02-22.
+
+[portal]
+base = 2072
+steps = [
+  { up_to = 274, held = ["portal-2006-09-23", "portal-2007-01-07"] },
+  { take_spells = [
+    4022, 4023, 4024, 4025, 4026,
+  ], from = "portal-2007-01-07" },
+]
+
+[cell]
+base = 982
+steps = [
+  { up_to = 119, held = ["cell-2006-01-18", "cell-2006-08-25", "cell-2006-09-23", "cell-2006-10-10", "cell-2008-11-14"] },
+  { landblocks = [0xCAEC], from = "cell-2010-02-22" },
+]
+
+[local]
+base = 994
+steps = [
+  { layout = 0x21000001, picture = 0x06006EBC, becomes = 0x06006565 },
+  { layout = 0x21000004, picture = 0x06007576, becomes = 0x06006217 },
+]

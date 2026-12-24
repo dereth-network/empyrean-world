@@ -1,0 +1,170 @@
+[[weenie]]
+class = 45777
+class_name = "ace45777-apparitionofhoshinokei"
+type = "Creature"
+last_modified = "2023-05-15 03:25:02"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/Wayward_Prince)" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 31
+PaletteTemplate = 39
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 1
+Level = 162
+PhysicsState = 6292504
+RadarBlipColor = 8
+Gender = 2
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+HeritageGroup = 3
+HearLocalSignals = 1
+HearLocalSignalsRadius = 20
+
+[weenie.bool]
+Stuck = true
+Attackable = false
+
+[weenie.float]
+UseRadius = 3.0
+
+[weenie.string]
+Name = "Apparition of Hoshino Kei"
+Template = "Princess of New Aluvia"
+
+[weenie.did]
+Setup = 0x0200004E
+MotionTable = 0x09000001
+SoundTable = 0x20000002
+ClothingBase = 0x10000824
+Icon = 0x06001036
+EyesTexture = 0x05001065
+NoseTexture = 0x05001077
+MouthTexture = 0x05001093
+HairPalette = 0x04001FC5
+EyesPalette = 0x040004AF
+SkinPalette = 0x0400049D
+PhysicsEffectTable = 0x34000004
+
+[weenie.attribute]
+Strength = { init_level = 190 }
+Endurance = { init_level = 230 }
+Quickness = { init_level = 210 }
+Coordination = { init_level = 200 }
+Focus = { init_level = 290 }
+Self = { init_level = 290 }
+
+[weenie.vital]
+MaxHealth = { init_level = 150, current_level = 265 }
+MaxStamina = { init_level = 150, current_level = 380 }
+MaxMana = { init_level = 196, current_level = 486 }
+
+[weenie.body_part]
+Head = { d_type = 4, base_armor = 620, armor_vs_slash = 620, armor_vs_pierce = 620, armor_vs_bludgeon = 620, armor_vs_cold = 620, armor_vs_fire = 620, armor_vs_acid = 620, armor_vs_electric = 620, bh = 1, hlf = 0.33, hrf = 0.33, hlb = 0.33, hrb = 0.33 }
+Chest = { d_type = 4, base_armor = 620, armor_vs_slash = 620, armor_vs_pierce = 620, armor_vs_bludgeon = 620, armor_vs_cold = 620, armor_vs_fire = 620, armor_vs_acid = 620, armor_vs_electric = 620, bh = 2, hlf = 0.44, mlf = 0.17, hrf = 0.44, mrf = 0.17, hlb = 0.44, mlb = 0.17, hrb = 0.44, mrb = 0.17 }
+Abdomen = { d_type = 4, base_armor = 620, armor_vs_slash = 620, armor_vs_pierce = 620, armor_vs_bludgeon = 620, armor_vs_cold = 620, armor_vs_fire = 620, armor_vs_acid = 620, armor_vs_electric = 620, bh = 3, mlf = 0.17, mrf = 0.17, mlb = 0.17, mrb = 0.17 }
+UpperArm = { d_type = 4, base_armor = 620, armor_vs_slash = 620, armor_vs_pierce = 620, armor_vs_bludgeon = 620, armor_vs_cold = 620, armor_vs_fire = 620, armor_vs_acid = 620, armor_vs_electric = 620, bh = 1, hlf = 0.23, mlf = 0.03, hrf = 0.23, mrf = 0.03, hlb = 0.23, mlb = 0.03, hrb = 0.23, mrb = 0.03 }
+LowerArm = { d_type = 4, base_armor = 620, armor_vs_slash = 620, armor_vs_pierce = 620, armor_vs_bludgeon = 620, armor_vs_cold = 620, armor_vs_fire = 620, armor_vs_acid = 620, armor_vs_electric = 620, bh = 2, mlf = 0.3, mrf = 0.3, mlb = 0.3, mrb = 0.3 }
+Hand = { d_type = 4, d_val = 2, d_var = 0.75, base_armor = 620, armor_vs_slash = 620, armor_vs_pierce = 620, armor_vs_bludgeon = 620, armor_vs_cold = 620, armor_vs_fire = 620, armor_vs_acid = 620, armor_vs_electric = 620, bh = 2, mlf = 0.2, mrf = 0.2, mlb = 0.2, mrb = 0.2 }
+UpperLeg = { d_type = 4, base_armor = 620, armor_vs_slash = 620, armor_vs_pierce = 620, armor_vs_bludgeon = 620, armor_vs_cold = 620, armor_vs_fire = 620, armor_vs_acid = 620, armor_vs_electric = 620, bh = 3, mlf = 0.13, llf = 0.18, mrf = 0.13, lrf = 0.18, mlb = 0.13, llb = 0.18, mrb = 0.13, lrb = 0.18 }
+LowerLeg = { d_type = 4, base_armor = 620, armor_vs_slash = 620, armor_vs_pierce = 620, armor_vs_bludgeon = 620, armor_vs_cold = 620, armor_vs_fire = 620, armor_vs_acid = 620, armor_vs_electric = 620, bh = 3, llf = 0.6, lrf = 0.6, llb = 0.6, lrb = 0.6 }
+Foot = { d_type = 4, d_val = 2, d_var = 0.75, base_armor = 620, armor_vs_slash = 620, armor_vs_pierce = 620, armor_vs_bludgeon = 620, armor_vs_cold = 620, armor_vs_fire = 620, armor_vs_acid = 620, armor_vs_electric = 620, bh = 3, llf = 0.22, lrf = 0.22, llb = 0.22, lrb = 0.22 }
+
+[[weenie.emote]]
+category = "ReceiveLocalSignal"
+probability = 1.0
+quest = "hoshinotalk1"
+
+[[weenie.emote.action]]
+type = "Say"
+delay = 2.0
+message = "You have called to me, from beyond the depths, and I have come."
+
+[[weenie.emote.action]]
+type = "LocalSignal"
+order = 1
+delay = 2.0
+extent = 1.0
+message = "princereply1"
+
+[[weenie.emote]]
+category = "ReceiveLocalSignal"
+probability = 1.0
+quest = "hoshinotalk2"
+
+[[weenie.emote.action]]
+type = "Say"
+delay = 2.0
+message = "Of course, my love. Who else would come to such a summons?"
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 1
+delay = 1.0
+extent = 1.0
+motion = 0x13000080
+
+[[weenie.emote.action]]
+type = "LocalBroadcast"
+order = 2
+delay = 2.0
+extent = 1.0
+message = "As the ritual winds down, a strange coldness begins to radiate from Hoshino Kei."
+
+[[weenie.emote.action]]
+type = "LocalSignal"
+order = 3
+delay = 2.0
+extent = 1.0
+message = "princereply2"
+
+[[weenie.emote]]
+category = "ReceiveLocalSignal"
+probability = 1.0
+quest = "hoshinotalk3"
+
+[[weenie.emote.action]]
+type = "Motion"
+delay = 1.0
+extent = 1.0
+motion = 0x13000089
+
+[[weenie.emote.action]]
+type = "Say"
+order = 1
+delay = 1.0
+message = "Well done, indeed, my love. I have returned, and the strength of the Book flows through me. There is so much to do, and you have so little time."
+
+[[weenie.emote.action]]
+type = "Say"
+order = 2
+delay = 2.0
+message = "Until then, be well my love, and know that I will always be watching you."
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 3
+delay = 1.0
+extent = 1.0
+motion = 0x1300007C
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 4
+delay = 2.0
+extent = 1.0
+motion = 0x100000A0
+
+[[weenie.emote.action]]
+type = "LocalSignal"
+order = 5
+delay = 1.0
+extent = 1.0
+message = "princereply3"
+
+[[weenie.emote.action]]
+type = "DeleteSelf"
+order = 6
+delay = 1.0
+extent = 1.0

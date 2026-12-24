@@ -1,0 +1,409 @@
+[[weenie]]
+class = 43847
+class_name = "ace43847-sirlearth"
+type = "Creature"
+last_modified = "2022-08-22 03:09:27"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/Hidden_In_Shadows)" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 31
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+Level = 275
+PhysicsState = 6292504
+RadarBlipColor = 8
+Gender = 1
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+HeritageGroup = 9
+DamageRating = 5
+
+[weenie.bool]
+Stuck = true
+Attackable = false
+
+[weenie.float]
+DefaultScale = 1.2
+UseRadius = 3.0
+
+[weenie.string]
+Name = "Sir Learth"
+Template = "Royal Knight Mage"
+
+[weenie.did]
+Setup = 0x02001A16
+MotionTable = 0x09000001
+SoundTable = 0x20000001
+PaletteBase = 0x0400007E
+Icon = 0x06001036
+
+[weenie.attribute]
+Strength = { init_level = 290 }
+Endurance = { init_level = 200 }
+Quickness = { init_level = 290 }
+Coordination = { init_level = 290 }
+Focus = { init_level = 260 }
+Self = { init_level = 200 }
+
+[weenie.vital]
+MaxHealth = { init_level = 196, current_level = 296 }
+MaxStamina = { init_level = 196, current_level = 396 }
+MaxMana = { init_level = 196, current_level = 396 }
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 43814
+stack_size = 1
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 2587
+palette = 14
+shade = 0.5
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 2601
+palette = 14
+shade = 0.4909
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 21150
+palette = 93
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 21151
+palette = 93
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 21152
+palette = 93
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 21153
+palette = 93
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 21154
+palette = 93
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 21155
+palette = 93
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 21156
+palette = 93
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 21157
+palette = 93
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 21159
+palette = 93
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+order = 1
+extent = 1.0
+message = "Level_30-2.1474836E+09_3"
+min = 30
+max = 2147483647
+stat = 25
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "RitualHuntCompleted_0311@2"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You must wait %tqt to assist me again."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "RitualHuntStarted_0311@2"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "EnchantedMnemosynesFound@2"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "EnchantedMnemosynesFound@2"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "RitualHuntRepeat_0311@2"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "RitualHuntRepeat_0311@2"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You have another batch of information for me, wonderful."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "Sir Learth chants for a moment, and there is a flare of energy that jumps from your hand to his."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "Thank you again for your assistance. The more information we gain from the points, the better our chances of breaching their defenses."
+
+[[weenie.emote.action]]
+type = "AwardLevelProportionalXP"
+order = 3
+extent = 1.0
+min_64 = 0
+max_64 = 0
+display = false
+percent = 0.2
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 4
+extent = 1.0
+message = "RitualHuntCompleted_0311"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 5
+extent = 1.0
+message = "RitualHuntStarted_0311"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 6
+extent = 1.0
+message = "EnchantedMnemosynesFound"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "RitualHuntCompleted_0311@2"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "RitualHuntStarted_0311@2"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "RitualHuntRepeat_0311@2"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "I can sense the changes in the enchantment I placed upon you. I take it you found the points I asked you to?"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "Sir Learth chants for a moment, and there is a flare of energy that jumps from your hand to his."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "Ahh, yes. You have found all of the points. I'm not skilled enough in Geomancy to read these findings, but Lord Asheron and the Prince should be able to decipher them."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+delay = 1.0
+extent = 1.0
+message = "I'll pass this info along to them. Thank you again for your assistance. Once we pinpoint the ritual and breach the wards, we'll have more work for you."
+
+[[weenie.emote.action]]
+type = "AwardLevelProportionalXP"
+order = 4
+extent = 1.0
+min_64 = 0
+max_64 = 0
+display = false
+percent = 0.2
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 5
+extent = 1.0
+message = "RitualHuntCompleted_0311"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 6
+extent = 1.0
+message = "RitualHuntRepeat_0311"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 7
+extent = 1.0
+message = "HaltDericostRitualQuestFlag"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 8
+extent = 1.0
+message = "RitualHuntStarted_0311"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 9
+extent = 1.0
+message = "EnchantedMnemosynesFound"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "EnchantedMnemosynesFound@2"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Any luck in finding these points?"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "Please return to me when you have found all 10 points."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "RitualHuntStarted_0311@2"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Greetings, Citizen."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "Lord Asheron, using several clues and occurrences, has determined that the Dericost Emperor, Geraine, is using a powerful ritual which is destabilizing both the mana and temporal flows of this world."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "Due to the clue Sir Donovan found in the report on the Bloodstones, the Prince believes that the ritual mentioned is likely the one causing the disturbances my Lord Asheron has detected. This is why I am organizing the hunt for this site from here."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+delay = 1.0
+extent = 1.0
+message = "I am seeking adventurers who will help me put an end to this treacherous and dangerous ritual Geraine is performing. To that end, we must first locate this ritual, and pierce whatever defenses are guarding it."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 4
+delay = 1.0
+extent = 1.0
+message = "My Lord Asheron tells me that to conduct a ritual of this magnitude in secret, they would need to have created a series of anchors, or points, with which to feed power to the ritual as well as shield it from outside magics."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 5
+delay = 1.0
+extent = 1.0
+message = "These anchor points will most likely be made using something dear to the Dericost, though we have not confirmed what that may be yet. These points are also most likely in places of power where the undead are in control."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 6
+delay = 1.0
+extent = 1.0
+message = "My Lord Asheron believes that there should be ten of these points, scattered throughout Dereth. Any less, and the mana flow would not be strong enough to empower a temporal ritual. Any more, and the energy flows of the wards themselves would be detectable."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 7
+delay = 1.0
+extent = 1.0
+message = "As we do not yet know specifically what and where to seek, I am gathering any and all willing to help me in my goal. I will place an enchantment upon you, that should let you interact with these points, and draw information out of them which will allow Lord Asheron and the Prince to both pinpoint and breach the defensive magics of the ritual site."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 8
+delay = 1.0
+extent = 1.0
+message = "Sir Learth chants softly for a moment, and a warm sensation flows over you."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 9
+delay = 1.0
+extent = 1.0
+message = "That should do it. Hunt well, and good luck."
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 10
+extent = 1.0
+message = "RitualHuntStarted_0311"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "Level_30-2.1474836E+09_3"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "RitualHuntCompleted_0311@2"
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "Level_30-2.1474836E+09_3"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Please return to me once you are stronger."

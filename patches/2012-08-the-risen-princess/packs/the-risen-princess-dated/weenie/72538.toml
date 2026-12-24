@@ -1,0 +1,161 @@
+[[weenie]]
+class = 72538
+class_name = "ace72538-exarchnanjoushoujen"
+type = "Creature"
+last_modified = "2025-11-22 19:44:27"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/The_Risen_Princess)" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 77
+PaletteTemplate = 9
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 1
+Level = 305
+ArmorType = 0
+TargetingTactic = 13
+MaxGeneratedObjects = 1
+InitGeneratedObjects = 0
+PhysicsState = 1032
+AiAllowedCombatStyle = 131
+Gender = 1
+ShowableOnRadar = 2
+XpOverride = 500000
+HeritageGroup = 5
+
+[weenie.bool]
+Stuck = true
+AiUsesMana = true
+AiUseHumanMagicAnimations = true
+IgnoreCollisions = false
+ReportCollisions = true
+Ethereal = false
+NoCorpse = true
+AllowEdgeSlide = true
+
+[weenie.float]
+HeartbeatInterval = 5.0
+HeartbeatTimestamp = 0.0
+HealthRate = 2.0
+StaminaRate = 5.0
+ManaRate = 1.0
+ArmorModVsSlash = 1.0
+ArmorModVsPierce = 1.0
+ArmorModVsBludgeon = 1.0
+ArmorModVsCold = 1.0
+ArmorModVsFire = 1.0
+ArmorModVsAcid = 1.0
+ArmorModVsElectric = 1.0
+VisualAwarenessRange = 16.0
+PowerupTime = 1.0
+ChargeSpeed = 1.0
+RegenerationInterval = 0.0
+ResistSlash = 0.45
+ResistPierce = 0.35
+ResistBludgeon = 0.35
+ResistFire = 0.5
+ResistCold = 0.35
+ResistAcid = 0.5
+ResistElectric = 0.35
+Translucency = 0.5
+AiUseMagicDelay = 3.0
+ObviousRadarRange = 10.0
+AiAcquireHealth = 2.0
+ResistHealthDrain = 1.0
+
+[weenie.string]
+Name = "Exarch Nanjou Shou-jen"
+Sex = "Male"
+HeritageGroup = "Sho"
+
+[weenie.did]
+Setup = 0x02001B87
+MotionTable = 0x09000001
+SoundTable = 0x20000001
+CombatTable = 0x30000000
+ClothingBase = 0x10000828
+Icon = 0x06001036
+PhysicsEffectTable = 0x34000025
+
+[weenie.attribute]
+Strength = { init_level = 350 }
+Endurance = { init_level = 400 }
+Quickness = { init_level = 355 }
+Coordination = { init_level = 355 }
+Focus = { init_level = 450 }
+Self = { init_level = 450 }
+
+[weenie.vital]
+MaxHealth = { init_level = 24800, current_level = 25000 }
+MaxStamina = { init_level = 25600, current_level = 26000 }
+MaxMana = { init_level = 35550, current_level = 36000 }
+
+[weenie.skill]
+MeleeDefense = { sac = 2, init_level = 543 }
+MissileDefense = { sac = 2, init_level = 658 }
+MagicDefense = { sac = 2, init_level = 371 }
+CreatureEnchantment = { sac = 2, init_level = 175 }
+LifeMagic = { sac = 2, init_level = 175 }
+WarMagic = { sac = 2, init_level = 175 }
+VoidMagic = { sac = 2, init_level = 175 }
+HeavyWeapons = { sac = 2, init_level = 445 }
+DualWield = { sac = 2, init_level = 445 }
+SneakAttack = { sac = 2, init_level = 445 }
+DirtyFighting = { sac = 2, init_level = 445 }
+
+[weenie.body_part]
+Head = { d_type = 4, base_armor = 400, armor_vs_slash = 400, armor_vs_pierce = 400, armor_vs_bludgeon = 400, armor_vs_cold = 400, armor_vs_fire = 400, armor_vs_acid = 400, armor_vs_electric = 400, bh = 1, hlf = 0.33, hrf = 0.33, hlb = 0.33, hrb = 0.33 }
+Chest = { d_type = 4, base_armor = 400, armor_vs_slash = 400, armor_vs_pierce = 400, armor_vs_bludgeon = 400, armor_vs_cold = 400, armor_vs_fire = 400, armor_vs_acid = 400, armor_vs_electric = 400, bh = 2, hlf = 0.44, mlf = 0.17, hrf = 0.44, mrf = 0.17, hlb = 0.44, mlb = 0.17, hrb = 0.44, mrb = 0.17 }
+Abdomen = { d_type = 4, base_armor = 400, armor_vs_slash = 400, armor_vs_pierce = 400, armor_vs_bludgeon = 400, armor_vs_cold = 400, armor_vs_fire = 400, armor_vs_acid = 400, armor_vs_electric = 400, bh = 3, mlf = 0.17, mrf = 0.17, mlb = 0.17, mrb = 0.17 }
+UpperArm = { d_type = 4, base_armor = 400, armor_vs_slash = 400, armor_vs_pierce = 400, armor_vs_bludgeon = 400, armor_vs_cold = 400, armor_vs_fire = 400, armor_vs_acid = 400, armor_vs_electric = 400, bh = 1, hlf = 0.23, mlf = 0.03, hrf = 0.23, mrf = 0.03, hlb = 0.23, mlb = 0.03, hrb = 0.23, mrb = 0.03 }
+LowerArm = { d_type = 4, base_armor = 400, armor_vs_slash = 400, armor_vs_pierce = 400, armor_vs_bludgeon = 400, armor_vs_cold = 400, armor_vs_fire = 400, armor_vs_acid = 400, armor_vs_electric = 400, bh = 2, mlf = 0.3, mrf = 0.3, mlb = 0.3, mrb = 0.3 }
+Hand = { d_type = 4, d_val = 4, d_var = 0.75, base_armor = 400, armor_vs_slash = 400, armor_vs_pierce = 400, armor_vs_bludgeon = 400, armor_vs_cold = 400, armor_vs_fire = 400, armor_vs_acid = 400, armor_vs_electric = 400, bh = 2, mlf = 0.2, mrf = 0.2, mlb = 0.2, mrb = 0.2 }
+UpperLeg = { d_type = 4, base_armor = 400, armor_vs_slash = 400, armor_vs_pierce = 400, armor_vs_bludgeon = 400, armor_vs_cold = 400, armor_vs_fire = 400, armor_vs_acid = 400, armor_vs_electric = 400, bh = 3, mlf = 0.13, llf = 0.18, mrf = 0.13, lrf = 0.18, mlb = 0.13, llb = 0.18, mrb = 0.13, lrb = 0.18 }
+LowerLeg = { d_type = 4, base_armor = 400, armor_vs_slash = 400, armor_vs_pierce = 400, armor_vs_bludgeon = 400, armor_vs_cold = 400, armor_vs_fire = 400, armor_vs_acid = 400, armor_vs_electric = 400, bh = 3, llf = 0.6, lrf = 0.6, llb = 0.6, lrb = 0.6 }
+Foot = { d_type = 4, d_val = 8, d_var = 0.75, base_armor = 400, armor_vs_slash = 400, armor_vs_pierce = 400, armor_vs_bludgeon = 400, armor_vs_cold = 400, armor_vs_fire = 400, armor_vs_acid = 400, armor_vs_electric = 400, bh = 3, llf = 0.22, lrf = 0.22, llb = 0.22, lrb = 0.22 }
+
+[weenie.spell_book]
+3970 = 2.115
+3993 = 2.115
+4435 = 2.02
+4475 = 2.02
+4489 = 2.02
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 46372
+stack_size = 1
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 46373
+stack_size = 1
+
+[[weenie.emote]]
+category = "Death"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "Generate"
+extent = 1.0
+
+[[weenie.generator]]
+probability = -1.0
+weenie_class_id = 72539
+delay = 1.0
+init_create = 1
+max_create = 1
+when_create = 1
+where_create = 4
+stack_size = 0
+palette_id = 0
+shade = 0.0
+obj_cell_id = 0x665E01BE
+origin_x = 253.5
+origin_y = -102.0
+origin_z = -2.0332
+angles_w = -0.707107
+angles_x = 0.0
+angles_y = 0.0
+angles_z = 0.707107

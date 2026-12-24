@@ -1,0 +1,81 @@
+[[weenie]]
+class = 36794
+class_name = "ace36794-olthoiqueen"
+type = "Creature"
+last_modified = "2025-06-22 19:05:31"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/Recollections)" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 1
+PaletteTemplate = 13
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 1
+Level = 87
+PhysicsState = 2098196
+PlayerKillerStatus = 16
+
+[weenie.bool]
+Stuck = true
+Attackable = false
+NoCorpse = true
+
+[weenie.float]
+Shade = 0.0
+DefaultScale = 0.9
+Translucency = 0.5
+PhysicsScriptIntensity = 1.0
+
+[weenie.string]
+Name = "Olthoi Queen"
+
+[weenie.did]
+Setup = 0x02000AAD
+MotionTable = 0x090001D3
+SoundTable = 0x2000007D
+PaletteBase = 0x04001148
+ClothingBase = 0x1000071E
+Icon = 0x06001036
+PhysicsEffectTable = 0x34000093
+PhysicsScript = 0x00000056
+
+[weenie.attribute]
+Strength = { init_level = 300 }
+Endurance = { init_level = 415 }
+Quickness = { init_level = 220 }
+Coordination = { init_level = 315 }
+Focus = { init_level = 300 }
+Self = { init_level = 300 }
+
+[weenie.vital]
+MaxHealth = { init_level = 101, current_level = 308 }
+MaxStamina = { init_level = 150, current_level = 565 }
+MaxMana = { current_level = 300 }
+
+[[weenie.create_list]]
+destination_type = 9
+weenie_class_id = 36785
+shade = 1.0
+
+[[weenie.emote]]
+category = "Generation"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "Motion"
+delay = 4.0
+extent = 1.0
+motion = 0x8000003C
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 1
+extent = 1.0
+motion = 0x10000064
+
+[[weenie.emote.action]]
+type = "KillSelf"
+order = 2
+delay = 9.0
+extent = 1.0

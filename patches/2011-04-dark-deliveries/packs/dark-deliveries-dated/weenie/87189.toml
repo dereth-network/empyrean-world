@@ -1,0 +1,177 @@
+[[weenie]]
+class = 87189
+class_name = "ace87189-apparitionofboreleanstrathelar"
+type = "Creature"
+last_modified = "2024-10-29 16:22:18"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: by its own page, which is this class's by its name and numbers" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 31
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 1
+Level = 212
+PhysicsState = 6292504
+RadarBlipColor = 8
+ShowableOnRadar = 4
+HearLocalSignals = 1
+HearLocalSignalsRadius = 20
+
+[weenie.bool]
+Stuck = true
+Attackable = false
+
+[weenie.float]
+UseRadius = 3.0
+
+[weenie.string]
+Name = "Apparition of Borelean Strathelar"
+
+[weenie.did]
+Setup = 0x02000001
+MotionTable = 0x09000001
+SoundTable = 0x20000001
+PaletteBase = 0x0400007E
+Icon = 0x06001036
+
+[weenie.attribute]
+Strength = { init_level = 290 }
+Endurance = { init_level = 200 }
+Quickness = { init_level = 290 }
+Coordination = { init_level = 290 }
+Focus = { init_level = 240 }
+Self = { init_level = 200 }
+
+[weenie.vital]
+MaxHealth = { init_level = 198, current_level = 298 }
+MaxStamina = { init_level = 196, current_level = 396 }
+MaxMana = { init_level = 196, current_level = 396 }
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 2587
+palette = 14
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 32839
+
+[[weenie.emote]]
+category = "ReceiveLocalSignal"
+probability = 1.0
+quest = "BoreleanKneel"
+
+[[weenie.emote.action]]
+type = "Say"
+extent = 40.0
+message = "No!!!!"
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 1
+extent = 1.0
+motion = 0x430000F7
+
+[[weenie.emote.action]]
+type = "Say"
+order = 2
+delay = 1.0
+extent = 40.0
+message = "Arggh!"
+
+[[weenie.emote]]
+category = "ReceiveLocalSignal"
+probability = 1.0
+quest = "BorleanSpeak"
+
+[[weenie.emote.action]]
+type = "Say"
+delay = 1.0
+extent = 40.0
+message = "You... You're the one ... who warned me about my mother's assassination... Why?"
+
+[[weenie.emote]]
+category = "ReceiveLocalSignal"
+probability = 1.0
+quest = "BorleanSpeakTwo"
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "Say"
+order = 1
+delay = 1.0
+extent = 40.0
+message = "Leave... Her... Alone!"
+
+[[weenie.emote.action]]
+type = "LocalBroadcast"
+order = 2
+extent = 1.0
+message = "The Apparition of Borelean Strathelar struggles against the magical bonds that hold him."
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 3
+extent = 1.0
+motion = 0x430000F7
+
+[[weenie.emote]]
+category = "ReceiveLocalSignal"
+probability = 1.0
+quest = "BorleanSpeakThree"
+
+[[weenie.emote.action]]
+type = "Say"
+extent = 40.0
+message = "NO!!!!"
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 1
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 2
+extent = 1.0
+motion = 0x13000079
+
+[[weenie.emote.action]]
+type = "LocalBroadcast"
+order = 3
+extent = 1.0
+message = "The Apparition of Borelean Strathelar struggles against the magical bonds that hold him, almost escaping before the magic redoubles and pins him to the ground."
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 4
+extent = 1.0
+motion = 0x430000F7
+
+[[weenie.emote]]
+category = "ReceiveLocalSignal"
+probability = 1.0
+quest = "BorleanDies"
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x40000011
+
+[[weenie.emote.action]]
+type = "Sound"
+order = 1
+extent = 1.0
+sound = 16
+
+[[weenie.emote.action]]
+type = "DeleteSelf"
+order = 2
+delay = 2.0
+extent = 1.0

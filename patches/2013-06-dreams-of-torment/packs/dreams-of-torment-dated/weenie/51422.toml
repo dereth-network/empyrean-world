@@ -1,0 +1,83 @@
+[[weenie]]
+class = 51422
+class_name = "ace51422-virindicage"
+type = "Hooker"
+last_modified = "2021-11-01 00:00:00"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/Dreams_of_Torment)" }
+
+[weenie.int]
+ItemType = 128
+EncumbranceVal = 800
+ItemUseable = 32
+Value = 1000
+PhysicsState = 1044
+HookPlacement = 103
+HookType = 9
+HookGroup = 16
+
+[weenie.bool]
+Ethereal = true
+Inscribable = true
+
+[weenie.float]
+UseRadius = 3.0
+
+[weenie.string]
+Name = "Virindi Cage"
+LongDesc = "A cage of shifting portal energy, altered by the Vision of Horror."
+
+[weenie.did]
+Setup = 0x020016F3
+SoundTable = 0x20000014
+Icon = 0x0600666C
+PhysicsEffectTable = 0x3400002B
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "JTMCanUseCage_0613"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "JTMCanUseCage_0613"
+
+[[weenie.emote.action]]
+type = "InqSkillSpecialized"
+extent = 1.0
+message = "LifeMagicSpec"
+stat = 33
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "JTMCanUseCage_0613"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "The Virindi Cage sends a small electric shock through you, causing you to quickly withdraw your hand."
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "LifeMagicSpec"
+
+[[weenie.emote.action]]
+type = "CastSpellInstant"
+extent = 1.0
+spell_id = 6146
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "LifeMagicSpec"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "The Virindi Cage sends a small electric shock through you, causing you to quickly withdraw your hand."

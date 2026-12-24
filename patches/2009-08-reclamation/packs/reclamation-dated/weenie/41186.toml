@@ -1,0 +1,299 @@
+[[weenie]]
+class = 41186
+class_name = "ace41186-feliziocalmasi"
+type = "Creature"
+last_modified = "2022-08-22 03:09:27"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/Reclamation)" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 31
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+Level = 150
+PhysicsState = 6292504
+RadarBlipColor = 8
+Gender = 1
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+HeritageGroup = 4
+
+[weenie.bool]
+Stuck = true
+Attackable = false
+
+[weenie.float]
+UseRadius = 3.0
+
+[weenie.string]
+Name = "Felizio Calmasi"
+Template = "Arcanum Tinker"
+
+[weenie.did]
+Setup = 0x02000001
+MotionTable = 0x09000001
+SoundTable = 0x20000001
+PaletteBase = 0x0400007E
+Icon = 0x06001036
+
+[weenie.attribute]
+Strength = { init_level = 160 }
+Endurance = { init_level = 180 }
+Quickness = { init_level = 190 }
+Coordination = { init_level = 160 }
+Focus = { init_level = 240 }
+Self = { init_level = 220 }
+
+[weenie.vital]
+MaxHealth = { init_level = 125, current_level = 215 }
+MaxStamina = { init_level = 110, current_level = 290 }
+MaxMana = { init_level = 155, current_level = 375 }
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 28615
+palette = 17
+shade = 0.5
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 41189
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Yes, this is exactly what I was looking for! It reveals some of the plans of the Apostates. Daring of them to be attempting to construct a New Singularity after the failure of Levistras. Now we know why they are so interested in this Aetherium ore..."
+
+[[weenie.emote.action]]
+type = "TakeItems"
+order = 2
+extent = 1.0
+destination_type = 0
+weenie_class_id = 41189
+stack_size = -1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+delay = 1.0
+extent = 1.0
+message = "And Lord Asheron will want to know immediately about the lost Primus. Well done indeed. You have my gratitude. And I have not forgotten the rewards I promised you..."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 4
+extent = 1.0
+destination_type = 0
+weenie_class_id = 38456
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "AwardLevelProportionalXP"
+order = 5
+extent = 1.0
+min_64 = 0
+max_64 = 297235856
+display = false
+percent = 0.3
+
+[[weenie.emote.action]]
+type = "AwardLuminance"
+order = 6
+extent = 1.0
+amount_64 = 12000
+
+[[weenie.emote.action]]
+type = "Give"
+order = 7
+extent = 1.0
+destination_type = 0
+weenie_class_id = 20630
+stack_size = 5
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 8
+delay = 1.0
+extent = 1.0
+message = "And for your own edification, since you seem to have taken an interest in this particular threat to the realm, I will give you your own copy of the translation."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 9
+extent = 1.0
+destination_type = 0
+weenie_class_id = 41188
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 10
+extent = 1.0
+message = "GearKnightExcavationComplete0809"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 11
+extent = 1.0
+message = "GearKnightExcavationStarted0809"
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+order = 1
+extent = 1.0
+message = "Level_150-999"
+min = 150
+max = 999
+stat = 25
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "GearKnightExcavationComplete0809"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You've helped me before, haven't you? I am still analyzing the information I found in the Apostate message shard you brought me."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "GearKnightExcavationStarted0809"
+
+[[weenie.emote.action]]
+type = "InqOwnsItems"
+extent = 1.0
+message = "OwnsItem-41187"
+destination_type = 0
+weenie_class_id = 41187
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "GearKnightExcavationComplete0809"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "GearKnightExcavationStarted0809"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "GearKnightExcavationStarted0809"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Hrm, you look to be a tough enough adventurer to suit my purposes.  The realm needs you!  The Apostate Virindi have been working on something in secret for some time, and we have been unable to find out what they are up to.  But scouts have brought back word of some new dig site in the Direlands where the Virindi are excavating an ancient site that hails from the days before the Olthoi invasion."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "Please find the pit at 24.6 S, 56.2 W and bring me back whatever intelligence you can find.  I will reward you handsomely for your effort."
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 2
+extent = 1.0
+message = "GearKnightExcavationStarted0809"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "Level_150-999"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "GearKnightExcavationComplete0809"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "OwnsItem-41187"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Ah, you have a message shard taken from the Apostate Excavation Master in charge of the dig site?  Well done, but there is one more thing you must do.  Please bring it to Diyas al-Yat for translation."
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "OwnsItem-41189"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "So you have the Apostate Excavation Master's message shard, translated by Diyas al-Yat?  Please hand it over.  Then I can reward you and report my findings to the Arcanum."
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "OwnsItem-41187"
+
+[[weenie.emote.action]]
+type = "InqOwnsItems"
+extent = 1.0
+message = "OwnsItem-41189"
+destination_type = 0
+weenie_class_id = 41189
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "OwnsItem-41189"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "I've asked you to investigate the Virindi excavation site in the Direlands at 24.6 S, 56.2 W.  Have you done so yet?"
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "Level_150-999"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Sorry friend, I am seeking the assistance of someone a little tougher than you are..."

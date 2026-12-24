@@ -1,0 +1,1163 @@
+[[weenie]]
+class = 72904
+class_name = "ace72904-cookingvat"
+type = "Creature"
+last_modified = "2023-04-09 17:44:47"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "inferred: stands in dungeon 7E04 among classes of this patch" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 63
+ItemsCapacity = -1
+ContainersCapacity = -1
+Mass = 120
+ItemUseable = 32
+Level = 239
+ArmorType = 0
+PhysicsState = 6292504
+RadarBlipColor = 3
+ShowableOnRadar = 0
+PlayerKillerStatus = 16
+XpOverride = 20166
+
+[weenie.bool]
+Stuck = true
+AiUsesMana = false
+AllowGive = true
+ReportCollisions = true
+Ethereal = false
+Attackable = false
+ReportCollisionsAsEnvironment = true
+AllowEdgeSlide = true
+NeverFailCasting = true
+AiImmobile = true
+DontTurnOrMoveWhenGiving = true
+NpcLooksLikeObject = true
+
+[weenie.float]
+HeartbeatInterval = 5.0
+HeartbeatTimestamp = 0.0
+HealthRate = 1.1
+StaminaRate = 0.5
+ManaRate = 2.0
+ArmorModVsSlash = 0.79
+ArmorModVsPierce = 0.79
+ArmorModVsBludgeon = 0.8
+ArmorModVsCold = 1.0
+ArmorModVsFire = 1.0
+ArmorModVsAcid = 1.0
+ArmorModVsElectric = 1.0
+DefaultScale = 1.0
+UseRadius = 3.0
+ResistSlash = 1.0
+ResistPierce = 1.0
+ResistBludgeon = 1.0
+ResistFire = 1.0
+ResistCold = 1.0
+ResistAcid = 1.0
+ResistElectric = 1.0
+ResistHealthBoost = 1.0
+ResistStaminaDrain = 1.0
+ResistStaminaBoost = 1.0
+ResistManaDrain = 1.0
+ResistManaBoost = 1.0
+ObviousRadarRange = 10.0
+ResistHealthDrain = 1.0
+
+[weenie.string]
+Name = "Cooking Vat"
+
+[weenie.did]
+Setup = 0x0200124C
+MotionTable = 0x090000CB
+SoundTable = 0x20000014
+CombatTable = 0x3000001E
+Icon = 0x060036E1
+PhysicsEffectTable = 0x3400002A
+
+[weenie.attribute]
+Strength = { init_level = 380 }
+Endurance = { init_level = 340 }
+Quickness = { init_level = 250 }
+Coordination = { init_level = 330 }
+Focus = { init_level = 250 }
+Self = { init_level = 285 }
+
+[weenie.vital]
+MaxHealth = { init_level = 200, current_level = 370 }
+MaxStamina = { init_level = 151, current_level = 491 }
+MaxMana = { init_level = 201, current_level = 486 }
+
+[weenie.skill]
+ItemEnchantment = { sac = 3, init_level = 400, last_used_time = 2262.5478785657206 }
+
+[weenie.body_part]
+Head = { d_type = 8, d_val = 3, d_var = 0.5, base_armor = 20, armor_vs_slash = 16, armor_vs_pierce = 16, armor_vs_bludgeon = 16, armor_vs_cold = 20, armor_vs_fire = 20, armor_vs_acid = 20, armor_vs_electric = 20, bh = 1, hlf = 0.2, mlf = 0.2, llf = 0.2, hrf = 0.2, mrf = 0.2, lrf = 0.2, hlb = 0.2, mlb = 0.2, llb = 0.2, hrb = 0.2, mrb = 0.2, lrb = 0.2 }
+Torso = { d_type = 64, d_val = 3, d_var = 0.5, base_armor = 20, armor_vs_slash = 16, armor_vs_pierce = 16, armor_vs_bludgeon = 16, armor_vs_cold = 20, armor_vs_fire = 20, armor_vs_acid = 20, armor_vs_electric = 20, bh = 2, hlf = 0.4, mlf = 0.4, llf = 0.4, hrf = 0.4, mrf = 0.4, lrf = 0.4, hlb = 0.4, mlb = 0.4, llb = 0.4, hrb = 0.4, mrb = 0.4, lrb = 0.4 }
+Tail = { d_type = 64, d_val = 3, d_var = 0.75, base_armor = 20, armor_vs_slash = 16, armor_vs_pierce = 16, armor_vs_bludgeon = 16, armor_vs_cold = 20, armor_vs_fire = 20, armor_vs_acid = 20, armor_vs_electric = 20, bh = 2, hlf = 0.2, mlf = 0.2, llf = 0.2, hrf = 0.2, mrf = 0.2, lrf = 0.2, hlb = 0.2, mlb = 0.2, llb = 0.2, hrb = 0.2, mrb = 0.2, lrb = 0.2 }
+Wings = { d_type = 64, d_val = 3, d_var = 0.5, base_armor = 10, armor_vs_slash = 8, armor_vs_pierce = 8, armor_vs_bludgeon = 8, armor_vs_cold = 10, armor_vs_fire = 10, armor_vs_acid = 10, armor_vs_electric = 10, bh = 2, hlf = 0.2, mlf = 0.2, llf = 0.2, hrf = 0.2, mrf = 0.2, lrf = 0.2, hlb = 0.2, mlb = 0.2, llb = 0.2, hrb = 0.2, mrb = 0.2, lrb = 0.2 }
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 72938
+
+[[weenie.emote.action]]
+type = "InqMyQuest"
+extent = 1.0
+message = "CookingVat2@16"
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 72939
+
+[[weenie.emote.action]]
+type = "InqMyQuest"
+extent = 1.0
+message = "CookingVat1@17"
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 72940
+
+[[weenie.emote.action]]
+type = "InqMyQuest"
+extent = 1.0
+message = "CookingVat1@18"
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 72941
+
+[[weenie.emote.action]]
+type = "InqMyQuest"
+extent = 1.0
+message = "CookingVat1@19"
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 72942
+
+[[weenie.emote.action]]
+type = "InqMyQuest"
+extent = 1.0
+message = "CookingVat1@20"
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 72943
+
+[[weenie.emote.action]]
+type = "InqMyQuest"
+extent = 1.0
+message = "CookingVat1@21"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "CookingVat2@16"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "melt"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "CookingVat3@16"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "red"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "CookingVat4@16"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "botched"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "CookingVat5@16"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "steam"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "CookingVat6@16"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "smite"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "CookingVat1@16"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "This liquid has already been poured into the vat."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "CookingVat1@17"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "melt"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "CookingVat3@17"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "red"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "CookingVat4@17"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "poison"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "CookingVat5@17"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "gelatin"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "CookingVat6@17"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "black"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "CookingVat2@17"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "This liquid has already been poured into the vat."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "CookingVat1@18"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "red"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "CookingVat2@18"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "red"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "CookingVat4@18"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "botched"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "CookingVat5@18"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "vanish"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "CookingVat6@18"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "flash"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "CookingVat3@18"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "This liquid has already been poured into the vat."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "CookingVat1@19"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "botched"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "CookingVat2@19"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "poison"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "CookingVat3@19"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "botched"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "CookingVat5@19"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "white"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "CookingVat6@19"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "poison"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "CookingVat4@19"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "This liquid has already been poured into the vat."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "CookingVat1@20"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "steam"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "CookingVat2@20"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "gelatin"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "CookingVat3@20"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "vanish"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "CookingVat4@20"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "white"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "CookingVat6@20"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "yellow"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "CookingVat5@20"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "This liquid has already been poured into the vat."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "CookingVat1@21"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "smite"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "CookingVat2@21"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "black"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "CookingVat3@21"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "flash"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "CookingVat4@21"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "poison"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "CookingVat5@21"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "yellow"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "CookingVat6@21"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "This liquid has already been poured into the vat."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "CookingVat2@16"
+
+[[weenie.emote.action]]
+type = "InqMyQuest"
+extent = 1.0
+message = "CookingVat3@16"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "CookingVat3@16"
+
+[[weenie.emote.action]]
+type = "InqMyQuest"
+extent = 1.0
+message = "CookingVat4@16"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "CookingVat4@16"
+
+[[weenie.emote.action]]
+type = "InqMyQuest"
+extent = 1.0
+message = "CookingVat5@16"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "CookingVat5@16"
+
+[[weenie.emote.action]]
+type = "InqMyQuest"
+extent = 1.0
+message = "CookingVat6@16"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "CookingVat6@16"
+
+[[weenie.emote.action]]
+type = "InqMyQuest"
+extent = 1.0
+message = "CookingVat1@16"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "CookingVat1@16"
+
+[[weenie.emote.action]]
+type = "StampMyQuest"
+extent = 1.0
+message = "CookingVat1"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+extent = 1.0
+message = "You pour the liquid into the empty vat."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "CookingVat1@17"
+
+[[weenie.emote.action]]
+type = "InqMyQuest"
+extent = 1.0
+message = "CookingVat3@17"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "CookingVat3@17"
+
+[[weenie.emote.action]]
+type = "InqMyQuest"
+extent = 1.0
+message = "CookingVat4@17"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "CookingVat4@17"
+
+[[weenie.emote.action]]
+type = "InqMyQuest"
+extent = 1.0
+message = "CookingVat5@17"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "CookingVat5@17"
+
+[[weenie.emote.action]]
+type = "InqMyQuest"
+extent = 1.0
+message = "CookingVat6@17"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "CookingVat6@17"
+
+[[weenie.emote.action]]
+type = "InqMyQuest"
+extent = 1.0
+message = "CookingVat2@17"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "CookingVat2@17"
+
+[[weenie.emote.action]]
+type = "StampMyQuest"
+extent = 1.0
+message = "CookingVat2"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+extent = 1.0
+message = "You pour the liquid into the empty vat."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "CookingVat1@18"
+
+[[weenie.emote.action]]
+type = "InqMyQuest"
+extent = 1.0
+message = "CookingVat2@18"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "CookingVat2@18"
+
+[[weenie.emote.action]]
+type = "InqMyQuest"
+extent = 1.0
+message = "CookingVat4@18"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "CookingVat4@18"
+
+[[weenie.emote.action]]
+type = "InqMyQuest"
+extent = 1.0
+message = "CookingVat5@18"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "CookingVat5@18"
+
+[[weenie.emote.action]]
+type = "InqMyQuest"
+extent = 1.0
+message = "CookingVat6@18"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "CookingVat6@18"
+
+[[weenie.emote.action]]
+type = "InqMyQuest"
+extent = 1.0
+message = "CookingVat3@18"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "CookingVat3@18"
+
+[[weenie.emote.action]]
+type = "StampMyQuest"
+extent = 1.0
+message = "CookingVat3"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+extent = 1.0
+message = "You pour the liquid into the empty vat."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "CookingVat1@19"
+
+[[weenie.emote.action]]
+type = "InqMyQuest"
+extent = 1.0
+message = "CookingVat2@19"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "CookingVat2@19"
+
+[[weenie.emote.action]]
+type = "InqMyQuest"
+extent = 1.0
+message = "CookingVat3@19"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "CookingVat3@19"
+
+[[weenie.emote.action]]
+type = "InqMyQuest"
+extent = 1.0
+message = "CookingVat5@19"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "CookingVat5@19"
+
+[[weenie.emote.action]]
+type = "InqMyQuest"
+extent = 1.0
+message = "CookingVat6@19"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "CookingVat6@19"
+
+[[weenie.emote.action]]
+type = "InqMyQuest"
+extent = 1.0
+message = "CookingVat4@19"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "CookingVat4@19"
+
+[[weenie.emote.action]]
+type = "StampMyQuest"
+extent = 1.0
+message = "CookingVat4"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+extent = 1.0
+message = "You pour the liquid into the empty vat."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "CookingVat1@20"
+
+[[weenie.emote.action]]
+type = "InqMyQuest"
+extent = 1.0
+message = "CookingVat2@20"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "CookingVat2@20"
+
+[[weenie.emote.action]]
+type = "InqMyQuest"
+extent = 1.0
+message = "CookingVat3@20"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "CookingVat3@20"
+
+[[weenie.emote.action]]
+type = "InqMyQuest"
+extent = 1.0
+message = "CookingVat4@20"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "CookingVat4@20"
+
+[[weenie.emote.action]]
+type = "InqMyQuest"
+extent = 1.0
+message = "CookingVat6@20"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "CookingVat6@20"
+
+[[weenie.emote.action]]
+type = "InqMyQuest"
+extent = 1.0
+message = "CookingVat5@20"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "CookingVat5@20"
+
+[[weenie.emote.action]]
+type = "StampMyQuest"
+extent = 1.0
+message = "CookingVat5"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+extent = 1.0
+message = "You pour the liquid into the empty vat."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "CookingVat1@21"
+
+[[weenie.emote.action]]
+type = "InqMyQuest"
+extent = 1.0
+message = "CookingVat2@21"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "CookingVat2@21"
+
+[[weenie.emote.action]]
+type = "InqMyQuest"
+extent = 1.0
+message = "CookingVat3@21"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "CookingVat3@21"
+
+[[weenie.emote.action]]
+type = "InqMyQuest"
+extent = 1.0
+message = "CookingVat4@21"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "CookingVat4@21"
+
+[[weenie.emote.action]]
+type = "InqMyQuest"
+extent = 1.0
+message = "CookingVat5@21"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "CookingVat5@21"
+
+[[weenie.emote.action]]
+type = "InqMyQuest"
+extent = 1.0
+message = "CookingVat6@21"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "CookingVat6@21"
+
+[[weenie.emote.action]]
+type = "StampMyQuest"
+extent = 1.0
+message = "CookingVat6"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+extent = 1.0
+message = "You pour the liquid into the empty vat."
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "melt"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You mix some of the liquid in the vial to that already in the vat."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+extent = 1.0
+message = "After stirring carefully you try to remove a vial of solution only to see the vial begin to melt. This mixture most likely isn't suitable for Isparian consumption."
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 2
+extent = 1.0
+message = "reset"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "red"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You mix some of the liquid in the vial to that already in the vat."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 72944
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 2
+extent = 1.0
+message = "reset"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "botched"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You mix some of the liquid in the vial to that already in the vat."
+
+[[weenie.emote.action]]
+type = "LocalSignal"
+order = 1
+extent = 1.0
+message = "OpenPortal"
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 2
+extent = 1.0
+message = "reset"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "steam"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You mix some of the liquid in the vial to that already in the vat."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+extent = 1.0
+message = "Just as you go to fill your vial, the steam causes you to sneeze making you drop and smash the fragile vial."
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 2
+extent = 1.0
+message = "reset"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "smite"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You mix some of the liquid in the vial to that already in the vat."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+extent = 1.0
+message = "Suddenly you begin to feel dizzy and ill."
+
+[[weenie.emote.action]]
+type = "CastSpellInstant"
+order = 2
+extent = 1.0
+spell_id = 2017
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 3
+extent = 1.0
+message = "reset"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "poison"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You mix some of the liquid in the vial to that already in the vat."
+
+[[weenie.emote.action]]
+type = "CastSpellInstant"
+order = 1
+extent = 1.0
+spell_id = 3126
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 2
+extent = 1.0
+message = "reset"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "gelatin"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You mix some of the liquid in the vial to that already in the vat."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+extent = 1.0
+message = "The liquid seems to turn gelatenous before overflowing onto the floor."
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 2
+extent = 1.0
+message = "reset"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "vanish"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You mix some of the liquid in the vial to that already in the vat."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+extent = 1.0
+message = "Suddenly all of the liquid vanishes leaving the vat empty once more."
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 2
+extent = 1.0
+message = "reset"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "flash"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You mix some of the liquid in the vial to that already in the vat."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+extent = 1.0
+message = "Bright lights flash before your eyes."
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 2
+extent = 1.0
+message = "reset"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "reset"
+
+[[weenie.emote.action]]
+type = "EraseMyQuest"
+extent = 1.0
+message = "CookingVat1"
+
+[[weenie.emote.action]]
+type = "EraseMyQuest"
+order = 1
+extent = 1.0
+message = "CookingVat2"
+
+[[weenie.emote.action]]
+type = "EraseMyQuest"
+order = 2
+extent = 1.0
+message = "CookingVat3"
+
+[[weenie.emote.action]]
+type = "EraseMyQuest"
+order = 3
+extent = 1.0
+message = "CookingVat4"
+
+[[weenie.emote.action]]
+type = "EraseMyQuest"
+order = 4
+extent = 1.0
+message = "CookingVat5"
+
+[[weenie.emote.action]]
+type = "EraseMyQuest"
+order = 5
+extent = 1.0
+message = "CookingVat6"

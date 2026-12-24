@@ -3,13 +3,22 @@
 # regenerate it, never edit by hand.
 #
 # Portal: no capture of 2003-06's own; the month before's, with what 2003-08's adds.
+# The spells this month's rows name come from the next table.
 # Cell: no capture of 2003-06's own; the month before's, with what 2003-07's adds.
+# The next captured block headers and terrain open the two new minor stone caves in June.
+# Missing housing maps use later captures until the local data catches up.
+# Land this month had by the wiki's pages, from the first capture that shows it.
+# Land that had changed by this month and its own files lack, from the first capture that shows it.
+# Dungeons and buildings the month's own maps lack come from the first later map that holds them.
 
 [portal]
 base = 2112
 steps = [
   { whole = "portal-2003-06-11", removes = true },
   { adds = "portal-2003-09-15" },
+  { take_spells = [
+    2963, 2964, 2965, 2966, 2967, 2968, 2969, 2970, 2971, 2972, 2973, 2974,
+  ], from = "portal-2003-09-15" },
 ]
 
 [cell]
@@ -23,4 +32,38 @@ steps = [
   { partial = "cell-2003-04-10" },
   { partial = "cell-2003-06-11" },
   { adds = "cell-2003-08-15" },
+  { records = [0xBDB4FFFE, 0xBDB4FFFF, 0xDD34FFFE, 0xDD34FFFF], from = "cell-2003-08-15" },
+  { landblocks = [
+    0x5543, 0x5544, 0x5545, 0x5547, 0x5548, 0x5549, 0x554A, 0x554B, 0x554C, 0x554D,
+    0x554E, 0x554F, 0x5550, 0x5553, 0x5554, 0x5555, 0x5556, 0x5557, 0x5558, 0x555A,
+    0x555B, 0x5663, 0x5666, 0x5668, 0x5669, 0x566A, 0x566C, 0x566D, 0x566E, 0x5670,
+    0x5671, 0x5672, 0x5673, 0x5676, 0x5677, 0x5678,
+  ], from = "cell-2004-02-16" },
+  { landblocks = [
+    0x018C,
+  ], from = "cell-2003-08-15" },
+  { landblocks = [
+    0x0185, 0x01B3, 0x01C6, 0x01E0, 0x01E2,
+  ], from = "cell-2003-08-15" },
+  { landblocks = [
+    0x018B, 0x019B, 0x01A0, 0x01BD, 0x01BE, 0x01C1, 0x01D4, 0x8FB2,
+  ], from = "cell-2003-08-15" },
+  { landblocks = [
+    0x219A,
+  ], from = "cell-2004-02-16" },
+  { records = [0x8EB2FFFF], from = "cell-2003-08-15" },
+  { records = [
+    0xB86F0107, 0xB86F0108, 0xB96F0102, 0xB96F0103, 0xB96F0104, 0xB96F0105, 0xB96F0106, 0xB96F0107,
+    0xB96F0108, 0xB96F0109, 0xB96F010A, 0xB96F010B, 0xB96F010C, 0xB96F010D,
+  ], from = "cell-2004-02-16" },
+  { landblocks = [
+    0x018D, 0x01AA, 0x02FC, 0x02FD,
+  ], from = "cell-2003-08-15" },
+  { landblocks = [
+    0x5657, 0x5659, 0x5D43,
+  ], from = "cell-2004-01-28" },
+  { landblocks = [
+    0x5652, 0x5658, 0x565A, 0x5747, 0x5752, 0x5844, 0x5845, 0x5947, 0x5D44, 0x6348,
+  ], from = "cell-2004-02-16" },
+  { records = [0x3F310100, 0x3F310101, 0x3F310102, 0x3F310103, 0x3F310104, 0x3F310105, 0x3F31FFFE, 0x3F31FFFF], from = "cell-2003-08-15" },
 ]

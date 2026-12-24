@@ -1,0 +1,267 @@
+[[weenie]]
+class = 35401
+class_name = "ace35401-lordcynreftmhoire"
+type = "Creature"
+last_modified = "2022-08-22 03:09:27"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/Strange_Sightings)" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 77
+PaletteTemplate = 90
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+Level = 270
+PhysicsState = 6292504
+RadarBlipColor = 8
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+
+[weenie.bool]
+Stuck = true
+AllowGive = true
+Attackable = false
+
+[weenie.float]
+DefaultScale = 1.3
+UseRadius = 3.0
+Translucency = 0.4
+
+[weenie.string]
+Name = "Lord Cynreft Mhoire"
+Template = "Shade of the Lord of House Mhoire"
+
+[weenie.did]
+Setup = 0x02000001
+MotionTable = 0x09000001
+SoundTable = 0x200000B6
+PaletteBase = 0x0400007E
+Icon = 0x06003447
+PhysicsEffectTable = 0x340000AB
+
+[weenie.attribute]
+Strength = { init_level = 500 }
+Endurance = { init_level = 500 }
+Quickness = { init_level = 300 }
+Coordination = { init_level = 300 }
+Focus = { init_level = 400 }
+Self = { init_level = 400 }
+
+[weenie.vital]
+MaxHealth = { init_level = 20000, current_level = 200250 }
+MaxStamina = { init_level = 4200, current_level = 4700 }
+MaxMana = { init_level = 3500, current_level = 3900 }
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 35394
+stack_size = 1
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 1.0
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "InqMyQuest"
+extent = 1.0
+message = "GYColoRewardGiverInProgress@Countdown"
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 1
+extent = 1.0
+message = "GavePleadingLetter"
+
+[[weenie.emote]]
+category = "Generation"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "LocalBroadcast"
+extent = 1.0
+message = "His corrupted form destroyed, the spirit of Lord Cynreft appears."
+
+[[weenie.emote.action]]
+type = "LocalBroadcast"
+order = 1
+extent = 1.0
+message = "Lord Cynreft says, \"My time on this world is brief! Speak with me quickly heroes.\""
+
+[[weenie.emote.action]]
+type = "StampMyQuest"
+order = 2
+extent = 1.0
+message = "GYColoRewardGiverInProgress"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "GYColoWinRewardReceived"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "I thank you again for your bravery in destroying my corrupted form."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "GYColoRewardGiven"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+extent = 1.0
+message = "GYColoWinRewardReceived"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "You have my thanks. My spirit is free from the corruption of this place. I feel at peace. I can only hope that I am not drawn once again into the corruption."
+
+[[weenie.emote.action]]
+type = "AddCharacterTitle"
+order = 2
+extent = 1.0
+amount = 504
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 3
+extent = 1.0
+message = "Lord Cynreft Mhoire bestows to you the title \"Hero of House Mhoire.\""
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 4
+extent = 1.0
+message = "I can only assume I have you to thank for this brief respite. Take this key. It will open a hidden cache of royal treasure hidden in the graveyard. Search for it."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 5
+extent = 1.0
+message = "Again I thank you for what you have obviously done."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 6
+extent = 1.0
+destination_type = 0
+weenie_class_id = 35402
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 7
+extent = 1.0
+message = "RollForCoins"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "GYColoRewardGiverInProgress@Countdown"
+
+[[weenie.emote.action]]
+type = "LocalSignal"
+extent = 1.0
+message = "GYColoRewardNPCDead"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "GavePleadingLetter"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "CheckReward"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "GYColoWinRewardReceived"
+
+[[weenie.emote.action]]
+type = "UpdateMyQuest"
+extent = 1.0
+message = "GYColoRewardGiven"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "GYColoRewardGiven"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "I thank you again for your bravery in destroying my corrupted form."
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "CheckReward"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "GYColoWinRewardReceived"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.33
+quest = "RollForCoins"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+destination_type = 0
+weenie_class_id = 35383
+stack_size = 3
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.66
+quest = "RollForCoins"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+destination_type = 0
+weenie_class_id = 35383
+stack_size = 4
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "RollForCoins"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+destination_type = 0
+weenie_class_id = 35383
+stack_size = 5
+palette = 0
+shade = 0.0
+try_to_bond = false

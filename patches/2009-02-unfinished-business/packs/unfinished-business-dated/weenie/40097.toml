@@ -1,0 +1,558 @@
+[[weenie]]
+class = 40097
+class_name = "ace40097-jyotsana"
+type = "Creature"
+last_modified = "2022-08-22 03:09:27"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/Unfinished_Business); rewards as its month had them, inferred from the quest pages" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 31
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+Level = 195
+PhysicsState = 6292504
+RadarBlipColor = 8
+Gender = 2
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+HeritageGroup = 2
+
+[weenie.bool]
+Stuck = true
+Attackable = false
+
+[weenie.float]
+UseRadius = 3.0
+
+[weenie.string]
+Name = "Jyotsana"
+Template = "Explorer"
+
+[weenie.did]
+Setup = 0x0200004E
+MotionTable = 0x09000001
+SoundTable = 0x20000002
+PaletteBase = 0x0400007E
+Icon = 0x06001036
+
+[weenie.attribute]
+Strength = { init_level = 290 }
+Endurance = { init_level = 200 }
+Quickness = { init_level = 290 }
+Coordination = { init_level = 290 }
+Focus = { init_level = 150 }
+Self = { init_level = 130 }
+
+[weenie.vital]
+MaxHealth = { init_level = 150, current_level = 250 }
+MaxStamina = { init_level = 150, current_level = 350 }
+MaxMana = { init_level = 100, current_level = 230 }
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 1
+extent = 1.0
+message = "CrystallineMarker25x"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "CrystallineMarker25x"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You've already found all 25 markers."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "CrystallineMarkerStart"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "Found_5"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "CrystallineMarker5x"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "Found_10"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "CrystallineMarkerCounter0109@5x"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+extent = 1.0
+message = "CrystallineMarker5x"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "You've discovered enough crystals to earn a reward. Good work."
+
+[[weenie.emote.action]]
+type = "AwardNoShareXP"
+order = 2
+extent = 1.0
+amount_64 = 14000000
+hero_xp_64 = 0
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 3
+extent = 1.0
+message = "CrystallineMarkerStart"
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 4
+extent = 1.0
+message = "Found_10"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "CrystallineMarker10x"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "Found_15"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "CrystallineMarkerCounter0109@10x"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+extent = 1.0
+message = "CrystallineMarker10x"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "You've discovered enough crystals to earn a reward. Good work."
+
+[[weenie.emote.action]]
+type = "AwardNoShareXP"
+order = 2
+extent = 1.0
+amount_64 = 33000000
+hero_xp_64 = 0
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 3
+extent = 1.0
+message = "CrystallineMarkerStart"
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 4
+extent = 1.0
+message = "Found_15"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "CrystallineMarker15x"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "Found_20"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "CrystallineMarkerCounter0109@15x"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+extent = 1.0
+message = "CrystallineMarker15x"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "You've discovered enough crystals to earn a reward. Good work."
+
+[[weenie.emote.action]]
+type = "AwardNoShareXP"
+order = 2
+extent = 1.0
+amount_64 = 66000000
+hero_xp_64 = 0
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 3
+extent = 1.0
+message = "CrystallineMarkerStart"
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 4
+extent = 1.0
+message = "Found_20"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "CrystallineMarker20x"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "Found_25"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "CrystallineMarkerCounter0109@20x"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+extent = 1.0
+message = "CrystallineMarker20x"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "You've discovered enough crystals to earn a reward. Good work."
+
+[[weenie.emote.action]]
+type = "AwardNoShareXP"
+order = 2
+extent = 1.0
+amount_64 = 120000000
+hero_xp_64 = 0
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 3
+extent = 1.0
+message = "CrystallineMarkerStart"
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 4
+extent = 1.0
+message = "Found_25"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "CrystallineMarkerCounter0109@25x"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+extent = 1.0
+message = "CrystallineMarker25x"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "You've discovered enough crystals to earn a reward. Good work."
+
+[[weenie.emote.action]]
+type = "AwardNoShareXP"
+order = 2
+extent = 1.0
+amount_64 = 200000000
+hero_xp_64 = 0
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 4
+extent = 1.0
+message = "CrystallineMarkerStart"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "CrystallineMarkerStart@StackedRewards"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You have not discovered enough new markers since we last talked. Please return to me when you have found more markers."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "CrystallineMarker25x"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "CrystallineMarkerStart"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "CrystallineMarkerStart"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "I've found a variety of markers in this area and the ground under it."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "If you find these markers you can return to me and I will reward you for every five you discover."
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 2
+extent = 1.0
+message = "CrystallineMarkerStart"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "CrystallineMarker5x"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "CrystallineMarkerCounter0109@5x"
+min = 5
+max = 25
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "CrystallineMarkerCounter0109@5x"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "NotEnough"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "CrystallineMarker10x"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "CrystallineMarkerCounter0109@10x"
+min = 10
+max = 25
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "CrystallineMarkerCounter0109@10x"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "NotEnough"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "CrystallineMarker15x"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "CrystallineMarkerCounter0109@15x"
+min = 15
+max = 25
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "CrystallineMarkerCounter0109@15x"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "NotEnough"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "CrystallineMarker20x"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "CrystallineMarkerCounter0109@20x"
+min = 20
+max = 25
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "CrystallineMarkerCounter0109@20x"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "NotEnough"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "CrystallineMarkerCounter0109@25x"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "NotEnough"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "CrystallineMarkerStart@StackedRewards"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+extent = 1.0
+message = "CrystallineMarkerStart"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "Found_5"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "CrystallineMarker5x"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "Found_10"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "CrystallineMarker10x"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "Found_15"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "CrystallineMarker15x"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "Found_20"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "CrystallineMarker20x"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "Found_25"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "CrystallineMarkerCounter0109@25x"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "NotEnough"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "CrystallineMarkerStart@StackedRewards"
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 130
+palette = 14
+shade = 1.0
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 130
+palette = 14
+shade = 1.0
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 37189
+palette = 2
+shade = 0.75
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 37192
+palette = 2
+shade = 0.75
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 37197
+palette = 2
+shade = 0.75
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 37202
+palette = 2
+shade = 0.75
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 37205
+palette = 2
+shade = 0.75
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 37209
+palette = 2
+shade = 0.75
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 37214
+palette = 2
+shade = 0.75

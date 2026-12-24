@@ -1,0 +1,66 @@
+[[weenie]]
+class = 33802
+class_name = "ace33802-packgrael"
+type = "Hooker"
+last_modified = "2024-05-26 19:09:10"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/Shattering_the_Dark)" }
+
+[weenie.int]
+ItemType = 2048
+EncumbranceVal = 10
+ItemUseable = 1
+Value = 0
+PhysicsState = 1044
+TargetType = 16
+HookPlacement = 103
+HookType = 9
+HookGroup = 1
+
+[weenie.bool]
+Inscribable = true
+
+[weenie.float]
+DefaultScale = 0.6
+
+[weenie.string]
+Name = "Pack Grael"
+Use = "The Pack Grael can be placed on floor and yard hooks."
+LongDesc = "A miniature doll of Grael, the Heart-Render, Black Spear of the Kemeroi, Scourge of Haebrous, and Rage of Shadow.  You can turn this doll in to one of the Emissaries of Ulgrim, who will advance you one character level in exchange.  You can only turn in one doll."
+
+[weenie.did]
+Setup = 0x020015FE
+MotionTable = 0x090001A9
+Icon = 0x060064BA
+PhysicsEffectTable = 0x340000BB
+
+[[weenie.emote]]
+category = "Use"
+probability = 0.5
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x400000D3
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 1
+delay = 0.5
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x40000011
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 1
+delay = 0.5
+extent = 1.0
+motion = 0x41000003

@@ -1,0 +1,60 @@
+[[weenie]]
+class = 81090
+class_name = "ace81090-lieutenantdialossa"
+type = "Creature"
+last_modified = "2024-05-26 19:09:10"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "inferred: the one page of its name gives this patch" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 31
+ItemsCapacity = -1
+ContainersCapacity = -1
+Level = 1
+PhysicsState = 6292504
+ShowableOnRadar = 1
+
+[weenie.bool]
+Stuck = true
+IgnoreCollisions = true
+ReportCollisions = true
+Ethereal = true
+GravityStatus = true
+Visibility = true
+Attackable = false
+UiHidden = true
+
+[weenie.float]
+UseRadius = 3.0
+
+[weenie.string]
+Name = "Lieutenant Dialossa"
+Template = "Activator"
+
+[weenie.did]
+Setup = 0x02000001
+MotionTable = 0x09000001
+SoundTable = 0x20000001
+Icon = 0x06001036
+
+[weenie.attribute]
+Strength = { init_level = 215 }
+Endurance = { init_level = 140 }
+Quickness = { init_level = 180 }
+Coordination = { init_level = 215 }
+Focus = { init_level = 110 }
+Self = { init_level = 115 }
+
+[weenie.vital]
+MaxHealth = { current_level = 70 }
+MaxStamina = { current_level = 140 }
+MaxMana = { current_level = 115 }
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Deliver a green wing to a Sho who specializes in collecting such."

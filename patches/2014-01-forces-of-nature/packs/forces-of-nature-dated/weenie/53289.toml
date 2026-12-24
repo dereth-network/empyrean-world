@@ -1,0 +1,81 @@
+[[weenie]]
+class = 53289
+class_name = "ace53289-lairofholcha"
+type = "Creature"
+last_modified = "2022-03-31 06:02:40"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "by id: class id between classes named in 2014-01-forces-of-nature" }
+
+[weenie.int]
+ItemType = 16
+PaletteTemplate = 40
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+PhysicsState = 6292504
+RadarBlipColor = 4
+ShowableOnRadar = 4
+
+[weenie.bool]
+Stuck = true
+Attackable = false
+AiImmobile = true
+DontTurnOrMoveWhenGiving = true
+NpcLooksLikeObject = true
+
+[weenie.float]
+Shade = 0.5
+DefaultScale = 0.85
+UseRadius = 3.0
+
+[weenie.string]
+Name = "Lair of Holcha"
+Use = "If you have been honored with this champion's password you may use this statue to enter the Champion Arena."
+
+[weenie.did]
+Setup = 0x0200099B
+SoundTable = 0x20000014
+PaletteBase = 0x0400106C
+ClothingBase = 0x10000279
+Icon = 0x06001EE4
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+extent = 1.0
+message = "SocietyRankRadblo_1-1001"
+min = 1
+max = 1001
+stat = 289
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "GauntletBossHolcha_Flag"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "The statue's eyes flash and then fade. You have not met the requirements to enter the %mn."
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "SocietyRankRadblo_1-1001"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "GauntletBossHolcha_Flag"
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "SocietyRankRadblo_1-1001"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You must be a member of the Radiant Blood to enter."

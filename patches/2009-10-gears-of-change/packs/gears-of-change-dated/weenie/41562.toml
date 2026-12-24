@@ -1,0 +1,349 @@
+[[weenie]]
+class = 41562
+class_name = "ace41562-jinato"
+type = "Creature"
+last_modified = "2022-08-22 03:09:27"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/Gears_of_Change)" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 31
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+Level = 70
+PhysicsState = 6292504
+RadarBlipColor = 8
+Gender = 1
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+HeritageGroup = 3
+
+[weenie.bool]
+Stuck = true
+AllowGive = true
+IgnoreCollisions = true
+ReportCollisions = true
+GravityStatus = true
+Attackable = false
+ReportCollisionsAsEnvironment = true
+AllowEdgeSlide = true
+
+[weenie.float]
+UseRadius = 3.0
+
+[weenie.string]
+Name = "Jin Ato"
+Template = "Arcanum Collector"
+
+[weenie.did]
+Setup = 0x02000001
+MotionTable = 0x09000001
+SoundTable = 0x20000001
+PaletteBase = 0x0400007E
+Icon = 0x06001036
+
+[weenie.attribute]
+Strength = { init_level = 290 }
+Endurance = { init_level = 200 }
+Quickness = { init_level = 280 }
+Coordination = { init_level = 290 }
+Focus = { init_level = 190 }
+Self = { init_level = 190 }
+
+[weenie.vital]
+MaxHealth = { init_level = 196 }
+MaxStamina = { init_level = 196 }
+MaxMana = { init_level = 196 }
+
+[weenie.skill]
+MeleeDefense = { sac = 2, init_level = 500 }
+MissileDefense = { sac = 2, init_level = 500 }
+MagicDefense = { sac = 2, init_level = 500 }
+TwoHandedCombat = { sac = 2, init_level = 500 }
+UnarmedCombat = { sac = 2, init_level = 500 }
+Bow = { sac = 2, init_level = 500 }
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 40760
+palette = 20
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 37190
+palette = 2
+shade = 0.5
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 37198
+palette = 2
+shade = 0.5
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 37203
+palette = 2
+shade = 0.5
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 37206
+palette = 2
+shade = 0.5
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 127
+palette = 2
+shade = 0.5
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 130
+palette = 2
+shade = 0.5
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 37215
+palette = 2
+shade = 0.5
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 37211
+palette = 2
+shade = 0.5
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 41566
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 1
+delay = 0.1
+extent = 1.0
+message = "DepletedAetheriumOreCollection"
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 41563
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+extent = 1.0
+message = "Jin Ato examines the piece while you explain where it came from."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 0.5
+extent = 1.0
+message = "I see we've recovered another Gearknight core fragment. This will be very useful in our work."
+
+[[weenie.emote.action]]
+type = "AwardXP"
+order = 3
+extent = 1.0
+amount_64 = 10000
+hero_xp_64 = 0
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 41564
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+extent = 1.0
+message = "Jin Ato examines the piece while you explain where it came from."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 0.5
+extent = 1.0
+message = "I see we've recovered another Gearknight core fragment."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+delay = 0.5
+extent = 1.0
+message = "This one is much more impressive than most. This deserves a far more significant reward."
+
+[[weenie.emote.action]]
+type = "AwardLevelProportionalXP"
+order = 4
+extent = 1.0
+min_64 = 0
+max_64 = 1000000
+display = false
+percent = 0.2
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 41565
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+extent = 1.0
+message = "Jin Ato examines the piece while you explain where it came from."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 0.5
+extent = 1.0
+message = "I see we've recovered another Gearknight core fragment."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+delay = 0.5
+extent = 1.0
+message = "This one is much more impressive than most. This deserves a far more significant reward."
+
+[[weenie.emote.action]]
+type = "AwardLevelProportionalXP"
+order = 4
+extent = 1.0
+min_64 = 0
+max_64 = 1000000
+display = false
+percent = 0.2
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Greetings adventurer. I am Jin Ato a member of the Arcanum. The arcanum sent me to retrieve remnants of Gearknight as well as anything else you may collect from their encampment."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 0.5
+extent = 1.0
+message = "I have been instructed to reward adventurers for lots of 10 Depleted Aetherium Ore as well as Gold Aetherium Core Fragments once a day."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+delay = 0.5
+extent = 1.0
+message = "I'll also accept fragments of any Gearknight cores you may find. I'll take as many as you can get me."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "DepletedAetheriumOreCollection"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 0.1
+extent = 1.0
+message = "I only have enough supplies to reward you once a day."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+extent = 1.0
+message = "DepletedAetheriumOreCollection@%tqt"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "DepletedAetheriumOreCollection"
+
+[[weenie.emote.action]]
+type = "InqOwnsItems"
+extent = 1.0
+message = "HasDepletedOres"
+destination_type = 0
+weenie_class_id = 41566
+stack_size = 10
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "HasDepletedOres"
+
+[[weenie.emote.action]]
+type = "TakeItems"
+extent = 1.0
+destination_type = 0
+weenie_class_id = 41566
+stack_size = 10
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Excellent a stack of 10 Depleted Aetherium Ore. Please, accept this reward for your service to the Arcanum."
+amount = 0
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 2
+extent = 1.0
+message = "DepletedAetheriumOreCollection"
+amount = 0
+
+[[weenie.emote.action]]
+type = "AwardLevelProportionalXP"
+order = 3
+extent = 1.0
+min_64 = 0
+max_64 = 2000000
+display = false
+percent = 0.2
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "HasDepletedOres"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Come back when you've collected at least 10 of these ores."
+amount = 0

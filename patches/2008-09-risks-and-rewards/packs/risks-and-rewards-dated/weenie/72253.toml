@@ -1,0 +1,205 @@
+[[weenie]]
+class = 72253
+class_name = "ace72253-rangerlordgrymarmhoire"
+type = "Creature"
+last_modified = "2022-08-22 03:09:27"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/Risks_and_Rewards)" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 77
+PaletteTemplate = 14
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+Level = 300
+ResistItemAppraisal = 9999
+PhysicsState = 6292508
+RadarBlipColor = 8
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+
+[weenie.bool]
+Stuck = true
+Attackable = false
+
+[weenie.float]
+Shade = 0.0
+DefaultScale = 1.3
+UseRadius = 3.0
+Translucency = 0.4
+
+[weenie.string]
+Name = "Ranger Lord Grymar Mhoire"
+Template = "Shade of Ranger Lord Grymar"
+
+[weenie.did]
+Setup = 0x0200185A
+MotionTable = 0x09000001
+SoundTable = 0x200000B6
+PaletteBase = 0x0400007E
+ClothingBase = 0x10000759
+Icon = 0x06003447
+PhysicsEffectTable = 0x340000AB
+
+[[weenie.create_list]]
+destination_type = 10
+weenie_class_id = 31802
+palette = 20
+shade = 1.0
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 1.0
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "InqMyQuest"
+extent = 1.0
+message = "GYColoRewardGiverInProgress@Countdown"
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+order = 1
+extent = 1.0
+message = "GYColoRewardGiven@10-10"
+min = 10
+max = 10
+
+[[weenie.emote]]
+category = "Generation"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "LocalBroadcast"
+extent = 1.0
+message = "His corrupted forest form destroyed, the spirit of Lord Grymar appears."
+
+[[weenie.emote.action]]
+type = "LocalBroadcast"
+order = 1
+extent = 1.0
+message = "Lord Grymar says, \"I can linger in this wood for only a short time. Come speak gentlefolk.\""
+
+[[weenie.emote.action]]
+type = "StampMyQuest"
+order = 2
+extent = 1.0
+message = "GYColoRewardGiverInProgress"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "GYColoRewardGiven@10-10"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "I am sorry hero, but I have no more keys to give."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "LordGrymarRewardWait"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "I am sorry hero, but I have no more keys to give."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "GYColoRewardGiverInProgress@Countdown"
+
+[[weenie.emote.action]]
+type = "LocalSignal"
+extent = 1.0
+message = "SpawnRemains"
+
+[[weenie.emote.action]]
+type = "StopEvent"
+order = 1
+extent = 1.0
+message = "LordGrymarWin"
+
+[[weenie.emote.action]]
+type = "DeleteSelf"
+order = 2
+extent = 1.0
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "GYColoRewardGiven@10-10"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "LordGrymarRewardWait"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "LordGrymarRewardWait"
+
+[[weenie.emote.action]]
+type = "StampMyQuest"
+extent = 1.0
+message = "GYColoRewardGiven"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 1
+extent = 1.0
+message = "LordGrymarRewardWait"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "The corruption of my spirit binds me to these trees. I can feel the burning of the wood as if it was my own flesh."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+extent = 1.0
+message = "You have my thanks for becoming watchers of this wood, however burnt. Take my key and seek my hidden vault. The treasures there are yours."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 4
+extent = 1.0
+destination_type = 0
+weenie_class_id = 38885
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 5
+extent = 1.0
+message = "I thank you for your skill and bravery."
+
+[[weenie.emote.action]]
+type = "AddCharacterTitle"
+order = 6
+extent = 1.0
+amount = 601
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 7
+extent = 1.0
+message = "Ranger Lord Grymar Mhoire bestows to you the title \"Warden of the Burning Wood.\""

@@ -1,0 +1,140 @@
+[[weenie]]
+class = 38973
+class_name = "ace38973-carenziracer"
+type = "Creature"
+last_modified = "2022-08-22 03:09:27"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/Risks_and_Rewards)" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 55
+PaletteTemplate = 53
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+Level = 100
+PhysicsState = 6292504
+RadarBlipColor = 8
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+
+[weenie.bool]
+Stuck = true
+AllowGive = true
+Attackable = false
+NpcInteractsSilently = true
+
+[weenie.float]
+UseRadius = 3.0
+
+[weenie.string]
+Name = "Carenzi Racer"
+Template = "(5)"
+
+[weenie.did]
+Setup = 0x02001019
+MotionTable = 0x090000BD
+SoundTable = 0x2000007B
+PaletteBase = 0x040016E2
+ClothingBase = 0x100004FC
+Icon = 0x0600210A
+PhysicsEffectTable = 0x34000091
+
+[weenie.attribute]
+Strength = { init_level = 520 }
+Endurance = { init_level = 600 }
+Quickness = { init_level = 500 }
+Coordination = { init_level = 500 }
+Focus = { init_level = 140 }
+Self = { init_level = 180 }
+
+[weenie.vital]
+MaxHealth = { init_level = 7700, current_level = 8000 }
+MaxStamina = { init_level = 7400, current_level = 8000 }
+MaxMana = { current_level = 180 }
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 38964
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+extent = 1.0
+message = "CarenziRaceBetterR1"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 1
+extent = 1.0
+message = "CarenziRaceBetterR2"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 2
+extent = 1.0
+message = "CarenziRaceBetterR3"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 3
+extent = 1.0
+message = "CarenziRaceBetterR4"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 4
+extent = 1.0
+message = "CarenziRaceBetterR5"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 5
+extent = 1.0
+message = "CarenziRaceBetterR6"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 6
+extent = 1.0
+message = "CarenziRaceBetterR7"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 7
+extent = 1.0
+message = "CarenziRaceBetterR8"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 8
+extent = 1.0
+message = "The Carenzi takes a bite out of the ticket apparently relishing the flavor. Your bet is now on Carenzi Racer 5. All previous bets are invalid."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 9
+extent = 1.0
+message = "The Carenzi bites the ticket in half, and you now have a Carenzi Race Ticket Stub."
+
+[[weenie.emote.action]]
+type = "TakeItems"
+order = 10
+extent = 1.0
+destination_type = 0
+weenie_class_id = 38965
+stack_size = -1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Give"
+order = 11
+extent = 1.0
+destination_type = 0
+weenie_class_id = 38965
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false

@@ -1,0 +1,91 @@
+[[weenie]]
+class = 36652
+class_name = "ace36652-energycage"
+type = "Creature"
+last_modified = "2024-07-15 02:34:18"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "by id: class id between classes named in 2007-11-children-of-the-prodigal-lord" }
+
+[weenie.int]
+ItemType = 16
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+MaxGeneratedObjects = 1
+InitGeneratedObjects = 1
+PhysicsState = 1032
+GeneratorDestructionType = 2
+ShowableOnRadar = 4
+
+[weenie.bool]
+Stuck = true
+AllowGive = true
+Attackable = false
+NoCorpse = true
+AiImmobile = true
+DontTurnOrMoveWhenGiving = true
+NpcLooksLikeObject = true
+
+[weenie.float]
+RegenerationInterval = 300.0
+GeneratorRadius = 10.0
+UseRadius = 1.0
+
+[weenie.string]
+Name = "Energy Cage"
+
+[weenie.did]
+Setup = 0x020016F2
+MotionTable = 0x090000CB
+SoundTable = 0x20000059
+Icon = 0x06001D4F
+PhysicsEffectTable = 0x3400006B
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 36704
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "The energy cage surrounding Lord Kresovus bursts apart in a magical discharge."
+
+[[weenie.emote.action]]
+type = "LocalSignal"
+order = 1
+extent = 1.0
+message = "SpawnKresovus"
+
+[[weenie.emote.action]]
+type = "KillSelf"
+order = 2
+extent = 1.0
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You touch the cage but it shocks your hand."
+
+[[weenie.generator]]
+probability = -1.0
+weenie_class_id = 36689
+delay = 1.0
+init_create = 1
+max_create = 1
+when_create = 1
+where_create = 4
+stack_size = 0
+palette_id = 0
+shade = 0.0
+obj_cell_id = 0x009F0118
+origin_x = 110.0
+origin_y = -70.0
+origin_z = -53.99
+angles_w = 0.453596
+angles_x = 0.0
+angles_y = 0.0
+angles_z = 0.891207

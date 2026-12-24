@@ -1,0 +1,174 @@
+[[weenie]]
+class = 29315
+remove_fields = ["skill.ArcaneLore", "spell_book.1097", "spell_book.1481"]
+class_name = "knathdivda"
+type = "Creature"
+last_modified = "2022-12-04 19:04:52"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page; February 2005's database holds it unused (https://wiki.dereth.network/wiki/Throne_of_Destiny_(expansion))" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 21
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 1
+Level = 80
+ArmorType = 0
+CombatMode = 1
+TargetingTactic = 3
+PhysicsState = 1032
+ShowableOnRadar = 2
+XpOverride = 30000
+
+[weenie.bool]
+Stuck = true
+AiUsesMana = true
+IgnoreCollisions = false
+ReportCollisions = true
+Ethereal = false
+GravityStatus = true
+Attackable = true
+NeverFailCasting = true
+
+[weenie.float]
+HeartbeatInterval = 5.0
+HeartbeatTimestamp = 0.0
+HealthRate = 1.0
+StaminaRate = 5.0
+ManaRate = 5.0
+ArmorModVsSlash = 0.49
+ArmorModVsPierce = 0.63
+ArmorModVsBludgeon = 0.27
+ArmorModVsCold = 0.49
+ArmorModVsFire = 0.8
+ArmorModVsAcid = 0.8
+ArmorModVsElectric = 0.7
+VisualAwarenessRange = 20.0
+PowerupTime = 1.0
+ChargeSpeed = 1.0
+DefaultScale = 1.1
+ResistSlash = 0.75
+ResistPierce = 0.86
+ResistBludgeon = 0.58
+ResistFire = 1.0
+ResistCold = 0.75
+ResistAcid = 1.0
+ResistElectric = 1.0
+ResistHealthBoost = 1.0
+ResistStaminaDrain = 1.0
+ResistStaminaBoost = 1.0
+ResistManaDrain = 1.0
+ResistManaBoost = 1.0
+Translucency = 0.5
+AiUseMagicDelay = 2.0
+ObviousRadarRange = 10.0
+ResistHealthDrain = 1.0
+
+[weenie.string]
+Name = "K'nath Di'vda"
+
+[weenie.did]
+Setup = 0x020004AF
+MotionTable = 0x09000032
+SoundTable = 0x20000048
+CombatTable = 0x3000001A
+Icon = 0x0600141B
+PhysicsEffectTable = 0x3400001D
+DeathTreasureType = 0x000001C2
+
+[weenie.attribute]
+Strength = { init_level = 140 }
+Endurance = { init_level = 210 }
+Quickness = { init_level = 85 }
+Coordination = { init_level = 220 }
+Focus = { init_level = 300 }
+Self = { init_level = 300 }
+
+[weenie.vital]
+MaxHealth = { init_level = 195, current_level = 205 }
+MaxStamina = { init_level = 200, current_level = 220 }
+MaxMana = { init_level = 200, current_level = 220 }
+
+[weenie.skill]
+MeleeDefense = { sac = 3, init_level = 235 }
+MissileDefense = { sac = 3, init_level = 345 }
+MagicDefense = { sac = 3, init_level = 205 }
+Deception = { sac = 2, init_level = 40 }
+Run = { sac = 2, init_level = 30 }
+ItemEnchantment = { sac = 3, init_level = 110 }
+LifeMagic = { sac = 3, init_level = 110 }
+WarMagic = { sac = 3, init_level = 110 }
+UnarmedCombat = { sac = 3, init_level = 225 }
+
+[weenie.body_part]
+Head = { d_type = 4, d_val = 45, d_var = 0.3, base_armor = 210, armor_vs_slash = 103, armor_vs_pierce = 132, armor_vs_bludgeon = 57, armor_vs_cold = 103, armor_vs_fire = 168, armor_vs_acid = 168, armor_vs_electric = 147, bh = 1, hlf = 0.2, mlf = 0.2, llf = 0.2, hrf = 0.2, mrf = 0.2, lrf = 0.2, hlb = 0.2, mlb = 0.2, llb = 0.2, hrb = 0.2, mrb = 0.2, lrb = 0.2 }
+Abdomen = { d_type = 4, base_armor = 210, armor_vs_slash = 103, armor_vs_pierce = 132, armor_vs_bludgeon = 57, armor_vs_cold = 103, armor_vs_fire = 168, armor_vs_acid = 168, armor_vs_electric = 147, bh = 3, hlf = 0.2, mlf = 0.2, llf = 0.2, hrf = 0.2, mrf = 0.2, lrf = 0.2, hlb = 0.2, mlb = 0.2, llb = 0.2, hrb = 0.2, mrb = 0.2, lrb = 0.2 }
+UpperLeg = { d_type = 4, base_armor = 210, armor_vs_slash = 103, armor_vs_pierce = 132, armor_vs_bludgeon = 57, armor_vs_cold = 103, armor_vs_fire = 168, armor_vs_acid = 168, armor_vs_electric = 147, bh = 3, hlf = 0.2, mlf = 0.2, llf = 0.2, hrf = 0.2, mrf = 0.2, lrf = 0.2, hlb = 0.2, mlb = 0.2, llb = 0.2, hrb = 0.2, mrb = 0.2, lrb = 0.2 }
+Torso = { d_type = 4, base_armor = 210, armor_vs_slash = 103, armor_vs_pierce = 132, armor_vs_bludgeon = 57, armor_vs_cold = 103, armor_vs_fire = 168, armor_vs_acid = 168, armor_vs_electric = 147, bh = 2, hlf = 0.4, mlf = 0.4, llf = 0.4, hrf = 0.4, mrf = 0.4, lrf = 0.4, hlb = 0.4, mlb = 0.4, llb = 0.4, hrb = 0.4, mrb = 0.4, lrb = 0.4 }
+
+[weenie.spell_book]
+128 = 2.07
+148 = 2.07
+1087 = 2.05
+1325 = 2.05
+2714 = 2.06
+2735 = 2.06
+
+[[weenie.create_list]]
+destination_type = 9
+weenie_class_id = 5789
+shade = 0.2
+
+[[weenie.create_list]]
+destination_type = 9
+shade = 0.8
+
+[[weenie.create_list]]
+destination_type = 9
+weenie_class_id = 6876
+stack_size = -1
+shade = 0.2
+
+[[weenie.create_list]]
+destination_type = 9
+shade = 0.8
+
+[[weenie.create_list]]
+destination_type = 9
+weenie_class_id = 31222
+stack_size = -1
+shade = 0.25
+
+[[weenie.create_list]]
+destination_type = 9
+shade = 0.75
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.095
+style = 0x8000003C
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000052
+message = ""
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.1
+style = 0x8000003C
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000051
+message = ""
+
+[[weenie.event_filter]]
+event = 94
+
+[[weenie.event_filter]]
+event = 414

@@ -1,0 +1,68 @@
+[[weenie]]
+class = 34268
+class_name = "ace34268-messengerscollar"
+type = "Generic"
+last_modified = "2021-11-01 00:00:00"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page; not before 2008-04-upping-the-ante, whose files first have its model, destination or skill (https://wiki.dereth.network/wiki/Upping_the_Ante)" }
+
+[weenie.int]
+ItemType = 8
+EncumbranceVal = 90
+ValidLocations = 32768
+ItemUseable = 1
+Value = 10000
+Bonded = 0
+PhysicsState = 1044
+ItemSpellcraft = 600
+ItemCurMana = 960
+ItemMaxMana = 960
+ItemDifficulty = 210
+Attuned = 0
+HookType = 2
+WieldRequirements = 7
+WieldSkillType = 1
+WieldDifficulty = 90
+
+[weenie.bool]
+Inscribable = true
+IsSellable = true
+
+[weenie.float]
+ManaRate = -0.033
+DefaultScale = 0.67
+
+[weenie.string]
+Name = "Messenger's Collar"
+Use = "Perhaps a translator could make something of the symbol on the collar."
+LongDesc = "A thick leather collar studded with black metal rings. It bears a strange falatacot symbol."
+Quest = "MessengersCollar_Pickup"
+
+[weenie.did]
+Setup = 0x020017E6
+SoundTable = 0x20000014
+Icon = 0x0600657E
+PhysicsEffectTable = 0x3400002B
+
+[weenie.spell_book]
+3312 = 2.0
+3313 = 2.0
+4026 = 2.0
+4027 = 2.0
+
+[[weenie.emote]]
+category = "Wield"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "StampQuest"
+extent = 1.0
+message = "IkzisikTikaRiZikmaFlag"
+
+[[weenie.emote]]
+category = "UnWield"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+extent = 1.0
+message = "IkzisikTikaRiZikmaFlag"

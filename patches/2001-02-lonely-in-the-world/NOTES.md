@@ -9,3 +9,10 @@ The patch notes themselves are the original game's text, so they are linked here
 - [The wiki's page for Lonely In The World](https://wiki.dereth.network/wiki/Lonely_In_The_World)
 - [Announcements](https://wiki.dereth.network/wiki/Announcements_-_2001/02_-_Lonely_In_The_World)
 - [Release notes](https://wiki.dereth.network/wiki/Announcements_-_2001/02_-_Lonely_In_The_World#Release_Notes)
+
+## The wandering vendors
+
+[Spertat the Ursuin Hunter](https://wiki.dereth.network/wiki/Spertat_the_Ursuin_Hunter) is common in the Tiofor woods, two camps to a landblock in places. That is the density of
+January 2003's own spawn map, a little lower: it would put about 780 of these camps in the world, this month's lists about 620.
+The other two vendors, Hasina and Zairente, are rare in both. No spawn map between Launch and January 2003 is known, so how many
+stood there in 2001 isn't either.

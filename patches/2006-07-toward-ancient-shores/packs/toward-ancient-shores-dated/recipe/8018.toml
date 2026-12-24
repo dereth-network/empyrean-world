@@ -1,0 +1,45 @@
+[[recipe]]
+id = 8018
+skill = 29
+salvage_type = 1
+success_message = "You apply the steel."
+fail_message = "You apply the steel, but in the process you destroy the target."
+success_destroy_source_chance = 1.0
+success_destroy_source_amount = 1
+fail_destroy_source_chance = 1.0
+fail_destroy_source_amount = 1
+fail_destroy_target_chance = 1.0
+fail_destroy_target_amount = 1
+last_modified = "2021-11-01 00:00:00"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "inferred: with the last class it joins, a hand-made pack" }
+
+[[recipe.mod]]
+executes_on_success = true
+data_id = 939524113
+
+[[recipe.mod]]
+executes_on_success = true
+
+[[recipe.mod.string]]
+index = 3
+stat = 39
+enum = 3
+
+[[recipe.require_int]]
+stat = 105
+value = 1
+enum = 2
+message = "The target item cannot be tinkered!"
+
+[[recipe.require_int]]
+stat = 171
+value = 10
+enum = 3
+message = "The target item has been tinkered too many times already!"
+
+[[recipe.require_int]]
+index = 1
+stat = 92
+value = 100
+enum = 2
+message = "The material is not complete!"

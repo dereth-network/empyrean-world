@@ -1,0 +1,83 @@
+[[weenie]]
+class = 72258
+class_name = "ace72258-wall"
+type = "Creature"
+last_modified = "2021-11-29 06:19:28"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "inferred: shares its quest flags with classes of this patch" }
+
+[weenie.int]
+ItemType = 16
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+PhysicsState = 1032
+RadarBlipColor = 3
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+
+[weenie.bool]
+Stuck = true
+AllowGive = true
+IgnoreCollisions = true
+ReportCollisions = true
+Ethereal = false
+Attackable = false
+AiImmobile = true
+DontTurnOrMoveWhenGiving = true
+NpcLooksLikeObject = true
+
+[weenie.float]
+UseRadius = 0.1
+
+[weenie.string]
+Name = "Wall"
+
+[weenie.did]
+Setup = 0x02001747
+MotionTable = 0x0900019B
+SoundTable = 0x20000059
+Icon = 0x0600355C
+PhysicsEffectTable = 0x34000060
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 37144
+
+[[weenie.emote.action]]
+type = "StampQuest"
+extent = 1.0
+message = "GaveJesterLetter"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+extent = 1.0
+message = "A very loud whisper can be heard coming from the hole in the wall. \"Thanks for the letter! Things get kind of crazy in here sometimes, but I can hold on now that I know she still loves me.\""
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 2
+extent = 1.0
+message = "The Jester tells you, \"Psst! You can go on just a bit further into the prison and help me out. It's not that dangerous really. Just a little deadly. Find my entombment wall and knock it down. That's all, just a little demolition and I'll be out of your hair. It's really not asking too much is it?\""
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "The Jester says, \"Hello?\""
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+extent = 1.0
+message = "An oddly humorous voice cries out for help."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 2
+extent = 1.0
+message = "The Jester tells you, \"Please, please set me free. I was only trying to help.\""

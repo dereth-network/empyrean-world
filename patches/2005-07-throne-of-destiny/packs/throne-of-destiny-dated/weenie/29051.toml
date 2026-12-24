@@ -1,0 +1,310 @@
+[[weenie]]
+class = 29051
+remove_fields = ["body_part.Abdomen", "body_part.Chest", "body_part.Foot", "body_part.Hand", "body_part.Head", "body_part.LowerArm", "body_part.LowerLeg", "body_part.UpperArm", "body_part.UpperLeg", "bool.AiImmobile", "bool.Ethereal", "did.ClothingBase", "did.CombatTable", "float.ArmorModVsAcid", "float.ArmorModVsBludgeon", "float.ArmorModVsCold", "float.ArmorModVsElectric", "float.ArmorModVsFire", "float.ArmorModVsPierce", "float.ArmorModVsSlash", "float.HealthRate", "float.ManaRate", "float.ObviousRadarRange", "float.ResistAcid", "float.ResistBludgeon", "float.ResistCold", "float.ResistElectric", "float.ResistFire", "float.ResistHealthBoost", "float.ResistHealthDrain", "float.ResistManaBoost", "float.ResistManaDrain", "float.ResistPierce", "float.ResistSlash", "float.ResistStaminaBoost", "float.ResistStaminaDrain", "float.Shade", "float.StaminaRate", "int.ArmorType", "int.Mass", "int.PaletteTemplate", "int.XpOverride", "string.HeritageGroup", "string.Sex"]
+class_name = "sanamarseneschaldalmour"
+type = "Creature"
+last_modified = "2022-08-22 03:09:27"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page; February 2005's database holds it unused (https://wiki.dereth.network/wiki/Throne_of_Destiny_(expansion))" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 31
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+Level = 6
+PhysicsState = 6292504
+RadarBlipColor = 8
+Gender = 1
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+HeritageGroup = 4
+
+[weenie.bool]
+Stuck = true
+AllowGive = true
+IgnoreCollisions = true
+ReportCollisions = true
+GravityStatus = true
+Attackable = false
+ReportCollisionsAsEnvironment = true
+AllowEdgeSlide = true
+
+[weenie.float]
+UseRadius = 3.0
+
+[weenie.string]
+Name = "Seneschal Dalmour"
+Template = "King's Seneschal"
+
+[weenie.did]
+Setup = 0x02000001
+MotionTable = 0x09000001
+SoundTable = 0x20000001
+PaletteBase = 0x0400007E
+Icon = 0x06000FF1
+
+[weenie.attribute]
+Strength = { init_level = 60 }
+Endurance = { init_level = 70 }
+Quickness = { init_level = 80 }
+Coordination = { init_level = 50 }
+Focus = { init_level = 120 }
+Self = { init_level = 130 }
+
+[weenie.vital]
+MaxHealth = { init_level = 10, current_level = 45 }
+MaxStamina = { init_level = 10, current_level = 80 }
+MaxMana = { init_level = 10, current_level = 140 }
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 28607
+stack_size = -1
+palette = 14
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 28606
+stack_size = -1
+palette = 5
+shade = 0.0116
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 56
+stack_size = -1
+palette = 4
+shade = 0.25
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 28610
+stack_size = -1
+palette = 4
+shade = 0.25
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.085
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000051
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.1
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000052
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.15
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000053
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.2
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000054
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 29054
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 1
+extent = 1.0
+message = "FledgemasterTuskRepeat"
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 1
+extent = 1.0
+message = "fledgemastertusk"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "FledgemasterTuskRepeat"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You've returned with another Fledgemaster's Tusk!"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "Please accept this on behalf of the king."
+
+[[weenie.emote.action]]
+type = "AwardNoShareXP"
+order = 2
+extent = 1.0
+amount_64 = 1000
+hero_xp_64 = 0
+
+[[weenie.emote.action]]
+type = "Give"
+order = 3
+extent = 1.0
+destination_type = 0
+weenie_class_id = 273
+stack_size = 1000
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 4
+delay = 1.0
+extent = 1.0
+message = "With your help we shall push the Ruschk off of Viamontian lands."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 5
+delay = 1.0
+extent = 1.0
+message = "Please continue your service to the king."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "fledgemastertusk"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "With your help we shall push the Ruschk off of Viamontian lands."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "Please continue your service to the king."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "FledgemasterTuskRepeat"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "I thank you for your service to the kingdom."
+
+[[weenie.emote.action]]
+type = "AwardNoShareXP"
+order = 1
+extent = 1.0
+amount_64 = 1000
+hero_xp_64 = 0
+
+[[weenie.emote.action]]
+type = "Give"
+order = 2
+extent = 1.0
+destination_type = 0
+weenie_class_id = 29050
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+delay = 1.0
+extent = 1.0
+message = "The Ruschk incursions are still on the rise."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 4
+delay = 1.0
+extent = 1.0
+message = "Please continue your good work."
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 5
+extent = 1.0
+message = "FledgemasterTuskRepeat"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "fledgemastertusk"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Due to the ever increasing encroachment of the Ruschk upon our lands and the unlawful poaching of the king's animals, the king has decreed that a bounty shall be awarded for every Fledgemaster's Tusk."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "You! It is your duty to help stave off the Ruschk."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "Go forth for king and country!"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+delay = 1.0
+extent = 1.0
+message = "Ruschk camps have been spotted on the icy beaches north of here."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 4
+delay = 1.0
+extent = 1.0
+message = "Return when you have a Fledgemaster's Tusk and you shall be handsomely rewarded."

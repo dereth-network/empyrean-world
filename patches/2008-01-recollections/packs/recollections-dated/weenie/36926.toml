@@ -1,0 +1,312 @@
+[[weenie]]
+class = 36926
+class_name = "ace36926-shadeofdule"
+type = "Creature"
+last_modified = "2025-06-22 19:05:31"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/Recollections)" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 22
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+Level = 800
+PhysicsState = 2098200
+RadarBlipColor = 8
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+DamageRating = 5
+
+[weenie.bool]
+Stuck = true
+AllowGive = true
+Attackable = false
+
+[weenie.float]
+DefaultScale = 1.3
+Translucency = 0.4
+
+[weenie.string]
+Name = "Shade of Dule"
+Template = "Walker of Dreams"
+
+[weenie.did]
+Setup = 0x02000001
+MotionTable = 0x090001A8
+SoundTable = 0x20000001
+PaletteBase = 0x0400007E
+Icon = 0x06001BBD
+PhysicsEffectTable = 0x34000063
+
+[weenie.attribute]
+Strength = { init_level = 1000 }
+Endurance = { init_level = 1000 }
+Quickness = { init_level = 500 }
+Coordination = { init_level = 500 }
+Focus = { init_level = 800 }
+Self = { init_level = 800 }
+
+[weenie.vital]
+MaxHealth = { init_level = 100, current_level = 600 }
+MaxStamina = { init_level = 150, current_level = 1150 }
+MaxMana = { init_level = 150, current_level = 950 }
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 33105
+stack_size = 1
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 33083
+stack_size = 1
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 21159
+stack_size = 1
+palette = 93
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 21152
+stack_size = 1
+palette = 93
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 21157
+stack_size = 1
+palette = 93
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 21151
+stack_size = 1
+palette = 93
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 21153
+stack_size = 1
+palette = 93
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 21154
+stack_size = 1
+palette = 93
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 21155
+stack_size = 1
+palette = 93
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 21150
+stack_size = 1
+palette = 93
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 87038
+stack_size = 1
+palette = 93
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 2597
+stack_size = 1
+palette = 92
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 2588
+stack_size = 1
+palette = 14
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 36924
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "Well done! The skull of poor young Avoren. Ilservian's rage was so great... But this sentimentality serves no one, does it? I am now one step closer to freedom from this prison realm that Aerbax constructed. The Hopeslayer of this dream realm will never recover this skull, and will thus remain vulnerable... But you all have more work to do. You must defeat this shade of my former master. I believe your agent of Asheron waiting in the \"real\" world seeks some trophy of the encounter... A claw will do, and there ought to be enough claws on that beast to supply all of you..."
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 3
+extent = 1.0
+motion = 0x400000D3
+
+[[weenie.emote.action]]
+type = "CastSpellInstant"
+order = 4
+extent = 1.0
+spell_id = 157
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 5
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "StampFellowQuest"
+order = 6
+extent = 1.0
+message = "shadeofduleportalfellow"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 7
+extent = 1.0
+message = "shadeofduleportal"
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqFellowQuest"
+order = 2
+extent = 1.0
+message = "shadeofduleportalfellow"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "shadeofduleportalfellow"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "I've sent you through this portal once before, have I?  What happened, did the paroxysms of this half-realized Hopeslayer send you back to your mortal mooring?  Whatever the problem, I suppose I can re-open the portal for you..."
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 1
+extent = 1.0
+motion = 0x400000D3
+
+[[weenie.emote.action]]
+type = "CastSpellInstant"
+order = 2
+extent = 1.0
+spell_id = 157
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 3
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "shadeofduleportal"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "I've sent you through this portal once before, have I?  What happened, did the paroxysms of this half-realized Hopeslayer send you back to your mortal mooring?  Whatever the problem, I suppose I can re-open the portal for you..."
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 1
+extent = 1.0
+motion = 0x400000D3
+
+[[weenie.emote.action]]
+type = "CastSpellInstant"
+order = 2
+extent = 1.0
+spell_id = 157
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 3
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "shadeofduleportalfellow"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Human! You can help end my bizarre imprisonment here by that unjumped bag of air Aerbax. Some half-formed shade of the Hopeslayer himself awaits in the chambers below! An agent of Aerbax, a creature known as the Thief of Dreams, has taken the skull of Avoren Palacost, and seeks to destroy humanity's accomplishment in defeating Bael'Zharon! You must act quickly, and stop the Thief of Dreams from coming through here with the skull! Take the skull from him and bring it to me, and I shall open the way for you and your comrades to assault the shade of the Hopeslayer..."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "shadeofduleportal"
+
+[[weenie.emote.action]]
+type = "InqOwnsItems"
+extent = 1.0
+message = "OwnsItem-36924"
+destination_type = 0
+weenie_class_id = 36924
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "OwnsItem-36924"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Yes... you have the skull of little Avoren Palacost. Such a sweet-natured boy he was, the light of his father's life. What lengths we go to, for the sake of our offspring. But I suppose I would not know. Hand me the skull and I can help you find the Hopeslayer's lair, and hopefully you will be able to interrupt the schemes of this Aerbax upstart and free me from this ungracious prison."
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "OwnsItem-36924"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Human! You can help end my bizarre imprisonment here by that unjumped bag of air Aerbax. Some half-formed shade of the Hopeslayer himself awaits in the chambers below! An agent of Aerbax, a creature known as the Thief of Dreams, has taken the skull of Avoren Palacost, and seeks to destroy humanity's accomplishment in defeating Bael'Zharon! You must act quickly, and stop the Thief of Dreams from coming through here with the skull! Take the skull from him and bring it to me, and I shall open the way for you and your comrades to assault the shade of the Hopeslayer..."
+
+[[weenie.emote]]
+category = "QuestNoFellow"
+probability = 1.0
+quest = "shadeofduleportalfellow"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "shadeofduleportal"

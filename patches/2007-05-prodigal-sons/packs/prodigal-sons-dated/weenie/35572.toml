@@ -1,0 +1,252 @@
+[[weenie]]
+class = 35572
+class_name = "ace35572-hoogan"
+type = "Creature"
+last_modified = "2022-08-22 03:09:27"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/Prodigal_Sons)" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 2
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+Level = 84
+PhysicsState = 6292504
+RadarBlipColor = 8
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+
+[weenie.bool]
+Stuck = true
+AllowGive = true
+Attackable = false
+
+[weenie.float]
+HeartbeatInterval = 3.0
+DefaultScale = 1.4
+UseRadius = 3.0
+
+[weenie.string]
+Name = "Hoogan"
+Template = "Drudge Prisoner"
+
+[weenie.did]
+Setup = 0x02000E08
+MotionTable = 0x09000007
+SoundTable = 0x20000005
+ClothingBase = 0x10000412
+Icon = 0x0600103D
+PhysicsEffectTable = 0x34000017
+
+[weenie.attribute]
+Strength = { init_level = 220 }
+Endurance = { init_level = 280 }
+Quickness = { init_level = 150 }
+Coordination = { init_level = 280 }
+Focus = { init_level = 190 }
+Self = { init_level = 235 }
+
+[weenie.vital]
+MaxHealth = { init_level = 100, current_level = 240 }
+MaxStamina = { init_level = 151, current_level = 431 }
+MaxMana = { init_level = 10, current_level = 245 }
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 31368
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 1
+extent = 1.0
+message = "GaveHooganBlueprints"
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.085
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000051
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.1
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000052
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.15
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000053
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 35576
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+extent = 1.0
+message = "Hoogan looks the blueprints over."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "Alright, we know we need to dig to avoid these tunnels the Drudges dug here and here, but we don't have anything to dig with. If we had a shovel we could really get out of here."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+delay = 1.0
+extent = 1.0
+message = "Can you find us a shovel? I don't know what the drudges used to dig their tunnels, but maybe you can find a clue around. If you bring me back a shovel I'll give you this key we slipped off of Shanks when he was sleeping today. I think it leads into their tunnels below."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 4
+delay = 1.0
+extent = 1.0
+message = "Remember, if you find a shovel be sure not to give it to anyone else. Bring it to me."
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 5
+extent = 1.0
+message = "GaveHooganBlueprints"
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 1
+extent = 1.0
+message = "GaveHooganShovel"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "GaveHooganShovel"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "The tunneling is going much faster now that we have the shovel you brought us. You should use that key I gave you to get into the Drudges under ground caves. I'm pretty sure their leader is down there. At least that's what Shanks let slip the other day. Thanks again human and good luck."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "GaveHooganBlueprints"
+
+[[weenie.emote.action]]
+type = "TakeItems"
+extent = 1.0
+destination_type = 0
+weenie_class_id = 31368
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "AddCharacterTitle"
+order = 1
+extent = 1.0
+amount = 508
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 2
+extent = 1.0
+message = "Hoogan bestows the title \"Hoogan's Hero\" on you."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+delay = 1.0
+extent = 1.0
+message = "Perfect! With this we can finish the tunnel we've been clawing and scrapping out under the bed in here. You've saved my skin friend. Take this key and bring the fight to the Drudges in their tunnels and caves below."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 4
+extent = 1.0
+destination_type = 0
+weenie_class_id = 35591
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 5
+extent = 1.0
+message = "GaveHooganShovel"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "GaveHooganShovel"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "The Banderling leans over to the window and whispers to you."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "You must help us. The Drudges have imprisoned us here. We've tried everything to escape, but they're always watching."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "The only one whose been kind to us is Sergeant Shanks. We found out he knows where the blueprints for the Drudge Fort are. You may be able to \"convince\" him to give you the information if you bring him something tasty to eat. He tends to talk when he eats."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "GaveHooganBlueprints"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "Hoogan has no need for this yet."

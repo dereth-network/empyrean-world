@@ -1,0 +1,341 @@
+[[weenie]]
+class = 80096
+class_name = "ace80096-chowdoun"
+type = "Creature"
+last_modified = "2022-08-22 03:09:27"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/Ancient_Enemies)" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 31
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+Level = 17
+MaxGeneratedObjects = 1
+InitGeneratedObjects = 1
+PhysicsState = 6292504
+RadarBlipColor = 8
+GeneratorDestructionType = 2
+Gender = 1
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+HeritageGroup = 3
+
+[weenie.bool]
+Stuck = true
+AllowGive = true
+ReportCollisions = true
+Ethereal = false
+Attackable = false
+NoCorpse = true
+ReportCollisionsAsEnvironment = true
+AllowEdgeSlide = true
+AiImmobile = true
+
+[weenie.float]
+HeartbeatInterval = 5.0
+HeartbeatTimestamp = 0.0
+HealthRate = 0.16
+StaminaRate = 5.0
+ManaRate = 1.0
+ArmorModVsSlash = 0.9
+ArmorModVsPierce = 1.0
+ArmorModVsBludgeon = 1.1
+ArmorModVsCold = 0.4
+ArmorModVsFire = 0.4
+ArmorModVsAcid = 1.0
+ArmorModVsElectric = 0.6
+RegenerationInterval = 3600.0
+UseRadius = 3.0
+ResistSlash = 1.0
+ResistPierce = 1.0
+ResistBludgeon = 1.0
+ResistFire = 1.0
+ResistCold = 1.0
+ResistAcid = 1.0
+ResistElectric = 1.0
+ResistHealthBoost = 1.0
+ResistStaminaDrain = 1.0
+ResistStaminaBoost = 1.0
+ResistManaDrain = 1.0
+ResistManaBoost = 1.0
+ObviousRadarRange = 10.0
+ResistHealthDrain = 1.0
+
+[weenie.string]
+Name = "Chow Doun"
+Template = "+1 Base Damage Chef"
+
+[weenie.did]
+Setup = 0x02000001
+MotionTable = 0x09000001
+SoundTable = 0x20000002
+PaletteBase = 0x0400007E
+Icon = 0x06000FF1
+
+[weenie.attribute]
+Strength = { init_level = 60 }
+Endurance = { init_level = 140 }
+Quickness = { init_level = 80 }
+Coordination = { init_level = 50 }
+Focus = { init_level = 110 }
+Self = { init_level = 100 }
+
+[weenie.vital]
+MaxHealth = { init_level = 10, current_level = 80 }
+MaxStamina = { init_level = 10, current_level = 150 }
+MaxMana = { init_level = 10, current_level = 110 }
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 2587
+stack_size = 1
+palette = 90
+shade = 0.0909
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 2601
+stack_size = 1
+palette = 90
+shade = 0.0179
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 9622
+stack_size = 1
+palette = 9
+shade = 0.6667
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 133
+stack_size = 1
+palette = 18
+shade = 0.25
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 35266
+stack_size = 1
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 80078
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+extent = 1.0
+message = "IHOPflag"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 1
+extent = 1.0
+message = "IHOPTookTip"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 2
+extent = 1.0
+message = "IHOPwait"
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 3
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 4
+extent = 1.0
+message = "You hand the confession to Chow Doun and explain what you saw."
+
+[[weenie.emote.action]]
+type = "AwardXP"
+order = 5
+extent = 1.0
+amount_64 = 117542
+hero_xp_64 = 0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 6
+extent = 1.0
+message = "My supplies...used for that? But this confession explains one thing - this Pon Mi was no master of the Tanada clan after all, but simply an honorless thug whose ambition got the better of him. I suppose the name of his house should have been a hint."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 7
+extent = 1.0
+message = "I do not think he is of any concern to me anymore. I will not get my supplies back, but at least my honor is restored thanks to you."
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 1
+extent = 1.0
+message = "IHOPwait"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "IHOPwait"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Thank you for your help. While I'll never get those supplies back, at least that villain Pon Mi is getting what was coming to him."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "IHOPflag"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Hello again. Have you had any success in tracking down the missing supplies or Master Pon Mi? It worries me that the Tanada clan has taken such an interest in my humble baking."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+extent = 1.0
+message = "The baker leans in and begins to conspiratorially whisper."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "But seriously, Tanada House of Pancakes? Aren't they supposed to be centered around the elements? For that matter...pink?"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 3
+extent = 1.0
+message = "Chow Doun resumes his normal speaking voice."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 4
+extent = 1.0
+message = "In any event, do you need another Butter Knife of Slaying?"
+
+[[weenie.emote.action]]
+type = "Give"
+order = 5
+extent = 1.0
+destination_type = 0
+weenie_class_id = 35266
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 6
+extent = 1.0
+message = "Here you go. May it serve you well when all other utensils fail you."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "IHOPwait"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "IHOPflag"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "IHOPflag"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+extent = 1.0
+message = "IHOPflag"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Greetings, greetings. I have no baked goods today, I am afraid. My supplies have been stolen - STOLEN!\" Chow Doun tells you, \"The malefactor is an evil man named Pon Mi, who is affiliated with that group spoken of in shadowy whispers as..."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 2
+extent = 1.0
+message = "Chow Doun's voice drops to a whisper."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+extent = 1.0
+message = "...the Tanada clan of Nanjou Shou-jen."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 4
+extent = 1.0
+message = "Chow Doun resumes his normal speaking voice."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 5
+extent = 1.0
+message = "Now, I know that it seems unusual for them to want to steal my flour and eggs and such, but I've no doubt that it is all part of some evil scheme. I need your help...please find my supplies."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 6
+extent = 1.0
+message = "I'm led to believe this particular group refers to themselves as the \"Tanada House of Pancakes\" when they allow their shadowy selves to be perceived. They have conveniently left a portal to their hideout over there - please, enter and discover what they are about!"
+
+[[weenie.emote.action]]
+type = "Give"
+order = 7
+extent = 1.0
+destination_type = 0
+weenie_class_id = 35266
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 8
+extent = 1.0
+message = "Take this to aid you in your quest. It is the Butter Knife of Slaying, bane to all those foul creatures of the night who are...um...made of food, really."
+
+[[weenie.generator]]
+probability = -1.0
+weenie_class_id = 80097
+delay = 1.0
+init_create = 1
+max_create = 1
+when_create = 1
+where_create = 4
+stack_size = 0
+palette_id = 0
+shade = 0.0
+obj_cell_id = 0x00000000
+origin_x = 0.0
+origin_y = 7.0
+origin_z = 0.0
+angles_w = 1.0
+angles_x = 0.0
+angles_y = 0.0
+angles_z = 0.0

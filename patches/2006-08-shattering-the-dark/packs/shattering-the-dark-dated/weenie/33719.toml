@@ -1,0 +1,89 @@
+[[weenie]]
+class = 33719
+class_name = "ace33719-blackspearofshadowrenewal"
+type = "Hooker"
+last_modified = "2021-11-01 00:00:00"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/Shattering_the_Dark)" }
+
+[weenie.int]
+ItemType = 128
+EncumbranceVal = 150
+ItemUseable = 32
+UiEffects = 1
+Value = 15000
+PhysicsState = 1044
+HookPlacement = 103
+HookType = 9
+HookGroup = 1
+
+[weenie.bool]
+Inscribable = true
+
+[weenie.string]
+Name = "Black Spear of Shadow Renewal"
+LongDesc = "A decorative Black Spear, made fromt he remains of the Broken Black Spear wielded by the Shadow Aspect of Grael. This spear may be placed on Floor or Yard Hooks, where it can then be used to gain the spells that it casts."
+
+[weenie.did]
+Setup = 0x020015E3
+SoundTable = 0x20000014
+Icon = 0x06006406
+PhysicsEffectTable = 0x3400002B
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "blackspearbufftimer"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "blackspearbufftimer"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You have used one of the Black Spears already. You must wait %tqt before you can use the Black Spear again."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "blackspearbufftimer"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "The Black Spear seems to writhe in pain like a snake for a moment, then it casts on you."
+
+[[weenie.emote.action]]
+type = "CastSpellInstant"
+order = 1
+extent = 1.0
+spell_id = 4016
+
+[[weenie.emote.action]]
+type = "CastSpellInstant"
+order = 2
+extent = 1.0
+spell_id = 3982
+
+[[weenie.emote.action]]
+type = "CastSpellInstant"
+order = 3
+extent = 1.0
+spell_id = 3983
+
+[[weenie.emote.action]]
+type = "CastSpellInstant"
+order = 4
+extent = 1.0
+spell_id = 3981
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 5
+extent = 1.0
+message = "blackspearbufftimer"

@@ -1,0 +1,57 @@
+[[weenie]]
+class = 45124
+class_name = "ace45124-entrytotheoubliette"
+type = "Creature"
+last_modified = "2021-11-29 06:19:28"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "by id: class id between classes named in 2012-01-depths-of-the-dead and 2012-02-master-of-arms, nearer this one" }
+
+[weenie.int]
+ItemType = 16
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+PhysicsState = 6294556
+RadarBlipColor = 4
+ShowableOnRadar = 4
+
+[weenie.bool]
+Stuck = true
+Attackable = false
+AiImmobile = true
+DontTurnOrMoveWhenGiving = true
+NpcLooksLikeObject = true
+
+[weenie.float]
+UseRadius = 3.0
+
+[weenie.string]
+Name = "Entry to the Oubliette"
+
+[weenie.did]
+Setup = 0x02001945
+MotionTable = 0x09000172
+SoundTable = 0x2000008C
+Icon = 0x0600106B
+PhysicsEffectTable = 0x3400002A
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "The Defender's Mark of House Mhoire burns with blue flame and you are transported to the Oubliette of Mhoire Castle."
+
+[[weenie.emote.action]]
+type = "TeleportTarget"
+order = 1
+extent = 1.0
+obj_cell_id = 0x5764031E
+origin_x = 0.0
+origin_y = -30.0
+origin_z = 24.005
+angles_w = 1.0
+angles_x = 0.0
+angles_y = 0.0
+angles_z = 0.0

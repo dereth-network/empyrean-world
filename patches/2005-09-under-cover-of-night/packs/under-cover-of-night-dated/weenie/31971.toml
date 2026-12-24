@@ -1,0 +1,223 @@
+[[weenie]]
+class = 31971
+class_name = "ace31971-waterguardian"
+type = "Creature"
+last_modified = "2021-11-01 00:00:00"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/Under_Cover_of_Night)" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 62
+PaletteTemplate = 2
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+Level = 500
+PhysicsState = 6292504
+RadarBlipColor = 8
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+
+[weenie.bool]
+Stuck = true
+Attackable = false
+
+[weenie.float]
+UseRadius = 3.0
+
+[weenie.string]
+Name = "Water Guardian"
+Template = "Warden of the Deep"
+
+[weenie.did]
+Setup = 0x02001486
+MotionTable = 0x09000001
+SoundTable = 0x2000009A
+PaletteBase = 0x04001DEA
+ClothingBase = 0x10000632
+Icon = 0x06002402
+
+[weenie.attribute]
+Strength = { init_level = 500 }
+Endurance = { init_level = 500 }
+Quickness = { init_level = 500 }
+Coordination = { init_level = 500 }
+Focus = { init_level = 500 }
+Self = { init_level = 500 }
+
+[weenie.vital]
+MaxHealth = { init_level = 500, current_level = 750 }
+MaxStamina = { init_level = 500, current_level = 1000 }
+MaxMana = { init_level = 1000, current_level = 1500 }
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 1
+extent = 1.0
+message = "StartedFireGolems"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "VissFlagComplete"
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "CastSpell"
+order = 1
+extent = 1.0
+spell_id = 3842
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "StartedFireGolems"
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+order = 1
+extent = 1.0
+message = "TotalFireGolemDead"
+min = 5
+max = 99999
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TotalFireGolemDead"
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "You have been cleansed by the spirits of Flame. The essence of Grael wraps about you like a lover's embrace. Soon, you will be his."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "Give this to the Watcher of the Deep, and then you shall know glory."
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 3
+extent = 1.0
+message = "TotalFireGolemDead"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 4
+extent = 1.0
+message = "StartedFireGolems"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 5
+extent = 1.0
+message = "StartFireGolems"
+
+[[weenie.emote.action]]
+type = "Give"
+order = 6
+delay = 1.0
+extent = 1.0
+destination_type = 0
+weenie_class_id = 31871
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "CastSpell"
+order = 7
+extent = 1.0
+spell_id = 3842
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "VissFlagComplete"
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 1
+delay = 0.1
+extent = 1.0
+message = "StartedFireGolems"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "StartedFireGolems"
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "You have done much to reach this point. You have appeased the Gatekeepers. You have been bathed in the waters of the Deep. You have bested the warrior Bur Lizk. And now you seek my blessing."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "As you were bathed in the waters of the deep, now must you be cleansed by its fires. Slay the spirits of Flame. Bask in their glory."
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 3
+delay = 0.3
+extent = 1.0
+message = "StartedFireGolems"
+
+[[weenie.emote.action]]
+type = "SetQuestCompletions"
+order = 4
+extent = 1.0
+message = "TotalFireGolemDead"
+amount = 0
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "TotalFireGolemDead"
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 0.1
+extent = 1.0
+message = "Go Kill More Golems"

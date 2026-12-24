@@ -1,0 +1,160 @@
+[[weenie]]
+class = 31974
+class_name = "ace31974-causewaysentinel"
+type = "Creature"
+last_modified = "2021-11-17 16:56:08"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/Under_Cover_of_Night)" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 13
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+Level = 500
+PhysicsState = 6292504
+RadarBlipColor = 8
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+
+[weenie.bool]
+Stuck = true
+AllowGive = true
+IgnoreCollisions = true
+ReportCollisions = true
+GravityStatus = true
+Attackable = false
+ReportCollisionsAsEnvironment = true
+AllowEdgeSlide = true
+
+[weenie.float]
+UseRadius = 3.0
+
+[weenie.string]
+Name = "Causeway Sentinel"
+
+[weenie.did]
+Setup = 0x02001496
+MotionTable = 0x09000190
+SoundTable = 0x20000015
+Icon = 0x06001224
+PhysicsEffectTable = 0x34000064
+
+[weenie.attribute]
+Strength = { init_level = 500 }
+Endurance = { init_level = 500 }
+Quickness = { init_level = 500 }
+Coordination = { init_level = 500 }
+Focus = { init_level = 10 }
+Self = { init_level = 10 }
+
+[weenie.vital]
+MaxHealth = { init_level = 2500, current_level = 2750 }
+MaxStamina = { init_level = 10, current_level = 510 }
+MaxMana = { init_level = 10, current_level = 20 }
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 2426
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+extent = 1.0
+message = "The ancient golem turns towards you and makes a menacing grinding noise. As you flinch back, the golem leans forward slightly. You can feel it working its way into your mind."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 0.2
+extent = 1.0
+message = "... trespass not upon work of mistress..."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+delay = 0.2
+extent = 1.0
+message = "... or face most horrible wrath..."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 4
+delay = 0.2
+extent = 1.0
+message = "The golem rumbles loudly at you once again and a surge of planar energy wells around you."
+
+[[weenie.emote.action]]
+type = "CastSpellInstant"
+order = 5
+delay = 0.2
+extent = 1.0
+spell_id = 3847
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+extent = 1.0
+message = "The ancient golem turns towards you and makes a menacing grinding noise. As you flinch back, the golem leans forward slightly. You can feel it working its way into your mind."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 0.2
+extent = 1.0
+message = "... am entity who protect way to mistress."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+delay = 0.2
+extent = 1.0
+message = "... seek you offering for mistress. Entity will grant way for proper giving."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 4
+delay = 0.2
+extent = 1.0
+message = "The golem wavers slightly, you can tell the magic used to forge it has weakened."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 5
+delay = 0.2
+extent = 1.0
+message = "... bring you the pitch of age-ed forest ... bring you the stone of night... bring you the gem of sacrifice..."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 6
+delay = 0.2
+extent = 1.0
+message = "... bring one or no grant flight."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 7
+delay = 0.2
+extent = 1.0
+message = "With that, the barnacled golem slumps back down upon the ground and returns to its slumber."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 8
+delay = 0.2
+extent = 1.0
+message = "... sleep..."

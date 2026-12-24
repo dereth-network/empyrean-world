@@ -1,0 +1,329 @@
+[[weenie]]
+class = 72510
+class_name = "ace72510-materializedhoshinokei"
+type = "Creature"
+last_modified = "2024-07-15 02:34:18"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: by its own page, which is this class's by its name and numbers" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 31
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 1
+Level = 999
+TargetingTactic = 13
+PhysicsState = 1032
+Gender = 2
+ShowableOnRadar = 2
+HeritageGroup = 3
+Faction1Bits = 16
+
+[weenie.bool]
+Stuck = true
+AiUsesMana = false
+AiUseHumanMagicAnimations = true
+
+[weenie.float]
+HeartbeatInterval = 5.0
+HeartbeatTimestamp = 0.0
+HealthRate = 200.0
+StaminaRate = 5.0
+ManaRate = 200.0
+ArmorModVsSlash = 0.85
+ArmorModVsPierce = 0.75
+ArmorModVsBludgeon = 0.95
+ArmorModVsCold = 1.0
+ArmorModVsFire = 0.85
+ArmorModVsAcid = 1.0
+ArmorModVsElectric = 1.0
+VisualAwarenessRange = 18.0
+ResistSlash = 0.75
+ResistPierce = 1.0
+ResistBludgeon = 0.65
+ResistFire = 0.85
+ResistCold = 0.4
+ResistAcid = 0.4
+ResistElectric = 0.4
+AiUseMagicDelay = 2.0
+ObviousRadarRange = 10.0
+AiAcquireHealth = 2.0
+ResistHealthDrain = 1.0
+AiDispelEnchantment = 1.0
+
+[weenie.string]
+Name = "Materialized Hoshino Kei"
+Template = "Spectral Empress"
+
+[weenie.did]
+Setup = 0x0200004E
+MotionTable = 0x0900020B
+SoundTable = 0x20000002
+CombatTable = 0x30000000
+ClothingBase = 0x10000824
+Icon = 0x06001036
+PhysicsEffectTable = 0x34000004
+
+[weenie.attribute]
+Strength = { init_level = 500 }
+Endurance = { init_level = 500 }
+Quickness = { init_level = 500 }
+Coordination = { init_level = 500 }
+Focus = { init_level = 500 }
+Self = { init_level = 500 }
+
+[weenie.vital]
+MaxHealth = { init_level = 500000, current_level = 500250 }
+MaxStamina = { init_level = 50000, current_level = 49500 }
+MaxMana = { init_level = 49500, current_level = 50000 }
+
+[weenie.skill]
+MeleeDefense = { sac = 2, init_level = 447 }
+MissileDefense = { sac = 2, init_level = 580 }
+MagicDefense = { sac = 2, init_level = 367 }
+CreatureEnchantment = { sac = 2, init_level = 270 }
+LifeMagic = { sac = 2, init_level = 270 }
+WarMagic = { sac = 2, init_level = 270 }
+VoidMagic = { sac = 2, init_level = 270 }
+
+[weenie.body_part]
+Head = { d_type = 4, base_armor = 400, armor_vs_slash = 340, armor_vs_pierce = 300, armor_vs_bludgeon = 380, armor_vs_cold = 400, armor_vs_fire = 340, armor_vs_acid = 400, armor_vs_electric = 400, bh = 1, hlf = 0.33, hrf = 0.33, hlb = 0.33, hrb = 0.33 }
+Chest = { d_type = 4, base_armor = 400, armor_vs_slash = 340, armor_vs_pierce = 300, armor_vs_bludgeon = 380, armor_vs_cold = 400, armor_vs_fire = 340, armor_vs_acid = 400, armor_vs_electric = 400, bh = 2, hlf = 0.44, mlf = 0.17, hrf = 0.44, mrf = 0.17, hlb = 0.44, mlb = 0.17, hrb = 0.44, mrb = 0.17 }
+Abdomen = { d_type = 4, base_armor = 400, armor_vs_slash = 340, armor_vs_pierce = 300, armor_vs_bludgeon = 380, armor_vs_cold = 400, armor_vs_fire = 340, armor_vs_acid = 400, armor_vs_electric = 400, bh = 3, mlf = 0.17, mrf = 0.17, mlb = 0.17, mrb = 0.17 }
+UpperArm = { d_type = 4, base_armor = 400, armor_vs_slash = 340, armor_vs_pierce = 300, armor_vs_bludgeon = 380, armor_vs_cold = 400, armor_vs_fire = 340, armor_vs_acid = 400, armor_vs_electric = 400, bh = 1, hlf = 0.23, mlf = 0.03, hrf = 0.23, mrf = 0.03, hlb = 0.23, mlb = 0.03, hrb = 0.23, mrb = 0.03 }
+LowerArm = { d_type = 4, base_armor = 400, armor_vs_slash = 340, armor_vs_pierce = 300, armor_vs_bludgeon = 380, armor_vs_cold = 400, armor_vs_fire = 340, armor_vs_acid = 400, armor_vs_electric = 400, bh = 2, mlf = 0.3, mrf = 0.3, mlb = 0.3, mrb = 0.3 }
+Hand = { d_type = 4, d_val = 120, d_var = 0.75, base_armor = 400, armor_vs_slash = 340, armor_vs_pierce = 300, armor_vs_bludgeon = 380, armor_vs_cold = 400, armor_vs_fire = 340, armor_vs_acid = 400, armor_vs_electric = 400, bh = 2, mlf = 0.2, mrf = 0.2, mlb = 0.2, mrb = 0.2 }
+UpperLeg = { d_type = 4, base_armor = 400, armor_vs_slash = 340, armor_vs_pierce = 300, armor_vs_bludgeon = 380, armor_vs_cold = 400, armor_vs_fire = 340, armor_vs_acid = 400, armor_vs_electric = 400, bh = 3, mlf = 0.13, llf = 0.18, mrf = 0.13, lrf = 0.18, mlb = 0.13, llb = 0.18, mrb = 0.13, lrb = 0.18 }
+LowerLeg = { d_type = 4, base_armor = 400, armor_vs_slash = 340, armor_vs_pierce = 300, armor_vs_bludgeon = 380, armor_vs_cold = 400, armor_vs_fire = 340, armor_vs_acid = 400, armor_vs_electric = 400, bh = 3, llf = 0.6, lrf = 0.6, llb = 0.6, lrb = 0.6 }
+Foot = { d_type = 4, d_val = 120, d_var = 0.75, base_armor = 400, armor_vs_slash = 340, armor_vs_pierce = 300, armor_vs_bludgeon = 380, armor_vs_cold = 400, armor_vs_fire = 340, armor_vs_acid = 400, armor_vs_electric = 400, bh = 3, llf = 0.22, lrf = 0.22, llb = 0.22, lrb = 0.22 }
+
+[weenie.spell_book]
+2022 = 2.219
+2994 = 2.089
+2996 = 2.098
+3061 = 2.109
+3464 = 2.057
+3886 = 2.051
+3916 = 2.054
+3999 = 3.0
+4302 = 2.033
+4311 = 2.179
+4322 = 2.034
+4331 = 2.0
+4347 = 2.02
+4429 = 2.049
+4447 = 2.2
+4449 = 2.096
+4643 = 2.8
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 72575
+stack_size = 1
+
+[[weenie.create_list]]
+destination_type = 9
+weenie_class_id = 48876
+shade = 1.0
+
+[[weenie.create_list]]
+destination_type = 9
+weenie_class_id = 48876
+shade = 1.0
+
+[[weenie.create_list]]
+destination_type = 9
+weenie_class_id = 48876
+shade = 1.0
+
+[[weenie.create_list]]
+destination_type = 9
+weenie_class_id = 48876
+shade = 1.0
+
+[[weenie.create_list]]
+destination_type = 9
+weenie_class_id = 48876
+shade = 1.0
+
+[[weenie.create_list]]
+destination_type = 9
+weenie_class_id = 48876
+shade = 1.0
+
+[[weenie.create_list]]
+destination_type = 9
+weenie_class_id = 48876
+shade = 1.0
+
+[[weenie.create_list]]
+destination_type = 9
+weenie_class_id = 48876
+shade = 1.0
+
+[[weenie.create_list]]
+destination_type = 9
+weenie_class_id = 48876
+shade = 1.0
+
+[[weenie.create_list]]
+destination_type = 9
+weenie_class_id = 48876
+shade = 1.0
+
+[[weenie.create_list]]
+destination_type = 9
+weenie_class_id = 48876
+shade = 1.0
+
+[[weenie.create_list]]
+destination_type = 9
+weenie_class_id = 48876
+shade = 1.0
+
+[[weenie.create_list]]
+destination_type = 9
+weenie_class_id = 48876
+shade = 1.0
+
+[[weenie.create_list]]
+destination_type = 9
+weenie_class_id = 48876
+shade = 1.0
+
+[[weenie.create_list]]
+destination_type = 9
+weenie_class_id = 48876
+shade = 1.0
+
+[[weenie.create_list]]
+destination_type = 9
+weenie_class_id = 48876
+shade = 1.0
+
+[[weenie.create_list]]
+destination_type = 9
+weenie_class_id = 48876
+shade = 1.0
+
+[[weenie.create_list]]
+destination_type = 9
+weenie_class_id = 48876
+shade = 1.0
+
+[[weenie.emote]]
+category = "Death"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "WorldBroadcast"
+extent = 1.0
+message = "A wave of cold radiating from northern Osteth rips through the air like a shockwave as %s strikes down the spectral form of Hoshino Kei!"
+
+[[weenie.emote.action]]
+type = "LocalBroadcast"
+order = 1
+extent = 1.0
+message = "A ragged voice in your mind says, \"You may have defeated me, for now, but this little trap of yours will not hold me forever.\""
+
+[[weenie.emote.action]]
+type = "StopEvent"
+order = 2
+extent = 1.0
+message = "HoshinoGuards"
+
+[[weenie.emote.action]]
+type = "StopEvent"
+order = 3
+extent = 1.0
+message = "HoshinoPhase2"
+
+[[weenie.emote]]
+category = "Generation"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "LocalBroadcast"
+extent = 1.0
+message = "The Spectre of Hoshino Kei's voice echoes in your mind, \"Your pathetic magics may've solidified my form for the moment, but it will avail you not. I will kill each and every one of you.\""
+
+[[weenie.emote]]
+category = "Taunt"
+probability = 0.1
+
+[[weenie.emote.action]]
+type = "LocalBroadcast"
+extent = 1.0
+message = "An amused voice in your mind says, \"Is that it? Is that all you have, %s?\""
+
+[[weenie.emote]]
+category = "Taunt"
+probability = 0.2
+
+[[weenie.emote.action]]
+type = "LocalBroadcast"
+extent = 1.0
+message = "A somewhat disappointed voice in your mind says, \"Is this the best my poor husband could muster against me?\""
+
+[[weenie.emote]]
+category = "Taunt"
+probability = 0.3
+
+[[weenie.emote.action]]
+type = "LocalBroadcast"
+extent = 1.0
+message = "A voice in your mind says, \"You'll learn to serve me, soon enough.\""
+
+[[weenie.emote]]
+category = "KillTaunt"
+probability = 0.5
+
+[[weenie.emote.action]]
+type = "LocalBroadcast"
+extent = 1.0
+message = "An amused voice in your mind says, \"A pity, you didn't last nearly long enough to be entertaining, %s.\""
+
+[[weenie.emote]]
+category = "NewEnemy"
+probability = 0.5
+
+[[weenie.emote.action]]
+type = "LocalBroadcast"
+extent = 1.0
+message = "A mildly annoyed voice in your mind says, \"Since you've worked so hard to get my attention, %s, I think I shall give it."
+
+[[weenie.emote]]
+category = "ReceiveCritical"
+probability = 0.1
+
+[[weenie.emote.action]]
+type = "LocalBroadcast"
+extent = 1.0
+message = "An amused voice in your mind says, \"Well struck, %s. Perhaps there's hope for you yet.\""
+
+[[weenie.emote]]
+category = "ReceiveCritical"
+probability = 0.2
+
+[[weenie.emote.action]]
+type = "LocalBroadcast"
+extent = 1.0
+message = "An amused voice in your mind says, \"You may yet make a fine servant, %s, with some additional training.\""
+
+[[weenie.emote]]
+category = "ResistSpell"
+probability = 0.1
+
+[[weenie.emote.action]]
+type = "LocalBroadcast"
+extent = 1.0
+message = "An amused voice in your mind says, \"You begin to see how feeble your magics are when compared to the powers of the Book.\""
+
+[[weenie.emote]]
+category = "ResistSpell"
+probability = 0.2
+
+[[weenie.emote.action]]
+type = "LocalBroadcast"
+extent = 1.0
+message = "An amused voice in your mind says, \"When you are dead and raised into my service, %s, I'll teach you real magic.\""

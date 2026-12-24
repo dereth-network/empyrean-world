@@ -1,0 +1,120 @@
+[[weenie]]
+class = 72833
+class_name = "ace72833-tershen"
+type = "Creature"
+last_modified = "2023-05-15 03:25:02"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/Stirrings_in_the_Dark)" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 22
+PaletteTemplate = 39
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+Level = 200
+PhysicsState = 6292504
+RadarBlipColor = 8
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+
+[weenie.bool]
+Stuck = true
+AllowGive = true
+Attackable = false
+
+[weenie.float]
+DefaultScale = 1.2
+UseRadius = 3.0
+
+[weenie.string]
+Name = "Ter Shen"
+
+[weenie.did]
+Setup = 0x0200071B
+MotionTable = 0x09000093
+SoundTable = 0x20000002
+PaletteBase = 0x0400007E
+ClothingBase = 0x1000019F
+Icon = 0x06001BBE
+
+[weenie.attribute]
+Strength = { init_level = 600 }
+Endurance = { init_level = 620 }
+Quickness = { init_level = 400 }
+Coordination = { init_level = 300 }
+Focus = { init_level = 400 }
+Self = { init_level = 400 }
+
+[weenie.vital]
+MaxHealth = { init_level = 19690, current_level = 20000 }
+MaxStamina = { init_level = 4380, current_level = 5000 }
+MaxMana = { init_level = 2600, current_level = 3000 }
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 44435
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 1
+extent = 1.0
+message = "SpokeTerShen"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "Ler Rhan wants the timeline moved up."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 3
+extent = 1.0
+message = "Ter Shen appears to go deep into thought."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 4
+delay = 1.0
+extent = 1.0
+message = "Go find Quaron and have him give you access to the site below. There is no time to waste."
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 1
+extent = 1.0
+message = "SpokeTerShen@3"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "SpokeTerShen@3"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Go find Quaron and have him give you access to the site below. There is no time to waste."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "SpokeTerShen@3"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Do you have a message from Ler Rhan?"

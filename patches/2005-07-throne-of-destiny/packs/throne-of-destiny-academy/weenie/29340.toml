@@ -1,0 +1,99 @@
+[[weenie]]
+class = 29340
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "Exploration Society academy, reconstructed from the later world. https://asheron.info/wiki/index.php/Training_Academy_Quest" }
+remove_fields = ["bool.IgnoreCollisions"]
+
+[weenie.int]
+PortalBitmask = 49
+
+[weenie.string]
+Name = "Exit to Yaraq"
+LongDesc = "You must complete the Sentry's quest before you may use this portal."
+QuestRestriction = "SentryTaskComplete"
+
+[weenie.position]
+Destination = { cell = 0x7D64000D, at = [31.9, 104.6, 11.9], rotation = [0.577145, 0.0, 0.0, -0.816642] }
+
+[[weenie.emote]]
+category = "Portal"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+extent = 1.0
+message = "AcademyTokenGiven"
+order = 0
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 1
+extent = 1.0
+message = "SentryTaskComplete"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 2
+extent = 1.0
+message = "leggingsacademypickup"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 3
+extent = 1.0
+message = "capacademypickup"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 4
+extent = 1.0
+message = "gauntletsacademypickup"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 5
+extent = 1.0
+message = "CarpWing"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 6
+extent = 1.0
+message = "WaspWingGiven"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 7
+extent = 1.0
+message = "bellowsnewbiepickedup"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 8
+extent = 1.0
+message = "protectionorb"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 9
+extent = 1.0
+message = "WaspWingDone"
+
+[[weenie.emote.action]]
+type = "SetSanctuaryPosition"
+order = 10
+extent = 1.0
+obj_cell_id = 0x7D64000D
+origin_x = 31.9
+origin_y = 104.6
+origin_z = 11.9
+angles_w = 0.577145
+angles_x = 0.0
+angles_y = 0.0
+angles_z = -0.816642
+
+[[weenie.emote.action]]
+type = "SetBoolStat"
+order = 11
+extent = 1.0
+stat = 107
+amount = 0

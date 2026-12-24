@@ -1,0 +1,128 @@
+[[weenie]]
+class = 40925
+class_name = "ace40925-boundlightfalatacot"
+type = "Creature"
+last_modified = "2022-12-04 19:04:52"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/Old_Ghosts)" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 77
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 1
+Level = 220
+ArmorType = 0
+CombatMode = 2
+TargetingTactic = 3
+PhysicsState = 1032
+ShowableOnRadar = 2
+AiOptions = 1
+XpOverride = 1400000
+
+[weenie.bool]
+Stuck = true
+AiUsesMana = true
+IgnoreCollisions = false
+ReportCollisions = true
+Ethereal = false
+GravityStatus = true
+Attackable = true
+TreasureCorpse = true
+
+[weenie.float]
+HeartbeatInterval = 5.0
+HeartbeatTimestamp = 0.0
+HealthRate = 0.6
+StaminaRate = 0.5
+ManaRate = 2.0
+ArmorModVsSlash = 0.85
+ArmorModVsPierce = 0.7
+ArmorModVsBludgeon = 0.95
+ArmorModVsCold = 1.0
+ArmorModVsFire = 0.75
+ArmorModVsAcid = 0.95
+ArmorModVsElectric = 0.75
+VisualAwarenessRange = 18.0
+PowerupTime = 1.0
+ChargeSpeed = 1.0
+DefaultScale = 1.2
+RegenerationInterval = 20.0
+ResistSlash = 0.8
+ResistPierce = 0.8
+ResistBludgeon = 0.79
+ResistFire = 0.89
+ResistCold = 0.34
+ResistAcid = 0.49
+ResistElectric = 0.84
+ResistHealthBoost = 1.0
+ResistStaminaDrain = 1.0
+ResistStaminaBoost = 1.0
+ResistManaDrain = 1.0
+ResistManaBoost = 1.0
+Translucency = 0.5
+AiUseMagicDelay = 3.0
+ObviousRadarRange = 10.0
+AiAcquireHealth = 2.0
+ResistHealthDrain = 1.0
+
+[weenie.string]
+Name = "Bound Light Falatacot"
+
+[weenie.did]
+Setup = 0x020016E7
+MotionTable = 0x090001CB
+SoundTable = 0x200000B6
+CombatTable = 0x30000000
+Icon = 0x06003447
+PhysicsEffectTable = 0x340000AB
+
+[weenie.attribute]
+Strength = { init_level = 490 }
+Endurance = { init_level = 420 }
+Quickness = { init_level = 300 }
+Coordination = { init_level = 420 }
+Focus = { init_level = 420 }
+Self = { init_level = 420 }
+
+[weenie.vital]
+MaxHealth = { init_level = 14960, current_level = 15210 }
+MaxStamina = { init_level = 3000, current_level = 3420 }
+MaxMana = { current_level = 420 }
+
+[weenie.skill]
+MeleeDefense = { sac = 2, init_level = 530 }
+MissileDefense = { sac = 2, init_level = 550 }
+MagicDefense = { sac = 2, init_level = 350 }
+ManaConversion = { sac = 2, init_level = 400 }
+CreatureEnchantment = { sac = 2, init_level = 300 }
+LifeMagic = { sac = 2, init_level = 300 }
+WarMagic = { sac = 2, init_level = 300 }
+UnarmedCombat = { sac = 2, init_level = 530 }
+
+[weenie.body_part]
+Head = { d_type = 8, base_armor = 400, armor_vs_slash = 340, armor_vs_pierce = 280, armor_vs_bludgeon = 380, armor_vs_cold = 400, armor_vs_fire = 300, armor_vs_acid = 380, armor_vs_electric = 300, bh = 1, hlf = 0.33, hrf = 0.33, hlb = 0.33, hrb = 0.33 }
+Chest = { d_type = 8, base_armor = 400, armor_vs_slash = 340, armor_vs_pierce = 280, armor_vs_bludgeon = 380, armor_vs_cold = 400, armor_vs_fire = 300, armor_vs_acid = 380, armor_vs_electric = 300, bh = 2, hlf = 0.44, mlf = 0.17, hrf = 0.44, mrf = 0.17, hlb = 0.44, mlb = 0.17, hrb = 0.44, mrb = 0.17 }
+Abdomen = { d_type = 8, base_armor = 400, armor_vs_slash = 340, armor_vs_pierce = 280, armor_vs_bludgeon = 380, armor_vs_cold = 400, armor_vs_fire = 300, armor_vs_acid = 380, armor_vs_electric = 300, bh = 3, mlf = 0.17, mrf = 0.17, mlb = 0.17, mrb = 0.17 }
+UpperArm = { d_type = 8, base_armor = 400, armor_vs_slash = 340, armor_vs_pierce = 280, armor_vs_bludgeon = 380, armor_vs_cold = 400, armor_vs_fire = 300, armor_vs_acid = 380, armor_vs_electric = 300, bh = 1, hlf = 0.23, mlf = 0.03, hrf = 0.23, mrf = 0.03, hlb = 0.23, mlb = 0.03, hrb = 0.23, mrb = 0.03 }
+LowerArm = { d_type = 8, base_armor = 400, armor_vs_slash = 340, armor_vs_pierce = 280, armor_vs_bludgeon = 380, armor_vs_cold = 400, armor_vs_fire = 300, armor_vs_acid = 380, armor_vs_electric = 300, bh = 2, mlf = 0.3, mrf = 0.3, mlb = 0.3, mrb = 0.3 }
+Hand = { d_type = 8, d_val = 600, d_var = 0.75, base_armor = 400, armor_vs_slash = 340, armor_vs_pierce = 280, armor_vs_bludgeon = 380, armor_vs_cold = 400, armor_vs_fire = 300, armor_vs_acid = 380, armor_vs_electric = 300, bh = 2, mlf = 0.2, mrf = 0.2, mlb = 0.2, mrb = 0.2 }
+UpperLeg = { d_type = 8, base_armor = 400, armor_vs_slash = 340, armor_vs_pierce = 280, armor_vs_bludgeon = 380, armor_vs_cold = 400, armor_vs_fire = 300, armor_vs_acid = 380, armor_vs_electric = 300, bh = 3, mlf = 0.13, llf = 0.18, mrf = 0.13, lrf = 0.18, mlb = 0.13, llb = 0.18, mrb = 0.13, lrb = 0.18 }
+LowerLeg = { d_type = 8, base_armor = 400, armor_vs_slash = 340, armor_vs_pierce = 280, armor_vs_bludgeon = 380, armor_vs_cold = 400, armor_vs_fire = 300, armor_vs_acid = 380, armor_vs_electric = 300, bh = 3, llf = 0.6, lrf = 0.6, llb = 0.6, lrb = 0.6 }
+Foot = { d_type = 8, d_val = 600, d_var = 0.75, base_armor = 400, armor_vs_slash = 340, armor_vs_pierce = 280, armor_vs_bludgeon = 380, armor_vs_cold = 400, armor_vs_fire = 300, armor_vs_acid = 380, armor_vs_electric = 300, bh = 3, llf = 0.22, lrf = 0.22, llb = 0.22, lrb = 0.22 }
+
+[weenie.spell_book]
+1785 = 2.05
+2070 = 2.05
+2127 = 2.05
+2130 = 2.05
+2170 = 2.05
+
+[[weenie.emote]]
+category = "Death"
+probability = 0.2
+
+[[weenie.emote.action]]
+type = "LocalBroadcast"
+extent = 1.0
+message = "You hear a fading voice in your mind, \"Thank you for freeing me...\""

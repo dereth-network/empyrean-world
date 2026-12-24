@@ -1,0 +1,45 @@
+[[weenie]]
+class = 33502
+class_name = "ace33502-silveranclawtoken"
+type = "Gem"
+last_modified = "2021-11-01 00:00:00"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/From_the_Darkest_Depths)" }
+
+[weenie.int]
+ItemType = 2048
+EncumbranceVal = 10
+ItemUseable = 1
+Value = 0
+Bonded = 1
+PhysicsState = 1044
+Attuned = 1
+
+[weenie.bool]
+Inscribable = true
+DestroyOnSell = true
+
+[weenie.string]
+Name = "Silveran Claw Token"
+LongDesc = "This token represents a Silveran Claw.  You may only pick up one Silveran weapon token.  Turn it in to the Whispering Blade Chamberlain to receive your reward."
+QuestRestriction = "CanPickupSilveranToken"
+
+[weenie.did]
+Setup = 0x020015B7
+SoundTable = 0x20000014
+Icon = 0x06006446
+PhysicsEffectTable = 0x3400002B
+
+[[weenie.emote]]
+category = "PickUp"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "StampQuest"
+extent = 1.0
+message = "PlayerReceivedSilveranToken"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 1
+extent = 1.0
+message = "CanPickupSilveranToken"

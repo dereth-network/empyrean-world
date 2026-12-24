@@ -1,0 +1,355 @@
+[[weenie]]
+class = 33875
+class_name = "ace33875-lamordaloschi"
+type = "Creature"
+last_modified = "2022-08-22 03:09:27"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/Shattering_the_Dark)" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 31
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+Level = 99
+PhysicsState = 6292504
+RadarBlipColor = 8
+Gender = 2
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+HeritageGroup = 4
+
+[weenie.bool]
+Stuck = true
+AllowGive = true
+IgnoreCollisions = true
+ReportCollisions = true
+GravityStatus = true
+Attackable = false
+ReportCollisionsAsEnvironment = true
+AllowEdgeSlide = true
+
+[weenie.float]
+UseRadius = 3.0
+
+[weenie.string]
+Name = "Lamorda Loschi"
+Template = "Operative"
+
+[weenie.did]
+Setup = 0x0200004E
+MotionTable = 0x09000001
+SoundTable = 0x20000002
+Icon = 0x06000FF1
+
+[weenie.attribute]
+Strength = { init_level = 180 }
+Endurance = { init_level = 160 }
+Quickness = { init_level = 200 }
+Coordination = { init_level = 200 }
+Focus = { init_level = 160 }
+Self = { init_level = 120 }
+
+[weenie.vital]
+MaxHealth = { current_level = 80 }
+MaxStamina = { current_level = 160 }
+MaxMana = { current_level = 120 }
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 25639
+palette = 14
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 25645
+palette = 93
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 32687
+palette = 1
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 87621
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Well done. The blood of Garaktar is indeed helpful. It allows me to make this token, which will gain you entrance to the chambers of Grael's White Totem. Simply give this Gateway Token to the White Totem Gateway on the Halaetan Islands, and a portal should open up for you. Once you have gained access to the White Totem Temple, destroy the White Totem, and that will help split Grael's power..."
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 2
+extent = 1.0
+message = "SplitGraelLowStarted0806"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 3
+extent = 1.0
+message = "SplitGraelLowBloodTurnin0806"
+
+[[weenie.emote.action]]
+type = "Give"
+order = 4
+extent = 1.0
+destination_type = 0
+weenie_class_id = 33884
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 87622
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Excellent! This means that Grael's power has been dealt a serious blow! The shattering of the White Totem temporarily split his avatar. I will get this to our mages, who might be able to work the proper rituals of sympathetic magic to keep Grael's spirit sundered. You have done the realm of Dereth a great service, friend."
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 2
+extent = 1.0
+message = "SplitGraelLowBloodTurnin0806"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 3
+extent = 1.0
+message = "SplitGraelLowComplete0806"
+
+[[weenie.emote.action]]
+type = "AwardLevelProportionalXP"
+order = 4
+extent = 1.0
+min_64 = 0
+max_64 = 4637784
+display = false
+percent = 0.07
+
+[[weenie.emote.action]]
+type = "Give"
+order = 5
+extent = 1.0
+destination_type = 0
+weenie_class_id = 33887
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 87588
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "For defeating the Ruschk Aspect I grant you the fitting title of Champion of Daemal."
+
+[[weenie.emote.action]]
+type = "AddCharacterTitle"
+order = 2
+extent = 1.0
+amount = 429
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+delay = 1.0
+extent = 1.0
+message = "Also take this as a reward."
+
+[[weenie.emote.action]]
+type = "AwardLevelProportionalXP"
+order = 4
+extent = 1.0
+min_64 = 0
+max_64 = 6625407
+display = false
+percent = 0.1
+
+[[weenie.emote.action]]
+type = "Give"
+order = 5
+extent = 1.0
+destination_type = 0
+weenie_class_id = 33686
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 33686
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "You do not wish such a trophy? Here take this."
+
+[[weenie.emote.action]]
+type = "AwardXP"
+order = 2
+extent = 1.0
+amount_64 = 3500000
+hero_xp_64 = 0
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+order = 1
+extent = 1.0
+message = "Level_1-99"
+min = 1
+max = 99
+stat = 25
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "SplitGraelLowComplete0806"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "I'm sorry, you have already helped me, and all of Dereth, by sundering the White Totem. I thank you, but I need nothing more from you."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "SplitGraelLowBloodTurnin0806"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You've given me Garaktars Blood. In return, I've given you the White Gateway Token, haven't I? Please proceed to the White Temple Gateway with all haste."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "SplitGraelLowStarted0806"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "I've already asked you to venture to 87.3 N, 48.8 W in the Halaetan Isles and bring me back the blood of the Ruschk chieftain known as Garaktar. Please hurry."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "SplitGraelLowComplete0806"
+
+[[weenie.emote.action]]
+type = "InqOwnsItems"
+extent = 1.0
+message = "OwnsItem-87622"
+destination_type = 0
+weenie_class_id = 87622
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "SplitGraelLowBloodTurnin0806"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "SplitGraelLowStarted0806"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "SplitGraelLowStarted0806"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You may be able to help me... I would ask you to seek out a Ruschk chieftain named Garaktar. His blood has some unique properties, and may be of great use to us in our efforts to combat the demon known as Grael. If you are strong enough to fight the mightiest of Ruschk, venture to 87.3 N, 48.8 W in the Halaetan Isles, and bring me the blood of Garaktar."
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 1
+extent = 1.0
+message = "SplitGraelLowStarted0806"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "Level_1-99"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "SplitGraelLowComplete0806"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "OwnsItem-87622"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Do you have the Shard of the White Totem? If so, please hand it to me."
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "OwnsItem-87622"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "SplitGraelLowBloodTurnin0806"
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "Level_1-99"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You may actually be too powerful to help me! More to the point, your great talents can be more productively used by one of my counterparts. Kindly speak with Soju Bo-Ki of the Whispering Blade."

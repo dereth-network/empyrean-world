@@ -1,0 +1,182 @@
+[[weenie]]
+class = 48797
+class_name = "ace48797-grularrwaydo"
+type = "Creature"
+last_modified = "2022-08-22 03:09:27"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/Balance_of_Power)" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 31
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+Level = 210
+PhysicsState = 6292504
+RadarBlipColor = 8
+Gender = 1
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+HeritageGroup = 5
+
+[weenie.bool]
+Stuck = true
+Attackable = false
+NeverAttack = true
+
+[weenie.float]
+UseRadius = 3.0
+
+[weenie.string]
+Name = "Grularr Wa'ydo"
+Template = "Artifact Collector"
+
+[weenie.did]
+Setup = 0x0200196F
+MotionTable = 0x090001FF
+SoundTable = 0x20000001
+PaletteBase = 0x0400007E
+Icon = 0x06001036
+
+[weenie.attribute]
+Strength = { init_level = 240 }
+Endurance = { init_level = 200 }
+Quickness = { init_level = 195 }
+Coordination = { init_level = 270 }
+Focus = { init_level = 210 }
+Self = { init_level = 220 }
+
+[weenie.vital]
+MaxHealth = { init_level = 246, current_level = 346 }
+MaxStamina = { init_level = 346, current_level = 546 }
+MaxMana = { init_level = 406, current_level = 626 }
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 6797
+palette = 2
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 6800
+palette = 2
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 6804
+palette = 2
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "GraverobberCompleted_0213"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "GraverobberCompleted_0213"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Thank you again. I have been wanting this exquisite piece in my collection for ages."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "GraverobberCompleted_0213"
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Success! The amulet...it is even more beautiful than I ever could have imagined."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 0.5
+extent = 1.0
+message = "A piece of such beauty should not be rotting away in a dusty old crypt. It should be on display for the world to see and admire."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+delay = 0.5
+extent = 1.0
+message = "My thanks. This would never have happened without your help."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 4
+delay = 0.5
+extent = 1.0
+message = "Take this my friend, you have earned it. I wish you all the best."
+
+[[weenie.emote.action]]
+type = "AwardNoShareXP"
+order = 5
+extent = 1.0
+amount_64 = 214584377
+hero_xp_64 = 0
+
+[[weenie.emote.action]]
+type = "AwardLuminance"
+order = 6
+extent = 1.0
+amount_64 = 10000
+
+[[weenie.emote.action]]
+type = "Give"
+order = 7
+extent = 1.0
+destination_type = 0
+weenie_class_id = 48747
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 8
+extent = 1.0
+message = "GraverobberCompleted_0213"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 9
+extent = 1.0
+message = "GraverobberStarted_0213"
+
+[[weenie.emote.action]]
+type = "InqQuestBitsOn"
+order = 10
+extent = 1.0
+message = "LegendaryQuestsB"
+amount = 8192
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "LegendaryQuestsB"
+
+[[weenie.emote.action]]
+type = "SetQuestBitsOn"
+extent = 1.0
+message = "LegendaryQuestsB"
+amount = 8192
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 1
+extent = 1.0
+message = "LegendaryQuestCounter_0913"

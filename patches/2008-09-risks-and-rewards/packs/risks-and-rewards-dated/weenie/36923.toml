@@ -1,0 +1,338 @@
+[[weenie]]
+class = 36923
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "set again as what its lists name comes; rewards as its month had them, inferred from the quest pages" }
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 36749
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "I realize that you've already received those pauldrons, so if you don't want them, go ahead and give them to Lord Asheron, as they were awarded to you through his generosity."
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 36927
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 2
+extent = 1.0
+message = "clawofthehopeslayerfirstrun"
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 36943
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "A gift returned is rude in our culture."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+delay = 0.5
+extent = 1.0
+message = "Material things are all that matter to the many these sorrow filled days."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 4
+extent = 1.0
+destination_type = 0
+weenie_class_id = 20630
+stack_size = 8
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 2
+extent = 1.0
+message = "quiddityseedquestflag"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "quiddityseedquestflag"
+
+[[weenie.emote.action]]
+type = "InqOwnsItems"
+extent = 1.0
+message = "OwnsItem-36927"
+destination_type = 0
+weenie_class_id = 36927
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "clawofthehopeslayerfirstrun"
+
+[[weenie.emote.action]]
+type = "AwardLevelProportionalXP"
+delay = 0.5
+extent = 1.0
+min_64 = 0
+max_64 = 64966287
+display = false
+percent = 0.2
+
+[[weenie.emote.action]]
+type = "AwardLuminance"
+order = 1
+delay = 0.5
+extent = 1.0
+amount_64 = 18000
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 0.5
+extent = 1.0
+message = "Well done! What an exceedingly strange artifact! A claw of Bael'Zharon retrieved from the dream realm of the Quiddity Seed... You have done a great thing, by helping foil Aerbax's plans to destroy our memories of the triumph against Bael'Zharon. You certainly deserve your reward..."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 3
+delay = 0.5
+extent = 1.0
+message = "Aun Aemaua has granted you the title \"Hope of the Past\"."
+
+[[weenie.emote.action]]
+type = "AddCharacterTitle"
+order = 4
+extent = 1.0
+amount = 572
+
+[[weenie.emote.action]]
+type = "Give"
+order = 5
+delay = 0.5
+extent = 1.0
+destination_type = 0
+weenie_class_id = 36749
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 7
+delay = 0.5
+extent = 1.0
+message = "And there is this curious artifact, some kind of mysterious ingot that seems to be a remnant of the Hopeslayer's energy from that strange dream realm... Perhaps you should hold on to it. It may be useful later."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 8
+delay = 0.5
+extent = 1.0
+destination_type = 0
+weenie_class_id = 36943
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 9
+delay = 0.5
+extent = 1.0
+message = "If you had a group of friends who helped you defeat the shade of Bael'Zharon, they will have to give me the claws they collected individually."
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 10
+extent = 1.0
+message = "shadeofduleportal"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 11
+extent = 1.0
+message = "shadeofduleportalfellow"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "quiddityseedquestflag"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "I'm sorry, I do not trust you. Perhaps if you were to prove yourself to Lord Asheron somehow, in the matter of these Quiddity Seeds... And I suggest you bring a group with you when you are ready to try."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "clawofthehopeslayerfirstrun"
+
+[[weenie.emote.action]]
+type = "AwardLevelProportionalXP"
+delay = 0.5
+extent = 1.0
+min_64 = 0
+max_64 = 130000000
+display = false
+percent = 0.4
+
+[[weenie.emote.action]]
+type = "AwardLuminance"
+order = 1
+delay = 0.5
+extent = 1.0
+amount_64 = 18000
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 0.5
+extent = 1.0
+message = "Well done! What an exceedingly strange artifact! A claw of Bael'Zharon retrieved from the dream realm of the Quiddity Seed... You have done a great thing, by helping foil Aerbax's plans to destroy our memories of the triumph against Bael'Zharon. You certainly deserve your reward..."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 3
+delay = 0.5
+extent = 1.0
+message = "Aun Aemaua has granted you the title \"Hope of the Past\"."
+
+[[weenie.emote.action]]
+type = "AddCharacterTitle"
+order = 4
+extent = 1.0
+amount = 572
+
+[[weenie.emote.action]]
+type = "Give"
+order = 5
+delay = 0.5
+extent = 1.0
+destination_type = 0
+weenie_class_id = 36749
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 7
+delay = 0.5
+extent = 1.0
+message = "And there is this curious artifact, some kind of mysterious ingot that seems to be a remnant of the Hopeslayer's energy from that strange dream realm... Perhaps you should hold on to it. It may be useful later."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 8
+delay = 0.5
+extent = 1.0
+destination_type = 0
+weenie_class_id = 36943
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 9
+delay = 0.5
+extent = 1.0
+message = "If you had a group of friends who helped you defeat the shade of Bael'Zharon, they will have to give me the claws they collected individually."
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 10
+extent = 1.0
+message = "shadeofduleportal"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 11
+extent = 1.0
+message = "shadeofduleportalfellow"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 12
+extent = 1.0
+message = "clawofthehopeslayerfirstrun"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "OwnsItem-36927"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "So you have brought back a claw from the dream-realm in which you confronted the Hopeslayer?  If you give it to me, I shall reward you as befits your valor."
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "OwnsItem-36927"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Aha! Another worthy adventurer. You have spoken with Lord Asheron about the threats to the realm, have you? Excellent. I would have you seek out the Quiddity Seed that materialized in Ithaenc Cathedral down in the Vesayen Isles. It is a gateway to a strange realm, both of this world and not... A realm in which memories and dreams acquire tangible form... Aerbax wishes to destroy the realm's memories of the defeat of Bael'Zharon! Such a thing is not to be borne! You must take a group and journey into the Quiddity Seed, the device by which Aerbax manipulates our collective memories, and defeat his designs!"

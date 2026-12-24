@@ -1,0 +1,86 @@
+[[weenie]]
+class = 71870
+class_name = "ace71870-scold"
+type = "PressurePlate"
+last_modified = "2021-11-01 00:00:00"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "inferred: stands only in dungeon 5861, whose dated classes are of this patch" }
+
+[weenie.int]
+ItemType = 128
+ItemUseable = 1
+MaxGeneratedObjects = 3
+InitGeneratedObjects = 0
+ActivationResponse = 2048
+PhysicsState = 12
+ItemSpellcraft = 500
+Active = 1
+
+[weenie.bool]
+Stuck = true
+IgnoreCollisions = false
+ReportCollisions = true
+Ethereal = true
+GravityStatus = false
+Visibility = true
+
+[weenie.float]
+DefaultScale = 2.0
+RegenerationInterval = 0.0
+GeneratorRadius = 2.0
+
+[weenie.string]
+Name = "Scold"
+
+[weenie.did]
+Setup = 0x02000450
+MotionTable = 0x09000021
+Icon = 0x060012D2
+PhysicsEffectTable = 0x3400002B
+
+[weenie.iid]
+ActivationTarget = 0x00000000
+
+[weenie.skill]
+CreatureEnchantment = { sac = 3, init_level = 999, last_used_time = 1640.91 }
+LifeMagic = { sac = 3, init_level = 999, last_used_time = 1640.91 }
+
+[[weenie.emote]]
+category = "Activation"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "LocalSignal"
+extent = 1.0
+message = "Scold"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Well, well, well. Those useless snowpiles sent you to stop me? Laughable!"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "Once the crystals are fully tuned and charged I will focus the energy directly at this mountain burying those walking ice-cubes and their pathetic village forever!"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 3
+delay = 1.0
+extent = 1.0
+message = "A low pitch hum reverberates through the room."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 4
+delay = 2.0
+extent = 1.0
+message = "Incinerate them my glorious crystals!"
+
+[[weenie.emote.action]]
+type = "DeleteSelf"
+order = 5
+extent = 1.0

@@ -1,0 +1,75 @@
+[[weenie]]
+class = 80115
+class_name = "ace80115-arenabow"
+type = "Creature"
+last_modified = "2022-08-22 03:09:27"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "inferred: the one page of its name gives this patch" }
+
+[weenie.int]
+ItemType = 16
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+PhysicsState = 6294556
+RadarBlipColor = 8
+ShowableOnRadar = 1
+Lifespan = 300
+
+[weenie.bool]
+Stuck = true
+Attackable = false
+AiImmobile = true
+DontTurnOrMoveWhenGiving = true
+NpcLooksLikeObject = true
+NpcInteractsSilently = true
+
+[weenie.float]
+UseRadius = 0.1
+
+[weenie.string]
+Name = "Arena Bow"
+LongDesc = "An arena bow."
+
+[weenie.did]
+Setup = 0x020018B3
+MotionTable = 0x090001F7
+SoundTable = 0x20000014
+Icon = 0x060069ED
+
+[weenie.attribute]
+Strength = { init_level = 200 }
+Endurance = { init_level = 250 }
+Quickness = { init_level = 200 }
+Coordination = { init_level = 260 }
+Focus = { init_level = 300 }
+Self = { init_level = 300 }
+
+[weenie.vital]
+MaxHealth = { init_level = 150, current_level = 275 }
+MaxStamina = { init_level = 235, current_level = 485 }
+MaxMana = { init_level = 300, current_level = 600 }
+
+[weenie.skill]
+CreatureEnchantment = { sac = 3, init_level = 999, last_used_time = 1642.85095430452 }
+ItemEnchantment = { sac = 3, init_level = 999, last_used_time = 1642.85095430452 }
+LifeMagic = { sac = 3, init_level = 999, last_used_time = 1642.85095430452 }
+WarMagic = { sac = 3, init_level = 999, last_used_time = 1642.85095430452 }
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+destination_type = 0
+weenie_class_id = 80126
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "DeleteSelf"
+order = 1
+extent = 1.0

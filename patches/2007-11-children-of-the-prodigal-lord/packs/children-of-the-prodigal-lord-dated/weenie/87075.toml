@@ -1,0 +1,213 @@
+[[weenie]]
+class = 87075
+class_name = "ace87075-hearheaga"
+type = "Creature"
+last_modified = "2022-12-04 19:04:52"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/Children_of_the_Prodigal_Lord)" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 6
+PaletteTemplate = 11
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+Level = 115
+ArmorType = 0
+CombatMode = 1
+Tolerance = 64
+TargetingTactic = 3
+FriendType = 19
+PhysicsState = 1032
+AiAllowedCombatStyle = 183
+ShowableOnRadar = 2
+AiOptions = 1
+XpOverride = 80000
+
+[weenie.bool]
+Stuck = true
+AiUsesMana = false
+IgnoreCollisions = false
+ReportCollisions = true
+Ethereal = false
+GravityStatus = true
+Attackable = true
+NeverFailCasting = true
+
+[weenie.float]
+HeartbeatInterval = 5.0
+HeartbeatTimestamp = 0.0
+HealthRate = 4.8
+StaminaRate = 3.5
+ManaRate = 8.0
+Shade = 0.57
+ArmorModVsSlash = 0.65
+ArmorModVsPierce = 0.65
+ArmorModVsBludgeon = 0.68
+ArmorModVsCold = 0.45
+ArmorModVsFire = 0.78
+ArmorModVsAcid = 0.68
+ArmorModVsElectric = 0.69
+VisualAwarenessRange = 16.0
+PowerupTime = 1.0
+ChargeSpeed = 1.0
+DefaultScale = 1.3
+ResistSlash = 0.5
+ResistPierce = 0.5
+ResistBludgeon = 0.6
+ResistFire = 0.92
+ResistCold = 0.45
+ResistAcid = 0.55
+ResistElectric = 0.6
+ResistHealthBoost = 1.0
+ResistStaminaDrain = 1.0
+ResistStaminaBoost = 1.0
+ResistManaDrain = 1.0
+ResistManaBoost = 1.0
+AiUseMagicDelay = 3.0
+ObviousRadarRange = 10.0
+ResistHealthDrain = 1.0
+
+[weenie.string]
+Name = "Hea Rheaga"
+Template = "Uplifted"
+
+[weenie.did]
+Setup = 0x02001410
+MotionTable = 0x0900000A
+SoundTable = 0x20000013
+CombatTable = 0x3000000C
+PaletteBase = 0x04001E51
+ClothingBase = 0x1000061E
+Icon = 0x0600103C
+PhysicsEffectTable = 0x34000026
+WieldedTreasureType = 0x0000170C
+DeathTreasureType = 0x0000013D
+
+[weenie.attribute]
+Strength = { init_level = 300 }
+Endurance = { init_level = 200 }
+Quickness = { init_level = 300 }
+Coordination = { init_level = 320 }
+Focus = { init_level = 260 }
+Self = { init_level = 400 }
+
+[weenie.vital]
+MaxHealth = { init_level = 400, current_level = 500 }
+MaxStamina = { init_level = 500, current_level = 700 }
+MaxMana = { init_level = 140, current_level = 540 }
+
+[weenie.skill]
+MeleeDefense = { sac = 3, init_level = 220 }
+MissileDefense = { sac = 3, init_level = 360 }
+ArcaneLore = { sac = 3, init_level = 300 }
+MagicDefense = { sac = 3, init_level = 210 }
+Deception = { sac = 3, init_level = 150 }
+Run = { sac = 2, init_level = 60 }
+CreatureEnchantment = { sac = 3, init_level = 120 }
+LifeMagic = { sac = 3, init_level = 120 }
+WarMagic = { sac = 3, init_level = 120 }
+UnarmedCombat = { sac = 3, init_level = 200 }
+Bow = { sac = 3, init_level = 130 }
+
+[weenie.body_part]
+Head = { d_type = 4, base_armor = 300, armor_vs_slash = 195, armor_vs_pierce = 195, armor_vs_bludgeon = 204, armor_vs_cold = 135, armor_vs_fire = 234, armor_vs_acid = 204, armor_vs_electric = 207, bh = 1, hlf = 0.33, hrf = 0.33, hlb = 0.33, hrb = 0.33 }
+Chest = { d_type = 4, base_armor = 300, armor_vs_slash = 195, armor_vs_pierce = 195, armor_vs_bludgeon = 204, armor_vs_cold = 135, armor_vs_fire = 234, armor_vs_acid = 204, armor_vs_electric = 207, bh = 2, hlf = 0.44, mlf = 0.17, hrf = 0.44, mrf = 0.17, hlb = 0.44, mlb = 0.17, hrb = 0.44, mrb = 0.17 }
+Abdomen = { d_type = 4, base_armor = 300, armor_vs_slash = 195, armor_vs_pierce = 195, armor_vs_bludgeon = 204, armor_vs_cold = 135, armor_vs_fire = 234, armor_vs_acid = 204, armor_vs_electric = 207, bh = 3, mlf = 0.17, mrf = 0.17, mlb = 0.17, mrb = 0.17 }
+UpperArm = { d_type = 4, base_armor = 300, armor_vs_slash = 195, armor_vs_pierce = 195, armor_vs_bludgeon = 204, armor_vs_cold = 135, armor_vs_fire = 234, armor_vs_acid = 204, armor_vs_electric = 207, bh = 1, hlf = 0.23, mlf = 0.03, hrf = 0.23, mrf = 0.03, hlb = 0.23, mlb = 0.03, hrb = 0.23, mrb = 0.03 }
+LowerArm = { d_type = 4, base_armor = 300, armor_vs_slash = 195, armor_vs_pierce = 195, armor_vs_bludgeon = 204, armor_vs_cold = 135, armor_vs_fire = 234, armor_vs_acid = 204, armor_vs_electric = 207, bh = 2, mlf = 0.3, mrf = 0.3, mlb = 0.3, mrb = 0.3 }
+Hand = { d_type = 4, d_val = 35, d_var = 0.75, base_armor = 300, armor_vs_slash = 195, armor_vs_pierce = 195, armor_vs_bludgeon = 204, armor_vs_cold = 135, armor_vs_fire = 234, armor_vs_acid = 204, armor_vs_electric = 207, bh = 2, mlf = 0.2, mrf = 0.2, mlb = 0.2, mrb = 0.2 }
+UpperLeg = { d_type = 4, base_armor = 300, armor_vs_slash = 195, armor_vs_pierce = 195, armor_vs_bludgeon = 204, armor_vs_cold = 135, armor_vs_fire = 234, armor_vs_acid = 204, armor_vs_electric = 207, bh = 3, mlf = 0.13, llf = 0.18, mrf = 0.13, lrf = 0.18, mlb = 0.13, llb = 0.18, mrb = 0.13, lrb = 0.18 }
+LowerLeg = { d_type = 4, base_armor = 300, armor_vs_slash = 195, armor_vs_pierce = 195, armor_vs_bludgeon = 204, armor_vs_cold = 135, armor_vs_fire = 234, armor_vs_acid = 204, armor_vs_electric = 207, bh = 3, llf = 0.6, lrf = 0.6, llb = 0.6, lrb = 0.6 }
+Foot = { d_type = 4, d_val = 35, d_var = 0.75, base_armor = 300, armor_vs_slash = 195, armor_vs_pierce = 195, armor_vs_bludgeon = 204, armor_vs_cold = 135, armor_vs_fire = 234, armor_vs_acid = 204, armor_vs_electric = 207, bh = 3, llf = 0.22, lrf = 0.22, llb = 0.22, lrb = 0.22 }
+
+[weenie.spell_book]
+62 = 2.015
+68 = 2.015
+73 = 2.015
+79 = 2.015
+84 = 2.015
+90 = 2.015
+96 = 2.015
+105 = 2.015
+137 = 2.015
+141 = 2.015
+145 = 2.015
+153 = 2.015
+233 = 2.012
+248 = 2.011
+260 = 2.011
+266 = 2.012
+278 = 2.011
+284 = 2.012
+1160 = 2.009
+1175 = 2.012
+1199 = 2.012
+1223 = 2.012
+1331 = 2.011
+1401 = 2.011
+
+[[weenie.create_list]]
+destination_type = 1
+weenie_class_id = 87074
+shade = 1.0
+
+[[weenie.emote]]
+category = "Death"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "Say"
+message = "Oh dear... It looks like death is just as boring as the rest of this uninspiring existence..."
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.041
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Say"
+message = "Is there anyone at all like me? Anyone as unfortunate as me?"
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Greetings, human. Have you come to slay me? I have divined, through my vast intelligence and penetrating senses, that a human named Nomea in your shantytown of Qalaba'r wishes me dead. Simply because I am a failed experiment of the meddler Aerbax. I can assure you that I pose no threat."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "I have no desire to meet, let alone unite or enslave, my brethren. Nor do I care to wage any kind of war, by arms, sorcery, or guile, against humankind. I have studied enough to know that no good can come of treating with your people."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+delay = 1.0
+extent = 1.0
+message = "If you would slay me, be done with it now. I can assure you, death neither fascinates nor terrifies me. I am not particularly attached to the life I have been given."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 4
+delay = 1.0
+extent = 1.0
+message = "If you would spare me, merely pick up the note you see before me, and deliver it to Nomea. I am convinced it will convince Nomea of my benign intent."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 5
+delay = 1.0
+extent = 1.0
+message = "Be warned, I will fight back if attacked. I am not completely apathetic, after all. I do possess some survival instinct."

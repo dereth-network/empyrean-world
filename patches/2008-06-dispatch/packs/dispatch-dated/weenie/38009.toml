@@ -1,0 +1,136 @@
+[[weenie]]
+class = 38009
+class_name = "ace38009-knathnda"
+type = "Creature"
+last_modified = "2022-12-04 19:04:52"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/Dispatch)" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 21
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 1
+Level = 220
+ArmorType = 0
+CombatMode = 1
+TargetingTactic = 9
+PhysicsState = 1032
+ShowableOnRadar = 2
+XpOverride = 1400000
+
+[weenie.bool]
+Stuck = true
+
+[weenie.float]
+HeartbeatInterval = 5.0
+HeartbeatTimestamp = 0.0
+HealthRate = 0.067
+StaminaRate = 0.5
+ManaRate = 2.0
+ArmorModVsSlash = 0.85
+ArmorModVsPierce = 1.0
+ArmorModVsBludgeon = 1.0
+ArmorModVsCold = 1.0
+ArmorModVsFire = 1.0
+ArmorModVsAcid = 1.0
+ArmorModVsElectric = 1.0
+VisualAwarenessRange = 18.0
+PowerupTime = 1.8
+ChargeSpeed = 1.0
+DefaultScale = 1.8
+ResistSlash = 0.7
+ResistPierce = 0.4
+ResistBludgeon = 0.4
+ResistFire = 0.4
+ResistCold = 0.4
+ResistAcid = 0.4
+ResistElectric = 0.4
+Translucency = 0.2
+AiUseMagicDelay = 3.0
+ObviousRadarRange = 10.0
+ResistHealthDrain = 1.0
+
+[weenie.string]
+Name = "K'nath N'da"
+
+[weenie.did]
+Setup = 0x02001831
+MotionTable = 0x09000032
+SoundTable = 0x20000048
+CombatTable = 0x3000001A
+Icon = 0x0600141B
+PhysicsEffectTable = 0x3400001D
+DeathTreasureType = 0x000001C1
+
+[weenie.attribute]
+Strength = { init_level = 250 }
+Endurance = { init_level = 400 }
+Quickness = { init_level = 300 }
+Coordination = { init_level = 330 }
+Focus = { init_level = 370 }
+Self = { init_level = 450 }
+
+[weenie.vital]
+MaxHealth = { init_level = 4800, current_level = 5000 }
+MaxStamina = { init_level = 4600, current_level = 5000 }
+MaxMana = { init_level = 4550, current_level = 5000 }
+
+[weenie.skill]
+MeleeDefense = { sac = 2, init_level = 433 }
+MissileDefense = { sac = 2, init_level = 350 }
+MagicDefense = { sac = 2, init_level = 350 }
+ManaConversion = { sac = 2, init_level = 375 }
+CreatureEnchantment = { sac = 2, init_level = 375 }
+LifeMagic = { sac = 2, init_level = 250 }
+WarMagic = { sac = 2, init_level = 250 }
+UnarmedCombat = { sac = 2, init_level = 483 }
+
+[weenie.body_part]
+Head = { d_type = 4, d_val = 300, d_var = 0.3, base_armor = 230, armor_vs_slash = 196, armor_vs_pierce = 230, armor_vs_bludgeon = 230, armor_vs_cold = 230, armor_vs_fire = 230, armor_vs_acid = 230, armor_vs_electric = 230, bh = 1, hlf = 0.2, mlf = 0.2, llf = 0.2, hrf = 0.2, mrf = 0.2, lrf = 0.2, hlb = 0.2, mlb = 0.2, llb = 0.2, hrb = 0.2, mrb = 0.2, lrb = 0.2 }
+Abdomen = { d_type = 4, base_armor = 230, armor_vs_slash = 196, armor_vs_pierce = 230, armor_vs_bludgeon = 230, armor_vs_cold = 230, armor_vs_fire = 230, armor_vs_acid = 230, armor_vs_electric = 230, bh = 3, hlf = 0.2, mlf = 0.2, llf = 0.2, hrf = 0.2, mrf = 0.2, lrf = 0.2, hlb = 0.2, mlb = 0.2, llb = 0.2, hrb = 0.2, mrb = 0.2, lrb = 0.2 }
+UpperLeg = { d_type = 4, base_armor = 230, armor_vs_slash = 196, armor_vs_pierce = 230, armor_vs_bludgeon = 230, armor_vs_cold = 230, armor_vs_fire = 230, armor_vs_acid = 230, armor_vs_electric = 230, bh = 3, hlf = 0.2, mlf = 0.2, llf = 0.2, hrf = 0.2, mrf = 0.2, lrf = 0.2, hlb = 0.2, mlb = 0.2, llb = 0.2, hrb = 0.2, mrb = 0.2, lrb = 0.2 }
+Torso = { d_type = 4, base_armor = 230, armor_vs_slash = 196, armor_vs_pierce = 230, armor_vs_bludgeon = 230, armor_vs_cold = 230, armor_vs_fire = 230, armor_vs_acid = 230, armor_vs_electric = 230, bh = 2, hlf = 0.4, mlf = 0.4, llf = 0.4, hrf = 0.4, mrf = 0.4, lrf = 0.4, hlb = 0.4, mlb = 0.4, llb = 0.4, hrb = 0.4, mrb = 0.4, lrb = 0.4 }
+
+[[weenie.create_list]]
+destination_type = 9
+weenie_class_id = 5789
+shade = 0.2
+
+[[weenie.create_list]]
+destination_type = 9
+shade = 0.8
+
+[[weenie.create_list]]
+destination_type = 9
+weenie_class_id = 6876
+stack_size = -1
+shade = 0.02
+
+[[weenie.create_list]]
+destination_type = 9
+shade = 0.98
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.095
+style = 0x8000003C
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000052
+message = ""
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.1
+style = 0x8000003C
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000051
+message = ""

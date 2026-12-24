@@ -1,0 +1,107 @@
+[[weenie]]
+class = 37169
+class_name = "ace37169-masterssentinel"
+type = "Creature"
+last_modified = "2021-11-01 00:00:00"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "by id: class id between classes named in 2008-03-foolish-ambition" }
+
+[weenie.int]
+ItemType = 16
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+PhysicsState = 6292504
+RadarBlipColor = 3
+
+[weenie.bool]
+Stuck = true
+AllowGive = true
+Attackable = false
+AiImmobile = true
+DontTurnOrMoveWhenGiving = true
+NpcLooksLikeObject = true
+
+[weenie.float]
+UseRadius = 3.0
+
+[weenie.string]
+Name = "Master's Sentinel"
+
+[weenie.did]
+Setup = 0x0200039B
+MotionTable = 0x0900013D
+SoundTable = 0x20000015
+Icon = 0x060064B0
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 37168
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "The statue seems to glimmer for a moment, and a disembodied voice intones, \"Welcome back, Master. Even in our ageless vigil, you have been long absent.\""
+
+[[weenie.emote.action]]
+type = "TeleportTarget"
+order = 1
+delay = 1.0
+extent = 1.0
+obj_cell_id = 0x00D80228
+origin_x = 10.0661
+origin_y = -239.624
+origin_z = 0.005
+angles_w = 1.0
+angles_x = 0.0
+angles_y = 0.0
+angles_z = 0.0
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 2
+extent = 1.0
+message = "mastersealturnedin"
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "mastersealturnedin"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "mastersealturnedin"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "The statue seems to glimmer for a moment, and a disembodied voice intones, \"Welcome back, Master.\""
+
+[[weenie.emote.action]]
+type = "TeleportTarget"
+order = 1
+delay = 1.0
+extent = 1.0
+obj_cell_id = 0x00D80228
+origin_x = 10.0661
+origin_y = -239.624
+origin_z = 0.005
+angles_w = 1.0
+angles_x = 0.0
+angles_y = 0.0
+angles_z = 0.0
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "mastersealturnedin"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "The statue remains inert, unmoving, and vaguely menacing."

@@ -1,0 +1,62 @@
+[[recipe]]
+id = 8013
+skill = 30
+salvage_type = 2
+success_message = "You apply the sunstone."
+fail_message = "You apply the sunstone, but in the process you destroy the target."
+success_destroy_source_chance = 1.0
+success_destroy_source_amount = 1
+success_destroy_source_message = ""
+success_destroy_target_message = ""
+fail_destroy_source_chance = 1.0
+fail_destroy_source_amount = 1
+fail_destroy_source_message = ""
+fail_destroy_target_chance = 1.0
+fail_destroy_target_amount = 1
+fail_destroy_target_message = ""
+last_modified = "2022-10-19 15:43:32"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: with the last class it joins, 30103" }
+
+[[recipe.mod]]
+executes_on_success = true
+data_id = 939524133
+
+[[recipe.mod.did]]
+stat = 52
+value = 0x06003356
+enum = 1
+source = 1
+
+[[recipe.mod]]
+executes_on_success = true
+
+[[recipe.mod.string]]
+index = 3
+stat = 40
+value = ""
+enum = 3
+
+[[recipe.require_int]]
+stat = 105
+value = 1
+enum = 2
+message = "The target item cannot be tinkered!"
+
+[[recipe.require_int]]
+stat = 171
+value = 10
+enum = 3
+message = "The target item has been tinkered too many times already!"
+
+[[recipe.require_int]]
+stat = 179
+value = 1
+enum = 3
+message = "The target item has been imbued already!"
+
+[[recipe.require_int]]
+index = 1
+stat = 92
+value = 100
+enum = 2
+message = "The material is not complete!"

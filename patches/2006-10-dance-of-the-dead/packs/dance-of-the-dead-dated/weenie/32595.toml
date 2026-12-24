@@ -1,0 +1,456 @@
+[[weenie]]
+class = 32595
+class_name = "ace32595-fiunlayeel"
+type = "Creature"
+last_modified = "2022-08-22 03:09:27"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page, later than its class id (2006-01-reprisals) (https://wiki.dereth.network/wiki/Dance_of_the_Dead); has Lunnum's Token from this patch" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 78
+PaletteTemplate = 13
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+Level = 83
+PhysicsState = 6292504
+RadarBlipColor = 8
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+
+[weenie.bool]
+Stuck = true
+AllowGive = true
+Attackable = false
+
+[weenie.float]
+Shade = 0.0
+UseRadius = 3.0
+
+[weenie.string]
+Name = "Fiun Layeel"
+Template = "Speaker"
+
+[weenie.did]
+Setup = 0x02001254
+MotionTable = 0x09000001
+SoundTable = 0x20000001
+PaletteBase = 0x040019CA
+ClothingBase = 0x100005D0
+Icon = 0x060036F9
+
+[weenie.attribute]
+Strength = { init_level = 135 }
+Endurance = { init_level = 103 }
+Quickness = { init_level = 100 }
+Coordination = { init_level = 137 }
+Focus = { init_level = 120 }
+Self = { init_level = 130 }
+
+[weenie.vital]
+MaxHealth = { init_level = 11, current_level = 62 }
+MaxStamina = { init_level = 10, current_level = 113 }
+MaxMana = { init_level = 10, current_level = 140 }
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 34040
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "TakeItems"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 34040
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "Why, it's one of the old crowns. I haven't seen one of these since we came to this world. Thank you so much for giving me a small memory from home!"
+
+[[weenie.emote.action]]
+type = "AwardLevelProportionalXP"
+order = 3
+extent = 1.0
+min_64 = 0
+max_64 = 23000000
+display = false
+percent = 0.03
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 34042
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "AwardLevelProportionalXP"
+order = 1
+extent = 1.0
+min_64 = 0
+max_64 = 23000000
+display = false
+percent = 0.03
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 87151
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+extent = 1.0
+message = "Layeel takes the recipe and reads it."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 0.5
+extent = 1.0
+message = "This isn't enough to directly tie Nuhmudira to the theft of Lunnum, but I may be able to use this to scry for places this note has been."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 3
+delay = 0.5
+extent = 1.0
+message = "Layeel holds the recipe to his chest and slowly turns around chanting something unintelligible beneath his breath. His eyes grow hazy and unfocused and he slows to a stop facing east."
+
+[[weenie.emote.action]]
+type = "Turn"
+order = 4
+extent = 1.0
+origin_x = 0.0
+origin_y = 0.0
+origin_z = 0.0
+angles_w = -0.707107
+angles_x = 0.0
+angles_y = 0.0
+angles_z = 0.707107
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 5
+delay = 0.5
+extent = 1.0
+message = "I have scryed a strong connection to a place located in the eastern end of the Osteth Mountain Range. Travel to 84.3N 24.7E and seek out what lies there."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 6
+delay = 0.5
+extent = 1.0
+message = "I have one more favor to ask of you. If you find that Lunnum's corpse has been desecrated in any way I would have you destroy it rather than see it returned to Fiun Gaya in such a state. Better that he never sees such a sight."
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 7
+extent = 1.0
+message = "templeentranceflagged"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 8
+extent = 1.0
+message = "LunnumsReturnStarted1006"
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 35829
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 1
+extent = 1.0
+message = "AndrilosLives"
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+order = 1
+extent = 1.0
+message = "Level_120-999"
+min = 120
+max = 999
+stat = 25
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "AndrilosLives"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "It is a shame what became of Lunnum. Thank you for your help in uncovering the truth of her disappearance."
+
+[[weenie.emote.action]]
+type = "AwardLevelProportionalXP"
+order = 1
+extent = 1.0
+min_64 = 0
+max_64 = 100000000
+display = false
+percent = 0.15
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 0.5
+extent = 1.0
+message = "You showed wisdom and compassion by not taking the Huntsman Andrilos's life. I wish to further reward you for your understanding and control."
+
+[[weenie.emote.action]]
+type = "AwardNoShareXP"
+order = 3
+extent = 1.0
+amount_64 = 20000000
+hero_xp_64 = 0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 4
+delay = 0.5
+extent = 1.0
+message = "Say nothing of our investigation to Gaya. We all miss Lunnum, but Gaya's morbid obsession has cost us too much and it ends here."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 5
+delay = 0.5
+extent = 1.0
+message = "Thank you for finally finding what became of Lunnum. Do no tell Fiun Gaya of her undeath, I fear he would be unable to deal with the truth. It is better he should keep the pyre burning in her memory. Perhaps you could visit him and provide him some solace by helping him keep his pyre."
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 6
+extent = 1.0
+message = "AndrilosLivesExtraXP"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 7
+extent = 1.0
+message = "AndrilosLivesExtraXPWait"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 8
+extent = 1.0
+message = "LunnumsReturnComplete1006"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 9
+extent = 1.0
+message = "LunnumsReturnStarted1006"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "LunnumsReturnComplete1006"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You must wait %tqt to assist me again."
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 1
+extent = 1.0
+message = "AndrilosExtraXP"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "LunnumsReturnStarted1006"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You will find the Temple Entrance around 84.3N 24.7E."
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 1
+extent = 1.0
+message = "AndrilosExtraXP"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "AndrilosLivesExtraXP"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "AndrilosLivesExtraXPWait"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "AndrilosLives"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "It is a shame what became of Lunnum. Thank you for your help in uncovering the truth of her disappearance."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 0.5
+extent = 1.0
+message = "I wish that you had not killed that innocent man Andrilos. May you take this as a lesson that people should not be judged without a sound body of evidence. Vigilantism is blood thirst masquerading as justice."
+
+[[weenie.emote.action]]
+type = "AwardLevelProportionalXP"
+order = 2
+extent = 1.0
+min_64 = 0
+max_64 = 100000000
+display = false
+percent = 0.15
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+delay = 0.5
+extent = 1.0
+message = "Say nothing of our investigation to Gaya. We all miss Lunnum, but Gaya's morbid obsession has cost us too much and it ends here."
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 4
+extent = 1.0
+message = "LunnumsReturnComplete1006"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 5
+extent = 1.0
+message = "LunnumsReturnStarted1006"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "LunnumsReturnComplete1006"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "LunnumsReturnStarted1006"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "LunnumsReturnStarted1006"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Please assist me in finding the Blue Face Paint Recipe."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "Search around Nuhmudira's Mansion at 4.0S, 36.0E."
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 2
+extent = 1.0
+message = "AndrilosExtraXP"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "AndrilosLivesExtraXPWait"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You showed wisdom and compassion by not taking the Huntsman Andrilos's life. I wish to further reward you for your understanding and control."
+
+[[weenie.emote.action]]
+type = "AwardNoShareXP"
+order = 1
+extent = 1.0
+amount_64 = 20000000
+hero_xp_64 = 0
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 2
+extent = 1.0
+message = "AndrilosLivesExtraXPWait"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "Level_120-999"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "LunnumsReturnComplete1006"
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "Level_120-999"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "At this time, my friend Gaya needs your help more than I."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "You will find him tending Lunnum's Pyre on the Isle of Ruin at 89.1N 47.6W."
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "AndrilosExtraXP"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "AndrilosLivesExtraXP"

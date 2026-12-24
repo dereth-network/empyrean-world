@@ -1,0 +1,287 @@
+[[weenie]]
+class = 38113
+class_name = "ace38113-creepingblightbannerofthespire"
+type = "Creature"
+last_modified = "2021-11-01 00:00:00"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: Land Control and Freebooter Isle came with this patch (https://wiki.dereth.network/wiki/Ancient_Powers)" }
+
+[weenie.int]
+ItemType = 16
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+PhysicsState = 6292504
+RadarBlipColor = 3
+
+[weenie.bool]
+Stuck = true
+Attackable = false
+AiImmobile = true
+DontTurnOrMoveWhenGiving = true
+NpcLooksLikeObject = true
+NpcInteractsSilently = true
+
+[weenie.float]
+UseRadius = 3.0
+
+[weenie.string]
+Name = "Creeping Blight Banner of the Spire"
+Use = "This banner may only be used by PK-flagged members of one of the Societies.  A single person may only claim one banner every 5 minutes."
+LongDesc = "A banner, erected by the Creeping Blight, to show their control of the local area.  Those who have both joined one of the Societies and shunned Asheron's Protection may contest this claim."
+
+[weenie.did]
+Setup = 0x020017F1
+MotionTable = 0x090000CB
+SoundTable = 0x20000069
+Icon = 0x060067E3
+PhysicsEffectTable = 0x34000089
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "KeepBannerClaimedWait"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "KeepBannerClaimedWait"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You must wait another %tqt before you can claim this banner for your society."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "KeepBannerClaimedWait"
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+extent = 1.0
+message = "PlayerKillerStatus_4-4"
+min = 4
+max = 4
+stat = 134
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "PlayerKillerStatus_4-4"
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+extent = 1.0
+message = "Faction1Bits_1-1"
+min = 1
+max = 1
+stat = 281
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "Faction1Bits_1-1"
+
+[[weenie.emote.action]]
+type = "InqEvent"
+extent = 1.0
+message = "KeepFreebooterCelhan"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "Faction1Bits_2-2"
+
+[[weenie.emote.action]]
+type = "InqEvent"
+extent = 1.0
+message = "KeepFreebooterEldweb"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "Faction1Bits_4-4"
+
+[[weenie.emote.action]]
+type = "InqEvent"
+extent = 1.0
+message = "KeepFreebooterRadblo"
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "Faction1Bits_1-1"
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+extent = 1.0
+message = "Faction1Bits_2-2"
+min = 2
+max = 2
+stat = 281
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "Faction1Bits_2-2"
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+extent = 1.0
+message = "Faction1Bits_4-4"
+min = 4
+max = 4
+stat = 281
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "Faction1Bits_4-4"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You must be a member of one of the Societies of Dereth to take this banner."
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "PlayerKillerStatus_4-4"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You must be a Player Killer to take this banner."
+
+[[weenie.emote]]
+category = "EventSuccess"
+probability = 1.0
+quest = "KeepFreebooterCelhan"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "Your society already has taken control of Freebooter Keep. You cannot claim this banner while your society controls another keep."
+
+[[weenie.emote]]
+category = "EventSuccess"
+probability = 1.0
+quest = "KeepFreebooterEldweb"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "Your society already has taken control of Freebooter Keep. You cannot claim this banner while your society controls another keep."
+
+[[weenie.emote]]
+category = "EventSuccess"
+probability = 1.0
+quest = "KeepFreebooterRadblo"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "Your society already has taken control of Freebooter Keep. You cannot claim this banner while your society controls another keep."
+
+[[weenie.emote]]
+category = "EventFailure"
+probability = 1.0
+quest = "KeepFreebooterCelhan"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+extent = 1.0
+message = "KeepBannerClaimedWait"
+
+[[weenie.emote.action]]
+type = "StartEvent"
+order = 1
+extent = 1.0
+message = "KeepNorthwatchSpireCelhan"
+
+[[weenie.emote.action]]
+type = "StopEvent"
+order = 2
+extent = 1.0
+message = "KeepNorthwatchSpireBlight"
+
+[[weenie.emote.action]]
+type = "LocalBroadcast"
+order = 3
+extent = 1.0
+message = "%tn has claimed the %n for the Society of the Celestial Hand!"
+
+[[weenie.emote.action]]
+type = "DeleteSelf"
+order = 4
+extent = 1.0
+
+[[weenie.emote]]
+category = "EventFailure"
+probability = 1.0
+quest = "KeepFreebooterEldweb"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+extent = 1.0
+message = "KeepBannerClaimedWait"
+
+[[weenie.emote.action]]
+type = "StartEvent"
+order = 1
+extent = 1.0
+message = "KeepNorthwatchSpireEldweb"
+
+[[weenie.emote.action]]
+type = "StopEvent"
+order = 2
+extent = 1.0
+message = "KeepNorthwatchSpireBlight"
+
+[[weenie.emote.action]]
+type = "LocalBroadcast"
+order = 3
+extent = 1.0
+message = "%tn has claimed the %n for the Society of the Eldrytch Web!"
+
+[[weenie.emote.action]]
+type = "DeleteSelf"
+order = 4
+extent = 1.0
+
+[[weenie.emote]]
+category = "EventFailure"
+probability = 1.0
+quest = "KeepFreebooterRadblo"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+extent = 1.0
+message = "KeepBannerClaimedWait"
+
+[[weenie.emote.action]]
+type = "StartEvent"
+order = 1
+extent = 1.0
+message = "KeepNorthwatchSpireRadblo"
+
+[[weenie.emote.action]]
+type = "StopEvent"
+order = 2
+extent = 1.0
+message = "KeepNorthwatchSpireBlight"
+
+[[weenie.emote.action]]
+type = "LocalBroadcast"
+order = 3
+extent = 1.0
+message = "%tn has claimed the %n for the Society of the Radiant Blood!"
+
+[[weenie.emote.action]]
+type = "DeleteSelf"
+order = 4
+extent = 1.0

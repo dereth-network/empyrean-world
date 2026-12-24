@@ -1,0 +1,129 @@
+[[weenie]]
+class = 37600
+class_name = "ace37600-vieranaducanamorra"
+type = "Creature"
+last_modified = "2022-08-22 03:09:27"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/Introductions)" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 31
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+Level = 100
+PhysicsState = 6292504
+RadarBlipColor = 8
+Gender = 2
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+HeritageGroup = 4
+
+[weenie.bool]
+Stuck = true
+AllowGive = true
+Attackable = false
+
+[weenie.float]
+UseRadius = 3.0
+
+[weenie.string]
+Name = "Vierana du Canamorra"
+Template = "Blood Recruiter"
+
+[weenie.did]
+Setup = 0x0200004E
+MotionTable = 0x09000001
+SoundTable = 0x20000002
+PaletteBase = 0x0400007E
+Icon = 0x06001036
+
+[weenie.attribute]
+Strength = { init_level = 150 }
+Endurance = { init_level = 160 }
+Quickness = { init_level = 200 }
+Coordination = { init_level = 200 }
+Focus = { init_level = 170 }
+Self = { init_level = 170 }
+
+[weenie.vital]
+MaxHealth = { init_level = 75, current_level = 155 }
+MaxStamina = { init_level = 110, current_level = 270 }
+MaxMana = { init_level = 55, current_level = 225 }
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 2588
+palette = 14
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 2597
+palette = 14
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 30949
+palette = 21
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 28621
+palette = 21
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 28632
+palette = 21
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 28625
+palette = 21
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 80302
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "I see you have been of use to one of my scouts. That Jawaq always was a little weak in the sword arm, if you know what I mean. Well, if you did what he could not, perhaps, in time, you may be useful to me. The Radiant Blood is not accepting more members yet, but we may in the not-too-distant future... Suffice it to say you have been noticed, and may be watched. For now, allow me to present you with a book on the tenets of our society to see if your heart belongs with us."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 2
+extent = 1.0
+destination_type = 0
+weenie_class_id = 37616
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "SetQuestBitsOn"
+order = 3
+extent = 1.0
+message = "SocietyFlag"
+amount = 4
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Unless you have a letter of introduction from one of my scouts, I don't have any time for you."

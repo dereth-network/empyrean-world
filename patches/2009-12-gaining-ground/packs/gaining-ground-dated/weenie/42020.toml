@@ -1,0 +1,330 @@
+[[weenie]]
+class = 42020
+class_name = "ace42020-guardianofmhoire"
+type = "Creature"
+last_modified = "2022-12-04 19:04:52"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "by id: class id between classes named in 2009-12-gaining-ground" }
+
+[weenie.int]
+ItemType = 16
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+PhysicsState = 2098200
+RadarBlipColor = 8
+ShowableOnRadar = 4
+
+[weenie.bool]
+Stuck = true
+Attackable = false
+AiImmobile = true
+DontTurnOrMoveWhenGiving = true
+NpcLooksLikeObject = true
+
+[weenie.float]
+ManaRate = 2.0
+DefaultScale = 1.2
+
+[weenie.string]
+Name = "Guardian of Mhoire"
+
+[weenie.did]
+Setup = 0x0200101A
+MotionTable = 0x090001CC
+SoundTable = 0x200000A8
+ClothingBase = 0x10000728
+Icon = 0x0600304D
+PhysicsEffectTable = 0x340000A9
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "mhoireSEpass"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "mhoireSEpass"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "Defender, you have succeeded in the Test of the Southeast Tower."
+
+[[weenie.emote.action]]
+type = "LocalSignal"
+order = 1
+extent = 1.0
+message = "openportal"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "CleansingTheThroneStart_1209"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "CheckStatus"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "mhoireSEgotsword"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "The sword of courage is lost. You have failed the test."
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 1
+extent = 1.0
+message = "mhoireSEgotsword"
+
+[[weenie.emote.action]]
+type = "TakeItems"
+order = 2
+extent = 1.0
+destination_type = 0
+weenie_class_id = 42019
+stack_size = -1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "TakeItems"
+order = 3
+extent = 1.0
+destination_type = 0
+weenie_class_id = 42015
+stack_size = -1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "mhoireSEpass"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "CleansingTheThroneStart_1209"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "CleansingTheThroneStart_1209"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "The guardian remains inert."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "mhoireSEgotsword"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "As you disturb the statue its eyes burn with flame. Its voice whispers in your head."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Knights in the service of Lord Mhoire must be prepared to face death at any time."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "To pass this test, you must bear the Sword of Courage while you gather blue flame."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+extent = 1.0
+message = "Destroy the elementals and gather ten blue flames. Return them to me before the sword crumbles in five minutes."
+
+[[weenie.emote.action]]
+type = "InqYesNo"
+order = 4
+extent = 1.0
+message = "InqYesNo"
+test_string = "Are you prepared to receive the Sword of Courage and begin the 5 minutes for the test?"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "OwnsItem-42019"
+
+[[weenie.emote.action]]
+type = "InqOwnsItems"
+extent = 1.0
+message = "OwnsItem-42015"
+destination_type = 0
+weenie_class_id = 42015
+stack_size = 10
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "OwnsItem-42015"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You carry the Sword of Courage and bear ten blue flames. You have succeeded in the Test of Courage."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+extent = 1.0
+message = "The Brand of Mhoire burns with blue flame."
+
+[[weenie.emote.action]]
+type = "TakeItems"
+order = 2
+extent = 1.0
+destination_type = 0
+weenie_class_id = 42019
+stack_size = -1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "TakeItems"
+order = 3
+extent = 1.0
+destination_type = 0
+weenie_class_id = 42015
+stack_size = -1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 4
+extent = 1.0
+message = "mhoireSEgotsword"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 5
+extent = 1.0
+message = "mhoireSEportalflag"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 6
+extent = 1.0
+message = "mhoireSEpass"
+
+[[weenie.emote.action]]
+type = "AddCharacterTitle"
+order = 7
+extent = 1.0
+amount = 692
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 8
+extent = 1.0
+message = "You have been granted the title Knight of the Southeast Tower!"
+
+[[weenie.emote.action]]
+type = "LocalSignal"
+order = 9
+extent = 1.0
+message = "openportal"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "InqYesNo"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You have five minutes before the sword turns to dust."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Gather blue flame from the elementals before you and bring ten to me."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "As you touch the flames they will crystallize and you may gather them."
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 3
+extent = 1.0
+message = "mhoireSEgotsword"
+
+[[weenie.emote.action]]
+type = "Give"
+order = 4
+extent = 1.0
+destination_type = 0
+weenie_class_id = 42019
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "OwnsItem-42015"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You do not have enough blue flames."
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "OwnsItem-42019"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "mhoireSEgotsword"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "CheckStatus"
+
+[[weenie.emote.action]]
+type = "InqOwnsItems"
+extent = 1.0
+message = "OwnsItem-42019"
+destination_type = 0
+weenie_class_id = 42019
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false

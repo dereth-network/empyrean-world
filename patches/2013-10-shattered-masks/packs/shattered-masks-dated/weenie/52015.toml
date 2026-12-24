@@ -1,0 +1,290 @@
+[[weenie]]
+class = 52015
+class_name = "ace52015-aunoltra"
+type = "Creature"
+last_modified = "2024-07-15 02:34:18"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/Shattered_Masks)" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 57
+PaletteTemplate = 8
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+Level = 275
+PhysicsState = 6292504
+RadarBlipColor = 8
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+
+[weenie.bool]
+Stuck = true
+Attackable = false
+
+[weenie.float]
+DefaultScale = 1.1
+
+[weenie.string]
+Name = "Aun Ol'tra"
+Template = "Tribal Advisor"
+
+[weenie.did]
+Setup = 0x02000AB7
+MotionTable = 0x090000C0
+SoundTable = 0x20000013
+PaletteBase = 0x04001140
+ClothingBase = 0x100002E1
+Icon = 0x0600210C
+
+[weenie.attribute]
+Strength = { init_level = 300 }
+Endurance = { init_level = 330 }
+Quickness = { init_level = 330 }
+Coordination = { init_level = 300 }
+Focus = { init_level = 324 }
+Self = { init_level = 360 }
+
+[weenie.vital]
+MaxHealth = { init_level = 131, current_level = 296 }
+MaxStamina = { init_level = 66, current_level = 396 }
+MaxMana = { init_level = 36, current_level = 396 }
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 11971
+stack_size = 1
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 72025
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "TakeItems"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 72025
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 2
+extent = 1.0
+message = "EODCompleted_1013"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 3
+extent = 1.0
+message = "EODStarted_1013"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 4
+extent = 1.0
+message = "This trinket contains great power, and great evil. The potency within must be cleansed from this land."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 5
+extent = 1.0
+message = "Aun Ol'tra places the Crimson Scarab within a small pouch and shakes it violently."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 6
+extent = 1.0
+message = "The corruption has been removed. Never again will this trinket hold influence for the Rynthid."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 7
+extent = 1.0
+message = "Take these, you have attained great respect from our tribe by your deeds."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 8
+extent = 1.0
+destination_type = 0
+weenie_class_id = 52036
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "AwardNoShareXP"
+order = 9
+extent = 1.0
+amount_64 = 300000000
+hero_xp_64 = 0
+
+[[weenie.emote.action]]
+type = "AwardLuminance"
+order = 10
+extent = 1.0
+amount_64 = 15000
+
+[[weenie.emote.action]]
+type = "Give"
+order = 11
+extent = 1.0
+destination_type = 0
+weenie_class_id = 20630
+stack_size = 8
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "InqQuestBitsOn"
+order = 12
+extent = 1.0
+message = "LegendaryQuestsA@2"
+amount = 8
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+order = 1
+extent = 1.0
+message = "Level_180-999"
+min = 180
+max = 999
+stat = 25
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "EODCompleted_1013@2"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Come back later and I might have more work for you."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+extent = 1.0
+message = "You may complete this quest again in %tqt."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "EODStarted_1013@2"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You return so soon?"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "LegendaryQuestsA@2"
+
+[[weenie.emote.action]]
+type = "SetQuestBitsOn"
+extent = 1.0
+message = "LegendaryQuestsA"
+amount = 8
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 1
+extent = 1.0
+message = "LegendaryQuestCounter_0913"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "EODCompleted_1013@2"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "EODStarted_1013@2"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "EODStarted_1013@2"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Greetings. We are in grave danger with the appearance of these Rynthid. This Curator of Torment performed unthinkable experiments on my kind to mold them into its vision of perfection."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "We simply cannot allow the Virindi influence to twist our kind once again!"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "Our elder Shamans have felt a Tonk that now calls himself Bah'Ktar toying with the powerful energies that summoned these Rynthid to Dereth."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+extent = 1.0
+message = "Reason and logic will have no influence on this creature now that the cloaked demons have altered his consciousness. This abomination must be destroyed."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 4
+extent = 1.0
+message = "Enter this creature's lair at 62.7S 66.6W and strike Bah'Ktar down...no other outcome is acceptable."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 5
+extent = 1.0
+message = "Return to me with the vile Crimson Scarab that corrupts him as proof of his demise."
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 6
+extent = 1.0
+message = "EODStarted_1013"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "Level_180-999"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "EODCompleted_1013@2"
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "Level_180-999"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "I suggest returning when you are stronger."

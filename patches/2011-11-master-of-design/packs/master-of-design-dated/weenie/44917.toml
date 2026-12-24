@@ -1,0 +1,92 @@
+[[weenie]]
+class = 44917
+class_name = "ace44917-wardenofraisingstrength"
+type = "Creature"
+last_modified = "2021-11-01 00:00:00"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "by id: class id between classes named in 2011-11-master-of-design" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 31
+ItemsCapacity = -1
+ContainersCapacity = -1
+Mass = 120
+ItemUseable = 32
+Level = 105
+ArmorType = 0
+PhysicsState = 6292504
+RadarBlipColor = 3
+ShowableOnRadar = 1
+PlayerKillerStatus = 16
+XpOverride = 78
+
+[weenie.bool]
+Stuck = true
+Attackable = false
+AiImmobile = true
+DontTurnOrMoveWhenGiving = true
+NpcLooksLikeObject = true
+
+[weenie.float]
+DefaultScale = 0.5
+UseRadius = 3.0
+
+[weenie.string]
+Name = "Warden of Raising Strength"
+
+[weenie.did]
+Setup = 0x02000398
+MotionTable = 0x090000CB
+SoundTable = 0x2000008C
+Icon = 0x060010E8
+PhysicsEffectTable = 0x3400002A
+
+[weenie.attribute]
+Strength = { init_level = 10 }
+Endurance = { init_level = 10 }
+Quickness = { init_level = 10 }
+Coordination = { init_level = 10 }
+Focus = { init_level = 10 }
+Self = { init_level = 10 }
+
+[weenie.vital]
+MaxHealth = { init_level = 10, current_level = 10 }
+MaxStamina = { init_level = 10, current_level = 10 }
+MaxMana = { init_level = 10, current_level = 10 }
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+delay = 0.1
+extent = 1.0
+message = "30MinAttributes"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "30MinAttributes"
+
+[[weenie.emote.action]]
+type = "Give"
+delay = 0.1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 44972
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "30MinAttributes"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 0.1
+extent = 1.0
+message = "You are not ready to receive this gem."

@@ -1,0 +1,168 @@
+[[weenie]]
+class = 42731
+class_name = "ace42731-ayanamechiyoko"
+type = "Creature"
+last_modified = "2021-11-29 06:19:28"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/Celebration)" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 31
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+Level = 162
+PhysicsState = 6292504
+RadarBlipColor = 8
+Gender = 2
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+HeritageGroup = 3
+
+[weenie.bool]
+Stuck = true
+AllowGive = true
+IgnoreCollisions = true
+ReportCollisions = true
+GravityStatus = true
+Attackable = false
+ReportCollisionsAsEnvironment = true
+AllowEdgeSlide = true
+
+[weenie.float]
+UseRadius = 3.0
+
+[weenie.string]
+Name = "Ayaname Chiyoko"
+Template = "Hoshino Kei's Handmaiden"
+
+[weenie.did]
+Setup = 0x0200004E
+MotionTable = 0x09000001
+SoundTable = 0x20000002
+PaletteBase = 0x0400007E
+Icon = 0x06001036
+
+[weenie.attribute]
+Strength = { init_level = 190 }
+Endurance = { init_level = 230 }
+Quickness = { init_level = 210 }
+Coordination = { init_level = 200 }
+Focus = { init_level = 290 }
+Self = { init_level = 290 }
+
+[weenie.vital]
+MaxHealth = { init_level = 150, current_level = 265 }
+MaxStamina = { init_level = 150, current_level = 380 }
+MaxMana = { init_level = 196, current_level = 486 }
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 37220
+stack_size = 1
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 23932
+palette = 14
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 23951
+palette = 14
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 23938
+palette = 14
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 107
+palette = 14
+shade = 0.4286
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 72741
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "With a shudder, Ayaname Chiyoko begins to move."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Thank you. Without your help, I was likely doomed to a terrible fate."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "How did you find me?"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 3
+extent = 1.0
+message = "You explain to Ayaname Chiyoko how you learned of her plight and gained the tools to find her."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 4
+extent = 1.0
+message = "Thank the Light! I feared that they would sacrifice me in some ritual!"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 5
+extent = 1.0
+message = "I must return to the castle at once, and let them know what has happened."
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 6
+extent = 1.0
+message = "SpokeAyanameChiyoko"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 7
+extent = 1.0
+message = "Ayaname Chiyoko touches your hand, and the tingle of a small enchantment passes over you."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 8
+extent = 1.0
+message = "Return to the Guard that sent you and let him know what has transpired. That small enchantment will stand as proof. Thanks again!"
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 9
+extent = 1.0
+motion = 0x400000D3
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 10
+delay = 0.5
+extent = 1.0
+motion = 0x100000A0
+
+[[weenie.emote.action]]
+type = "DeleteSelf"
+order = 11
+extent = 1.0
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "Ayaname Chiyoko stands there motionless, seeming to be paralyzed by some magic. Perhaps her captors have some means of removing the effect."

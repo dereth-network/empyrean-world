@@ -1,0 +1,217 @@
+[[weenie]]
+class = 33239
+class_name = "ace33239-tunnelstotheharbinger"
+type = "Creature"
+last_modified = "2024-01-20 19:21:17"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "by id: class id between classes named in 2006-05-the-price-of-loyalty" }
+
+[weenie.int]
+ItemType = 16
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+PhysicsState = 6294556
+RadarBlipColor = 4
+ShowableOnRadar = 4
+
+[weenie.bool]
+Stuck = true
+Attackable = false
+AiImmobile = true
+DontTurnOrMoveWhenGiving = true
+NpcLooksLikeObject = true
+
+[weenie.float]
+UseRadius = -0.1
+
+[weenie.string]
+Name = "Tunnels to the Harbinger"
+LongDesc = "This portal cannot be recalled, linked nor summoned."
+
+[weenie.did]
+Setup = 0x020006F4
+MotionTable = 0x09000003
+SoundTable = 0x20000014
+Icon = 0x0600106B
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "HarbingerProdigal"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "HarbingerEssenceless"
+
+[[weenie.emote.action]]
+type = "InqYesNo"
+message = "YesNoEssenceless"
+test_string = "Do you wish to return to the Harbinger's Lair"
+stat = 1
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "HarbingerEmpowered"
+
+[[weenie.emote.action]]
+type = "InqYesNo"
+message = "YesNoEmpowered"
+test_string = "Do you wish to return to the Harbinger's Lair"
+stat = 1
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "HarbingerProdigal"
+
+[[weenie.emote.action]]
+type = "InqYesNo"
+message = "YesNoProdigal"
+test_string = "Do you wish to return to the Harbinger's Lair"
+stat = 1
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "EnterHarbingerVincadi"
+
+[[weenie.emote.action]]
+type = "InqEvent"
+extent = 1.0
+message = "WeakenedHarbingerPortal"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "HarbingerEssenceless"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "NormalOperation"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "HarbingerEmpowered"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "HarbingerEssenceless"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "HarbingerProdigal"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "HarbingerEmpowered"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "EnterHarbingerVincadi"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You must complete a quest to interact with this portal."
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "YesNoEssenceless"
+
+[[weenie.emote.action]]
+type = "CastSpellInstant"
+delay = 0.1
+extent = 1.0
+spell_id = 3921
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "YesNoEmpowered"
+
+[[weenie.emote.action]]
+type = "CastSpellInstant"
+delay = 0.1
+extent = 1.0
+spell_id = 3925
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "YesNoEssenceless"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "NormalOperation"
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "YesNoEmpowered"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "NormalOperation"
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "YesNoProdigal"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "NormalOperation"
+
+[[weenie.emote]]
+category = "EventSuccess"
+probability = 1.0
+quest = "WeakenedHarbingerPortal"
+
+[[weenie.emote.action]]
+type = "TeleportTarget"
+extent = 1.0
+obj_cell_id = 0x64460240
+origin_x = 49.914
+origin_y = -66.38
+origin_z = 0.005
+angles_w = 1.0
+angles_x = 0.0
+angles_y = 0.0
+angles_z = 0.0
+
+[[weenie.emote]]
+category = "EventFailure"
+probability = 1.0
+quest = "WeakenedHarbingerPortal"
+
+[[weenie.emote.action]]
+type = "CastSpellInstant"
+delay = 0.1
+extent = 1.0
+spell_id = 3920
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "NormalOperation"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "EnterHarbingerVincadi"

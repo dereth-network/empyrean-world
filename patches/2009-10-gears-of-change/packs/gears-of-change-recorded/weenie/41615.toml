@@ -1,0 +1,127 @@
+[[weenie]]
+class = 41615
+class_name = "ayalabintshashqa"
+type = "Creature"
+prov = { from = "source", source = "retail captures", revision = "2017", note = "seen in January 2017: looks, attributes, clothes, place, the first words and the gift; the month and what she says to one who has it are of the page (https://wiki.dereth.network/wiki/Ayala_bint'Shashqa). Only characters made before this month got it, which nothing here can ask" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 31
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+Level = 200
+PhysicsState = 6292504
+Gender = 2
+RadarBlipColor = 8
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+HeritageGroup = 2
+
+[weenie.bool]
+Stuck = true
+Attackable = false
+
+[weenie.float]
+UseRadius = 3.0
+
+[weenie.string]
+Name = "Ayala bint'Shashqa"
+Template = "Arcanum Tinkerer"
+
+[weenie.did]
+Setup = 0x0200004E
+MotionTable = 0x09000001
+SoundTable = 0x20000002
+PaletteBase = 0x0400007E
+Icon = 0x06001036
+
+[weenie.attribute]
+Strength = { init_level = 290 }
+Endurance = { init_level = 200 }
+Quickness = { init_level = 260 }
+Coordination = { init_level = 290 }
+Focus = { init_level = 290 }
+Self = { init_level = 200 }
+
+[weenie.vital]
+MaxHealth = { init_level = 196, current_level = 296 }
+MaxStamina = { init_level = 196, current_level = 396 }
+MaxMana = { init_level = 196, current_level = 396 }
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 5913
+palette = 5
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "BronzeGearknightGearGiven"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "BronzeGearknightGearGiven"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "I see you have not yet received my most glorious creation, the Bronze Wind-up Gear Knight!  Allow me to rectify this oversight!"
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+extent = 1.0
+weenie_class_id = 41614
+stack_size = 1
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 2
+extent = 1.0
+message = "BronzeGearknightGearGiven"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "BronzeGearknightGearGiven"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Salutations!  I am Ayala bint'Shashqa, the most skilled Tinkerer in the Arcanum!  I have created the most glorious beings in Dereth, the Bronze Wind-up Gear Knights!"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "To those who were here to celebrate a decade in Dereth, I have been authorized by the Arcanum to give one of these fabulous creations!"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "To those who were not here for the 10th year in Dereth, or who have already received their wonderful companion, I am not authorized to give you anything at this time."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 3
+extent = 1.0
+message = "Ayala bint'Shashqa glances around, to make sure nobody is in earshot."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 4
+extent = 1.0
+message = "Ayala bint'Shashqa whispers to you, \"Perhaps with the right parts, in time, I may be able to build something else on the side...  The Arcanum doesn't have to know.\""
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 5
+extent = 1.0
+message = "Ayala bint'Shashqa smiles conspiratorially"

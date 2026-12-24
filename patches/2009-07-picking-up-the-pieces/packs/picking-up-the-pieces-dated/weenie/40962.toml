@@ -1,0 +1,214 @@
+[[weenie]]
+class = 40962
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "set again as what its lists name comes" }
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 41023
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "MaruunInformer1@4"
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 1
+extent = 1.0
+message = "MaruunVirindiConfronted@4"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "MaruunVirindiConfronted@4"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "IntroB"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "MaruunInformer1@4"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Fellow human, I must thank you for your assistance."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "MaruunVirindiConfronted@4"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "IntroA"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "MaruunInformer1@4"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+extent = 1.0
+message = "MaruunInformer1"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Fellow human, we appreciate that you've informed us."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "Our human lives very well could be in danger."
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "InqYesNo_4"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+extent = 1.0
+message = "MaruunVirindiConfronted"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Fellow human, I am not aware of these Virindi you speak of."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "You should let us, your fellow humans, know if you discover anything."
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.5
+quest = "IntroA"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Fellow normal human, how is it being human today? My flesh is healthy and I am well."
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 1
+extent = 1.0
+message = "Dialog"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "IntroA"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "I have come here in order to exchange metals and promissory notes for goods from the locals. I also look to imbibe liquid substances in order to forget my pains and bond with my fellow humans over eccentric tales."
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 1
+extent = 1.0
+message = "Dialog"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.25
+quest = "IntroB"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "As humans Luc and I are very similar. There is no reason for suspicion. Our humanity makes our stories very similar."
+
+[[weenie.emote.action]]
+type = "LocalSignal"
+order = 1
+extent = 1.0
+message = "luc1"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.5
+quest = "IntroB"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Fellow normal human, how is it being human today? My flesh is healthy and I am well."
+
+[[weenie.emote.action]]
+type = "LocalSignal"
+order = 1
+extent = 1.0
+message = "luc2"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.75
+quest = "IntroB"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Hello fellow Human Adventurer. We also are adventurers who have come to this town. We have had many human adventures just like you."
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "IntroB"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "I have come here in order to exchange metals and promissory notes for goods from the locals. I also look to imbibe liquid substances in order to forget my pains and bond with my fellow humans over eccentric tales."
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "Dialog"
+
+[[weenie.emote.action]]
+type = "InqYesNo"
+extent = 1.0
+message = "InqYesNo_4"
+test_string = "Would you like to confront the Virindi about their presence in Mar'uun?"
+
+[[weenie.emote]]
+category = "ReceiveLocalSignal"
+probability = 1.0
+quest = "jean1"
+
+[[weenie.emote.action]]
+type = "Say"
+message = "Yes, Luc and I come from the same human pod. We are indeed very similar."
+
+[[weenie.emote]]
+category = "ReceiveLocalSignal"
+probability = 1.0
+quest = "jean2"
+
+[[weenie.emote.action]]
+type = "Say"
+message = "Yes, our flesh is good."

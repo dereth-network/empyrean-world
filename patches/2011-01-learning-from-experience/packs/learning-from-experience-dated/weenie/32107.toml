@@ -1,0 +1,182 @@
+[[weenie]]
+class = 32107
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: changed in place; what it pays from this patch (https://wiki.dereth.network/wiki/Learning_From_Experience/Quest_XP_Updates)" }
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.085
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000051
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.1
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000052
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.15
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000053
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.2
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000054
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 1
+extent = 1.0
+message = "VoraciousEaterKillTask"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "VoraciousEaterKillTask"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Many beasts of tooth and boil have you slain. You do your xuta proud."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "VoraciousEaterKillcount@50"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Ah, buhdi, you do my xuta a grand service. I thank you."
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 1
+extent = 1.0
+message = "VoraciousEaterKillcount"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 2
+extent = 1.0
+message = "VoraciousEaterKillTask"
+
+[[weenie.emote.action]]
+type = "AwardNoShareXP"
+order = 3
+extent = 1.0
+amount_64 = 20000000
+hero_xp_64 = 0
+
+[[weenie.emote.action]]
+type = "AddCharacterTitle"
+order = 4
+extent = 1.0
+amount = 149
+
+[[weenie.emote.action]]
+type = "Give"
+order = 5
+extent = 1.0
+destination_type = 0
+weenie_class_id = 32112
+stack_size = 0
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 6
+delay = 1.0
+extent = 1.0
+message = "You are indeed a Voracious Hunter."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "VoraciousEaterKillcount@1-49"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Return to me when you have slayed 50 of the Voracious Eaters."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "VoraciousEaterKillTask"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "VoraciousEaterKillcount@50"
+min = 50
+max = 2147483647
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "VoraciousEaterKillcount@50"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "VoraciousEaterKillcount@1-49"
+min = 1
+max = 49
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "VoraciousEaterKillcount@1-49"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "With the arrival of the blue-skins come the creatures of tooth and boil. The gray ones call them simply Eaters, and aptly named they are."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "These Eaters have wrought much destruction on my brothers. I require assistance in ridding the Aun of these beasts. There is a particular breed of Eater, the one they call Voracious. You must aid me. Slay 50 of the Voracious Eater and I will sing your name to the elders of my xuta."
+
+[[weenie.emote.action]]
+type = "SetQuestCompletions"
+order = 2
+extent = 1.0
+message = "VoraciousEaterKillcount"
+amount = 0

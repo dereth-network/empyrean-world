@@ -1,0 +1,260 @@
+[[weenie]]
+class = 34727
+class_name = "ace34727-colosseumarena"
+type = "Creature"
+last_modified = "2021-11-17 16:56:08"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "by id: class id between classes named in 2007-01-bridging-the-vast-divide and 2007-02-rekindling-the-light, nearer this one" }
+
+[weenie.int]
+ItemType = 16
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+PhysicsState = 6294552
+RadarBlipColor = 4
+ShowableOnRadar = 4
+
+[weenie.bool]
+Stuck = true
+IgnoreCollisions = true
+ReportCollisions = true
+Ethereal = false
+GravityStatus = true
+LightsStatus = true
+Attackable = false
+ReportCollisionsAsEnvironment = true
+AllowEdgeSlide = true
+AiImmobile = true
+DontTurnOrMoveWhenGiving = true
+NpcLooksLikeObject = true
+
+[weenie.float]
+UseRadius = 0.1
+
+[weenie.string]
+Name = "Colosseum Arena"
+LongDesc = "This portal cannot be recalled, linked nor summoned."
+
+[weenie.did]
+Setup = 0x02001651
+SoundTable = 0x20000014
+Icon = 0x060035CE
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "InqFellowQuest"
+extent = 1.0
+message = "IsPlayerInFellow?"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "ColoArenaOneAccess@Fellow"
+
+[[weenie.emote.action]]
+type = "CastSpellInstant"
+extent = 1.0
+spell_id = 4030
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 1
+extent = 1.0
+message = "ColoArenaOneAccess@Player"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "ColoArenaTwoAccess@Fellow"
+
+[[weenie.emote.action]]
+type = "CastSpellInstant"
+extent = 1.0
+spell_id = 4032
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 1
+extent = 1.0
+message = "ColoArenaTwoAccess@Player"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "ColoArenaThreeAccess@Fellow"
+
+[[weenie.emote.action]]
+type = "CastSpellInstant"
+extent = 1.0
+spell_id = 4034
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 1
+extent = 1.0
+message = "ColoArenaThreeAccess@Player"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "ColoArenaFourAccess@Fellow"
+
+[[weenie.emote.action]]
+type = "CastSpellInstant"
+extent = 1.0
+spell_id = 4036
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 1
+extent = 1.0
+message = "ColoArenaFourAccess@Player"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "ColoArenaFiveAccess@Fellow"
+
+[[weenie.emote.action]]
+type = "CastSpellInstant"
+extent = 1.0
+spell_id = 4038
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 1
+extent = 1.0
+message = "ColoArenaFiveAccess@Player"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "IsPlayerInFellow?"
+
+[[weenie.emote.action]]
+type = "InqFellowQuest"
+extent = 1.0
+message = "ColoArenaOneAccess@Fellow"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "ColoArenaOneAccess@Player"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+extent = 1.0
+message = "ColoArenaOneAccess"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "ColoArenaOneAccess@Fellow"
+
+[[weenie.emote.action]]
+type = "InqFellowQuest"
+extent = 1.0
+message = "ColoArenaTwoAccess@Fellow"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "ColoArenaTwoAccess@Player"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+extent = 1.0
+message = "ColoArenaTwoAccess"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "ColoArenaTwoAccess@Fellow"
+
+[[weenie.emote.action]]
+type = "InqFellowQuest"
+extent = 1.0
+message = "ColoArenaThreeAccess@Fellow"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "ColoArenaThreeAccess@Player"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+extent = 1.0
+message = "ColoArenaThreeAccess"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "ColoArenaThreeAccess@Fellow"
+
+[[weenie.emote.action]]
+type = "InqFellowQuest"
+extent = 1.0
+message = "ColoArenaFourAccess@Fellow"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "ColoArenaFourAccess@Player"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+extent = 1.0
+message = "ColoArenaFourAccess"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "ColoArenaFourAccess@Fellow"
+
+[[weenie.emote.action]]
+type = "InqFellowQuest"
+extent = 1.0
+message = "ColoArenaFiveAccess@Fellow"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "ColoArenaFiveAccess@Player"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+extent = 1.0
+message = "ColoArenaFiveAccess"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "ColoArenaFiveAccess@Fellow"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "NoAccess"
+
+[[weenie.emote]]
+category = "QuestNoFellow"
+probability = 1.0
+quest = "IsPlayerInFellow?"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "NoAccess"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "NoAccess"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You do not have access to the Colosseum's Arenas at this time."

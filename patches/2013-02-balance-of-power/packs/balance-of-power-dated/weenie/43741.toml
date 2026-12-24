@@ -1,0 +1,245 @@
+[[weenie]]
+class = 43741
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "set again as what its lists name comes; rewards as its month had them, inferred from the quest pages" }
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 43742
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 1
+extent = 1.0
+message = "TuskerBloodCollectionStart"
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.085
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000051
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.1
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000052
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.15
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000053
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.2
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000054
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+order = 1
+extent = 1.0
+message = "Level_200-999_2"
+min = 200
+max = 999
+stat = 25
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TuskerBloodCollectionStart"
+
+[[weenie.emote.action]]
+type = "InqOwnsItems"
+extent = 1.0
+message = "OwnsItem-43742"
+destination_type = 0
+weenie_class_id = 43742
+stack_size = 10
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TuskerBloodCollectionWait"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 0.5
+extent = 1.0
+message = "Thank you again for your assistance. I'll likely have another task for you, if you wish it, soon."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+extent = 1.0
+message = "TuskerBloodCollectionWait@You must wait %CDtime to turn in more Tusker Blood."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "TuskerBloodCollectionStart"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "I do not accept items from just any random adventurer. Let's have a conversation to discuss your worthiness."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "TuskerBloodCollectionWait"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 0.1
+extent = 1.0
+message = "You may be able to help me."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 0.1
+extent = 1.0
+message = "I am here collecting samples from these odd Snow Tuskers, in order to single out what has been done to them. It may give us clues to all of the strange creatures being created here."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 0.1
+extent = 1.0
+message = "If you could bring me 10 samples of Snow Tusker Blood, to aid in my research, and I will gladly reward you."
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 3
+extent = 1.0
+message = "TuskerBloodCollectionStart"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "OwnsItem-43742"
+
+[[weenie.emote.action]]
+type = "TakeItems"
+extent = 1.0
+destination_type = 0
+weenie_class_id = 43742
+stack_size = 10
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 0.5
+extent = 1.0
+message = "I see that you have gathered 10 vials of blood from these Snow Tuskers."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 0.1
+extent = 1.0
+message = "Perfect. I'll add these samples to my research. Hopefully, we'll be able to learn something."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+delay = 0.5
+extent = 1.0
+message = "Thank you again for your assistance. I'll likely have another task for you, if you wish it, soon."
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 4
+extent = 1.0
+message = "TuskerBloodCollectionWait"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 5
+extent = 1.0
+message = "TuskerBloodCollectionStart"
+
+[[weenie.emote.action]]
+type = "AwardNoShareXP"
+order = 6
+extent = 1.0
+amount_64 = 7000000
+hero_xp_64 = 0
+
+[[weenie.emote.action]]
+type = "AwardLuminance"
+order = 7
+extent = 1.0
+amount_64 = 5000
+
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "Level_200-999_2"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "TuskerBloodCollectionWait"
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "OwnsItem-43742"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "There must be 10 samples!"
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "Level_200-999_2"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You are not powerful enough to assist me."

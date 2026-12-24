@@ -1,0 +1,66 @@
+[[weenie]]
+class = 35177
+class_name = "ace35177-crystalarray"
+type = "Creature"
+last_modified = "2021-11-01 00:00:00"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: by its own page" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 47
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+Level = 710
+PhysicsState = 6294552
+RadarBlipColor = 8
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+
+[weenie.bool]
+Stuck = true
+Attackable = false
+
+[weenie.float]
+DefaultScale = 1.5
+UseRadius = 3.0
+
+[weenie.string]
+Name = "Crystal Array"
+Template = "Empyrean Crystal Array"
+
+[weenie.did]
+Setup = 0x020008FC
+MotionTable = 0x09000097
+SoundTable = 0x20000059
+PaletteBase = 0x04000BEF
+Icon = 0x06001B4B
+LinkedPortalOne = 0x0001556D
+
+[weenie.attribute]
+Strength = { init_level = 350 }
+Endurance = { init_level = 350 }
+Quickness = { init_level = 150 }
+Coordination = { init_level = 300 }
+Focus = { init_level = 400 }
+Self = { init_level = 400 }
+
+[weenie.vital]
+MaxHealth = { init_level = 675, current_level = 850 }
+MaxStamina = { init_level = 600, current_level = 950 }
+MaxMana = { init_level = 2500, current_level = 2900 }
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "StampQuest"
+extent = 1.0
+message = "RitualChambersFlag"
+
+[[weenie.emote.action]]
+type = "CastSpellInstant"
+order = 1
+extent = 1.0
+spell_id = 157

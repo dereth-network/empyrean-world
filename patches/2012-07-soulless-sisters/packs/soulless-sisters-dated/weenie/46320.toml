@@ -1,0 +1,80 @@
+[[weenie]]
+class = 46320
+class_name = "ace46320-securitystation"
+type = "Creature"
+last_modified = "2023-05-15 03:25:02"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "by id: class id between classes named in 2012-07-soulless-sisters" }
+
+[weenie.int]
+ItemType = 16
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+MaxGeneratedObjects = 1
+InitGeneratedObjects = 0
+ActivationResponse = 2048
+PhysicsState = 6292504
+RadarBlipColor = 3
+
+[weenie.bool]
+Stuck = true
+AllowGive = true
+Attackable = false
+AiImmobile = true
+DontTurnOrMoveWhenGiving = true
+NpcLooksLikeObject = true
+
+[weenie.float]
+GeneratorRadius = 20.0
+UseRadius = 3.0
+
+[weenie.string]
+Name = "Security Station"
+
+[weenie.did]
+Setup = 0x02001B80
+MotionTable = 0x090000A1
+SoundTable = 0x20000069
+CombatTable = 0x30000004
+Icon = 0x060036F6
+PhysicsEffectTable = 0x34000089
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 46288
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You hold the head of Tiny up to the Security Station window. Seeing a face he recognizes, the guard opens the door."
+
+[[weenie.emote.action]]
+type = "Activate"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Generate"
+order = 2
+extent = 1.0
+
+[[weenie.generator]]
+probability = -1.0
+weenie_class_id = 46307
+delay = 300.0
+init_create = 1
+max_create = 1
+when_create = 1
+where_create = 4
+stack_size = -1
+palette_id = 0
+shade = 0.0
+obj_cell_id = 0x584D011B
+origin_x = 140.0
+origin_y = -60.0
+origin_z = -23.9952
+angles_w = -0.707107
+angles_x = 0.0
+angles_y = 0.0
+angles_z = -0.707107

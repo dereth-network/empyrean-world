@@ -1,0 +1,84 @@
+[[weenie]]
+class = 41805
+class_name = "ace41805-corpseofradiantbloodagent"
+type = "Creature"
+last_modified = "2022-08-22 03:09:27"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "by id: class id between classes named in 2009-12-gaining-ground" }
+
+[weenie.int]
+ItemType = 16
+EncumbranceVal = 6000
+ItemsCapacity = -1
+ContainersCapacity = -1
+Mass = 130
+ItemUseable = 32
+Value = 0
+PhysicsState = 6292492
+RadarBlipColor = 8
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+Lifespan = 300
+
+[weenie.bool]
+Stuck = true
+Attackable = false
+AiImmobile = true
+DontTurnOrMoveWhenGiving = true
+NpcLooksLikeObject = true
+NpcInteractsSilently = true
+
+[weenie.float]
+UseRadius = 2.0
+
+[weenie.string]
+Name = "Corpse of Radiant Blood Agent"
+Use = "Use this corpse to search it."
+LongDesc = "Killed by adventurers."
+
+[weenie.did]
+Setup = 0x02000001
+MotionTable = 0x090001A0
+SoundTable = 0x20000001
+ClothingBase = 0x10000758
+Icon = 0x06001070
+PhysicsEffectTable = 0x34000025
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You search the corpse."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "You discover a damaged token of the Radiant Blood."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "You think your society will reward you for its return."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 3
+extent = 1.0
+destination_type = 0
+weenie_class_id = 41811
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "DeleteSelf"
+order = 4
+delay = 1.0
+extent = 1.0

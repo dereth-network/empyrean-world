@@ -1,0 +1,309 @@
+[[weenie]]
+class = 51654
+class_name = "ace51654-iltekrongal"
+type = "Creature"
+last_modified = "2023-11-17 05:21:40"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/Emotions_Unbound)" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 99
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+Level = 275
+PhysicsState = 6292508
+RadarBlipColor = 8
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+
+[weenie.bool]
+Stuck = true
+Attackable = false
+
+[weenie.float]
+DefaultScale = 1.5
+UseRadius = 3.0
+
+[weenie.string]
+Name = "Ilte Krongal"
+Template = "Silver Scope Explorer"
+
+[weenie.did]
+Setup = 0x0200190C
+MotionTable = 0x090001A8
+SoundTable = 0x20000015
+Icon = 0x06002B2E
+PhysicsEffectTable = 0x34000025
+
+[weenie.attribute]
+Strength = { init_level = 250 }
+Endurance = { init_level = 300 }
+Quickness = { init_level = 350 }
+Coordination = { init_level = 400 }
+Focus = { init_level = 250 }
+Self = { init_level = 200 }
+
+[weenie.vital]
+MaxHealth = { init_level = 850, current_level = 1000 }
+MaxStamina = { init_level = 700, current_level = 1000 }
+MaxMana = { init_level = 500, current_level = 700 }
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+extent = 1.0
+message = "Level_180-999"
+min = 180
+max = 999
+stat = 25
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "ChangingGearsCompleted_0813"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Come back later and I might have more work for you."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+extent = 1.0
+message = "You may complete this quest again in %tqt."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "ChangingGearsStarted_0813"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "TaintedAll_0813"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TaintedAll_0813"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Excellent work my friend! The Rynthid's operation is sure to be hamstrung after losing such a vast amount of Aetherium."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "This war is far from over, but we have made great strides forward today."
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 2
+extent = 1.0
+message = "ChangingGearsCompleted_0813"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 3
+extent = 1.0
+message = "ChangingGearsStarted_0813"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 4
+extent = 1.0
+message = "TaintedAll_0813"
+
+[[weenie.emote.action]]
+type = "AwardNoShareXP"
+order = 5
+extent = 1.0
+amount_64 = 200000000
+hero_xp_64 = 0
+
+[[weenie.emote.action]]
+type = "AwardLuminance"
+order = 6
+extent = 1.0
+amount_64 = 18000
+
+[[weenie.emote.action]]
+type = "Give"
+order = 7
+extent = 1.0
+destination_type = 0
+weenie_class_id = 20630
+stack_size = 6
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "InqQuestBitsOn"
+order = 8
+extent = 1.0
+message = "LegendaryQuestsB"
+amount = 64
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "ChangingGearsCompleted_0813"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "ChangingGearsStarted_0813"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "LegendaryQuestsB"
+
+[[weenie.emote.action]]
+type = "SetQuestBitsOn"
+extent = 1.0
+message = "LegendaryQuestsB"
+amount = 64
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 1
+extent = 1.0
+message = "LegendaryQuestCounter_0913"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "TaintedAll_0813"
+
+[[weenie.emote.action]]
+type = "InqOwnsItems"
+extent = 1.0
+message = "OwnsItem-51658"
+destination_type = 0
+weenie_class_id = 51658
+stack_size = 3
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "ChangingGearsStarted_0813"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Those vile Rynthid! They are amassing an army of Corrupted Gear Knights to use as their pawns. I cannot allow this travesty to continue."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Bringing their entire operation to a halt is far too ambitious at this stage, the Rynthid are extremely powerful creatures."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "But, if we can disrupt their production, it may give us the edge we need."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+extent = 1.0
+message = "Our greatest alchemists have created a liquid that will drain the energy from their Aetherium supplies and render it useless to any Gear Knight."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 4
+extent = 1.0
+message = "Several of our kind have infiltrated their ranks and discovered the location of their three largest stockpiles of ore. Take these vials, enter their Foundry and pour the Tainted Oil once onto each of the three Aetherium caches."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 5
+extent = 1.0
+message = "This is sure to slow their production and help save many Gear Knights from being further corrupted by the Rynthid."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 6
+extent = 1.0
+destination_type = 0
+weenie_class_id = 51658
+stack_size = 3
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 7
+extent = 1.0
+message = "ChangingGearsStarted_0813"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "Level_180-999"
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 1
+extent = 1.0
+message = "ChangingGearsCompleted_0813"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "OwnsItem-51658"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Have you had any success?"
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "OwnsItem-51658"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You require more Tainted Aetherium Oil? Please try to be careful with this batch, our supplies are limited."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 51658
+stack_size = 3
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "Level_180-999"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "I suggest returning when you are stronger."

@@ -9,3 +9,8 @@ The patch notes themselves are the original game's text, so they are linked here
 - [The wiki's page for A Swelling Tide](https://wiki.dereth.network/wiki/A_Swelling_Tide)
 - [Announcements](https://wiki.dereth.network/wiki/Announcements_-_2003/07_-_A_Swelling_Tide)
 - [Release notes](https://wiki.dereth.network/wiki/Announcements_-_2003/07_-_A_Swelling_Tide#Release_Notes)
+
+## The Simple Hive and the Tiny Hive
+
+Their pages ([Simple Hive](https://wiki.dereth.network/wiki/Simple_Hive), [Tiny Hive](https://wiki.dereth.network/wiki/Tiny_Hive)) say their creatures were changed this month, and "?" for what stood there before.
+Nothing else names those, so the later creatures stand there before this month too.

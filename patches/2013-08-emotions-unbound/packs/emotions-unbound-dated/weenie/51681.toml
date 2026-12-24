@@ -1,0 +1,287 @@
+[[weenie]]
+class = 51681
+class_name = "ace51681-geilla"
+type = "Creature"
+last_modified = "2022-08-22 03:09:27"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/Emotions_Unbound)" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 22
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+Level = 275
+PhysicsState = 6292504
+RadarBlipColor = 8
+Gender = 2
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+HeritageGroup = 5
+
+[weenie.bool]
+Stuck = true
+Attackable = false
+
+[weenie.float]
+UseRadius = 3.0
+
+[weenie.string]
+Name = "Geilla"
+
+[weenie.did]
+Setup = 0x02001970
+MotionTable = 0x090001FF
+SoundTable = 0x20000002
+PaletteBase = 0x0400007E
+Icon = 0x06001036
+
+[weenie.attribute]
+Strength = { init_level = 290 }
+Endurance = { init_level = 260 }
+Quickness = { init_level = 290 }
+Coordination = { init_level = 290 }
+Focus = { init_level = 200 }
+Self = { init_level = 200 }
+
+[weenie.vital]
+MaxHealth = { init_level = 206, current_level = 336 }
+MaxStamina = { init_level = 196, current_level = 456 }
+MaxMana = { init_level = 276, current_level = 476 }
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 6044
+palette = 13
+shade = 0.9091
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 6048
+palette = 13
+shade = 0.9091
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 6043
+palette = 13
+shade = 0.4909
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+order = 1
+extent = 1.0
+message = "Level_180-999"
+min = 180
+max = 999
+stat = 25
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "FearFactoryCompleted_0813"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Come back later and I might have more work for you."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+extent = 1.0
+message = "You may complete this quest again in %tqt."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "FearFactoryReleased_0813@5-5"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "The Rynthid cowards were twisting the Captives minds and feeding on their fear like the leeches that they are."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "You have my gratitude for rescuing them from a fate far worse than death."
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 2
+extent = 1.0
+message = "FearFactoryCompleted_0813"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 3
+extent = 1.0
+message = "FearFactoryStarted_0813"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 4
+extent = 1.0
+message = "FearFactoryReleased_0813"
+
+[[weenie.emote.action]]
+type = "AwardNoShareXP"
+order = 5
+extent = 1.0
+amount_64 = 100000000
+hero_xp_64 = 0
+
+[[weenie.emote.action]]
+type = "AwardLuminance"
+order = 6
+extent = 1.0
+amount_64 = 12000
+
+[[weenie.emote.action]]
+type = "Give"
+order = 7
+extent = 1.0
+destination_type = 0
+weenie_class_id = 48746
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Give"
+order = 8
+extent = 1.0
+destination_type = 0
+weenie_class_id = 20630
+stack_size = 8
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "InqQuestBitsOn"
+order = 9
+extent = 1.0
+message = "LegendaryQuestsA"
+amount = 16
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "FearFactoryStarted_0813"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "How are the freedom efforts progressing?"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "FearFactoryCompleted_0813"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "FearFactoryReleased_0813@5-5"
+min = 5
+max = 5
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "LegendaryQuestsA"
+
+[[weenie.emote.action]]
+type = "SetQuestBitsOn"
+extent = 1.0
+message = "LegendaryQuestsA"
+amount = 16
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 1
+extent = 1.0
+message = "LegendaryQuestCounter_0913"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "FearFactoryReleased_0813@5-5"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "FearFactoryStarted_0813"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "FearFactoryStarted_0813"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Those Rynthid cowards know no honor! They invade our lands and imprison our warriors, not kill them. There must be a logical explanation for their actions."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "We know little about these beings, but we do know they are fueled by emotions. Who knows what devious plans these Rynthid have brewing, but we must do everything in our power to stop them."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "Find where they are keeping these prisoners and free five of the trapped Shadows from within the Rynthid's confines."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+extent = 1.0
+message = "Hurry, there is no time to spare...the Rynthid grow stronger with each passing minute."
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 4
+extent = 1.0
+message = "FearFactoryStarted_0813"
+
+[[weenie.emote.action]]
+type = "SetQuestCompletions"
+order = 5
+extent = 1.0
+message = "FearFactoryReleased_0813"
+amount = 0
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "Level_180-999"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "FearFactoryCompleted_0813"
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "Level_180-999"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "I fear if you were to help me now, you would only end up a captive like those I am trying to free. Come back when you are more experienced."

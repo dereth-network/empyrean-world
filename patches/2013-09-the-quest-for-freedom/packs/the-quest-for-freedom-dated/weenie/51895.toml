@@ -1,0 +1,94 @@
+[[weenie]]
+class = 51895
+class_name = "ace51895-rynthidstone"
+type = "Creature"
+last_modified = "2021-11-01 00:00:00"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "by id: class id between classes named in 2013-08-emotions-unbound and 2013-09-the-quest-for-freedom, nearer this one" }
+
+[weenie.int]
+ItemType = 16
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 1
+PhysicsState = 6292504
+ShowableOnRadar = 1
+
+[weenie.bool]
+Stuck = true
+AiUsesMana = false
+Attackable = false
+AiImmobile = true
+DontTurnOrMoveWhenGiving = true
+NpcLooksLikeObject = true
+
+[weenie.float]
+ArmorModVsSlash = 1.0
+ArmorModVsPierce = 1.0
+ArmorModVsBludgeon = 1.0
+ArmorModVsCold = 1.0
+ArmorModVsFire = 1.0
+ArmorModVsAcid = 1.0
+ArmorModVsElectric = 1.0
+DefaultScale = 2.5
+ResistSlash = 1.0
+ResistPierce = 1.0
+ResistBludgeon = 1.0
+ResistFire = 1.0
+ResistCold = 1.0
+ResistAcid = 1.0
+ResistElectric = 1.0
+
+[weenie.string]
+Name = "Rynthid Stone"
+
+[weenie.did]
+Setup = 0x02000597
+MotionTable = 0x090001C4
+SoundTable = 0x20000051
+Icon = 0x06002FE0
+PhysicsEffectTable = 0x3400006B
+
+[weenie.attribute]
+Strength = { init_level = 50 }
+Endurance = { init_level = 50 }
+Quickness = { init_level = 50 }
+Coordination = { init_level = 50 }
+Focus = { init_level = 50 }
+Self = { init_level = 30 }
+
+[weenie.vital]
+MaxHealth = { init_level = 7675, current_level = 7675 }
+MaxStamina = { init_level = 3350, current_level = 3350 }
+MaxMana = { init_level = 5280, current_level = 5280 }
+
+[weenie.skill]
+MeleeDefense = { sac = 2, init_level = 550 }
+MissileDefense = { sac = 2, init_level = 440 }
+MagicDefense = { sac = 2, init_level = 370 }
+ManaConversion = { sac = 2, init_level = 600 }
+CreatureEnchantment = { sac = 2, init_level = 430 }
+LifeMagic = { sac = 2, init_level = 600 }
+WarMagic = { sac = 2, init_level = 600 }
+TwoHandedCombat = { sac = 2, init_level = 450 }
+VoidMagic = { sac = 2, init_level = 600 }
+HeavyWeapons = { sac = 2, init_level = 450 }
+LightWeapons = { sac = 2, init_level = 450 }
+FinesseWeapons = { sac = 2, init_level = 450 }
+
+[weenie.spell_book]
+6152 = 2.02
+
+[[weenie.emote]]
+category = "Generation"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "CastSpellInstant"
+delay = 5.0
+extent = 1.0
+spell_id = 6152
+
+[[weenie.emote.action]]
+type = "DeleteSelf"
+order = 1
+extent = 1.0

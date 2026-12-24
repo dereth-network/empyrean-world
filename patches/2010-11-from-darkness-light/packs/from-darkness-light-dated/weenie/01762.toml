@@ -1,0 +1,58 @@
+[[weenie]]
+class = 1762
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: changed in place; its own page says it changed at this patch and its page gives this number from this patch" }
+
+[weenie.attribute]
+Coordination = { init_level = 115 }
+Endurance = { init_level = 75 }
+Quickness = { init_level = 120 }
+Self = { init_level = 130 }
+Strength = { init_level = 65 }
+
+[weenie.body_part]
+Foot = { d_type = 4, d_val = 5, d_var = 0.75, base_armor = 75, armor_vs_slash = 28, armor_vs_pierce = 12, armor_vs_bludgeon = 38, armor_vs_cold = 4, armor_vs_fire = 61, armor_vs_acid = 13, armor_vs_electric = 25, bh = 3, llf = 0.22, lrf = 0.22, llb = 0.22, lrb = 0.22 }
+
+[weenie.bool]
+Attackable = true
+GravityStatus = true
+
+[weenie.did]
+PaletteBase = 0x04001DEA
+
+[weenie.int]
+Level = 40
+XpOverride = 7000
+
+[weenie.vital]
+MaxHealth = { init_level = 70, current_level = 108 }
+MaxMana = { init_level = 100, current_level = 230 }
+MaxStamina = { init_level = 90, current_level = 165 }
+
+[[weenie.emote]]
+category = "Death"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "LocalSignal"
+extent = 1.0
+message = "ColoCritterKilled"
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.8
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000014
+
+[[weenie.emote]]
+category = "Generation"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "LocalSignal"
+extent = 1.0
+message = "ColoCritterSpawned"

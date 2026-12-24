@@ -1,0 +1,116 @@
+[[weenie]]
+class = 45853
+class_name = "ace45853-mouf"
+type = "Creature"
+last_modified = "2023-04-09 17:44:47"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/Soulless_Sisters); rewards as its month had them, inferred from the quest pages" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 80
+PaletteTemplate = 61
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+Level = 5
+PhysicsState = 6292504
+RadarBlipColor = 8
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+
+[weenie.bool]
+Stuck = true
+Attackable = false
+
+[weenie.float]
+DefaultScale = 0.75
+UseRadius = 3.0
+
+[weenie.string]
+Name = "Mouf"
+
+[weenie.did]
+Setup = 0x02001252
+MotionTable = 0x0900017B
+SoundTable = 0x200000BA
+PaletteBase = 0x0400197C
+ClothingBase = 0x10000599
+Icon = 0x060036F6
+
+[weenie.attribute]
+Strength = { init_level = 20 }
+Endurance = { init_level = 30 }
+Quickness = { init_level = 55 }
+Coordination = { init_level = 50 }
+Focus = { init_level = 25 }
+Self = { init_level = 15 }
+
+[weenie.vital]
+MaxHealth = { init_level = 15, current_level = 30 }
+MaxStamina = { init_level = 110, current_level = 140 }
+MaxMana = { current_level = 15 }
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 2
+extent = 1.0
+message = "moufreward"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "moufreward"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "Mouf appears to be busy gathering his belongings. He looks like he is preparing to leave."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "moufreward"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "Mouf cowers as you approach. He draws a large \"P\" in the snow and slips a piece of paper into your pack."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 46021
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Give"
+order = 2
+extent = 1.0
+destination_type = 0
+weenie_class_id = 38917
+stack_size = 1
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 3
+extent = 1.0
+message = "moufreward"

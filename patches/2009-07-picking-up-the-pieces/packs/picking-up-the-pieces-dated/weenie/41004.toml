@@ -1,0 +1,174 @@
+[[weenie]]
+class = 41004
+class_name = "ace41004-resonantportal"
+type = "Creature"
+last_modified = "2021-12-14 05:15:31"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "by id: class id between classes named in 2009-06-old-ghosts and 2009-07-picking-up-the-pieces, nearer this one" }
+
+[weenie.int]
+ItemType = 16
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+PhysicsState = 6294556
+RadarBlipColor = 4
+ShowableOnRadar = 4
+
+[weenie.bool]
+Stuck = true
+Attackable = false
+AiImmobile = true
+DontTurnOrMoveWhenGiving = true
+NpcLooksLikeObject = true
+
+[weenie.float]
+UseRadius = 0.1
+
+[weenie.string]
+Name = "Resonant Portal"
+LongDesc = "This portal cannot be recalled, linked nor summoned."
+
+[weenie.did]
+Setup = 0x020006F4
+MotionTable = 0x09000003
+SoundTable = 0x20000014
+Icon = 0x0600106B
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "MaruunStarted"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "MaruunStarted"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "MaruunTimeout"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "MaruunTimeout"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "It seems that you may be in phase with this portal within a week."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "MaruunWeek3Done"
+
+[[weenie.emote.action]]
+type = "CastSpellInstant"
+extent = 1.0
+spell_id = 5016
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "MaruunWeek2Done"
+
+[[weenie.emote.action]]
+type = "CastSpellInstant"
+extent = 1.0
+spell_id = 5015
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "MaruunWeek1Done"
+
+[[weenie.emote.action]]
+type = "CastSpellInstant"
+extent = 1.0
+spell_id = 5014
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "MaruunTimeout"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "CheckTimeline"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "MaruunStarted"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "NoEntry"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "MaruunWeek3Done"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "MaruunWeek2Done"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "MaruunWeek2Done"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "MaruunWeek1Done"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "MaruunWeek1Done"
+
+[[weenie.emote.action]]
+type = "CastSpellInstant"
+extent = 1.0
+spell_id = 5013
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.5
+quest = "NoEntry"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "There is no response from the portal."
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "NoEntry"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "The portal seems to be out of phase."
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "CheckTimeline"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "MaruunWeek3Done"

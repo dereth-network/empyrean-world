@@ -1,0 +1,62 @@
+[[weenie]]
+class = 40809
+class_name = "ace40809-apostateaetheriumdeposit"
+type = "Creature"
+last_modified = "2021-11-17 16:56:08"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "by id: class id between classes named in 2009-05-secrets-of-the-apostates and 2009-06-old-ghosts, nearer this one" }
+
+[weenie.int]
+ItemType = 16
+EncumbranceVal = 0
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+PhysicsState = 6292504
+RadarBlipColor = 3
+
+[weenie.bool]
+Stuck = true
+AllowGive = true
+Attackable = false
+AiImmobile = true
+DontTurnOrMoveWhenGiving = true
+NpcLooksLikeObject = true
+
+[weenie.float]
+UseRadius = 3.0
+
+[weenie.string]
+Name = "Apostate Aetherium Deposit"
+ShortDesc = "This is a concentrated mass of Aetherium, gathered by the Apostate Virindi and their servants."
+
+[weenie.did]
+Setup = 0x02000B82
+MotionTable = 0x0900013D
+SoundTable = 0x20000015
+ClothingBase = 0x10000338
+Icon = 0x060022C4
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 40808
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You carefully place the Aetheric Resonator on the deposit, and there is a brief, harmonic chime, as if to let you know that your task is done."
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 1
+extent = 1.0
+message = "NexusCrawlResonatorTurnIn0509"
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You run your hand over the deposit of slightly humming Aetherium, and remember that Ned asked you to place his Aetheric Resonator within the deposit..."

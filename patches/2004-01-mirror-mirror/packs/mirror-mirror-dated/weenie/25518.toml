@@ -1,0 +1,232 @@
+[[weenie]]
+class = 25518
+prov = { from = "source", source = "ACE-World-16PY", revision = "v0.8.8", note = "dated: this spell is first seen with this patch's, in the January 28, 2004 spell table" }
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 23856
+
+[[weenie.emote.action]]
+type = "Say"
+message = "I will now stamp your fellowship with the EmoteTestSwordQuest"
+
+[[weenie.emote.action]]
+type = "StampFellowQuest"
+order = 1
+extent = 1.0
+message = "EmoteTestSwordQuest"
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 23849
+
+[[weenie.emote.action]]
+type = "Say"
+message = "I will now check your fellowship quest flags for the EmoteTestSwordQuest"
+
+[[weenie.emote.action]]
+type = "InqFellowQuest"
+order = 1
+extent = 1.0
+message = "EmoteTestSwordQuest@InqFellowQuestTest"
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 23850
+
+[[weenie.emote.action]]
+type = "Say"
+message = "I am now attempting to update your fellowship's EmoteTestSwordQuest flag."
+
+[[weenie.emote.action]]
+type = "UpdateFellowQuest"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "EmoteTestSwordQuest@UpdateFellowQuestTest"
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 23854
+
+[[weenie.emote.action]]
+type = "Say"
+message = "I am now attempting to cast a spell on your fellowship"
+
+[[weenie.emote.action]]
+type = "CastSpellInstant"
+order = 1
+extent = 1.0
+spell_id = 2984
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 23853
+
+[[weenie.emote.action]]
+type = "Say"
+message = "I am now locking your fellowship"
+
+[[weenie.emote.action]]
+type = "LockFellow"
+order = 1
+extent = 1.0
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "Say"
+message = "I am Starting Fellowship Emote Tests, you (personally) will receive supplies for the rest of this test"
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 23854
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Give"
+order = 2
+extent = 1.0
+destination_type = 0
+weenie_class_id = 23853
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Give"
+order = 3
+extent = 1.0
+destination_type = 0
+weenie_class_id = 23850
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Give"
+order = 4
+extent = 1.0
+destination_type = 0
+weenie_class_id = 23849
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Give"
+order = 5
+extent = 1.0
+destination_type = 0
+weenie_class_id = 23856
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "FellowBroadcast"
+order = 6
+extent = 1.0
+message = "This is a fellowship broadcast"
+
+[[weenie.emote.action]]
+type = "TellFellow"
+order = 7
+extent = 1.0
+message = "This is a fellowship tell"
+
+[[weenie.emote.action]]
+type = "Say"
+order = 8
+message = "Yellow shard to have EmoteTestSwordQuest stamped on your fellowship"
+
+[[weenie.emote.action]]
+type = "Say"
+order = 9
+message = "Green shard to have me do an InqFellowQuest on your fellowship"
+
+[[weenie.emote.action]]
+type = "Say"
+order = 10
+message = "Black shard to have me do an UpdateFellowQuest on your fellowship"
+
+[[weenie.emote.action]]
+type = "Say"
+order = 11
+message = "Blue shard to have me cast a spell on your fellowship"
+
+[[weenie.emote.action]]
+type = "Say"
+order = 12
+message = "Red shard to have your fellowship locked"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "EmoteTestSwordQuest@InqFellowQuestTest"
+
+[[weenie.emote.action]]
+type = "Say"
+message = "QuestSuccess - You have the EmoteTestSwordQuest stamped on your fellowship"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "EmoteTestSwordQuest@UpdateFellowQuestTest"
+
+[[weenie.emote.action]]
+type = "Say"
+message = "QuestSuccess - You completed the EmoteTestSwordQuest."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "EmoteTestSwordQuest@InqFellowQuestTest"
+
+[[weenie.emote.action]]
+type = "Say"
+message = "QuestFailure - You may complete the EmoteTestSwordQuest again"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "EmoteTestSwordQuest@UpdateFellowQuestTest"
+
+[[weenie.emote.action]]
+type = "Say"
+message = "QuestFailure - You may not complete the EmoteTestSwordQuest again yet."
+
+[[weenie.emote]]
+category = "QuestNoFellow"
+probability = 1.0
+quest = "EmoteTestSwordQuest@InqFellowQuestTest"
+
+[[weenie.emote.action]]
+type = "Say"
+message = "QuestNoFellow - You are not in a fellowship"
+
+[[weenie.emote]]
+category = "QuestNoFellow"
+probability = 1.0
+quest = "EmoteTestSwordQuest@UpdateFellowQuestTest"
+
+[[weenie.emote.action]]
+type = "Say"
+message = "QuestNoFellow - You are not in a fellowship"

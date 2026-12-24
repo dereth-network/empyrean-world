@@ -1,0 +1,59 @@
+[[recipe]]
+id = 8934
+success_amount = 1
+success_message = "You enchant the weapon with the Gem of Verdant Force."
+fail_amount = 1
+fail_message = ""
+success_destroy_source_chance = 1.0
+success_destroy_source_amount = 1
+success_destroy_source_message = ""
+success_destroy_target_message = ""
+fail_destroy_source_chance = 1.0
+fail_destroy_source_amount = 1
+fail_destroy_source_message = ""
+fail_destroy_target_message = ""
+last_modified = "2025-11-22 19:44:27"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: with the last class it joins, 53305" }
+
+[[recipe.mod]]
+executes_on_success = true
+
+[[recipe.mod.did]]
+stat = 50
+value = 0x06007551
+enum = 1
+source = 1
+
+[[recipe.mod.iid]]
+index = 3
+stat = 38
+enum = 3
+
+[[recipe.mod.int]]
+stat = 44
+value = 2
+enum = 2
+source = 1
+
+[[recipe.mod.int]]
+stat = 311
+value = 1
+enum = 8
+source = 1
+
+[[recipe.mod.string]]
+index = 3
+stat = 25
+enum = 3
+
+[[recipe.require_int]]
+stat = 105
+value = 1
+enum = 2
+message = "You can only apply this augmentation to a loot-generated item!"
+
+[[recipe.require_int]]
+stat = 311
+value = 1
+enum = 10
+message = "This item has already been imbued!"

@@ -1,0 +1,242 @@
+[[weenie]]
+class = 36084
+class_name = "ace36084-ladyaerfalle"
+type = "Creature"
+last_modified = "2021-11-17 16:56:08"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/Masked_Memories)" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 14
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+Level = 135
+PhysicsState = 6292508
+RadarBlipColor = 8
+Gender = 2
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+HearLocalSignals = 1
+HearLocalSignalsRadius = 20
+
+[weenie.bool]
+Stuck = true
+Attackable = false
+
+[weenie.float]
+UseRadius = 3.0
+Translucency = 0.5
+
+[weenie.string]
+Name = "Lady Aerfalle"
+Template = "Scholar"
+
+[weenie.did]
+Setup = 0x02001123
+MotionTable = 0x09000001
+SoundTable = 0x20000002
+Icon = 0x06001036
+
+[weenie.attribute]
+Strength = { init_level = 90 }
+Endurance = { init_level = 60 }
+Quickness = { init_level = 120 }
+Coordination = { init_level = 100 }
+Focus = { init_level = 250 }
+Self = { init_level = 250 }
+
+[weenie.vital]
+MaxHealth = { current_level = 30 }
+MaxStamina = { current_level = 60 }
+MaxMana = { current_level = 250 }
+
+[[weenie.emote]]
+category = "Generation"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "Say"
+delay = 5.0
+extent = 80.0
+message = "We shall begin with the Exchange of Lineage honors. I am Aerfalle, Lady of Aerlinthe and the Dericost. I have walked this world for over ten millennia, and I shall walk it long hence."
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 1
+extent = 1.0
+motion = 0x1300007D
+
+[[weenie.emote.action]]
+type = "LocalSignal"
+order = 2
+extent = 1.0
+message = "HaranueIntro"
+
+[[weenie.emote]]
+category = "ReceiveLocalSignal"
+probability = 1.0
+quest = "AerfalleInsult"
+
+[[weenie.emote.action]]
+type = "Say"
+delay = 5.0
+extent = 80.0
+message = "Now that we are introduced, it is traditional to begin the Exchange of Insults. I shall begin, and say, Lord Haranue, that the Latzimestal approach towards rulership has truly brought ruin to all you hold dear."
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 1
+extent = 1.0
+motion = 0x130000CB
+
+[[weenie.emote.action]]
+type = "LocalSignal"
+order = 2
+extent = 1.0
+message = "HaranueInsult"
+
+[[weenie.emote]]
+category = "ReceiveLocalSignal"
+probability = 1.0
+quest = "AerfalleRetort"
+
+[[weenie.emote.action]]
+type = "Say"
+delay = 5.0
+extent = 80.0
+message = "Lord Asheron, will you retort?"
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 1
+extent = 1.0
+motion = 0x13000084
+
+[[weenie.emote.action]]
+type = "LocalSignal"
+order = 2
+extent = 1.0
+message = "AsheronRetort"
+
+[[weenie.emote]]
+category = "ReceiveLocalSignal"
+probability = 1.0
+quest = "AerfalleDrink"
+
+[[weenie.emote.action]]
+type = "Say"
+delay = 2.0
+extent = 80.0
+message = "So be it. We next traditionally begin the Exchange of Cups. Lord Haranue?"
+
+[[weenie.emote.action]]
+type = "LocalSignal"
+order = 1
+extent = 1.0
+message = "HaranueDrink"
+
+[[weenie.emote]]
+category = "ReceiveLocalSignal"
+probability = 1.0
+quest = "AerfalleStop"
+
+[[weenie.emote.action]]
+type = "Say"
+delay = 2.0
+extent = 80.0
+message = "Stop this! We are here to discuss the defeat of Bael'Zharon, not to begin a war amongst ourselves."
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 1
+extent = 1.0
+motion = 0x13000079
+
+[[weenie.emote.action]]
+type = "LocalSignal"
+order = 2
+extent = 1.0
+message = "DuleDiscuss"
+
+[[weenie.emote]]
+category = "ReceiveLocalSignal"
+probability = 1.0
+quest = "AerfalleDiscuss"
+
+[[weenie.emote.action]]
+type = "Say"
+delay = 2.0
+extent = 80.0
+message = "Enough of this. Walkers, do you have anything to contribute to this discussion?"
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 1
+extent = 1.0
+motion = 0x1300007A
+
+[[weenie.emote.action]]
+type = "LocalBroadcast"
+order = 2
+delay = 2.0
+extent = 1.0
+message = "Claude says, in concert with the other Virindi, \"We find the entity classified as Bael'Zharon to exceed limits on discordance. Tapping a fragment of the Singularity may reduce the entity's power by serving as a conduit to all. The entity may be susceptible to the solidification of all that the Singularity represents.\""
+
+[[weenie.emote.action]]
+type = "Say"
+order = 3
+delay = 4.0
+extent = 80.0
+message = "I see - and will you grant us a fragment of the Singularity to use?"
+
+[[weenie.emote.action]]
+type = "LocalBroadcast"
+order = 4
+delay = 2.0
+extent = 1.0
+message = "All three Virindi emphatically answer, \"No.\""
+
+[[weenie.emote.action]]
+type = "Say"
+order = 5
+delay = 3.0
+extent = 80.0
+message = "You seem...enthusiastically reluctant to help."
+
+[[weenie.emote.action]]
+type = "LocalBroadcast"
+order = 6
+delay = 2.0
+extent = 1.0
+message = "Claude and the other Virindi reply, \"We are prepared for a reduction in discordance either through the entity's defeat or through your defeat.\""
+
+[[weenie.emote.action]]
+type = "Say"
+order = 7
+delay = 3.0
+extent = 80.0
+message = "If I took you more seriously, I might feel threatened. Lord Haranue, why don't you reveal to our guests what we have to share?"
+
+[[weenie.emote.action]]
+type = "LocalSignal"
+order = 8
+extent = 1.0
+message = "HaranueDiscuss"
+
+[[weenie.emote]]
+category = "ReceiveLocalSignal"
+probability = 1.0
+quest = "AerfalleFinish"
+
+[[weenie.emote.action]]
+type = "Say"
+delay = 8.0
+extent = 80.0
+message = "Ilservian Palacost suffers from overly attaching himself to things of this world - notably, to the fate of his departed son. His rage swelled forth when his son died, and when Ilservian became Bael'Zharon, the magic that flowed through his veins flowed into the remains of his child. The skull, then, is bound to the father and is a weakness we can exploit."
+
+[[weenie.emote.action]]
+type = "LocalSignal"
+order = 1
+extent = 1.0
+message = "AsheronFinish"

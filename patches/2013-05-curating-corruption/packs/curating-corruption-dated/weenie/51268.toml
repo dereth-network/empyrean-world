@@ -1,0 +1,216 @@
+[[weenie]]
+class = 51268
+class_name = "ace51268-ladice"
+type = "Creature"
+last_modified = "2022-08-22 03:09:27"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/Curating_Corruption)" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 31
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+Level = 180
+PhysicsState = 6292504
+RadarBlipColor = 8
+Gender = 2
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+HeritageGroup = 9
+Faction1Bits = 1
+SocietyRankCelhan = 1
+
+[weenie.bool]
+Stuck = true
+Attackable = false
+
+[weenie.float]
+DefaultScale = 1.2
+UseRadius = 3.0
+
+[weenie.string]
+Name = "Ladice"
+Template = "Gearknight Phalanx Taskmaster"
+
+[weenie.did]
+Setup = 0x02001A10
+MotionTable = 0x0900020E
+SoundTable = 0x20000002
+PaletteBase = 0x0400007E
+Icon = 0x06000FF1
+
+[weenie.attribute]
+Strength = { init_level = 290 }
+Endurance = { init_level = 200 }
+Quickness = { init_level = 290 }
+Coordination = { init_level = 290 }
+Focus = { init_level = 200 }
+Self = { init_level = 200 }
+
+[weenie.vital]
+MaxHealth = { init_level = 196, current_level = 296 }
+MaxStamina = { init_level = 196, current_level = 396 }
+MaxMana = { init_level = 196, current_level = 396 }
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 2587
+palette = 91
+shade = 0.5
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 2597
+palette = 4
+shade = 0.5
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 115
+palette = 13
+shade = 0.3
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 1
+extent = 1.0
+message = "GearknightInvasionPhalanxKillWait_0513"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "GearknightInvasionPhalanxKillWait_0513"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "The Gearknight Phalanx you destroyed in the Direlands have gained us some good standing with the people of Dereth."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+delay = 0.5
+extent = 1.0
+message = "You must wait %tqt before attempting this quest again."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "GearknightInvasionPhalanxKilltask_0513@KillTaskInProgress"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "GearknightInvasionPhalanxKilltask_0513@KillTaskCompleted"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "GearknightInvasionPhalanxKilltask_0513@KillTaskCompleted"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Satisfactory. Take these rewards as compensation for your efforts."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 38228
+stack_size = 10
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "AwardNoShareXP"
+order = 2
+extent = 1.0
+amount_64 = 10000000
+hero_xp_64 = 0
+
+[[weenie.emote.action]]
+type = "AwardLuminance"
+order = 3
+extent = 1.0
+amount_64 = 1000
+
+[[weenie.emote.action]]
+type = "Give"
+order = 4
+extent = 1.0
+destination_type = 0
+weenie_class_id = 38234
+stack_size = 4
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 5
+extent = 1.0
+message = "GearknightInvasionPhalanxKillWait_0513"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 6
+extent = 1.0
+message = "GearknightInvasionPhalanxKilltask_0513"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "GearknightInvasionPhalanxKillWait_0513"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "GearknightInvasionPhalanxKilltask_0513@KillTaskInProgress"
+min = 1
+max = 2147483647
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "GearknightInvasionPhalanxKilltask_0513@KillTaskCompleted"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You've killed %tqc out of %tqm Phalanx."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "Once you've killed 10 Phalanx, I will reward you. Keep up the good work."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "GearknightInvasionPhalanxKilltask_0513@KillTaskInProgress"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Greetings, the Gearknight Phalanx in the Direlands are causing quite a problem for adventurers who travel there. Go there and defeat 10 Phalanx."
+
+[[weenie.emote.action]]
+type = "SetQuestCompletions"
+order = 1
+extent = 1.0
+message = "GearknightInvasionPhalanxKilltask_0513"
+amount = 0

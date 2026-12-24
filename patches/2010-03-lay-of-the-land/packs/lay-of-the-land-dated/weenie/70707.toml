@@ -1,0 +1,259 @@
+[[weenie]]
+class = 70707
+class_name = "ace70707-silverscopespymaster"
+type = "Creature"
+last_modified = "2022-08-22 03:09:27"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/Lay_of_the_Land)" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 99
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+Level = 195
+PhysicsState = 6292504
+RadarBlipColor = 8
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+
+[weenie.bool]
+Stuck = true
+IgnoreCollisions = true
+ReportCollisions = true
+GravityStatus = true
+Attackable = false
+ReportCollisionsAsEnvironment = true
+AllowEdgeSlide = true
+
+[weenie.float]
+DefaultScale = 1.7
+UseRadius = 3.0
+
+[weenie.string]
+Name = "Silver Scope Spymaster"
+Template = "Invasion Officer"
+
+[weenie.did]
+Setup = 0x0200191D
+MotionTable = 0x090001A8
+SoundTable = 0x20000015
+Icon = 0x06002B2E
+PhysicsEffectTable = 0x34000025
+
+[weenie.attribute]
+Strength = { init_level = 465 }
+Endurance = { init_level = 450 }
+Quickness = { init_level = 370 }
+Coordination = { init_level = 405 }
+Focus = { init_level = 85 }
+Self = { init_level = 85 }
+
+[weenie.vital]
+MaxHealth = { current_level = 7500 }
+MaxStamina = { current_level = 1400 }
+MaxMana = { current_level = 185 }
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 42614
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 1
+extent = 1.0
+message = "AtamarrSilver@Refuse"
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 1
+extent = 1.0
+message = "AtamarrSilverDone"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "AtamarrSilverDone"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Tell the Gold Gear Primus what has transpired between us, and that we may be seeing him soon, under a banner of truce, to hear his words on this."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "AtamarrSilver@Use"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 0.5
+extent = 1.0
+message = "I know why you're here. I have seen Atamarr's spies, but have left them be, for now. Now, tell me what Atamarr has sent you here to tell me."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+delay = 0.5
+extent = 1.0
+message = "You quickly explain about the Gold Gear Primus, the Apostate Virindi and the Simulacra, and how the Apostates are endeavoring to frame the Isparians for the deaths and disappearances of the initial Gear Knights through the Gate."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 0.5
+extent = 1.0
+message = "I have heard some of this before, along with many reports that your people are trying to foist your guilt off on other beings. There is, however, a way for you to prove your words."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+delay = 0.5
+extent = 1.0
+message = "There are a group of beings that appear to be of your race, camped out over a set of excavated ruins, north of here. They have been cutting down our soldiers, and carting off the bodies."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 4
+delay = 0.5
+extent = 1.0
+message = "My attempts to get Silver Scope Scouts into the area have been thwarted by my superiors. I am honor-bound to obey them, but nothing in my oaths says I cannot send you in for me."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 5
+delay = 0.5
+extent = 1.0
+message = "See if you can find one of their messages. A group that size, taking orders from elsewhere, as you say, would need a line of communication open. I have not seen messengers entering or leaving, but the Portal Magic of this realm can explain that lack, easily enough. Any messages they have will likely be deep inside their encampments. Bring me one, and we'll talk further."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "AtamarrSilver@Refuse"
+
+[[weenie.emote.action]]
+type = "InqOwnsItems"
+extent = 1.0
+message = "OwnsItem-42614"
+destination_type = 0
+weenie_class_id = 42614
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "AtamarrSilverDone"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "AtamarrSilver@Use"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "AtamarrSilver@Use"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "I know who you are. Do you not have a message from Atamarr?"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "AtamarrSilver@Refuse"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "I know who you are. Do you not have a message from Atamarr?"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "OwnsItem-42614"
+
+[[weenie.emote.action]]
+type = "TakeItems"
+extent = 1.0
+destination_type = 0
+weenie_class_id = 42614
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 0.5
+extent = 1.0
+message = "Is this how they communicate? Interesting."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 2
+delay = 0.5
+extent = 1.0
+message = "The Silver Scope Spymaster places the crystal into a small device, which seems to be pulling out and translating the information within the crystal."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+delay = 0.5
+extent = 1.0
+message = "Not too different from the Aetherium encoded messages my people sometimes use, though the language may take a little bit. Also seems a few defenses in the crystal to be overcome."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 4
+delay = 0.5
+extent = 1.0
+message = "Once I have unlocked all of the information in that crystal, I'll see what I can do about getting the truth out to the troops. I have a bad feeling what I learn from the crystal is already known by the Iron Blade Commanders, and that worries me on several levels."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 5
+delay = 0.5
+extent = 1.0
+message = "Tell the Primus what has transpired between us, and that I may be paying a visit to him soon."
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 6
+extent = 1.0
+message = "AtamarrSilverDone"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 7
+extent = 1.0
+message = "AtamarrSilver"
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "OwnsItem-42614"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 0.1
+extent = 1.0
+message = "Come back when you have the mask of the apostate overseer."

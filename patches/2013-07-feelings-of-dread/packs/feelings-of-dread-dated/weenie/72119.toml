@@ -1,0 +1,48 @@
+[[weenie]]
+class = 72119
+class_name = "ace72119-portalfloorwalk"
+type = "Portal"
+last_modified = "2021-11-01 00:00:00"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "inferred: stands only in dungeon 5874, whose dated classes are of this patch" }
+
+[weenie.int]
+ItemType = 65536
+ValidLocations = 0
+ItemUseable = 1
+ActivationResponse = 4096
+PhysicsState = 2060
+PortalBitmask = 49
+
+[weenie.bool]
+Stuck = true
+IgnoreCollisions = false
+ReportCollisions = true
+Ethereal = true
+GravityStatus = false
+LightsStatus = true
+Visibility = true
+UiHidden = true
+PortalIgnoresPkAttackTimer = true
+
+[weenie.float]
+DefaultScale = 2.0
+
+[weenie.string]
+Name = "Portal Floor Walk"
+
+[weenie.did]
+Setup = 0x02000638
+SoundTable = 0x20000060
+Icon = 0x0600106B
+
+[weenie.position]
+Destination = { cell = 0x58740109, at = [180.0, -203.185, -12.0], rotation = [1.0, 0.0, 0.0, 0.0] }
+
+[[weenie.emote]]
+category = "Portal"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You have strayed from the path."

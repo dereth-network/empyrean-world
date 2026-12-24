@@ -1,0 +1,184 @@
+[[weenie]]
+class = 46710
+class_name = "ace46710-tormentwisp"
+type = "Creature"
+last_modified = "2022-12-04 19:04:52"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page, later than its class id (2012-08-the-risen-princess) (https://wiki.dereth.network/wiki/Spring_2014)" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 20
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 1
+Level = 265
+ArmorType = 0
+CombatMode = 2
+TargetingTactic = 9
+PhysicsState = 1032
+ShowableOnRadar = 4
+Overpower = 5
+
+[weenie.bool]
+Stuck = true
+AiUsesMana = true
+IgnoreCollisions = false
+ReportCollisions = true
+Ethereal = false
+GravityStatus = true
+Attackable = true
+NoCorpse = true
+NeverFailCasting = true
+
+[weenie.float]
+HeartbeatInterval = 5.0
+HeartbeatTimestamp = 0.0
+HealthRate = 0.4
+StaminaRate = 5.0
+ManaRate = 1.0
+ArmorModVsSlash = 0.9
+ArmorModVsPierce = 0.95
+ArmorModVsBludgeon = 1.0
+ArmorModVsCold = 2.0
+ArmorModVsFire = 2.0
+ArmorModVsAcid = 2.0
+ArmorModVsElectric = 2.0
+VisualAwarenessRange = 30.0
+PowerupTime = 1.0
+ChargeSpeed = 1.0
+DefaultScale = 1.1
+ResistSlash = 0.8
+ResistPierce = 0.7
+ResistBludgeon = 0.6
+ResistFire = 0.3
+ResistCold = 0.0
+ResistAcid = 0.3
+ResistElectric = 0.3
+ResistHealthBoost = 1.0
+ResistStaminaDrain = 1.0
+ResistStaminaBoost = 1.0
+ResistManaDrain = 1.0
+ResistManaBoost = 1.0
+AiUseMagicDelay = 3.0
+ObviousRadarRange = 10.0
+ResistHealthDrain = 1.0
+
+[weenie.string]
+Name = "Torment Wisp"
+
+[weenie.did]
+Setup = 0x02000A29
+MotionTable = 0x0900008F
+SoundTable = 0x20000049
+CombatTable = 0x3000001E
+Icon = 0x0600207C
+PhysicsEffectTable = 0x3400002A
+
+[weenie.attribute]
+Strength = { init_level = 220 }
+Endurance = { init_level = 250 }
+Quickness = { init_level = 500 }
+Coordination = { init_level = 350 }
+Focus = { init_level = 490 }
+Self = { init_level = 490 }
+
+[weenie.vital]
+MaxHealth = { init_level = 29200, current_level = 29325 }
+MaxStamina = { init_level = 5000, current_level = 5250 }
+MaxMana = { init_level = 7000, current_level = 7490 }
+
+[weenie.skill]
+MeleeDefense = { sac = 3, init_level = 477 }
+MissileDefense = { sac = 3, init_level = 485 }
+ArcaneLore = { sac = 3, init_level = 300 }
+MagicDefense = { sac = 3, init_level = 470 }
+Deception = { sac = 3, init_level = 100 }
+Run = { sac = 3, init_level = 600 }
+CreatureEnchantment = { sac = 3, init_level = 385 }
+LifeMagic = { sac = 3, init_level = 385 }
+WarMagic = { sac = 3, init_level = 385 }
+LightWeapons = { sac = 3, init_level = 395 }
+SneakAttack = { sac = 3, init_level = 383 }
+
+[weenie.body_part]
+Head = { d_type = 32, d_val = 210, d_var = 0.5, base_armor = 625, armor_vs_slash = 563, armor_vs_pierce = 594, armor_vs_bludgeon = 625, armor_vs_cold = 1250, armor_vs_fire = 1250, armor_vs_acid = 1250, armor_vs_electric = 1250, bh = 1, hlf = 0.2, mlf = 0.2, llf = 0.2, hrf = 0.2, mrf = 0.2, lrf = 0.2, hlb = 0.2, mlb = 0.2, llb = 0.2, hrb = 0.2, mrb = 0.2, lrb = 0.2 }
+Torso = { d_type = 32, base_armor = 615, armor_vs_slash = 554, armor_vs_pierce = 584, armor_vs_bludgeon = 615, armor_vs_cold = 1230, armor_vs_fire = 1230, armor_vs_acid = 1230, armor_vs_electric = 1230, bh = 2, hlf = 0.4, mlf = 0.4, llf = 0.4, hrf = 0.4, mrf = 0.4, lrf = 0.4, hlb = 0.4, mlb = 0.4, llb = 0.4, hrb = 0.4, mrb = 0.4, lrb = 0.4 }
+Tail = { d_type = 32, d_val = 210, d_var = 0.75, base_armor = 615, armor_vs_slash = 554, armor_vs_pierce = 584, armor_vs_bludgeon = 615, armor_vs_cold = 1230, armor_vs_fire = 1230, armor_vs_acid = 1230, armor_vs_electric = 1230, bh = 2, hlf = 0.2, mlf = 0.2, llf = 0.2, hrf = 0.2, mrf = 0.2, lrf = 0.2, hlb = 0.2, mlb = 0.2, llb = 0.2, hrb = 0.2, mrb = 0.2, lrb = 0.2 }
+Wings = { d_type = 32, base_armor = 615, armor_vs_slash = 554, armor_vs_pierce = 584, armor_vs_bludgeon = 615, armor_vs_cold = 1230, armor_vs_fire = 1230, armor_vs_acid = 1230, armor_vs_electric = 1230, bh = 2, hlf = 0.2, mlf = 0.2, llf = 0.2, hrf = 0.2, mrf = 0.2, lrf = 0.2, hlb = 0.2, mlb = 0.2, llb = 0.2, hrb = 0.2, mrb = 0.2, lrb = 0.2 }
+
+[weenie.spell_book]
+1784 = 2.1
+1787 = 2.11
+1789 = 2.12
+3950 = 2.07
+4422 = 2.12
+4425 = 2.16
+4427 = 2.15
+4475 = 2.49
+4479 = 2.72
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.05
+style = 0x8000003C
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000051
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.075
+style = 0x8000003C
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000052
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.1
+style = 0x8000003C
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000053
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.05
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000051
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.075
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000052
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.1
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000053

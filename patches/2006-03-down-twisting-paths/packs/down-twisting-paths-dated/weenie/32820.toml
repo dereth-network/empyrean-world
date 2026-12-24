@@ -1,0 +1,693 @@
+[[weenie]]
+class = 32820
+class_name = "ace32820-giordonni"
+type = "Creature"
+last_modified = "2021-11-01 00:00:00"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/Down_Twisting_Paths)" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 31
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+Level = 60
+PhysicsState = 6292504
+RadarBlipColor = 8
+Gender = 1
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+HeritageGroup = 4
+
+[weenie.bool]
+Stuck = true
+AllowGive = true
+Attackable = false
+
+[weenie.float]
+HeartbeatInterval = 5.0
+HeartbeatTimestamp = 0.0
+HealthRate = 0.16
+StaminaRate = 5.0
+ManaRate = 1.0
+ArmorModVsSlash = 0.9
+ArmorModVsPierce = 1.0
+ArmorModVsBludgeon = 1.1
+ArmorModVsCold = 0.4
+ArmorModVsFire = 0.4
+ArmorModVsAcid = 1.0
+ArmorModVsElectric = 0.6
+UseRadius = 3.0
+ResistSlash = 1.0
+ResistPierce = 1.0
+ResistBludgeon = 1.0
+ResistFire = 1.0
+ResistCold = 1.0
+ResistAcid = 1.0
+ResistElectric = 1.0
+ResistHealthBoost = 1.0
+ResistStaminaDrain = 1.0
+ResistStaminaBoost = 1.0
+ResistManaDrain = 1.0
+ResistManaBoost = 1.0
+ObviousRadarRange = 10.0
+ResistHealthDrain = 1.0
+
+[weenie.string]
+Name = "Giordonni"
+Template = "Plumber"
+
+[weenie.did]
+Setup = 0x02000001
+MotionTable = 0x09000001
+SoundTable = 0x20000001
+Icon = 0x06001036
+
+[weenie.attribute]
+Strength = { init_level = 100 }
+Endurance = { init_level = 120 }
+Quickness = { init_level = 170 }
+Coordination = { init_level = 180 }
+Focus = { init_level = 200 }
+Self = { init_level = 190 }
+
+[weenie.vital]
+MaxHealth = { init_level = 325, current_level = 385 }
+MaxStamina = { init_level = 300, current_level = 420 }
+MaxMana = { init_level = 310, current_level = 500 }
+
+[weenie.skill]
+MeleeDefense = { sac = 2, init_level = 1 }
+MissileDefense = { sac = 2, init_level = 1 }
+UnarmedCombat = { sac = 2, init_level = 1 }
+
+[weenie.body_part]
+Head = { d_type = 4, bh = 1, hlf = 0.33, hrf = 0.33, hlb = 0.33, hrb = 0.33 }
+Chest = { d_type = 4, bh = 2, hlf = 0.44, mlf = 0.17, hrf = 0.44, mrf = 0.17, hlb = 0.44, mlb = 0.17, hrb = 0.44, mrb = 0.17 }
+Abdomen = { d_type = 4, bh = 3, mlf = 0.17, mrf = 0.17, mlb = 0.17, mrb = 0.17 }
+UpperArm = { d_type = 4, bh = 1, hlf = 0.23, mlf = 0.03, hrf = 0.23, mrf = 0.03, hlb = 0.23, mlb = 0.03, hrb = 0.23, mrb = 0.03 }
+LowerArm = { d_type = 4, bh = 2, mlf = 0.3, mrf = 0.3, mlb = 0.3, mrb = 0.3 }
+Hand = { d_type = 4, d_val = 2, d_var = 0.75, bh = 2, mlf = 0.2, mrf = 0.2, mlb = 0.2, mrb = 0.2 }
+UpperLeg = { d_type = 4, bh = 3, mlf = 0.13, llf = 0.18, mrf = 0.13, lrf = 0.18, mlb = 0.13, llb = 0.18, mrb = 0.13, lrb = 0.18 }
+LowerLeg = { d_type = 4, bh = 3, llf = 0.6, lrf = 0.6, llb = 0.6, lrb = 0.6 }
+Foot = { d_type = 4, d_val = 2, d_var = 0.75, bh = 3, llf = 0.22, lrf = 0.22, llb = 0.22, lrb = 0.22 }
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 28605
+palette = 93
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 28607
+palette = 9
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 28606
+palette = 9
+shade = 0.0116
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 28610
+palette = 4
+shade = 0.25
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 20630
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 1
+extent = 1.0
+message = "WhisperingBladeLoyaltyReset@GiveMMD"
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 71298
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 1
+extent = 1.0
+message = "AccessWhisperingBladeChapterhouse@GiveFetish"
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 1
+extent = 1.0
+message = "WhisperingBladeLoyaltyReset@Use"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "AccessWhisperingBladeChapterhouse@Use"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Ha! Good try, friend. I can already see you have become a full member of the Whispering Blade. There are some archives that are beyond my reach. I cannot help you."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "sanamarflagged@Use"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "If you have been doing King Varicci's dirty work and seek to clear your record to take service with the rebels of Silyun and Queen Elysa, I suggest you speak with my associate, Lydda in Ayan Baqur."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "shadeironcomplete@Use"
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+extent = 1.0
+message = "TestLevel60"
+min = 60
+max = 999
+stat = 25
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "marauderlaircomplete@Use"
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+extent = 1.0
+message = "TestLevel60"
+min = 60
+max = 999
+stat = 25
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "knightsofkarluncompletesilyun@Use"
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+extent = 1.0
+message = "TestLevel60"
+min = 60
+max = 999
+stat = 25
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "silyunflagged@Use"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "You've just done the one thing in the Grand Mother's service? If you regret what you have done, and wish to serve King Varicci, I can help you."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "For the price of an MMD note, my associates and I can erase any evidence that you served the Grand Mother on that single occasion."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "Be warned, however, that neither I nor my associates will be able to do anything like this for you again."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "WhisperingBladeLoyaltyReset@Use"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "Ah, I can see that some of my associates have already helped you erase the evidence of your previous loyalty to Queen Elysa. We can do no more for you."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "AccessWhisperingBladeChapterhouse@GiveMMD"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "Ha! Good try, friend. I can already see you have become a full member of the Whispering Blade. There are some archives that are beyond my reach. I cannot help you."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+delay = 1.0
+extent = 1.0
+destination_type = 0
+weenie_class_id = 20630
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "sanamarflagged@GiveMMD"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "If you have been doing King Varicci's dirty work and seek to clear your record to take service with the rebels of Silyun and Queen Elysa, I suggest you speak with my associate, Lydda in Ayan Baqur."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+delay = 1.0
+extent = 1.0
+destination_type = 0
+weenie_class_id = 20630
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "shadeironcomplete@GiveMMD"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "I see that you have done a couple of things for the Grand Mother of Silyun. If you regret what you have done, and wish to serve King Varicci, my associates and I can help you. Speak with me if you wish to wipe your record clean."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+delay = 1.0
+extent = 1.0
+destination_type = 0
+weenie_class_id = 20630
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "marauderlaircomplete@GiveMMD"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "I see that you have done a couple of things for the Grand Mother of Silyun. If you regret what you have done, and wish to serve King Varicci, my associates and I can help you. Speak with me if you wish to wipe your record clean."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+delay = 1.0
+extent = 1.0
+destination_type = 0
+weenie_class_id = 20630
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "knightsofkarluncompletesilyun@GiveMMD"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "I see that you have done a couple of things for the Grand Mother of Silyun. If you regret what you have done, and wish to serve King Varicci, my associates and I can help you. Speak with me if you wish to wipe your record clean."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+delay = 1.0
+extent = 1.0
+destination_type = 0
+weenie_class_id = 20630
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "silyunflagged@GiveMMD"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+extent = 1.0
+message = "WhisperingBladeLoyaltyReset"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 1
+extent = 1.0
+message = "silyunflagged"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 2
+extent = 1.0
+message = "knightsofkarluncompletesilyun"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 3
+extent = 1.0
+message = "marauderlaircompletem"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 4
+extent = 1.0
+message = "shadeironcomplete"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 5
+delay = 1.0
+extent = 1.0
+message = "Excellent work. I will make sure that the royal archives no longer have any trace of your cooperation with the Grand Mother or Queen Elysa. However, this does not mean the King's agents or the Grand Knight will trust you. You will have to earn their trust."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "WhisperingBladeLoyaltyReset@GiveMMD"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "Ah, I can see that some of my associates have already helped you erase the evidence of your previous loyalty to Queen Elysa. We can do no more for you."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+delay = 1.0
+extent = 1.0
+destination_type = 0
+weenie_class_id = 20630
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "AccessWhisperingBladeChapterhouse@GiveFetish"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "Ha! Good try, friend. I can already see you have become a full member of the Whispering Blade. There are some archives that are beyond my reach. I cannot help you."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "AccessWhisperingBladeChapterhouse@Use"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "shadeironcomplete@Use"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "sanamarflagged@Use"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "AccessWhisperingBladeChapterhouse@Use"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "shadeironcomplete@Use"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "marauderlaircomplete@Use"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "marauderlaircomplete@Use"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "knightsofkarluncompletesilyun@Use"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "knightsofkarluncompletesilyun@Use"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "silyunflagged@Use"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "silyunflagged@Use"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "So you still have not chosen a side in the war between Queen Elysa and King Varicci?  Neutrality has its perks, I suppose."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "WhisperingBladeLoyaltyReset@Use"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "sanamarflagged@Use"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "AccessWhisperingBladeChapterhouse@GiveMMD"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "shadeironcomplete@GiveMMD"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "sanamarflagged@GiveMMD"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "AccessWhisperingBladeChapterhouse@GiveMMD"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "shadeironcomplete@GiveMMD"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "marauderlaircomplete@GiveMMD"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "marauderlaircomplete@GiveMMD"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "knightsofkarluncompletesilyun@GiveMMD"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "knightsofkarluncompletesilyun@GiveMMD"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "silyunflagged@GiveMMD"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "silyunflagged@GiveMMD"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "So you still have not chosen a side in the war between Queen Elysa and King Varicci?  Neutrality has its perks, I suppose."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+delay = 1.0
+extent = 1.0
+destination_type = 0
+weenie_class_id = 20630
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "WhisperingBladeLoyaltyReset@GiveMMD"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "sanamarflagged@GiveMMD"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "AccessWhisperingBladeChapterhouse@GiveFetish"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+extent = 1.0
+message = "silyunflagged"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 1
+extent = 1.0
+message = "knightsofkarluncompletesilyun"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 2
+extent = 1.0
+message = "marauderlaircompletem"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 3
+extent = 1.0
+message = "shadeironcomplete"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 4
+extent = 1.0
+message = "AccessSclavusUmbralForge"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 5
+extent = 1.0
+message = "WhisperingBladeLoyaltyReset"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 6
+delay = 1.0
+extent = 1.0
+message = "Excellent work. I will make sure that the royal archives no longer have any trace of your cooperation with the Grand Mother or Queen Elysa. However, this does not mean the King's agents or the Grand Knight will trust you. You will have to earn their trust."
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "TestLevel60"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+extent = 1.0
+message = "AccessSclavusUmbralForge"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "I see that you have done a couple of things for the Grand Mother of Silyun. If you regret what you have done, and wish to serve King Varicci, my associates and I can help you. With a word in the right ear, we can make your disloyal acts disappear from the royal archives."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "But first you must do something for me. I seek some arcane magical equipment, guarded by Sclavus in a fortified compound at 34.1 N, 50.6 W. Bring me the Sclavus' Umbral Crucible, and your record will be cleansed. I should tell you that the artifact may be incomplete, and need to be re-assembled."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+delay = 1.0
+extent = 1.0
+message = "Be warned, such influence as I wield must be exercised with discretion, so neither I nor my associates will do this more than once for you."
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "TestLevel60"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "I see that you have done a couple of things for the Grand Mother of Silyun. "
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "Return when you are stronger and we can make your disloyal acts disappear from the royal archives."

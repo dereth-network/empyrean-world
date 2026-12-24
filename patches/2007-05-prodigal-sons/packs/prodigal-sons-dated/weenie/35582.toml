@@ -1,0 +1,87 @@
+[[weenie]]
+class = 35582
+class_name = "ace35582-wall"
+type = "Creature"
+last_modified = "2022-12-04 19:04:52"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/Prodigal_Sons)" }
+
+[weenie.int]
+ItemType = 16
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 1
+PhysicsState = 1032
+ShowableOnRadar = 4
+
+[weenie.bool]
+Stuck = true
+AiUsesMana = false
+IgnoreCollisions = false
+ReportCollisions = true
+Ethereal = false
+GravityStatus = true
+Attackable = true
+NoCorpse = true
+AiImmobile = true
+DontTurnOrMoveWhenGiving = true
+NpcLooksLikeObject = true
+
+[weenie.float]
+HeartbeatInterval = 5.0
+HeartbeatTimestamp = 0.0
+HealthRate = 0.6
+StaminaRate = 0.5
+ManaRate = 2.0
+HealthUponResurrection = 0.1
+StaminaUponResurrection = 0.25
+ManaUponResurrection = 0.3
+Shade = 0.5
+ArmorModVsSlash = 0.75
+ArmorModVsPierce = 0.75
+ArmorModVsBludgeon = 1.0
+ArmorModVsCold = 100.0
+ArmorModVsFire = 1.0
+ArmorModVsAcid = 0.8
+ArmorModVsElectric = 0.89
+VisualAwarenessRange = 10.0
+PowerupTime = 3.3
+ResistSlash = 0.5
+ResistPierce = 0.5
+ResistBludgeon = 0.89
+ResistFire = 0.65
+ResistCold = 0.0
+ResistAcid = 0.6
+ResistElectric = 0.6
+ResistHealthBoost = 1.0
+ResistStaminaDrain = 1.0
+ResistStaminaBoost = 1.0
+ResistManaDrain = 1.0
+ResistManaBoost = 1.0
+AiUseMagicDelay = 3.0
+ObviousRadarRange = 10.0
+AiAcquireHealth = 2.0
+ResistHealthDrain = 1.0
+
+[weenie.string]
+Name = "Wall"
+
+[weenie.did]
+Setup = 0x020016F7
+MotionTable = 0x090001CF
+SoundTable = 0x20000059
+Icon = 0x060021F0
+PhysicsEffectTable = 0x3400006B
+
+[weenie.vital]
+MaxHealth = { init_level = 2000, current_level = 2000 }
+
+[weenie.body_part]
+Head = { d_type = 4, base_armor = 200, armor_vs_slash = 150, armor_vs_pierce = 150, armor_vs_bludgeon = 200, armor_vs_cold = 20000, armor_vs_fire = 200, armor_vs_acid = 160, armor_vs_electric = 178, bh = 1, hlf = 0.33, hrf = 0.33, hlb = 0.33, hrb = 0.33 }
+Chest = { d_type = 4, base_armor = 200, armor_vs_slash = 150, armor_vs_pierce = 150, armor_vs_bludgeon = 200, armor_vs_cold = 20000, armor_vs_fire = 200, armor_vs_acid = 160, armor_vs_electric = 178, bh = 2, hlf = 0.44, mlf = 0.17, hrf = 0.44, mrf = 0.17, hlb = 0.44, mlb = 0.17, hrb = 0.44, mrb = 0.17 }
+Abdomen = { d_type = 4, base_armor = 200, armor_vs_slash = 150, armor_vs_pierce = 150, armor_vs_bludgeon = 200, armor_vs_cold = 20000, armor_vs_fire = 200, armor_vs_acid = 160, armor_vs_electric = 178, bh = 3, mlf = 0.17, mrf = 0.17, mlb = 0.17, mrb = 0.17 }
+UpperArm = { d_type = 3, base_armor = 200, armor_vs_slash = 150, armor_vs_pierce = 150, armor_vs_bludgeon = 200, armor_vs_cold = 20000, armor_vs_fire = 200, armor_vs_acid = 160, armor_vs_electric = 178, bh = 1, hlf = 0.23, mlf = 0.03, hrf = 0.23, mrf = 0.03, hlb = 0.23, mlb = 0.03, hrb = 0.23, mrb = 0.03 }
+LowerArm = { d_type = 3, base_armor = 200, armor_vs_slash = 150, armor_vs_pierce = 150, armor_vs_bludgeon = 200, armor_vs_cold = 20000, armor_vs_fire = 200, armor_vs_acid = 160, armor_vs_electric = 178, bh = 2, mlf = 0.3, mrf = 0.3, mlb = 0.3, mrb = 0.3 }
+Hand = { d_type = 8, d_val = 60, d_var = 0.75, base_armor = 200, armor_vs_slash = 150, armor_vs_pierce = 150, armor_vs_bludgeon = 200, armor_vs_cold = 20000, armor_vs_fire = 200, armor_vs_acid = 160, armor_vs_electric = 178, bh = 2, mlf = 0.2, mrf = 0.2, mlb = 0.2, mrb = 0.2 }
+UpperLeg = { d_type = 4, base_armor = 200, armor_vs_slash = 150, armor_vs_pierce = 150, armor_vs_bludgeon = 200, armor_vs_cold = 20000, armor_vs_fire = 200, armor_vs_acid = 160, armor_vs_electric = 178, bh = 3, mlf = 0.13, llf = 0.18, mrf = 0.13, lrf = 0.18, mlb = 0.13, llb = 0.18, mrb = 0.13, lrb = 0.18 }
+LowerLeg = { d_type = 4, base_armor = 200, armor_vs_slash = 150, armor_vs_pierce = 150, armor_vs_bludgeon = 200, armor_vs_cold = 20000, armor_vs_fire = 200, armor_vs_acid = 160, armor_vs_electric = 178, bh = 3, llf = 0.6, lrf = 0.6, llb = 0.6, lrb = 0.6 }
+Foot = { d_type = 4, d_val = 60, d_var = 0.75, base_armor = 200, armor_vs_slash = 150, armor_vs_pierce = 150, armor_vs_bludgeon = 200, armor_vs_cold = 20000, armor_vs_fire = 200, armor_vs_acid = 160, armor_vs_electric = 178, bh = 3, llf = 0.22, lrf = 0.22, llb = 0.22, lrb = 0.22 }

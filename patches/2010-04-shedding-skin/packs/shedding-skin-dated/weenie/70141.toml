@@ -1,0 +1,161 @@
+[[weenie]]
+class = 70141
+class_name = "ace70141-aetheriamanafield"
+type = "HotSpot"
+last_modified = "2021-11-01 00:00:00"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "inferred: shares its quest flags with classes of this patch" }
+
+[weenie.int]
+ItemType = 128
+EncumbranceVal = 1
+Mass = 1
+ValidLocations = 0
+ItemUseable = 1
+Value = 1
+Damage = -5
+DamageType = 512
+PhysicsState = 12
+Active = 0
+HearLocalSignals = 1
+HearLocalSignalsRadius = 0
+
+[weenie.bool]
+Stuck = true
+IgnoreCollisions = false
+ReportCollisions = true
+Ethereal = true
+GravityStatus = false
+Visibility = true
+UiHidden = true
+IsHot = true
+
+[weenie.float]
+DamageVariance = 1.0
+DefaultScale = 1.75
+HotspotCycleTime = 5.0
+HotspotCycleTimeVariance = 0.5
+
+[weenie.string]
+Name = "Aetheria Mana Field"
+ActivationTalk = "You feel a great swell of power rise from the ground beneath you, restoring %i points of your mana."
+
+[weenie.did]
+Setup = 0x02000638
+SoundTable = 0x20000060
+Icon = 0x06001049
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "EFMLNorthManaFieldUsed"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "EFMLSouthManaFieldUsed"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "EFMLSouthManaFieldUsed"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "EFMLEastManaFieldUsed"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "EFMLEastManaFieldUsed"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "EFMLWestManaFieldUsed"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "EFMLWestManaFieldUsed"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "Mana flows across the surface of the stone."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "Your fingers tingle as waves of energy coruscate across them and up your arms."
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+order = 2
+extent = 1.0
+message = "HasAetheriaSlotOne"
+min = 1
+max = 1
+stat = 322
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "EFMLCenterManaFieldUsed"
+
+[[weenie.emote.action]]
+type = "SetIntStat"
+extent = 1.0
+stat = 322
+amount = 3
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 1
+extent = 1.0
+message = "EFMLCenterManaFieldUsed"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "HasAetheriaSlotOne"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "A shiver moves across your body up into your chest and quickly down through your feet."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "You feel a sense of completion as your aura aligns with that of the world around you."
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 2
+extent = 1.0
+message = "EFMLCenterManaFieldUsed"
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "HasAetheriaSlotOne"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You feel no change."
+
+[[weenie.emote]]
+category = "ReceiveLocalSignal"
+probability = 1.0
+quest = "UseAlignedManaStone"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "EFMLNorthManaFieldUsed"

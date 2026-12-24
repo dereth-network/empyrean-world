@@ -1,0 +1,463 @@
+[[weenie]]
+class = 40807
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "set again as what its lists name comes" }
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 40801
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqYesNo"
+order = 1
+extent = 1.0
+message = "InqYesNo"
+test_string = "Do you want to turn in your Nexus Crawler Mask for 5% PXP?"
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 40804
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Yes, well done, this must have belonged to the Master of the Apostate Nexus. It only takes a few alterations, and a realignment of the energy lattice contained therein..."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 2
+delay = 1.0
+extent = 1.0
+destination_type = 0
+weenie_class_id = 40801
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+delay = 1.0
+extent = 1.0
+message = "If you don't like that, or find it less than useful, you can give it back to me in exchange for some practical training."
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 41023
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "This is very interesting indeed."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "I've been working with a substance called Aetherium, we actually sent a shipment to Mar'uun to assist in their experiments before it vanished."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 3
+extent = 1.0
+destination_type = 0
+weenie_class_id = 41024
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 4
+extent = 1.0
+message = "I put togeather several diagrams and several notes for the researchers based off their notes."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 5
+extent = 1.0
+message = "Take my note to Marcus, it'll help him determine the cause of the accident."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 6
+extent = 1.0
+message = "My personal theory is that they used the Aetherium in a way that destabilized portal space..."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 7
+extent = 1.0
+message = "Sundering a barrier between the planes of existance and time..."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 8
+extent = 1.0
+message = "Truely shocking."
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 41021
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "As I suspected, it seems their calculations about the resonant properties and volatility of aetherium were off."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 2
+extent = 1.0
+destination_type = 0
+weenie_class_id = 41022
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+extent = 1.0
+message = "I've corrected their calculations in this note. Please deliver it to Marcus."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 4
+extent = 1.0
+message = "I am also suggesting that they hold their experiments for the time being, at least until we know more."
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+order = 1
+extent = 1.0
+message = "Level_150-999"
+min = 150
+max = 999
+stat = 25
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "NexusCrawlCompleted0509"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Please return to me later I may need your assistance."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+extent = 1.0
+message = "You must wait %tqt to complete this quest again."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "NexusCrawlResonatorTurnIn0509"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Congratulations! I've already been able to see, through my instruments, that you have successfully infiltrated the Apostate Nexus and placed my resonator in their deposit of purified Aetherium. This is exactly what I needed to keep track of the Apostates' activities for the Arcanum. The realm is grateful. Allow me to reward you..."
+
+[[weenie.emote.action]]
+type = "AwardLevelProportionalXP"
+order = 1
+delay = 1.0
+extent = 1.0
+min_64 = 0
+max_64 = 445853784
+display = false
+percent = 0.3
+
+[[weenie.emote.action]]
+type = "AwardLuminance"
+order = 2
+delay = 0.5
+extent = 1.0
+amount_64 = 18000
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+delay = 1.0
+extent = 1.0
+message = "If you picked up a mask from the master of that facility, you can give it to me and I'll make it useable for a human."
+
+[[weenie.emote.action]]
+type = "AddCharacterTitle"
+order = 4
+extent = 1.0
+amount = 682
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 5
+extent = 1.0
+message = "NexusCrawlCompleted0509"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 6
+extent = 1.0
+message = "NexusCrawlResonatorTurnIn0509"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 7
+extent = 1.0
+message = "ApostateNexusFlag"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 8
+extent = 1.0
+message = "NexusCrawlStarted0509"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "NexusCrawlStarted0509"
+
+[[weenie.emote.action]]
+type = "InqOwnsItems"
+extent = 1.0
+message = "OwnsItem-40808"
+destination_type = 0
+weenie_class_id = 40808
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "NexusCrawlCompleted0509"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "NexusCrawlResonatorTurnIn0509"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "NexusCrawlResonatorTurnIn0509"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "NexusCrawlStarted0509"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "NexusCrawlStarted0509"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Excellent! You can help me! We in the Arcanum think the Virindi Apostates are up to no good, but we're not sure what they're doing. It all seems to be involved with this rare Aetherium metal that's been recently discovered. We think they are stockpiling great quantities of the ore, but we do not know what they intend to do with it. We need a doughty adventurer like yourself to seek out a deposit under their control, and plant a tracking device in their stores..."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "We have traced some suspicious energy patterns to the old Nexus discovered during the days of Bael'Zharon's rise. This facility may hold some clue to the location of a Virindi Apostate storehouse. Seek out the Nexus portal in the Direlands at 40.1S, 79.2W, investigate the facility, and see if you can find a way from there to the Apostate deposits. Once there, you can place this Aetheric resonator within the deposit, and I will be able to monitor their activities for the Arcanum."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 2
+extent = 1.0
+destination_type = 0
+weenie_class_id = 40808
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 3
+extent = 1.0
+message = "NexusCrawlStarted0509"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 4
+extent = 1.0
+message = "ApostateNexusFlag"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "Level_150-999"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "NexusCrawlCompleted0509"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "OwnsItem-40808"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Have you placed the Aetheric resonator within the deposit yet?"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "Seek out the Nexus portal in the Direlands at 40.1S, 79.2W."
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "InqYesNo"
+
+[[weenie.emote.action]]
+type = "InqOwnsItems"
+extent = 1.0
+message = "OwnsItem-40801"
+destination_type = 0
+weenie_class_id = 40801
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "OwnsItem-40801"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Very well. If I were you I'd prefer to hold on to such a remarkable souvenir of my exploits, but I suppose you get a lot more excitement than I do."
+
+[[weenie.emote.action]]
+type = "TakeItems"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 40801
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "AwardLevelProportionalXP"
+order = 2
+extent = 1.0
+min_64 = 0
+max_64 = 74308963
+display = false
+percent = 0.05
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "OwnsItem-40808"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Did you misplace your Aetheric resonator? No problem, I have another one for you."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 40808
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "Place this Aetheric resonator within the deposit, and I will be able to monitor their activities for the Arcanum."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+extent = 1.0
+message = "Seek out the Nexus portal in the Direlands at 40.1S, 79.2W."
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "Level_150-999"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "I'm sorry, I'm looking for help with a bit of geomantic investigation, but I'm afraid you're not strong enough to help me."
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "OwnsItem-40801"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Hey! It doesn't look to me like you still have the Nexus Crawler Mask any more... What are you trying to pull here?"
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "InqYesNo"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Let me know if you change your mind."

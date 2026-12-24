@@ -1,0 +1,320 @@
+[[weenie]]
+class = 37461
+class_name = "ace37461-wightbladesorcerer"
+type = "Creature"
+last_modified = "2025-08-05 05:31:31"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "by id: class id between classes named in 2008-05-introductions" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 14
+PaletteTemplate = 10
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 1
+Level = 240
+CombatMode = 2
+TargetingTactic = 3
+PhysicsState = 1032
+ShowableOnRadar = 2
+XpOverride = 1850000
+DamageRating = 4
+
+[weenie.bool]
+Stuck = true
+AiUsesMana = true
+IgnoreCollisions = false
+ReportCollisions = true
+Ethereal = false
+NeverFailCasting = true
+
+[weenie.float]
+HeartbeatInterval = 5.0
+HeartbeatTimestamp = 0.0
+HealthRate = 0.2
+StaminaRate = 0.5
+ManaRate = 2.0
+Shade = 0.0
+ArmorModVsSlash = 0.85
+ArmorModVsPierce = 0.95
+ArmorModVsBludgeon = 0.85
+ArmorModVsCold = 0.95
+ArmorModVsFire = 0.85
+ArmorModVsAcid = 0.9
+ArmorModVsElectric = 0.95
+VisualAwarenessRange = 23.0
+PowerupTime = 2.0
+ChargeSpeed = 1.0
+DefaultScale = 1.1
+ResistSlash = 0.82
+ResistPierce = 0.5
+ResistBludgeon = 0.5
+ResistFire = 0.85
+ResistCold = 0.5
+ResistAcid = 0.5
+ResistElectric = 0.5
+ResistHealthBoost = 1.0
+ResistStaminaDrain = 1.0
+ResistStaminaBoost = 1.0
+ResistManaDrain = 1.0
+ResistManaBoost = 1.0
+AiUseMagicDelay = 2.0
+ObviousRadarRange = 10.0
+AiAcquireHealth = 2.0
+ResistHealthDrain = 1.0
+
+[weenie.string]
+Name = "Wight Blade Sorcerer"
+KillQuest = "KilltaskGraveyardWight_1309"
+
+[weenie.did]
+Setup = 0x020016A1
+MotionTable = 0x09000017
+SoundTable = 0x20000016
+CombatTable = 0x30000000
+PaletteBase = 0x04000742
+ClothingBase = 0x10000066
+Icon = 0x06001226
+PhysicsEffectTable = 0x34000028
+DeathTreasureType = 0x000003E8
+
+[weenie.attribute]
+Strength = { init_level = 240 }
+Endurance = { init_level = 220 }
+Quickness = { init_level = 210 }
+Coordination = { init_level = 230 }
+Focus = { init_level = 325 }
+Self = { init_level = 305 }
+
+[weenie.vital]
+MaxHealth = { init_level = 3390, current_level = 3500 }
+MaxStamina = { init_level = 3000, current_level = 3220 }
+MaxMana = { init_level = 2000, current_level = 2305 }
+
+[weenie.skill]
+MeleeDefense = { sac = 3, init_level = 520 }
+MissileDefense = { sac = 3, init_level = 390 }
+MagicDefense = { sac = 3, init_level = 375 }
+Deception = { sac = 3, init_level = 100 }
+LifeMagic = { sac = 3, init_level = 250 }
+WarMagic = { sac = 3, init_level = 250 }
+UnarmedCombat = { sac = 3, init_level = 500 }
+
+[weenie.body_part]
+Head = { d_type = 4, base_armor = 330, armor_vs_slash = 281, armor_vs_pierce = 314, armor_vs_bludgeon = 281, armor_vs_cold = 314, armor_vs_fire = 281, armor_vs_acid = 297, armor_vs_electric = 314, bh = 1, hlf = 0.33, hrf = 0.33, hlb = 0.33, hrb = 0.33 }
+Chest = { d_type = 4, base_armor = 340, armor_vs_slash = 289, armor_vs_pierce = 323, armor_vs_bludgeon = 289, armor_vs_cold = 323, armor_vs_fire = 289, armor_vs_acid = 306, armor_vs_electric = 323, bh = 2, hlf = 0.44, mlf = 0.17, hrf = 0.44, mrf = 0.17, hlb = 0.44, mlb = 0.17, hrb = 0.44, mrb = 0.17 }
+Abdomen = { d_type = 4, base_armor = 380, armor_vs_slash = 323, armor_vs_pierce = 361, armor_vs_bludgeon = 323, armor_vs_cold = 361, armor_vs_fire = 323, armor_vs_acid = 342, armor_vs_electric = 361, bh = 3, mlf = 0.17, mrf = 0.17, mlb = 0.17, mrb = 0.17 }
+UpperArm = { d_type = 4, base_armor = 350, armor_vs_slash = 298, armor_vs_pierce = 333, armor_vs_bludgeon = 298, armor_vs_cold = 333, armor_vs_fire = 298, armor_vs_acid = 315, armor_vs_electric = 333, bh = 1, hlf = 0.23, mlf = 0.03, hrf = 0.23, mrf = 0.03, hlb = 0.23, mlb = 0.03, hrb = 0.23, mrb = 0.03 }
+LowerArm = { d_type = 4, base_armor = 380, armor_vs_slash = 323, armor_vs_pierce = 361, armor_vs_bludgeon = 323, armor_vs_cold = 361, armor_vs_fire = 323, armor_vs_acid = 342, armor_vs_electric = 361, bh = 2, mlf = 0.3, mrf = 0.3, mlb = 0.3, mrb = 0.3 }
+Hand = { d_type = 4, d_val = 400, d_var = 0.75, base_armor = 360, armor_vs_slash = 306, armor_vs_pierce = 342, armor_vs_bludgeon = 306, armor_vs_cold = 342, armor_vs_fire = 306, armor_vs_acid = 324, armor_vs_electric = 342, bh = 2, mlf = 0.2, mrf = 0.2, mlb = 0.2, mrb = 0.2 }
+UpperLeg = { d_type = 4, base_armor = 340, armor_vs_slash = 289, armor_vs_pierce = 323, armor_vs_bludgeon = 289, armor_vs_cold = 323, armor_vs_fire = 289, armor_vs_acid = 306, armor_vs_electric = 323, bh = 3, mlf = 0.13, llf = 0.18, mrf = 0.13, lrf = 0.18, mlb = 0.13, llb = 0.18, mrb = 0.13, lrb = 0.18 }
+LowerLeg = { d_type = 4, base_armor = 380, armor_vs_slash = 323, armor_vs_pierce = 361, armor_vs_bludgeon = 323, armor_vs_cold = 361, armor_vs_fire = 323, armor_vs_acid = 342, armor_vs_electric = 361, bh = 3, llf = 0.6, lrf = 0.6, llb = 0.6, lrb = 0.6 }
+Foot = { d_type = 4, d_val = 400, d_var = 0.75, base_armor = 380, armor_vs_slash = 323, armor_vs_pierce = 361, armor_vs_bludgeon = 323, armor_vs_cold = 361, armor_vs_fire = 323, armor_vs_acid = 342, armor_vs_electric = 361, bh = 3, llf = 0.22, lrf = 0.22, llb = 0.22, lrb = 0.22 }
+
+[weenie.spell_book]
+1786 = 2.1
+2166 = 2.11
+
+[[weenie.create_list]]
+destination_type = 9
+weenie_class_id = 35105
+shade = 1.0
+
+[[weenie.create_list]]
+destination_type = 9
+weenie_class_id = 35105
+stack_size = 1
+shade = 0.3
+
+[[weenie.create_list]]
+destination_type = 9
+shade = 0.7
+
+[[weenie.create_list]]
+destination_type = 9
+shade = 0.94
+
+[[weenie.create_list]]
+destination_type = 9
+weenie_class_id = 35383
+shade = 0.02
+
+[[weenie.create_list]]
+destination_type = 9
+shade = 0.98
+
+[[weenie.create_list]]
+destination_type = 9
+weenie_class_id = 35504
+shade = 0.01
+
+[[weenie.create_list]]
+destination_type = 9
+shade = 0.99
+
+[[weenie.create_list]]
+destination_type = 9
+weenie_class_id = 37290
+stack_size = 1
+shade = 0.06
+
+[[weenie.create_list]]
+destination_type = 9
+shade = 0.94
+
+[[weenie.create_list]]
+destination_type = 9
+weenie_class_id = 37247
+shade = 0.003
+
+[[weenie.create_list]]
+destination_type = 9
+weenie_class_id = 37248
+shade = 0.003
+
+[[weenie.create_list]]
+destination_type = 9
+weenie_class_id = 37249
+shade = 0.003
+
+[[weenie.create_list]]
+destination_type = 9
+weenie_class_id = 37250
+shade = 0.003
+
+[[weenie.create_list]]
+destination_type = 9
+weenie_class_id = 37251
+shade = 0.003
+
+[[weenie.create_list]]
+destination_type = 9
+weenie_class_id = 37252
+shade = 0.003
+
+[[weenie.create_list]]
+destination_type = 9
+weenie_class_id = 37253
+shade = 0.003
+
+[[weenie.create_list]]
+destination_type = 9
+weenie_class_id = 37254
+shade = 0.003
+
+[[weenie.create_list]]
+destination_type = 9
+weenie_class_id = 37255
+shade = 0.003
+
+[[weenie.create_list]]
+destination_type = 9
+weenie_class_id = 37256
+shade = 0.003
+
+[[weenie.create_list]]
+destination_type = 9
+weenie_class_id = 37257
+shade = 0.003
+
+[[weenie.create_list]]
+destination_type = 9
+weenie_class_id = 37258
+shade = 0.003
+
+[[weenie.create_list]]
+destination_type = 9
+weenie_class_id = 37259
+shade = 0.003
+
+[[weenie.create_list]]
+destination_type = 9
+weenie_class_id = 37234
+shade = 0.003
+
+[[weenie.create_list]]
+destination_type = 9
+weenie_class_id = 37235
+shade = 0.003
+
+[[weenie.create_list]]
+destination_type = 9
+weenie_class_id = 37236
+shade = 0.003
+
+[[weenie.create_list]]
+destination_type = 9
+weenie_class_id = 37237
+shade = 0.003
+
+[[weenie.create_list]]
+destination_type = 9
+weenie_class_id = 37238
+shade = 0.003
+
+[[weenie.create_list]]
+destination_type = 9
+weenie_class_id = 37239
+shade = 0.003
+
+[[weenie.create_list]]
+destination_type = 9
+weenie_class_id = 37240
+shade = 0.003
+
+[[weenie.create_list]]
+destination_type = 9
+weenie_class_id = 37241
+shade = 0.003
+
+[[weenie.create_list]]
+destination_type = 9
+weenie_class_id = 37242
+shade = 0.003
+
+[[weenie.create_list]]
+destination_type = 9
+weenie_class_id = 37243
+shade = 0.003
+
+[[weenie.create_list]]
+destination_type = 9
+weenie_class_id = 37244
+shade = 0.003
+
+[[weenie.create_list]]
+destination_type = 9
+weenie_class_id = 37245
+shade = 0.003
+
+[[weenie.create_list]]
+destination_type = 9
+weenie_class_id = 37246
+shade = 0.003
+
+[[weenie.create_list]]
+destination_type = 9
+weenie_class_id = 37260
+shade = 0.003
+
+[[weenie.create_list]]
+destination_type = 9
+shade = 0.919
+
+[[weenie.emote]]
+category = "Death"
+probability = 0.1
+
+[[weenie.emote.action]]
+type = "Say"
+message = "At last, freed from my cursed existence!"
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.012
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Say"
+message = "We must prepare for the onslaught of the Archmage."

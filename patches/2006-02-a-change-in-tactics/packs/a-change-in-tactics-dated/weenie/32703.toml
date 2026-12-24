@@ -1,0 +1,48 @@
+[[weenie]]
+class = 32703
+class_name = "ace32703-braceletofpassage"
+type = "Generic"
+last_modified = "2021-11-01 00:00:00"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/A_Change_in_Tactics)" }
+
+[weenie.int]
+ItemType = 8
+EncumbranceVal = 25
+ValidLocations = 196608
+ItemUseable = 1
+UiEffects = 1
+Value = 500
+PhysicsState = 1044
+
+[weenie.bool]
+Inscribable = true
+DestroyOnSell = true
+
+[weenie.string]
+Name = "Bracelet of Passage"
+ShortDesc = "A bracelet looted from the corpse of a Viamontian Mage."
+
+[weenie.did]
+Setup = 0x020000FB
+SoundTable = 0x20000014
+PaletteBase = 0x04000BEF
+Icon = 0x060014CE
+PhysicsEffectTable = 0x3400002B
+
+[[weenie.emote]]
+category = "Wield"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "StampQuest"
+extent = 1.0
+message = "BraceletOfPassage"
+
+[[weenie.emote]]
+category = "UnWield"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+extent = 1.0
+message = "BraceletOfPassage"

@@ -1,0 +1,556 @@
+[[weenie]]
+class = 34286
+class_name = "ace34286-sayujijina"
+type = "Creature"
+last_modified = "2022-08-22 03:09:27"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/Remembering_the_Past)" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 31
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+Level = 80
+PhysicsState = 6292504
+RadarBlipColor = 8
+Gender = 2
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+HeritageGroup = 3
+
+[weenie.bool]
+Stuck = true
+AllowGive = true
+IgnoreCollisions = true
+ReportCollisions = true
+GravityStatus = true
+Attackable = false
+ReportCollisionsAsEnvironment = true
+AllowEdgeSlide = true
+
+[weenie.float]
+HeartbeatInterval = 5.0
+HeartbeatTimestamp = 0.0
+HealthRate = 0.16
+StaminaRate = 5.0
+ManaRate = 1.0
+ResetInterval = 300.0
+ArmorModVsSlash = 0.9
+ArmorModVsPierce = 1.0
+ArmorModVsBludgeon = 1.1
+ArmorModVsCold = 0.4
+ArmorModVsFire = 0.4
+ArmorModVsAcid = 1.0
+ArmorModVsElectric = 0.6
+UseRadius = 3.0
+ResistSlash = 1.0
+ResistPierce = 1.0
+ResistBludgeon = 1.0
+ResistFire = 1.0
+ResistCold = 1.0
+ResistAcid = 1.0
+ResistElectric = 1.0
+ResistHealthBoost = 1.0
+ResistStaminaDrain = 1.0
+ResistStaminaBoost = 1.0
+ResistManaDrain = 1.0
+ResistManaBoost = 1.0
+ObviousRadarRange = 10.0
+ResistHealthDrain = 1.0
+
+[weenie.string]
+Name = "Sayuji Jina"
+Template = "Sage"
+
+[weenie.did]
+Setup = 0x0200004E
+MotionTable = 0x09000001
+SoundTable = 0x20000001
+Icon = 0x06001036
+
+[weenie.attribute]
+Strength = { init_level = 110 }
+Endurance = { init_level = 140 }
+Quickness = { init_level = 90 }
+Coordination = { init_level = 90 }
+Focus = { init_level = 200 }
+Self = { init_level = 220 }
+
+[weenie.vital]
+MaxHealth = { current_level = 70 }
+MaxStamina = { current_level = 140 }
+MaxMana = { current_level = 220 }
+
+[weenie.skill]
+MeleeDefense = { sac = 2, init_level = 2 }
+MissileDefense = { sac = 2, init_level = 2 }
+UnarmedCombat = { sac = 2, init_level = 2 }
+
+[weenie.body_part]
+Head = { d_type = 4, bh = 1, hlf = 0.33, hrf = 0.33, hlb = 0.33, hrb = 0.33 }
+Chest = { d_type = 4, bh = 2, hlf = 0.44, mlf = 0.17, hrf = 0.44, mrf = 0.17, hlb = 0.44, mlb = 0.17, hrb = 0.44, mrb = 0.17 }
+Abdomen = { d_type = 4, bh = 3, mlf = 0.17, mrf = 0.17, mlb = 0.17, mrb = 0.17 }
+UpperArm = { d_type = 4, bh = 1, hlf = 0.23, mlf = 0.03, hrf = 0.23, mrf = 0.03, hlb = 0.23, mlb = 0.03, hrb = 0.23, mrb = 0.03 }
+LowerArm = { d_type = 4, bh = 2, mlf = 0.3, mrf = 0.3, mlb = 0.3, mrb = 0.3 }
+Hand = { d_type = 4, d_val = 2, d_var = 0.75, bh = 2, mlf = 0.2, mrf = 0.2, mlb = 0.2, mrb = 0.2 }
+UpperLeg = { d_type = 4, bh = 3, mlf = 0.13, llf = 0.18, mrf = 0.13, lrf = 0.18, mlb = 0.13, llb = 0.18, mrb = 0.13, lrb = 0.18 }
+LowerLeg = { d_type = 4, bh = 3, llf = 0.6, lrf = 0.6, llb = 0.6, lrb = 0.6 }
+Foot = { d_type = 4, d_val = 2, d_var = 0.75, bh = 3, llf = 0.22, lrf = 0.22, llb = 0.22, lrb = 0.22 }
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 5854
+palette = 17
+shade = 0.493
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 87654
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Well done. This confirms some of my fears. I cannot tell you very much now, as I feel that most of what I know will be lost on you."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "But here, I should reward you... I will give you some gems that I think you will find useful... And a book, to help you learn something of the nature of the Tanada clan and their deadly mission."
+
+[[weenie.emote.action]]
+type = "AwardXP"
+order = 3
+extent = 1.0
+amount_64 = 17064801
+hero_xp_64 = 0
+
+[[weenie.emote.action]]
+type = "Give"
+order = 4
+extent = 1.0
+destination_type = 0
+weenie_class_id = 34291
+stack_size = 3
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Give"
+order = 5
+delay = 1.0
+extent = 1.0
+destination_type = 0
+weenie_class_id = 34299
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 6
+extent = 1.0
+message = "TanadaHouseofStormsCompleted"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 7
+extent = 1.0
+message = "TanadaHouseofEarthQuest_Flag"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 8
+extent = 1.0
+message = "TanadaHouseofStormsStarted"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 9
+extent = 1.0
+message = "TanadaHouseofWind_Flag"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 10
+extent = 1.0
+message = "TanadaHouseofBreath_Flag"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 11
+extent = 1.0
+message = "TanadaHouseofStormsMaster_Flag"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 12
+delay = 1.0
+extent = 1.0
+message = "If you do not find these Gems of Balance to be useful, you can return them to me for practical knowledge."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 13
+delay = 1.0
+extent = 1.0
+message = "Sayuji Jina looks at you speculatiely."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 14
+delay = 1.0
+extent = 1.0
+message = "If you would aid me again in dealing with this matter, speak to me again."
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 34291
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "You do not want this? A pity. Very well, I will simply grant you practical knowledge instead..."
+
+[[weenie.emote.action]]
+type = "AwardLevelProportionalXP"
+order = 2
+extent = 1.0
+min_64 = 0
+max_64 = 688267
+display = false
+percent = 0.01
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+order = 1
+extent = 1.0
+message = "Level_80-999"
+min = 80
+max = 999
+stat = 25
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TanadaHouseofEarthCompleted"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Ah yes, I remember your excellent work in the past on this ongoing Tanada investigation. I would ask you to tangle again with those renegade Nanjou Shou-Jen... My colleague Meshenq in Zaikhal had a run-in with some Tanada while he was exploring the southern land bridge. Please go to Zaikhal and see if there is some way you can help him."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+extent = 1.0
+message = "You must wait %tqt to complete this quest again."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TanadaHouseofEarthStarted"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Have you any word from Ookami Kiri?"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TanadaHouseofStormsCompleted"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Please return to me later."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+extent = 1.0
+message = "You must wait %tqt to complete this quest again."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TanadaHouseofStormsStarted"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "I've asked you to journey into the southern mountains and seek out the Tanada training school at 68 S, 45 E. As far as I can tell, you have not proven yourself to any of the shrines, let alone confronted the Enlightened Master, so I have to ask why you are here. Please, go to the Tanada House of Air and take the Enlightened Master's jade medallion. I need to inspect that medallion. It will shed some light on the mysterious arrival of the Nanjou Shou-Jen."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TanadaClanMedallionTurnIn"
+
+[[weenie.emote.action]]
+type = "IncrementQuest"
+extent = 1.0
+message = "TanadaClanMedallionTurnIn"
+amount = 1
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 1
+extent = 1.0
+message = "ReceivedTitleInitiateoftheBlade"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "ReceivedTitleInitiateoftheBlade"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "MedallionReward"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TanadaClanMedallionTurnIn@25"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "TanadaHouseofWaterQuest_Flag"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TanadaHouseofWaterQuest_Flag"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You have brought Kiri-san and I 25 of these medallions now. Your aid in this requires a special reward. Here, allow me to reward you appropriately."
+
+[[weenie.emote.action]]
+type = "AwardLevelProportionalXP"
+order = 1
+extent = 1.0
+min_64 = 0
+max_64 = 1386393
+display = false
+percent = 0.03
+
+[[weenie.emote.action]]
+type = "AddCharacterTitle"
+order = 2
+extent = 1.0
+amount = 488
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 3
+extent = 1.0
+message = "ReceivedTitleInitiateoftheBlade"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 4
+delay = 1.0
+extent = 1.0
+message = "Sayuji Jina grants you the title, \"Initiate of the Blade\"."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 5
+delay = 1.0
+extent = 1.0
+message = "If you find any more of these, please bring them to either Ookami Kiri, or myself. Your assistance in this is greatly appreciated."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "TanadaHouseofEarthQuest_Flag"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "TanadaHouseofEarthCompleted"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "TanadaHouseofEarthCompleted"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "TanadaHouseofEarthStarted"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "TanadaHouseofEarthStarted"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "TanadaHouseofStormsCompleted"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "TanadaHouseofStormsCompleted"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "TanadaHouseofStormsStarted"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "TanadaHouseofStormsStarted"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You may be able to help me... I seek knowledge of the Tanada clan of the Nanjou Shou-Jen. Their appearance in this land could bode great ill, even for the Sho people whom they are supposedly pledged to protect. I would have you seek out their training school in the southern mountains of Osteth."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "If this school is like the schools they maintained on Ispar, you will have to defeat the Master of each school - Storms, Wind, and Breath - and prove your worthiness to three shrines, before being allowed to see the Enlightened Master of the school. The Enlightened Master should be carrying a jade medallion which I would very much like to see. You will have to take it from him by force. If you are up to this dangerous task, the entrance to the Tanada school, which they call the House of Air, is located at 68 S, 45 E."
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 2
+extent = 1.0
+message = "TanadaHouseofStormsStarted"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "ReceivedTitleInitiateoftheBlade"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "TanadaClanMedallionTurnIn@25"
+min = 25
+max = 2147483647
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "TanadaHouseofWaterQuest_Flag"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "MedallionReward"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "TanadaClanMedallionTurnIn@25"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "MedallionReward"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "TanadaClanMedallionTurnIn"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "A medallion from one of the elusive Tanada Clan? This may aid in my research into their appearance in Dereth. I will gladly reward you for any of these that you come across. Here, allow me to reward you for this one."
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 1
+extent = 1.0
+message = "TanadaClanMedallionTurnIn"
+
+[[weenie.emote.action]]
+type = "AwardLevelProportionalXP"
+order = 2
+extent = 1.0
+min_64 = 0
+max_64 = 1386393
+display = false
+percent = 0.03
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "Level_80-999"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "TanadaHouseofEarthQuest_Flag"
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "Level_80-999"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You are not strong enough to help me.  I mean no offense.  I would not want to send you forth to a hopeless task."
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "MedallionReward"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "Thank you for this. I should be able to add this to my research into the Tanada Clan, and hopefully come up with a method to free the Tanada from their corruption. Here, allow me to reward you once again."
+
+[[weenie.emote.action]]
+type = "AwardLevelProportionalXP"
+order = 1
+extent = 1.0
+min_64 = 0
+max_64 = 1386393
+display = false
+percent = 0.03
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "If you find any more of these, please bring them to either Ookami Kiri, or myself. Your assistance in this is greatly appreciated."

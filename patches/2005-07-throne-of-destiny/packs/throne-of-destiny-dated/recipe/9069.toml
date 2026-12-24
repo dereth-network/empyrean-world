@@ -1,0 +1,48 @@
+[[recipe]]
+id = 9069
+success_message = "You apply the ivory."
+fail_message = "You apply the ivory, but in the process you destroy the target."
+last_modified = "2022-07-13 15:31:07"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: with the last class it joins, 30092" }
+
+[[recipe.mod]]
+executes_on_success = true
+
+[[recipe.mod.bool]]
+stat = 99
+enum = 1
+
+[[recipe.mod.int]]
+stat = 114
+enum = 1
+
+[[recipe.mod]]
+executes_on_success = true
+
+[[recipe.mod.iid]]
+index = 3
+stat = 38
+enum = 3
+
+[[recipe.mod.string]]
+index = 3
+stat = 25
+enum = 3
+
+[[recipe.require_iid]]
+stat = 38
+enum = 8
+message = "This target has already been tinkered with ivory!"
+
+[[recipe.require_int]]
+stat = 114
+value = 1
+enum = 5
+message = "The target is not attuned to your soul!"
+
+[[recipe.require_int]]
+index = 1
+stat = 92
+value = 100
+enum = 2
+message = "The material is not complete!"

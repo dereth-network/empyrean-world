@@ -2,7 +2,61 @@
 
 The last monthly patch before the game closed on 2017-01-31. It went live on 2014-05-08.
 
-This layer is to become a checkpoint, pinned to ACE-World-16PY-Patches.
+The checkpoint starts from ACE-World-16PY-Patches v0.9.296. Where recordings of retail from January and February
+2017, or the developers' own notes, show something else, this world has that instead. A wiki page alone, or a guess of
+ours, doesn't change it: ACE's row stays. The checkpoint keys and the source release stay unchanged.
+
+What the recordings change, in the pack `may-patch-recorded` and by the `keep` lines of `drift.toml`:
+
+- **People, creatures and things ACE's data lacks:** 110, among them the Arcanum Quota Officers, the Tactical Officers,
+  the Shards of Mana, three Seeds, the Dark Isle's trophies and the anniversary shirts players still had. The Thralled
+  Burun's camps stand around their temple, and 53 other spawns are the kind that was seen there.
+- **The temples:** the Servants give a Token of Modification and the Wardens of Forgetfulness and of Attributes take it.
+  The Wardens of Enlightenment give a gem for a use.
+- **Class numbers:** 18 things had a number of ACE's own, such as 87365 for the Large Monouga Rib, which is 35753. They
+  have the recorded number, and so does everything that names them. A character who comes from an earlier
+  month, or from a world of ACE's data, and holds one under ACE's number gets it under the recorded one. A character
+  who has already played in May 2014 keeps what it holds.
+- **The Tactical Arena:** the three Tactical Defense spells lead to the one landblock where players arrived.
+- **Two more ways in:** Crossing the Threshold of Darkness and the descent into the Mhoire catacombs lead where players
+  arrived, not to Fort Tununska.
+- **Nine generators** in 0194, 01E4, 01EF and 665E stand in the room the things recorded beside them were in.
+
+What ACE's data has and a page alone says otherwise stays ACE's: its Night Club, the guards of the Tanada House of Water,
+the Shadowfire weapons' old recipes, Sarkin Killcrane's answer to a Shadow Shard, the prince's medals' chest, the Pumpkin
+Buffer's candies and three of the Dark Isle's trophies.
+
+The Night Club keeps the April 2011 corrections to three doors and three linked spawns. Their rooms are inferred from
+the floor plan. The east door by the lower stairs also has an inferred position and facing.
+
+What characters pay for quests and hand-ins stays as January 2011 raised it. ACE's data still has the older amounts for
+480 rewards of 58 characters. Sessions recorded in January 2017 show 51 kinds of these payments, 150 in all, and each one is the raised
+amount: 7,500 for an Olthoi Claw where ACE pays 5,000, and 1,000 for a Drudge Charm where it pays 500. A player's own
+bonus, up to 8% in those sessions, is taken into account. 159 other hand-ins pay exactly what ACE's data says in the
+same sessions, so no event raised everything. The pack `may-patch-dated` sets 52 of the characters, and `drift.toml` keeps
+five. The Black Hill Trophy Smith has January 2011's list, which ACE's data doesn't restate.
+
+- **Seen:** 43 rewards at the character that gives them, and 25 more at one of several characters of the same name.
+- **Inferred:** 235 from [the patch's own lists](https://wiki.dereth.network/wiki/Learning_From_Experience/Trophy_XP_Updates),
+  and 23 from the same hand-in to another character of the name.
+- **From the rewards' own pages:** 34, such as Elysa's Favor, Morgluuk's Flesh and the Island Armoredillo Spine. Sessions show five more
+  kinds here: the Drudge Charm Quest, a Note of Congratulation, Elysa's Favor, the Drudge Charm and Morgluuk's Flesh.
+- **From the tables of old and new amounts on the collectors' talk pages, and the towns' counterparts:** 120, most at Black Hill and
+  Candeth Keep. Sessions show five of Pagrok's; the rest of those two towns' are inferred.
+- **Not raised:** the [Floating City Quest](https://wiki.dereth.network/wiki/Floating_City_Quest) pays 100,000,000 in every month since
+  January 2010. Its page says 115,000,000 since January 2011, but a session of January 2017 shows Lord Aleval pay 100,000,000.
+- **On no list of the patch's:** 65 rewards. The sessions show the hand-in raised, and its month is taken from the listed ones.
+
+The same pack sets what other hand-ins paid that ACE's data has differently:
+
+- **A share of the level:** Behdo Yii's three low pincers and Brighteyes' eight low tusks pay all of the character's level up to a
+  most, and so do three of Fanzen San's tomes. ACE's data has the most as a flat amount. 18 sessions' payments at levels 10 to
+  30 are the level's whole experience, and the developers' list of January 2010 says so. The Worker Pincer, the
+  Tusker Guard Tusk and the tomes rest on the pages alone. Omarah pays 30% of the level up to level 200.
+- **Another amount:** the Devastator Tusk, Aerfalle's Embossed Token, the Green Phyntos Wasp Wing, one Collector's Olthoi
+  Slasher Carapace and the Alloy Tool, as the sessions show. The Undead Mechanic's 19 other parts are inferred from the quest's page.
+
+Each row's `prov` names what was seen and what is inferred for its character.
 
 This layer is the game at the shutdown on 2017-01-31: the May 2014 content and the two hotfixes after it.
 No content patch shipped after May 2014.

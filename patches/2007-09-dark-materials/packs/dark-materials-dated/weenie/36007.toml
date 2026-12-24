@@ -1,0 +1,73 @@
+[[weenie]]
+class = 36007
+class_name = "ace36007-statueofbaelzharonthehopeslayer"
+type = "Creature"
+last_modified = "2022-03-31 06:02:40"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "by id: class id between classes named in 2007-09-dark-materials" }
+
+[weenie.int]
+ItemType = 16
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+PhysicsState = 6292504
+RadarBlipColor = 3
+
+[weenie.bool]
+Stuck = true
+AllowGive = true
+Attackable = false
+AiImmobile = true
+DontTurnOrMoveWhenGiving = true
+NpcLooksLikeObject = true
+
+[weenie.float]
+UseRadius = 3.0
+
+[weenie.string]
+Name = "Statue of Bael'Zharon, the Hopeslayer"
+LongDesc = "A shadowy statue of the Hopeslayer.  Near the base of the statue is what appears to be an oddly shaped keyhole."
+
+[weenie.did]
+Setup = 0x0200166A
+MotionTable = 0x090000CB
+SoundTable = 0x20000069
+Icon = 0x060065A3
+PhysicsEffectTable = 0x34000089
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 35994
+
+[[weenie.emote.action]]
+type = "StampQuest"
+extent = 1.0
+message = "ProdigalShadowFlag"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+extent = 1.0
+message = "As you fit the lump into the keyhole, you feel a bone-numbing chill pass through your very soul. A pulling sensation forms in the core of your being, but before it becomes unbearable, you see the \"key\" shrivel and die. Almost immediately thereafter, the chill fades and then you feel a familiar pulling sensation."
+
+[[weenie.emote.action]]
+type = "TeleportTarget"
+order = 2
+extent = 1.0
+obj_cell_id = 0x00E6040B
+origin_x = 130.0
+origin_y = -100.0
+origin_z = 0.005
+angles_w = 1.0
+angles_x = 0.0
+angles_y = 0.0
+angles_z = 0.0
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "InflictVitaePenalty"
+extent = 1.0

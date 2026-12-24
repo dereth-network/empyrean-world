@@ -1,0 +1,62 @@
+[[weenie]]
+class = 11493
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: changed in place; its own page says it changed at this patch and its page gives this number from this patch" }
+
+[weenie.attribute]
+Coordination = { init_level = 160 }
+Endurance = { init_level = 140 }
+Focus = { init_level = 120 }
+Quickness = { init_level = 160 }
+Self = { init_level = 120 }
+Strength = { init_level = 160 }
+
+[weenie.bool]
+Attackable = true
+GravityStatus = true
+
+[weenie.int]
+InitGeneratedObjects = 0
+Level = 100
+MaxGeneratedObjects = 1
+XpOverride = 80000
+
+[weenie.vital]
+MaxHealth = { init_level = 340, current_level = 410 }
+MaxMana = { init_level = 100, current_level = 220 }
+MaxStamina = { init_level = 400, current_level = 540 }
+
+[[weenie.emote]]
+category = "Death"
+probability = 0.6
+
+[[weenie.emote.action]]
+type = "LocalBroadcast"
+extent = 1.0
+message = "The liver of the carenzi falls out with a sickening squish."
+
+[[weenie.emote.action]]
+type = "Generate"
+order = 1
+extent = 1.0
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.025
+style = 0x8000003C
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000051
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.025
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000051

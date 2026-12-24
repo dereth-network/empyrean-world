@@ -1,0 +1,112 @@
+[[weenie]]
+class = 48765
+class_name = "ace48765-guardianwisp"
+type = "Creature"
+last_modified = "2022-12-04 19:04:52"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/Balance_of_Power)" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 20
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 1
+Level = 240
+CombatMode = 2
+TargetingTactic = 9
+PhysicsState = 4195336
+ShowableOnRadar = 2
+XpOverride = 2200000
+
+[weenie.bool]
+Stuck = true
+AiUsesMana = true
+IgnoreCollisions = false
+ReportCollisions = true
+Ethereal = false
+GravityStatus = true
+Attackable = true
+NeverFailCasting = true
+TreasureCorpse = true
+
+[weenie.float]
+HeartbeatInterval = 5.0
+HeartbeatTimestamp = 0.0
+HealthRate = 3.0
+StaminaRate = 5.0
+ManaRate = 5.0
+ArmorModVsSlash = 0.8
+ArmorModVsPierce = 0.86
+ArmorModVsBludgeon = 0.95
+ArmorModVsCold = 0.95
+ArmorModVsFire = 0.98
+ArmorModVsAcid = 0.94
+ArmorModVsElectric = 0.95
+VisualAwarenessRange = 30.0
+PowerupTime = 1.0
+ChargeSpeed = 1.0
+DefaultScale = 1.3
+ResistSlash = 0.84
+ResistPierce = 0.8
+ResistBludgeon = 0.57
+ResistFire = 0.1
+ResistCold = 0.57
+ResistAcid = 0.65
+ResistElectric = 0.67
+ResistHealthBoost = 1.0
+ResistStaminaDrain = 0.0
+ResistStaminaBoost = 1.0
+ResistManaDrain = 0.0
+ResistManaBoost = 1.0
+AiUseMagicDelay = 3.0
+ObviousRadarRange = 10.0
+AiAcquireHealth = 2.0
+ResistHealthDrain = 0.0
+
+[weenie.string]
+Name = "Guardian Wisp"
+
+[weenie.did]
+Setup = 0x020009F3
+MotionTable = 0x0900008F
+SoundTable = 0x20000049
+CombatTable = 0x30000000
+Icon = 0x06001F64
+DeathTreasureType = 0x000003E8
+
+[weenie.attribute]
+Strength = { init_level = 400 }
+Endurance = { init_level = 500 }
+Quickness = { init_level = 500 }
+Coordination = { init_level = 350 }
+Focus = { init_level = 490 }
+Self = { init_level = 490 }
+
+[weenie.vital]
+MaxHealth = { init_level = 4200, current_level = 4450 }
+MaxStamina = { init_level = 5000, current_level = 5500 }
+MaxMana = { init_level = 4000, current_level = 4490 }
+
+[weenie.skill]
+MeleeDefense = { sac = 3, init_level = 385 }
+MissileDefense = { sac = 3, init_level = 285 }
+MagicDefense = { sac = 3, init_level = 255 }
+Deception = { sac = 2, init_level = 100 }
+Run = { sac = 2, init_level = 600 }
+CreatureEnchantment = { sac = 3, init_level = 345 }
+LifeMagic = { sac = 3, init_level = 345 }
+WarMagic = { sac = 3, init_level = 345 }
+LightWeapons = { sac = 3, init_level = 350 }
+
+[weenie.body_part]
+Head = { d_type = 32, d_val = 150, d_var = 0.5, base_armor = 350, armor_vs_slash = 280, armor_vs_pierce = 301, armor_vs_bludgeon = 333, armor_vs_cold = 333, armor_vs_fire = 343, armor_vs_acid = 329, armor_vs_electric = 333, bh = 1, hlf = 0.2, mlf = 0.2, llf = 0.2, hrf = 0.2, mrf = 0.2, lrf = 0.2, hlb = 0.2, mlb = 0.2, llb = 0.2, hrb = 0.2, mrb = 0.2, lrb = 0.2 }
+Torso = { d_type = 32, base_armor = 350, armor_vs_slash = 280, armor_vs_pierce = 301, armor_vs_bludgeon = 333, armor_vs_cold = 333, armor_vs_fire = 343, armor_vs_acid = 329, armor_vs_electric = 333, bh = 2, hlf = 0.4, mlf = 0.4, llf = 0.4, hrf = 0.4, mrf = 0.4, lrf = 0.4, hlb = 0.4, mlb = 0.4, llb = 0.4, hrb = 0.4, mrb = 0.4, lrb = 0.4 }
+Tail = { d_type = 32, d_val = 150, d_var = 0.75, base_armor = 350, armor_vs_slash = 280, armor_vs_pierce = 301, armor_vs_bludgeon = 333, armor_vs_cold = 333, armor_vs_fire = 343, armor_vs_acid = 329, armor_vs_electric = 333, bh = 2, hlf = 0.2, mlf = 0.2, llf = 0.2, hrf = 0.2, mrf = 0.2, lrf = 0.2, hlb = 0.2, mlb = 0.2, llb = 0.2, hrb = 0.2, mrb = 0.2, lrb = 0.2 }
+Wings = { d_type = 32, base_armor = 350, armor_vs_slash = 280, armor_vs_pierce = 301, armor_vs_bludgeon = 333, armor_vs_cold = 333, armor_vs_fire = 343, armor_vs_acid = 329, armor_vs_electric = 333, bh = 2, hlf = 0.2, mlf = 0.2, llf = 0.2, hrf = 0.2, mrf = 0.2, lrf = 0.2, hlb = 0.2, mlb = 0.2, llb = 0.2, hrb = 0.2, mrb = 0.2, lrb = 0.2 }
+
+[weenie.spell_book]
+1161 = 2.0
+2127 = 2.067
+2128 = 2.3
+2129 = 2.067
+2745 = 2.3

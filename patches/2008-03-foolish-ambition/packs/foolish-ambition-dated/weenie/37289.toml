@@ -1,0 +1,479 @@
+[[weenie]]
+class = 37289
+class_name = "ace37289-jester"
+type = "Creature"
+last_modified = "2022-12-04 19:04:52"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/Foolish_Ambition)" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 51
+PaletteTemplate = 39
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+Level = 999
+ResistItemAppraisal = 9999
+PhysicsState = 6292504
+RadarBlipColor = 8
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+Lifespan = 60
+
+[weenie.bool]
+Stuck = true
+AllowGive = true
+Attackable = false
+
+[weenie.float]
+HeartbeatInterval = 3.0
+HeartbeatTimestamp = 0.0
+Shade = 0.5
+DefaultScale = 1.3
+UseRadius = 3.0
+
+[weenie.string]
+Name = "Jester"
+
+[weenie.did]
+Setup = 0x020017D6
+MotionTable = 0x090001E6
+SoundTable = 0x200000CD
+PaletteBase = 0x0400007E
+ClothingBase = 0x10000729
+Icon = 0x06003447
+PhysicsEffectTable = 0x340000AB
+
+[weenie.attribute]
+Strength = { init_level = 250 }
+Endurance = { init_level = 400 }
+Quickness = { init_level = 300 }
+Coordination = { init_level = 330 }
+Focus = { init_level = 370 }
+Self = { init_level = 450 }
+
+[weenie.vital]
+MaxHealth = { init_level = 200050, current_level = 200250 }
+MaxStamina = { init_level = 4600, current_level = 5000 }
+MaxMana = { init_level = 4550, current_level = 5000 }
+
+[weenie.skill]
+MeleeDefense = { sac = 3, init_level = 390, last_used_time = 1456.42746068635 }
+MissileDefense = { sac = 3, init_level = 490, last_used_time = 1456.42746068635 }
+UnarmedCombat = { sac = 3, init_level = 370, last_used_time = 1456.42746068635 }
+MagicDefense = { sac = 3, init_level = 260, last_used_time = 1456.42746068635 }
+Deception = { sac = 3, init_level = 999, last_used_time = 1456.42746068635 }
+Run = { sac = 3, init_level = 40, last_used_time = 1456.42746068635 }
+LifeMagic = { sac = 3, init_level = 200, last_used_time = 1456.42746068635 }
+WarMagic = { sac = 3, init_level = 200, last_used_time = 1456.42746068635 }
+
+[weenie.body_part]
+Head = { d_type = 4, d_val = 80, d_var = 0.3, base_armor = 260, armor_vs_slash = 260, armor_vs_pierce = 260, armor_vs_bludgeon = 260, armor_vs_cold = 260, armor_vs_fire = 260, armor_vs_acid = 260, armor_vs_electric = 260, bh = 1, hlf = 0.2, mlf = 0.2, llf = 0.2, hrf = 0.2, mrf = 0.2, lrf = 0.2, hlb = 0.2, mlb = 0.2, llb = 0.2, hrb = 0.2, mrb = 0.2, lrb = 0.2 }
+Abdomen = { d_type = 4, base_armor = 260, armor_vs_slash = 260, armor_vs_pierce = 260, armor_vs_bludgeon = 260, armor_vs_cold = 260, armor_vs_fire = 260, armor_vs_acid = 260, armor_vs_electric = 260, bh = 3, hlf = 0.2, mlf = 0.2, llf = 0.2, hrf = 0.2, mrf = 0.2, lrf = 0.2, hlb = 0.2, mlb = 0.2, llb = 0.2, hrb = 0.2, mrb = 0.2, lrb = 0.2 }
+UpperLeg = { d_type = 4, base_armor = 260, armor_vs_slash = 260, armor_vs_pierce = 260, armor_vs_bludgeon = 260, armor_vs_cold = 260, armor_vs_fire = 260, armor_vs_acid = 260, armor_vs_electric = 260, bh = 3, hlf = 0.2, mlf = 0.2, llf = 0.2, hrf = 0.2, mrf = 0.2, lrf = 0.2, hlb = 0.2, mlb = 0.2, llb = 0.2, hrb = 0.2, mrb = 0.2, lrb = 0.2 }
+Torso = { d_type = 4, base_armor = 260, armor_vs_slash = 260, armor_vs_pierce = 260, armor_vs_bludgeon = 260, armor_vs_cold = 260, armor_vs_fire = 260, armor_vs_acid = 260, armor_vs_electric = 260, bh = 2, hlf = 0.4, mlf = 0.4, llf = 0.4, hrf = 0.4, mrf = 0.4, lrf = 0.4, hlb = 0.4, mlb = 0.4, llb = 0.4, hrb = 0.4, mrb = 0.4, lrb = 0.4 }
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.041
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Say"
+message = "Ooo, what's over there?"
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.032
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Say"
+message = "Haha!"
+
+[[weenie.emote]]
+category = "Use"
+probability = 0.08
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "It's coming. He opened the way and it can see us. Hide! Hide!"
+
+[[weenie.emote]]
+category = "Use"
+probability = 0.16
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "It doesn't really sleep. That's just how we think of it's long silences."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "They all plan down there in the dark you know. He plans to extend his reach to the surface, to corrupt everything within his reach, lalala."
+
+[[weenie.emote]]
+category = "Use"
+probability = 0.24
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "I'm sorry. I'm so sorry! If I had known. But I can't close my eyes anymore unless I see it and I can't sleep lest it take me over. I'm sorry..."
+
+[[weenie.emote]]
+category = "Use"
+probability = 0.32
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "I'm just a fool after all. I'm here to dance, joke and sing. I'm here to distract you from what's re*grk"
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 2
+extent = 1.0
+motion = 0x13000080
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 3
+delay = 1.0
+extent = 1.0
+message = "The Jester clutches his mouth and begins to laugh uncontrollably."
+
+[[weenie.emote]]
+category = "Use"
+probability = 0.4
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "I've decided to follow the spirits of my people. Some day I will figure a way to break this cursed life in which I am imprisoned. Then I will join my love Laylana in the next world."
+
+[[weenie.emote]]
+category = "Use"
+probability = 0.48
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "The Blighted Dreamer\" they call Him... It. If It dreams its dreams forge our nightmares."
+
+[[weenie.emote]]
+category = "Use"
+probability = 0.56
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "H is for the way It hates all that's bright and warm."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "O is for the sound you make when first you see Its form."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+delay = 1.0
+extent = 1.0
+message = "R is for the lesser man who dies upon first sight."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 4
+delay = 1.0
+extent = 1.0
+message = "R again for greater men who fight its evil blight."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 5
+delay = 1.0
+extent = 1.0
+message = "O is for the order foul who follow It for power."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 6
+delay = 1.0
+extent = 1.0
+message = "R we see is lastly me who tolls the final hour."
+
+[[weenie.emote]]
+category = "Use"
+probability = 0.64
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "It's a very special time. It's not often the puppet gets to meet the puppeteer."
+
+[[weenie.emote]]
+category = "Use"
+probability = 0.72
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "That which rips and tears and eats is coming for the tasty meats. They run and scream and squish and crunch. Good times! The thing can't wait for lunch."
+
+[[weenie.emote]]
+category = "Use"
+probability = 0.8
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "Listen up! You will all die when I sing the final song. I have to practice because they make me and I'm going to give a concert while it eats. It likes dinner music apparently."
+
+[[weenie.emote]]
+category = "Use"
+probability = 0.88
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "I lost my marbles yesterday... I'm always losing them."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "If you happen upon my marbles could you please return them to me?"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+delay = 1.0
+extent = 1.0
+message = "I don't think I was very far from here."
+
+[[weenie.emote]]
+category = "Use"
+probability = 0.96
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "Hey there little person. Have you seen my cards around? I had two decks, but I can't seem to find them. I probably put them down somewhere when I was talking to the lalas."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "It's too bad, I think much more clearly when I can focus on something like my cards or puzzles and games and..."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+delay = 1.0
+extent = 1.0
+message = "Hey there little person! Gosh you people are everywhere. I was just talking to one of you."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 4
+delay = 1.0
+extent = 1.0
+message = "If you find a whole deck of cards can you bring it back for me? I promise I won't turn you into a frathock if you do. I might turn you into something else funny though. I can't swear I won't, but definitely not a frathock, which is a big deal since they are my favorite."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 5
+delay = 1.0
+extent = 1.0
+message = "Okay bye now."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "jestermarbleturnin"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You already have access to the armory if you feel like bugging the Smith. He used to love practical jokes! Or was that me? Anyway he's loads of fun!"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 0.5
+extent = 1.0
+message = "I summoned a portal to the armory in one of the crypts here in the Graveyard. I'm sure you can find it."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "jestermarbleturnin"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Hey! You found my marbles!"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+delay = 0.5
+extent = 1.0
+message = "The Jester holds the sack of marbles lovingly."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 0.5
+extent = 1.0
+message = "I missed you guys."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 3
+delay = 0.5
+extent = 1.0
+message = "The Jester looks up at you and quickly stashes his marbles away. He then points down at the ground in front of you. As soon as you look at the place he is pointing to he smacks you in the head with a stamp reading \"Marble Wrangler.\""
+
+[[weenie.emote.action]]
+type = "AddCharacterTitle"
+order = 4
+extent = 1.0
+amount = 580
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 5
+delay = 0.5
+extent = 1.0
+message = "First you help me escape from that horrible prison. And now you found my marbles! You're trying to get on my good side aren't you?"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 6
+delay = 0.5
+extent = 1.0
+message = "Perhaps you have time for a little test? I promise it won't hurt."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 7
+delay = 0.5
+extent = 1.0
+message = "Of course excruciating pain or death aren't really something I understand to well anymore... I'm sure it will be fine."
+
+[[weenie.emote.action]]
+type = "CastSpellInstant"
+order = 8
+extent = 1.0
+spell_id = 157
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 9
+delay = 0.5
+extent = 1.0
+message = "Somewhere through that portal you will find ten markers I've placed around. Simply touch every marker and return the final marker to me to complete the test."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 10
+delay = 0.5
+extent = 1.0
+message = "I'm sure a job well done will be payment enough, but perhaps you might find something of value in the armory. And I may tell you a secret if you like."
+
+[[weenie.emote.action]]
+type = "SetQuestCompletions"
+order = 11
+extent = 1.0
+message = "found9jestermarkers"
+amount = 0
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 12
+extent = 1.0
+message = "jestermarbleturnin"

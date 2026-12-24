@@ -1,0 +1,200 @@
+[[weenie]]
+class = 38921
+prov = { from = "source", source = "retail captures", revision = "2017", note = "the key opens all the chests from this patch, and he says so, in the words seen in January and February 2017: https://wiki.dereth.network/wiki/Arcanum_Quota_Officer" }
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 38459
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+order = 1
+extent = 1.0
+message = "ArcanumQuotaTrade"
+stat = 25
+min = 150
+max = 999
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Welcome to the Mana Forge! I am the Arcanum Quota Officer for this Mana Forge."
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+order = 2
+extent = 1.0
+message = "ArcanumQuotaTalk"
+stat = 25
+min = 150
+max = 999
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "ArcanumQuotaTalk"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "The Mana Forge has a quota for Pristine Mana Shards before the forges are working at maximum capacity. I am authorized to offer a better rate for the keys to our various Mana Forge Chests to accomplished adventurers such as yourself until our quota is filled."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "To fill that quota, I am prepared to offer you a rate of 10 shards for each key up to 5 times each week. Once I have filled my quota and the forges are working at maximum capacity you will need to talk to the other Mana-smiths to turn in shards for the remainder of the week."
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "ArcanumQuotaTalk"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "I have a very busy schedule. I am sure one of our Mana-smiths will be able to answer your questions."
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "ArcanumQuotaTrade"
+
+[[weenie.emote.action]]
+type = "InqOwnsItems"
+extent = 1.0
+message = "OwnsItem-38459"
+destination_type = 0
+weenie_class_id = 38459
+stack_size = 10
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "ArcanumQuotaTrade"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "I have a very busy schedule. I am sure one of our Mana-smiths will be able to answer your questions."
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "OwnsItem-38459"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "ArcanumQuotaOfficerWeek"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "ArcanumQuotaOfficerWeek"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "ArcanumQuotaOfficerKeys"
+min = 1
+max = 4
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "ArcanumQuotaOfficerWeek"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+extent = 1.0
+message = "ArcanumQuotaOfficerKeys"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 1
+extent = 1.0
+message = "ArcanumQuotaOfficerWeek"
+
+[[weenie.emote.action]]
+type = "TakeItems"
+order = 2
+extent = 1.0
+destination_type = 0
+weenie_class_id = 38459
+stack_size = 10
+
+[[weenie.emote.action]]
+type = "Give"
+order = 3
+extent = 1.0
+destination_type = 0
+weenie_class_id = 38456
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 4
+extent = 1.0
+message = "ArcanumQuotaOfficerKeys"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "ArcanumQuotaOfficerKeys"
+
+[[weenie.emote.action]]
+type = "TakeItems"
+extent = 1.0
+destination_type = 0
+weenie_class_id = 38459
+stack_size = 10
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 38456
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 2
+extent = 1.0
+message = "ArcanumQuotaOfficerKeys"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "ArcanumQuotaOfficerKeys"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "To fill that quota, I am prepared to offer you a rate of 10 shards for each key up to 5 times each week. Once I have filled my quota and the forges are working at maximum capacity you will need to talk to the other Mana-smiths to turn in shards for the remainder of the week."

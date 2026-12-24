@@ -1,0 +1,125 @@
+[[weenie]]
+class = 30995
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "Exploration Society academy, reconstructed from the later world. https://asheron.info/wiki/index.php/Training_Academy_Quest" }
+remove_fields = ["int.XpOverride", "string.HeritageGroup", "string.Sex"]
+
+[weenie.int]
+Gender = 1
+HeritageGroup = 1
+
+[weenie.string]
+Name = "Academy Foreman"
+Template = "Exploration Society Agent"
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 12309
+palette = 4
+shade = 0.0179
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 12310
+palette = 4
+shade = 0.0179
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.045
+style = 2147483709
+substyle = 1090519043
+
+[[weenie.emote.action]]
+type = "Say"
+message = "Shoo, fly!"
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.095
+style = 2147483709
+substyle = 1090519043
+
+[[weenie.emote.action]]
+type = "Say"
+message = "Double-click on me to hear what I have to say."
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 13089
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 1090519043
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "Thank you! You are certainly doing your part to ensure that this Academy will thrive. Let me reward you with experience."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+delay = 1.0
+extent = 1.0
+message = "You should go visit the Academy Blacksmith now; The Thrungum have been stealing from him, and I'm sure he could use your help. Good luck with the rest of the Academy!"
+
+[[weenie.emote.action]]
+type = "AwardNoShareXP"
+order = 4
+extent = 1.0
+amount_64 = 2000
+hero_xp_64 = 0
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 5
+extent = 1.0
+message = "WaspWingDone"
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 1090519043
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 2
+extent = 1.0
+message = "WaspWingDone"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "WaspWingDone"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You should go visit the Academy Blacksmith now; The Thrungum have been stealing from him, and I'm sure he could use your help. Good luck with the rest of the Academy!"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "WaspWingDone"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Help has arrived at last! Quickly, Carpenter Wasps have infested my woodpile! There are so many of them; could you help me clear out a few? They are here through this door beside me. If you bring me one of their wings to prove that you have taken some of them out, I will surely reward you."

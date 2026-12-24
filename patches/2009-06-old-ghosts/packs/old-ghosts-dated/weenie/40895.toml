@@ -1,0 +1,75 @@
+[[weenie]]
+class = 40895
+class_name = "ace40895-carolynworon"
+type = "Creature"
+last_modified = "2023-03-23 00:00:00"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/Old_Ghosts)" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 31
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+Level = 100
+PhysicsState = 6292504
+RadarBlipColor = 8
+Gender = 2
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+HeritageGroup = 1
+
+[weenie.bool]
+Stuck = true
+Attackable = false
+
+[weenie.float]
+UseRadius = 3.0
+
+[weenie.string]
+Name = "Carolyn Woron"
+
+[weenie.did]
+Setup = 0x0200004E
+MotionTable = 0x09000001
+SoundTable = 0x20000002
+PaletteBase = 0x0400007E
+Icon = 0x06001036
+EyesTexture = 0x05001068
+NoseTexture = 0x0500108D
+MouthTexture = 0x0500109A
+EyesPalette = 0x040004B0
+SkinPalette = 0x040002B8
+
+[weenie.attribute]
+Strength = { init_level = 150 }
+Endurance = { init_level = 120 }
+Quickness = { init_level = 160 }
+Coordination = { init_level = 210 }
+Focus = { init_level = 120 }
+Self = { init_level = 70 }
+
+[weenie.vital]
+MaxHealth = { init_level = 140, current_level = 200 }
+MaxStamina = { init_level = 215, current_level = 335 }
+MaxMana = { init_level = 160, current_level = 230 }
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 8371
+stack_size = 1
+palette = 14
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "We are so grateful for all the support our family has received. Unfortunatly I am betting we haven't seen the last of that evil man."

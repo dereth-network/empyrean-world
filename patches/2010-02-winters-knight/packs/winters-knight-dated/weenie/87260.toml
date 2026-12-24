@@ -1,0 +1,316 @@
+[[weenie]]
+class = 87260
+class_name = "ace87260-ordasmyr"
+type = "Creature"
+last_modified = "2022-08-22 03:09:27"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/Winter's_Knight)" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 99
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+Level = 275
+PhysicsState = 6292504
+RadarBlipColor = 8
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+Lifespan = 480
+
+[weenie.bool]
+Stuck = true
+Ethereal = true
+Attackable = false
+SuppressGenerateEffect = true
+
+[weenie.float]
+DefaultScale = 1.8
+UseRadius = 3.0
+
+[weenie.string]
+Name = "Ordas Myr"
+Template = "Silverscout"
+
+[weenie.did]
+Setup = 0x02001950
+MotionTable = 0x090001FE
+Icon = 0x06002B2E
+
+[weenie.attribute]
+Strength = { init_level = 250 }
+Endurance = { init_level = 300 }
+Quickness = { init_level = 350 }
+Coordination = { init_level = 400 }
+Focus = { init_level = 250 }
+Self = { init_level = 250 }
+
+[weenie.vital]
+MaxHealth = { init_level = 850, current_level = 1000 }
+MaxStamina = { init_level = 700, current_level = 1000 }
+MaxMana = { init_level = 450, current_level = 700 }
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 1
+extent = 1.0
+message = "gearxbowwait"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "gearxbowwait"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "As the ice froze around me I found myself thinking I would never be free again."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "Thank you for freeing me from this icy prison."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "gearxbowwait"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Please, tell me, when is it? I was frozen, solid."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 0.5
+extent = 1.0
+message = "Many years ago I lost track of time. We Gearknights normally keep perfect time."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 0.5
+extent = 1.0
+message = "The intense cold must have effected me."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+delay = 0.5
+extent = 1.0
+message = "I must thank you for freeing me from the ice."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 4
+delay = 0.5
+extent = 1.0
+message = "Accept this crossbow, they are granted to our bravest warriors."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 5
+extent = 1.0
+destination_type = 0
+weenie_class_id = 39984
+stack_size = 10
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "AwardNoShareXP"
+order = 6
+extent = 1.0
+amount_64 = 150000000
+hero_xp_64 = 0
+
+[[weenie.emote.action]]
+type = "AwardLuminance"
+order = 7
+extent = 1.0
+amount_64 = 15000
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 8
+extent = 1.0
+message = "gearxbowwait"
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 9
+extent = 1.0
+message = "Rewards"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.1
+quest = "Rewards"
+
+[[weenie.emote.action]]
+type = "Give"
+delay = 0.5
+extent = 1.0
+destination_type = 0
+weenie_class_id = 42301
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.2
+quest = "Rewards"
+
+[[weenie.emote.action]]
+type = "Give"
+delay = 0.5
+extent = 1.0
+destination_type = 0
+weenie_class_id = 42302
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.3
+quest = "Rewards"
+
+[[weenie.emote.action]]
+type = "Give"
+delay = 0.5
+extent = 1.0
+destination_type = 0
+weenie_class_id = 42303
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.4
+quest = "Rewards"
+
+[[weenie.emote.action]]
+type = "Give"
+delay = 0.5
+extent = 1.0
+destination_type = 0
+weenie_class_id = 42304
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.5
+quest = "Rewards"
+
+[[weenie.emote.action]]
+type = "Give"
+delay = 0.5
+extent = 1.0
+destination_type = 0
+weenie_class_id = 42305
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.6
+quest = "Rewards"
+
+[[weenie.emote.action]]
+type = "Give"
+delay = 0.5
+extent = 1.0
+destination_type = 0
+weenie_class_id = 42306
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.7
+quest = "Rewards"
+
+[[weenie.emote.action]]
+type = "Give"
+delay = 0.5
+extent = 1.0
+destination_type = 0
+weenie_class_id = 42307
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.8
+quest = "Rewards"
+
+[[weenie.emote.action]]
+type = "Give"
+delay = 0.5
+extent = 1.0
+destination_type = 0
+weenie_class_id = 42308
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.9
+quest = "Rewards"
+
+[[weenie.emote.action]]
+type = "Give"
+delay = 0.5
+extent = 1.0
+destination_type = 0
+weenie_class_id = 42309
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.99
+quest = "Rewards"
+
+[[weenie.emote.action]]
+type = "Give"
+delay = 0.5
+extent = 1.0
+destination_type = 0
+weenie_class_id = 42310
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false

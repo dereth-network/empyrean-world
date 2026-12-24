@@ -1,6 +1,6 @@
 [[weenie]]
 class = 8654
-prov = { from = "source", source = "ACE-World-16PY", revision = "v0.8.8", note = "emote as the classes they name come: named in the notes of 2000-12-the-child-of-daralet (listed as new)" }
+prov = { from = "source", source = "ACE-World-16PY", revision = "v0.8.8", note = "emote as the classes they name come: named in the notes of 2000-12-the-child-of-daralet (listed as new); takes what a leather crafter takes, the older gromnie hides too, until their newer versions of August 2004 (https://wiki.dereth.network/wiki/Gillian_the_Poacher, https://wiki.dereth.network/wiki/Leather_Crafter); inferred: until January 2003 its trophies give what a list archived on 2003-01-12 has (http://web.archive.org/web/20030112212636/http://www.thejackcat.com/AC/Shopping/Crafts/Crafters.htm); gives the Dark Heart for the Glowing Wisp Heart until May 2003 (https://wiki.dereth.network/wiki/Dark_Heart)" }
 
 [[weenie.emote]]
 category = "Refuse"
@@ -46,7 +46,7 @@ type = "Motion"
 order = 1
 delay = 1.0
 extent = 1.0
-motion = 0x13000091
+motion = 318767249
 
 [[weenie.emote.action]]
 type = "Tell"
@@ -106,7 +106,7 @@ type = "Motion"
 order = 3
 delay = 1.0
 extent = 1.0
-motion = 0x1300007E
+motion = 318767230
 
 [[weenie.emote.action]]
 type = "Tell"
@@ -145,7 +145,7 @@ type = "Motion"
 order = 3
 delay = 1.0
 extent = 1.0
-motion = 0x1300007E
+motion = 318767230
 
 [[weenie.emote.action]]
 type = "Tell"
@@ -184,13 +184,91 @@ type = "Motion"
 order = 3
 delay = 1.0
 extent = 1.0
-motion = 0x1300007E
+motion = 318767230
 
 [[weenie.emote.action]]
 type = "Tell"
 order = 4
 extent = 1.0
 message = "Here you go."
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 4235
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Here you go!"
+
+[[weenie.emote.action]]
+type = "Give"
+order = 2
+extent = 1.0
+destination_type = 0
+weenie_class_id = 4225
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 4236
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Here you go!"
+
+[[weenie.emote.action]]
+type = "Give"
+order = 2
+extent = 1.0
+destination_type = 0
+weenie_class_id = 4226
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 4237
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Here you go!"
+
+[[weenie.emote.action]]
+type = "Give"
+order = 2
+extent = 1.0
+destination_type = 0
+weenie_class_id = 4227
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
 
 [[weenie.emote]]
 category = "Give"
@@ -223,7 +301,7 @@ type = "Motion"
 order = 3
 delay = 1.0
 extent = 1.0
-motion = 0x1300007E
+motion = 318767230
 
 [[weenie.emote.action]]
 type = "Tell"
@@ -262,7 +340,7 @@ type = "Motion"
 order = 3
 delay = 1.0
 extent = 1.0
-motion = 0x1300007E
+motion = 318767230
 
 [[weenie.emote.action]]
 type = "Tell"
@@ -301,7 +379,7 @@ type = "Motion"
 order = 3
 delay = 1.0
 extent = 1.0
-motion = 0x1300007E
+motion = 318767230
 
 [[weenie.emote.action]]
 type = "Tell"
@@ -340,7 +418,7 @@ type = "Motion"
 order = 3
 delay = 1.0
 extent = 1.0
-motion = 0x1300007E
+motion = 318767230
 
 [[weenie.emote.action]]
 type = "Tell"
@@ -379,7 +457,7 @@ type = "Motion"
 order = 3
 delay = 1.0
 extent = 1.0
-motion = 0x1300007E
+motion = 318767230
 
 [[weenie.emote.action]]
 type = "Tell"
@@ -832,15 +910,8 @@ extent = 1.0
 message = "Ah, a Wisp heart!  This is great!  I can make something that is fairly useful out of this, if you are a mage, that is."
 
 [[weenie.emote.action]]
-type = "AwardXP"
-order = 2
-extent = 1.0
-amount_64 = 1000
-hero_xp_64 = 0
-
-[[weenie.emote.action]]
 type = "Give"
-order = 3
+order = 2
 extent = 1.0
 destination_type = 0
 weenie_class_id = 8671
@@ -865,18 +936,37 @@ extent = 1.0
 message = "Ah a Pulsating Wisp heart!  These are very powerful.  I can make a very strong orb out of this."
 
 [[weenie.emote.action]]
-type = "AwardXP"
-order = 2
-extent = 1.0
-amount_64 = 5000
-hero_xp_64 = 0
-
-[[weenie.emote.action]]
 type = "Give"
-order = 3
+order = 2
 extent = 1.0
 destination_type = 0
 weenie_class_id = 8669
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 8667
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Where did you get this?  I need to go camp there and hunt for these!"
+
+[[weenie.emote.action]]
+type = "Give"
+order = 2
+extent = 1.0
+destination_type = 0
+weenie_class_id = 8670
 stack_size = 1
 palette = 0
 shade = 0.0
@@ -889,7 +979,7 @@ probability = 0.5
 [[weenie.emote.action]]
 type = "Motion"
 extent = 1.0
-motion = 0x41000003
+motion = 1090519043
 
 [[weenie.emote.action]]
 type = "TurnToTarget"
@@ -910,7 +1000,7 @@ probability = 0.8
 [[weenie.emote.action]]
 type = "Motion"
 extent = 1.0
-motion = 0x41000003
+motion = 1090519043
 
 [[weenie.emote.action]]
 type = "TurnToTarget"
@@ -931,7 +1021,7 @@ probability = 1.0
 [[weenie.emote.action]]
 type = "Motion"
 extent = 1.0
-motion = 0x41000003
+motion = 1090519043
 
 [[weenie.emote.action]]
 type = "TurnToTarget"
@@ -944,3 +1034,29 @@ order = 2
 delay = 1.0
 extent = 1.0
 message = "It seems like Dereth is going downhill pretty rapidly.  That's why I'm up here in the Bandit Castle.  After its all over, we'll pick up the pieces."
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 9261
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Check out the overbite on this sucker!  I bet I can make a pretty decent mace out of this..."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 2
+extent = 1.0
+destination_type = 0
+weenie_class_id = 9248
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false

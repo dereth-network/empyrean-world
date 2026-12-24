@@ -1,0 +1,601 @@
+[[weenie]]
+class = 38319
+class_name = "ace38319-promotionsofficer"
+type = "Creature"
+last_modified = "2022-08-22 03:09:27"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/Ancient_Powers)" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 31
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+Level = 200
+PhysicsState = 6292504
+RadarBlipColor = 8
+Gender = 1
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+HeritageGroup = 1
+Faction1Bits = 1
+SocietyRankCelhan = 1001
+
+[weenie.bool]
+Stuck = true
+Attackable = false
+
+[weenie.float]
+UseRadius = 3.0
+
+[weenie.string]
+Name = "Promotions Officer"
+Template = "Society Officer"
+
+[weenie.did]
+Setup = 0x02000001
+MotionTable = 0x09000001
+SoundTable = 0x20000001
+PaletteBase = 0x0400007E
+Icon = 0x06000FF1
+
+[weenie.attribute]
+Strength = { init_level = 240 }
+Endurance = { init_level = 200 }
+Quickness = { init_level = 250 }
+Coordination = { init_level = 200 }
+Focus = { init_level = 290 }
+Self = { init_level = 290 }
+
+[weenie.vital]
+MaxHealth = { init_level = 196, current_level = 296 }
+MaxStamina = { init_level = 196, current_level = 396 }
+MaxMana = { init_level = 196, current_level = 486 }
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 2588
+palette = 2
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 2597
+palette = 2
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 38463
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 38464
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 38465
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 38466
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 38467
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 38468
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 38469
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 38470
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 38471
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 1
+extent = 1.0
+message = "EnlightenedCelestialHandMaster"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "EnlightenedCelestialHandMaster"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Welcome back, Master and comrade in arms."
+
+[[weenie.emote.action]]
+type = "SetIntStat"
+order = 1
+extent = 1.0
+stat = 287
+amount = 1001
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 2
+extent = 1.0
+message = "EnlightenedCelestialHandMaster"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "EnlightenedCelestialHandMaster"
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+extent = 1.0
+message = "SocietyRankCelhan_1001-1001"
+min = 1001
+max = 1001
+stat = 287
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "SocietyRankCelhan_1001-1001"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Greetings, Master and comrade in arms."
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "SocietyRankCelhan_998-1000"
+
+[[weenie.emote.action]]
+type = "IncrementIntStat"
+extent = 1.0
+stat = 287
+amount = 3
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Congratulations, you have completed the final tests within our Society and earned the right to become one of the great Masters. I am truly honored to be here this day, to present to you the honors you so greatly deserve."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 2
+extent = 1.0
+destination_type = 0
+weenie_class_id = 38234
+stack_size = 10
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+extent = 1.0
+message = "For immeasurable deeds, compounded by glorious actions, I do hereby elevate you to the rank of Master within our Society. Welcome."
+
+[[weenie.emote.action]]
+type = "AwardLevelProportionalXP"
+order = 4
+extent = 1.0
+min_64 = 0
+max_64 = 680803762
+display = false
+percent = 0.5
+
+[[weenie.emote.action]]
+type = "LocalBroadcast"
+order = 5
+extent = 1.0
+message = "The Promotions Officer declares in a loud, clear voice, \"Let all within the Stronghold know that %tn has achieved the Rank of Master within our great Society. Rejoice, all, for our Society has grown stronger this day.\""
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 6
+extent = 1.0
+message = "And, as you have not previously achieved this Rank in any Society, I have something extra for you as well."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 7
+extent = 1.0
+destination_type = 0
+weenie_class_id = 38318
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "SocietyRankCelhan_601-997"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Greetings, Lord."
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "SocietyRankCelhan_598-600"
+
+[[weenie.emote.action]]
+type = "IncrementIntStat"
+extent = 1.0
+stat = 287
+amount = 3
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Congratulations, you have completed the tests of the Lord within our Society. You have been an amazing asset to us, and deserve all of the accolades due to one of your station."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "Now, it is time to honor you as you deserve. Kneel."
+
+[[weenie.emote.action]]
+type = "ForceMotion"
+order = 3
+extent = 1.0
+motion = 0x13000092
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 4
+extent = 1.0
+message = "For honor, bravery, and service to our great Society, I do declare you a Lord of our Society. May the Glory of our Society show through in your actions and deeds."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 5
+extent = 1.0
+destination_type = 0
+weenie_class_id = 38234
+stack_size = 10
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "AwardLevelProportionalXP"
+order = 6
+extent = 1.0
+min_64 = 0
+max_64 = 680803762
+display = false
+percent = 0.5
+
+[[weenie.emote.action]]
+type = "LocalBroadcast"
+order = 7
+extent = 1.0
+message = "The Promotions Officer declares in a loud, clear voice, \"Let all within the Stronghold know that %tn has achieved the Rank of Lord within our great Society.\""
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 8
+extent = 1.0
+message = "And, as you have not previously achieved this Rank in any Society, I have something extra for you as well."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 9
+extent = 1.0
+destination_type = 0
+weenie_class_id = 38317
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "SocietyRankCelhan_301-597"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Greetings, Knight."
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "SocietyRankCelhan_298-300"
+
+[[weenie.emote.action]]
+type = "IncrementIntStat"
+extent = 1.0
+stat = 287
+amount = 3
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Congratulations, you have completed the tests of the Knight within our Society. You have proven yourself to our Society many times over."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "Now, it is time to honor you as you deserve. Kneel."
+
+[[weenie.emote.action]]
+type = "ForceMotion"
+order = 3
+extent = 1.0
+motion = 0x13000092
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 4
+extent = 1.0
+message = "For honor, bravery, and service to our great Society, I do declare you a Knight of our Society. May your service be long and full of Honor."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 5
+extent = 1.0
+destination_type = 0
+weenie_class_id = 38234
+stack_size = 10
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "AwardLevelProportionalXP"
+order = 6
+extent = 1.0
+min_64 = 0
+max_64 = 680803762
+display = false
+percent = 0.5
+
+[[weenie.emote.action]]
+type = "LocalBroadcast"
+order = 7
+extent = 1.0
+message = "The Promotions Officer declares in a loud, clear voice, \"Let all within the Stronghold know that %tn has achieved the Rank of Knight within our great Society.\""
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 8
+extent = 1.0
+message = "And, as you have not previously achieved this Rank in any Society, I have something extra for you as well."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 9
+extent = 1.0
+destination_type = 0
+weenie_class_id = 38316
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "SocietyRankCelhan_101-297"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Greetings, Adept."
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "SocietyRankCelhan_98-100"
+
+[[weenie.emote.action]]
+type = "IncrementIntStat"
+extent = 1.0
+stat = 287
+amount = 3
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Congratulations, you have completed the tests of the Adept within our Society. You are now well on the way to being a great member of this Society. Keep it up. Your contributions and the assistance you provide both honors and helps our entire Society grow."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "Now, it is time for the Society to return the favor, in one small way."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 3
+extent = 1.0
+destination_type = 0
+weenie_class_id = 38234
+stack_size = 10
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "AwardLevelProportionalXP"
+order = 4
+extent = 1.0
+min_64 = 0
+max_64 = 680803762
+display = false
+percent = 0.5
+
+[[weenie.emote.action]]
+type = "LocalBroadcast"
+order = 5
+extent = 1.0
+message = "The Promotions Officer declares in a loud, clear voice, \"Let all within the Stronghold know that %tn has achieved the Rank of Adept within our great Society.\""
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 6
+extent = 1.0
+message = "And, as you have not previously achieved this Rank in any Society, I have something extra for you as well."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 7
+extent = 1.0
+destination_type = 0
+weenie_class_id = 38315
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "SocietyRankCelhan_1-97"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Greetings, Initiate."
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "SocietyRankCelhan_1001-1001"
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+extent = 1.0
+message = "SocietyRankCelhan_998-1000"
+min = 998
+max = 1000
+stat = 287
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "SocietyRankCelhan_998-1000"
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+extent = 1.0
+message = "SocietyRankCelhan_601-997"
+min = 601
+max = 997
+stat = 287
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "SocietyRankCelhan_601-997"
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+extent = 1.0
+message = "SocietyRankCelhan_598-600"
+min = 598
+max = 600
+stat = 287
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "SocietyRankCelhan_598-600"
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+extent = 1.0
+message = "SocietyRankCelhan_301-597"
+min = 301
+max = 597
+stat = 287
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "SocietyRankCelhan_301-597"
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+extent = 1.0
+message = "SocietyRankCelhan_298-300"
+min = 298
+max = 300
+stat = 287
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "SocietyRankCelhan_298-300"
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+extent = 1.0
+message = "SocietyRankCelhan_101-297"
+min = 101
+max = 297
+stat = 287
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "SocietyRankCelhan_101-297"
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+extent = 1.0
+message = "SocietyRankCelhan_98-100"
+min = 98
+max = 100
+stat = 287
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "SocietyRankCelhan_98-100"
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+extent = 1.0
+message = "SocietyRankCelhan_1-97"
+min = 1
+max = 97
+stat = 287
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "SocietyRankCelhan_1-97"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "How did we get here?"

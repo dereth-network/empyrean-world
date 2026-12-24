@@ -1,0 +1,194 @@
+[[weenie]]
+class = 70365
+class_name = "ace70365-bloodstonecrystalstockpile"
+type = "Creature"
+last_modified = "2025-08-05 05:31:31"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/Blood_From_Stone)" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 40
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 1
+Tolerance = 1
+TargetingTactic = 5
+MaxGeneratedObjects = 4
+InitGeneratedObjects = 4
+PhysicsState = 1032
+GeneratorType = 1
+GeneratorDestructionType = 2
+ShowableOnRadar = 4
+XpOverride = 0
+
+[weenie.bool]
+Stuck = true
+ReportCollisions = true
+GravityStatus = true
+Attackable = true
+NoCorpse = true
+AllowEdgeSlide = true
+AiImmobile = true
+DontTurnOrMoveWhenGiving = true
+NpcLooksLikeObject = true
+NonProjectileMagicImmune = true
+
+[weenie.float]
+HeartbeatTimestamp = 0.0
+HealthRate = 4.0
+ManaRate = 5.0
+ArmorModVsSlash = 0.8
+ArmorModVsPierce = 0.5
+ArmorModVsBludgeon = 0.4
+ArmorModVsCold = 0.8
+ArmorModVsFire = 0.8
+ArmorModVsAcid = 0.8
+ArmorModVsElectric = 0.8
+VisualAwarenessRange = 25.0
+PowerupTime = 2.0
+ChargeSpeed = 1.0
+DefaultScale = 1.0
+RegenerationInterval = 5.0
+GeneratorRadius = 4.0
+ResistSlash = 0.4
+ResistPierce = 0.4
+ResistBludgeon = 0.86
+ResistFire = 0.4
+ResistCold = 0.4
+ResistAcid = 0.86
+ResistElectric = 0.4
+
+[weenie.string]
+Name = "Bloodstone Crystal Stockpile"
+
+[weenie.did]
+Setup = 0x02001A4E
+MotionTable = 0x09000021
+SoundTable = 0x20000059
+Icon = 0x06006A88
+PhysicsEffectTable = 0x3400006B
+
+[weenie.attribute]
+Strength = { init_level = 10 }
+Endurance = { init_level = 10 }
+Quickness = { init_level = 10 }
+Coordination = { init_level = 10 }
+Focus = { init_level = 10 }
+Self = { init_level = 10 }
+
+[weenie.vital]
+MaxHealth = { init_level = 99995, current_level = 100000 }
+MaxStamina = { init_level = 400, current_level = 500 }
+MaxMana = { init_level = 400, current_level = 500 }
+
+[weenie.body_part]
+Head = { d_type = 4, base_armor = 300, armor_vs_slash = 240, armor_vs_pierce = 150, armor_vs_bludgeon = 120, armor_vs_cold = 240, armor_vs_fire = 240, armor_vs_acid = 240, armor_vs_electric = 240, bh = 1, hlf = 0.33, hrf = 0.33, hlb = 0.33, hrb = 0.33 }
+Chest = { d_type = 4, base_armor = 300, armor_vs_slash = 240, armor_vs_pierce = 150, armor_vs_bludgeon = 120, armor_vs_cold = 240, armor_vs_fire = 240, armor_vs_acid = 240, armor_vs_electric = 240, bh = 2, hlf = 0.44, mlf = 0.17, hrf = 0.44, mrf = 0.17, hlb = 0.44, mlb = 0.17, hrb = 0.44, mrb = 0.17 }
+Abdomen = { d_type = 4, base_armor = 300, armor_vs_slash = 240, armor_vs_pierce = 150, armor_vs_bludgeon = 120, armor_vs_cold = 240, armor_vs_fire = 240, armor_vs_acid = 240, armor_vs_electric = 240, bh = 3, mlf = 0.17, mrf = 0.17, mlb = 0.17, mrb = 0.17 }
+UpperArm = { d_type = 4, base_armor = 300, armor_vs_slash = 240, armor_vs_pierce = 150, armor_vs_bludgeon = 120, armor_vs_cold = 240, armor_vs_fire = 240, armor_vs_acid = 240, armor_vs_electric = 240, bh = 1, hlf = 0.23, mlf = 0.03, hrf = 0.23, mrf = 0.03, hlb = 0.23, mlb = 0.03, hrb = 0.23, mrb = 0.03 }
+LowerArm = { d_type = 4, base_armor = 300, armor_vs_slash = 240, armor_vs_pierce = 150, armor_vs_bludgeon = 120, armor_vs_cold = 240, armor_vs_fire = 240, armor_vs_acid = 240, armor_vs_electric = 240, bh = 2, mlf = 0.3, mrf = 0.3, mlb = 0.3, mrb = 0.3 }
+Hand = { d_type = 4, d_var = 0.75, base_armor = 300, armor_vs_slash = 240, armor_vs_pierce = 150, armor_vs_bludgeon = 120, armor_vs_cold = 240, armor_vs_fire = 240, armor_vs_acid = 240, armor_vs_electric = 240, bh = 2, mlf = 0.2, mrf = 0.2, mlb = 0.2, mrb = 0.2 }
+UpperLeg = { d_type = 4, base_armor = 300, armor_vs_slash = 240, armor_vs_pierce = 150, armor_vs_bludgeon = 120, armor_vs_cold = 240, armor_vs_fire = 240, armor_vs_acid = 240, armor_vs_electric = 240, bh = 3, mlf = 0.13, llf = 0.18, mrf = 0.13, lrf = 0.18, mlb = 0.13, llb = 0.18, mrb = 0.13, lrb = 0.18 }
+LowerLeg = { d_type = 4, base_armor = 300, armor_vs_slash = 240, armor_vs_pierce = 150, armor_vs_bludgeon = 120, armor_vs_cold = 240, armor_vs_fire = 240, armor_vs_acid = 240, armor_vs_electric = 240, bh = 3, llf = 0.6, lrf = 0.6, llb = 0.6, lrb = 0.6 }
+Foot = { d_type = 4, d_var = 0.75, base_armor = 300, armor_vs_slash = 240, armor_vs_pierce = 150, armor_vs_bludgeon = 120, armor_vs_cold = 240, armor_vs_fire = 240, armor_vs_acid = 240, armor_vs_electric = 240, bh = 3, llf = 0.22, lrf = 0.22, llb = 0.22, lrb = 0.22 }
+
+[[weenie.emote]]
+category = "Death"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "Act"
+extent = 1.0
+message = "With a thunderous explosion, the stockpile is destroyed, leaving only scattered pieces of debris to mark its passage."
+
+[[weenie.emote.action]]
+type = "StopEvent"
+order = 1
+extent = 1.0
+message = "bloodstonestockpilealive"
+
+[[weenie.emote.action]]
+type = "StartEvent"
+order = 2
+extent = 1.0
+message = "bloodstonestockpiledead"
+
+[[weenie.generator]]
+probability = -1.0
+weenie_class_id = 70366
+delay = 30.0
+init_create = 1
+max_create = 1
+when_create = 1
+where_create = 2
+stack_size = 0
+palette_id = 0
+shade = 0.0
+obj_cell_id = 0x00000000
+origin_x = 0.0
+origin_y = 0.0
+origin_z = 0.0
+angles_w = 1.0
+angles_x = 0.0
+angles_y = 0.0
+angles_z = 0.0
+
+[[weenie.generator]]
+probability = -1.0
+weenie_class_id = 70366
+delay = 30.0
+init_create = 1
+max_create = 1
+when_create = 1
+where_create = 2
+stack_size = 0
+palette_id = 0
+shade = 0.0
+obj_cell_id = 0x00000000
+origin_x = 0.0
+origin_y = 0.0
+origin_z = 0.0
+angles_w = 1.0
+angles_x = 0.0
+angles_y = 0.0
+angles_z = 0.0
+
+[[weenie.generator]]
+probability = -1.0
+weenie_class_id = 70366
+delay = 30.0
+init_create = 1
+max_create = 1
+when_create = 1
+where_create = 2
+stack_size = 0
+palette_id = 0
+shade = 0.0
+obj_cell_id = 0x00000000
+origin_x = 0.0
+origin_y = 0.0
+origin_z = 0.0
+angles_w = 1.0
+angles_x = 0.0
+angles_y = 0.0
+angles_z = 0.0
+
+[[weenie.generator]]
+probability = -1.0
+weenie_class_id = 70366
+delay = 30.0
+init_create = 1
+max_create = 1
+when_create = 1
+where_create = 2
+stack_size = 0
+palette_id = 0
+shade = 0.0
+obj_cell_id = 0x00000000
+origin_x = 0.0
+origin_y = 0.0
+origin_z = 0.0
+angles_w = 1.0
+angles_x = 0.0
+angles_y = 0.0
+angles_z = 0.0

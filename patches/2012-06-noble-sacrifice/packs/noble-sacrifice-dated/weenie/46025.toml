@@ -1,0 +1,149 @@
+[[weenie]]
+class = 46025
+class_name = "ace46025-virindicaptive"
+type = "Creature"
+last_modified = "2021-11-01 00:00:00"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/Noble_Sacrifice)" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 19
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 1
+Level = 105
+PhysicsState = 1032
+RadarBlipColor = 8
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+HearLocalSignals = 1
+HearLocalSignalsRadius = 20
+
+[weenie.bool]
+Stuck = true
+Attackable = false
+
+[weenie.float]
+ArmorModVsSlash = 0.8
+ArmorModVsPierce = 1.0
+ArmorModVsBludgeon = 1.0
+ArmorModVsCold = 1.4
+ArmorModVsFire = 0.8
+ArmorModVsAcid = 1.0
+ArmorModVsElectric = 1.4
+ResistSlash = 1.2
+ResistPierce = 1.0
+ResistBludgeon = 1.0
+ResistFire = 1.2
+ResistCold = 0.6
+ResistAcid = 1.0
+ResistElectric = 0.6
+ArmorModVsNether = 1.0
+ResistNether = 1.0
+
+[weenie.string]
+Name = "Virindi Captive"
+
+[weenie.did]
+Setup = 0x02000041
+MotionTable = 0x09000028
+SoundTable = 0x20000012
+PaletteBase = 0x040009B2
+Icon = 0x06001227
+PhysicsEffectTable = 0x34000029
+
+[weenie.attribute]
+Strength = { init_level = 240 }
+Endurance = { init_level = 200 }
+Quickness = { init_level = 250 }
+Coordination = { init_level = 200 }
+Focus = { init_level = 290 }
+Self = { init_level = 290 }
+
+[weenie.vital]
+MaxHealth = { init_level = 96, current_level = 196 }
+MaxStamina = { init_level = 295, current_level = 95 }
+MaxMana = { init_level = 156, current_level = 446 }
+
+[weenie.skill]
+MeleeDefense = { sac = 2, init_level = 133 }
+MissileDefense = { sac = 2, init_level = 150 }
+MagicDefense = { sac = 2, init_level = 171 }
+ManaConversion = { sac = 2, init_level = 150 }
+CreatureEnchantment = { sac = 2, init_level = 150 }
+LifeMagic = { sac = 2, init_level = 150 }
+WarMagic = { sac = 2, init_level = 150 }
+TwoHandedCombat = { sac = 2, init_level = 133 }
+VoidMagic = { sac = 2, init_level = 150 }
+HeavyWeapons = { sac = 2, init_level = 133 }
+LightWeapons = { sac = 2, init_level = 133 }
+FinesseWeapons = { sac = 2, init_level = 133 }
+
+[[weenie.emote]]
+category = "Generation"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "LocalBroadcast"
+delay = 2.0
+extent = 1.0
+message = "The Curator of Torment slowly turns its gaze to the Virindi prisoners you released."
+
+[[weenie.emote.action]]
+type = "Say"
+order = 1
+delay = 2.0
+message = "We will not be pets molded to your vision of perfection!"
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 2
+delay = 2.0
+extent = 1.0
+motion = 0x10000063
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 3
+extent = 1.0
+motion = 0x10000063
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 4
+extent = 1.0
+motion = 0x10000066
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 5
+extent = 1.0
+motion = 0x10000063
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 6
+extent = 1.0
+motion = 0x10000063
+
+[[weenie.emote.action]]
+type = "LocalSignal"
+order = 7
+extent = 1.0
+message = "CastRing"
+
+[[weenie.emote]]
+category = "ReceiveLocalSignal"
+probability = 1.0
+quest = "PlayDead"
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x40000011
+
+[[weenie.emote.action]]
+type = "DeleteSelf"
+order = 1
+delay = 2.0
+extent = 1.0

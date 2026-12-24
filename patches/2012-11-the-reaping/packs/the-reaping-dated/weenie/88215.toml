@@ -1,0 +1,57 @@
+[[weenie]]
+class = 88215
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "set again as what its lists name comes" }
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 1
+extent = 1.0
+message = "SecondSisterStarted_1112"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "SecondSisterStarted_1112"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "A voice in your mind says, \"I know why you've come. If you wish to gather forth the essence of our Lady, you must prove yourself.\""
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "A voice in your mind says, \"To do so, survive. The temple itself will judge you. If you reach the resting place of our Lady, you'll have to learn for yourself how to free a portion of her essence.\""
+
+[[weenie.emote.action]]
+type = "TeleportTarget"
+order = 2
+extent = 1.0
+obj_cell_id = 0x31500338
+origin_x = 152.0
+origin_y = 117.0
+origin_z = -53.595
+angles_w = 0.696707
+angles_x = 0.0
+angles_y = 0.0
+angles_z = 0.717356
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "SecondSisterStarted_1112"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "A voice in your mind says, \"You have come here, unannounced and unexpected. Those without true purpose may not enter this sacred space. Begone.\""

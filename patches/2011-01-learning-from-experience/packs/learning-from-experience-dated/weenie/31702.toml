@@ -1,0 +1,336 @@
+[[weenie]]
+class = 31702
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: changed in place; what it pays from this patch (https://wiki.dereth.network/wiki/Learning_From_Experience/Quest_XP_Updates)" }
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.085
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000051
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.1
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000052
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.15
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000053
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.15
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000054
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 31699
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 1
+extent = 1.0
+message = "MetalHandedIn"
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 31698
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 1
+extent = 1.0
+message = "LeatherHandedIn"
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 1
+extent = 1.0
+message = "IceCampQuestFinished0805"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "MetalHandedIn"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "I already have all of the Fine Metal Scraps I need."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 31699
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "LeatherHandedIn"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "I already have all of the Fine Leather Scraps I need."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 31698
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "MetalHandedIn@2"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "LeatherHandedIn@2"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "LeatherHandedIn@2"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "More materials! Yes, this will do nicely. Let me try..."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "The blacksmith begins crafting an item..."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "Done! Please accept this shield as a token of my appreciation. By the way, I'm going to keep these leftover materials for myself."
+
+[[weenie.emote.action]]
+type = "AwardLevelProportionalXP"
+order = 3
+extent = 1.0
+min_64 = 10000000
+max_64 = 40300000
+display = false
+percent = 0.4
+
+[[weenie.emote.action]]
+type = "Give"
+order = 4
+extent = 1.0
+destination_type = 0
+weenie_class_id = 20630
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Give"
+order = 5
+extent = 1.0
+destination_type = 0
+weenie_class_id = 31693
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 6
+extent = 1.0
+message = "IceCampQuestFinished0805"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 7
+extent = 1.0
+message = "MetalHandedIn"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 8
+extent = 1.0
+message = "LeatherHandedIn"
+
+[[weenie.emote.action]]
+type = "InqQuestBitsOn"
+order = 9
+extent = 1.0
+message = "50to11BrokerContractsB@2"
+amount = 2
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "IceCampQuestFinished0805"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "How are you enjoying that shield? I hope that it has served you well."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "MetalHandedIn"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+extent = 1.0
+message = "MetalHandedIn"
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 1
+extent = 1.0
+message = "Check"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "LeatherHandedIn"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+extent = 1.0
+message = "LeatherHandedIn"
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 1
+extent = 1.0
+message = "Check"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "50to11BrokerContractsB@2"
+
+[[weenie.emote.action]]
+type = "SetQuestBitsOn"
+extent = 1.0
+message = "50to11BrokerContractsB"
+amount = 2
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 1
+extent = 1.0
+message = "ContractQuestcounter_0511"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "LeatherHandedIn@2"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Excellent! These are some fine materials. I think I might be able to craft a nice reward for you. See if you can get into the other chest. I bet the materials in there would help us out."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "MetalHandedIn@2"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Excellent! These are some fine materials. I think I might be able to craft a nice reward for you. See if you can get into the other chest. I bet the materials in there would help us out."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "IceCampQuestFinished0805"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Thank you for taking care of those Ruschk savages! They treat me so poorly. Always asking me to craft them more weapons and armor. Hey, if you do me a favor, perhaps I can craft something for you in return."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "The Ruschk keep their best materials in these two chests, but they don't trust me with the key. If you could retrieve the keys from the other two camps and open these chests, I'm sure we could find some nice materials in there to work with."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "Check the two costal camps to the north and northeast of here. I'll be waiting."
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "Check"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "MetalHandedIn@2"

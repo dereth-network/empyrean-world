@@ -1,0 +1,224 @@
+[[weenie]]
+class = 44104
+class_name = "ace44104-hatshepsut"
+type = "Creature"
+last_modified = "2022-08-22 03:09:27"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/Lost_City_of_Neftet); rewards as its month had them, inferred from the quest pages" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 101
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+Level = 220
+PhysicsState = 6292504
+RadarBlipColor = 8
+PlayerKillerStatus = 16
+
+[weenie.bool]
+Stuck = true
+IgnoreCollisions = true
+ReportCollisions = true
+Ethereal = false
+GravityStatus = true
+Attackable = false
+ReportCollisionsAsEnvironment = true
+AllowEdgeSlide = true
+
+[weenie.float]
+UseRadius = 3.0
+
+[weenie.string]
+Name = "Hatshepsut"
+
+[weenie.did]
+Setup = 0x02001AA4
+MotionTable = 0x09000001
+SoundTable = 0x20000002
+Icon = 0x06001036
+
+[weenie.attribute]
+Strength = { init_level = 90 }
+Endurance = { init_level = 100 }
+Quickness = { init_level = 75 }
+Coordination = { init_level = 120 }
+Focus = { init_level = 140 }
+Self = { init_level = 130 }
+
+[weenie.vital]
+MaxHealth = { init_level = 10, current_level = 60 }
+MaxStamina = { init_level = 10, current_level = 110 }
+MaxMana = { init_level = 10, current_level = 140 }
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+order = 2
+extent = 1.0
+message = "Level_180-999_11"
+min = 180
+max = 999
+stat = 25
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "NeftetFreeHatsheputWait@4"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Thank you for freeing me from this prison. I am truly grateful."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "NeftetFreeHatsheputWait@%tqt"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "NeftetFreeHatsheput@4"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "I am not sure where you came from but I certainly appreciate you freeing me from this place."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Those Mumiyah simply came out of no where without any warning and enslaved so many of my people."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "I can't thank you enough."
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 3
+extent = 1.0
+message = "NeftetFreeHatsheputWait"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 4
+extent = 1.0
+message = "NeftetFreeHatsheput"
+
+[[weenie.emote.action]]
+type = "AwardNoShareXP"
+order = 5
+extent = 1.0
+amount_64 = 80000000
+hero_xp_64 = 0
+
+[[weenie.emote.action]]
+type = "AwardLuminance"
+order = 6
+extent = 1.0
+amount_64 = 5000
+
+[[weenie.emote.action]]
+type = "Give"
+order = 7
+delay = 0.5
+extent = 1.0
+destination_type = 0
+weenie_class_id = 38917
+stack_size = 1
+
+[[weenie.emote.action]]
+type = "Give"
+order = 8
+delay = 0.5
+extent = 1.0
+destination_type = 0
+weenie_class_id = 20630
+stack_size = 10
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "InqQuestBitsOn"
+order = 9
+extent = 1.0
+message = "LegendaryQuestsA@3"
+amount = 4096
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "NeftetFreeHatsheputWait@4"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "NeftetFreeHatsheput@4"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "LegendaryQuestsA@3"
+
+[[weenie.emote.action]]
+type = "SetQuestBitsOn"
+extent = 1.0
+message = "LegendaryQuestsA"
+amount = 4096
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 1
+extent = 1.0
+message = "LegendaryQuestCounter_0913"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "NeftetFreeHatsheput@4"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "The Sand Kings took control of our temple and began enslaving our people inside. Did Nephthys send you to free me? Speak with Nephthys and disable the Mumiyah device."
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "Level_180-999_11"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "NeftetFreeHatsheputWait@4"
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "Level_180-999_11"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You do not meet the requirements to assist me, return when you have grown in power."

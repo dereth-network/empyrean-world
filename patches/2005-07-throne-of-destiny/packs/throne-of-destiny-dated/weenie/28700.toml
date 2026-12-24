@@ -1,0 +1,804 @@
+[[weenie]]
+class = 28700
+remove_fields = ["body_part.Abdomen", "body_part.Chest", "body_part.Foot", "body_part.Hand", "body_part.Head", "body_part.LowerArm", "body_part.LowerLeg", "body_part.UpperArm", "body_part.UpperLeg", "bool.AiImmobile", "bool.AllowEdgeSlide", "bool.Ethereal", "bool.ReportCollisions", "bool.ReportCollisionsAsEnvironment", "did.ClothingBase", "did.CombatTable", "float.ArmorModVsAcid", "float.ArmorModVsBludgeon", "float.ArmorModVsCold", "float.ArmorModVsElectric", "float.ArmorModVsFire", "float.ArmorModVsPierce", "float.ArmorModVsSlash", "float.HealthRate", "float.ManaRate", "float.ObviousRadarRange", "float.ResistAcid", "float.ResistBludgeon", "float.ResistCold", "float.ResistElectric", "float.ResistFire", "float.ResistHealthBoost", "float.ResistHealthDrain", "float.ResistManaBoost", "float.ResistManaDrain", "float.ResistPierce", "float.ResistSlash", "float.ResistStaminaBoost", "float.ResistStaminaDrain", "float.Shade", "float.StaminaRate", "int.ArmorType", "int.Mass", "int.PaletteTemplate", "int.XpOverride", "string.HeritageGroup", "string.Sex"]
+class_name = "sanamargrandknight"
+type = "Creature"
+last_modified = "2023-12-16 16:37:49"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page; February 2005's database holds it unused (https://wiki.dereth.network/wiki/Throne_of_Destiny_(expansion))" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 31
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+Level = 275
+PhysicsState = 6292504
+RadarBlipColor = 8
+Gender = 1
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+HeritageGroup = 4
+
+[weenie.bool]
+Stuck = true
+AllowGive = true
+Attackable = false
+
+[weenie.float]
+UseRadius = 3.0
+
+[weenie.string]
+Name = "Grand Knight"
+Template = "Protector of Sanamar"
+
+[weenie.did]
+Setup = 0x02000001
+MotionTable = 0x09000001
+SoundTable = 0x20000001
+PaletteBase = 0x0400007E
+Icon = 0x06001036
+
+[weenie.attribute]
+Strength = { init_level = 245 }
+Endurance = { init_level = 234 }
+Quickness = { init_level = 270 }
+Coordination = { init_level = 280 }
+Focus = { init_level = 200 }
+Self = { init_level = 190 }
+
+[weenie.vital]
+MaxHealth = { init_level = 325, current_level = 325 }
+MaxStamina = { init_level = 300, current_level = 300 }
+MaxMana = { init_level = 310, current_level = 310 }
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 28629
+palette = 20
+shade = 0.0135
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 28620
+palette = 20
+shade = 0.0135
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 30950
+palette = 20
+shade = 0.0135
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 30951
+palette = 20
+shade = 0.0135
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 31231
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+delay = 0.5
+extent = 1.0
+message = "The Grand Knight looks carefully at the note. A look of rage slowly creeps across his face."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.5
+extent = 1.0
+message = "You dare to steal from the King?"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 2
+delay = 0.5
+extent = 1.0
+message = "The Grand Knight places a hand on the hilt of his sword."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+delay = 1.5
+extent = 1.0
+message = "Be gone, filth. Be gone now."
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.085
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000051
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.1
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000052
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.15
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000053
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.2
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000054
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 28762
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 1
+delay = 0.1
+extent = 1.0
+message = "SilyunFlagged@DericostTome"
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 28760
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 1
+delay = 0.1
+extent = 1.0
+message = "SilyunFlagged@EleonorasHeart"
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 28761
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "AddCharacterTitle"
+order = 1
+delay = 1.0
+extent = 1.0
+amount = 55
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "May your loyalty to the glory of Sanamar be apparent to all you meet."
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 28752
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 1
+delay = 0.1
+extent = 1.0
+message = "SilyunFlagged@AncientDiscoveries"
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 29493
+
+[[weenie.emote.action]]
+type = "InqQuest"
+delay = 0.1
+extent = 1.0
+message = "SanamarFlagged@Quest2Ring"
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 30404
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "AddCharacterTitle"
+order = 1
+delay = 1.0
+extent = 1.0
+amount = 35
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "May your loyalty to the glory of Sanamar be apparent to all you meet."
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 29508
+
+[[weenie.emote.action]]
+type = "InqQuest"
+delay = 0.1
+extent = 1.0
+message = "KnightsOfKarlunComplete@FiunHeart"
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 30939
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "Your dedication to our King is commendable, and greatly to be praised. I will make it known that you have served us well."
+
+[[weenie.emote.action]]
+type = "AddCharacterTitle"
+order = 2
+delay = 1.0
+extent = 1.0
+amount = 68
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+delay = 0.1
+extent = 1.0
+message = "SanamarFlagged@2"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "SilyunFlagged@DericostTome"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "The King may be willing to deal with you rebels, but until I hear from His Majesty directly, I'll have nothing to do with your kind."
+
+[[weenie.emote.action]]
+type = "AwardNoShareXP"
+order = 1
+extent = 1.0
+amount_64 = 20000
+hero_xp_64 = 0
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "SilyunFlagged@EleonorasHeart"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+delay = 1.0
+extent = 1.0
+message = "The Grand Knight looks carefully at the note. A look of rage slowly creeps across his face."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 2.0
+extent = 1.0
+message = "You dare to steal from the King?"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "The Grand Knight places a hand on the hilt of his sword."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+delay = 2.0
+extent = 1.0
+message = "Be gone, filth. Be gone now."
+
+[[weenie.emote.action]]
+type = "AwardNoShareXP"
+order = 4
+extent = 1.0
+amount_64 = 20000
+hero_xp_64 = 0
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "SilyunFlagged@AncientDiscoveries"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "The King may be willing to deal with you rebels, but until I hear from His Majesty directly, I'll have nothing to do with your kind."
+
+[[weenie.emote.action]]
+type = "AwardNoShareXP"
+order = 1
+extent = 1.0
+amount_64 = 5000
+hero_xp_64 = 0
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "SanamarFlagged@Quest2Ring"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 0.1
+extent = 1.0
+message = "Excellent work. One might grieve for the man Sir Belfelor was, but he was a fool and deserves his fate."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+delay = 1.0
+extent = 1.0
+destination_type = 0
+weenie_class_id = 30404
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 2
+extent = 1.0
+message = "KnightsOfKarlunComplete"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 3
+extent = 1.0
+message = "SirCoretto"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "KnightsOfKarlunComplete@FiunHeart"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "Ah, this... heart is the key to the bull's health? Very well. This gives me much to think on. I thank you for your service. You are not the first to bloody your hands in the King's service."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+delay = 1.0
+extent = 1.0
+destination_type = 0
+weenie_class_id = 30939
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Give"
+order = 2
+delay = 1.0
+extent = 1.0
+destination_type = 0
+weenie_class_id = 29511
+stack_size = 1
+palette = 0
+shade = 1.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "AwardNoShareXP"
+order = 3
+delay = 1.0
+extent = 1.0
+amount_64 = 900000
+hero_xp_64 = 0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 4
+delay = 2.0
+extent = 1.0
+message = "If you seek to serve the King further, speak with Garmasi."
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 5
+extent = 1.0
+message = "RedBullComplete"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "SanamarFlagged@2"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+delay = 0.1
+extent = 1.0
+message = "KnightsOfKarlunComplete@2"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "KnightsOfKarlunComplete@2"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+delay = 0.1
+extent = 1.0
+message = "RedBullComplete@2"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "RedBullComplete@2"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+delay = 0.1
+extent = 1.0
+message = "VissFlagComplete@2"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "VissFlagComplete@2"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 0.2
+extent = 1.0
+message = "I see you have gained access to the isle they call Vissidal. The King has need of capable warriors on that island. Bide your time. Hunt and kill. When more is required of you, you will know."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "SilyunFlagged@2"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "The King may be willing to deal with you rebels, but until I hear from His Majesty directly, I'll have nothing to do with your kind."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "SilyunFlagged@DericostTome"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "You have done well. Feel free to stay in Sanamar as long as you like."
+
+[[weenie.emote.action]]
+type = "AwardNoShareXP"
+order = 1
+delay = 1.0
+extent = 1.0
+amount_64 = 30000
+hero_xp_64 = 0
+
+[[weenie.emote.action]]
+type = "Give"
+order = 2
+delay = 1.0
+extent = 1.0
+destination_type = 0
+weenie_class_id = 28761
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "SetQuestCompletions"
+order = 3
+extent = 1.0
+message = "SanamarFlagged"
+amount = 1
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 4
+extent = 1.0
+message = "RossuMortaLoyaltyReset"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 5
+extent = 1.0
+message = "WhisperingBladeLoyaltyReset"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "SilyunFlagged@EleonorasHeart"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "You have done well. The Duke's rebels are little more than a nuisance to His Majesty, but we welcome your intelligence."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "I know they would call it betrayal. But we call it loyalty to the true throne of Dereth."
+
+[[weenie.emote.action]]
+type = "AwardNoShareXP"
+order = 2
+delay = 1.0
+extent = 1.0
+amount_64 = 30000
+hero_xp_64 = 0
+
+[[weenie.emote.action]]
+type = "Give"
+order = 3
+delay = 1.0
+extent = 1.0
+destination_type = 0
+weenie_class_id = 28761
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "SetQuestCompletions"
+order = 4
+extent = 1.0
+message = "SanamarFlagged"
+amount = 1
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 5
+extent = 1.0
+message = "RossuMortaLoyaltyReset"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 6
+extent = 1.0
+message = "WhisperingBladeLoyaltyReset"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "SilyunFlagged@AncientDiscoveries"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 0.2
+extent = 1.0
+message = "Ah, Sir Binwas. A finer warrior have I seldom met. He deserves not the humiliation he suffered at the hands of that wench."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+delay = 1.5
+extent = 1.0
+message = "Grand Knight grimaces with hatred."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 1.5
+extent = 1.0
+message = "Eleonora deserved everything we did to her."
+
+[[weenie.emote.action]]
+type = "AwardNoShareXP"
+order = 3
+delay = 1.0
+extent = 1.0
+amount_64 = 7500
+hero_xp_64 = 0
+
+[[weenie.emote.action]]
+type = "Give"
+order = 4
+extent = 1.0
+destination_type = 0
+weenie_class_id = 28853
+stack_size = 1
+palette = 0
+shade = 1.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "SanamarFlagged@Quest2Ring"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 0.1
+extent = 1.0
+message = "You cannot fool me. You are working for the rebels. You stink of their dirty little town. This ring is obviously fake!"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "KnightsOfKarlunComplete@FiunHeart"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 0.25
+extent = 1.0
+message = "I have no need of this..."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+delay = 0.75
+extent = 1.0
+destination_type = 0
+weenie_class_id = 29508
+stack_size = 1
+palette = 0
+shade = 1.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "VissFlagComplete@2"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 0.2
+extent = 1.0
+message = "You have proven yourself to me. Should you seek to further serve your King, speak with Garmasi. He will know of your loyalty."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "RedBullComplete@2"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 0.25
+extent = 1.0
+message = "Well, it seems you may be worthy of royal service after all. Looking for more work, are you? There is one sensitive mission which you could undertake for us..."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 2.5
+extent = 1.0
+message = "The Red Bull of Sanamar, which you see at the center of town, has been sick for some time. We don't know how to cure it! The only man who might is the bull's old caretaker, a man named Lascare. Well, he left town some time ago. All we know is that he lives off by himself on a lonely hilltop on the island to the northeast. Seek him out, please, and figure out a way to cure the bull!"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "KnightsOfKarlunComplete@2"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "You have served us before, I see. There is another task for you, if you are strong enough for it. The King desires a bauble in the possession of a rogue group of Knights who have left our service. These so-called Knights of Karlun disdain the... physical gifts brought about by the transformation of our own Knights. But they distrust the rebels, too!"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 2.0
+extent = 1.0
+message = "The leader of the Knights of Karlun possesses a ring that once belonged to the great Karlun, founder of the nation of Viamont. Do whatever you must to gain their trust and take the ring from their Grand Master, a fallen knight named Sir Belfelor. You will probably have to kill Belfelor. Seek them out at 89.0N, 67.6W"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "SanamarFlagged@2"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+delay = 0.1
+extent = 1.0
+message = "SilyunFlagged@2"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "SilyunFlagged@2"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 0.1
+extent = 1.0
+message = "You're new to Sanamar, are you not? If you desire to prove your loyalty to the King, I have a task you may find interesting."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "The King has been informed of an ancient tome which lies in a ruined underground city. He dispatched a company of knights to the ruins, but they were repelled by the beasts within. The craven dogs spread tales of ghosts and undead before I had them executed for cowardice."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 1.5
+extent = 1.0
+message = "I need someone to enter the ruins and retrieve this tome. If you do this for me, I may have more tasks for you in the future. Of course, if you fail or otherwise betray me, then I'll have nothing to do with you ever again."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+delay = 2.0
+extent = 1.0
+message = "You can find the ruins near the outpost of Westwatch at 74.2N 74.2W. I expect to hear from you soon."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 4
+delay = 1.5
+extent = 1.0
+message = "But know this - the Grand Mother of Silyun also seeks this tome. Complete this task for me and she will have nothing more to do with you. Though, why you would want to socialize with those damnable rebels is beyond me."

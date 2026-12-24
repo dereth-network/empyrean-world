@@ -1,0 +1,96 @@
+[[weenie]]
+class = 34746
+class_name = "ace34746-easternpedestal"
+type = "Creature"
+last_modified = "2022-08-22 03:09:27"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "by id: class id between classes named in 2007-01-bridging-the-vast-divide" }
+
+[weenie.int]
+ItemType = 16
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+PhysicsState = 6292504
+RadarBlipColor = 3
+
+[weenie.bool]
+Stuck = true
+AllowGive = true
+Attackable = false
+NoCorpse = true
+AiImmobile = true
+DontTurnOrMoveWhenGiving = true
+NpcLooksLikeObject = true
+
+[weenie.float]
+DefaultScale = 1.4
+UseRadius = 3.0
+
+[weenie.string]
+Name = "Eastern Pedestal"
+LongDesc = "This pedestal feels warm to the touch. You see many places where small pieces of stone have been chipped away, as if someone had actively chosen to inflict damage."
+
+[weenie.did]
+Setup = 0x02001664
+MotionTable = 0x090000CB
+SoundTable = 0x2000008C
+Icon = 0x060012E1
+PhysicsEffectTable = 0x3400002A
+LinkedPortalOne = 0x000156D6
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 87756
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You examine the stone and find a gash which matches the shape of your shard. You press the shard against the gash, and the two pieces of stone seal together magically. You have now done all that you can do to repair this pillar for now."
+
+[[weenie.emote.action]]
+type = "AwardLevelProportionalXP"
+order = 1
+extent = 1.0
+min_64 = 0
+max_64 = 10324002
+display = false
+percent = 0.15
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "InqSkillStat"
+extent = 1.0
+message = "ItemEnchantment_310-99999"
+min = 310
+max = 99999
+stat = 32
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "ItemEnchantment_310-99999"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You examine the pedestal carefully, and divine how to open a portal using this pedestal."
+
+[[weenie.emote.action]]
+type = "CastSpellInstant"
+order = 1
+extent = 1.0
+spell_id = 157
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "ItemEnchantment_310-99999"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You examine the pedestal and do not see how to make it function, although you suspect its function is related to the other two pillars in the area. You may wish to come back and examine this pillar when you are more powerful."

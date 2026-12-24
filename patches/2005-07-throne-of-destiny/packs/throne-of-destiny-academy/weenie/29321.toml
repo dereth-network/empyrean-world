@@ -1,0 +1,70 @@
+[[weenie]]
+class = 29321
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "Exploration Society academy, reconstructed from the later world. https://asheron.info/wiki/index.php/Training_Academy_Quest" }
+remove_fields = ["int.XpOverride", "string.HeritageGroup", "string.Sex"]
+
+[weenie.int]
+Gender = 1
+HeritageGroup = 4
+
+[weenie.string]
+Name = "Wordsmith"
+Template = "Exploration Society Agent"
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 12309
+palette = 14
+shade = 0.0179
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 12310
+palette = 16
+shade = 0.0179
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 1090519043
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Give"
+order = 2
+extent = 1.0
+destination_type = 0
+weenie_class_id = 29328
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+delay = 1.0
+extent = 1.0
+message = "If you want to talk to other people, you need to learn how to chat. To type a simple sentence, press [ENTER]. Then enter your text and press [ENTER] again."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 4
+delay = 1.0
+extent = 1.0
+message = "Take this book. It will explain the chat system in much greater detail."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 5
+delay = 1.0
+extent = 1.0
+message = "Happy chatting!"

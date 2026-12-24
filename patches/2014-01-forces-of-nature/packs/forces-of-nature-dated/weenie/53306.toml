@@ -1,0 +1,193 @@
+[[weenie]]
+class = 53306
+class_name = "ace53306-dridge"
+type = "Creature"
+last_modified = "2022-08-22 03:09:27"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/Forces_of_Nature)" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 101
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+Level = 200
+PhysicsState = 6292504
+RadarBlipColor = 8
+Gender = 1
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+
+[weenie.bool]
+Stuck = true
+IgnoreCollisions = true
+ReportCollisions = true
+GravityStatus = true
+Attackable = false
+ReportCollisionsAsEnvironment = true
+AllowEdgeSlide = true
+
+[weenie.float]
+ArmorModVsSlash = 1.0
+ArmorModVsPierce = 1.0
+ArmorModVsBludgeon = 0.8
+ArmorModVsCold = 0.6
+ArmorModVsFire = 1.0
+ArmorModVsAcid = 0.6
+ArmorModVsElectric = 1.0
+UseRadius = 3.0
+HomeRadius = 100.0
+ResistSlash = 0.4
+ResistPierce = 0.6
+ResistBludgeon = 0.6
+ResistFire = 0.4
+ResistCold = 0.8
+ResistAcid = 0.8
+ResistElectric = 0.4
+ArmorModVsNether = 1.0
+ResistNether = 1.0
+
+[weenie.string]
+Name = "Dridge"
+Template = "Mead Brewer"
+
+[weenie.did]
+Setup = 0x02001C18
+MotionTable = 0x09000001
+SoundTable = 0x20000015
+PaletteBase = 0x0400007E
+Icon = 0x06001B42
+PhysicsEffectTable = 0x34000025
+
+[weenie.attribute]
+Strength = { init_level = 255 }
+Endurance = { init_level = 220 }
+Quickness = { init_level = 240 }
+Coordination = { init_level = 240 }
+Focus = { init_level = 90 }
+Self = { init_level = 90 }
+
+[weenie.vital]
+MaxHealth = { current_level = 110 }
+MaxStamina = { current_level = 220 }
+MaxMana = { current_level = 90 }
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 52968
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqSkillTrained"
+order = 1
+extent = 1.0
+message = "CookingTrained"
+stat = 39
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "You are interested in Cooking? I have devised a way to brew powerful meads from the Nightbloom in the area. If you have harvested the Nightbloom then you are already quite skilled at cooking."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "The process requires a Brew Kettle and water, honey infused with the magical amber of our tree, and Nightbloom infused with the magical energies of the area."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+extent = 1.0
+message = "I have a process to create the amber infused honey. Unfortunately with the attack on the roots of the Deru I cannot give out our supplies. I will have to trade Infused Amber for the honey you will need as an ingredient."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 4
+extent = 1.0
+message = "Give me one Infused Amber and I will give you five jars of honey and the recipe to make the meads."
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "CookingTrained"
+
+[[weenie.emote.action]]
+type = "TakeItems"
+extent = 1.0
+destination_type = 0
+weenie_class_id = 52968
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "We certainly have need for this Infused Amber to bring our great tree back to health."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "Here is my recipe to make these magical meads."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+extent = 1.0
+message = "1.) Use the brew kettle to scoop up water."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 4
+extent = 1.0
+message = "2.) Add the Amber Infused Honey to the full kettle so it boils."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 5
+extent = 1.0
+message = "3.) To that mixture stir in the infusec Nightbloom."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 6
+extent = 1.0
+message = "The infusion of the Nightbloom will determine the type of mead you brew."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 7
+extent = 1.0
+destination_type = 0
+weenie_class_id = 52985
+stack_size = 5
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "CookingTrained"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "That is a generous offer. Since I am only a cook I am afraid I have little to offer you."

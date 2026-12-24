@@ -1,0 +1,641 @@
+[[weenie]]
+class = 41208
+class_name = "ace41208-nurino"
+type = "Creature"
+last_modified = "2023-04-09 17:44:47"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/Cogs_in_the_Machine)" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 31
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+Level = 180
+MaxGeneratedObjects = 1
+InitGeneratedObjects = 0
+PhysicsState = 6292504
+RadarBlipColor = 8
+Gender = 1
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+HeritageGroup = 3
+
+[weenie.bool]
+Stuck = true
+AllowGive = true
+Attackable = false
+
+[weenie.float]
+UseRadius = 3.0
+
+[weenie.string]
+Name = "Nurino"
+Template = "Arcanum Researcher"
+
+[weenie.did]
+Setup = 0x02000001
+MotionTable = 0x09000001
+SoundTable = 0x20000001
+PaletteBase = 0x0400007E
+Icon = 0x06001036
+
+[weenie.attribute]
+Strength = { init_level = 190 }
+Endurance = { init_level = 220 }
+Quickness = { init_level = 180 }
+Coordination = { init_level = 195 }
+Focus = { init_level = 290 }
+Self = { init_level = 290 }
+
+[weenie.vital]
+MaxHealth = { init_level = 196, current_level = 306 }
+MaxStamina = { init_level = 196, current_level = 416 }
+MaxMana = { init_level = 196, current_level = 486 }
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 5854
+stack_size = 1
+palette = 5
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 72965
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "NurinoPart3Done@2"
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 72966
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Thank you, but I can read the original. That's for your collection, and for posterity."
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 41207
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 1
+extent = 1.0
+message = "NurinoPart1Done"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 2
+extent = 1.0
+message = "NurinoPart1Start"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 3
+extent = 1.0
+message = "NurinoPart2Start"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 4
+extent = 1.0
+message = "Fascinating!"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 5
+extent = 1.0
+message = "These appear to be exceptionally advanced when compared even to the most intricate Empyrean Golems. I've never seen anything like this."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 6
+extent = 1.0
+message = "Nurino sets the large gear aside and examines the head very carefully."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 7
+extent = 1.0
+message = "There seems to be a great deal of interlocked parts in this head..."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 8
+extent = 1.0
+message = "What's this? Some sort of socket? Hmmm..."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 9
+extent = 1.0
+message = "Nurino pulls out a book, flipping quickly through the pages and comparing diagrams to the socket in the head."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 10
+extent = 1.0
+message = "It just might work..."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 11
+extent = 1.0
+message = "In my studies, I've heard of a gem that should fit in this socket. The last known owner of this gem was the undead, Rytheran. As, last I heard, he was having problems in the Direlands, why don't you go, um, explore for this gem in his Library. if you happen to find this strange gem, and happen to accidently pocket it and return to me, we can see if I can make this golem function."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 12
+extent = 1.0
+message = "You should begin your search for the Mana Gem in Rytheran's Library. It's the only place where I've heard reports of a gem that matches the general dimensions of the socket I found in the head of this golem-like contraption."
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 72964
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 1
+extent = 1.0
+message = "NurinoPart2Done"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 2
+extent = 1.0
+message = "NurinoPart2Start"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 3
+extent = 1.0
+message = "NurinoPart3Start"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 4
+extent = 1.0
+message = "Beautiful! It looks like it'll fit!\""
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 5
+delay = 1.0
+extent = 1.0
+message = "Nurino flips the head over in his hand, working the gem into the socket with the other."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 6
+delay = 1.0
+extent = 1.0
+message = "Now, we'll see if this works...\""
+
+[[weenie.emote.action]]
+type = "Generate"
+order = 7
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 8
+delay = 1.0
+extent = 1.0
+message = "With a whirring click, the head begins to generate small internal lights and a crackling sound."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 9
+delay = 1.0
+extent = 1.0
+message = "The Gear Knight Head yells, \"Have at thee!\""
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 10
+delay = 1.0
+extent = 1.0
+message = "The Gear Knight Head yells, \"This is one Gear Knight you won't defeat so easily!\""
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 11
+delay = 1.0
+extent = 1.0
+message = "The Gear Knight Head says, \"Oh, where am I?\""
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 12
+delay = 1.0
+extent = 1.0
+message = "The Gear Knight Head begins to spit out sparks."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 13
+delay = 1.0
+extent = 1.0
+message = "The Gear Knight Head says, \"Initiating diagnostic scan... Massive internal and external damage. Missing 95% of systems. Status: Critical.\""
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 14
+delay = 1.0
+extent = 1.0
+message = "The Gear Knight Head says, \"Well, this is unfortunate...\""
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 15
+delay = 1.0
+extent = 1.0
+message = "The Gear Knight Head spits out a gout of sparks and smoke."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 16
+delay = 1.0
+extent = 1.0
+message = "The Gear Knight Head says, \"Seek the *crack* book! Lyceum... Knorr... Tome. Directions... for *fizzle* Healing... Us.\""
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 17
+delay = 1.0
+extent = 1.0
+message = "The Gear Knight Head says, \"Aetherium Core Failure. Shutting down...\""
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 18
+delay = 1.0
+extent = 1.0
+message = "Oh my..."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 19
+delay = 1.0
+extent = 1.0
+message = "This seems to be a lot more than a Golem."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 20
+delay = 1.0
+extent = 1.0
+message = "If I could garner your assistance once again, I was wondering if you could go retrieve this tome the Gear Knight head mentioned. If it still exists, it could be the key to bringing this being back."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 21
+delay = 1.0
+extent = 1.0
+message = "If this book is a guide for these beings, these Gear Knights, then it was likely a highly valued tome. Things of such an occult nature were usually stored, as I've been told by other adventurers who've been there, in the deeper sections of the Lyceum."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 22
+delay = 1.0
+extent = 1.0
+message = "If you could find your way into the Lyceum of Knorr, and find this occult tome, we may be able to unravel this mystery once and for all."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 23
+delay = 1.0
+extent = 1.0
+message = "I'll be here if you need me, seeing what I can make of these parts..."
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 41204
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Very well, I can always use this for my research. I can reward you thusly instead."
+
+[[weenie.emote.action]]
+type = "AwardLevelProportionalXP"
+order = 1
+extent = 1.0
+min_64 = 0
+max_64 = 49539309
+display = false
+percent = 0.05
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+order = 1
+extent = 1.0
+message = "Level_130-999"
+min = 130
+max = 999
+stat = 25
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "NurinoPart3Done"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Thank you again for your assistance. In all my researches, I never expected to find an entire sentient race of golem-like creatures. I could spend my entire life researching and studying these Gear Knights!"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "NurinoPart2Done"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Have you found the tome mentioned by the head?"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Before it... fizzled, the head noted the existence of a book in the Lyceum of Knorr. I leave it up to you to find your way to Knorr and retrieve this occult tome."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "Look in the deeper sections. The more valued an item was in the Lyceum, the deeper in it was placed."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "NurinoPart1Done"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Were you able to retrieve the gem from Rytheran's Library?"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "NurinoPart3Done@2"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Thank you again for your assistance. In all my researches, I never expected to find an entire sentient race of golem-like creatures. I could spend my entire life researching and studying these Gear Knights!"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "NurinoPart2Done@2"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "NurinoPart1Done@2"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "NurinoPart1Done@2"
+
+[[weenie.emote.action]]
+type = "TakeItems"
+extent = 1.0
+destination_type = 0
+weenie_class_id = 72965
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 1
+extent = 1.0
+message = "NurinoPart3Done"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 2
+extent = 1.0
+message = "NurinoPart3Start"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 3
+extent = 1.0
+message = "NurinoPart1Done"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 4
+extent = 1.0
+message = "NurinoPart2Done"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 5
+extent = 1.0
+message = "Fascinating. Of course, it's written in Empyrean, and in the rather esoteric hand of a true scholar of mysteries. Let me take that and see if I can translate it for us both."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 6
+extent = 1.0
+message = "This is amazing! The whole first section of this book appears to be a documentary of the Empyrean exploration of the Gear Knight world, as well as their interaction with the Gear Knights, up through the Olthoi Invasion and the collapse of the Portal Network!"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 7
+extent = 1.0
+message = "I've never seen such a detailed study of a race of beings before. The whole second half of this book is filled with diagrams and notes on how these Gear Knights work. I don't even know where to begin..."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 8
+extent = 1.0
+message = "Oh, sorry. I almost forgot you there for a minute. Please, let me give you this copy of the history. I'm afraid these diagrams defy simple translation."
+
+[[weenie.emote.action]]
+type = "AwardLevelProportionalXP"
+order = 9
+extent = 1.0
+min_64 = 0
+max_64 = 297235856
+display = false
+percent = 0.3
+
+[[weenie.emote.action]]
+type = "Give"
+order = 10
+extent = 1.0
+destination_type = 0
+weenie_class_id = 72966
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 11
+extent = 1.0
+message = "Also, I was able to fashion this large gear into something you may find useful."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 12
+extent = 1.0
+destination_type = 0
+weenie_class_id = 41204
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "NurinoPart3Done"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "NurinoPart2Done"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "NurinoPart2Done"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "NurinoPart1Done"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "NurinoPart1Done"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Greetings."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "My name is Nurino. I am a researcher for the Arcanum who specializes in ancient constructs. I've recently heard both rumors and reports of some strange parts being seen that could be a portion of some ancient form of Golem. I would be very interested in piecing together the truth of these rumors, and if they are true, piecing together this Golem itself."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "The majority of the reports have come from adventurers who were dealing with some problem with thugs. I sent a scout to look in the areas reported, but the pieces seem to have been moved. Perhaps the pieces can be found wherever these thugs have gone?"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 3
+extent = 1.0
+message = "NurinoPart1Start"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "NurinoPart3Done@2"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "NurinoPart2Done@2"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "NurinoPart1Done@2"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Were you able to retrieve the pieces from the Thug Hideout?"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "NurinoPart2Done@2"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Were you able to retrieve the gem from Rytheran's Library?"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "Level_130-999"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "NurinoPart3Done"
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "Level_130-999"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You are not powerful enough to aid me, adventurer."
+
+[[weenie.generator]]
+probability = -1.0
+weenie_class_id = 72967
+delay = 180.0
+init_create = 1
+max_create = 1
+when_create = 1
+where_create = 4
+stack_size = 0
+palette_id = 0
+shade = 0.0
+obj_cell_id = 0x934B000C
+origin_x = 32.2823
+origin_y = 75.5707
+origin_z = 20.658
+angles_w = 0.382684
+angles_x = 0.0
+angles_y = 0.0
+angles_z = -0.92388

@@ -1,0 +1,109 @@
+[[weenie]]
+class = 51379
+class_name = "ace51379-kulbronzegear"
+type = "Creature"
+last_modified = "2021-11-01 00:00:00"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/Dreams_of_Torment)" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 99
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+Level = 210
+PhysicsState = 6292504
+RadarBlipColor = 8
+ShowableOnRadar = 4
+HearLocalSignals = 1
+HearLocalSignalsRadius = 50
+
+[weenie.bool]
+Stuck = true
+Attackable = false
+
+[weenie.float]
+ArmorModVsSlash = 1.0
+ArmorModVsPierce = 1.0
+ArmorModVsBludgeon = 1.0
+ArmorModVsCold = 1.0
+ArmorModVsFire = 1.0
+ArmorModVsAcid = 1.0
+ArmorModVsElectric = 1.0
+DefaultScale = 1.3
+UseRadius = 2.0
+ResistSlash = 1.0
+ResistPierce = 1.0
+ResistBludgeon = 1.0
+ResistFire = 1.0
+ResistCold = 1.0
+ResistAcid = 1.0
+ResistElectric = 1.0
+
+[weenie.string]
+Name = "Kul Bronzegear"
+
+[weenie.did]
+Setup = 0x02001907
+MotionTable = 0x090001A8
+SoundTable = 0x200000D3
+PaletteBase = 0x0400007E
+Icon = 0x06002B2E
+HairPalette = 0x04001F66
+EyesPalette = 0x04001F40
+SkinPalette = 0x04001F5B
+PhysicsEffectTable = 0x340000CA
+
+[weenie.attribute]
+Strength = { init_level = 290 }
+Endurance = { init_level = 200 }
+Quickness = { init_level = 290 }
+Coordination = { init_level = 290 }
+Focus = { init_level = 260 }
+Self = { init_level = 200 }
+
+[weenie.vital]
+MaxHealth = { init_level = 9196, current_level = 9296 }
+MaxStamina = { init_level = 9196, current_level = 9396 }
+MaxMana = { init_level = 196, current_level = 396 }
+
+[weenie.skill]
+MeleeDefense = { sac = 2, init_level = 132 }
+MissileDefense = { sac = 2, init_level = 149 }
+MagicDefense = { sac = 2, init_level = 170 }
+ManaConversion = { sac = 2, init_level = 149 }
+CreatureEnchantment = { sac = 2, init_level = 149 }
+LifeMagic = { sac = 2, init_level = 149 }
+WarMagic = { sac = 2, init_level = 149 }
+TwoHandedCombat = { sac = 2, init_level = 707 }
+VoidMagic = { sac = 2, init_level = 149 }
+HeavyWeapons = { sac = 2, init_level = 707 }
+LightWeapons = { sac = 2, init_level = 707 }
+FinesseWeapons = { sac = 2, init_level = 707 }
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "As you reach towards Kul Bronzegear, the Gearknight begins to speak."
+
+[[weenie.emote.action]]
+type = "Say"
+order = 1
+delay = 3.0
+message = "Purge the flawed. They must be exterminated."
+
+[[weenie.emote.action]]
+type = "LocalSignal"
+order = 2
+delay = 3.0
+extent = 1.0
+message = "StartFight"
+
+[[weenie.emote.action]]
+type = "DeleteSelf"
+order = 3
+extent = 1.0

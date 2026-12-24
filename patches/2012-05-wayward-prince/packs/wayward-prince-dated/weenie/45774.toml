@@ -1,0 +1,153 @@
+[[weenie]]
+class = 45774
+class_name = "ace45774-apparitionofboreleanstrathelar"
+type = "Creature"
+last_modified = "2023-05-15 03:25:02"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/Wayward_Prince)" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 31
+PaletteTemplate = 39
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 1
+Level = 217
+PhysicsState = 6292504
+RadarBlipColor = 8
+Gender = 1
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+HeritageGroup = 1
+HearLocalSignals = 1
+HearLocalSignalsRadius = 20
+
+[weenie.bool]
+Stuck = true
+Attackable = false
+
+[weenie.float]
+UseRadius = 3.0
+
+[weenie.string]
+Name = "Apparition of Borelean Strathelar"
+Template = "Prince of New Aluvia"
+
+[weenie.did]
+Setup = 0x02000001
+MotionTable = 0x09000001
+SoundTable = 0x20000001
+PaletteBase = 0x0400007E
+ClothingBase = 0x100007A1
+Icon = 0x06001036
+EyesTexture = 0x05001130
+NoseTexture = 0x05001173
+MouthTexture = 0x050011D1
+HairPalette = 0x04001FB3
+EyesPalette = 0x040004B0
+SkinPalette = 0x040002B7
+
+[weenie.iid]
+ActivationTarget = 0x7594E030
+
+[weenie.attribute]
+Strength = { init_level = 290 }
+Endurance = { init_level = 200 }
+Quickness = { init_level = 290 }
+Coordination = { init_level = 290 }
+Focus = { init_level = 240 }
+Self = { init_level = 200 }
+
+[weenie.vital]
+MaxHealth = { init_level = 196, current_level = 296 }
+MaxStamina = { init_level = 196, current_level = 396 }
+MaxMana = { init_level = 196, current_level = 396 }
+
+[[weenie.emote]]
+category = "ReceiveLocalSignal"
+probability = 1.0
+quest = "StartScene"
+
+[[weenie.emote.action]]
+type = "LocalBroadcast"
+extent = 1.0
+message = "Borelean stares intently at the Book of Eibhil, seeming deep in thought."
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 1
+extent = 1.0
+motion = 0x1300008B
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 2
+delay = 2.0
+extent = 1.0
+motion = 0x13000083
+
+[[weenie.emote.action]]
+type = "Say"
+order = 3
+delay = 2.0
+message = "There has to be some way to perform this ritual without sacrificing another's life. There has to be."
+
+[[weenie.emote.action]]
+type = "LocalBroadcast"
+order = 4
+delay = 3.0
+extent = 1.0
+message = "A seductive female voice echoes in your mind, \"Without the spark of a fading spirit, her own spirit will be weakened, likely to the point where she cannot be revived. Would you let such a simple fear hold you back? What is the cost of one spirit compared to the return of your beloved wife?\""
+
+[[weenie.emote.action]]
+type = "LocalBroadcast"
+order = 5
+delay = 3.0
+extent = 1.0
+message = "Borelean thinks for a moment, seeming conflicted."
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 6
+delay = 2.0
+extent = 1.0
+motion = 0x13000085
+
+[[weenie.emote.action]]
+type = "Say"
+order = 7
+delay = 1.0
+message = "No. There must be another way. What if several each gave of themselves willingly? From what you've said, the life energy needed for this ritual need not come from a single spirit."
+
+[[weenie.emote.action]]
+type = "LocalBroadcast"
+order = 8
+delay = 3.0
+extent = 1.0
+message = "A seductive female voice echoes in your mind, \"You would offer willing sacrifice? From several, as opposed to the totality of one? Very well, but each must swear by blood and spirit to me, and to me alone. Only then will there be enough power to attempt this.\""
+
+[[weenie.emote.action]]
+type = "Say"
+order = 9
+delay = 3.0
+message = "It shall be done. I'll spread the word to my closest Knights and her Handmaidens. All will be sworn to secrecy, and those who volunteer willingly will join in the ritual."
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 10
+delay = 1.0
+extent = 1.0
+motion = 0x13000089
+
+[[weenie.emote.action]]
+type = "LocalBroadcast"
+order = 11
+delay = 4.0
+extent = 1.0
+message = "You hear a whisper in your mind that Borelean does not seem to hear, \"It is unorthodox, but done properly, and I will get to feast on the spirits of many. These fools know not what they offer, nor the totality of their price.\""
+
+[[weenie.emote.action]]
+type = "Activate"
+order = 12
+delay = 2.0
+extent = 1.0

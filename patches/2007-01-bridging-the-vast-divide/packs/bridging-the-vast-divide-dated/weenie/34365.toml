@@ -1,0 +1,319 @@
+[[weenie]]
+class = 34365
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "set again as what its lists name comes" }
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 34364
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 1
+extent = 1.0
+motion = 0x4000001C
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "Ookami Kiri takes the note with a polite bow, and then reads over it quickly."
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 3
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 4
+delay = 1.0
+extent = 1.0
+message = "It seems, looking at this medallion, that Sayuji Jina-san's fears have born fruit. My Mistress feared that this may have been the case, and has left me with a course of action, which I will now pass on to you."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 5
+delay = 1.0
+extent = 1.0
+message = "There is an Enlightened Master of the Tanada Clan, one who came to Dereth in the beginnings of the Portals appearing in Sho lands. My Mistress has left me with a message to send to him, to seek his aid should Jina-san's fears prove true. If this corruption upon the Tanada Clan of the Nanjou Shou-Jen be a recent one, which it does seem to be, then he may be free of it still."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 6
+delay = 1.0
+extent = 1.0
+message = "Take this letter to the Tanada training school, hidden at 66.3N, 7.6E, and deliver it to Master Seijuro. Be warned, however, that the students of this school will not take kindly to your arrival, and you will need to prove your worth to meet Master Seijuro, much as you did in gaining this medallion for Jina-san."
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 7
+extent = 1.0
+message = "TanadaHouseofEarth_Flag"
+
+[[weenie.emote.action]]
+type = "Give"
+order = 8
+extent = 1.0
+destination_type = 0
+weenie_class_id = 87656
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 87670
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 1
+extent = 1.0
+motion = 0x4000001C
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "Ookami Kiri examines the medallion intently, while you tell her of your encounter with Master Seijuro."
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 3
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 4
+delay = 1.0
+extent = 1.0
+message = "This is the response Master Seijuro has sent? Very well, I will get it to my Mistress with all haste. Thank you for your assistance in this. It is greatly appreciated."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 5
+delay = 1.0
+extent = 1.0
+message = "Here, take this letter to Sayuji Jina, in Shoushi. I believe she has a reward for you, for all that you have done to aid us."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 6
+extent = 1.0
+destination_type = 0
+weenie_class_id = 87671
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 34567
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+order = 1
+extent = 1.0
+message = "TanadaClanMedallionTurnIn"
+min = 1
+max = 2147483647
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Greetings."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TanadaClanMedallionTurnIn"
+
+[[weenie.emote.action]]
+type = "IncrementQuest"
+extent = 1.0
+message = "TanadaClanMedallionTurnIn"
+amount = 1
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 1
+extent = 1.0
+message = "ReceivedTitleInitiateoftheBlade"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "ReceivedTitleInitiateoftheBlade"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "MedallionReward"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TanadaClanMedallionTurnIn@25"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "TanadaHouseofWaterQuest_Flag"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TanadaHouseofWaterQuest_Flag"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You have brought Jina-san and I 25 of these medallions now. Your aid in this requires a special reward. Here, allow me to reward you appropriately."
+
+[[weenie.emote.action]]
+type = "AwardLevelProportionalXP"
+order = 1
+extent = 1.0
+min_64 = 0
+max_64 = 1386393
+display = false
+percent = 0.03
+
+[[weenie.emote.action]]
+type = "AddCharacterTitle"
+order = 2
+extent = 1.0
+amount = 488
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 3
+extent = 1.0
+message = "ReceivedTitleInitiateoftheBlade"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 4
+delay = 1.0
+extent = 1.0
+message = "Ookami Kiri grants you the title, \"Initiate of the Blade\"."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 5
+delay = 1.0
+extent = 1.0
+message = "If you find any more of these, please bring them to either Sayuji Jina, or myself. Your assistance in this is greatly appreciated."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "ReceivedTitleInitiateoftheBlade"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "TanadaClanMedallionTurnIn@25"
+min = 25
+max = 2147483647
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "TanadaHouseofWaterQuest_Flag"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "MedallionReward"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "TanadaClanMedallionTurnIn@25"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "MedallionReward"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "TanadaClanMedallionTurnIn"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "A medallion from one of the elusive Tanada Clan? This may aid in my research into their appearance in Dereth. I will gladly reward you for any of these that you come across. Here, allow me to reward you for this one."
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 1
+extent = 1.0
+message = "TanadaClanMedallionTurnIn"
+
+[[weenie.emote.action]]
+type = "AwardLevelProportionalXP"
+order = 2
+extent = 1.0
+min_64 = 0
+max_64 = 1386393
+display = false
+percent = 0.03
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "MedallionReward"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "Thank you for this. I should be able to add this to my research into the Tanada Clan, and hopefully come up with a method to free the Tanada from their corruption. Here, allow me to reward you once again."
+
+[[weenie.emote.action]]
+type = "AwardLevelProportionalXP"
+order = 1
+extent = 1.0
+min_64 = 0
+max_64 = 1386393
+display = false
+percent = 0.03
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "If you find any more of these, please bring them to either Sayuji Jina, or myself. Your assistance in this is greatly appreciated."

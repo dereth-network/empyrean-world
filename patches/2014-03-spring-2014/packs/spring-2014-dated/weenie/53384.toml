@@ -1,0 +1,3936 @@
+[[weenie]]
+class = 53384
+class_name = "ace53384-professoroflifemagic"
+type = "Creature"
+last_modified = "2021-11-01 00:00:00"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/Spring_2014)" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 31
+PaletteTemplate = 17
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+Level = 200
+PhysicsState = 6292504
+RadarBlipColor = 8
+Gender = 2
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+HeritageGroup = 3
+
+[weenie.bool]
+Stuck = true
+IgnoreCollisions = true
+ReportCollisions = true
+GravityStatus = true
+Attackable = false
+ReportCollisionsAsEnvironment = true
+AllowEdgeSlide = true
+
+[weenie.float]
+Shade = 0.236
+UseRadius = 3.0
+
+[weenie.string]
+Name = "Professor of Life Magic"
+Template = "Spell Instructor"
+
+[weenie.did]
+Setup = 0x0200004E
+MotionTable = 0x09000001
+SoundTable = 0x20000002
+PaletteBase = 0x0400007E
+ClothingBase = 0x10000198
+Icon = 0x06001036
+EyesTexture = 0x05001058
+NoseTexture = 0x0500106F
+MouthTexture = 0x050010AC
+HairPalette = 0x04001FC7
+EyesPalette = 0x040004AF
+SkinPalette = 0x040004A4
+
+[weenie.attribute]
+Strength = { init_level = 240 }
+Endurance = { init_level = 200 }
+Quickness = { init_level = 250 }
+Coordination = { init_level = 200 }
+Focus = { init_level = 290 }
+Self = { init_level = 290 }
+
+[weenie.vital]
+MaxHealth = { current_level = 296 }
+MaxStamina = { current_level = 396 }
+MaxMana = { current_level = 486 }
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.085
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000051
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.1
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000052
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.15
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000053
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.2
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000054
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 0.1
+extent = 1.0
+message = "I have been asked to impart my knowledge of the adventurers of this world."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "I can teach you all of the Life spells in a given level."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "If you wish to learn these spells, simply tell me which level you'd like to learn."
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "lvl1yesno"
+
+[[weenie.emote.action]]
+type = "InqSkillStat"
+delay = 0.1
+extent = 1.0
+message = "lvl1skillcheck"
+min = 1
+max = 900
+stat = 33
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "lvl1skillcheck"
+
+[[weenie.emote.action]]
+type = "InqOwnsItems"
+extent = 1.0
+message = "lvl1currencycheck"
+destination_type = 0
+weenie_class_id = 2624
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "lvl1currencycheck"
+
+[[weenie.emote.action]]
+type = "TakeItems"
+extent = 1.0
+destination_type = 0
+weenie_class_id = 2624
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "Health, wealth and happiness is all one can ask for..."
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "lvl1"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "lvl2yesno"
+
+[[weenie.emote.action]]
+type = "InqSkillStat"
+delay = 0.1
+extent = 1.0
+message = "lvl2skillcheck"
+min = 10
+max = 900
+stat = 33
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "lvl2skillcheck"
+
+[[weenie.emote.action]]
+type = "InqOwnsItems"
+extent = 1.0
+message = "lvl2currencycheck"
+destination_type = 0
+weenie_class_id = 7374
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "lvl2currencycheck"
+
+[[weenie.emote.action]]
+type = "TakeItems"
+extent = 1.0
+destination_type = 0
+weenie_class_id = 7374
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "Health, wealth and happiness is all one can ask for..."
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "lvl2"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "lvl3yesno"
+
+[[weenie.emote.action]]
+type = "InqSkillStat"
+delay = 0.1
+extent = 1.0
+message = "lvl3skillcheck"
+min = 50
+max = 900
+stat = 33
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "lvl3skillcheck"
+
+[[weenie.emote.action]]
+type = "InqOwnsItems"
+extent = 1.0
+message = "lvl3currencycheck"
+destination_type = 0
+weenie_class_id = 7377
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "lvl3currencycheck"
+
+[[weenie.emote.action]]
+type = "TakeItems"
+extent = 1.0
+destination_type = 0
+weenie_class_id = 7377
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "Health, wealth and happiness is all one can ask for..."
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "lvl3"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "lvl4yesno"
+
+[[weenie.emote.action]]
+type = "InqSkillStat"
+delay = 0.1
+extent = 1.0
+message = "lvl4skillcheck"
+min = 100
+max = 900
+stat = 33
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "lvl4skillcheck"
+
+[[weenie.emote.action]]
+type = "InqOwnsItems"
+extent = 1.0
+message = "lvl4currencycheck"
+destination_type = 0
+weenie_class_id = 20630
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "lvl4currencycheck"
+
+[[weenie.emote.action]]
+type = "TakeItems"
+extent = 1.0
+destination_type = 0
+weenie_class_id = 20630
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "Health, wealth and happiness is all one can ask for..."
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "lvl4"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "lvl5yesno"
+
+[[weenie.emote.action]]
+type = "InqSkillStat"
+delay = 0.1
+extent = 1.0
+message = "lvl5skillcheck"
+min = 150
+max = 900
+stat = 33
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "lvl5skillcheck"
+
+[[weenie.emote.action]]
+type = "InqOwnsItems"
+extent = 1.0
+message = "lvl5currencycheck"
+destination_type = 0
+weenie_class_id = 20630
+stack_size = 2
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "lvl5currencycheck"
+
+[[weenie.emote.action]]
+type = "TakeItems"
+extent = 1.0
+destination_type = 0
+weenie_class_id = 20630
+stack_size = 2
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "Health, wealth and happiness is all one can ask for..."
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "lvl5"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "lvl6yesno"
+
+[[weenie.emote.action]]
+type = "InqSkillStat"
+delay = 0.1
+extent = 1.0
+message = "lvl6skillcheck"
+min = 200
+max = 900
+stat = 33
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "lvl6skillcheck"
+
+[[weenie.emote.action]]
+type = "InqOwnsItems"
+extent = 1.0
+message = "lvl6currencycheck"
+destination_type = 0
+weenie_class_id = 20630
+stack_size = 12
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "lvl6currencycheck"
+
+[[weenie.emote.action]]
+type = "TakeItems"
+extent = 1.0
+destination_type = 0
+weenie_class_id = 20630
+stack_size = 12
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "Health, wealth and happiness is all one can ask for..."
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "lvl6"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "lvl7yesno"
+
+[[weenie.emote.action]]
+type = "InqSkillStat"
+delay = 0.1
+extent = 1.0
+message = "lvl7skillcheck"
+min = 250
+max = 900
+stat = 33
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "lvl7skillcheck"
+
+[[weenie.emote.action]]
+type = "InqOwnsItems"
+extent = 1.0
+message = "lvl7currencycheck"
+destination_type = 0
+weenie_class_id = 20630
+stack_size = 24
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "lvl7currencycheck"
+
+[[weenie.emote.action]]
+type = "TakeItems"
+extent = 1.0
+destination_type = 0
+weenie_class_id = 20630
+stack_size = 24
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "Health, wealth and happiness is all one can ask for..."
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "lvl7"
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "lvl1yesno"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Let me know if I can assist you in the future."
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "lvl1skillcheck"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "I'm afraid you are not skilled enough in the art of Life Magic for me to teach you the level one spells."
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "lvl1currencycheck"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "I'm afraid you're lacking in funds."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "I'll need an L note to teach you the level one life spells."
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "lvl2yesno"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Let me know if I can assist you in the future."
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "lvl2skillcheck"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "I'm afraid you are not skilled enough in the art of Life Magic for me to teach you the level two spells."
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "lvl2currencycheck"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "I'm afraid you're lacking in funds."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "I'll need a CL note to teach you the level two life spells."
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "lvl3yesno"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Let me know if I can assist you in the future."
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "lvl3skillcheck"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "I'm afraid you are not skilled enough in the art of Life Magic for me to teach you the level three spells."
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "lvl3currencycheck"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "I'm afraid you're lacking in funds."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "I'll need a DCCL note to teach you the level three life spells."
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "lvl4yesno"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Let me know if I can assist you in the future."
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "lvl4skillcheck"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "I'm afraid you are not skilled enough in the art of Life Magic for me to teach you the level four spells."
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "lvl4currencycheck"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "I'm afraid you're lacking in funds."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "I'll need an MMD note to teach you the level four life spells."
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "lvl5yesno"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Let me know if I can assist you in the future."
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "lvl5skillcheck"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "I'm afraid you are not skilled enough in the art of Life Magic for me to teach you the level five spells."
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "lvl5currencycheck"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "I'm afraid you're lacking in funds."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "I'll need 2 MMD notes to teach you the level five life spells."
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "lvl6yesno"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Let me know if I can assist you in the future."
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "lvl6skillcheck"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "I'm afraid you are not skilled enough in the art of Life Magic for me to teach you the level six spells."
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "lvl6currencycheck"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "I'm afraid you're lacking in funds."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "I'll need 12 MMD notes to teach you the level six life spells."
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "lvl7yesno"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Let me know if I can assist you in the future."
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "lvl7skillcheck"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "I'm afraid you are not skilled enough in the art of Life Magic for me to teach you the level seven spells."
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "lvl7currencycheck"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "I'm afraid you're lacking in funds."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "I'll need 24 MMD notes to teach you the level seven life spells."
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "lvl1"
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 1
+delay = 0.135
+extent = 1.0
+spell_id = 23
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 2
+delay = 0.135
+extent = 1.0
+spell_id = 24
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 3
+delay = 0.135
+extent = 1.0
+spell_id = 1195
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 4
+delay = 0.135
+extent = 1.0
+spell_id = 7
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 5
+delay = 0.135
+extent = 1.0
+spell_id = 5
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 6
+delay = 0.135
+extent = 1.0
+spell_id = 6
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 7
+delay = 0.135
+extent = 1.0
+spell_id = 25
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 8
+delay = 0.135
+extent = 1.0
+spell_id = 1219
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 9
+delay = 0.135
+extent = 1.0
+spell_id = 1183
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 10
+delay = 0.135
+extent = 1.0
+spell_id = 1177
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 11
+delay = 0.135
+extent = 1.0
+spell_id = 194
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 12
+delay = 0.135
+extent = 1.0
+spell_id = 171
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 13
+delay = 0.135
+extent = 1.0
+spell_id = 218
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 14
+delay = 0.135
+extent = 1.0
+spell_id = 206
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 15
+delay = 0.135
+extent = 1.0
+spell_id = 212
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 16
+delay = 0.135
+extent = 1.0
+spell_id = 159
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 17
+delay = 0.135
+extent = 1.0
+spell_id = 165
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 18
+delay = 0.135
+extent = 1.0
+spell_id = 53
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 19
+delay = 0.135
+extent = 1.0
+spell_id = 54
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 20
+delay = 0.135
+extent = 1.0
+spell_id = 1237
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 21
+delay = 0.135
+extent = 1.0
+spell_id = 1260
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 22
+delay = 0.135
+extent = 1.0
+spell_id = 1249
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 23
+delay = 0.135
+extent = 1.0
+spell_id = 1278
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 24
+delay = 0.135
+extent = 1.0
+spell_id = 1272
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 25
+delay = 0.135
+extent = 1.0
+spell_id = 1225
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 26
+delay = 0.135
+extent = 1.0
+spell_id = 9
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 27
+delay = 0.135
+extent = 1.0
+spell_id = 1243
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 28
+delay = 0.135
+extent = 1.0
+spell_id = 1290
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 29
+delay = 0.135
+extent = 1.0
+spell_id = 1296
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 30
+delay = 0.135
+extent = 1.0
+spell_id = 1664
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 31
+delay = 0.135
+extent = 1.0
+spell_id = 1676
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 32
+delay = 0.135
+extent = 1.0
+spell_id = 509
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 33
+delay = 0.135
+extent = 1.0
+spell_id = 515
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 34
+delay = 0.135
+extent = 1.0
+spell_id = 521
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 35
+delay = 0.135
+extent = 1.0
+spell_id = 1115
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 36
+delay = 0.135
+extent = 1.0
+spell_id = 1109
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 37
+delay = 0.135
+extent = 1.0
+spell_id = 1127
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 38
+delay = 0.135
+extent = 1.0
+spell_id = 1024
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 39
+delay = 0.135
+extent = 1.0
+spell_id = 1018
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 40
+delay = 0.135
+extent = 1.0
+spell_id = 1048
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 41
+delay = 0.135
+extent = 1.0
+spell_id = 1036
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 42
+delay = 0.135
+extent = 1.0
+spell_id = 1030
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 43
+delay = 0.135
+extent = 1.0
+spell_id = 1060
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 44
+delay = 0.135
+extent = 1.0
+spell_id = 19
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 45
+delay = 0.135
+extent = 1.0
+spell_id = 20
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 46
+delay = 0.135
+extent = 1.0
+spell_id = 21
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 47
+delay = 0.135
+extent = 1.0
+spell_id = 1072
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 48
+delay = 0.135
+extent = 1.0
+spell_id = 1066
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 49
+delay = 0.135
+extent = 1.0
+spell_id = 1084
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 50
+delay = 0.135
+extent = 1.0
+spell_id = 1139
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 51
+delay = 0.135
+extent = 1.0
+spell_id = 1133
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 52
+delay = 0.135
+extent = 1.0
+spell_id = 1151
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 53
+delay = 0.135
+extent = 1.0
+spell_id = 2760
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 54
+delay = 0.135
+extent = 1.0
+spell_id = 2774
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 55
+delay = 0.135
+extent = 1.0
+spell_id = 2767
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 56
+delay = 0.135
+extent = 1.0
+spell_id = 1960
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 57
+delay = 0.135
+extent = 1.0
+spell_id = 1957
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 58
+delay = 1.5
+extent = 1.0
+message = "May this knowledge allow you to heal this world."
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 59
+extent = 1.0
+message = "RESET"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "lvl2"
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 1
+delay = 0.135
+extent = 1.0
+spell_id = 1313
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 2
+delay = 0.135
+extent = 1.0
+spell_id = 1308
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 3
+delay = 0.135
+extent = 1.0
+spell_id = 1196
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 4
+delay = 0.135
+extent = 1.0
+spell_id = 1172
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 5
+delay = 0.135
+extent = 1.0
+spell_id = 1162
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 6
+delay = 0.135
+extent = 1.0
+spell_id = 1157
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 7
+delay = 0.135
+extent = 1.0
+spell_id = 1323
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 8
+delay = 0.135
+extent = 1.0
+spell_id = 1220
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 9
+delay = 0.135
+extent = 1.0
+spell_id = 1184
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 10
+delay = 0.135
+extent = 1.0
+spell_id = 1178
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 11
+delay = 0.135
+extent = 1.0
+spell_id = 195
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 12
+delay = 0.135
+extent = 1.0
+spell_id = 172
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 13
+delay = 0.135
+extent = 1.0
+spell_id = 219
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 14
+delay = 0.135
+extent = 1.0
+spell_id = 207
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 15
+delay = 0.135
+extent = 1.0
+spell_id = 213
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 16
+delay = 0.135
+extent = 1.0
+spell_id = 160
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 17
+delay = 0.135
+extent = 1.0
+spell_id = 166
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 18
+delay = 0.135
+extent = 1.0
+spell_id = 184
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 19
+delay = 0.135
+extent = 1.0
+spell_id = 189
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 20
+delay = 0.135
+extent = 1.0
+spell_id = 1238
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 21
+delay = 0.135
+extent = 1.0
+spell_id = 1261
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 22
+delay = 0.135
+extent = 1.0
+spell_id = 1250
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 23
+delay = 0.135
+extent = 1.0
+spell_id = 1279
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 24
+delay = 0.135
+extent = 1.0
+spell_id = 1273
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 25
+delay = 0.135
+extent = 1.0
+spell_id = 1226
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 26
+delay = 0.135
+extent = 1.0
+spell_id = 1255
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 27
+delay = 0.135
+extent = 1.0
+spell_id = 1244
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 28
+delay = 0.135
+extent = 1.0
+spell_id = 1291
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 29
+delay = 0.135
+extent = 1.0
+spell_id = 1297
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 30
+delay = 0.135
+extent = 1.0
+spell_id = 1665
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 31
+delay = 0.135
+extent = 1.0
+spell_id = 1677
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 32
+delay = 0.135
+extent = 1.0
+spell_id = 510
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 33
+delay = 0.135
+extent = 1.0
+spell_id = 516
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 34
+delay = 0.135
+extent = 1.0
+spell_id = 522
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 35
+delay = 0.135
+extent = 1.0
+spell_id = 1116
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 36
+delay = 0.135
+extent = 1.0
+spell_id = 1110
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 37
+delay = 0.135
+extent = 1.0
+spell_id = 1128
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 38
+delay = 0.135
+extent = 1.0
+spell_id = 1025
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 39
+delay = 0.135
+extent = 1.0
+spell_id = 1019
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 40
+delay = 0.135
+extent = 1.0
+spell_id = 1049
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 41
+delay = 0.135
+extent = 1.0
+spell_id = 1037
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 42
+delay = 0.135
+extent = 1.0
+spell_id = 1031
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 43
+delay = 0.135
+extent = 1.0
+spell_id = 1061
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 44
+delay = 0.135
+extent = 1.0
+spell_id = 810
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 45
+delay = 0.135
+extent = 1.0
+spell_id = 1090
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 46
+delay = 0.135
+extent = 1.0
+spell_id = 1104
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 47
+delay = 0.135
+extent = 1.0
+spell_id = 1073
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 48
+delay = 0.135
+extent = 1.0
+spell_id = 1067
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 49
+delay = 0.135
+extent = 1.0
+spell_id = 1085
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 50
+delay = 0.135
+extent = 1.0
+spell_id = 1140
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 51
+delay = 0.135
+extent = 1.0
+spell_id = 1134
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 52
+delay = 0.135
+extent = 1.0
+spell_id = 1152
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 53
+delay = 0.135
+extent = 1.0
+spell_id = 2761
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 54
+delay = 0.135
+extent = 1.0
+spell_id = 2775
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 55
+delay = 0.135
+extent = 1.0
+spell_id = 2768
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 56
+delay = 0.135
+extent = 1.0
+spell_id = 1966
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 57
+delay = 0.135
+extent = 1.0
+spell_id = 1963
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 58
+delay = 1.5
+extent = 1.0
+message = "May this knowledge allow you to heal this world."
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 59
+extent = 1.0
+message = "RESET"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "lvl3"
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 1
+delay = 0.135
+extent = 1.0
+spell_id = 1314
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 2
+delay = 0.135
+extent = 1.0
+spell_id = 1309
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 3
+delay = 0.135
+extent = 1.0
+spell_id = 1197
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 4
+delay = 0.135
+extent = 1.0
+spell_id = 1173
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 5
+delay = 0.135
+extent = 1.0
+spell_id = 1163
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 6
+delay = 0.135
+extent = 1.0
+spell_id = 1158
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 7
+delay = 0.135
+extent = 1.0
+spell_id = 1324
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 8
+delay = 0.135
+extent = 1.0
+spell_id = 1221
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 9
+delay = 0.135
+extent = 1.0
+spell_id = 1185
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 10
+delay = 0.135
+extent = 1.0
+spell_id = 1179
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 11
+delay = 0.135
+extent = 1.0
+spell_id = 196
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 12
+delay = 0.135
+extent = 1.0
+spell_id = 173
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 13
+delay = 0.135
+extent = 1.0
+spell_id = 220
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 14
+delay = 0.135
+extent = 1.0
+spell_id = 208
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 15
+delay = 0.135
+extent = 1.0
+spell_id = 214
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 16
+delay = 0.135
+extent = 1.0
+spell_id = 161
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 17
+delay = 0.135
+extent = 1.0
+spell_id = 167
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 18
+delay = 0.135
+extent = 1.0
+spell_id = 185
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 19
+delay = 0.135
+extent = 1.0
+spell_id = 190
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 20
+delay = 0.135
+extent = 1.0
+spell_id = 1239
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 21
+delay = 0.135
+extent = 1.0
+spell_id = 1262
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 22
+delay = 0.135
+extent = 1.0
+spell_id = 1251
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 23
+delay = 0.135
+extent = 1.0
+spell_id = 1280
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 24
+delay = 0.135
+extent = 1.0
+spell_id = 1274
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 25
+delay = 0.135
+extent = 1.0
+spell_id = 1227
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 26
+delay = 0.135
+extent = 1.0
+spell_id = 1256
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 27
+delay = 0.135
+extent = 1.0
+spell_id = 1245
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 28
+delay = 0.135
+extent = 1.0
+spell_id = 1292
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 29
+delay = 0.135
+extent = 1.0
+spell_id = 1298
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 30
+delay = 0.135
+extent = 1.0
+spell_id = 1666
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 31
+delay = 0.135
+extent = 1.0
+spell_id = 1678
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 32
+delay = 0.135
+extent = 1.0
+spell_id = 511
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 33
+delay = 0.135
+extent = 1.0
+spell_id = 517
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 34
+delay = 0.135
+extent = 1.0
+spell_id = 523
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 35
+delay = 0.135
+extent = 1.0
+spell_id = 1117
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 36
+delay = 0.135
+extent = 1.0
+spell_id = 1111
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 37
+delay = 0.135
+extent = 1.0
+spell_id = 1129
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 38
+delay = 0.135
+extent = 1.0
+spell_id = 1026
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 39
+delay = 0.135
+extent = 1.0
+spell_id = 1020
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 40
+delay = 0.135
+extent = 1.0
+spell_id = 1050
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 41
+delay = 0.135
+extent = 1.0
+spell_id = 1038
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 42
+delay = 0.135
+extent = 1.0
+spell_id = 1032
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 43
+delay = 0.135
+extent = 1.0
+spell_id = 1062
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 44
+delay = 0.135
+extent = 1.0
+spell_id = 836
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 45
+delay = 0.135
+extent = 1.0
+spell_id = 1091
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 46
+delay = 0.135
+extent = 1.0
+spell_id = 1105
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 47
+delay = 0.135
+extent = 1.0
+spell_id = 1074
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 48
+delay = 0.135
+extent = 1.0
+spell_id = 1068
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 49
+delay = 0.135
+extent = 1.0
+spell_id = 1086
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 50
+delay = 0.135
+extent = 1.0
+spell_id = 1141
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 51
+delay = 0.135
+extent = 1.0
+spell_id = 1135
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 52
+delay = 0.135
+extent = 1.0
+spell_id = 1153
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 53
+delay = 0.135
+extent = 1.0
+spell_id = 2762
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 54
+delay = 0.135
+extent = 1.0
+spell_id = 2776
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 55
+delay = 0.135
+extent = 1.0
+spell_id = 2769
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 56
+delay = 0.135
+extent = 1.0
+spell_id = 1972
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 57
+delay = 0.135
+extent = 1.0
+spell_id = 1969
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 58
+delay = 1.5
+extent = 1.0
+message = "May this knowledge allow you to heal this world."
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 59
+extent = 1.0
+message = "RESET"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "lvl4"
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 1
+delay = 0.135
+extent = 1.0
+spell_id = 1315
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 2
+delay = 0.135
+extent = 1.0
+spell_id = 1310
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 3
+delay = 0.135
+extent = 1.0
+spell_id = 1198
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 4
+delay = 0.135
+extent = 1.0
+spell_id = 1174
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 5
+delay = 0.135
+extent = 1.0
+spell_id = 1164
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 6
+delay = 0.135
+extent = 1.0
+spell_id = 1159
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 7
+delay = 0.135
+extent = 1.0
+spell_id = 1325
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 8
+delay = 0.135
+extent = 1.0
+spell_id = 1222
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 9
+delay = 0.135
+extent = 1.0
+spell_id = 1186
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 10
+delay = 0.135
+extent = 1.0
+spell_id = 1180
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 11
+delay = 0.135
+extent = 1.0
+spell_id = 197
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 12
+delay = 0.135
+extent = 1.0
+spell_id = 174
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 13
+delay = 0.135
+extent = 1.0
+spell_id = 221
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 14
+delay = 0.135
+extent = 1.0
+spell_id = 209
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 15
+delay = 0.135
+extent = 1.0
+spell_id = 215
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 16
+delay = 0.135
+extent = 1.0
+spell_id = 162
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 17
+delay = 0.135
+extent = 1.0
+spell_id = 168
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 18
+delay = 0.135
+extent = 1.0
+spell_id = 186
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 19
+delay = 0.135
+extent = 1.0
+spell_id = 191
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 20
+delay = 0.135
+extent = 1.0
+spell_id = 1240
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 21
+delay = 0.135
+extent = 1.0
+spell_id = 1263
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 22
+delay = 0.135
+extent = 1.0
+spell_id = 1252
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 23
+delay = 0.135
+extent = 1.0
+spell_id = 1702
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 24
+delay = 0.135
+extent = 1.0
+spell_id = 1275
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 25
+delay = 0.135
+extent = 1.0
+spell_id = 1228
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 26
+delay = 0.135
+extent = 1.0
+spell_id = 1257
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 27
+delay = 0.135
+extent = 1.0
+spell_id = 1246
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 28
+delay = 0.135
+extent = 1.0
+spell_id = 1293
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 29
+delay = 0.135
+extent = 1.0
+spell_id = 1299
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 30
+delay = 0.135
+extent = 1.0
+spell_id = 1667
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 31
+delay = 0.135
+extent = 1.0
+spell_id = 1679
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 32
+delay = 0.135
+extent = 1.0
+spell_id = 512
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 33
+delay = 0.135
+extent = 1.0
+spell_id = 518
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 34
+delay = 0.135
+extent = 1.0
+spell_id = 524
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 35
+delay = 0.135
+extent = 1.0
+spell_id = 1118
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 36
+delay = 0.135
+extent = 1.0
+spell_id = 1112
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 37
+delay = 0.135
+extent = 1.0
+spell_id = 1130
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 38
+delay = 0.135
+extent = 1.0
+spell_id = 1027
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 39
+delay = 0.135
+extent = 1.0
+spell_id = 1021
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 40
+delay = 0.135
+extent = 1.0
+spell_id = 1051
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 41
+delay = 0.135
+extent = 1.0
+spell_id = 1039
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 42
+delay = 0.135
+extent = 1.0
+spell_id = 1033
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 43
+delay = 0.135
+extent = 1.0
+spell_id = 1063
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 44
+delay = 0.135
+extent = 1.0
+spell_id = 849
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 45
+delay = 0.135
+extent = 1.0
+spell_id = 1092
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 46
+delay = 0.135
+extent = 1.0
+spell_id = 1106
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 47
+delay = 0.135
+extent = 1.0
+spell_id = 1075
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 48
+delay = 0.135
+extent = 1.0
+spell_id = 1069
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 49
+delay = 0.135
+extent = 1.0
+spell_id = 1087
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 50
+delay = 0.135
+extent = 1.0
+spell_id = 1142
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 51
+delay = 0.135
+extent = 1.0
+spell_id = 1136
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 52
+delay = 0.135
+extent = 1.0
+spell_id = 1154
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 53
+delay = 0.135
+extent = 1.0
+spell_id = 2763
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 54
+delay = 0.135
+extent = 1.0
+spell_id = 2777
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 55
+delay = 0.135
+extent = 1.0
+spell_id = 2770
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 56
+delay = 0.135
+extent = 1.0
+spell_id = 1978
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 57
+delay = 0.135
+extent = 1.0
+spell_id = 1975
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 58
+delay = 1.5
+extent = 1.0
+message = "May this knowledge allow you to heal this world."
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 59
+extent = 1.0
+message = "RESET"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "lvl5"
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 1
+delay = 0.135
+extent = 1.0
+spell_id = 1316
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 2
+delay = 0.135
+extent = 1.0
+spell_id = 1311
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 3
+delay = 0.135
+extent = 1.0
+spell_id = 1199
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 4
+delay = 0.135
+extent = 1.0
+spell_id = 1175
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 5
+delay = 0.135
+extent = 1.0
+spell_id = 1165
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 6
+delay = 0.135
+extent = 1.0
+spell_id = 1160
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 7
+delay = 0.135
+extent = 1.0
+spell_id = 1326
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 8
+delay = 0.135
+extent = 1.0
+spell_id = 1223
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 9
+delay = 0.135
+extent = 1.0
+spell_id = 1187
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 10
+delay = 0.135
+extent = 1.0
+spell_id = 1181
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 11
+delay = 0.135
+extent = 1.0
+spell_id = 198
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 12
+delay = 0.135
+extent = 1.0
+spell_id = 175
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 13
+delay = 0.135
+extent = 1.0
+spell_id = 222
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 14
+delay = 0.135
+extent = 1.0
+spell_id = 210
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 15
+delay = 0.135
+extent = 1.0
+spell_id = 216
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 16
+delay = 0.135
+extent = 1.0
+spell_id = 163
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 17
+delay = 0.135
+extent = 1.0
+spell_id = 169
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 18
+delay = 0.135
+extent = 1.0
+spell_id = 187
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 19
+delay = 0.135
+extent = 1.0
+spell_id = 192
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 20
+delay = 0.135
+extent = 1.0
+spell_id = 1241
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 21
+delay = 0.135
+extent = 1.0
+spell_id = 1264
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 22
+delay = 0.135
+extent = 1.0
+spell_id = 1253
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 23
+delay = 0.135
+extent = 1.0
+spell_id = 1703
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 24
+delay = 0.135
+extent = 1.0
+spell_id = 1276
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 25
+delay = 0.135
+extent = 1.0
+spell_id = 1229
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 26
+delay = 0.135
+extent = 1.0
+spell_id = 1258
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 27
+delay = 0.135
+extent = 1.0
+spell_id = 1247
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 28
+delay = 0.135
+extent = 1.0
+spell_id = 1294
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 29
+delay = 0.135
+extent = 1.0
+spell_id = 1300
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 30
+delay = 0.135
+extent = 1.0
+spell_id = 1668
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 31
+delay = 0.135
+extent = 1.0
+spell_id = 1680
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 32
+delay = 0.135
+extent = 1.0
+spell_id = 513
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 33
+delay = 0.135
+extent = 1.0
+spell_id = 519
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 34
+delay = 0.135
+extent = 1.0
+spell_id = 525
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 35
+delay = 0.135
+extent = 1.0
+spell_id = 1119
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 36
+delay = 0.135
+extent = 1.0
+spell_id = 1113
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 37
+delay = 0.135
+extent = 1.0
+spell_id = 1131
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 38
+delay = 0.135
+extent = 1.0
+spell_id = 1028
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 39
+delay = 0.135
+extent = 1.0
+spell_id = 1022
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 40
+delay = 0.135
+extent = 1.0
+spell_id = 1052
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 41
+delay = 0.135
+extent = 1.0
+spell_id = 1040
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 42
+delay = 0.135
+extent = 1.0
+spell_id = 1034
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 43
+delay = 0.135
+extent = 1.0
+spell_id = 1064
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 44
+delay = 0.135
+extent = 1.0
+spell_id = 1095
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 45
+delay = 0.135
+extent = 1.0
+spell_id = 1093
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 46
+delay = 0.135
+extent = 1.0
+spell_id = 1107
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 47
+delay = 0.135
+extent = 1.0
+spell_id = 1076
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 48
+delay = 0.135
+extent = 1.0
+spell_id = 1070
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 49
+delay = 0.135
+extent = 1.0
+spell_id = 1088
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 50
+delay = 0.135
+extent = 1.0
+spell_id = 1143
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 51
+delay = 0.135
+extent = 1.0
+spell_id = 1137
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 52
+delay = 0.135
+extent = 1.0
+spell_id = 1155
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 53
+delay = 0.135
+extent = 1.0
+spell_id = 2764
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 54
+delay = 0.135
+extent = 1.0
+spell_id = 2778
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 55
+delay = 0.135
+extent = 1.0
+spell_id = 2771
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 56
+delay = 0.135
+extent = 1.0
+spell_id = 1984
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 57
+delay = 0.135
+extent = 1.0
+spell_id = 1981
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 58
+delay = 1.5
+extent = 1.0
+message = "May this knowledge allow you to heal this world."
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 59
+extent = 1.0
+message = "RESET"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "lvl6"
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 1
+delay = 0.135
+extent = 1.0
+spell_id = 1317
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 2
+delay = 0.135
+extent = 1.0
+spell_id = 1312
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 3
+delay = 0.135
+extent = 1.0
+spell_id = 1200
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 4
+delay = 0.135
+extent = 1.0
+spell_id = 1176
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 5
+delay = 0.135
+extent = 1.0
+spell_id = 1166
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 6
+delay = 0.135
+extent = 1.0
+spell_id = 1161
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 7
+delay = 0.135
+extent = 1.0
+spell_id = 1327
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 8
+delay = 0.135
+extent = 1.0
+spell_id = 1224
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 9
+delay = 0.135
+extent = 1.0
+spell_id = 1188
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 10
+delay = 0.135
+extent = 1.0
+spell_id = 1182
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 11
+delay = 0.135
+extent = 1.0
+spell_id = 199
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 12
+delay = 0.135
+extent = 1.0
+spell_id = 176
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 13
+delay = 0.135
+extent = 1.0
+spell_id = 223
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 14
+delay = 0.135
+extent = 1.0
+spell_id = 211
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 15
+delay = 0.135
+extent = 1.0
+spell_id = 217
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 16
+delay = 0.135
+extent = 1.0
+spell_id = 164
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 17
+delay = 0.135
+extent = 1.0
+spell_id = 170
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 18
+delay = 0.135
+extent = 1.0
+spell_id = 188
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 19
+delay = 0.135
+extent = 1.0
+spell_id = 193
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 20
+delay = 0.135
+extent = 1.0
+spell_id = 1242
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 21
+delay = 0.135
+extent = 1.0
+spell_id = 1265
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 22
+delay = 0.135
+extent = 1.0
+spell_id = 1254
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 23
+delay = 0.135
+extent = 1.0
+spell_id = 1704
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 24
+delay = 0.135
+extent = 1.0
+spell_id = 1277
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 25
+delay = 0.135
+extent = 1.0
+spell_id = 1230
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 26
+delay = 0.135
+extent = 1.0
+spell_id = 1259
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 27
+delay = 0.135
+extent = 1.0
+spell_id = 1248
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 28
+delay = 0.135
+extent = 1.0
+spell_id = 1295
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 29
+delay = 0.135
+extent = 1.0
+spell_id = 1301
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 30
+delay = 0.135
+extent = 1.0
+spell_id = 1669
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 31
+delay = 0.135
+extent = 1.0
+spell_id = 1681
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 32
+delay = 0.135
+extent = 1.0
+spell_id = 514
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 33
+delay = 0.135
+extent = 1.0
+spell_id = 520
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 34
+delay = 0.135
+extent = 1.0
+spell_id = 526
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 35
+delay = 0.135
+extent = 1.0
+spell_id = 1120
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 36
+delay = 0.135
+extent = 1.0
+spell_id = 1114
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 37
+delay = 0.135
+extent = 1.0
+spell_id = 1132
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 38
+delay = 0.135
+extent = 1.0
+spell_id = 1029
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 39
+delay = 0.135
+extent = 1.0
+spell_id = 1023
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 40
+delay = 0.135
+extent = 1.0
+spell_id = 1053
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 41
+delay = 0.135
+extent = 1.0
+spell_id = 1041
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 42
+delay = 0.135
+extent = 1.0
+spell_id = 1035
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 43
+delay = 0.135
+extent = 1.0
+spell_id = 1065
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 44
+delay = 0.135
+extent = 1.0
+spell_id = 1096
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 45
+delay = 0.135
+extent = 1.0
+spell_id = 1094
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 46
+delay = 0.135
+extent = 1.0
+spell_id = 1108
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 47
+delay = 0.135
+extent = 1.0
+spell_id = 1077
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 48
+delay = 0.135
+extent = 1.0
+spell_id = 1071
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 49
+delay = 0.135
+extent = 1.0
+spell_id = 1089
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 50
+delay = 0.135
+extent = 1.0
+spell_id = 1144
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 51
+delay = 0.135
+extent = 1.0
+spell_id = 1138
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 52
+delay = 0.135
+extent = 1.0
+spell_id = 1156
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 53
+delay = 0.135
+extent = 1.0
+spell_id = 2765
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 54
+delay = 0.135
+extent = 1.0
+spell_id = 2779
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 55
+delay = 0.135
+extent = 1.0
+spell_id = 2772
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 56
+delay = 0.135
+extent = 1.0
+spell_id = 1990
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 57
+delay = 0.135
+extent = 1.0
+spell_id = 1987
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 58
+delay = 1.5
+extent = 1.0
+message = "May this knowledge allow you to heal this world."
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 59
+extent = 1.0
+message = "RESET"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "lvl7"
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 1
+delay = 0.135
+extent = 1.0
+spell_id = 2052
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 2
+delay = 0.135
+extent = 1.0
+spell_id = 2053
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 3
+delay = 0.135
+extent = 1.0
+spell_id = 2062
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 4
+delay = 0.135
+extent = 1.0
+spell_id = 2070
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 5
+delay = 0.135
+extent = 1.0
+spell_id = 2072
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 6
+delay = 0.135
+extent = 1.0
+spell_id = 2073
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 7
+delay = 0.135
+extent = 1.0
+spell_id = 2074
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 8
+delay = 0.135
+extent = 1.0
+spell_id = 2078
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 9
+delay = 0.135
+extent = 1.0
+spell_id = 2082
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 10
+delay = 0.135
+extent = 1.0
+spell_id = 2083
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 11
+delay = 0.135
+extent = 1.0
+spell_id = 2176
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 12
+delay = 0.135
+extent = 1.0
+spell_id = 2178
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 13
+delay = 0.135
+extent = 1.0
+spell_id = 2180
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 14
+delay = 0.135
+extent = 1.0
+spell_id = 2182
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 15
+delay = 0.135
+extent = 1.0
+spell_id = 2183
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 16
+delay = 0.135
+extent = 1.0
+spell_id = 2184
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 17
+delay = 0.135
+extent = 1.0
+spell_id = 2185
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 18
+delay = 0.135
+extent = 1.0
+spell_id = 2186
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 19
+delay = 0.135
+extent = 1.0
+spell_id = 2187
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 20
+delay = 0.135
+extent = 1.0
+spell_id = 2328
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 21
+delay = 0.135
+extent = 1.0
+spell_id = 2329
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 22
+delay = 0.135
+extent = 1.0
+spell_id = 2330
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 23
+delay = 0.135
+extent = 1.0
+spell_id = 2332
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 24
+delay = 0.135
+extent = 1.0
+spell_id = 2334
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 25
+delay = 0.135
+extent = 1.0
+spell_id = 2335
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 26
+delay = 0.135
+extent = 1.0
+spell_id = 2336
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 27
+delay = 0.135
+extent = 1.0
+spell_id = 2337
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 28
+delay = 0.135
+extent = 1.0
+spell_id = 2339
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 29
+delay = 0.135
+extent = 1.0
+spell_id = 2341
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 30
+delay = 0.135
+extent = 1.0
+spell_id = 2343
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 31
+delay = 0.135
+extent = 1.0
+spell_id = 2345
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 32
+delay = 0.135
+extent = 1.0
+spell_id = 2148
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 33
+delay = 0.135
+extent = 1.0
+spell_id = 2149
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 34
+delay = 0.135
+extent = 1.0
+spell_id = 2162
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 35
+delay = 0.135
+extent = 1.0
+spell_id = 2150
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 36
+delay = 0.135
+extent = 1.0
+spell_id = 2151
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 37
+delay = 0.135
+extent = 1.0
+spell_id = 2164
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 38
+delay = 0.135
+extent = 1.0
+spell_id = 2152
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 39
+delay = 0.135
+extent = 1.0
+spell_id = 2153
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 40
+delay = 0.135
+extent = 1.0
+spell_id = 2166
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 41
+delay = 0.135
+extent = 1.0
+spell_id = 2154
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 42
+delay = 0.135
+extent = 1.0
+spell_id = 2155
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 43
+delay = 0.135
+extent = 1.0
+spell_id = 2168
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 44
+delay = 0.135
+extent = 1.0
+spell_id = 2156
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 45
+delay = 0.135
+extent = 1.0
+spell_id = 2157
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 46
+delay = 0.135
+extent = 1.0
+spell_id = 2170
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 47
+delay = 0.135
+extent = 1.0
+spell_id = 2158
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 48
+delay = 0.135
+extent = 1.0
+spell_id = 2159
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 49
+delay = 0.135
+extent = 1.0
+spell_id = 2172
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 50
+delay = 0.135
+extent = 1.0
+spell_id = 2160
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 51
+delay = 0.135
+extent = 1.0
+spell_id = 2161
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 52
+delay = 0.135
+extent = 1.0
+spell_id = 2174
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 53
+delay = 0.135
+extent = 1.0
+spell_id = 2766
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 54
+delay = 0.135
+extent = 1.0
+spell_id = 2780
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 55
+delay = 0.135
+extent = 1.0
+spell_id = 2773
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 56
+delay = 0.135
+extent = 1.0
+spell_id = 3194
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 57
+delay = 0.135
+extent = 1.0
+spell_id = 3193
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 58
+delay = 1.5
+extent = 1.0
+message = "May this knowledge allow you to heal this world."
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 59
+extent = 1.0
+message = "RESET"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "RESET"
+
+[[weenie.emote.action]]
+type = "Turn"
+extent = 1.0
+origin_x = 30.4858
+origin_y = 64.5441
+origin_z = 42.005
+angles_w = 0.962618
+angles_x = 0.0
+angles_y = 0.0
+angles_z = -0.270862
+
+[[weenie.emote]]
+category = "ReceiveTalkDirect"
+probability = 1.0
+quest = "level 1"
+
+[[weenie.emote.action]]
+type = "InqYesNo"
+extent = 1.0
+message = "lvl1yesno"
+test_string = "I can teach you the level one Life Spells for an L Note."
+stat = 1
+
+[[weenie.emote]]
+category = "ReceiveTalkDirect"
+probability = 1.0
+quest = "level one"
+
+[[weenie.emote.action]]
+type = "InqYesNo"
+extent = 1.0
+message = "lvl1yesno"
+test_string = "I can teach you the level one Life Spells for an L Note."
+stat = 1
+
+[[weenie.emote]]
+category = "ReceiveTalkDirect"
+probability = 1.0
+quest = "level 2"
+
+[[weenie.emote.action]]
+type = "InqYesNo"
+extent = 1.0
+message = "lvl2yesno"
+test_string = "I can teach you the level two Life Spells for a CL Note."
+stat = 1
+
+[[weenie.emote]]
+category = "ReceiveTalkDirect"
+probability = 1.0
+quest = "level two"
+
+[[weenie.emote.action]]
+type = "InqYesNo"
+extent = 1.0
+message = "lvl2yesno"
+test_string = "I can teach you the level two Life Spells for a CL Note."
+stat = 1
+
+[[weenie.emote]]
+category = "ReceiveTalkDirect"
+probability = 1.0
+quest = "level 3"
+
+[[weenie.emote.action]]
+type = "InqYesNo"
+extent = 1.0
+message = "lvl3yesno"
+test_string = "I can teach you the level three Life Spells for a DCCL Note."
+stat = 1
+
+[[weenie.emote]]
+category = "ReceiveTalkDirect"
+probability = 1.0
+quest = "level three"
+
+[[weenie.emote.action]]
+type = "InqYesNo"
+extent = 1.0
+message = "lvl3yesno"
+test_string = "I can teach you the level three Life Spells for a DCCL Note."
+stat = 1
+
+[[weenie.emote]]
+category = "ReceiveTalkDirect"
+probability = 1.0
+quest = "level 4"
+
+[[weenie.emote.action]]
+type = "InqYesNo"
+extent = 1.0
+message = "lvl4yesno"
+test_string = "I can teach you the level four Life Spells for an MMD Note."
+stat = 1
+
+[[weenie.emote]]
+category = "ReceiveTalkDirect"
+probability = 1.0
+quest = "level four"
+
+[[weenie.emote.action]]
+type = "InqYesNo"
+extent = 1.0
+message = "lvl4yesno"
+test_string = "I can teach you the level four Life Spells for an MMD Note."
+stat = 1
+
+[[weenie.emote]]
+category = "ReceiveTalkDirect"
+probability = 1.0
+quest = "level 5"
+
+[[weenie.emote.action]]
+type = "InqYesNo"
+extent = 1.0
+message = "lvl5yesno"
+test_string = "I can teach you the level five Life Spells for 2 MMD Notes."
+stat = 1
+
+[[weenie.emote]]
+category = "ReceiveTalkDirect"
+probability = 1.0
+quest = "level five"
+
+[[weenie.emote.action]]
+type = "InqYesNo"
+extent = 1.0
+message = "lvl5yesno"
+test_string = "I can teach you the level five Life Spells for 2 MMD Notes."
+stat = 1
+
+[[weenie.emote]]
+category = "ReceiveTalkDirect"
+probability = 1.0
+quest = "level 6"
+
+[[weenie.emote.action]]
+type = "InqYesNo"
+extent = 1.0
+message = "lvl6yesno"
+test_string = "I can teach you the level six Life Spells for 12 MMD Notes."
+stat = 1
+
+[[weenie.emote]]
+category = "ReceiveTalkDirect"
+probability = 1.0
+quest = "level six"
+
+[[weenie.emote.action]]
+type = "InqYesNo"
+extent = 1.0
+message = "lvl6yesno"
+test_string = "I can teach you the level six Life Spells for 12 MMD Notes."
+stat = 1
+
+[[weenie.emote]]
+category = "ReceiveTalkDirect"
+probability = 1.0
+quest = "level 7"
+
+[[weenie.emote.action]]
+type = "InqYesNo"
+extent = 1.0
+message = "lvl7yesno"
+test_string = "I can teach you the level seven Life Spells for 24 MMD Notes."
+stat = 1
+
+[[weenie.emote]]
+category = "ReceiveTalkDirect"
+probability = 1.0
+quest = "level seven"
+
+[[weenie.emote.action]]
+type = "InqYesNo"
+extent = 1.0
+message = "lvl7yesno"
+test_string = "I can teach you the level seven Life Spells for 24 MMD Notes."
+stat = 1

@@ -1,0 +1,258 @@
+[[weenie]]
+class = 35321
+class_name = "ace35321-arenaonestatue"
+type = "Creature"
+last_modified = "2022-03-06 02:38:19"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "inferred: unseen, since statues first appear behind the Arbitrator in March 2007; it runs the arena's clock. https://wiki.dereth.network/wiki/Ancient_Enemies" }
+
+[weenie.int]
+ItemType = 16
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 1
+MaxGeneratedObjects = 1
+InitGeneratedObjects = 1
+PhysicsState = 6292508
+RadarBlipColor = 8
+GeneratorDestructionType = 2
+ShowableOnRadar = 1
+GeneratorEndDestructionType = 2
+
+[weenie.bool]
+Stuck = true
+IgnoreCollisions = true
+ReportCollisions = true
+Ethereal = true
+Visibility = true
+GravityStatus = true
+Attackable = false
+NoCorpse = true
+ReportCollisionsAsEnvironment = true
+AiImmobile = true
+DontTurnOrMoveWhenGiving = true
+NpcLooksLikeObject = true
+
+[weenie.float]
+HeartbeatInterval = 1.0
+HeartbeatTimestamp = 0.0
+DefaultScale = 0.6
+RegenerationInterval = 5.0
+UseRadius = 2.0
+
+[weenie.string]
+Name = "Arena One Statue"
+LongDesc = "Arena One is currently in use."
+
+[weenie.did]
+Setup = 0x02000001
+MotionTable = 0x09000001
+SoundTable = 0x20000001
+Icon = 0x060061B7
+PhysicsEffectTable = 0x3400002A
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 1.0
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "InqMyQuest"
+extent = 1.0
+message = "ColoArenaOneAccess@Countdown"
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "InqMyQuest"
+extent = 1.0
+message = "ColoArenaOneAccess@Use"
+
+[[weenie.emote]]
+category = "Generation"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "StampMyQuest"
+extent = 1.0
+message = "ColoArenaOneAccess"
+
+[[weenie.emote.action]]
+type = "StampMyQuest"
+order = 1
+extent = 1.0
+message = "ColoArenaOneBoot"
+
+[[weenie.emote.action]]
+type = "StopEvent"
+order = 2
+extent = 1.0
+message = "ColoArenaOneInActive"
+
+[[weenie.emote.action]]
+type = "StartEvent"
+order = 3
+extent = 1.0
+message = "ColoArenaOneInUse"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "ColoArenaOneAccess@Countdown"
+
+[[weenie.emote.action]]
+type = "InqMyQuest"
+extent = 1.0
+message = "ColoArenaOneBoot@Countdown"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "ColoArenaCooldownActive@Countdown"
+
+[[weenie.emote.action]]
+type = "InqMyQuest"
+extent = 1.0
+message = "ColoArenaWait@Countdown"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "ColoArenaOneAccess@Use"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "There are %mxqt left in Arena One."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "ColoArenaOneBoot@Countdown"
+
+[[weenie.emote.action]]
+type = "StartEvent"
+extent = 1.0
+message = "ColoArenaOneInActive"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "ColoArenaOneAccess@Countdown"
+
+[[weenie.emote.action]]
+type = "InqMyQuest"
+extent = 1.0
+message = "ColoArenaCooldownActive@Countdown"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "ColoArenaWait@Countdown"
+
+[[weenie.emote.action]]
+type = "StopEvent"
+extent = 1.0
+message = "ColoArenaOneInUse"
+
+[[weenie.emote.action]]
+type = "LocalSignal"
+order = 1
+extent = 1.0
+message = "ColoArenaOneWait"
+
+[[weenie.emote.action]]
+type = "DeleteSelf"
+order = 2
+extent = 1.0
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "ColoArenaCooldownActive@Countdown"
+
+[[weenie.emote.action]]
+type = "StampMyQuest"
+extent = 1.0
+message = "ColoArenaCooldownActive"
+
+[[weenie.emote.action]]
+type = "StampMyQuest"
+order = 1
+extent = 1.0
+message = "ColoArenaWait"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "ColoArenaOneAccess@Use"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "Arena One will be available for new warriors momentarily."
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "IsAdmin"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "Reset"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "IsAdmin_2"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "Reset"
+
+[[weenie.emote]]
+category = "HearChat"
+probability = 1.0
+quest = "ColoResetAll"
+
+[[weenie.emote.action]]
+type = "InqBoolStat"
+extent = 1.0
+message = "IsAdmin"
+stat = 44
+
+[[weenie.emote]]
+category = "HearChat"
+probability = 1.0
+quest = "ColoResetOne"
+
+[[weenie.emote.action]]
+type = "InqBoolStat"
+extent = 1.0
+message = "IsAdmin_2"
+stat = 44
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "Reset"
+
+[[weenie.emote.action]]
+type = "StartEvent"
+extent = 1.0
+message = "ColoArenaOneInActive"
+
+[[weenie.emote.action]]
+type = "StopEvent"
+order = 1
+extent = 1.0
+message = "ColoArenaOneInUse"
+
+[[weenie.emote.action]]
+type = "DeleteSelf"
+order = 2
+extent = 1.0

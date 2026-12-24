@@ -1,0 +1,39 @@
+[[weenie]]
+class = 87451
+class_name = "ace87451-trialoftheheartlordkresovuseventgen"
+type = "Generic"
+last_modified = "2024-07-15 02:34:18"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "inferred: stands only in dungeon 009F, whose dated classes are of this patch" }
+
+[weenie.int]
+MaxGeneratedObjects = 1
+InitGeneratedObjects = 0
+PhysicsState = 1044
+GeneratorDestructionType = 2
+HearLocalSignals = 1
+HearLocalSignalsRadius = 20
+
+[weenie.bool]
+Stuck = true
+IgnoreCollisions = true
+Visibility = true
+
+[weenie.float]
+RegenerationInterval = 0.0
+GeneratorRadius = 10.0
+
+[weenie.string]
+Name = "Trial of the Heart Lord Kresovus Event Gen"
+
+[weenie.did]
+Setup = 0x0200026B
+Icon = 0x06001066
+
+[[weenie.emote]]
+category = "ReceiveLocalSignal"
+probability = 1.0
+quest = "SpawnKresovus"
+
+[[weenie.emote.action]]
+type = "Generate"
+extent = 1.0

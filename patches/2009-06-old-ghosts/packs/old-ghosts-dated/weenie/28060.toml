@@ -1,0 +1,222 @@
+[[weenie]]
+class = 28060
+remove_fields = ["did.ClothingBase", "did.CombatTable", "did.PaletteBase", "int.PaletteTemplate"]
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: changed in place; its own page says it changed at this patch" }
+
+[weenie.did]
+MotionTable = 0x090001CB
+Setup = 0x020016E7
+
+[weenie.float]
+DefaultScale = 1.3
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 40911
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 2
+extent = 1.0
+message = "CheckFellowship"
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.075
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000051
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "The songs of my sisters echo across eternity and I am left to rot: bound through the arts of ill-wind taught by sisters who had fallen to the call of the twisted dark. Thousands of years bound against my will to a tether not of my making, bereft of power and ability to purchase a final release, I have waited and watched within the walls of this prison."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+delay = 1.0
+extent = 1.0
+message = "The skein of her life now draws taut as she is stirred to action, re-exerting her command over these halls and drawing on the lives of those she once imprisoned. Through the countless years, most that were bound here against their will have become lost and slipped into madness, the echo of their lives now scattered dust and formless agony. Not I. Nor the sister wakened from her slumber."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 4
+delay = 1.0
+extent = 1.0
+message = "She is given over to shattering the charlatan now standing in the stead of the Lady of Aerlinthe. My task remains unfinished, but my resolve renewed. Aerfalle's homunculus shows renewed strength and understanding, but is magic weaker than the strength of my order. My servitude is no more, I am free as is the Lady who once called these halls her home. Yet the walls ever remain my prison. She sheds them as she sheds her place within, but still, I feel her."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 5
+delay = 1.0
+extent = 1.0
+message = "Aerfalle's changes continue. Her flesh, the flush of youth and beauty once lost, regained. Far beneath the crusted land and molten fires of Aerlinthe, she returns to perfect her arts and shun, ever more, the curses of undeath. Drawing power still from those bound in these halls she leaves one vestige of herself here to follow."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 6
+delay = 1.0
+extent = 1.0
+message = "Magic threads weave together on the head of pin and from that point tendrils latch onto the walls of Aerfalle's former home. They course through the aged and crumbling walls as veins siphoning lifeblood from the walls and all that trespass here. But, her mastery fails her, for her signature lay upon this single point of magic."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 7
+delay = 1.0
+extent = 1.0
+message = "A signature that still lay within this keep, and with that source, I will tear wide the fabric of this space and hers and grant you access to Aerfalle to exact vengeance upon her for all the terror she wrought upon my order and my sisters."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 8
+delay = 1.0
+extent = 1.0
+message = "Bring me this shard of magic, and I will open the way, but be warned, I will need to protect you from the dangers of such a tear, and to ensure that protection, I will need to temporarily bind you and your companions together for a time. You will need to be bound in Fellowship in order to hunt Aerfalle in her Sanctum. Thus is the nature of what I can do to gain you access to her."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "ExtremeAerfalleAccess"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "StartExtreme"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "ExtremeAerfalleAccess"
+
+[[weenie.emote.action]]
+type = "StampFellowQuest"
+extent = 1.0
+message = "ExtremeAerfalleAccess"
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 1
+extent = 1.0
+message = "StartExtreme"
+
+[[weenie.emote]]
+category = "QuestNoFellow"
+probability = 1.0
+quest = "ExtremeAerfalleAccess"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You must create a Fellowship before I can open the way."
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "CheckFellowship"
+
+[[weenie.emote.action]]
+type = "InqFellowQuest"
+extent = 1.0
+message = "ExtremeAerfalleAccess"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "StartExtreme"
+
+[[weenie.emote.action]]
+type = "TakeItems"
+extent = 1.0
+destination_type = 0
+weenie_class_id = 40911
+stack_size = -1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "TellFellow"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "Light is not lost on this world yet. I shall enact my part of this bargain, outlander. Seek vengeance for the countless years, the suffering and the agony of those she has destroyed."
+
+[[weenie.emote.action]]
+type = "TellFellow"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "Blessings of Ithaenc go with you. You will find your gateway in the place where she once created her greater works, where now her shell of an apprentice resides."
+
+[[weenie.emote.action]]
+type = "FellowBroadcast"
+order = 3
+delay = 1.0
+extent = 1.0
+message = "The Ghost of Galaeral chants a few words, binding your fellowship together and settling a protective enchantment over you all."
+
+[[weenie.emote.action]]
+type = "TellFellow"
+order = 4
+delay = 1.0
+extent = 1.0
+message = "Your Fellowship is now bound together for a time, and will be protected from the dangers of the tear for the next ninety minutes. Hunt well."
+
+[[weenie.emote.action]]
+type = "StartEvent"
+order = 5
+delay = 1.0
+extent = 1.0
+message = "AerfalleExtremeGen"
+
+[[weenie.emote.action]]
+type = "LockFellow"
+order = 6
+delay = 1.0
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 7
+delay = 1.0
+extent = 1.0
+motion = 0x100000A0
+
+[[weenie.emote.action]]
+type = "StopEvent"
+order = 8
+delay = 1.0
+extent = 1.0
+message = "AerfalleUberGen"

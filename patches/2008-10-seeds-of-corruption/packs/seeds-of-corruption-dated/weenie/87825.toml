@@ -1,0 +1,131 @@
+[[weenie]]
+class = 87825
+class_name = "ace87825-largecorruptedmanashard"
+type = "Creature"
+last_modified = "2022-12-04 19:04:52"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "inferred: the one page of its name gives this patch" }
+
+[weenie.int]
+ItemType = 16
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+PhysicsState = 6292504
+RadarBlipColor = 3
+
+[weenie.bool]
+Stuck = true
+AllowGive = true
+ReportCollisions = true
+Ethereal = false
+Attackable = false
+ReportCollisionsAsEnvironment = true
+AllowEdgeSlide = true
+AiImmobile = true
+DontTurnOrMoveWhenGiving = true
+NpcLooksLikeObject = true
+NpcInteractsSilently = true
+
+[weenie.float]
+UseRadius = 0.2
+
+[weenie.string]
+Name = "Large Corrupted Mana Shard"
+LongDesc = "A very large Mana Shard, corrupted by the foul magics of T'thuun."
+
+[weenie.did]
+Setup = 0x02001849
+MotionTable = 0x090000CB
+SoundTable = 0x20000069
+Icon = 0x06003333
+PhysicsEffectTable = 0x34000089
+
+[weenie.skill]
+CreatureEnchantment = { sac = 3, init_level = 500 }
+ItemEnchantment = { sac = 3, init_level = 500 }
+LifeMagic = { sac = 3, init_level = 500 }
+WarMagic = { sac = 3, init_level = 500 }
+
+[weenie.body_part]
+Head = { d_type = 8, d_val = 3, d_var = 0.5, base_armor = 20, armor_vs_slash = 20, armor_vs_pierce = 20, armor_vs_bludgeon = 20, armor_vs_cold = 20, armor_vs_fire = 20, armor_vs_acid = 20, armor_vs_electric = 20, bh = 1, hlf = 0.2, mlf = 0.2, llf = 0.2, hrf = 0.2, mrf = 0.2, lrf = 0.2, hlb = 0.2, mlb = 0.2, llb = 0.2, hrb = 0.2, mrb = 0.2, lrb = 0.2 }
+Torso = { d_type = 64, d_val = 3, d_var = 0.5, base_armor = 20, armor_vs_slash = 20, armor_vs_pierce = 20, armor_vs_bludgeon = 20, armor_vs_cold = 20, armor_vs_fire = 20, armor_vs_acid = 20, armor_vs_electric = 20, bh = 2, hlf = 0.4, mlf = 0.4, llf = 0.4, hrf = 0.4, mrf = 0.4, lrf = 0.4, hlb = 0.4, mlb = 0.4, llb = 0.4, hrb = 0.4, mrb = 0.4, lrb = 0.4 }
+Tail = { d_type = 64, d_val = 3, d_var = 0.75, base_armor = 20, armor_vs_slash = 20, armor_vs_pierce = 20, armor_vs_bludgeon = 20, armor_vs_cold = 20, armor_vs_fire = 20, armor_vs_acid = 20, armor_vs_electric = 20, bh = 2, hlf = 0.2, mlf = 0.2, llf = 0.2, hrf = 0.2, mrf = 0.2, lrf = 0.2, hlb = 0.2, mlb = 0.2, llb = 0.2, hrb = 0.2, mrb = 0.2, lrb = 0.2 }
+Wings = { d_type = 64, d_val = 3, d_var = 0.5, base_armor = 10, armor_vs_slash = 10, armor_vs_pierce = 10, armor_vs_bludgeon = 10, armor_vs_cold = 10, armor_vs_fire = 10, armor_vs_acid = 10, armor_vs_electric = 10, bh = 2, hlf = 0.2, mlf = 0.2, llf = 0.2, hrf = 0.2, mrf = 0.2, lrf = 0.2, hlb = 0.2, mlb = 0.2, llb = 0.2, hrb = 0.2, mrb = 0.2, lrb = 0.2 }
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "CanPickupLargeCorruptedManaShard"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "CanPickupLargeCorruptedManaShard"
+
+[[weenie.emote.action]]
+type = "ForceMotion"
+extent = 1.0
+motion = 0x13000084
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "As you take the Corrupted Mana Shard, a blast of energy erupts from the center of the shard and washes over the protective magics placed upon you."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 2
+extent = 1.0
+destination_type = 0
+weenie_class_id = 87824
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 3
+extent = 1.0
+message = "CanPickupLargeCorruptedManaShard"
+
+[[weenie.emote.action]]
+type = "ForceMotion"
+order = 4
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "CanPickupLargeCorruptedManaShard"
+
+[[weenie.emote.action]]
+type = "ForceMotion"
+extent = 1.0
+motion = 0x13000084
+
+[[weenie.emote.action]]
+type = "TextDirect"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "As you touch the Corrupted Mana Shard, a blast of energy erupts from the center of the shard!"
+
+[[weenie.emote.action]]
+type = "CastSpellInstant"
+order = 2
+extent = 1.0
+spell_id = 1991
+
+[[weenie.emote.action]]
+type = "ForceMotion"
+order = 3
+extent = 1.0
+motion = 0x41000003

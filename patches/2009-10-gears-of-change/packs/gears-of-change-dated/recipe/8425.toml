@@ -1,0 +1,60 @@
+[[recipe]]
+id = 8425
+skill = 18
+salvage_type = 1
+success_message = "You apply the Sapphire prepared Minor Item Tinkering Armature."
+fail_message = "You apply the Sapphire prepared Minor Item Tinkering Armature, but in the process you destroy the target."
+success_destroy_source_chance = 1.0
+success_destroy_source_amount = 1
+fail_destroy_source_chance = 1.0
+fail_destroy_source_amount = 1
+fail_destroy_target_chance = 1.0
+fail_destroy_target_amount = 1
+last_modified = "2021-11-01 00:00:00"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "inferred: with the last class it joins, 71427" }
+
+[[recipe.mod]]
+executes_on_success = true
+
+[[recipe.mod.int]]
+stat = 5147
+value = -1
+enum = 7
+
+[[recipe.mod.int]]
+stat = 304
+value = 8192
+enum = 2
+
+[[recipe.mod]]
+executes_on_success = true
+
+[[recipe.mod.string]]
+index = 3
+stat = 39
+enum = 3
+
+[[recipe.require_int]]
+stat = 105
+value = 1
+enum = 2
+message = "The target item cannot be tinkered!"
+
+[[recipe.require_int]]
+stat = 304
+value = 1
+enum = 3
+message = "The target item has been imbued already!"
+
+[[recipe.require_int]]
+stat = 108
+value = 1
+enum = 2
+message = "The target item must be magical!"
+
+[[recipe.require_int]]
+index = 1
+stat = 92
+value = 100
+enum = 2
+message = "The material is not complete!"

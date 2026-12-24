@@ -1,0 +1,203 @@
+[[weenie]]
+class = 29322
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "Exploration Society academy, reconstructed from the later world. https://asheron.info/wiki/index.php/Training_Academy_Quest" }
+remove_fields = ["bool.AiImmobile", "bool.AllowGive", "did.ClothingBase", "did.CombatTable", "float.ArmorModVsAcid", "float.ArmorModVsBludgeon", "float.ArmorModVsCold", "float.ArmorModVsElectric", "float.ArmorModVsFire", "float.ArmorModVsPierce", "float.ArmorModVsSlash", "float.HealthRate", "float.ManaRate", "float.ObviousRadarRange", "float.ResistAcid", "float.ResistBludgeon", "float.ResistCold", "float.ResistElectric", "float.ResistFire", "float.ResistHealthBoost", "float.ResistHealthDrain", "float.ResistManaBoost", "float.ResistManaDrain", "float.ResistPierce", "float.ResistSlash", "float.ResistStaminaBoost", "float.ResistStaminaDrain", "float.Shade", "float.StaminaRate", "int.ArmorType", "int.Mass", "int.PaletteTemplate", "int.XpOverride", "string.HeritageGroup", "string.Sex"]
+
+[weenie.int]
+Level = 9
+Gender = 1
+HeritageGroup = 3
+
+[weenie.bool]
+IgnoreCollisions = true
+GravityStatus = true
+
+[weenie.string]
+Name = "Samuel"
+Template = "Exploration Society Agent"
+
+[weenie.did]
+Icon = 0x06000FF1
+
+[weenie.attribute]
+Endurance = { init_level = 50 }
+Quickness = { init_level = 60 }
+Focus = { init_level = 70 }
+Self = { init_level = 70 }
+
+[weenie.vital]
+MaxHealth = { init_level = 10, current_level = 35 }
+MaxStamina = { init_level = 10, current_level = 60 }
+MaxMana = { init_level = 10, current_level = 80 }
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 12309
+palette = 88
+shade = 0.0179
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 12310
+palette = 85
+shade = 0.4
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 13237
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "Ah, you found one of our confidential missives! No, don't worry, I'm not angry. You should read it. It will give you some idea of the current political situation here on Dereth."
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 13240
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "Drag this item onto your paperdoll to wear it."
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 13239
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "Drag this item onto your paperdoll to wear it."
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 13241
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "Drag this item onto your paperdoll to wear it."
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 29335
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "Ah, you must have confused me with Jonathan. Give this token to Jonathan and he will let you exit the Training Academy early. But beware! If you leave before you've been fully trained, you may be in for frequent trips to the Life Stone!"
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 1090519043
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 2
+extent = 1.0
+message = "LeggingsAcademyPickUp"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "LeggingsAcademyPickUp"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "You found some armor! To equip your armor, drag it from your backpack onto your paperdoll. You can wear armor over your clothes, but you cannot wear a piece of armor over another piece of armor."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "You may now proceed to the Training Area."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "CapAcademyPickUp"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "You found some armor! To equip your armor, drag it from your backpack onto your paperdoll. You can wear armor over your clothes, but you cannot wear a piece of armor over another piece of armor."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "You may now proceed to the Training Area."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "GauntletsAcademyPickUp"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "You found some armor! To equip your armor, drag it from your backpack onto your paperdoll. You can wear armor over your clothes, but you cannot wear a piece of armor over another piece of armor."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "You may now proceed to the Training Area."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "LeggingsAcademyPickUp"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "CapAcademyPickUp"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "CapAcademyPickUp"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "GauntletsAcademyPickUp"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "GauntletsAcademyPickUp"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "Looks like you need some armor! There are 3 different pieces of armor here. Can you find them all? Double-click on me again when you are done."

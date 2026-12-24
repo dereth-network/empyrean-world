@@ -1,0 +1,185 @@
+[[weenie]]
+class = 45194
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "inferred: the answers with the rewards of this month, from the quest pages; keys and tokens changed in 2008-09, 2009-04, 2013-02 and 2013-09" }
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.042
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Say"
+extent = 20.0
+message = "Now where did I put those catalysts?"
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 1
+extent = 1.0
+message = "RedVeinedGrubTaskWait"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "RedVeinedGrubTaskWait"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Thank you, traveler. These grubs will prove crucial to my experimentation."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+extent = 1.0
+message = "You must wait %tqt before repeating this task."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "RedVeinedGrubTaskWait"
+
+[[weenie.emote.action]]
+type = "InqOwnsItems"
+extent = 1.0
+message = "OwnsItem-45193"
+destination_type = 0
+weenie_class_id = 45193
+stack_size = 20
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "OwnsItem-45193"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "I see that you have recovered 20 Red Veined Grubs! Most excellent."
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 1
+extent = 1.0
+message = "RedVeinedGrubTaskWait"
+
+[[weenie.emote.action]]
+type = "TakeItems"
+order = 2
+extent = 1.0
+destination_type = 0
+weenie_class_id = 45193
+stack_size = 20
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+extent = 1.0
+message = "Thank you, traveler. These grubs will prove crucial to my experimentation. Allow me to reward you."
+
+[[weenie.emote.action]]
+type = "AwardNoShareXP"
+order = 4
+extent = 1.0
+amount_64 = 25000000
+hero_xp_64 = 0
+
+[[weenie.emote.action]]
+type = "AwardLuminance"
+order = 5
+extent = 1.0
+amount_64 = 10000
+
+[[weenie.emote.action]]
+type = "Give"
+order = 6
+extent = 1.0
+destination_type = 0
+weenie_class_id = 35383
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Give"
+order = 20
+extent = 1.0
+destination_type = 0
+weenie_class_id = 48918
+stack_size = 2
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "OwnsItem-45193"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Like many of our house, I have been freed from torment and my mind is my own."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "In recent times we of House Mhoire have found alchemical ways to free our tormented kin from the grip of madness that has befallen this place. None the less, it is a painstaking and time consuming process. I hope to refine the process so more tormented and mad undead here can be purified."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "To that end I need specific grubs, Red Veined Grubs to be exact, that feed on the remains of the undead in the Oubliette below. Destroy corrupted undead in the Oubliette and gather 20 Red Veined Grubs from the bodies. Return them to me and I will reward you."
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 48918
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqOwnsItems"
+order = 1
+extent = 1.0
+message = "OwnsItem-48918"
+destination_type = 0
+weenie_class_id = 48918
+stack_size = 20
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "OwnsItem-48918"
+
+[[weenie.emote.action]]
+type = "TakeItems"
+extent = 1.0
+destination_type = 0
+weenie_class_id = 48918
+stack_size = 20
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 48746
+stack_size = 1

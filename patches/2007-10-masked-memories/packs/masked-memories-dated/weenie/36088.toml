@@ -1,0 +1,182 @@
+[[weenie]]
+class = 36088
+class_name = "ace36088-isindule"
+type = "Creature"
+last_modified = "2021-11-17 16:56:08"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/Masked_Memories)" }
+
+[weenie.int]
+ItemType = 16
+PaletteTemplate = 39
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 1
+Level = 257
+PhysicsState = 6292492
+RadarBlipColor = 8
+ShowableOnRadar = 4
+HearLocalSignals = 1
+HearLocalSignalsRadius = 20
+
+[weenie.bool]
+Stuck = true
+Attackable = false
+
+[weenie.float]
+Shade = 0.0
+DefaultScale = 1.3
+Translucency = 0.5
+
+[weenie.string]
+Name = "Isin Dule"
+
+[weenie.did]
+Setup = 0x0200084E
+MotionTable = 0x09000093
+SoundTable = 0x20000002
+PaletteBase = 0x0400007E
+ClothingBase = 0x10000216
+Icon = 0x06001BBE
+PhysicsEffectTable = 0x34000063
+
+[weenie.attribute]
+Strength = { init_level = 300 }
+Endurance = { init_level = 300 }
+Quickness = { init_level = 200 }
+Coordination = { init_level = 200 }
+Focus = { init_level = 200 }
+Self = { init_level = 200 }
+
+[weenie.vital]
+MaxHealth = { init_level = 200, current_level = 350 }
+MaxStamina = { current_level = 300 }
+MaxMana = { current_level = 200 }
+
+[[weenie.emote]]
+category = "ReceiveLocalSignal"
+probability = 1.0
+quest = "DuleIntro"
+
+[[weenie.emote.action]]
+type = "Say"
+delay = 2.0
+extent = 80.0
+message = "I am simply a man of the former town of Daralet who calls himself Isin Dule, who concerns himself most fiercely with an individual's right of choice. I just happen to have compatriots who...agree with me...and former friends who have gone too far."
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 1
+extent = 1.0
+motion = 0x1300007D
+
+[[weenie.emote.action]]
+type = "LocalSignal"
+order = 2
+extent = 1.0
+message = "AerfalleInsult"
+
+[[weenie.emote]]
+category = "ReceiveLocalSignal"
+probability = 1.0
+quest = "DuleInsult"
+
+[[weenie.emote.action]]
+type = "Say"
+delay = 2.0
+extent = 80.0
+message = "Both of you can take your Dericostian arrogance and throw it into the void. You regarded those beneath you as chattel and treated them in the worst way possible. It was only a blessing that your empire fell. As for the rest of you...you are no better, Asheron, you meddling child of Yalaini nobility, and I cannot even begin to verbalize the dread I would feel at a Wind-Walker rulership."
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 1
+extent = 1.0
+motion = 0x13000080
+
+[[weenie.emote.action]]
+type = "LocalBroadcast"
+order = 2
+delay = 5.0
+extent = 1.0
+message = "Claude says, in concert with the other Virindi, \"We consider your statement valueless. Your knowledge is unworthy of inclusion to the Singularity. The Quiddity comprehends all. You will cease existence.\""
+
+[[weenie.emote.action]]
+type = "LocalSignal"
+order = 3
+extent = 1.0
+message = "AerfalleRetort"
+
+[[weenie.emote]]
+category = "ReceiveLocalSignal"
+probability = 1.0
+quest = "DuleDrink"
+
+[[weenie.emote.action]]
+type = "LocalBroadcast"
+delay = 2.0
+extent = 1.0
+message = "Isin Dule holds the chalice before him and says, \"How could I refuse such an invitation? The madness of my old friend must be stopped before it is too late.\" He hesitantly hands the chalice to Asheron."
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 1
+extent = 1.0
+motion = 0x4000001B
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 2
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "LocalSignal"
+order = 3
+extent = 1.0
+message = "AsheronDrink"
+
+[[weenie.emote]]
+category = "ReceiveLocalSignal"
+probability = 1.0
+quest = "DuleDiscuss"
+
+[[weenie.emote.action]]
+type = "Say"
+delay = 2.0
+extent = 80.0
+message = "I agree. Let me first begin by saying, though it grieves me to do so, that I hereby declare myself in opposition to Ilservian Palacost. While his original goal was admirable, his endless war against all creation has gone too far. I cannot stand with him anymore."
+
+[[weenie.emote.action]]
+type = "Say"
+order = 1
+delay = 4.0
+extent = 80.0
+message = "What I tell you now is highly secret, for it is a key to Ilservian's newfound power. There is an item which acts as a channel between this world and the realm of the Living shadow, from which we draw our power. We call it the Heart of Shadow. While the Heart is heavily guarded by Ferah's forces, a skilled group could invade, claim the Heart for their own, and somehow use its connection to Ilservian to weaken him."
+
+[[weenie.emote.action]]
+type = "LocalSignal"
+order = 2
+extent = 1.0
+message = "AsheronDiscuss"
+
+[[weenie.emote]]
+category = "ReceiveLocalSignal"
+probability = 1.0
+quest = "DuleRepent"
+
+[[weenie.emote.action]]
+type = "Say"
+delay = 2.0
+extent = 80.0
+message = "Repent? I think not. I merely object to total annihilation, not to power."
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 1
+extent = 1.0
+motion = 0x13000095
+
+[[weenie.emote.action]]
+type = "LocalSignal"
+order = 2
+extent = 1.0
+message = "AsheronRespond"

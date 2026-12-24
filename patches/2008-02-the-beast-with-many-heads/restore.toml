@@ -1,0 +1,39 @@
+# How this layer's month's data files are built: every record at its newest version delivered before
+# 2008-03-foolish-ambition (2008-03-25), up to portal iteration 415 and cell iteration 192,
+# from the end-of-retail pair (portal 2072, cell 982) and captures that cover every required version.
+# Generated from the month-by-month study; regenerate it, never edit it by hand.
+# Portal: winter from portal-2007-01-07.
+# 2 records for this month's items: the first surviving version is later, in portal-2008-10-05.
+# The spells and the spell sets this month brings come from the next captured spell table, in portal-2008-10-05.
+# This month's index of landblock 0x482E is lost, only rooms survive: taken whole from a later month, cell-2009-07-16.
+# This month's index of landblocks 0x482D, 0xCAEC is lost, only rooms survive: taken whole from a later month, cell-2010-02-22.
+# A later patch sent landblock 0x492D again, and this month's own is lost, whole or in part: taken from cell-2010-06-09.
+
+[portal]
+base = 2072
+steps = [
+  { up_to = 415, held = ["portal-2007-11-28", "portal-2008-10-05", "portal-2009-09-16"] },
+  { records = [0x0600679A, 0x0600679B], from = "portal-2008-10-05" },
+  { take_spells = [
+    4226, 4227, 4228, 4229, 4230, 4231, 4232, 4233, 4234, 4235, 4236, 4237, 4238, 4239, 4240, 4241,
+    4242, 4243, 4244, 4245, 4246, 4247, 4248, 4249,
+  ], from = "portal-2008-10-05" },
+  { take_sets = [11, 12], from = "portal-2008-10-05" },
+  { records = [0x13000000], from = "portal-2007-01-07" },
+]
+
+[cell]
+base = 982
+steps = [
+  { up_to = 192, held = ["cell-2006-08-25", "cell-2006-09-23", "cell-2006-10-10", "cell-2007-11-28", "cell-2009-09-16", "cell-2010-06-09"] },
+  { landblocks = [0x482E], from = "cell-2009-07-16" },
+  { landblocks = [0x482D, 0xCAEC], from = "cell-2010-02-22" },
+  { landblocks = [0x492D], from = "cell-2010-06-09" },
+]
+
+[local]
+base = 994
+steps = [
+  { layout = 0x21000001, picture = 0x06006EBC, becomes = 0x06006793 },
+  { layout = 0x21000004, picture = 0x06007576, becomes = 0x06006217 },
+]

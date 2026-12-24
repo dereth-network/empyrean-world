@@ -1,0 +1,111 @@
+[[weenie]]
+class = 35870
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "set again as what its lists name comes" }
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 36544
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "The statue's eyes flash and a fine layer of dust falls from its shoulders. Its eyes examine you for a moment and then fade."
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 1
+extent = 1.0
+message = "TheMasterPass24"
+
+[[weenie.emote.action]]
+type = "Give"
+order = 2
+extent = 1.0
+destination_type = 0
+weenie_class_id = 71081
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 3
+extent = 1.0
+message = "Portal"
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "AccessBoss18"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "AccessBoss18"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "Portal"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TheMasterPass24"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "Portal"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "AccessBoss18"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "24HourPass"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "TheMasterPass24"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "The statue's eyes flash and then fade. You have not met the requirements to enter the Arena of The Master."
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "24HourPass"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "TheMasterPass24"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "Portal"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "The statues eyes flash and you feel the pull of portal space."
+
+[[weenie.emote.action]]
+type = "CastSpellInstant"
+order = 1
+extent = 1.0
+spell_id = 4105

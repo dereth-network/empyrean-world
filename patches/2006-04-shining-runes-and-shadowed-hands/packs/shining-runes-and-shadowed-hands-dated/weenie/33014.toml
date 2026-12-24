@@ -1,0 +1,84 @@
+[[weenie]]
+class = 33014
+class_name = "ace33014-brokensealoftheelderspirits"
+type = "Creature"
+last_modified = "2021-11-17 16:56:08"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "by id: class id between classes named in 2006-04-shining-runes-and-shadowed-hands" }
+
+[weenie.int]
+ItemType = 16
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+PhysicsState = 6292504
+RadarBlipColor = 8
+ShowableOnRadar = 4
+
+[weenie.bool]
+Stuck = true
+AllowGive = true
+Attackable = false
+AiImmobile = true
+DontTurnOrMoveWhenGiving = true
+NpcLooksLikeObject = true
+
+[weenie.float]
+UseRadius = 3.0
+
+[weenie.string]
+Name = "Broken Seal of the Elder Spirits"
+LongDesc = "The Black Book of Salt and Ash seems to thrum with dark energy, and its pages rattle very faintly, as if eager to spring loose from their binding..."
+
+[weenie.did]
+Setup = 0x020003CA
+MotionTable = 0x0900013D
+SoundTable = 0x20000015
+Icon = 0x060062EF
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 87522
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "The Elder Spirits Seal seems to acknowledge your presence when you press the missing fragment into it. It teleports you to the lower levels of the Black Spear Temple..."
+
+[[weenie.emote.action]]
+type = "CastSpellInstant"
+order = 1
+extent = 1.0
+spell_id = 3912
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 2
+extent = 1.0
+message = "ElderSpiritsSealStamp"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 3
+delay = 1.0
+extent = 1.0
+message = "You get the sense that, in the future, simply touching the completed seal will be enough to activate the seal's magic and transport you back into the lower levels of the temple."
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "ElderSpiritsSealStamp"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "ElderSpiritsSealStamp"
+
+[[weenie.emote.action]]
+type = "CastSpellInstant"
+extent = 1.0
+spell_id = 3912

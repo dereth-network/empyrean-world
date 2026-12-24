@@ -1,0 +1,298 @@
+[[weenie]]
+class = 52088
+class_name = "ace52088-redlever"
+type = "Creature"
+last_modified = "2023-03-23 00:00:00"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "by id: class id between classes named in 2013-10-shattered-masks" }
+
+[weenie.int]
+ItemType = 16
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+PhysicsState = 2098200
+RadarBlipColor = 3
+
+[weenie.bool]
+Stuck = true
+Attackable = false
+AiImmobile = true
+DontTurnOrMoveWhenGiving = true
+NpcLooksLikeObject = true
+
+[weenie.float]
+UseRadius = 1.0
+
+[weenie.string]
+Name = "Red Lever"
+
+[weenie.did]
+Setup = 0x0200031F
+MotionTable = 0x0900006F
+SoundTable = 0x20000045
+Icon = 0x060010E8
+PhysicsEffectTable = 0x3400002B
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000051
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 1
+extent = 1.0
+message = "ColoredPortalLeverPull"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+order = 2
+extent = 1.0
+message = "ColoredPortalLeverPull@4-4"
+min = 4
+max = 4
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "ColoredPortalLeverPull@4-4"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "Check4"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "ColoredPortalLeverPull@3-3"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "Check3"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "ColoredPortalLeverPull@2-2"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "Check2"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "ColoredPortalLeverPull@1-1"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "Check1"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "ColoredPortal1Red"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "Correct."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "ColoredPortal2Red"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "Correct."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "ColoredPortal3Red"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "Correct."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "ColoredPortal4Red"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+extent = 1.0
+message = "ColoredPortalLeverPullCompleted"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+extent = 1.0
+message = "Correct. Consult the Rynthid Assessment Crystal."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "ColoredPortalLeverPull@4-4"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "ColoredPortalLeverPull@3-3"
+min = 3
+max = 3
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "ColoredPortalLeverPull@3-3"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "ColoredPortalLeverPull@2-2"
+min = 2
+max = 2
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "ColoredPortalLeverPull@2-2"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "ColoredPortalLeverPull@1-1"
+min = 1
+max = 1
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "ColoredPortalLeverPull@1-1"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "Failed"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "ColoredPortal1Red"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "Failed"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "ColoredPortal2Red"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "Failed"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "ColoredPortal3Red"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "Failed"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "ColoredPortal4Red"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "Failed"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "Check1"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "ColoredPortal1Red"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "Check2"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "ColoredPortal2Red"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "Check3"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "ColoredPortal3Red"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "Check4"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "ColoredPortal4Red"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "Failed"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "Incorrect."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+extent = 1.0
+message = "Removal from facility commencing."
+
+[[weenie.emote.action]]
+type = "TeleportTarget"
+order = 2
+extent = 1.0
+obj_cell_id = 0x2C31002D
+origin_x = 129.408
+origin_y = 109.745
+origin_z = 105.015
+angles_w = 0.611371
+angles_x = 0.0
+angles_y = 0.0
+angles_z = -0.791344

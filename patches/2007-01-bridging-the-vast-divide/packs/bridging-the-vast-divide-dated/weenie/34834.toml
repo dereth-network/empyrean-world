@@ -1,0 +1,1632 @@
+[[weenie]]
+class = 34834
+class_name = "ace34834-furgal"
+type = "Creature"
+last_modified = "2022-08-22 03:09:27"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/Bridging_the_Vast_Divide)" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 75
+PaletteTemplate = 62
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+Level = 38
+PhysicsState = 6292504
+RadarBlipColor = 8
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+
+[weenie.bool]
+Stuck = true
+AllowGive = true
+Attackable = false
+
+[weenie.float]
+HeartbeatInterval = 5.0
+HeartbeatTimestamp = 0.0
+Shade = 0.0
+UseRadius = 3.0
+
+[weenie.string]
+Name = "Furgal"
+Template = "Mushroom Collector"
+
+[weenie.did]
+Setup = 0x020010DB
+MotionTable = 0x09000148
+SoundTable = 0x200000AB
+PaletteBase = 0x040017A7
+ClothingBase = 0x10000535
+Icon = 0x060030B1
+PhysicsEffectTable = 0x340000AA
+
+[weenie.attribute]
+Strength = { init_level = 160 }
+Endurance = { init_level = 250 }
+Quickness = { init_level = 140 }
+Coordination = { init_level = 140 }
+Focus = { init_level = 280 }
+Self = { init_level = 280 }
+
+[weenie.vital]
+MaxHealth = { init_level = 125, current_level = 250 }
+MaxStamina = { init_level = 150, current_level = 400 }
+MaxMana = { init_level = 100, current_level = 380 }
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.045
+style = 0x8000003C
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000053
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.095
+style = 0x8000003C
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000052
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.1
+style = 0x8000003C
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000051
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.05
+style = 0x8000003E
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000051
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.045
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000053
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.095
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000052
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.1
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000051
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 34833
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 1
+extent = 1.0
+message = "FurgalMushroomTurnInMax"
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 34835
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 1
+extent = 1.0
+message = "FurgalMushroomTurnInMax@2"
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 34836
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 1
+extent = 1.0
+message = "FurgalMushroomTurnInMax@3"
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 34837
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 1
+extent = 1.0
+message = "FurgalMushroomTurnInMax@4"
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 87299
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 1
+extent = 1.0
+message = "FurgalMushroomTurnInMax@5"
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 1
+extent = 1.0
+message = "FurgalMushroomStarted"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "FurgalMushroomStarted"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "If you find a mushroom bring it to me. I can teach you a thing or two about surviving on Bur."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "FurgalMushroomTurnInMax"
+
+[[weenie.emote.action]]
+type = "AwardXP"
+extent = 1.0
+amount_64 = 48000
+hero_xp_64 = 0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Ooo a glowing one! These are delicious and they make good light snack. Whar har hoorg!"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 2
+extent = 1.0
+message = "Furgal whispers a secret to survival on Bur to you."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "FurgalMushroomTurnIn@200-200"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Look upon my spores ye mighty and despair!"
+
+[[weenie.emote.action]]
+type = "AddCharacterTitle"
+order = 1
+extent = 1.0
+amount = 487
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 2
+extent = 1.0
+message = "You have been awarded the title \"Thrungamandius\"."
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 3
+extent = 1.0
+message = "FurgalMushroomTurnInMax"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "FurgalMushroomTurnIn@150-150"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Good work. You deserve to be known for your harvesting skills."
+
+[[weenie.emote.action]]
+type = "AddCharacterTitle"
+order = 1
+extent = 1.0
+amount = 486
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 2
+extent = 1.0
+message = "You have been awarded the title \"Mushroom King\"."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "FurgalMushroomTurnIn@100-100"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Good work. You really are an amusing fellow."
+
+[[weenie.emote.action]]
+type = "AddCharacterTitle"
+order = 1
+extent = 1.0
+amount = 485
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 2
+extent = 1.0
+message = "You have been awarded the title \"Fungi\"."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "FurgalMushroomTurnIn@75-75"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Good work. You deserve to be known for your harvesting skills."
+
+[[weenie.emote.action]]
+type = "AddCharacterTitle"
+order = 1
+extent = 1.0
+amount = 484
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 2
+extent = 1.0
+message = "You have been awarded the title \"Mushroom Man\"."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "FurgalMushroomTurnIn@50-50"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Good work. You deserve to be known for your harvesting skills."
+
+[[weenie.emote.action]]
+type = "AddCharacterTitle"
+order = 1
+extent = 1.0
+amount = 483
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 2
+extent = 1.0
+message = "You have been awarded the title \"Fungal Farmer\"."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "FurgalMushroomTurnIn@25-25"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Good work. You deserve to be known for your harvesting skills."
+
+[[weenie.emote.action]]
+type = "AddCharacterTitle"
+order = 1
+extent = 1.0
+amount = 482
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 2
+extent = 1.0
+message = "You have been awarded the title \"Mushroom Collector\"."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "FurgalMushroomTurnInMax@2"
+
+[[weenie.emote.action]]
+type = "AwardXP"
+extent = 1.0
+amount_64 = 205000
+hero_xp_64 = 0
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+extent = 1.0
+message = "Furgal taps the mushroom with his index finger. A cloud of spores puffs out and he eagerly breathes them in. A calm seems to envelop him."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "Aaaaah. This is just what I need after a stressful day of dealing with humans."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+extent = 1.0
+message = "No offense to you my friend. It's just hard to know what your type will do from one moment to the next."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 4
+extent = 1.0
+message = "Furgal whispers a secret to survival on Bur to you."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "FurgalMushroomTurnIn@200-200_2"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Look upon my spores ye mighty and despair!"
+
+[[weenie.emote.action]]
+type = "AddCharacterTitle"
+order = 1
+extent = 1.0
+amount = 487
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 2
+extent = 1.0
+message = "You have been awarded the title \"Thrungamandius\"."
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 3
+extent = 1.0
+message = "FurgalMushroomTurnInMax"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "FurgalMushroomTurnIn@150-150_2"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Good work. You deserve to be known for your harvesting skills."
+
+[[weenie.emote.action]]
+type = "AddCharacterTitle"
+order = 1
+extent = 1.0
+amount = 486
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 2
+extent = 1.0
+message = "You have been awarded the title \"Mushroom King\"."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "FurgalMushroomTurnIn@100-100_2"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Good work. You really are an amusing fellow."
+
+[[weenie.emote.action]]
+type = "AddCharacterTitle"
+order = 1
+extent = 1.0
+amount = 485
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 2
+extent = 1.0
+message = "You have been awarded the title \"Fungi\"."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "FurgalMushroomTurnIn@75-75_2"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Good work. You deserve to be known for your harvesting skills."
+
+[[weenie.emote.action]]
+type = "AddCharacterTitle"
+order = 1
+extent = 1.0
+amount = 484
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 2
+extent = 1.0
+message = "You have been awarded the title \"Mushroom Man\"."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "FurgalMushroomTurnIn@50-50_2"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Good work. You deserve to be known for your harvesting skills."
+
+[[weenie.emote.action]]
+type = "AddCharacterTitle"
+order = 1
+extent = 1.0
+amount = 483
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 2
+extent = 1.0
+message = "You have been awarded the title \"Fungal Farmer\"."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "FurgalMushroomTurnIn@25-25_2"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Good work. You deserve to be known for your harvesting skills."
+
+[[weenie.emote.action]]
+type = "AddCharacterTitle"
+order = 1
+extent = 1.0
+amount = 482
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 2
+extent = 1.0
+message = "You have been awarded the title \"Mushroom Collector\"."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "FurgalMushroomTurnInMax@3"
+
+[[weenie.emote.action]]
+type = "AwardXP"
+extent = 1.0
+amount_64 = 594000
+hero_xp_64 = 0
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+extent = 1.0
+message = "Furgal squeezes the mushroom as if inspecting a piece of fruit for ripeness. He smacks his lips."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "Good sponge on this one. I can't wait to see what sort of dish Doruuk can make with this!"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 3
+extent = 1.0
+message = "Furgal whispers a secret to survival on Bur to you."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "FurgalMushroomTurnIn@200-200_3"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Look upon my spores ye mighty and despair!"
+
+[[weenie.emote.action]]
+type = "AddCharacterTitle"
+order = 1
+extent = 1.0
+amount = 487
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 2
+extent = 1.0
+message = "You have been awarded the title \"Thrungamandius\"."
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 3
+extent = 1.0
+message = "FurgalMushroomTurnInMax"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "FurgalMushroomTurnIn@150-150_3"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Good work. You deserve to be known for your harvesting skills."
+
+[[weenie.emote.action]]
+type = "AddCharacterTitle"
+order = 1
+extent = 1.0
+amount = 486
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 2
+extent = 1.0
+message = "You have been awarded the title \"Mushroom King\"."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "FurgalMushroomTurnIn@100-100_3"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Good work. You really are an amusing fellow."
+
+[[weenie.emote.action]]
+type = "AddCharacterTitle"
+order = 1
+extent = 1.0
+amount = 485
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 2
+extent = 1.0
+message = "You have been awarded the title \"Fungi\"."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "FurgalMushroomTurnIn@75-75_3"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Good work. You deserve to be known for your harvesting skills."
+
+[[weenie.emote.action]]
+type = "AddCharacterTitle"
+order = 1
+extent = 1.0
+amount = 484
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 2
+extent = 1.0
+message = "You have been awarded the title \"Mushroom Man\"."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "FurgalMushroomTurnIn@50-50_3"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Good work. You deserve to be known for your harvesting skills."
+
+[[weenie.emote.action]]
+type = "AddCharacterTitle"
+order = 1
+extent = 1.0
+amount = 483
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 2
+extent = 1.0
+message = "You have been awarded the title \"Fungal Farmer\"."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "FurgalMushroomTurnIn@25-25_3"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Good work. You deserve to be known for your harvesting skills."
+
+[[weenie.emote.action]]
+type = "AddCharacterTitle"
+order = 1
+extent = 1.0
+amount = 482
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 2
+extent = 1.0
+message = "You have been awarded the title \"Mushroom Collector\"."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "FurgalMushroomTurnInMax@4"
+
+[[weenie.emote.action]]
+type = "AwardXP"
+extent = 1.0
+amount_64 = 1377000
+hero_xp_64 = 0
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+extent = 1.0
+message = "Furgal holds the swaying mushroom in his palm watching it squirm about."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "I love to eat these! They keep wriggling after you swallow them."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 3
+extent = 1.0
+message = "Furgal whispers a secret to survival on Bur to you."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "FurgalMushroomTurnIn@200-200_4"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Look upon my spores ye mighty and despair!"
+
+[[weenie.emote.action]]
+type = "AddCharacterTitle"
+order = 1
+extent = 1.0
+amount = 487
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 2
+extent = 1.0
+message = "You have been awarded the title \"Thrungamandius\"."
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 3
+extent = 1.0
+message = "FurgalMushroomTurnInMax"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "FurgalMushroomTurnIn@150-150_4"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Good work. You deserve to be known for your harvesting skills."
+
+[[weenie.emote.action]]
+type = "AddCharacterTitle"
+order = 1
+extent = 1.0
+amount = 486
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 2
+extent = 1.0
+message = "You have been awarded the title \"Mushroom King\"."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "FurgalMushroomTurnIn@100-100_4"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Good work. You really are an amusing fellow."
+
+[[weenie.emote.action]]
+type = "AddCharacterTitle"
+order = 1
+extent = 1.0
+amount = 485
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 2
+extent = 1.0
+message = "You have been awarded the title \"Fungi\"."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "FurgalMushroomTurnIn@75-75_4"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Good work. You deserve to be known for your harvesting skills."
+
+[[weenie.emote.action]]
+type = "AddCharacterTitle"
+order = 1
+extent = 1.0
+amount = 484
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 2
+extent = 1.0
+message = "You have been awarded the title \"Mushroom Man\"."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "FurgalMushroomTurnIn@50-50_4"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Good work. You deserve to be known for your harvesting skills."
+
+[[weenie.emote.action]]
+type = "AddCharacterTitle"
+order = 1
+extent = 1.0
+amount = 483
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 2
+extent = 1.0
+message = "You have been awarded the title \"Fungal Farmer\"."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "FurgalMushroomTurnIn@25-25_4"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Good work. You deserve to be known for your harvesting skills."
+
+[[weenie.emote.action]]
+type = "AddCharacterTitle"
+order = 1
+extent = 1.0
+amount = 482
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 2
+extent = 1.0
+message = "You have been awarded the title \"Mushroom Collector\"."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "FurgalMushroomTurnInMax@5"
+
+[[weenie.emote.action]]
+type = "AwardXP"
+extent = 1.0
+amount_64 = 4582000
+hero_xp_64 = 0
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+extent = 1.0
+message = "Furgal holds the Burning Mushroom up and eyes it critically."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "Perfect! These mushrooms only start to burn this brightly when they are ripe. I'm impressed that you knew how to pick this mushroom. It's very hard to find and even harder to find one that's perfectly ripe."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 3
+extent = 1.0
+message = "Furgal whispers a secret to survival on Bur to you."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "FurgalMushroomTurnIn@200-200_5"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Look upon my spores ye mighty and despair!"
+
+[[weenie.emote.action]]
+type = "AddCharacterTitle"
+order = 1
+extent = 1.0
+amount = 487
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 2
+extent = 1.0
+message = "You have been awarded the title \"Thrungamandius\"."
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 3
+extent = 1.0
+message = "FurgalMushroomTurnInMax"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "FurgalMushroomTurnIn@150-150_5"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Good work. You deserve to be known for your harvesting skills."
+
+[[weenie.emote.action]]
+type = "AddCharacterTitle"
+order = 1
+extent = 1.0
+amount = 486
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 2
+extent = 1.0
+message = "You have been awarded the title \"Mushroom King\"."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "FurgalMushroomTurnIn@100-100_5"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Good work. You really are an amusing fellow."
+
+[[weenie.emote.action]]
+type = "AddCharacterTitle"
+order = 1
+extent = 1.0
+amount = 485
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 2
+extent = 1.0
+message = "You have been awarded the title \"Fungi\"."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "FurgalMushroomTurnIn@75-75_5"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Good work. You deserve to be known for your harvesting skills."
+
+[[weenie.emote.action]]
+type = "AddCharacterTitle"
+order = 1
+extent = 1.0
+amount = 484
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 2
+extent = 1.0
+message = "You have been awarded the title \"Mushroom Man\"."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "FurgalMushroomTurnIn@50-50_5"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Good work. You deserve to be known for your harvesting skills."
+
+[[weenie.emote.action]]
+type = "AddCharacterTitle"
+order = 1
+extent = 1.0
+amount = 483
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 2
+extent = 1.0
+message = "You have been awarded the title \"Fungal Farmer\"."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "FurgalMushroomTurnIn@25-25_5"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Good work. You deserve to be known for your harvesting skills."
+
+[[weenie.emote.action]]
+type = "AddCharacterTitle"
+order = 1
+extent = 1.0
+amount = 482
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 2
+extent = 1.0
+message = "You have been awarded the title \"Mushroom Collector\"."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "FurgalMushroomStarted"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "I collect the mushrooms that grow in the Catacombs. We used to be able to harvest these ourselves, but then the Guruk invaded our caverns and destroyed our store houses so we retreated here."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "We sneak out when we can to collect the food we need, but I'm worried the Guruk will eat all of the mushrooms and we might starve. So, I'm collecting a backup supply for the town just in case."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "Go and find as many mushrooms as you can in the Catacombs. I'll reward you with the knowledge that will help you stay alive on Bur."
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 3
+extent = 1.0
+message = "FurgalMushroomStarted"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "FurgalMushroomTurnInMax"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+extent = 1.0
+message = "FurgalMushroomTurnIn"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+order = 1
+extent = 1.0
+message = "FurgalMushroomTurnIn@200-200"
+min = 200
+max = 200
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "FurgalMushroomTurnIn@200-200"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "FurgalMushroomTurnIn@150-150"
+min = 150
+max = 150
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "FurgalMushroomTurnIn@150-150"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "FurgalMushroomTurnIn@100-100"
+min = 100
+max = 100
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "FurgalMushroomTurnIn@100-100"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "FurgalMushroomTurnIn@75-75"
+min = 75
+max = 75
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "FurgalMushroomTurnIn@75-75"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "FurgalMushroomTurnIn@50-50"
+min = 50
+max = 50
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "FurgalMushroomTurnIn@50-50"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "FurgalMushroomTurnIn@25-25"
+min = 25
+max = 25
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "FurgalMushroomTurnIn@25-25"
+
+[[weenie.emote.action]]
+type = "AwardXP"
+extent = 1.0
+amount_64 = 48000
+hero_xp_64 = 0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Ooo a glowing one! These are delicious and they make good light snack. Whar har hoorg!"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 2
+extent = 1.0
+message = "Furgal whispers a secret to survival on Bur to you."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "FurgalMushroomTurnInMax@2"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+extent = 1.0
+message = "FurgalMushroomTurnIn"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+order = 1
+extent = 1.0
+message = "FurgalMushroomTurnIn@200-200_2"
+min = 200
+max = 200
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "FurgalMushroomTurnIn@200-200_2"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "FurgalMushroomTurnIn@150-150_2"
+min = 150
+max = 150
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "FurgalMushroomTurnIn@150-150_2"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "FurgalMushroomTurnIn@100-100_2"
+min = 100
+max = 100
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "FurgalMushroomTurnIn@100-100_2"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "FurgalMushroomTurnIn@75-75_2"
+min = 75
+max = 75
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "FurgalMushroomTurnIn@75-75_2"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "FurgalMushroomTurnIn@50-50_2"
+min = 50
+max = 50
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "FurgalMushroomTurnIn@50-50_2"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "FurgalMushroomTurnIn@25-25_2"
+min = 25
+max = 25
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "FurgalMushroomTurnIn@25-25_2"
+
+[[weenie.emote.action]]
+type = "AwardXP"
+extent = 1.0
+amount_64 = 205000
+hero_xp_64 = 0
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+extent = 1.0
+message = "Furgal taps the mushroom with his index finger. A cloud of spores puffs out and he eagerly breathes them in. A calm seems to envelop him."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "Aaaaah. This is just what I need after a stressful day of dealing with humans."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+extent = 1.0
+message = "No offense to you my friend. It's just hard to know what your type will do from one moment to the next."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 4
+extent = 1.0
+message = "Furgal whispers a secret to survival on Bur to you."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "FurgalMushroomTurnInMax@3"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+extent = 1.0
+message = "FurgalMushroomTurnIn"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+order = 1
+extent = 1.0
+message = "FurgalMushroomTurnIn@200-200_3"
+min = 200
+max = 200
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "FurgalMushroomTurnIn@200-200_3"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "FurgalMushroomTurnIn@150-150_3"
+min = 150
+max = 150
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "FurgalMushroomTurnIn@150-150_3"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "FurgalMushroomTurnIn@100-100_3"
+min = 100
+max = 100
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "FurgalMushroomTurnIn@100-100_3"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "FurgalMushroomTurnIn@75-75_3"
+min = 75
+max = 75
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "FurgalMushroomTurnIn@75-75_3"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "FurgalMushroomTurnIn@50-50_3"
+min = 50
+max = 50
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "FurgalMushroomTurnIn@50-50_3"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "FurgalMushroomTurnIn@25-25_3"
+min = 25
+max = 25
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "FurgalMushroomTurnIn@25-25_3"
+
+[[weenie.emote.action]]
+type = "AwardXP"
+extent = 1.0
+amount_64 = 594000
+hero_xp_64 = 0
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+extent = 1.0
+message = "Furgal squeezes the mushroom as if inspecting a piece of fruit for ripeness. He smacks his lips."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "Good sponge on this one. I can't wait to see what sort of dish Doruuk can make with this!"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 3
+extent = 1.0
+message = "Furgal whispers a secret to survival on Bur to you."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "FurgalMushroomTurnInMax@4"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+extent = 1.0
+message = "FurgalMushroomTurnIn"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+order = 1
+extent = 1.0
+message = "FurgalMushroomTurnIn@200-200_4"
+min = 200
+max = 200
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "FurgalMushroomTurnIn@200-200_4"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "FurgalMushroomTurnIn@150-150_4"
+min = 150
+max = 150
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "FurgalMushroomTurnIn@150-150_4"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "FurgalMushroomTurnIn@100-100_4"
+min = 100
+max = 100
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "FurgalMushroomTurnIn@100-100_4"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "FurgalMushroomTurnIn@75-75_4"
+min = 75
+max = 75
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "FurgalMushroomTurnIn@75-75_4"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "FurgalMushroomTurnIn@50-50_4"
+min = 50
+max = 50
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "FurgalMushroomTurnIn@50-50_4"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "FurgalMushroomTurnIn@25-25_4"
+min = 25
+max = 25
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "FurgalMushroomTurnIn@25-25_4"
+
+[[weenie.emote.action]]
+type = "AwardXP"
+extent = 1.0
+amount_64 = 1377000
+hero_xp_64 = 0
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+extent = 1.0
+message = "Furgal holds the swaying mushroom in his palm watching it squirm about."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "I love to eat these! They keep wriggling after you swallow them."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 3
+extent = 1.0
+message = "Furgal whispers a secret to survival on Bur to you."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "FurgalMushroomTurnInMax@5"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+extent = 1.0
+message = "FurgalMushroomTurnIn"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+order = 1
+extent = 1.0
+message = "FurgalMushroomTurnIn@200-200_5"
+min = 200
+max = 200
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "FurgalMushroomTurnIn@200-200_5"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "FurgalMushroomTurnIn@150-150_5"
+min = 150
+max = 150
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "FurgalMushroomTurnIn@150-150_5"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "FurgalMushroomTurnIn@100-100_5"
+min = 100
+max = 100
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "FurgalMushroomTurnIn@100-100_5"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "FurgalMushroomTurnIn@75-75_5"
+min = 75
+max = 75
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "FurgalMushroomTurnIn@75-75_5"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "FurgalMushroomTurnIn@50-50_5"
+min = 50
+max = 50
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "FurgalMushroomTurnIn@50-50_5"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "FurgalMushroomTurnIn@25-25_5"
+min = 25
+max = 25
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "FurgalMushroomTurnIn@25-25_5"
+
+[[weenie.emote.action]]
+type = "AwardXP"
+extent = 1.0
+amount_64 = 4582000
+hero_xp_64 = 0
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+extent = 1.0
+message = "Furgal holds the Burning Mushroom up and eyes it critically."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "Perfect! These mushrooms only start to burn this brightly when they are ripe. I'm impressed that you knew how to pick this mushroom. It's very hard to find and even harder to find one that's perfectly ripe."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 3
+extent = 1.0
+message = "Furgal whispers a secret to survival on Bur to you."

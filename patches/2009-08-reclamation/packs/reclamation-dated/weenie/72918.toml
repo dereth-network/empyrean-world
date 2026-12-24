@@ -1,0 +1,278 @@
+[[weenie]]
+class = 72918
+class_name = "ace72918-fionaworon"
+type = "Creature"
+last_modified = "2023-04-09 17:44:47"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "inferred: the one page of its name gives this patch" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 31
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+Level = 300
+MaxGeneratedObjects = 1
+InitGeneratedObjects = 0
+PhysicsState = 2098204
+RadarBlipColor = 8
+Gender = 2
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+HeritageGroup = 3
+HearLocalSignals = 1
+HearLocalSignalsRadius = 5
+
+[weenie.bool]
+Stuck = true
+Attackable = false
+
+[weenie.float]
+RegenerationInterval = 0.0
+GeneratorRadius = 5.0
+UseRadius = 3.0
+
+[weenie.string]
+Name = "Fiona Woron"
+
+[weenie.did]
+Setup = 0x0200004E
+MotionTable = 0x09000001
+SoundTable = 0x20000001
+PaletteBase = 0x0400007E
+Icon = 0x06001036
+EyesTexture = 0x05001054
+NoseTexture = 0x05001071
+MouthTexture = 0x050010B1
+EyesPalette = 0x040004AE
+SkinPalette = 0x0400049F
+
+[weenie.attribute]
+Strength = { init_level = 240 }
+Endurance = { init_level = 220 }
+Quickness = { init_level = 200 }
+Coordination = { init_level = 190 }
+Focus = { init_level = 140 }
+Self = { init_level = 160 }
+
+[weenie.vital]
+MaxHealth = { init_level = 70, current_level = 180 }
+MaxStamina = { init_level = 100, current_level = 320 }
+MaxMana = { init_level = 20, current_level = 180 }
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 8371
+stack_size = 1
+palette = 2
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "InqMyQuest"
+extent = 1.0
+message = "ThugHideoutPrisonBreak"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "ThugHideoutPrisonBreak"
+
+[[weenie.emote.action]]
+type = "InqMyQuest"
+extent = 1.0
+message = "ThugHideoutCured"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "ThugHideoutCured"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "SaveFionaWait"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "SaveFionaWait"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Thank you once again for saving me, you are so kind."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "ThugHideoutPrisonBreak@2"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "ThugHideoutCured@2"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "ThugHideoutCured@2"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Thank you once again for saving me, you are so kind."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "ThugHideoutPrisonBreak@3"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "ThugHideoutCured@3"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "ThugHideoutCured@3"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Thank you once again for saving me, you are so kind."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "ThugHideoutPrisonBreak@4"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "ThugHideoutCured@4"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "ThugHideoutCured@4"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Thank you once again for saving me, you are so kind."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "SaveFionaWait"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+extent = 1.0
+message = "SaveFionaWait"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Thank you ever so much for releasing me and finding the antidote to the poison."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "I must leave here quickly and find my family, please take this reward as a small token of my appreciation."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 3
+extent = 1.0
+destination_type = 0
+weenie_class_id = 38917
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "ThugHideoutCured"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "I think I am dying, please save me!"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "ThugHideoutPrisonBreak"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Please get me out of here! You don't know what they do to us, it is terrible!"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "ThugHideoutPrisonBreak@2"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Get me out of here please!"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "ThugHideoutPrisonBreak@3"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Get me out of here please!"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "ThugHideoutPrisonBreak@4"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Get me out of here please!"
+
+[[weenie.emote]]
+category = "ReceiveLocalSignal"
+probability = 1.0
+quest = "Escape"
+
+[[weenie.emote.action]]
+type = "StampMyQuest"
+extent = 1.0
+message = "ThugHideoutPrisonBreak"
+
+[[weenie.emote.action]]
+type = "Say"
+order = 1
+extent = 40.0
+message = "He gave me something, something I think is killing me. I am feeling weaker by the minute, please find a cure."
+
+[[weenie.emote.action]]
+type = "Move"
+order = 2
+delay = 2.0
+extent = 1.0
+origin_x = 5.0
+origin_y = 0.0
+origin_z = 0.0
+angles_w = 1.0
+angles_x = 0.0
+angles_y = 0.0
+angles_z = 0.0

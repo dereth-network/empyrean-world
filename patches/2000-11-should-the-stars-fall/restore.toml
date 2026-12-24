@@ -3,13 +3,22 @@
 # regenerate it, never edit by hand.
 #
 # Portal: no capture of 2000-11's own; the month before's, with what 2000-12's adds.
+# Portal 2000-10-08 lacks records the capture before it and later ones have, so it is laid over that one.
+# The spells this month's rows name come from the next table.
 # Cell: no capture of 2000-11's own; the month before's, with what 2000-12's adds.
+# Buildings and dungeons this month's rows stand in, from the first capture that has them.
+# Land this month had by the wiki's pages, from the first capture that shows it.
 
 [portal]
 base = 2112
 steps = [
-  { whole = "portal-2000-10-08", removes = true },
+  { whole = "portal-2000-08-22", removes = true },
+  { whole = "portal-2000-10-08", removes = false },
   { adds = "portal-2000-12-31" },
+  { take_spells = [
+    2016, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026, 2027, 2028, 2029, 2030, 2031, 2032,
+    2033, 2035, 2036, 2037, 2039, 2042, 2043, 2044, 2045, 2046, 2047, 2048, 2049,
+  ], from = "portal-2000-12-31" },
 ]
 
 [cell]
@@ -18,4 +27,11 @@ steps = [
   { whole = "cell-2000-08-22", removes = true },
   { partial = "cell-2000-10-01" },
   { adds = "cell-2000-12-31" },
+  { landblocks = [
+    0x2525, 0xE822, 0xE922, 0xEF28, 0xF021, 0xF127, 0xF222, 0xF317, 0xF318, 0xF322,
+    0xF417, 0xF418, 0xF426,
+  ], from = "cell-2000-12-31" },
+  { landblocks = [
+    0x0F87, 0xE91E, 0xF128, 0xF529, 0xF923, 0xF924, 0xF925,
+  ], from = "cell-2000-12-31" },
 ]

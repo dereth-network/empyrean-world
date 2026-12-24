@@ -1,0 +1,45 @@
+[[weenie]]
+class = 72213
+class_name = "ace72213-ladysalianegen"
+type = "Generic"
+last_modified = "2021-11-01 00:00:00"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "inferred: stands only in dungeon 482E, first in the cell files at this patch" }
+
+[weenie.int]
+MaxGeneratedObjects = 1
+InitGeneratedObjects = 0
+PhysicsState = 1044
+GeneratorDestructionType = 2
+GeneratorEndDestructionType = 2
+HearLocalSignals = 1
+HearLocalSignalsRadius = 10
+
+[weenie.bool]
+Stuck = true
+IgnoreCollisions = true
+Visibility = true
+
+[weenie.float]
+RegenerationInterval = 0.0
+
+[weenie.string]
+Name = "Lady Saliane Gen"
+
+[weenie.did]
+Setup = 0x0200026B
+Icon = 0x06001066
+
+[[weenie.emote]]
+category = "ReceiveLocalSignal"
+probability = 1.0
+quest = "mhoireflagboss"
+
+[[weenie.emote.action]]
+type = "LocalBroadcast"
+extent = 1.0
+message = "Who disturbs my slumber?"
+
+[[weenie.emote.action]]
+type = "Generate"
+order = 1
+extent = 1.0

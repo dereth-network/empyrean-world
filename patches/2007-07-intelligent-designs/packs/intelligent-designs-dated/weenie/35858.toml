@@ -1,0 +1,78 @@
+[[weenie]]
+class = 35858
+class_name = "ace35858-shrineofblackwater"
+type = "Creature"
+last_modified = "2024-10-29 16:22:18"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "by id: class id between classes named in 2007-07-intelligent-designs" }
+
+[weenie.int]
+ItemType = 16
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+Level = 115
+ArmorType = 0
+PhysicsState = 6292504
+RadarBlipColor = 3
+ShowableOnRadar = 0
+PlayerKillerStatus = 16
+XpOverride = 0
+
+[weenie.bool]
+Stuck = true
+IgnoreCollisions = false
+ReportCollisions = true
+Ethereal = false
+Attackable = false
+ReportCollisionsAsEnvironment = true
+AllowEdgeSlide = true
+AiImmobile = true
+DontTurnOrMoveWhenGiving = true
+NpcLooksLikeObject = true
+
+[weenie.float]
+UseRadius = 3.0
+
+[weenie.string]
+Name = "Shrine of Black Water"
+
+[weenie.did]
+Setup = 0x02000F48
+MotionTable = 0x0900013D
+SoundTable = 0x20000015
+Icon = 0x060062EF
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "ShrineofBlackWater_Flag"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "ShrineofBlackWater_Flag"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You feel a hot warmth wash over your entire body as the Shrine of Black Water seems to recognize you and pull you in..."
+
+[[weenie.emote.action]]
+type = "CastSpellInstant"
+order = 1
+extent = 1.0
+spell_id = 4103
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "ShrineofBlackWater_Flag"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You feel a vague sense of unease as you touch this shrine, nothing more. Perhaps a dowser in Sawato might know more about it."

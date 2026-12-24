@@ -1,0 +1,51 @@
+[[weenie]]
+class = 72646
+class_name = "ace72646-door"
+type = "Door"
+last_modified = "2022-01-08 18:29:57"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "inferred: its land in the files is of this month; the only copy of its rooms is later (https://wiki.dereth.network/wiki/Nanjou_Shou-jen_Academy)" }
+
+[weenie.int]
+ItemType = 128
+ItemUseable = 1
+Value = 0
+PhysicsState = 24
+HearLocalSignals = 1
+HearLocalSignalsRadius = 50
+
+[weenie.bool]
+Stuck = true
+Open = true
+DefaultOpen = true
+
+[weenie.float]
+UseRadius = 2.0
+
+[weenie.string]
+Name = "Door"
+Use = "This door cannot be activated from here."
+
+[weenie.did]
+Setup = 0x02000281
+MotionTable = 0x09000016
+SoundTable = 0x20000022
+Icon = 0x06001412
+PhysicsEffectTable = 0x3400002B
+
+[[weenie.emote]]
+category = "ReceiveLocalSignal"
+probability = 1.0
+quest = "OpenDoor"
+
+[[weenie.emote.action]]
+type = "OpenMe"
+extent = 1.0
+
+[[weenie.emote]]
+category = "ReceiveLocalSignal"
+probability = 1.0
+quest = "CloseDoor"
+
+[[weenie.emote.action]]
+type = "CloseMe"
+extent = 1.0

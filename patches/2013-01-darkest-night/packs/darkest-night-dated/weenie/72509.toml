@@ -1,0 +1,95 @@
+[[weenie]]
+class = 72509
+class_name = "ace72509-spectreofhoshinokei"
+type = "Creature"
+last_modified = "2021-11-01 00:00:00"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "inferred: its dungeon opens this month by its quest's page (https://wiki.dereth.network/wiki/Hoshino_Must_Die)" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 31
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+Level = 999
+PhysicsState = 6292504
+RadarBlipColor = 8
+Gender = 2
+ShowableOnRadar = 4
+HeritageGroup = 3
+
+[weenie.bool]
+Stuck = true
+Attackable = false
+
+[weenie.float]
+ArmorModVsSlash = 1.0
+ArmorModVsPierce = 1.0
+ArmorModVsBludgeon = 1.0
+ArmorModVsCold = 1.0
+ArmorModVsFire = 1.0
+ArmorModVsAcid = 1.0
+ArmorModVsElectric = 1.0
+UseRadius = 3.0
+ResistSlash = 1.0
+ResistPierce = 1.0
+ResistBludgeon = 1.0
+ResistFire = 1.0
+ResistCold = 1.0
+ResistAcid = 1.0
+ResistElectric = 1.0
+Translucency = 0.4
+
+[weenie.string]
+Name = "Spectre of Hoshino Kei"
+Template = "Spectral Empress"
+
+[weenie.did]
+Setup = 0x0200004E
+MotionTable = 0x09000001
+SoundTable = 0x20000002
+ClothingBase = 0x10000824
+Icon = 0x06001036
+
+[weenie.attribute]
+Strength = { init_level = 500 }
+Endurance = { init_level = 500 }
+Quickness = { init_level = 500 }
+Coordination = { init_level = 500 }
+Focus = { init_level = 500 }
+Self = { init_level = 500 }
+
+[weenie.vital]
+MaxHealth = { init_level = 500000, current_level = 500250 }
+MaxStamina = { init_level = 50000, current_level = 49500 }
+MaxMana = { init_level = 49500, current_level = 50000 }
+
+[weenie.skill]
+MeleeDefense = { sac = 2, init_level = 447 }
+MissileDefense = { sac = 2, init_level = 580 }
+MagicDefense = { sac = 2, init_level = 367 }
+CreatureEnchantment = { sac = 2, init_level = 270 }
+LifeMagic = { sac = 2, init_level = 270 }
+WarMagic = { sac = 2, init_level = 270 }
+VoidMagic = { sac = 2, init_level = 270 }
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+extent = 1.0
+message = "The Spectre of Hoshino Kei smiles and you hear in your head, \"This little ritual may hold me here for the moment, but I doubt the same applies to you. Let's find out.\""
+
+[[weenie.emote.action]]
+type = "CastSpell"
+order = 2
+delay = 1.0
+extent = 1.0
+spell_id = 2046

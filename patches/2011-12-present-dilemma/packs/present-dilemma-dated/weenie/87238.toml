@@ -1,0 +1,492 @@
+[[weenie]]
+class = 87238
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "inferred: two more gifts from this year, in even shares, by the archive of the quest: https://wiki.dereth.network/wiki/Hidden_Presents/Archive" }
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "GiftBoxesWait"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "GiftBoxesWait"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You have already discovered this gift box and all of the other gift boxes hidden around Dereth!"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "GiftBoxesFound"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You have already discovered this gift box."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "GiftBoxesFoundCounter@1-1"
+
+[[weenie.emote.action]]
+type = "AddCharacterTitle"
+extent = 1.0
+amount = 651
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+extent = 1.0
+message = "You have been granted the title of Gifted!"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 2
+extent = 1.0
+message = "%tqc of %tqm gift boxes found."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "GiftBoxesFoundCounter@1-1_2"
+
+[[weenie.emote.action]]
+type = "AddCharacterTitle"
+extent = 1.0
+amount = 651
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+extent = 1.0
+message = "You have been granted the title of Gifted!"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 2
+extent = 1.0
+message = "%tqc of %tqm gift boxes found."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "GiftBoxesFoundCounter@3"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You have discovered all of the gift boxes hidden around Dereth!"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+extent = 1.0
+message = "You also discover an Enchanted Olthoi Egg deep within the gift box."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 2
+extent = 1.0
+destination_type = 0
+weenie_class_id = 43732
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "AddCharacterTitle"
+order = 3
+extent = 1.0
+amount = 652
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 4
+extent = 1.0
+message = "You have been granted the title of Seasonal Seeker!"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 5
+extent = 1.0
+message = "GiftBoxesWait"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 6
+extent = 1.0
+message = "GiftBoxesFound"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 7
+extent = 1.0
+message = "GiftBoxesFoundCounter"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "GiftBoxesFoundCounter@1-1_3"
+
+[[weenie.emote.action]]
+type = "AddCharacterTitle"
+extent = 1.0
+amount = 651
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+extent = 1.0
+message = "You have been granted the title of Gifted!"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 2
+extent = 1.0
+message = "%tqc of %tqm gift boxes found."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "GiftBoxesWait"
+
+[[weenie.emote.action]]
+type = "InqQuestBitsOn"
+extent = 1.0
+message = "GiftBoxesFound"
+amount = 2
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "GiftBoxesFound"
+
+[[weenie.emote.action]]
+type = "SetQuestBitsOn"
+extent = 1.0
+message = "GiftBoxesFound"
+amount = 2
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 1
+extent = 1.0
+message = "GiftBoxesFoundCounter"
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+order = 2
+extent = 1.0
+message = "Level_1-49"
+min = 1
+max = 49
+stat = 25
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "GiftBoxesFoundCounter"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "GiftBoxesFoundCounter@1-1"
+min = 1
+max = 1
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "GiftBoxesFoundCounter@1-1"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "%tqc of %tqm gift boxes found."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "GiftBoxesFoundCounter@2"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "GiftBoxesFoundCounter@1-1_2"
+min = 1
+max = 1
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "GiftBoxesFoundCounter@1-1_2"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "%tqc of %tqm gift boxes found."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "GiftBoxesFoundCounter@3"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "GiftBoxesFoundCounter@1-1_3"
+min = 1
+max = 1
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "GiftBoxesFoundCounter@1-1_3"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "%tqc of %tqm gift boxes found."
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "Level_1-49"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You reach into the gift box and discover the gift of knowledge!"
+
+[[weenie.emote.action]]
+type = "AwardLevelProportionalXP"
+order = 1
+extent = 1.0
+min_64 = 1
+max_64 = 1500000
+display = false
+percent = 1.0
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 2
+extent = 1.0
+message = "TitleRewards"
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "Level_1-49"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "RandomRewards"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.1429
+quest = "RandomRewards"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You reach into the gift box and discover an A'nekshay Token!"
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 44240
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 2
+extent = 1.0
+message = "TitleRewards"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.2857
+quest = "RandomRewards"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You reach into the gift box and discover an Ancient Mhoire Coin!"
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 35383
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 2
+extent = 1.0
+message = "TitleRewards"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.4286
+quest = "RandomRewards"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You reach into the gift box and discover a Colosseum Coin!"
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 36518
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 2
+extent = 1.0
+message = "TitleRewards"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.5714
+quest = "RandomRewards"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You reach into the gift box and discover a Grand Casino Key!"
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 38992
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 2
+extent = 1.0
+message = "TitleRewards"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.7143
+quest = "RandomRewards"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You reach into the gift box and discover a Mana Forge Key!"
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 38456
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 2
+extent = 1.0
+message = "TitleRewards"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.8571
+quest = "RandomRewards"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You reach into the gift box and discover an Ornate Gear Marker!"
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 43142
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 2
+extent = 1.0
+message = "TitleRewards"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "RandomRewards"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You reach into the gift box and discover a Small Olthoi Venom Sac!"
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 36376
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 2
+extent = 1.0
+message = "TitleRewards"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "TitleRewards"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "GiftBoxesFoundCounter@3"

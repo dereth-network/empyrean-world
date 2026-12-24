@@ -1,0 +1,280 @@
+[[weenie]]
+class = 36236
+class_name = "ace36236-loshoen"
+type = "Creature"
+last_modified = "2022-08-22 03:09:27"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/Dark_Materials)" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 31
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+Level = 155
+MaxGeneratedObjects = 1
+InitGeneratedObjects = 1
+PhysicsState = 2098200
+RadarBlipColor = 8
+Gender = 1
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+HeritageGroup = 3
+
+[weenie.bool]
+Stuck = true
+AllowGive = true
+IgnoreCollisions = true
+ReportCollisions = true
+GravityStatus = true
+Attackable = false
+ReportCollisionsAsEnvironment = true
+
+[weenie.float]
+GeneratorRadius = 2.0
+UseRadius = 2.0
+
+[weenie.string]
+Name = "Lo Shoen"
+Template = "Rat Catcher"
+
+[weenie.did]
+Setup = 0x02000001
+MotionTable = 0x09000001
+SoundTable = 0x20000001
+PaletteBase = 0x0400007E
+Icon = 0x06001036
+
+[weenie.attribute]
+Strength = { init_level = 10 }
+Endurance = { init_level = 10 }
+Quickness = { init_level = 10 }
+Coordination = { init_level = 10 }
+Focus = { init_level = 10 }
+Self = { init_level = 10 }
+
+[weenie.vital]
+MaxHealth = { current_level = 5 }
+MaxStamina = {}
+MaxMana = {}
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 27654
+palette = 93
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 2598
+palette = 6
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 9241
+palette = 4
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+order = 2
+extent = 1.0
+message = "Level_100-999"
+min = 100
+max = 999
+stat = 25
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "KilltaskGraveyardGraveRatWait_1107"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "More rats cleaned out, and DeathTail destroyed. Well done. I don't expect to see hide nor hair of DeathTail for at a day."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+extent = 1.0
+message = "You may complete this quest again in %tqt."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "KilltaskGraveyardGraveRat_1107@KillTaskInProgress"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "KilltaskGraveyardGraveRat_1107@KillTaskCompleted"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "KilltaskGraveyardGraveRat_1107@KillTaskCompleted"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Impressive. You are a capable rat catcher, even here."
+
+[[weenie.emote.action]]
+type = "AwardLevelProportionalXP"
+order = 1
+delay = 1.0
+extent = 1.0
+min_64 = 0
+max_64 = 50000000
+display = false
+percent = 0.1
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "You have gained the title Crypt Rat!"
+
+[[weenie.emote.action]]
+type = "AddCharacterTitle"
+order = 3
+extent = 1.0
+amount = 535
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 4
+extent = 1.0
+message = "KilltaskGraveyardGraveRatWait_1107"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 5
+extent = 1.0
+message = "KilltaskGraveyardGraveRat_1107"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 6
+extent = 1.0
+message = "LoShoensPackRatsKilled_1107"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 7
+delay = 1.0
+extent = 1.0
+message = "I have been hunting a dangerous beast, a spectral and corrupted creature called DeathTail. He is very dangerous and I can't kill him alone. If you get a group together you could destroy him. You'll need to find a rat burrow and place rat bait into it. DeathTail will be drawn out into the open. If you think you are up to the task, get rat bait from my pack, destroy DeathTail and bring me back a fang as proof."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "KilltaskGraveyardGraveRatWait_1107"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "KilltaskGraveyardGraveRat_1107@KillTaskInProgress"
+min = 1
+max = 2147483647
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "KilltaskGraveyardGraveRat_1107@KillTaskCompleted"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You've killed %tqc out of %tqm rats."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Return to me after you have killed %tqm rats and I will reward you."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "KilltaskGraveyardGraveRat_1107@KillTaskInProgress"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "The Lo family has been hunting rats for generations. My younger brother hunts them back in the capital but I came out here for bigger game."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "The rats are everywhere, and even I have trouble keeping up. Something drives them mad and makes them stronger. If you want to help me, kill %tqm of these Grave Rats. Maybe then I will have more work for you."
+
+[[weenie.emote.action]]
+type = "SetQuestCompletions"
+order = 2
+extent = 1.0
+message = "KilltaskGraveyardGraveRat_1107"
+amount = 0
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "Level_100-999"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "KilltaskGraveyardGraveRatWait_1107"
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "Level_100-999"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "The Lo family has been hunting rats for generations. My younger brother hunts them back in the capital but I came out here for bigger game."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "The rats around here are really big. Perhaps you should talk to my brother Lo Raen back in the capital."
+
+[[weenie.generator]]
+probability = -1.0
+weenie_class_id = 36237
+delay = 10.0
+init_create = 1
+max_create = 1
+when_create = 1
+where_create = 2
+stack_size = -1
+palette_id = 0
+shade = 0.0
+obj_cell_id = 0x00000000
+origin_x = 0.0
+origin_y = 0.0
+origin_z = 0.0
+angles_w = 1.0
+angles_x = 0.0
+angles_y = 0.0
+angles_z = 0.0

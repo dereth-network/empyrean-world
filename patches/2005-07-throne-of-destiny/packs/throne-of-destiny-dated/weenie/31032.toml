@@ -1,0 +1,142 @@
+[[weenie]]
+class = 31032
+remove_fields = ["iid.ActivationTarget", "int.ValidLocations"]
+class_name = "trapsnowlily"
+type = "Switch"
+last_modified = "2021-11-01 00:00:00"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page; February 2005's database holds it unused (https://wiki.dereth.network/wiki/Throne_of_Destiny_(expansion))" }
+
+[weenie.int]
+ItemType = 128
+EncumbranceVal = 6660
+Mass = 200
+ItemUseable = 48
+Value = 0
+MaxGeneratedObjects = 4
+InitGeneratedObjects = 0
+ActivationResponse = 2048
+PhysicsState = 1032
+Active = 1
+
+[weenie.bool]
+Stuck = true
+IgnoreCollisions = false
+ReportCollisions = true
+Ethereal = false
+GravityStatus = true
+
+[weenie.float]
+DefaultScale = 1.2
+RegenerationInterval = 0.0
+GeneratorRadius = 4.5
+UseRadius = 2.0
+
+[weenie.string]
+Name = "Snow Lily"
+ActivationTalk = "A cacophony of noise can be heard growing ever louder until the noise threatens to deafen you."
+
+[weenie.did]
+Setup = 0x020013D2
+SoundTable = 0x20000014
+Icon = 0x06005D2A
+PhysicsEffectTable = 0x3400002B
+
+[[weenie.emote]]
+category = "Activation"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "Act"
+extent = 1.0
+message = "The Snow Lily withers as it is being picked."
+
+[[weenie.emote.action]]
+type = "Generate"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "DeleteSelf"
+order = 2
+delay = 1.0
+extent = 1.0
+
+[[weenie.generator]]
+probability = -1.0
+weenie_class_id = 31024
+delay = 300.0
+init_create = 1
+max_create = 1
+when_create = 1
+where_create = 2
+stack_size = -1
+palette_id = 0
+shade = 0.0
+obj_cell_id = 0x00000000
+origin_x = 0.0
+origin_y = 0.0
+origin_z = 0.0
+angles_w = 1.0
+angles_x = 0.0
+angles_y = 0.0
+angles_z = 0.0
+
+[[weenie.generator]]
+probability = -1.0
+weenie_class_id = 31028
+delay = 300.0
+init_create = 1
+max_create = 1
+when_create = 1
+where_create = 2
+stack_size = -1
+palette_id = 0
+shade = 0.0
+obj_cell_id = 0x00000000
+origin_x = 0.0
+origin_y = 0.0
+origin_z = 0.0
+angles_w = 1.0
+angles_x = 0.0
+angles_y = 0.0
+angles_z = 0.0
+
+[[weenie.generator]]
+probability = -1.0
+weenie_class_id = 31028
+delay = 300.0
+init_create = 1
+max_create = 1
+when_create = 1
+where_create = 2
+stack_size = -1
+palette_id = 0
+shade = 0.0
+obj_cell_id = 0x00000000
+origin_x = 0.0
+origin_y = 0.0
+origin_z = 0.0
+angles_w = 1.0
+angles_x = 0.0
+angles_y = 0.0
+angles_z = 0.0
+
+[[weenie.generator]]
+probability = -1.0
+weenie_class_id = 31029
+delay = 300.0
+init_create = 1
+max_create = 1
+when_create = 1
+where_create = 2
+stack_size = -1
+palette_id = 0
+shade = 0.0
+obj_cell_id = 0x00000000
+origin_x = 0.0
+origin_y = 0.0
+origin_z = 0.0
+angles_w = 1.0
+angles_x = 0.0
+angles_y = 0.0
+angles_z = 0.0

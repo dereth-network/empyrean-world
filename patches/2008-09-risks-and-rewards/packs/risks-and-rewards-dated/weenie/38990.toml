@@ -1,0 +1,139 @@
+[[weenie]]
+class = 38990
+class_name = "ace38990-monsterfightsannouncer"
+type = "Creature"
+last_modified = "2021-11-01 00:00:00"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "by id: class id between classes named in 2008-09-risks-and-rewards" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 31
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+Level = 200
+PhysicsState = 6292504
+RadarBlipColor = 8
+Gender = 1
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+HeritageGroup = 3
+
+[weenie.bool]
+Stuck = true
+Attackable = false
+
+[weenie.float]
+UseRadius = 3.0
+
+[weenie.string]
+Name = "Monster Fights Announcer"
+Template = "Master of Ceremonies"
+
+[weenie.did]
+Setup = 0x02000001
+MotionTable = 0x09000001
+SoundTable = 0x20000001
+PaletteBase = 0x0400007E
+Icon = 0x06001036
+
+[weenie.attribute]
+Strength = { init_level = 160 }
+Endurance = { init_level = 120 }
+Quickness = { init_level = 180 }
+Coordination = { init_level = 190 }
+Focus = { init_level = 150 }
+Self = { init_level = 120 }
+
+[weenie.vital]
+MaxHealth = { init_level = 5, current_level = 65 }
+MaxStamina = { init_level = 110, current_level = 230 }
+MaxMana = { init_level = 5, current_level = 125 }
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 28615
+palette = 2
+shade = 0.5
+
+[[weenie.emote]]
+category = "Generation"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "LocalBroadcast"
+extent = 1.0
+message = "Let's get ready to rumble!"
+
+[[weenie.emote.action]]
+type = "LocalBroadcast"
+order = 1
+extent = 1.0
+message = "Eight fighters enter. Only one fighter will make it out alive! Prepare for an all out, no holds bar, brawl!"
+
+[[weenie.emote.action]]
+type = "StopEvent"
+order = 2
+extent = 1.0
+message = "MonsterFightsBettingevent"
+
+[[weenie.emote.action]]
+type = "StartEvent"
+order = 3
+extent = 1.0
+message = "MonsterFightsControllerGeneratorevent"
+
+[[weenie.emote.action]]
+type = "StartEvent"
+order = 4
+extent = 1.0
+message = "MFChiefGrogbashGeneratorevent"
+
+[[weenie.emote.action]]
+type = "StartEvent"
+order = 5
+extent = 1.0
+message = "MFKorgluukofBurGeneratorevent"
+
+[[weenie.emote.action]]
+type = "StartEvent"
+order = 6
+extent = 1.0
+message = "MFKerthumptheEarTakerGeneratorevent"
+
+[[weenie.emote.action]]
+type = "StartEvent"
+order = 7
+extent = 1.0
+message = "MFWarriorCorthosGeneratorevent"
+
+[[weenie.emote.action]]
+type = "StartEvent"
+order = 8
+extent = 1.0
+message = "MFGlormigothGeneratorevent"
+
+[[weenie.emote.action]]
+type = "StartEvent"
+order = 9
+extent = 1.0
+message = "MFChampionBullgaraGeneratorevent"
+
+[[weenie.emote.action]]
+type = "StartEvent"
+order = 10
+extent = 1.0
+message = "MFDarcuschtheBarbarianGeneratorevent"
+
+[[weenie.emote.action]]
+type = "StartEvent"
+order = 11
+extent = 1.0
+message = "MFHeaTnakareaGeneratorevent"
+
+[[weenie.emote.action]]
+type = "StopEvent"
+order = 12
+delay = 2.0
+extent = 1.0
+message = "MonsterFightsAnnouncerevent"

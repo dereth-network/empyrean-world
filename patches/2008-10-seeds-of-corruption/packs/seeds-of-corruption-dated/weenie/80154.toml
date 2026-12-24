@@ -1,0 +1,151 @@
+[[weenie]]
+class = 80154
+class_name = "ace80154-halaetangatestone"
+type = "Creature"
+last_modified = "2023-04-09 17:44:47"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "inferred: shares its quest flags with classes of this patch" }
+
+[weenie.int]
+ItemType = 16
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+PhysicsState = 6292504
+RadarBlipColor = 8
+ShowableOnRadar = 4
+
+[weenie.bool]
+Stuck = true
+Attackable = false
+AiImmobile = true
+DontTurnOrMoveWhenGiving = true
+NpcLooksLikeObject = true
+
+[weenie.float]
+UseRadius = 3.0
+
+[weenie.string]
+Name = "Halaetan Gatestone"
+
+[weenie.did]
+Setup = 0x0200096A
+MotionTable = 0x0900013D
+SoundTable = 0x20000015
+Icon = 0x0600698C
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 38222
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You hold the Blighted Mana Shard against the gatestone to no effect. You get the sensation that simply trying to use the gatestone with at least 20 Blighted Mana Shards in your pack will activate its powers."
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "BlightLordLairWait1008"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "BlightLordLairWait1008"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "The Gatestone senses you have trod this path recently, and seems to reject your presence with a rude thrum."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "BlightLordLairWait1008"
+
+[[weenie.emote.action]]
+type = "InqOwnsItems"
+extent = 1.0
+message = "OwnsItem-38222"
+destination_type = 0
+weenie_class_id = 38222
+stack_size = 20
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "OwnsItem-38222"
+
+[[weenie.emote.action]]
+type = "InqYesNo"
+extent = 1.0
+message = "InqYesNo"
+test_string = "Would you like to be teleported to the Blight Lord's Lair?"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "InqYesNo"
+
+[[weenie.emote.action]]
+type = "TakeItems"
+extent = 1.0
+destination_type = 0
+weenie_class_id = 38222
+stack_size = 20
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+extent = 1.0
+message = "The Gatestone teleports you into the lair of the Halaetan Blight Lord!"
+
+[[weenie.emote.action]]
+type = "TeleportTarget"
+order = 2
+extent = 1.0
+obj_cell_id = 0x2BF5013C
+origin_x = 240.0
+origin_y = -198.0
+origin_z = 0.005
+angles_w = 1.0
+angles_x = 0.0
+angles_y = 0.0
+angles_z = 0.0
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 3
+delay = 1.0
+extent = 1.0
+message = "You hear a sibilant voice whisper in your head, \"Slay the desecrator of this sacred place and present its head to the altar within to receive your reward...\""
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "InqYesNo"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "The Gatestone thrums once, powerfully, as if to register displeasure with your lack of valor."
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "OwnsItem-38222"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You do not have enough Blighted Mana Shards to pass through to the Blight Lord's lair."

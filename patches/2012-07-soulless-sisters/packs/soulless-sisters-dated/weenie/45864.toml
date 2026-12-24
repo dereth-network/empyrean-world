@@ -1,0 +1,89 @@
+[[weenie]]
+class = 45864
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "set again as what its lists name comes" }
+
+[[weenie.emote]]
+category = "Generation"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "Say"
+delay = 5.0
+message = "This cannot be! Fleshlings? Here?!?!?"
+
+[[weenie.emote.action]]
+type = "LocalBroadcast"
+order = 1
+delay = 2.0
+extent = 1.0
+message = "The room begins to crackle with energy."
+
+[[weenie.emote.action]]
+type = "LocalSignal"
+order = 2
+extent = 1.0
+message = "StartScene2"
+
+[[weenie.emote]]
+category = "ReceiveLocalSignal"
+probability = 1.0
+quest = "CastRing"
+
+[[weenie.emote.action]]
+type = "CastSpell"
+extent = 1.0
+spell_id = 5972
+
+[[weenie.emote.action]]
+type = "LocalSignal"
+order = 1
+extent = 1.0
+message = "PlayDead"
+
+[[weenie.emote.action]]
+type = "Say"
+order = 2
+delay = 2.0
+message = "There is much that still needs to be done. I have no time to waste on you insignificant little ones."
+
+[[weenie.emote.action]]
+type = "Say"
+order = 3
+delay = 2.0
+message = "This will be a perfect test for my newest toy. Come Dravann, slay the intruders. Leave none alive. This I command!"
+
+[[weenie.emote.action]]
+type = "LocalBroadcast"
+order = 4
+extent = 1.0
+message = "The Warden softly utters unfamiliar words."
+
+[[weenie.emote.action]]
+type = "LocalSignal"
+order = 5
+delay = 2.0
+extent = 1.0
+message = "StartScene3"
+
+[[weenie.emote.action]]
+type = "Say"
+order = 6
+delay = 2.0
+message = "Lesser beings such as your kind do not have the capacity to comprehend our intentions."
+
+[[weenie.emote.action]]
+type = "Say"
+order = 7
+delay = 2.0
+message = "I have more pressing matters that now require my attention with this latest change in direction."
+
+[[weenie.emote.action]]
+type = "Say"
+order = 8
+delay = 2.0
+message = "Let your deaths serve as a warning to any that would interfere with the Reaver of Dreams!"
+
+[[weenie.emote.action]]
+type = "DeleteSelf"
+order = 9
+extent = 1.0

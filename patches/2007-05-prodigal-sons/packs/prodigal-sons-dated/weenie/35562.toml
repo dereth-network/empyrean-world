@@ -1,0 +1,316 @@
+[[weenie]]
+class = 35562
+class_name = "ace35562-enniodicinghalle"
+type = "Creature"
+last_modified = "2022-08-22 03:09:27"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/Prodigal_Sons)" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 31
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+Level = 120
+PhysicsState = 6292504
+RadarBlipColor = 8
+Gender = 1
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+HeritageGroup = 4
+DamageRating = 5
+
+[weenie.bool]
+Stuck = true
+AllowGive = true
+Attackable = false
+
+[weenie.float]
+UseRadius = 3.0
+
+[weenie.string]
+Name = "Ennio di Cinghalle"
+Template = "Royal Investigator"
+
+[weenie.did]
+Setup = 0x02000001
+MotionTable = 0x09000001
+SoundTable = 0x20000001
+PaletteBase = 0x0400007E
+Icon = 0x06000FF1
+
+[weenie.attribute]
+Strength = { init_level = 230 }
+Endurance = { init_level = 210 }
+Quickness = { init_level = 265 }
+Coordination = { init_level = 265 }
+Focus = { init_level = 160 }
+Self = { init_level = 160 }
+
+[weenie.vital]
+MaxHealth = { init_level = 150, current_level = 255 }
+MaxStamina = { init_level = 200, current_level = 410 }
+MaxMana = { init_level = 200, current_level = 360 }
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 30625
+stack_size = 1
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 25639
+stack_size = 1
+palette = 84
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 130
+stack_size = 1
+palette = 91
+shade = 0.1
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 25645
+stack_size = 1
+palette = 84
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 127
+stack_size = 1
+palette = 91
+shade = 0.1
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 25661
+stack_size = 1
+palette = 84
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 25642
+stack_size = 1
+palette = 84
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 34143
+stack_size = 1
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 35561
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "What is this? Some sort of odd crystal? Ahh, I've heard of these. The Virindi use these much as we use letters."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "Go, get this translated, and bring it back to me. I do not have the time to deal with such things."
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 35565
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 1
+extent = 1.0
+message = "TheArchivist_Repeat"
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 1
+extent = 1.0
+message = "GuardWinterbornFlag"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "GuardWinterbornFlag"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "TheArchivist_Wait"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TheArchivist_Wait"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Please return to me later, I may need more assistance."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TheArchivist_Start"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Have you found anything useful?"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TheArchivist_Repeat"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Ahh, the translation. Thank you for this. I will forward this on to my superiors, and those to whom I am aiding in this investigation. Here, take a copy of this for yourself, and also, the reward I've promised you."
+
+[[weenie.emote.action]]
+type = "AwardLevelProportionalXP"
+order = 1
+extent = 1.0
+min_64 = 0
+max_64 = 32483143
+display = false
+percent = 0.1
+
+[[weenie.emote.action]]
+type = "Give"
+order = 2
+extent = 1.0
+destination_type = 0
+weenie_class_id = 35566
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "TheArchivist_Wait"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "TheArchivist_Start"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "TheArchivist_Start"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Greetings. Your name is on the list of people Guard Winterborn has given me. It seems you were helpful to him in his investigations. My King has graciously lent my skills to the... Queen, Elysa, for further investigation into this mutual threat."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "Guard Winterborn has been telling me of this 'Harraag' and his apparently massive increase in power over that of his kin. He has also told me of the findings brought by those, such as yourself. These shards, filled with the power of both the Virindi and the Shadows."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "Given what information Guard Winterborn could provide, I was able to locate a Cave, off to the north of the Banderling-creature, where a large gathering of 'Chaos-Virindi' have gathered, and seem to be monitoring the Banderling-creature's present predicament."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+delay = 1.0
+extent = 1.0
+message = "My job for you is simply this: Go to that cave, located at 58.6S, 81.5W and bring me back any information that you find. Do this for me, and you will be well rewarded."
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 4
+extent = 1.0
+message = "TheArchivist_Start"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "GuardWinterbornFlag"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Hmmm... You could be useful to the investigation I am aiding with. Go speak with Guard Winterborn. If he deems your help valuable, I may have a job for you."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "TheArchivist_Repeat"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Ahh, the translation. Thank you for this. I will forward this on to my superiors, and those to whom I am aiding in this investigation. Here, take a copy of this for yourself, and also, the reward I've promised you."
+
+[[weenie.emote.action]]
+type = "AwardXP"
+order = 1
+extent = 1.0
+amount_64 = 96549429
+hero_xp_64 = 0
+
+[[weenie.emote.action]]
+type = "Give"
+order = 2
+extent = 1.0
+destination_type = 0
+weenie_class_id = 35566
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "AddCharacterTitle"
+order = 3
+extent = 1.0
+amount = 506
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 4
+delay = 1.0
+extent = 1.0
+message = "Ennio di Cinghalle awards you the title, \"Royal Investigator\"."
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 5
+extent = 1.0
+message = "TheArchivist_Repeat"

@@ -1,0 +1,40 @@
+# How this layer's month's data files are built: every record at its newest version delivered before
+# 2008-07-shattered-lines (2008-07-23), up to portal iteration 469 and cell iteration 211,
+# from the end-of-retail pair (portal 2072, cell 982) and captures that cover every required version.
+# Generated from the month-by-month study; regenerate it, never edit it by hand.
+# 14 records for this month's items: the first surviving version is later, in portal-2008-10-05.
+# The spells and the spell sets this month brings come from the next captured spell table, in portal-2008-10-05.
+# This month's index of landblocks 0x482D, 0xCAEC is lost, only rooms survive: taken whole from a later month, cell-2010-02-22.
+# This month's index of landblock 0x4AF3 is lost, only rooms survive: taken whole from a later month, cell-2010-06-09.
+# A later patch sent landblock 0x492D again, and this month's own is lost, whole or in part: taken from cell-2010-06-09.
+
+[portal]
+base = 2072
+steps = [
+  { up_to = 469, held = ["portal-2007-11-28", "portal-2008-10-05", "portal-2009-09-16"] },
+  { records = [0x05002DD0, 0x05002DD3, 0x0F000B19, 0x0F000B1A, 0x0F000B1B, 0x0F000B1C, 0x0F000B1D, 0x0F000B1E, 0x0F000B1F, 0x0F000B20, 0x0F000B21, 0x0F000B22, 0x10000716, 0x1000071A], from = "portal-2008-10-05" },
+  { take_spells = [
+    4226, 4227, 4228, 4229, 4230, 4231, 4232, 4233, 4234, 4235, 4236, 4237, 4238, 4239, 4240, 4241,
+    4242, 4243, 4244, 4245, 4246, 4247, 4248, 4249, 4250, 4251, 4252, 4253, 4254, 4255, 4256, 4257,
+    4258, 4259, 4260, 4261, 4262, 4263, 4264, 4265, 4266, 4267, 4268, 4269, 4270, 4271, 4272, 4273,
+    4274, 4275, 4276, 4277, 4278, 4280, 4281, 4282, 4283, 4284, 4285, 4286, 4287, 4288, 4289, 4716,
+    4717, 4718, 4719, 4720,
+  ], from = "portal-2008-10-05" },
+  { take_sets = [11, 12], from = "portal-2008-10-05" },
+]
+
+[cell]
+base = 982
+steps = [
+  { up_to = 211, held = ["cell-2006-08-25", "cell-2006-09-23", "cell-2006-10-10", "cell-2008-11-14", "cell-2009-09-16", "cell-2010-06-09"] },
+  { landblocks = [0x482D, 0xCAEC], from = "cell-2010-02-22" },
+  { landblocks = [0x4AF3], from = "cell-2010-06-09" },
+  { landblocks = [0x492D], from = "cell-2010-06-09" },
+]
+
+[local]
+base = 994
+steps = [
+  { layout = 0x21000001, picture = 0x06006EBC, becomes = 0x0600681C },
+  { layout = 0x21000004, picture = 0x06007576, becomes = 0x06006217 },
+]

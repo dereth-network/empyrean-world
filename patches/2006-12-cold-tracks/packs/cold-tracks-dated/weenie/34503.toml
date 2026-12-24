@@ -1,0 +1,98 @@
+[[weenie]]
+class = 34503
+class_name = "ace34503-housegolem"
+type = "Creature"
+last_modified = "2023-04-09 17:44:47"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/Cold_Tracks)" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 13
+PaletteTemplate = 61
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+Level = 720
+PhysicsState = 6292504
+RadarBlipColor = 8
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+
+[weenie.bool]
+Stuck = true
+AllowGive = true
+Ethereal = false
+Attackable = false
+AiImmobile = true
+
+[weenie.float]
+DefaultScale = 2.0
+UseRadius = 3.0
+
+[weenie.string]
+Name = "House Golem"
+Template = "Custodian of Artifacts"
+
+[weenie.did]
+Setup = 0x02000F5F
+MotionTable = 0x09000001
+SoundTable = 0x20000015
+PaletteBase = 0x04000F67
+ClothingBase = 0x1000049A
+Icon = 0x06002B2E
+
+[weenie.attribute]
+Strength = { init_level = 980 }
+Endurance = { init_level = 940 }
+Quickness = { init_level = 850 }
+Coordination = { init_level = 930 }
+Focus = { init_level = 850 }
+Self = { init_level = 885 }
+
+[weenie.vital]
+MaxHealth = { init_level = 1400, current_level = 1870 }
+MaxStamina = { init_level = 1351, current_level = 2291 }
+MaxMana = { init_level = 1401, current_level = 2286 }
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 34497
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "That is not for me, human, but I sense that you have chosen the correct goblet."
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 71166
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "This is what I seek. I am now fully capable of discharging the duties upon which my master laid me. He left a note for me to give to those who would follow him at the direction of the sword sage. I give this to you now and consider my duty fulfilled."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+delay = 1.0
+extent = 1.0
+destination_type = 0
+weenie_class_id = 34505
+stack_size = 1
+palette = 1
+shade = 1.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "My master left me here to pass knowledge along to those who serve the sword sage. Is that you? I cannot fulfill my function and give you what I was charged to give you because I have been damaged by the servants of evil, who have taken over this vault. Seek out the dark mage that bears the portion of Imbued Pyreal that was taken from me. Bring me back that which I have lost, and I will be able to fulfill my master's geas."

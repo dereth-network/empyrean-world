@@ -1,0 +1,200 @@
+[[weenie]]
+class = 31509
+class_name = "ace31509-xireri"
+type = "Creature"
+last_modified = "2022-08-22 03:09:27"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/Friend_and_Foe)" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 13
+PaletteTemplate = 39
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+Level = 85
+PhysicsState = 6292504
+RadarBlipColor = 8
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+
+[weenie.bool]
+Stuck = true
+AllowGive = true
+IgnoreCollisions = true
+ReportCollisions = true
+GravityStatus = true
+Attackable = false
+ReportCollisionsAsEnvironment = true
+AllowEdgeSlide = true
+
+[weenie.float]
+HeartbeatInterval = 5.0
+HeartbeatTimestamp = 0.0
+Shade = 0.0
+DefaultScale = 2.0
+UseRadius = 3.0
+
+[weenie.string]
+Name = "Xireri"
+Template = "Hungry Golem"
+
+[weenie.did]
+Setup = 0x02000F5F
+MotionTable = 0x09000001
+SoundTable = 0x20000015
+ClothingBase = 0x10000621
+Icon = 0x06002B2E
+
+[weenie.attribute]
+Strength = { init_level = 380 }
+Endurance = { init_level = 340 }
+Quickness = { init_level = 250 }
+Coordination = { init_level = 330 }
+Focus = { init_level = 250 }
+Self = { init_level = 285 }
+
+[weenie.vital]
+MaxHealth = { init_level = 200, current_level = 370 }
+MaxStamina = { init_level = 340, current_level = 691 }
+MaxMana = { init_level = 285, current_level = 385 }
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.085
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000051
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.1
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000052
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.15
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000053
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.2
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000054
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.09
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "LocalBroadcast"
+extent = 1.0
+message = "A loud rumble emanates from Xireri's belly, a sound not unlike two great plates of rock grinding together beneath the earth."
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 31511
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 1
+extent = 1.0
+message = "TunnelOfLoveCoolDown"
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "Xireri pats you on the cheek, stomps its foot, and shakes its head. You surmise that such actions mean the Golem is hungry, and will only grant you access to the Tunnel of Love in exchange for a Butterscotch Suckling, which can usually be found in the possession of the Stalking Margul who occupy the eastern edges of the Singularity Caul."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TunnelOfLoveCoolDown"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+destination_type = 0
+weenie_class_id = 31511
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+extent = 1.0
+message = "Xireri pats you on the cheek, stomps its foot, and shakes its head. You surmise that such actions mean the Golem would like you to wait."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "TunnelOfLoveCoolDown"
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x1300007D
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 1
+extent = 1.0
+message = "TunnelOfLove"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 2
+extent = 1.0
+message = "TunnelOfLoveCoolDown"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 3
+extent = 1.0
+message = "Xireri bows deeply, then wiggles its hand and does a little pirouette. You surmise that such actions mean the Golem is thankful for the Butterscotch Suckling, and has now granted you access to the Tunnel of Love."
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 4
+extent = 1.0
+motion = 0x41000003

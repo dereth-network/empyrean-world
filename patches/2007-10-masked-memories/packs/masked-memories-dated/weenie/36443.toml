@@ -1,0 +1,241 @@
+[[weenie]]
+class = 36443
+class_name = "ace36443-harvestreaper"
+type = "Creature"
+last_modified = "2024-10-29 16:22:18"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/Masked_Memories); its candies are those that stack until October 2008 (https://wiki.dereth.network/wiki/Caramel_Kukuur)" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 30
+PaletteTemplate = 39
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 1
+Level = 160
+ArmorType = 0
+TargetingTactic = 5
+FriendType = 30
+PhysicsState = 1032
+AiAllowedCombatStyle = 183
+ShowableOnRadar = 2
+AiOptions = 1
+XpOverride = 1000000
+
+[weenie.bool]
+Stuck = true
+
+[weenie.float]
+HeartbeatInterval = 5.0
+HeartbeatTimestamp = 0.0
+HealthRate = 0.2
+StaminaRate = 0.5
+ManaRate = 2.0
+Shade = 0.0
+ArmorModVsSlash = 0.48
+ArmorModVsPierce = 0.36
+ArmorModVsBludgeon = 0.5
+ArmorModVsCold = 0.24
+ArmorModVsFire = 0.85
+ArmorModVsAcid = 0.32
+ArmorModVsElectric = 0.49
+VisualAwarenessRange = 16.0
+PowerupTime = 1.0
+ChargeSpeed = 1.0
+DefaultScale = 1.3
+ResistSlash = 1.7
+ResistPierce = 0.25
+ResistBludgeon = 1.58
+ResistFire = 0.9
+ResistCold = 0.3
+ResistAcid = 0.42
+ResistElectric = 0.4
+ResistHealthBoost = 1.0
+ResistStaminaDrain = 1.0
+ResistStaminaBoost = 1.0
+ResistManaDrain = 1.0
+ResistManaBoost = 1.0
+AiUseMagicDelay = 3.0
+ObviousRadarRange = 10.0
+AiAcquireHealth = 2.0
+ResistHealthDrain = 1.0
+
+[weenie.string]
+Name = "Harvest Reaper"
+KillQuest = "KillTask-HarvestReaper"
+KillQuest2 = "KillTaskMGHHarvestReaper"
+
+[weenie.did]
+Setup = 0x02001742
+MotionTable = 0x090001A8
+SoundTable = 0x2000001E
+CombatTable = 0x30000000
+PaletteBase = 0x0400007E
+ClothingBase = 0x100006E4
+Icon = 0x0600626F
+PhysicsEffectTable = 0x34000070
+DeathTreasureType = 0x000001C1
+
+[weenie.attribute]
+Strength = { init_level = 232 }
+Endurance = { init_level = 248 }
+Quickness = { init_level = 315 }
+Coordination = { init_level = 308 }
+Focus = { init_level = 292 }
+Self = { init_level = 308 }
+
+[weenie.vital]
+MaxHealth = { init_level = 3176, current_level = 3300 }
+MaxStamina = { init_level = 4000, current_level = 4248 }
+MaxMana = { init_level = 120, current_level = 428 }
+
+[weenie.skill]
+MeleeDefense = { sac = 3, init_level = 380 }
+MissileDefense = { sac = 3, init_level = 440 }
+MagicDefense = { sac = 3, init_level = 315 }
+Deception = { sac = 3, init_level = 120 }
+UnarmedCombat = { sac = 3, init_level = 345 }
+
+[weenie.body_part]
+Head = { d_type = 4, base_armor = 500, armor_vs_slash = 240, armor_vs_pierce = 180, armor_vs_bludgeon = 250, armor_vs_cold = 120, armor_vs_fire = 425, armor_vs_acid = 160, armor_vs_electric = 245, bh = 1, hlf = 0.33, hrf = 0.33, hlb = 0.33, hrb = 0.33 }
+Chest = { d_type = 4, base_armor = 500, armor_vs_slash = 240, armor_vs_pierce = 180, armor_vs_bludgeon = 250, armor_vs_cold = 120, armor_vs_fire = 425, armor_vs_acid = 160, armor_vs_electric = 245, bh = 2, hlf = 0.44, mlf = 0.17, hrf = 0.44, mrf = 0.17, hlb = 0.44, mlb = 0.17, hrb = 0.44, mrb = 0.17 }
+Abdomen = { d_type = 4, base_armor = 500, armor_vs_slash = 240, armor_vs_pierce = 180, armor_vs_bludgeon = 250, armor_vs_cold = 120, armor_vs_fire = 425, armor_vs_acid = 160, armor_vs_electric = 245, bh = 3, mlf = 0.17, mrf = 0.17, mlb = 0.17, mrb = 0.17 }
+UpperArm = { d_type = 4, base_armor = 500, armor_vs_slash = 240, armor_vs_pierce = 180, armor_vs_bludgeon = 250, armor_vs_cold = 120, armor_vs_fire = 425, armor_vs_acid = 160, armor_vs_electric = 245, bh = 1, hlf = 0.23, mlf = 0.03, hrf = 0.23, mrf = 0.03, hlb = 0.23, mlb = 0.03, hrb = 0.23, mrb = 0.03 }
+LowerArm = { d_type = 4, base_armor = 500, armor_vs_slash = 240, armor_vs_pierce = 180, armor_vs_bludgeon = 250, armor_vs_cold = 120, armor_vs_fire = 425, armor_vs_acid = 160, armor_vs_electric = 245, bh = 2, mlf = 0.3, mrf = 0.3, mlb = 0.3, mrb = 0.3 }
+Hand = { d_type = 4, d_val = 90, d_var = 0.75, base_armor = 500, armor_vs_slash = 240, armor_vs_pierce = 180, armor_vs_bludgeon = 250, armor_vs_cold = 120, armor_vs_fire = 425, armor_vs_acid = 160, armor_vs_electric = 245, bh = 2, mlf = 0.2, mrf = 0.2, mlb = 0.2, mrb = 0.2 }
+UpperLeg = { d_type = 4, base_armor = 500, armor_vs_slash = 240, armor_vs_pierce = 180, armor_vs_bludgeon = 250, armor_vs_cold = 120, armor_vs_fire = 425, armor_vs_acid = 160, armor_vs_electric = 245, bh = 3, mlf = 0.13, llf = 0.18, mrf = 0.13, lrf = 0.18, mlb = 0.13, llb = 0.18, mrb = 0.13, lrb = 0.18 }
+LowerLeg = { d_type = 4, base_armor = 500, armor_vs_slash = 240, armor_vs_pierce = 180, armor_vs_bludgeon = 250, armor_vs_cold = 120, armor_vs_fire = 425, armor_vs_acid = 160, armor_vs_electric = 245, bh = 3, llf = 0.6, lrf = 0.6, llb = 0.6, lrb = 0.6 }
+Foot = { d_type = 4, d_val = 95, d_var = 0.75, base_armor = 500, armor_vs_slash = 240, armor_vs_pierce = 180, armor_vs_bludgeon = 250, armor_vs_cold = 120, armor_vs_fire = 425, armor_vs_acid = 160, armor_vs_electric = 245, bh = 3, llf = 0.22, lrf = 0.22, llb = 0.22, lrb = 0.22 }
+
+[[weenie.create_list]]
+destination_type = 9
+weenie_class_id = 32207
+stack_size = 1
+shade = 0.4
+
+[[weenie.create_list]]
+destination_type = 9
+shade = 0.6
+
+[[weenie.create_list]]
+destination_type = 9
+weenie_class_id = 36444
+stack_size = 1
+shade = 0.4
+
+[[weenie.create_list]]
+destination_type = 9
+shade = 0.6
+
+[[weenie.create_list]]
+destination_type = 9
+weenie_class_id = 36445
+stack_size = 1
+shade = 0.4
+
+[[weenie.create_list]]
+destination_type = 9
+shade = 0.6
+
+[[weenie.create_list]]
+destination_type = 9
+weenie_class_id = 36446
+stack_size = 1
+shade = 0.4
+
+[[weenie.create_list]]
+destination_type = 9
+shade = 0.6
+
+[[weenie.create_list]]
+destination_type = 9
+weenie_class_id = 34198
+stack_size = 1
+shade = 0.4
+
+[[weenie.create_list]]
+destination_type = 9
+shade = 0.6
+
+[[weenie.create_list]]
+destination_type = 9
+weenie_class_id = 36447
+stack_size = 1
+shade = 0.4
+
+[[weenie.create_list]]
+destination_type = 9
+shade = 0.6
+
+[[weenie.create_list]]
+destination_type = 9
+weenie_class_id = 32208
+stack_size = 1
+shade = 0.4
+
+[[weenie.create_list]]
+destination_type = 9
+shade = 0.6
+
+[[weenie.create_list]]
+destination_type = 9
+weenie_class_id = 34081
+stack_size = 1
+shade = 0.4
+
+[[weenie.create_list]]
+destination_type = 9
+shade = 0.6
+
+[[weenie.create_list]]
+destination_type = 9
+weenie_class_id = 32209
+stack_size = 1
+shade = 0.4
+
+[[weenie.create_list]]
+destination_type = 9
+shade = 0.6
+
+[[weenie.create_list]]
+destination_type = 9
+weenie_class_id = 36448
+stack_size = 1
+shade = 0.4
+
+[[weenie.create_list]]
+destination_type = 9
+shade = 0.6
+
+[[weenie.create_list]]
+destination_type = 9
+weenie_class_id = 34089
+shade = 0.01
+
+[[weenie.create_list]]
+destination_type = 9
+shade = 0.99
+
+[[weenie.create_list]]
+destination_type = 9
+weenie_class_id = 32201
+stack_size = 1
+shade = 0.01
+
+[[weenie.create_list]]
+destination_type = 9
+shade = 0.99
+
+[[weenie.create_list]]
+destination_type = 9
+weenie_class_id = 34277
+shade = 0.05
+
+[[weenie.create_list]]
+destination_type = 9
+shade = 0.95
+
+[[weenie.create_list]]
+destination_type = 10
+weenie_class_id = 36436
+stack_size = 1

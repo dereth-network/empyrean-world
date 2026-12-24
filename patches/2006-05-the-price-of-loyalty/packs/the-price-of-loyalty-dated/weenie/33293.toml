@@ -1,0 +1,216 @@
+[[weenie]]
+class = 33293
+class_name = "ace33293-kirielshadowborn"
+type = "Creature"
+last_modified = "2022-08-22 03:09:27"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/The_Price_of_Loyalty)" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 31
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+Level = 150
+PhysicsState = 6292504
+RadarBlipColor = 8
+Gender = 1
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+HeritageGroup = 1
+DamageRating = 5
+
+[weenie.bool]
+Stuck = true
+AllowGive = true
+IgnoreCollisions = true
+ReportCollisions = true
+GravityStatus = true
+Attackable = false
+ReportCollisionsAsEnvironment = true
+AllowEdgeSlide = true
+
+[weenie.float]
+UseRadius = 3.0
+
+[weenie.string]
+Name = "Kiriel Shadowborn"
+Template = "Emissary of Isin Dule"
+
+[weenie.did]
+Setup = 0x02000001
+MotionTable = 0x09000001
+SoundTable = 0x20000001
+Icon = 0x06001036
+
+[weenie.attribute]
+Strength = { init_level = 250 }
+Endurance = { init_level = 160 }
+Quickness = { init_level = 250 }
+Coordination = { init_level = 250 }
+Focus = { init_level = 160 }
+Self = { init_level = 160 }
+
+[weenie.vital]
+MaxHealth = { current_level = 80 }
+MaxStamina = { current_level = 160 }
+MaxMana = { current_level = 160 }
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 33106
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 33080
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 6046
+palette = 39
+shade = 0.4583
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 6047
+palette = 93
+shade = 0.4545
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 107
+palette = 85
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 57
+palette = 85
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+order = 1
+extent = 1.0
+message = "Level_100-999_2"
+min = 100
+max = 999
+stat = 25
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "GraelIslandComplete0606"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You must wait %tqt to assist me again."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "50to11BrokerContractsB@6"
+
+[[weenie.emote.action]]
+type = "SetQuestBitsOn"
+extent = 1.0
+message = "50to11BrokerContractsB"
+amount = 32768
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 1
+extent = 1.0
+message = "ContractQuestcounter_0511"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "GraelIslandComplete0606"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Thank you for coming. I feared many would not be willing to hear me out."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "Kiriel Nightborn looks you over speculatively"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "I will accept your aid in this, but be warned. Many things in the place I will send you are very, very dangerous for one of your level of skill. I would highly recommend either going with many, many others, or a large fellowship of those most powerful of adventurers."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+delay = 1.0
+extent = 1.0
+message = "Grael has awakened. My lord tried to stop this, but it has come to pass. I fear the Black Spear's rage will consume this world, if he is not stopped. To that end, my Lord has sent me to aid you and all those who go with you."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 4
+delay = 1.0
+extent = 1.0
+message = "First, a little lesson in history..."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 5
+delay = 1.0
+extent = 1.0
+message = "Long ago, Grael, the Black Spear of the Kemeroi, chose to sleep. The place he chose to sleep was an isle north of here, north of Vissidal Isle. His presence covered the island in Shadow, and the isle soon came to be called the Dark Isle."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 6
+delay = 1.0
+extent = 1.0
+message = "Those Falatacot who followed the Old One, N'cthail took a chance and used ancient seals to sink the isle below the waves. It was their hope that none would ever wake Grael and that this world would be free of him forever. Now, however, that wish has been undone by another."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 7
+delay = 1.0
+extent = 1.0
+message = "I can show you the path to this Temple. Though the original Crystal binding the Isle to the deeps has been destroyed, it must not be allowed to reform, lest the Isle sink back down beneath the waves. The Temple is heavily defended. There are wards that block the use of the portals to the Catacombs. I've located a tablet that will allow me to enchant you to bypass the Eastern Temple Catacomb's wards. Go into the Temple. There is a portal to the Temple opened at 70.4N 50.5E. Find the entrance to the Eastern Catacombs, bring back the Tablet you will find there, and I can give you further access to the Temple."
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 8
+extent = 1.0
+message = "GraelIslandTempleEastAccess0606"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "Level_100-999_2"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "GraelIslandComplete0606"
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "Level_100-999_2"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "I am sorry. Though your resolve is strong, I'm afraid your skills are not up to this task. Perhaps when you have grown."

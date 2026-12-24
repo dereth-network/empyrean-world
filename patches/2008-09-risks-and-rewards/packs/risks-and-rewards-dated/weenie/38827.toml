@@ -1,0 +1,114 @@
+[[weenie]]
+class = 38827
+class_name = "ace38827-tendriloftthuun"
+type = "Creature"
+last_modified = "2025-08-05 05:31:31"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/Risks_and_Rewards)" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 36
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 1
+Level = 135
+ArmorType = 0
+CombatMode = 2
+TargetingTactic = 13
+PhysicsState = 1032
+ShowableOnRadar = 2
+XpOverride = 250000
+
+[weenie.bool]
+Stuck = true
+AiUsesMana = true
+IgnoreCollisions = false
+ReportCollisions = true
+Ethereal = false
+GravityStatus = true
+Attackable = true
+NeverFailCasting = true
+AiImmobile = true
+
+[weenie.float]
+HeartbeatInterval = 5.0
+HeartbeatTimestamp = 0.0
+HealthRate = 0.6
+StaminaRate = 0.5
+ManaRate = 2.0
+ArmorModVsSlash = 0.85
+ArmorModVsPierce = 0.85
+ArmorModVsBludgeon = 1.0
+ArmorModVsCold = 0.9
+ArmorModVsFire = 1.0
+ArmorModVsAcid = 0.95
+ArmorModVsElectric = 0.5
+VisualAwarenessRange = 15.0
+PowerupTime = 0.8
+ChargeSpeed = 1.0
+DefaultScale = 1.6
+ResistSlash = 0.55
+ResistPierce = 0.55
+ResistBludgeon = 0.75
+ResistFire = 0.75
+ResistCold = 0.25
+ResistAcid = 0.65
+ResistElectric = 0.15
+AiUseMagicDelay = 3.0
+ObviousRadarRange = 10.0
+AiAcquireHealth = 2.0
+ResistHealthDrain = 1.0
+
+[weenie.string]
+Name = "Tendril of T'thuun"
+KillQuest = "KillTaskTentacleofTthuun_0908"
+
+[weenie.did]
+Setup = 0x02001855
+MotionTable = 0x0900007B
+SoundTable = 0x20000067
+CombatTable = 0x30000024
+Icon = 0x06001ED2
+PhysicsEffectTable = 0x34000064
+DeathTreasureType = 0x000001CD
+
+[weenie.attribute]
+Strength = { init_level = 300 }
+Endurance = { init_level = 320 }
+Quickness = { init_level = 300 }
+Coordination = { init_level = 320 }
+Focus = { init_level = 320 }
+Self = { init_level = 360 }
+
+[weenie.vital]
+MaxHealth = { init_level = 650, current_level = 810 }
+MaxStamina = { init_level = 500, current_level = 820 }
+MaxMana = { init_level = 550, current_level = 910 }
+
+[weenie.skill]
+MeleeDefense = { sac = 2, init_level = 430 }
+MissileDefense = { sac = 2, init_level = 420 }
+MagicDefense = { sac = 2, init_level = 330 }
+CreatureEnchantment = { sac = 2, init_level = 235 }
+LifeMagic = { sac = 2, init_level = 235 }
+WarMagic = { sac = 2, init_level = 235 }
+UnarmedCombat = { sac = 2, init_level = 340 }
+Bow = { sac = 2, init_level = 210 }
+
+[weenie.body_part]
+Head = { d_type = 16, d_val = 200, d_var = 0.75, base_armor = 470, armor_vs_slash = 400, armor_vs_pierce = 400, armor_vs_bludgeon = 470, armor_vs_cold = 423, armor_vs_fire = 470, armor_vs_acid = 447, armor_vs_electric = 235, bh = 1, hlf = 0.2, mlf = 0.2, llf = 0.2, hrf = 0.2, mrf = 0.2, lrf = 0.2, hlb = 0.2, mlb = 0.2, llb = 0.2, hrb = 0.2, mrb = 0.2, lrb = 0.2 }
+Tentacle = { d_type = 4, base_armor = 470, armor_vs_slash = 400, armor_vs_pierce = 400, armor_vs_bludgeon = 470, armor_vs_cold = 423, armor_vs_fire = 470, armor_vs_acid = 447, armor_vs_electric = 235, bh = 2, hlf = 0.2, mlf = 0.2, llf = 0.2, hrf = 0.2, mrf = 0.2, lrf = 0.2, hlb = 0.2, mlb = 0.2, llb = 0.2, hrb = 0.2, mrb = 0.2, lrb = 0.2 }
+UpperTentacle = { d_type = 4, base_armor = 470, armor_vs_slash = 400, armor_vs_pierce = 400, armor_vs_bludgeon = 470, armor_vs_cold = 423, armor_vs_fire = 470, armor_vs_acid = 447, armor_vs_electric = 235, bh = 2, hlf = 0.4, mlf = 0.4, llf = 0.4, hrf = 0.4, mrf = 0.4, lrf = 0.4, hlb = 0.4, mlb = 0.4, llb = 0.4, hrb = 0.4, mrb = 0.4, lrb = 0.4 }
+LowerTentacle = { d_type = 4, d_val = 200, d_var = 0.75, base_armor = 470, armor_vs_slash = 400, armor_vs_pierce = 400, armor_vs_bludgeon = 470, armor_vs_cold = 423, armor_vs_fire = 470, armor_vs_acid = 447, armor_vs_electric = 235, bh = 3, hlf = 0.2, mlf = 0.2, llf = 0.2, hrf = 0.2, mrf = 0.2, lrf = 0.2, hlb = 0.2, mlb = 0.2, llb = 0.2, hrb = 0.2, mrb = 0.2, lrb = 0.2 }
+
+[weenie.spell_book]
+2070 = 2.04
+2178 = 2.04
+2328 = 2.04
+2329 = 2.05
+2764 = 2.05
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 33459
+stack_size = 1

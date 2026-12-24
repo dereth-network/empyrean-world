@@ -1,0 +1,250 @@
+[[weenie]]
+class = 42242
+class_name = "ace42242-smeltingvat"
+type = "Creature"
+last_modified = "2022-08-22 03:09:27"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "by id: class id between classes named in 2010-01-reforging-the-past and 2010-02-winters-knight, nearer this one" }
+
+[weenie.int]
+ItemType = 16
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+PhysicsState = 6292504
+RadarBlipColor = 3
+
+[weenie.bool]
+Stuck = true
+Attackable = false
+AiImmobile = true
+DontTurnOrMoveWhenGiving = true
+NpcLooksLikeObject = true
+
+[weenie.float]
+ArmorModVsSlash = 1.0
+ArmorModVsPierce = 1.0
+ArmorModVsBludgeon = 1.0
+ArmorModVsCold = 1.0
+ArmorModVsFire = 1.0
+ArmorModVsAcid = 1.0
+ArmorModVsElectric = 1.0
+UseRadius = 3.0
+ResistSlash = 1.0
+ResistPierce = 1.0
+ResistBludgeon = 1.0
+ResistFire = 1.0
+ResistCold = 1.0
+ResistAcid = 1.0
+ResistElectric = 1.0
+
+[weenie.string]
+Name = "Smelting Vat"
+ShortDesc = "A vat filled with molten metals."
+
+[weenie.did]
+Setup = 0x0200124A
+MotionTable = 0x090000CB
+SoundTable = 0x20000014
+Icon = 0x060036E0
+PhysicsEffectTable = 0x3400002A
+
+[weenie.iid]
+ActivationTarget = 0x78A0302F
+
+[weenie.attribute]
+Strength = { init_level = 50 }
+Endurance = { init_level = 50 }
+Quickness = { init_level = 50 }
+Coordination = { init_level = 50 }
+Focus = { init_level = 50 }
+Self = { init_level = 30 }
+
+[weenie.vital]
+MaxHealth = { init_level = 25, current_level = 50 }
+MaxStamina = { init_level = 50, current_level = 50 }
+MaxMana = { init_level = 30, current_level = 30 }
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 42344
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "CheckFor3Weapons"
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 42345
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "CheckFor3Weapons"
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 42346
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "CheckFor3Weapons"
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "This seems like a great method of destroying those weapons."
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "OwnsItem-42344"
+
+[[weenie.emote.action]]
+type = "InqOwnsItems"
+extent = 1.0
+message = "OwnsItem-42345"
+destination_type = 0
+weenie_class_id = 42345
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "OwnsItem-42345"
+
+[[weenie.emote.action]]
+type = "InqOwnsItems"
+extent = 1.0
+message = "OwnsItem-42346"
+destination_type = 0
+weenie_class_id = 42346
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "OwnsItem-42346"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "HasAllThreeWeapons"
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "OwnsItem-42346"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "MissingWeapon"
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "OwnsItem-42345"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "MissingWeapon"
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "OwnsItem-42344"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "MissingWeapon"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "CheckFor3Weapons"
+
+[[weenie.emote.action]]
+type = "InqOwnsItems"
+extent = 1.0
+message = "OwnsItem-42344"
+destination_type = 0
+weenie_class_id = 42344
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "HasAllThreeWeapons"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You toss the weapons into the smelter and watch as they deferm and melt."
+
+[[weenie.emote.action]]
+type = "Activate"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "TakeItems"
+order = 2
+extent = 1.0
+destination_type = 0
+weenie_class_id = 42344
+stack_size = -1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "TakeItems"
+order = 3
+extent = 1.0
+destination_type = 0
+weenie_class_id = 42345
+stack_size = -1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "TakeItems"
+order = 4
+extent = 1.0
+destination_type = 0
+weenie_class_id = 42346
+stack_size = -1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "MissingWeapon"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You need all three weapons before you can smelt them down!"

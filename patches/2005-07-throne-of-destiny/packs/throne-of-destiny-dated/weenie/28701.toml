@@ -1,0 +1,349 @@
+[[weenie]]
+class = 28701
+remove_fields = ["body_part.Abdomen", "body_part.Chest", "body_part.Foot", "body_part.Hand", "body_part.Head", "body_part.LowerArm", "body_part.LowerLeg", "body_part.UpperArm", "body_part.UpperLeg"]
+class_name = "elenadufurza"
+type = "Creature"
+last_modified = "2022-08-22 03:09:27"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page; February 2005's database holds it unused (https://wiki.dereth.network/wiki/Throne_of_Destiny_(expansion))" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 31
+PaletteTemplate = 2
+ItemsCapacity = -1
+ContainersCapacity = -1
+Mass = 120
+ItemUseable = 32
+Level = 4
+ArmorType = 0
+PhysicsState = 6292504
+RadarBlipColor = 8
+Gender = 2
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+XpOverride = 161
+HeritageGroup = 4
+
+[weenie.bool]
+Stuck = true
+AllowGive = true
+IgnoreCollisions = true
+ReportCollisions = true
+Ethereal = false
+GravityStatus = true
+Attackable = false
+ReportCollisionsAsEnvironment = true
+AllowEdgeSlide = true
+AiImmobile = true
+
+[weenie.float]
+HealthRate = 0.16
+StaminaRate = 5.0
+ManaRate = 1.0
+Shade = 0.0
+ArmorModVsSlash = 0.9
+ArmorModVsPierce = 1.0
+ArmorModVsBludgeon = 1.1
+ArmorModVsCold = 0.4
+ArmorModVsFire = 0.4
+ArmorModVsAcid = 1.0
+ArmorModVsElectric = 0.6
+UseRadius = 3.0
+ResistSlash = 1.0
+ResistPierce = 1.0
+ResistBludgeon = 1.0
+ResistFire = 1.0
+ResistCold = 1.0
+ResistAcid = 1.0
+ResistElectric = 1.0
+ResistHealthBoost = 1.0
+ResistStaminaDrain = 1.0
+ResistStaminaBoost = 1.0
+ResistManaDrain = 1.0
+ResistManaBoost = 1.0
+ObviousRadarRange = 10.0
+ResistHealthDrain = 1.0
+
+[weenie.string]
+Name = "Elena Du Furza"
+Sex = "Female"
+HeritageGroup = "Viamontian"
+Template = "Keeper of the Beacon"
+
+[weenie.did]
+Setup = 0x0200004E
+MotionTable = 0x09000001
+SoundTable = 0x20000002
+CombatTable = 0x30000000
+PaletteBase = 0x0400007E
+ClothingBase = 0x100005BB
+Icon = 0x06000FF1
+
+[weenie.attribute]
+Strength = { init_level = 60 }
+Endurance = { init_level = 70 }
+Quickness = { init_level = 80 }
+Coordination = { init_level = 50 }
+Focus = { init_level = 120 }
+Self = { init_level = 130 }
+
+[weenie.vital]
+MaxHealth = { init_level = 45, current_level = 45 }
+MaxStamina = { init_level = 80, current_level = 80 }
+MaxMana = { init_level = 10, current_level = 140 }
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 2547
+stack_size = -1
+shade = 1.2
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.085
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000051
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.1
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000052
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.15
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000053
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.2
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000054
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 1
+extent = 1.0
+message = "BeaconComplete"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "BeaconComplete"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You have done the kingdom of Viamont a great service. Come back to me later. I may have more for you to do. In the meantime, you may wish to pay a visit to Anton Silezzi. I understand he has need of assistance in some matter. You may also wish to speak to the Barkeeper Jean Vaden. He sells rumors you may find of interest."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "beacongemgiven"
+
+[[weenie.emote.action]]
+type = "InqPackSpace"
+extent = 1.0
+message = "PackSpace"
+amount = 4
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "beacongemobtained"
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+extent = 1.0
+message = "Level_1-20"
+min = 1
+max = 20
+stat = 25
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "BeaconComplete"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "beacongemgiven"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "beacongemgiven"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "beacongemobtained"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "beacongemobtained"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "The kingdom of Viamont requires your assistance."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "The Beacon at the top of the Beacon Tower requires regular maintenance. I have been unable to reach this beacon due to Wasps and other creatures taking up residence on the tower platforms. Place this gem within the beacon and you shall have the satisfaction of knowing that you have done your King a great service."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 2
+extent = 1.0
+destination_type = 0
+weenie_class_id = 30055
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 3
+extent = 1.0
+message = "beacongemobtained"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "PackSpace"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You have done the kingdom of Viamont a great service. Come back to me later. I may have more for you to do. In the meantime, you may wish to pay a visit to Anton Silezzi. I understand he has need of assistance in some matter. You may also wish to speak to the Barkeeper Jean Vaden. He sells rumors you may find of interest."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+delay = 1.0
+extent = 1.0
+destination_type = 0
+weenie_class_id = 629
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Give"
+order = 2
+extent = 1.0
+destination_type = 0
+weenie_class_id = 629
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Give"
+order = 3
+extent = 1.0
+destination_type = 0
+weenie_class_id = 629
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Give"
+order = 4
+delay = 0.5
+extent = 1.0
+destination_type = 0
+weenie_class_id = 273
+stack_size = 1000
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 5
+extent = 1.0
+message = "BeaconComplete"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 6
+extent = 1.0
+message = "beacongemgiven"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 7
+extent = 1.0
+message = "beacongemobtained"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "Level_1-20"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "When an agent of Viamont gives you a task, you had best tend to that task immediately. Go to the tower."
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "PackSpace"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Please free up 4 main pack slots for your rewards."
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "Level_1-20"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "The kingdom of Viamont requires your assistance. Though the task I have for you may not be equal to your abilities, it is an important task and requires immediate resolution."

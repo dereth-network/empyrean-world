@@ -1,0 +1,872 @@
+[[weenie]]
+class = 87791
+class_name = "ace87791-raymond"
+type = "Creature"
+last_modified = "2022-08-22 03:09:27"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/The_Holiday_Rush)" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 31
+ItemsCapacity = -1
+ContainersCapacity = -1
+Mass = 120
+ItemUseable = 32
+Level = 275
+ArmorType = 0
+PhysicsState = 6292504
+RadarBlipColor = 8
+Gender = 1
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+XpOverride = 318
+HeritageGroup = 3
+
+[weenie.bool]
+Stuck = true
+IgnoreCollisions = false
+ReportCollisions = true
+Ethereal = false
+Attackable = false
+ReportCollisionsAsEnvironment = true
+AllowEdgeSlide = true
+AiImmobile = true
+
+[weenie.float]
+HeartbeatInterval = 5.0
+HealthRate = 1.0
+StaminaRate = 5.0
+ManaRate = 1.0
+ArmorModVsSlash = 1.0
+ArmorModVsPierce = 1.0
+ArmorModVsBludgeon = 1.0
+ArmorModVsCold = 1.0
+ArmorModVsFire = 1.0
+ArmorModVsAcid = 1.0
+ArmorModVsElectric = 1.0
+UseRadius = 3.0
+ResistSlash = 1.0
+ResistPierce = 1.0
+ResistBludgeon = 1.0
+ResistFire = 1.0
+ResistCold = 1.0
+ResistAcid = 1.0
+ResistElectric = 1.0
+ResistHealthBoost = 1.0
+ResistStaminaDrain = 1.0
+ResistStaminaBoost = 1.0
+ResistManaDrain = 1.0
+ResistManaBoost = 1.0
+ObviousRadarRange = 10.0
+ResistHealthDrain = 1.0
+
+[weenie.string]
+Name = "Raymond"
+Sex = "Male"
+HeritageGroup = "Sho"
+Template = "Delivery Boy"
+
+[weenie.did]
+Setup = 0x02000001
+MotionTable = 0x09000001
+SoundTable = 0x20000002
+CombatTable = 0x30000000
+Icon = 0x06001036
+SkinPalette = 0x040004AD
+
+[weenie.attribute]
+Strength = { init_level = 290 }
+Endurance = { init_level = 260 }
+Quickness = { init_level = 290 }
+Coordination = { init_level = 290 }
+Focus = { init_level = 200 }
+Self = { init_level = 200 }
+
+[weenie.vital]
+MaxHealth = { init_level = 196, current_level = 326 }
+MaxStamina = { init_level = 196, current_level = 456 }
+MaxMana = { init_level = 196, current_level = 396 }
+
+[weenie.skill]
+MeleeDefense = { sac = 2, init_level = 1 }
+MissileDefense = { sac = 2, init_level = 1 }
+UnarmedCombat = { sac = 2, init_level = 1 }
+
+[weenie.body_part]
+Head = { d_type = 4, bh = 1, hlf = 0.33, hrf = 0.33, hlb = 0.33, hrb = 0.33 }
+Chest = { d_type = 4, bh = 2, hlf = 0.44, mlf = 0.17, hrf = 0.44, mrf = 0.17, hlb = 0.44, mlb = 0.17, hrb = 0.44, mrb = 0.17 }
+Abdomen = { d_type = 4, bh = 3, mlf = 0.17, mrf = 0.17, mlb = 0.17, mrb = 0.17 }
+UpperArm = { d_type = 4, bh = 1, hlf = 0.23, mlf = 0.03, hrf = 0.23, mrf = 0.03, hlb = 0.23, mlb = 0.03, hrb = 0.23, mrb = 0.03 }
+LowerArm = { d_type = 4, bh = 2, mlf = 0.3, mrf = 0.3, mlb = 0.3, mrb = 0.3 }
+Hand = { d_type = 4, d_val = 2, d_var = 0.75, bh = 2, mlf = 0.2, mrf = 0.2, mlb = 0.2, mrb = 0.2 }
+UpperLeg = { d_type = 4, bh = 3, mlf = 0.13, llf = 0.18, mrf = 0.13, lrf = 0.18, mlb = 0.13, llb = 0.18, mrb = 0.13, lrb = 0.18 }
+LowerLeg = { d_type = 4, bh = 3, llf = 0.6, lrf = 0.6, llb = 0.6, lrb = 0.6 }
+Foot = { d_type = 4, d_val = 2, d_var = 0.75, bh = 3, llf = 0.22, lrf = 0.22, llb = 0.22, lrb = 0.22 }
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 130
+palette = 14
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 127
+palette = 14
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 115
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 22887
+palette = 84
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 1
+extent = 1.0
+message = "GiftGopher_Wait"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "GiftGopher_Wait"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Thanks again. If the adventurer thing doesn't work out for you, there's always a bright future for you as a Courier."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+extent = 1.0
+message = "You may repeat this quest in %tqt."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "GiftGopher_List@1-1"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "CheckDeliveries"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "GiftGopher_List@2-2"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "CheckDeliveries"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "GiftGopher_List@3-3"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "CheckDeliveries"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "GiftGopher_Timer"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "GiftGopher_Count"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "GiftGopher_Count"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Great work. You have made some young ones very happy this holiday season."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+extent = 1.0
+message = "You have been awarded the title of \"Gift Gopher\""
+
+[[weenie.emote.action]]
+type = "AddCharacterTitle"
+order = 2
+extent = 1.0
+amount = 860
+
+[[weenie.emote.action]]
+type = "TakeItems"
+order = 3
+extent = 1.0
+destination_type = 0
+weenie_class_id = 87793
+stack_size = -1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "TakeItems"
+order = 4
+extent = 1.0
+destination_type = 0
+weenie_class_id = 87794
+stack_size = -1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "TakeItems"
+order = 5
+extent = 1.0
+destination_type = 0
+weenie_class_id = 87795
+stack_size = -1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "TakeItems"
+order = 6
+extent = 1.0
+destination_type = 0
+weenie_class_id = 87796
+stack_size = -1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "AwardLevelProportionalXP"
+order = 7
+extent = 1.0
+min_64 = 0
+max_64 = 150000000
+display = false
+percent = 1.0
+
+[[weenie.emote.action]]
+type = "AwardLuminance"
+order = 8
+extent = 1.0
+amount_64 = 5000
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 9
+extent = 1.0
+message = "PickAReward"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "GiftGopher_List@1-1_2"
+
+[[weenie.emote.action]]
+type = "SetQuestBitsOn"
+extent = 1.0
+message = "GiftGopher_ListsComplete"
+amount = 1
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 1
+extent = 1.0
+message = "GiftGopher_List"
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 2
+extent = 1.0
+message = "CheckForFinalTitleAward"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "GiftGopher_List@2-2_2"
+
+[[weenie.emote.action]]
+type = "SetQuestBitsOn"
+extent = 1.0
+message = "GiftGopher_ListsComplete"
+amount = 2
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 1
+extent = 1.0
+message = "GiftGopher_List"
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 2
+extent = 1.0
+message = "CheckForFinalTitleAward"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "GiftGopher_ListsComplete@2"
+
+[[weenie.emote.action]]
+type = "SetQuestBitsOn"
+extent = 1.0
+message = "GiftGopher_ListsComplete"
+amount = 8
+
+[[weenie.emote.action]]
+type = "AddCharacterTitle"
+order = 1
+extent = 1.0
+amount = 861
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 2
+extent = 1.0
+message = "You have been awarded the title of \"Holiday Hero\""
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "GiftGopher_Wait"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "GiftGopher_List@1-1"
+min = 1
+max = 1
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "GiftGopher_List@1-1"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "GiftGopher_List@2-2"
+min = 2
+max = 2
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "GiftGopher_List@2-2"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "GiftGopher_List@3-3"
+min = 3
+max = 3
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "GiftGopher_List@3-3"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "The big guy sure is getting lazy this year. Don't tell him I called him \"big\", he's pretty sensitive about his weight."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "Not only did I have to check his list this year, but he made me double check it. Now he needs ME to deliver presents to the young ones across Dereth?"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "If you could help out by delivering these presents to the proper recipients I would be very grateful."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+delay = 1.0
+extent = 1.0
+message = "Here is a list with the names and towns that each present needs to go to."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 4
+delay = 1.0
+extent = 1.0
+message = "Time is of the essence, you only have 30 minutes to make all four of the deliveries. Hurry along now!"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 5
+extent = 1.0
+message = "GiftGopher_Timer"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 6
+extent = 1.0
+message = "GiftGopher_List"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 7
+extent = 1.0
+message = "GiftGopher_Count"
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 8
+extent = 1.0
+message = "PickAList"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "GiftGopher_Count"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Please hurry and deliver those presents!"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "GiftGopher_Timer"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Oh no! The undelivered packages didn't arrive in time... The big guy is not going to be happy about this. Best we not speak about this again until tomorrow."
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 1
+extent = 1.0
+message = "GiftGopher_Wait"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 2
+extent = 1.0
+message = "GiftGopher_Timer"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 3
+extent = 1.0
+message = "GiftGopher_List"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 4
+extent = 1.0
+message = "GiftGopher_Count"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "GiftGopher_List@1-1_2"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "GiftGopher_List@2-2_2"
+min = 2
+max = 2
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "GiftGopher_List@2-2_2"
+
+[[weenie.emote.action]]
+type = "SetQuestBitsOn"
+extent = 1.0
+message = "GiftGopher_ListsComplete"
+amount = 4
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 1
+extent = 1.0
+message = "GiftGopher_List"
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 2
+extent = 1.0
+message = "CheckForFinalTitleAward"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "GiftGopher_ListsComplete"
+
+[[weenie.emote.action]]
+type = "InqQuestBitsOn"
+extent = 1.0
+message = "GiftGopher_ListsComplete@2"
+amount = 7
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.33
+quest = "PickAList"
+
+[[weenie.emote.action]]
+type = "SetQuestCompletions"
+extent = 1.0
+message = "GiftGopher_List"
+amount = 1
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 87793
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Give"
+order = 2
+extent = 1.0
+destination_type = 0
+weenie_class_id = 87796
+stack_size = 4
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 3
+extent = 1.0
+message = "GiftGopher_Timer"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.66
+quest = "PickAList"
+
+[[weenie.emote.action]]
+type = "SetQuestCompletions"
+extent = 1.0
+message = "GiftGopher_List"
+amount = 2
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 87794
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Give"
+order = 2
+extent = 1.0
+destination_type = 0
+weenie_class_id = 87796
+stack_size = 4
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 3
+extent = 1.0
+message = "GiftGopher_Timer"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "PickAList"
+
+[[weenie.emote.action]]
+type = "SetQuestCompletions"
+extent = 1.0
+message = "GiftGopher_List"
+amount = 3
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 87795
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Give"
+order = 2
+extent = 1.0
+destination_type = 0
+weenie_class_id = 87796
+stack_size = 4
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 3
+extent = 1.0
+message = "GiftGopher_Timer"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "CheckDeliveries"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "GiftGopher_Timer"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.125
+quest = "PickAReward"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+destination_type = 0
+weenie_class_id = 52578
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 1
+extent = 1.0
+message = "CleanupStamps"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.25
+quest = "PickAReward"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+destination_type = 0
+weenie_class_id = 52582
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 1
+extent = 1.0
+message = "CleanupStamps"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.375
+quest = "PickAReward"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+destination_type = 0
+weenie_class_id = 52576
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 1
+extent = 1.0
+message = "CleanupStamps"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.5
+quest = "PickAReward"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+destination_type = 0
+weenie_class_id = 52444
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 1
+extent = 1.0
+message = "CleanupStamps"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.625
+quest = "PickAReward"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+destination_type = 0
+weenie_class_id = 52577
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 1
+extent = 1.0
+message = "CleanupStamps"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.75
+quest = "PickAReward"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+destination_type = 0
+weenie_class_id = 52580
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 1
+extent = 1.0
+message = "CleanupStamps"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.875
+quest = "PickAReward"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+destination_type = 0
+weenie_class_id = 52581
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 1
+extent = 1.0
+message = "CleanupStamps"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "PickAReward"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+destination_type = 0
+weenie_class_id = 52579
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 1
+extent = 1.0
+message = "CleanupStamps"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "CleanupStamps"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+extent = 1.0
+message = "GiftGopher_Wait"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 1
+extent = 1.0
+message = "GiftGopher_Timer"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 2
+extent = 1.0
+message = "GiftGopher_Count"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+order = 3
+extent = 1.0
+message = "GiftGopher_List@1-1_2"
+min = 1
+max = 1
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "CheckForFinalTitleAward"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "GiftGopher_ListsComplete"

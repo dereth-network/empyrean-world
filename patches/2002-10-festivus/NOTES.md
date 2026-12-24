@@ -1,6 +1,10 @@
 # Festivus
 
 The update of October 2002. It went live on 2002-10-11.
+At login each old specialization trades its 671 starting XP for ten free ranks.
+The character keeps earned XP and the ranks it buys. Trained skills keep their
+original bonus.
+
 New quests, as the wiki lists them: Frest Greelving's Haunted Mansion; Glenden Wood Crafters.
 New places: Frest Greelving's Mansion; Olthoi Arcade (North); Chess; Victory Residential Halls.
 

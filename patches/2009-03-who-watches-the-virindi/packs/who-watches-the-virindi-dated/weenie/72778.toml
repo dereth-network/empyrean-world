@@ -1,0 +1,174 @@
+[[weenie]]
+class = 72778
+class_name = "ace72778-jean"
+type = "Creature"
+last_modified = "2021-12-14 05:15:31"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "inferred: the one page of its name gives this patch" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 19
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+Level = 196
+PhysicsState = 6292504
+RadarBlipColor = 8
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+
+[weenie.bool]
+Stuck = true
+Attackable = false
+
+[weenie.float]
+UseRadius = 3.0
+
+[weenie.string]
+Name = "Jean"
+
+[weenie.did]
+Setup = 0x02000041
+MotionTable = 0x09000028
+SoundTable = 0x20000012
+PaletteBase = 0x040009B2
+Icon = 0x06001227
+
+[weenie.attribute]
+Strength = { init_level = 40 }
+Endurance = { init_level = 150 }
+Quickness = { init_level = 220 }
+Coordination = { init_level = 190 }
+Focus = { init_level = 250 }
+Self = { init_level = 250 }
+
+[weenie.vital]
+MaxHealth = { init_level = 70, current_level = 145 }
+MaxStamina = { init_level = 150, current_level = 300 }
+MaxMana = { init_level = 300, current_level = 550 }
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 1
+extent = 1.0
+message = "MaruunVirindiConfronted@9"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "MaruunVirindiConfronted@9"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "IntroB"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "MaruunVirindiConfronted@9"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "IntroA"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.25
+quest = "IntroB"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "As humans Jean and I are very similar. There is no reason for suspicion. Our humanity makes our stories very similar."
+
+[[weenie.emote.action]]
+type = "LocalSignal"
+order = 1
+extent = 1.0
+message = "jean1"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.5
+quest = "IntroB"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Fellow normal human, how is it being human today? My flesh is healthy and I am well."
+
+[[weenie.emote.action]]
+type = "LocalSignal"
+order = 1
+extent = 1.0
+message = "jean2"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.75
+quest = "IntroB"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Hello fellow Human Adventurer. We also are adventurers who have come to this town. We have had many human adventures just like you."
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "IntroB"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "I have come here in order to exchange metals and promissory notes for goods from the locals. I also look to imbibe liquid substances in order to forget my pains and bond with my fellow humans over eccentric tales."
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.5
+quest = "IntroA"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Fellow normal human, how is it being human today? My flesh is healthy and I am well."
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "IntroA"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "I have come here in order to exchange metals and promissory notes for goods from the locals. I also look to imbibe liquid substances in order to forget my pains and bond with my fellow humans over eccentric tales."
+
+[[weenie.emote]]
+category = "ReceiveLocalSignal"
+probability = 1.0
+quest = "jean1"
+
+[[weenie.emote.action]]
+type = "Say"
+extent = 1.0
+message = "Yes, Luc and I come from the same human pod. We are indeed very similar."
+
+[[weenie.emote]]
+category = "ReceiveLocalSignal"
+probability = 1.0
+quest = "jean2"
+
+[[weenie.emote.action]]
+type = "Say"
+extent = 1.0
+message = "Yes, our flesh is good."

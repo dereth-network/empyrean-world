@@ -1,0 +1,1004 @@
+[[weenie]]
+class = 38034
+class_name = "ace38034-roderick"
+type = "Creature"
+last_modified = "2022-08-22 03:09:27"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/Dispatch)" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 31
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+Level = 167
+PhysicsState = 6292504
+RadarBlipColor = 8
+Gender = 1
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+HeritageGroup = 1
+
+[weenie.bool]
+Stuck = true
+AllowGive = true
+ReportCollisions = true
+Ethereal = false
+Attackable = false
+ReportCollisionsAsEnvironment = true
+AllowEdgeSlide = true
+AiImmobile = true
+
+[weenie.float]
+HeartbeatInterval = 5.0
+UseRadius = 3.0
+
+[weenie.string]
+Name = "Roderick"
+Template = "Bodyguard"
+
+[weenie.did]
+Setup = 0x02000001
+MotionTable = 0x09000001
+SoundTable = 0x20000001
+CombatTable = 0x30000000
+Icon = 0x06001036
+
+[weenie.attribute]
+Strength = { init_level = 210 }
+Endurance = { init_level = 180 }
+Quickness = { init_level = 150 }
+Coordination = { init_level = 180 }
+Focus = { init_level = 120 }
+Self = { init_level = 100 }
+
+[weenie.vital]
+MaxHealth = { init_level = 15, current_level = 105 }
+MaxStamina = { init_level = 10, current_level = 190 }
+MaxMana = { init_level = 15, current_level = 115 }
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 27221
+stack_size = 1
+palette = 39
+shade = 0.3
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 27224
+stack_size = 1
+palette = 39
+shade = 0.3
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 27225
+stack_size = 1
+palette = 39
+shade = 0.3
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 27222
+stack_size = 1
+palette = 39
+shade = 0.3
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 27220
+stack_size = 1
+palette = 39
+shade = 0.3
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 5642
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Nah...bring it to Celcynd. In Rithwic. Some people..."
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 5498
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "What would I want with this?  Have you been drinking this?"
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 5940
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Listen, if I wanted a pot I would have asked you for one!"
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 2
+delay = 1.0
+extent = 1.0
+motion = 0x13000088
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 5938
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 1
+delay = 1.0
+extent = 1.0
+motion = 0x430000FD
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "I gave ya the smelting pot for a reason, ya know."
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 3
+delay = 2.0
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 5937
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Harlune doesn't want me muckin' with those staves more than I have to"
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.04
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x1300008D
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.08
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x13000088
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.18
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "MoveHome"
+extent = 1.0
+origin_x = 0.0
+origin_y = 0.0
+origin_z = 0.0
+angles_w = 1.0
+angles_x = 0.0
+angles_y = 0.0
+angles_z = 0.0
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 38042
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 1
+extent = 1.0
+message = "CHDSRepeat0608"
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 5681
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Harlune was tellin' me that Celcynd used to be pretty good at what he did, before he went and became a drunkard. Anyways, here's the reward Harlune told me to leave for ya."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 2
+extent = 1.0
+destination_type = 0
+weenie_class_id = 22078
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+delay = 0.5
+extent = 1.0
+message = "Careful when ya use that spell."
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 5936
+
+[[weenie.emote.action]]
+type = "UpdateQuest"
+delay = 0.1
+extent = 1.0
+message = "ImpiousStaffBrokenGiven"
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 5939
+
+[[weenie.emote.action]]
+type = "InqQuest"
+delay = 0.1
+extent = 1.0
+message = "impiousstaffbrokengiven@afterstaffgiven"
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 31977
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "Hey...ya, I recognize this thing. Harlune told me it might be floatin... around, what with the Viamontians back and all. It's the Rose of Celdon. It's a symbol of independence or somethin' like that."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "Here, ya better hang onto it - could be useful, ya know."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 3
+extent = 1.0
+destination_type = 0
+weenie_class_id = 31978
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 70288
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "Harlune told me that this might be a signal that there are intruders in Knorr. Ya gotta go to the golem Balior and help it out. Bring somethin' back to me and I'll see what I can do."
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 2
+extent = 1.0
+message = "brokenoccultussealgiven"
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 80023
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "Oh, yeah - Harlune told me what this is. I'll pass it along to him. He left word somethin' like this might appear. I'll pass it up, and Harlune'll keep it safe."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "Here's a reward for ya. Harlune didn't tell me where he got it from, so don't ask me!"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 3
+extent = 1.0
+message = "occultusringtimer"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 4
+extent = 1.0
+message = "voidcrystalfinished"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 5
+extent = 1.0
+message = "brokenoccultussealgiven"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 6
+extent = 1.0
+message = "brokenoccultusseal"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 7
+extent = 1.0
+message = "voidcrystalflag"
+
+[[weenie.emote.action]]
+type = "Give"
+order = 8
+extent = 1.0
+destination_type = 0
+weenie_class_id = 32278
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 1
+extent = 1.0
+motion = 0x13000087
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 2
+extent = 1.0
+message = "FirstTalkWithRoderick"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "CHDSRepeat0608"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Ya seem like a glutton for punishment. Still, I gotta admit - I'm impressed."
+
+[[weenie.emote.action]]
+type = "AwardLevelProportionalXP"
+order = 1
+extent = 1.0
+min_64 = 0
+max_64 = 678090280
+display = false
+percent = 0.2
+
+[[weenie.emote.action]]
+type = "AwardLuminance"
+order = 2
+extent = 1.0
+amount_64 = 12000
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 3
+extent = 1.0
+message = "CHDSStarted0608"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 4
+extent = 1.0
+message = "CHDSFalatacotCharm0608"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "CHDSCompletedOnce0608"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Ya seem like a glutton for punishment. Still, I gotta admit - I'm impressed."
+
+[[weenie.emote.action]]
+type = "AddCharacterTitle"
+order = 1
+extent = 1.0
+amount = 583
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "You have been given the title \"Hard to Kill\" by Roderick."
+
+[[weenie.emote.action]]
+type = "AwardLevelProportionalXP"
+order = 3
+extent = 1.0
+min_64 = 0
+max_64 = 678090280
+display = false
+percent = 0.2
+
+[[weenie.emote.action]]
+type = "AwardLuminance"
+order = 4
+extent = 1.0
+amount_64 = 12000
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 5
+extent = 1.0
+message = "CHDSCompletedOnce0608"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 6
+extent = 1.0
+message = "CHDSStarted0608"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 7
+extent = 1.0
+message = "CHDSFalatacotCharm0608"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 8
+extent = 1.0
+message = "CHDSRepeat0608"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "ImpiousStaffBrokenGiven"
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Alright...Umm...Harlune told me how to do this..."
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 2
+delay = 2.0
+extent = 1.0
+motion = 0x1300008B
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+extent = 1.0
+message = "Alright. Take this and go to Colier Mines."
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 4
+delay = 2.0
+extent = 1.0
+motion = 0x13000095
+
+[[weenie.emote.action]]
+type = "Give"
+order = 5
+extent = 1.0
+destination_type = 0
+weenie_class_id = 5940
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 6
+delay = 1.5
+extent = 1.0
+message = "If ya find some ore in a wheelbarrow and ya bring it to me, I think it'll be enough to fix the staff, alright?"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "impiousstaffbrokengiven@afterstaffgiven"
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Alright...let me give it a shot..."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "The warrior takes a scroll out and silently reads it. Suddenly, his eyes start to glow and his voice changes."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+extent = 1.0
+message = "What are you bothering me for? More imbeciles asking to have that staff repaired? Fine. Here, just go away afterward!"
+
+[[weenie.emote.action]]
+type = "Give"
+order = 4
+extent = 1.0
+destination_type = 0
+weenie_class_id = 22080
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "AwardLevelProportionalXP"
+order = 5
+extent = 1.0
+min_64 = 3000000
+max_64 = 10300000
+display = false
+percent = 1.0
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 6
+delay = 1.0
+extent = 1.0
+motion = 0x13000079
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 7
+extent = 1.0
+message = "Roderick's eyes stop glowing and he looks around, dazed, as he pockets the scroll."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 8
+extent = 1.0
+message = "Um...I guess that's it. I think ya better go, now. He doesn't like to be bothered."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "FirstTalkWithRoderick"
+
+[[weenie.emote.action]]
+type = "InqOwnsItems"
+extent = 1.0
+message = "OwnsItem-5642"
+destination_type = 0
+weenie_class_id = 5642
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "CHDSFalatacotCharm0608"
+
+[[weenie.emote.action]]
+type = "InqOwnsItems"
+extent = 1.0
+message = "OwnsItem-38042"
+destination_type = 0
+weenie_class_id = 38042
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "CHDSStarted0608"
+
+[[weenie.emote.action]]
+type = "InqOwnsItems"
+extent = 1.0
+message = "OwnsItem-38043"
+destination_type = 0
+weenie_class_id = 38043
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "CHDSRepeat0608"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "CHDSCompletedOnce0608"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "CHDSCompletedOnce0608"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "So...ya survived, huh? Congratulations. To think I thought ya wouldn't make it..."
+
+[[weenie.emote.action]]
+type = "AddCharacterTitle"
+order = 1
+extent = 1.0
+amount = 584
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "You have been given the title \"Expendable\" by Roderick."
+
+[[weenie.emote.action]]
+type = "AwardLevelProportionalXP"
+order = 3
+extent = 1.0
+min_64 = 0
+max_64 = 1017135420
+display = false
+percent = 0.3
+
+[[weenie.emote.action]]
+type = "AwardLuminance"
+order = 4
+extent = 1.0
+amount_64 = 12000
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 5
+extent = 1.0
+message = "CHDSStarted0608"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 6
+extent = 1.0
+message = "CHDSFalatacotCharm0608"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 7
+extent = 1.0
+message = "CHDSCompletedOnce0608"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "ImpiousStaffBrokenGiven"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+destination_type = 0
+weenie_class_id = 5936
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Harlune told me not to fix more than one of these for folks. Ya better get goin'."
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 2
+delay = 1.0
+extent = 1.0
+motion = 0x13000088
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "impiousstaffbrokengiven@afterstaffgiven"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "That is nice and all, but I need a staff to fix before that slag is of any use."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 5939
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "FirstTalkWithRoderick"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Harlune'll be out of here for a while - I've been asked to stay and watch over Alia. Harlune gave me instructions, though - if you've got something that ya needed to talk to him about, I can take care of it for ya."
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 1
+extent = 1.0
+message = "FirstTalkWithRoderick"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "CHDSFalatacotCharm0608"
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+extent = 1.0
+message = "Level_180-999"
+min = 180
+max = 999
+stat = 25
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "CHDSStarted0608"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Ya think ya might be interested in doin' a favor for Harlune? Ya look tough enough to survive what he has in mind."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "The Falatacot Matriarchs sent him a message, ya see, askin' if he'd like to ally. Well, of course he don't - the Falatacot can't be trusted one bit. So he wants to send a message back...but ya know how Harlune can be."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "Anyways, he asked me to find some volunteers to deliver the mission. He didn't tell me to mention it, but I'll be nice and mention it anyways - the Falatacot ain't gonna be happy when they read the message."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+delay = 1.0
+extent = 1.0
+message = "Here, take this and bring it to Bur. One of the statues up there should lead to a new place where ya can go and deliver the message, and then ya better be ready for a fight. If ya win, bring something back to prove to me that ya won."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 4
+extent = 1.0
+destination_type = 0
+weenie_class_id = 38043
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 5
+extent = 1.0
+message = "CHDSStarted0608"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "OwnsItem-5642"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "HarluneDiplomacy"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "OwnsItem-38042"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Oh the Trinket, please hand it over."
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "Level_180-999"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "CHDSStarted0608"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "OwnsItem-38043"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Ya have the note - what are ya doin' here still? Go to Bur and find the way to deliver that note. Ya need to use a new statue to get in - it's in a place that us Isparians ain't never been to before now. Don't forget to bring back proof ya won."
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "OwnsItem-5642"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.5
+extent = 1.0
+message = "Oh...hmm...I remember that Harlune used to ask for folks to go and deliver a message for him. Here ya go - I'll be lookin' for that history book back, and then I'll give ya the scroll."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 5642
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "OwnsItem-38042"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Ya have already helped me deliver the note. Perhaps I will have more work for you once time has passed."
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "OwnsItem-38043"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Ya lost the note?  I got extra copies, but be careful with the thing!  Bring me back proof ya won, when they attack."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 38043
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "Level_180-999"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Harlune'll be out of here for a while - I've been asked to stay and watch over Alia. Harlune gave me instructions, though - if you've got something that ya needed to talk to him about, I can take care of it for ya."
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "HarluneDiplomacy"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "CHDSFalatacotCharm0608"

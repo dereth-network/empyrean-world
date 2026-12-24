@@ -1,0 +1,237 @@
+[[weenie]]
+class = 38629
+class_name = "ace38629-captainjoroshi"
+type = "Creature"
+last_modified = "2022-12-04 19:04:52"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/Ancient_Powers)" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 31
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+Level = 215
+ArmorType = 0
+TargetingTactic = 5
+PhysicsState = 1032
+AiAllowedCombatStyle = 183
+Gender = 1
+ShowableOnRadar = 4
+XpOverride = 78559
+HeritageGroup = 3
+Faction1Bits = 4
+SocietyRankRadblo = 601
+
+[weenie.bool]
+Stuck = true
+
+[weenie.float]
+HeartbeatInterval = 5.0
+HeartbeatTimestamp = 0.0
+HealthRate = 2.0
+StaminaRate = 5.0
+ManaRate = 1.0
+ArmorModVsSlash = 0.9
+ArmorModVsPierce = 1.0
+ArmorModVsBludgeon = 1.1
+ArmorModVsCold = 0.8
+ArmorModVsFire = 0.8
+ArmorModVsAcid = 0.65
+ArmorModVsElectric = 0.6
+VisualAwarenessRange = 13.0
+ResistSlash = 0.4
+ResistPierce = 0.4
+ResistBludgeon = 0.4
+ResistFire = 0.4
+ResistCold = 0.4
+ResistAcid = 0.4
+ResistElectric = 0.75
+ResistHealthBoost = 1.0
+ResistStaminaDrain = 1.0
+ResistStaminaBoost = 1.0
+ResistManaDrain = 1.0
+ResistManaBoost = 1.0
+ObviousRadarRange = 10.0
+FocusedProbability = 0.5
+ResistHealthDrain = 1.0
+
+[weenie.string]
+Name = "Captain Joroshi"
+Template = "Scout Leader"
+
+[weenie.did]
+Setup = 0x02000001
+MotionTable = 0x09000001
+SoundTable = 0x20000001
+CombatTable = 0x30000000
+PaletteBase = 0x0400007E
+Icon = 0x06001036
+PhysicsEffectTable = 0x34000004
+DeathTreasureType = 0x000001C0
+
+[weenie.attribute]
+Strength = { init_level = 320 }
+Endurance = { init_level = 450 }
+Quickness = { init_level = 320 }
+Coordination = { init_level = 320 }
+Focus = { init_level = 320 }
+Self = { init_level = 320 }
+
+[weenie.vital]
+MaxHealth = { init_level = 1190, current_level = 1500 }
+MaxStamina = { init_level = 1250, current_level = 1650 }
+MaxMana = { init_level = 2420, current_level = 2720 }
+
+[weenie.skill]
+MeleeDefense = { sac = 3, init_level = 237 }
+MissileDefense = { sac = 3, init_level = 272 }
+MagicDefense = { sac = 3, init_level = 359 }
+Deception = { sac = 3, init_level = 420 }
+LifeMagic = { sac = 3, init_level = 240 }
+WarMagic = { sac = 3, init_level = 240 }
+UnarmedCombat = { sac = 3, init_level = 287 }
+Bow = { sac = 3, init_level = 340 }
+
+[weenie.body_part]
+Head = { d_type = 4, base_armor = 250, armor_vs_slash = 225, armor_vs_pierce = 250, armor_vs_bludgeon = 275, armor_vs_cold = 200, armor_vs_fire = 200, armor_vs_acid = 163, armor_vs_electric = 150, bh = 1, hlf = 0.33, hrf = 0.33, hlb = 0.33, hrb = 0.33 }
+Chest = { d_type = 4, base_armor = 250, armor_vs_slash = 225, armor_vs_pierce = 250, armor_vs_bludgeon = 275, armor_vs_cold = 200, armor_vs_fire = 200, armor_vs_acid = 163, armor_vs_electric = 150, bh = 2, hlf = 0.44, mlf = 0.17, hrf = 0.44, mrf = 0.17, hlb = 0.44, mlb = 0.17, hrb = 0.44, mrb = 0.17 }
+Abdomen = { d_type = 4, base_armor = 250, armor_vs_slash = 225, armor_vs_pierce = 250, armor_vs_bludgeon = 275, armor_vs_cold = 200, armor_vs_fire = 200, armor_vs_acid = 163, armor_vs_electric = 150, bh = 3, mlf = 0.17, mrf = 0.17, mlb = 0.17, mrb = 0.17 }
+UpperArm = { d_type = 4, base_armor = 250, armor_vs_slash = 225, armor_vs_pierce = 250, armor_vs_bludgeon = 275, armor_vs_cold = 200, armor_vs_fire = 200, armor_vs_acid = 163, armor_vs_electric = 150, bh = 1, hlf = 0.23, mlf = 0.03, hrf = 0.23, mrf = 0.03, hlb = 0.23, mlb = 0.03, hrb = 0.23, mrb = 0.03 }
+LowerArm = { d_type = 4, base_armor = 250, armor_vs_slash = 225, armor_vs_pierce = 250, armor_vs_bludgeon = 275, armor_vs_cold = 200, armor_vs_fire = 200, armor_vs_acid = 163, armor_vs_electric = 150, bh = 2, mlf = 0.3, mrf = 0.3, mlb = 0.3, mrb = 0.3 }
+Hand = { d_type = 4, d_val = 4, d_var = 0.75, base_armor = 250, armor_vs_slash = 225, armor_vs_pierce = 250, armor_vs_bludgeon = 275, armor_vs_cold = 200, armor_vs_fire = 200, armor_vs_acid = 163, armor_vs_electric = 150, bh = 2, mlf = 0.2, mrf = 0.2, mlb = 0.2, mrb = 0.2 }
+UpperLeg = { d_type = 4, base_armor = 250, armor_vs_slash = 225, armor_vs_pierce = 250, armor_vs_bludgeon = 275, armor_vs_cold = 200, armor_vs_fire = 200, armor_vs_acid = 163, armor_vs_electric = 150, bh = 3, mlf = 0.13, llf = 0.18, mrf = 0.13, lrf = 0.18, mlb = 0.13, llb = 0.18, mrb = 0.13, lrb = 0.18 }
+LowerLeg = { d_type = 4, base_armor = 250, armor_vs_slash = 225, armor_vs_pierce = 250, armor_vs_bludgeon = 275, armor_vs_cold = 200, armor_vs_fire = 200, armor_vs_acid = 163, armor_vs_electric = 150, bh = 3, llf = 0.6, lrf = 0.6, llb = 0.6, lrb = 0.6 }
+Foot = { d_type = 4, d_val = 8, d_var = 0.75, base_armor = 250, armor_vs_slash = 225, armor_vs_pierce = 250, armor_vs_bludgeon = 275, armor_vs_cold = 200, armor_vs_fire = 200, armor_vs_acid = 163, armor_vs_electric = 150, bh = 3, llf = 0.22, lrf = 0.22, llb = 0.22, lrb = 0.22 }
+
+[weenie.spell_book]
+2074 = 2.02
+2122 = 2.02
+2132 = 2.02
+2136 = 2.02
+2144 = 2.02
+2162 = 2.02
+2166 = 2.02
+2168 = 2.02
+2174 = 2.02
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 2588
+palette = 85
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 2597
+palette = 85
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 38481
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 38482
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 38483
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 38484
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 37198
+palette = 21
+shade = 0.8082
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 38486
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 38487
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 38488
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 38489
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 29969
+stack_size = 1
+
+[[weenie.create_list]]
+destination_type = 9
+weenie_class_id = 38641
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+extent = 1.0
+message = "SocietyRankRadblo_95-95"
+min = 95
+max = 95
+stat = 289
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "SocietyRankRadblo_95-95"
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqOwnsItems"
+order = 1
+extent = 1.0
+message = "OwnsItem-38641"
+destination_type = 0
+weenie_class_id = 38641
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "OwnsItem-38641"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "I'd love to help you.  He's hiding out in the southern wing of these tunnels with some of his cohorts.  Unfortunately, you need three keys to get to where he is, and I only have one key.  My counterparts from the Celestial Hand and Eldrytch Web got the other two.  I gave you the one I had, and it'll be up to you to go into the west and north wings to get their keys before you can go after Benedino."
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "OwnsItem-38641"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Welcome to the struggle, young one!  I see that you've already drawn quite an assignment, eh?  You're here to hunt down that betraying scum Benedino?  I'd love to help you.  He's hiding out in the southern wing of these tunnels with some of his cohorts.  Unfortunately, you need three keys to get to where he is, and I only have one key.  My counterparts from the Celestial Hand and Eldrytch Web got the other two.  I'll give you the one I have, and it'll be up to you to go into the west and north wings to get their keys before you can go after Benedino."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 38641
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false

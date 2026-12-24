@@ -1,0 +1,183 @@
+[[weenie]]
+class = 37607
+class_name = "ace37607-jawaqibnjanath"
+type = "Creature"
+last_modified = "2022-08-22 03:09:27"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/Introductions)" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 31
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+Level = 100
+PhysicsState = 6292504
+RadarBlipColor = 8
+Gender = 1
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+HeritageGroup = 2
+
+[weenie.bool]
+Stuck = true
+AllowGive = true
+Attackable = false
+
+[weenie.float]
+UseRadius = 3.0
+
+[weenie.string]
+Name = "Jawaq ibn Janath"
+Template = "Scout of the Blood"
+
+[weenie.did]
+Setup = 0x02000001
+MotionTable = 0x09000001
+SoundTable = 0x20000001
+PaletteBase = 0x0400007E
+Icon = 0x06001036
+
+[weenie.attribute]
+Strength = { init_level = 200 }
+Endurance = { init_level = 200 }
+Quickness = { init_level = 160 }
+Coordination = { init_level = 180 }
+Focus = { init_level = 140 }
+Self = { init_level = 120 }
+
+[weenie.vital]
+MaxHealth = { init_level = 75, current_level = 175 }
+MaxStamina = { init_level = 110, current_level = 310 }
+MaxMana = { init_level = 55, current_level = 175 }
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 25641
+palette = 15
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 25645
+palette = 15
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 25651
+palette = 15
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 25661
+palette = 15
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 25642
+palette = 15
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 80300
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 1
+extent = 1.0
+message = "JawaqHeadWait"
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 1
+extent = 1.0
+message = "SpokeToJondor"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "JawaqHeadWait"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You may complete this quest again in %tqt."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 80300
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "SpokeToJondor"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Ah, that Arcanum scholar sent you to find out what you could from me, eh? Well, there may be a way for you to prove yourself worthwhile to me, and to my superiors. Down in this pit nearby is a foul, diseased creature known as a Blight Lictor. It is a symptom of the contamination that is creeping across this land. Bring its head to me and I will give you a letter of introduction that you can present to my field commander."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "JawaqHeadWait"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+destination_type = 0
+weenie_class_id = 80302
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "AwardLevelProportionalXP"
+order = 1
+extent = 1.0
+min_64 = 0
+max_64 = 13782125
+display = false
+percent = 0.1
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "I am well pleased. It brings a savage joy to my heart to see that foul creature's severed head. Allow me to reward you with some practical knowledge. I should also give you a letter of introduction to bring to my commander, Vierana du Canamorra in Ayan Baqur. You may be worthy to one day become a member of the Radiant Blood..."
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 3
+extent = 1.0
+message = "JawaqHeadWait"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "SpokeToJondor"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "I'm sorry, I have no time for you. You weren't sent here by that persistent Arcanum agent Jondor in Zaikhal, were you?"

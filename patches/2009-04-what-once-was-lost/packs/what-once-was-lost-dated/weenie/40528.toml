@@ -1,0 +1,84 @@
+[[weenie]]
+class = 40528
+class_name = "ace40528-sign"
+type = "Creature"
+last_modified = "2024-05-26 19:09:10"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "by id: class id between classes named in 2009-04-what-once-was-lost" }
+
+[weenie.int]
+ItemType = 16
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+PhysicsState = 6292504
+RadarBlipColor = 8
+
+[weenie.bool]
+Stuck = true
+Attackable = false
+AiImmobile = true
+DontTurnOrMoveWhenGiving = true
+NpcLooksLikeObject = true
+
+[weenie.float]
+UseRadius = 3.0
+
+[weenie.string]
+Name = "Sign"
+ShortDesc = "A signpost has been placed firmly in the ground. Someone wanted to get the word out. Maybe you should take a look at what it says."
+
+[weenie.did]
+Setup = 0x02000290
+MotionTable = 0x09000096
+SoundTable = 0x20000012
+Icon = 0x060012D3
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "RoostSignStarted_0904"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "RoostSignStarted_0904"
+
+[[weenie.emote.action]]
+type = "SetQuestBitsOn"
+extent = 1.0
+message = "RoostSignProgress_0904"
+amount = 1
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+extent = 1.0
+message = "You remember that note you found said something about signs, towns and swamps."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "You lean a bit to one side as you read the sign before you."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 3
+delay = 1.0
+extent = 1.0
+message = "It reads, \"Torture, the dead, Viamont.\""
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "RoostSignStarted_0904"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "This sign looks new, but you have no idea why it was placed here."

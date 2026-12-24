@@ -1,0 +1,288 @@
+[[weenie]]
+class = 34821
+class_name = "ace34821-brogosh"
+type = "Creature"
+last_modified = "2022-08-22 03:09:27"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/Bridging_the_Vast_Divide)" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 75
+PaletteTemplate = 20
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+Level = 100
+PhysicsState = 6292504
+RadarBlipColor = 8
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+DamageRating = 5
+
+[weenie.bool]
+Stuck = true
+Attackable = false
+
+[weenie.float]
+HeartbeatInterval = 5.0
+HeartbeatTimestamp = 0.0
+HealthRate = 0.1
+StaminaRate = 5.0
+ManaRate = 1.0
+Shade = 0.0
+ArmorModVsSlash = 0.8
+ArmorModVsPierce = 1.0
+ArmorModVsBludgeon = 1.1
+ArmorModVsCold = 0.4
+ArmorModVsFire = 0.4
+ArmorModVsAcid = 1.0
+ArmorModVsElectric = 0.6
+DefaultScale = 1.1
+UseRadius = 3.0
+ResistSlash = 1.0
+ResistPierce = 1.0
+ResistBludgeon = 1.0
+ResistFire = 1.0
+ResistCold = 1.0
+ResistAcid = 1.0
+ResistElectric = 1.0
+ResistHealthBoost = 1.0
+ResistStaminaDrain = 1.0
+ResistStaminaBoost = 1.0
+ResistManaDrain = 1.0
+ResistManaBoost = 1.0
+ObviousRadarRange = 10.0
+ResistHealthDrain = 1.0
+
+[weenie.string]
+Name = "Brogosh"
+Template = "Dead Eye Hunter"
+
+[weenie.did]
+Setup = 0x02001036
+MotionTable = 0x09000148
+SoundTable = 0x200000AB
+PaletteBase = 0x040017A7
+ClothingBase = 0x10000535
+Icon = 0x060030B1
+PhysicsEffectTable = 0x340000AA
+
+[weenie.attribute]
+Strength = { init_level = 200 }
+Endurance = { init_level = 260 }
+Quickness = { init_level = 320 }
+Coordination = { init_level = 140 }
+Focus = { init_level = 100 }
+Self = { init_level = 100 }
+
+[weenie.vital]
+MaxHealth = { init_level = 150, current_level = 280 }
+MaxStamina = { init_level = 160, current_level = 420 }
+MaxMana = { current_level = 100 }
+
+[weenie.skill]
+MeleeDefense = { sac = 2, init_level = 1 }
+MissileDefense = { sac = 2, init_level = 1 }
+UnarmedCombat = { sac = 2, init_level = 1 }
+
+[weenie.body_part]
+Head = { d_type = 4, bh = 1, hlf = 0.33, hrf = 0.33, hlb = 0.33, hrb = 0.33 }
+Chest = { d_type = 4, bh = 2, hlf = 0.44, mlf = 0.17, hrf = 0.44, mrf = 0.17, hlb = 0.44, mlb = 0.17, hrb = 0.44, mrb = 0.17 }
+Abdomen = { d_type = 4, bh = 3, mlf = 0.17, mrf = 0.17, mlb = 0.17, mrb = 0.17 }
+UpperArm = { d_type = 4, bh = 1, hlf = 0.23, mlf = 0.03, hrf = 0.23, mrf = 0.03, hlb = 0.23, mlb = 0.03, hrb = 0.23, mrb = 0.03 }
+LowerArm = { d_type = 4, bh = 2, mlf = 0.3, mrf = 0.3, mlb = 0.3, mrb = 0.3 }
+Hand = { d_type = 4, d_val = 2, d_var = 0.75, bh = 2, mlf = 0.2, mrf = 0.2, mlb = 0.2, mrb = 0.2 }
+UpperLeg = { d_type = 4, bh = 3, mlf = 0.13, llf = 0.18, mrf = 0.13, lrf = 0.18, mlb = 0.13, llb = 0.18, mrb = 0.13, lrb = 0.18 }
+LowerLeg = { d_type = 4, bh = 3, llf = 0.6, lrf = 0.6, llb = 0.6, lrb = 0.6 }
+Foot = { d_type = 4, d_val = 2, d_var = 0.75, bh = 3, llf = 0.22, lrf = 0.22, llb = 0.22, lrb = 0.22 }
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 26051
+stack_size = 1
+shade = 0.25
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 26025
+stack_size = 1
+shade = 0.25
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 26055
+stack_size = 1
+shade = 0.25
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 26046
+stack_size = 1
+shade = 0.25
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.045
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000053
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.095
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000052
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.1
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000051
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 1
+extent = 1.0
+message = "GurukColossusKillTask"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "GurukColossusKillTask"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You did a fine job hunting down those Colossi."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+extent = 1.0
+message = "Brogosh leans in conspiratorially and whispers to you, \"I hear they eat their own dead.\""
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 2
+extent = 1.0
+message = "He makes a grimace and shivers."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+extent = 1.0
+message = "They won't be bothering us for awhile I reckon. Come back in a day, they always come back."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "gurukcolossuskillcount@30"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Good job! I bet the caverns are full of colossal corpses. That should keep them away from us for awhile. Here's the reward I promised."
+
+[[weenie.emote.action]]
+type = "AwardNoShareXP"
+order = 1
+extent = 1.0
+amount_64 = 10000000
+hero_xp_64 = 0
+
+[[weenie.emote.action]]
+type = "AddCharacterTitle"
+order = 2
+extent = 1.0
+amount = 478
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+extent = 1.0
+message = "You will be forever remembered as a \"Dead Eye for the Colossi\"."
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 4
+extent = 1.0
+message = "GurukColossusKillTask"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 5
+extent = 1.0
+message = "gurukcolossuskillcount"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "gurukcolossuskillcount@1-29"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "I see that the hunt is progressing! Keep up the good work, and return to me when you have killed all 30 Guruk Colossi."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "GurukColossusKillTask"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "gurukcolossuskillcount@30"
+min = 30
+max = 2147483647
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "gurukcolossuskillcount@30"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "gurukcolossuskillcount@1-29"
+min = 1
+max = 29
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "gurukcolossuskillcount@1-29"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Those Guruk Colossi have been stomping on our citizens! Prove yourself a hunter my friend. Search the Southern Catacombs and kill 30 of those colossal brutes! I'll reward you well for stomping them flat."
+
+[[weenie.emote.action]]
+type = "SetQuestCompletions"
+order = 1
+extent = 1.0
+message = "gurukcolossuskillcount"
+amount = 0

@@ -1,0 +1,76 @@
+[[weenie]]
+class = 43805
+class_name = "ace43805-pillar"
+type = "Creature"
+last_modified = "2021-11-01 00:00:00"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "by id: class id between classes named in 2011-02-blood-from-stone" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 63
+PaletteTemplate = 76
+ItemsCapacity = -1
+ContainersCapacity = -1
+Mass = 120
+ItemUseable = 32
+Level = 171
+ArmorType = 0
+PhysicsState = 6292504
+RadarBlipColor = 3
+ShowableOnRadar = 1
+
+[weenie.bool]
+Stuck = true
+Attackable = false
+AiImmobile = true
+DontTurnOrMoveWhenGiving = true
+NpcLooksLikeObject = true
+
+[weenie.float]
+UseRadius = 0.1
+
+[weenie.string]
+Name = "Pillar"
+LongDesc = "A stone pillar, covered in Dericost script."
+
+[weenie.did]
+Setup = 0x0200031D
+MotionTable = 0x090001C3
+SoundTable = 0x20000014
+Icon = 0x06001B13
+PhysicsEffectTable = 0x3400002B
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "CanEnterLordKastellarsLab"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "CanEnterLordKastellarsLab"
+
+[[weenie.emote.action]]
+type = "CastSpellInstant"
+extent = 1.0
+spell_id = 5533
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+extent = 1.0
+message = "As you activate the runes in the order Sir Donovan gave you, you can feel the buildup of energy in the pillar."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "CanEnterLordKastellarsLab"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "A stone pillar, covered in Dericost script."

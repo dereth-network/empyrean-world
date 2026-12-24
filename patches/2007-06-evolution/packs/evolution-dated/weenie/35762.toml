@@ -1,0 +1,173 @@
+[[weenie]]
+class = 35762
+class_name = "ace35762-bell"
+type = "Creature"
+last_modified = "2021-11-17 16:56:08"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "by id: class id between classes named in 2007-06-evolution" }
+
+[weenie.int]
+ItemType = 16
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+PhysicsState = 6292508
+RadarBlipColor = 8
+
+[weenie.bool]
+Stuck = true
+AllowGive = true
+Attackable = false
+AiImmobile = true
+DontTurnOrMoveWhenGiving = true
+NpcLooksLikeObject = true
+
+[weenie.float]
+UseRadius = 3.0
+
+[weenie.string]
+Name = "Bell"
+LongDesc = "Quests originated from this bell are intended for characters of level 120 and above."
+
+[weenie.did]
+Setup = 0x02001696
+MotionTable = 0x090001C2
+SoundTable = 0x200000A4
+Icon = 0x06002150
+PhysicsEffectTable = 0x3400002B
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "Sound"
+extent = 1.0
+sound = 1
+
+[[weenie.emote.action]]
+type = "Sound"
+order = 1
+delay = 1.0
+extent = 1.0
+sound = 1
+
+[[weenie.emote.action]]
+type = "Sound"
+order = 2
+delay = 1.0
+extent = 1.0
+sound = 1
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 3
+extent = 1.0
+message = "LabPortalGem120"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "LabPortalGem120"
+
+[[weenie.emote.action]]
+type = "InqEvent"
+extent = 1.0
+message = "Monouga120FPHugeGenEvent"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "LabPortalGem120"
+
+[[weenie.emote.action]]
+type = "StartEvent"
+extent = 1.0
+message = "Monouga120FPHugeGenEvent"
+
+[[weenie.emote.action]]
+type = "StopEvent"
+order = 1
+extent = 1.0
+message = "Monouga120HugeGenEvent"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 2
+extent = 1.0
+message = "You ring the bell."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 3
+extent = 1.0
+message = "In the distance, shrieks and growls echo through the halls. A purple light glows brightly for a few moments."
+
+[[weenie.emote]]
+category = "EventSuccess"
+probability = 1.0
+quest = "Monouga120FPHugeGenEvent"
+
+[[weenie.emote.action]]
+type = "InqEvent"
+extent = 1.0
+message = "Monouga120PortalGenEvent"
+
+[[weenie.emote]]
+category = "EventSuccess"
+probability = 1.0
+quest = "Monouga120PortalGenEvent"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "The ringing of the bell has no additional effect."
+
+[[weenie.emote]]
+category = "EventFailure"
+probability = 1.0
+quest = "Monouga120PortalGenEvent"
+
+[[weenie.emote.action]]
+type = "StartEvent"
+extent = 1.0
+message = "Monouga120PortalGenEvent"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+extent = 1.0
+message = "You ring the bell."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 2
+extent = 1.0
+message = "The bell's hollow ring echoes through the corridors and the gantry, and a cold purple glow radiates from below."
+
+[[weenie.emote]]
+category = "EventFailure"
+probability = 1.0
+quest = "Monouga120FPHugeGenEvent"
+
+[[weenie.emote.action]]
+type = "StartEvent"
+extent = 1.0
+message = "Monouga120FPHugeGenEvent"
+
+[[weenie.emote.action]]
+type = "StopEvent"
+order = 1
+extent = 1.0
+message = "Monouga120HugeGenEvent"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 2
+extent = 1.0
+message = "You ring the bell."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 3
+extent = 1.0
+message = "In the distance, shrieks and growls echo through the halls. A purple light glows brightly for a few moments."

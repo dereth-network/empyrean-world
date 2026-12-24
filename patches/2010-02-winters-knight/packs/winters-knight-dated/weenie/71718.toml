@@ -1,0 +1,225 @@
+[[weenie]]
+class = 71718
+class_name = "ace71718-captive"
+type = "Creature"
+last_modified = "2021-11-01 00:00:00"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "inferred: shares its quest flags with classes of this patch" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 31
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+Level = 200
+PhysicsState = 6292504
+RadarBlipColor = 8
+Gender = 1
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+HeritageGroup = 2
+Faction1Bits = 1
+SocietyRankCelhan = 1001
+
+[weenie.bool]
+Stuck = true
+Attackable = false
+
+[weenie.float]
+ArmorModVsSlash = 1.0
+ArmorModVsPierce = 1.0
+ArmorModVsBludgeon = 1.0
+ArmorModVsCold = 1.0
+ArmorModVsFire = 1.0
+ArmorModVsAcid = 1.0
+ArmorModVsElectric = 1.0
+UseRadius = 0.1
+ResistSlash = 1.0
+ResistPierce = 1.0
+ResistBludgeon = 1.0
+ResistFire = 1.0
+ResistCold = 1.0
+ResistAcid = 1.0
+ResistElectric = 1.0
+
+[weenie.string]
+Name = "Captive"
+Template = "Society Officer"
+
+[weenie.did]
+Setup = 0x02000001
+MotionTable = 0x09000001
+SoundTable = 0x20000001
+PaletteBase = 0x0400007E
+Icon = 0x06000FF1
+
+[weenie.attribute]
+Strength = { init_level = 240 }
+Endurance = { init_level = 200 }
+Quickness = { init_level = 250 }
+Coordination = { init_level = 200 }
+Focus = { init_level = 290 }
+Self = { init_level = 290 }
+
+[weenie.vital]
+MaxHealth = { init_level = 196, current_level = 296 }
+MaxStamina = { init_level = 196, current_level = 396 }
+MaxMana = { init_level = 196, current_level = 486 }
+
+[weenie.skill]
+MeleeDefense = { sac = 2, init_level = 132 }
+MissileDefense = { sac = 2, init_level = 149 }
+MagicDefense = { sac = 2, init_level = 170 }
+ManaConversion = { sac = 2, init_level = 149 }
+CreatureEnchantment = { sac = 2, init_level = 149 }
+LifeMagic = { sac = 2, init_level = 149 }
+WarMagic = { sac = 2, init_level = 149 }
+TwoHandedCombat = { sac = 2, init_level = 132 }
+UnarmedCombat = { sac = 2, init_level = 132 }
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 2588
+palette = 2
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 2597
+palette = 2
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 38463
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 38464
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 38465
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 38466
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 38468
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 38469
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 38470
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 38471
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "AugRunCaptiveFreed"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "AugRunCaptiveFreed"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 0.5
+extent = 1.0
+message = "Thank you for releasing us both. Good luck on your mission, we will report back to the Stronghold that you are doing well."
+
+[[weenie.emote.action]]
+type = "Activate"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 2
+delay = 1.0
+extent = 1.0
+motion = 0x1300007D
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 3
+extent = 1.0
+motion = 0x44000007
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 4
+delay = 1.2
+extent = 1.0
+motion = 0x100000A0
+
+[[weenie.emote.action]]
+type = "DeleteSelf"
+order = 5
+delay = 2.0
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 6
+extent = 1.0
+message = "AugRunCaptiveFreed"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "AugRunCaptiveFreed"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 0.5
+extent = 1.0
+message = "Thank you for getting me out of here, please help our fellow brother in the other cell."
+
+[[weenie.emote.action]]
+type = "Activate"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 2
+delay = 1.0
+extent = 1.0
+motion = 0x1300008A
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 3
+extent = 1.0
+motion = 0x44000007
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 4
+delay = 1.2
+extent = 1.0
+motion = 0x100000A0
+
+[[weenie.emote.action]]
+type = "DeleteSelf"
+order = 5
+delay = 2.0
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 6
+extent = 1.0
+message = "AugRunCaptiveFreed"

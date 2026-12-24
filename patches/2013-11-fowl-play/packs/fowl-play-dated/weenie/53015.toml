@@ -1,0 +1,141 @@
+[[weenie]]
+class = 53015
+class_name = "ace53015-thunderturkey"
+type = "Creature"
+last_modified = "2022-12-04 19:04:52"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/Fowl_Play)" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 69
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 1
+Level = 500
+ArmorType = 0
+CombatMode = 2
+TargetingTactic = 5
+PhysicsState = 4195336
+ShowableOnRadar = 2
+XpOverride = 1200000
+Overpower = 10
+
+[weenie.bool]
+Stuck = true
+IgnoreCollisions = false
+ReportCollisions = true
+Ethereal = false
+
+[weenie.float]
+HeartbeatInterval = 5.0
+HeartbeatTimestamp = 0.0
+HealthRate = 6.7
+StaminaRate = 5.0
+ManaRate = 2.0
+ArmorModVsSlash = 0.34
+ArmorModVsPierce = 0.18
+ArmorModVsBludgeon = 0.26
+ArmorModVsCold = 0.34
+ArmorModVsFire = 0.6
+ArmorModVsAcid = 0.18
+ArmorModVsElectric = 0.6
+VisualAwarenessRange = 10.0
+PowerupTime = 4.0
+ChargeSpeed = 1.0
+DefaultScale = 3.5
+RegenerationInterval = 3600.0
+GeneratorRadius = 1.0
+ResistSlash = 0.86
+ResistPierce = 0.8
+ResistBludgeon = 0.8
+ResistFire = 1.0
+ResistCold = 0.86
+ResistAcid = 0.8
+ResistElectric = 1.0
+ResistHealthBoost = 1.0
+ResistStaminaDrain = 1.0
+ResistStaminaBoost = 1.0
+ResistManaDrain = 1.0
+ResistManaBoost = 1.0
+ObviousRadarRange = 10.0
+ResistHealthDrain = 1.0
+
+[weenie.string]
+Name = "Thunder Turkey"
+
+[weenie.did]
+Setup = 0x02001C10
+MotionTable = 0x090001C7
+SoundTable = 0x200000DA
+CombatTable = 0x30000037
+Icon = 0x06002C41
+PhysicsEffectTable = 0x34000075
+
+[weenie.iid]
+ActivationTarget = 0x7596A007
+
+[weenie.attribute]
+Strength = { init_level = 500 }
+Endurance = { init_level = 500 }
+Quickness = { init_level = 500 }
+Coordination = { init_level = 500 }
+Focus = { init_level = 500 }
+Self = { init_level = 500 }
+
+[weenie.vital]
+MaxHealth = { init_level = 249750, current_level = 250000 }
+MaxStamina = { init_level = 149500, current_level = 150000 }
+MaxMana = { init_level = 4500, current_level = 5000 }
+
+[weenie.skill]
+MeleeDefense = { sac = 3, init_level = 505 }
+MissileDefense = { sac = 3, init_level = 425 }
+MagicDefense = { sac = 3, init_level = 420 }
+Deception = { sac = 2, init_level = 555 }
+Run = { sac = 2, init_level = 600 }
+LightWeapons = { sac = 3, init_level = 565 }
+
+[weenie.body_part]
+Head = { d_type = 64, d_val = 65, d_var = 0.25, base_armor = 3950, armor_vs_slash = 1343, armor_vs_pierce = 711, armor_vs_bludgeon = 1027, armor_vs_cold = 1343, armor_vs_fire = 2370, armor_vs_acid = 711, armor_vs_electric = 2370, bh = 1, hlf = 0.5, mlf = 0.2, hrf = 0.5, mrf = 0.2 }
+FrontLeg = { d_type = 2, base_armor = 3800, armor_vs_slash = 1292, armor_vs_pierce = 684, armor_vs_bludgeon = 988, armor_vs_cold = 1292, armor_vs_fire = 2280, armor_vs_acid = 684, armor_vs_electric = 2280, bh = 2, hlf = 0.2, mlf = 0.4, llf = 0.5, hrf = 0.2, mrf = 0.4, lrf = 0.5 }
+FrontFoot = { d_type = 2, d_val = 60, d_var = 0.5, base_armor = 3800, armor_vs_slash = 1292, armor_vs_pierce = 684, armor_vs_bludgeon = 988, armor_vs_cold = 1292, armor_vs_fire = 2280, armor_vs_acid = 684, armor_vs_electric = 2280, bh = 3, llf = 0.25, lrf = 0.25 }
+RearLeg = { d_type = 2, base_armor = 3800, armor_vs_slash = 1292, armor_vs_pierce = 684, armor_vs_bludgeon = 988, armor_vs_cold = 1292, armor_vs_fire = 2280, armor_vs_acid = 684, armor_vs_electric = 2280, bh = 2, hlb = 0.3, mlb = 0.4, llb = 0.5, hrb = 0.3, mrb = 0.4, lrb = 0.5 }
+RearFoot = { d_type = 2, d_val = 60, d_var = 0.5, base_armor = 3800, armor_vs_slash = 1292, armor_vs_pierce = 684, armor_vs_bludgeon = 988, armor_vs_cold = 1292, armor_vs_fire = 2280, armor_vs_acid = 684, armor_vs_electric = 2280, bh = 3, llb = 0.25, lrb = 0.25 }
+Torso = { d_type = 2, base_armor = 3875, armor_vs_slash = 1318, armor_vs_pierce = 698, armor_vs_bludgeon = 1008, armor_vs_cold = 1318, armor_vs_fire = 2325, armor_vs_acid = 698, armor_vs_electric = 2325, bh = 2, hlf = 0.3, mlf = 0.4, llf = 0.25, hrf = 0.3, mrf = 0.4, lrf = 0.25, hlb = 0.6, mlb = 0.5, llb = 0.25, hrb = 0.6, mrb = 0.5, lrb = 0.25 }
+Tail = { d_type = 64, d_val = 70, d_var = 0.39, base_armor = 3800, armor_vs_slash = 1292, armor_vs_pierce = 684, armor_vs_bludgeon = 988, armor_vs_cold = 1292, armor_vs_fire = 2280, armor_vs_acid = 684, armor_vs_electric = 2280, bh = 2, hlb = 0.1, mlb = 0.1, hrb = 0.1, mrb = 0.1 }
+
+[[weenie.create_list]]
+destination_type = 9
+weenie_class_id = 52175
+stack_size = 1
+shade = 1.0
+
+[[weenie.emote]]
+category = "Death"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "Activate"
+extent = 1.0
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.025
+style = 0x8000003C
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000051
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.027
+style = 0x8000003C
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000052

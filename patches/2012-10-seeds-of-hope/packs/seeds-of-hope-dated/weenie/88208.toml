@@ -1,0 +1,170 @@
+[[weenie]]
+class = 88208
+class_name = "ace88208-bulbofmornings"
+type = "Creature"
+last_modified = "2023-05-15 03:25:02"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "inferred: shares its quest flags with classes of this patch" }
+
+[weenie.int]
+ItemType = 16
+EncumbranceVal = 6660
+ItemsCapacity = -1
+ContainersCapacity = -1
+Mass = 120
+ItemUseable = 32
+Level = 710
+PhysicsState = 6292504
+RadarBlipColor = 3
+ShowableOnRadar = 0
+
+[weenie.bool]
+Stuck = true
+Attackable = false
+AiImmobile = true
+DontTurnOrMoveWhenGiving = true
+NpcLooksLikeObject = true
+
+[weenie.string]
+Name = "Bulb of Mornings"
+
+[weenie.did]
+Setup = 0x02001BA6
+SoundTable = 0x20000014
+Icon = 0x060073EA
+PhysicsEffectTable = 0x3400002B
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 47012
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "CheckPlants"
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "BulbofMorningsSeedGiven"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "BulbofMorningsSeedGiven"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You have already gathered a seed from the bulb."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "BulbofMorningsSeedGiven"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "CheckPlants"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "OwnsItem-47012"
+
+[[weenie.emote.action]]
+type = "TakeItems"
+extent = 1.0
+destination_type = 0
+weenie_class_id = 47012
+stack_size = -1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+extent = 1.0
+message = "You offer up the Delicate Desert Flowers to the large plant. The flowers themselves glow momentarilly, and then are absorbed in the plant. A moment later, the plant releases a small glowing seed."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 2
+extent = 1.0
+destination_type = 0
+weenie_class_id = 88201
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 3
+extent = 1.0
+message = "BulbofMorningsSeedGiven"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "OwnsItem-47012_2"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "As you examine the large plant, the Delicate Desert Flowers in your pack start to glow faintly. Perhaps with more of them, you could achieve your goal."
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "OwnsItem-47012"
+
+[[weenie.emote.action]]
+type = "InqOwnsItems"
+extent = 1.0
+message = "OwnsItem-47012_2"
+destination_type = 0
+weenie_class_id = 47012
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "OwnsItem-47012_2"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "Attempting to pluck one of the seeds directly yields nothing... You think you'll need some other means to gather a seed from the bulb."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "You look over the large plant. Unlike the rest of the temple and its denizens, the plant itself seems entirely pristine and unmarred. The plant itself seems to radiate a feeling of peaceful hope."
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "CheckPlants"
+
+[[weenie.emote.action]]
+type = "InqOwnsItems"
+extent = 1.0
+message = "OwnsItem-47012"
+destination_type = 0
+weenie_class_id = 47012
+stack_size = 15
+palette = 0
+shade = 0.0
+try_to_bond = false

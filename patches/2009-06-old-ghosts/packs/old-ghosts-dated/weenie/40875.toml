@@ -1,0 +1,62 @@
+[[weenie]]
+class = 40875
+class_name = "ace40875-essencelock"
+type = "Generic"
+last_modified = "2022-08-22 03:09:27"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/Old_Ghosts)" }
+
+[weenie.int]
+ItemType = 128
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+PhysicsState = 6292508
+RadarBlipColor = 8
+
+[weenie.bool]
+Stuck = true
+Attackable = false
+
+[weenie.string]
+Name = "Essence Lock"
+LongDesc = "An ancient Empyrean machine. It appears to be locking something."
+
+[weenie.did]
+Setup = 0x020018C6
+SoundTable = 0x20000014
+Icon = 0x06005A56
+PhysicsEffectTable = 0x3400002B
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "As you touch the Essence Lock mechanical bits move into place. It seems to now be in its open position."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "A small compartment opens presenting what seems to be a freshly crafted key."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "You recover a key from the lock device."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 3
+extent = 1.0
+destination_type = 0
+weenie_class_id = 40873
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false

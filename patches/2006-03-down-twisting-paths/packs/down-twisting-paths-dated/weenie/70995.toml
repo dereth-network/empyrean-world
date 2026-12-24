@@ -1,0 +1,212 @@
+[[weenie]]
+class = 70995
+class_name = "ace70995-ulgrimtheunquiet"
+type = "Creature"
+last_modified = "2022-08-22 03:09:27"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/Down_Twisting_Paths)" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 31
+PaletteTemplate = 9
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+Level = 50
+ArmorType = 1
+PhysicsState = 6292504
+RadarBlipColor = 8
+Gender = 1
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+HeritageGroup = 1
+
+[weenie.bool]
+Stuck = true
+AllowGive = true
+Attackable = false
+
+[weenie.float]
+HeartbeatInterval = 5.0
+HeartbeatTimestamp = 0.0
+HealthRate = 0.9
+StaminaRate = 0.5
+ManaRate = 2.0
+Shade = 0.5
+DefaultScale = 1.0
+UseRadius = 3.0
+
+[weenie.string]
+Name = "Ulgrim the Unquiet"
+Template = "Mini-Ulgrim"
+
+[weenie.did]
+Setup = 0x02000001
+MotionTable = 0x09000001
+SoundTable = 0x200000AC
+CombatTable = 0x30000000
+PaletteBase = 0x0400007E
+ClothingBase = 0x10000059
+Icon = 0x06001036
+PhysicsEffectTable = 0x34000004
+
+[weenie.attribute]
+Strength = { init_level = 160 }
+Endurance = { init_level = 120 }
+Quickness = { init_level = 120 }
+Coordination = { init_level = 110 }
+Focus = { init_level = 180 }
+Self = { init_level = 165 }
+
+[weenie.vital]
+MaxHealth = { init_level = 100, current_level = 160 }
+MaxStamina = { init_level = 110, current_level = 230 }
+MaxMana = { init_level = 100, current_level = 265 }
+
+[weenie.skill]
+Deception = { sac = 3, init_level = 1 }
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 5850
+palette = 4
+shade = 0.5
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 27808
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 32793
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "Oh, it's very... red. Aaah! Look, don't be too greedy. The more of these you take the more likely the Order will decide to come back and question me! Aaah! Aaah!"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "You better leave now and make sure no one sees you leave! Aaah!"
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 32794
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "Oh, it's very... pink. Aaah! Look, don't be too greedy. The more of these you take the more likely the Order will decide to come back and question me! Aaah! Aaah!"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "You better leave now and make sure no one sees you leave! Aaah!"
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 1
+extent = 1.0
+message = "HatchRareIdolPickup"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "HatchRareIdolPickup"
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x13000091
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "Aaah! Who are you? Oh, it's you. Show me the rare you acquired from the Pakinites."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "HatchRareIdolPickup"
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x13000091
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "Aaah! Who are you? What? What was that explosion? You'll never take me!"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "You, you're not here to take me back to Ulgrim? Aaah! He's got it in for me, I know it! I was clever. I hid out down here and he never found me. He'll never find me."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+delay = 1.0
+extent = 1.0
+message = "Look, if you keep my secret I'll let you in on a secret I've been keeping."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 4
+delay = 1.0
+extent = 1.0
+message = "There is a secret order of Zharalim, the Pakinites, who have discovered a wondrous rare item. They have been keeping these items to themselves in order to insure its rarity. I happened to know a few things that they needed to know in order to find these items."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 5
+delay = 1.0
+extent = 1.0
+message = "They have this secret bookcase in Xarabydun. If you pull the book labeled 'A Treatise on Uncommon Artifacts' it will open the way to their hidden chambers."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 6
+delay = 1.0
+extent = 1.0
+message = "Come back and see me when you have one of the rares. I'm interested in seeing what they've been hiding. Make sure you aren't followed though. Aaah!"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 7
+extent = 1.0
+message = "UlgrimsBookcaseFlag"

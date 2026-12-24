@@ -1,0 +1,134 @@
+[[weenie]]
+class = 39896
+class_name = "tacticalofficercelestialhand"
+type = "Creature"
+prov = { from = "source", source = "retail captures", revision = "2017", note = "seen in January 2017: looks, attributes, clothes and place, and the question and both answers; the month is of the page (https://wiki.dereth.network/wiki/Tactical_Officer). Lower ranks may go in to watch (https://wiki.dereth.network/wiki/Tactical_Defense_Game), so no rank is asked for. Which of the three spells of the name is which society's is inferred from their order" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 31
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+Level = 200
+PhysicsState = 6292504
+Gender = 1
+RadarBlipColor = 8
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+HeritageGroup = 1
+Faction1Bits = 1
+SocietyRankCelhan = 1001
+
+[weenie.bool]
+Stuck = true
+Attackable = false
+
+[weenie.float]
+UseRadius = 3.0
+
+[weenie.string]
+Name = "Tactical Officer"
+Template = "Society Officer"
+
+[weenie.did]
+Setup = 0x02000001
+MotionTable = 0x09000001
+SoundTable = 0x20000001
+PaletteBase = 0x0400007E
+Icon = 0x06000FF1
+
+[weenie.attribute]
+Strength = { init_level = 240 }
+Endurance = { init_level = 200 }
+Quickness = { init_level = 250 }
+Coordination = { init_level = 200 }
+Focus = { init_level = 290 }
+Self = { init_level = 290 }
+
+[weenie.vital]
+MaxHealth = { init_level = 196, current_level = 296 }
+MaxStamina = { init_level = 196, current_level = 396 }
+MaxMana = { init_level = 196, current_level = 486 }
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 2588
+palette = 2
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 2597
+palette = 2
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 38463
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 38464
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 38465
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 38466
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 38467
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 38468
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 38469
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 38470
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 38471
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "InqYesNo"
+extent = 1.0
+message = "TacticalArena"
+test_string = "Would you like to go to the Tactical Defense arena?"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "TacticalArena"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Good luck to you in there, it can get pretty hectic."
+
+[[weenie.emote.action]]
+type = "CastSpellInstant"
+order = 1
+extent = 1.0
+spell_id = 4950
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "TacticalArena"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Let me know if you change your mind."

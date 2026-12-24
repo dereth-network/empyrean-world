@@ -1,0 +1,63 @@
+[[weenie]]
+class = 34267
+class_name = "ace34267-mysticalmug"
+type = "Hooker"
+last_modified = "2021-11-01 00:00:00"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/Remembering_the_Past)" }
+
+[weenie.int]
+ItemType = 128
+EncumbranceVal = 800
+ItemUseable = 32
+UiEffects = 1
+Value = 1000
+PhysicsState = 1044
+HookType = 9
+
+[weenie.bool]
+Inscribable = true
+
+[weenie.string]
+Name = "Mystical Mug"
+LongDesc = "A huge mug of eternally frothy stout honoring the owner as having beaten Ulgrim in a Drinking Contest."
+
+[weenie.did]
+Setup = 0x02001642
+SoundTable = 0x20000014
+Icon = 0x0600657D
+PhysicsEffectTable = 0x3400002B
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "MysticalMugFlag"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "MysticalMugFlag"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "An extra sense of stability infuses your being."
+
+[[weenie.emote.action]]
+type = "CastSpellInstant"
+order = 1
+extent = 1.0
+spell_id = 4025
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "MysticalMugFlag"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You are unable to use this mug."

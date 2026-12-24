@@ -1,0 +1,43 @@
+[[weenie]]
+class = 45869
+class_name = "ace45869-door"
+type = "Door"
+last_modified = "2021-11-01 00:00:00"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "inferred: its rooms are of this month (https://wiki.dereth.network/wiki/Virindi_Rescue)" }
+
+[weenie.int]
+ItemType = 128
+ItemUseable = 1
+Value = 0
+PhysicsState = 24
+HearLocalSignals = 1
+HearLocalSignalsRadius = 50
+
+[weenie.bool]
+Stuck = true
+Open = false
+DefaultOpen = false
+
+[weenie.float]
+ResetInterval = 180.0
+UseRadius = 2.0
+
+[weenie.string]
+Name = "Door"
+Use = "This door cannot be activated from here."
+
+[weenie.did]
+Setup = 0x0200024F
+MotionTable = 0x09000016
+SoundTable = 0x20000022
+Icon = 0x06001317
+PhysicsEffectTable = 0x3400002B
+
+[[weenie.emote]]
+category = "ReceiveLocalSignal"
+probability = 1.0
+quest = "OpenDoor2"
+
+[[weenie.emote.action]]
+type = "OpenMe"
+extent = 1.0

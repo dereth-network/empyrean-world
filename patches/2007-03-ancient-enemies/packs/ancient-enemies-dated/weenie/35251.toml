@@ -1,0 +1,73 @@
+[[weenie]]
+class = 35251
+class_name = "ace35251-exhumedbonespiles"
+type = "Creature"
+last_modified = "2022-12-04 19:04:52"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "by id: class id between classes named in 2007-03-ancient-enemies" }
+
+[weenie.int]
+ItemType = 16
+EncumbranceVal = 150
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 1
+CombatMode = 1
+Tolerance = 1
+PhysicsState = 1032
+ShowableOnRadar = 1
+
+[weenie.bool]
+Stuck = true
+IgnoreCollisions = false
+ReportCollisions = true
+Ethereal = false
+GravityStatus = true
+Attackable = true
+AiImmobile = true
+DontTurnOrMoveWhenGiving = true
+NpcLooksLikeObject = true
+NonProjectileMagicImmune = true
+NeverAttack = true
+
+[weenie.float]
+DefaultScale = 0.95
+
+[weenie.string]
+Name = "Exhumed Bones Piles"
+ShortDesc = "A pile of blackened and corrupted bones."
+
+[weenie.did]
+Setup = 0x020016CE
+MotionTable = 0x0900019B
+SoundTable = 0x2000001E
+Icon = 0x060016C4
+PhysicsEffectTable = 0x34000025
+
+[weenie.attribute]
+Strength = { init_level = 400 }
+Endurance = { init_level = 500 }
+Quickness = { init_level = 500 }
+Coordination = { init_level = 350 }
+Focus = { init_level = 490 }
+Self = { init_level = 490 }
+
+[weenie.vital]
+MaxHealth = { current_level = 250 }
+MaxStamina = { init_level = 5000, current_level = 5500 }
+MaxMana = { init_level = 5000, current_level = 5490 }
+
+[weenie.skill]
+MeleeDefense = { sac = 3, init_level = 385 }
+MissileDefense = { sac = 3, init_level = 365 }
+MagicDefense = { sac = 3, init_level = 225 }
+
+[weenie.body_part]
+Head = { d_type = 32, d_val = 150, d_var = 0.5, base_armor = 300, armor_vs_slash = 300, armor_vs_pierce = 300, armor_vs_bludgeon = 300, armor_vs_cold = 300, armor_vs_fire = 300, armor_vs_acid = 300, armor_vs_electric = 300, bh = 1, hlf = 0.2, mlf = 0.2, llf = 0.2, hrf = 0.2, mrf = 0.2, lrf = 0.2, hlb = 0.2, mlb = 0.2, llb = 0.2, hrb = 0.2, mrb = 0.2, lrb = 0.2 }
+Torso = { d_type = 32, base_armor = 300, armor_vs_slash = 300, armor_vs_pierce = 300, armor_vs_bludgeon = 300, armor_vs_cold = 300, armor_vs_fire = 300, armor_vs_acid = 300, armor_vs_electric = 300, bh = 2, hlf = 0.4, mlf = 0.4, llf = 0.4, hrf = 0.4, mrf = 0.4, lrf = 0.4, hlb = 0.4, mlb = 0.4, llb = 0.4, hrb = 0.4, mrb = 0.4, lrb = 0.4 }
+Tail = { d_type = 32, d_val = 150, d_var = 0.75, base_armor = 300, armor_vs_slash = 300, armor_vs_pierce = 300, armor_vs_bludgeon = 300, armor_vs_cold = 300, armor_vs_fire = 300, armor_vs_acid = 300, armor_vs_electric = 300, bh = 2, hlf = 0.2, mlf = 0.2, llf = 0.2, hrf = 0.2, mrf = 0.2, lrf = 0.2, hlb = 0.2, mlb = 0.2, llb = 0.2, hrb = 0.2, mrb = 0.2, lrb = 0.2 }
+Wings = { d_type = 32, base_armor = 300, armor_vs_slash = 300, armor_vs_pierce = 300, armor_vs_bludgeon = 300, armor_vs_cold = 300, armor_vs_fire = 300, armor_vs_acid = 300, armor_vs_electric = 300, bh = 2, hlf = 0.2, mlf = 0.2, llf = 0.2, hrf = 0.2, mrf = 0.2, lrf = 0.2, hlb = 0.2, mlb = 0.2, llb = 0.2, hrb = 0.2, mrb = 0.2, lrb = 0.2 }
+
+[[weenie.create_list]]
+destination_type = 9
+weenie_class_id = 35107
+shade = 1.0

@@ -1,0 +1,52 @@
+[[weenie]]
+class = 32989
+class_name = "ace32989-ringofthesummoningadepts"
+type = "Generic"
+last_modified = "2021-11-01 00:00:00"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/Shining_Runes_and_Shadowed_Hands)" }
+
+[weenie.int]
+ItemType = 8
+EncumbranceVal = 50
+ValidLocations = 786432
+ItemUseable = 1
+Value = 0
+Bonded = 1
+PhysicsState = 1044
+Attuned = 1
+
+[weenie.bool]
+Inscribable = true
+DestroyOnSell = true
+
+[weenie.float]
+DefaultScale = 0.5
+
+[weenie.string]
+Name = "Ring of the Summoning Adepts"
+LongDesc = "This ring belonged to a Summoning Adept in the service of Count Dardante.  It served to grant them access to Dardante's Summoning Chamber."
+Quest = "RingoftheSummoningAdepts_Pickup"
+
+[weenie.did]
+Setup = 0x02000102
+SoundTable = 0x20000014
+Icon = 0x060063DB
+PhysicsEffectTable = 0x3400002B
+
+[[weenie.emote]]
+category = "Wield"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "StampQuest"
+extent = 1.0
+message = "SummoningAdepts_Flag"
+
+[[weenie.emote]]
+category = "UnWield"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+extent = 1.0
+message = "SummoningAdepts_Flag"

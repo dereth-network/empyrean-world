@@ -1,0 +1,196 @@
+[[weenie]]
+class = 48921
+class_name = "ace48921-lieutenantkarul"
+type = "Creature"
+last_modified = "2022-08-22 03:09:27"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/Balance_of_Power)" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 31
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+Level = 275
+PhysicsState = 6292504
+RadarBlipColor = 8
+Gender = 1
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+HeritageGroup = 6
+
+[weenie.bool]
+Stuck = true
+Attackable = false
+DontTurnOrMoveWhenGiving = true
+
+[weenie.float]
+DefaultScale = 1.3
+UseRadius = 3.0
+
+[weenie.string]
+Name = "Lieutenant Karul"
+Template = "Royal Soldier"
+
+[weenie.did]
+Setup = 0x02001B31
+MotionTable = 0x09000216
+SoundTable = 0x200000D3
+PaletteBase = 0x0400007E
+Icon = 0x06002B2E
+EyesTexture = 0x050016D7
+NoseTexture = 0x050016D7
+MouthTexture = 0x050016D7
+HairPalette = 0x04001F50
+EyesPalette = 0x04001F73
+SkinPalette = 0x04001F61
+PhysicsEffectTable = 0x340000CA
+
+[weenie.attribute]
+Strength = { init_level = 290 }
+Endurance = { init_level = 200 }
+Quickness = { init_level = 290 }
+Coordination = { init_level = 290 }
+Focus = { init_level = 260 }
+Self = { init_level = 200 }
+
+[weenie.vital]
+MaxHealth = { init_level = 196, current_level = 296 }
+MaxStamina = { init_level = 196, current_level = 396 }
+MaxMana = { init_level = 196, current_level = 396 }
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000014
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "DeconstructionCompleted_0213"
+
+[[weenie.emote]]
+category = "Generation"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000014
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "DeconstructionCompleted_0213"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You must wait %tqt to complete this quest again."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "DeconstructionCompleted_0213"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+extent = 1.0
+message = "DeconstructionCompleted_0213"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 1
+extent = 1.0
+message = "DeconstructionStarted_0213"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "Surely Lieutenant Roothe sent you. I suppose I deserve the berating he will rightfully give me for not listening to his wise words."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+extent = 1.0
+message = "Your assistance is greatly appreciated, my friend. Having such brave adventurers battling her forces, Hoshino Kei is sure to fall."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 4
+extent = 1.0
+message = "I must swallow my pride and return to the camp. I need to gather my senses...and my pieces. I will embark shortly."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 5
+extent = 1.0
+message = "You have earned these rewards."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 6
+extent = 1.0
+destination_type = 0
+weenie_class_id = 48747
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "AwardNoShareXP"
+order = 7
+extent = 1.0
+amount_64 = 150000000
+hero_xp_64 = 0
+
+[[weenie.emote.action]]
+type = "AwardLuminance"
+order = 8
+extent = 1.0
+amount_64 = 20000
+
+[[weenie.emote.action]]
+type = "Give"
+order = 9
+extent = 1.0
+destination_type = 0
+weenie_class_id = 20630
+stack_size = 10
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "InqQuestBitsOn"
+order = 10
+extent = 1.0
+message = "LegendaryQuestsB"
+amount = 16384
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "LegendaryQuestsB"
+
+[[weenie.emote.action]]
+type = "SetQuestBitsOn"
+extent = 1.0
+message = "LegendaryQuestsB"
+amount = 16384
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 1
+extent = 1.0
+message = "LegendaryQuestCounter_0913"

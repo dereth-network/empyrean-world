@@ -1,0 +1,207 @@
+[[weenie]]
+class = 53217
+class_name = "ace53217-corruptedambercrystal"
+type = "Creature"
+last_modified = "2022-08-22 03:09:27"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: by its own page (https://wiki.dereth.network/wiki/Corrupted_Amber_Crystal)" }
+
+[weenie.int]
+ItemType = 16
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+PhysicsState = 6294556
+RadarBlipColor = 8
+ShowableOnRadar = 1
+Lifespan = 3600
+
+[weenie.bool]
+Stuck = true
+Attackable = false
+AiImmobile = true
+DontTurnOrMoveWhenGiving = true
+NpcLooksLikeObject = true
+
+[weenie.float]
+DefaultScale = 2.5
+UseRadius = 3.0
+
+[weenie.string]
+Name = "Corrupted Amber Crystal"
+LongDesc = "Fallen shards of corrupted amber imbedded in the ground. You will need to infuse the shards with Viridian Essences to harvest the corrupted amber within."
+
+[weenie.did]
+Setup = 0x02000EB9
+MotionTable = 0x090000CB
+SoundTable = 0x2000008C
+Icon = 0x060029A3
+PhysicsEffectTable = 0x3400002A
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+extent = 1.0
+message = "PlayerKillerStatus_4-4"
+min = 4
+max = 4
+stat = 134
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "PlayerKillerStatus_4-4"
+
+[[weenie.emote.action]]
+type = "InqOwnsItems"
+extent = 1.0
+message = "OwnsItem-52970"
+destination_type = 0
+weenie_class_id = 52970
+stack_size = 5
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "OwnsItem-52970"
+
+[[weenie.emote.action]]
+type = "TakeItems"
+extent = 1.0
+destination_type = 0
+weenie_class_id = 52970
+stack_size = 5
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 1
+extent = 1.0
+message = "chooseReward"
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "OwnsItem-52970"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You need more Viridian Essences to harvest amber from the crystal."
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "PlayerKillerStatus_4-4"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "The corrupted amber crystal burns when you touch it."
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.1
+quest = "chooseReward"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+destination_type = 0
+weenie_class_id = 52969
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "DeleteSelf"
+order = 1
+extent = 1.0
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.3
+quest = "chooseReward"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+destination_type = 0
+weenie_class_id = 52969
+stack_size = 2
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "DeleteSelf"
+order = 1
+extent = 1.0
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.6
+quest = "chooseReward"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+destination_type = 0
+weenie_class_id = 52969
+stack_size = 3
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "DeleteSelf"
+order = 1
+extent = 1.0
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.9
+quest = "chooseReward"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+destination_type = 0
+weenie_class_id = 52969
+stack_size = 4
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "DeleteSelf"
+order = 1
+extent = 1.0
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "chooseReward"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+destination_type = 0
+weenie_class_id = 52969
+stack_size = 5
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "DeleteSelf"
+order = 1
+extent = 1.0

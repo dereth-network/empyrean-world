@@ -1,0 +1,227 @@
+[[weenie]]
+class = 72262
+class_name = "ace72262-jester"
+type = "Creature"
+last_modified = "2022-12-04 19:04:52"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "inferred: its dungeon opens this month by its page (https://wiki.dereth.network/wiki/Jester%27s_Prison)" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 51
+PaletteTemplate = 11
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+Level = 999
+ResistItemAppraisal = 9999
+PhysicsState = 6292504
+RadarBlipColor = 8
+ShowableOnRadar = 4
+PlayerKillerStatus = 2
+
+[weenie.bool]
+Stuck = true
+Attackable = false
+
+[weenie.float]
+DefaultScale = 1.3
+UseRadius = 3.0
+
+[weenie.string]
+Name = "Jester"
+
+[weenie.did]
+Setup = 0x020017D6
+MotionTable = 0x090001E6
+SoundTable = 0x200000CD
+PaletteBase = 0x0400007E
+ClothingBase = 0x10000729
+Icon = 0x06003447
+PhysicsEffectTable = 0x340000AB
+
+[weenie.attribute]
+Strength = { init_level = 250 }
+Endurance = { init_level = 400 }
+Quickness = { init_level = 300 }
+Coordination = { init_level = 330 }
+Focus = { init_level = 370 }
+Self = { init_level = 450 }
+
+[weenie.vital]
+MaxHealth = { init_level = 200050, current_level = 200250 }
+MaxStamina = { init_level = 4600, current_level = 5000 }
+MaxMana = { init_level = 4550, current_level = 5000 }
+
+[weenie.skill]
+MeleeDefense = { sac = 3, init_level = 390, last_used_time = 1456.42746068635 }
+MissileDefense = { sac = 3, init_level = 490, last_used_time = 1456.42746068635 }
+UnarmedCombat = { sac = 3, init_level = 370, last_used_time = 1456.42746068635 }
+MagicDefense = { sac = 3, init_level = 260, last_used_time = 1456.42746068635 }
+Deception = { sac = 3, init_level = 999, last_used_time = 1456.42746068635 }
+Run = { sac = 3, init_level = 40, last_used_time = 1456.42746068635 }
+LifeMagic = { sac = 3, init_level = 200, last_used_time = 1456.42746068635 }
+WarMagic = { sac = 3, init_level = 200, last_used_time = 1456.42746068635 }
+
+[weenie.body_part]
+Head = { d_type = 4, d_val = 80, d_var = 0.3, base_armor = 260, armor_vs_slash = 260, armor_vs_pierce = 260, armor_vs_bludgeon = 260, armor_vs_cold = 260, armor_vs_fire = 260, armor_vs_acid = 260, armor_vs_electric = 260, bh = 1, hlf = 0.2, mlf = 0.2, llf = 0.2, hrf = 0.2, mrf = 0.2, lrf = 0.2, hlb = 0.2, mlb = 0.2, llb = 0.2, hrb = 0.2, mrb = 0.2, lrb = 0.2 }
+Abdomen = { d_type = 4, base_armor = 260, armor_vs_slash = 260, armor_vs_pierce = 260, armor_vs_bludgeon = 260, armor_vs_cold = 260, armor_vs_fire = 260, armor_vs_acid = 260, armor_vs_electric = 260, bh = 3, hlf = 0.2, mlf = 0.2, llf = 0.2, hrf = 0.2, mrf = 0.2, lrf = 0.2, hlb = 0.2, mlb = 0.2, llb = 0.2, hrb = 0.2, mrb = 0.2, lrb = 0.2 }
+UpperLeg = { d_type = 4, base_armor = 260, armor_vs_slash = 260, armor_vs_pierce = 260, armor_vs_bludgeon = 260, armor_vs_cold = 260, armor_vs_fire = 260, armor_vs_acid = 260, armor_vs_electric = 260, bh = 3, hlf = 0.2, mlf = 0.2, llf = 0.2, hrf = 0.2, mrf = 0.2, lrf = 0.2, hlb = 0.2, mlb = 0.2, llb = 0.2, hrb = 0.2, mrb = 0.2, lrb = 0.2 }
+Torso = { d_type = 4, base_armor = 260, armor_vs_slash = 260, armor_vs_pierce = 260, armor_vs_bludgeon = 260, armor_vs_cold = 260, armor_vs_fire = 260, armor_vs_acid = 260, armor_vs_electric = 260, bh = 2, hlf = 0.4, mlf = 0.4, llf = 0.4, hrf = 0.4, mrf = 0.4, lrf = 0.4, hlb = 0.4, mlb = 0.4, llb = 0.4, hrb = 0.4, mrb = 0.4, lrb = 0.4 }
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 1.0
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "InqMyQuest"
+extent = 1.0
+message = "GYColoRewardGiverInProgress@Countdown"
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 1
+extent = 1.0
+message = "JesterPart1Wait"
+
+[[weenie.emote]]
+category = "Generation"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "StampMyQuest"
+extent = 1.0
+message = "GYColoRewardGiverInProgress"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "JesterPart1Wait"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "Boot"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "FreedJester"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "Boot"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "GYColoRewardGiverInProgress@Countdown"
+
+[[weenie.emote.action]]
+type = "DeleteSelf"
+extent = 1.0
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "JesterPart1Wait"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "FreedJester"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "FreedJester"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+extent = 1.0
+message = "FreedJester"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 1
+extent = 1.0
+message = "JesterReachedCell"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "Thanks friend! You really did me a favor. Hmmm, what could I do for you. Hey did you ever wonder what it would be like to have six arms? Tentacles? Feelers?"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+extent = 1.0
+message = "Eh, too much trouble. Here take this Pal."
+
+[[weenie.emote.action]]
+type = "TeachSpell"
+order = 4
+extent = 1.0
+spell_id = 4265
+
+[[weenie.emote.action]]
+type = "Give"
+order = 5
+extent = 1.0
+destination_type = 0
+weenie_class_id = 37126
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "Boot"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+extent = 1.0
+message = "JesterReachedCell"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+extent = 1.0
+message = "The Jester waggles his finger in your face."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "Naughty naughty! You tried to trick your old pal the Jester! I already gave you a present! You need to learn a lesson little one."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 3
+extent = 1.0
+message = "Jester tells you, \"This will hurt you more than it hurts me.\""
+
+[[weenie.emote.action]]
+type = "AddCharacterTitle"
+order = 4
+extent = 1.0
+amount = 577
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 5
+extent = 1.0
+message = "The Jester halls back and punches you in the head leaving the title, \"Jester's Fool\", stamped there."

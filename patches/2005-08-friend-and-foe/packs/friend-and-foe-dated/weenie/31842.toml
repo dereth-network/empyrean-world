@@ -1,0 +1,118 @@
+[[weenie]]
+class = 31842
+class_name = "ace31842-hinkel"
+type = "Creature"
+last_modified = "2021-11-01 00:00:00"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/Friend_and_Foe)" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 31
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+Level = 10
+PhysicsState = 6292504
+RadarBlipColor = 8
+Gender = 1
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+HeritageGroup = 1
+
+[weenie.bool]
+Stuck = true
+IgnoreCollisions = true
+ReportCollisions = true
+GravityStatus = true
+Attackable = false
+ReportCollisionsAsEnvironment = true
+AllowEdgeSlide = true
+
+[weenie.float]
+UseRadius = 3.0
+
+[weenie.string]
+Name = "Hinkel"
+Template = "Prisoner"
+
+[weenie.did]
+Setup = 0x02000001
+MotionTable = 0x09000001
+SoundTable = 0x20000001
+PaletteBase = 0x0400007E
+Icon = 0x06001036
+EyesTexture = 0x0500114F
+NoseTexture = 0x0500117E
+MouthTexture = 0x050011CE
+EyesPalette = 0x040004B1
+SkinPalette = 0x040002BA
+
+[weenie.attribute]
+Strength = { init_level = 60 }
+Endurance = { init_level = 70 }
+Quickness = { init_level = 80 }
+Coordination = { init_level = 50 }
+Focus = { init_level = 120 }
+Self = { init_level = 130 }
+
+[weenie.vital]
+MaxHealth = { init_level = 10, current_level = 45 }
+MaxStamina = { init_level = 10, current_level = 80 }
+MaxMana = { init_level = 10, current_level = 140 }
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 2587
+stack_size = 1
+palette = 4
+shade = 0.6364
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 2597
+stack_size = 1
+palette = 9
+shade = 0.0179
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 133
+stack_size = 1
+palette = 9
+shade = 0.1667
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.5
+extent = 1.0
+message = "You didn't hear this from me, but Gronk isn't running this operation. I wish I could tell you who it is, but it definitely isn't Gronk."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 1.5
+extent = 1.0
+message = "An auroch has more smarts than that one."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 3
+delay = 1.5
+extent = 1.0
+message = "Hinkel looks around."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 4
+delay = 1.5
+extent = 1.0
+message = "And you didn't hear that from me neither."

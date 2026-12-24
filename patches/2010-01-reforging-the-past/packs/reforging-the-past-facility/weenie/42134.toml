@@ -1,0 +1,204 @@
+[[weenie]]
+class = 42134
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "Facility Hub or equipment used by its wardens. https://asheron.info/wiki/index.php/Facility_Hub" }
+class_name = "ace42134-steward"
+type = "Creature"
+
+[weenie.int]
+ItemType = 16
+CreatureType = 31
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+Level = 150
+PhysicsState = 6292504
+RadarBlipColor = 8
+Gender = 1
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+HeritageGroup = 4
+
+[weenie.bool]
+Stuck = true
+IgnoreCollisions = true
+ReportCollisions = true
+GravityStatus = true
+Attackable = false
+ReportCollisionsAsEnvironment = true
+AllowEdgeSlide = true
+
+[weenie.float]
+UseRadius = 3.0
+
+[weenie.string]
+Name = "Steward"
+Template = "Facility Steward"
+
+[weenie.did]
+Setup = 0x02000001
+MotionTable = 0x09000001
+SoundTable = 0x20000001
+PaletteBase = 0x0400007E
+Icon = 0x06001036
+
+[weenie.attribute]
+Strength = { init_level = 180 }
+Endurance = { init_level = 190 }
+Quickness = { init_level = 170 }
+Coordination = { init_level = 170 }
+Focus = { init_level = 150 }
+Self = { init_level = 160 }
+
+[weenie.vital]
+MaxHealth = { init_level = 80, current_level = 175 }
+MaxStamina = { init_level = 110, current_level = 300 }
+MaxMana = { init_level = 40, current_level = 200 }
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 28628
+stack_size = 1
+palette = 20
+shade = 0.909
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 28625
+stack_size = 1
+palette = 20
+shade = 0.909
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 28623
+stack_size = 1
+palette = 20
+shade = 0.909
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 28630
+stack_size = 1
+palette = 20
+shade = 0.909
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 28627
+stack_size = 1
+palette = 20
+shade = 0.909
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 28633
+stack_size = 1
+palette = 20
+shade = 0.909
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 28621
+stack_size = 1
+palette = 20
+shade = 0.909
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 28632
+stack_size = 1
+palette = 20
+shade = 0.909
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 28618
+stack_size = 1
+palette = 20
+shade = 0.909
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.085
+style = 2147483709
+substyle = 1090519043
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 268435537
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.1
+style = 2147483709
+substyle = 1090519043
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 268435538
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.15
+style = 2147483709
+substyle = 1090519043
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 268435539
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.2
+style = 2147483709
+substyle = 1090519043
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 268435540
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Welcome. We're an indepedant group organized to ensure that adventurers are as capable as possible. We are currently working on improving our connections with the Exploration Society, you did get the orb that brought you here from them."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 1.5
+extent = 1.0
+message = "We've searched out a variety of tests for worthy adventurers and erected a portal network as a support structure."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+delay = 1.5
+extent = 1.0
+message = "Talk to our wardens, they'll grant access to the portals and tell you what we need done."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 4
+delay = 1.5
+extent = 1.0
+message = "If you return to us with proof of your deeds we'll see to it that you're rewarded with practical knowledge that will serve you well in future adventures."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 5
+delay = 1.5
+extent = 1.0
+message = "To my left are the easier tasks, to my right are the harder tasks. If you go straight you'll find access to other tasks for which we won't be able to reward you but are worth the effort."

@@ -1,0 +1,76 @@
+[[weenie]]
+class = 34959
+class_name = "ace34959-burunshamanofkorgursha"
+type = "Creature"
+last_modified = "2021-11-01 00:00:00"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/Rekindling_the_Light)" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 75
+PaletteTemplate = 70
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+Level = 73
+PhysicsState = 6292504
+RadarBlipColor = 8
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+
+[weenie.bool]
+Stuck = true
+Attackable = false
+
+[weenie.float]
+UseRadius = 1.0
+
+[weenie.string]
+Name = "Burun Shaman of Kor-Gursha"
+
+[weenie.did]
+Setup = 0x020010DB
+MotionTable = 0x09000148
+SoundTable = 0x200000AB
+PaletteBase = 0x040017A7
+ClothingBase = 0x10000535
+Icon = 0x060030B1
+
+[weenie.attribute]
+Strength = { init_level = 210 }
+Endurance = { init_level = 330 }
+Quickness = { init_level = 350 }
+Coordination = { init_level = 220 }
+Focus = { init_level = 140 }
+Self = { init_level = 150 }
+
+[weenie.vital]
+MaxHealth = { init_level = 150, current_level = 315 }
+MaxStamina = { init_level = 200, current_level = 530 }
+MaxMana = { init_level = 100, current_level = 250 }
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Say"
+order = 1
+extent = 25.0
+message = "Thank you for freeing me. I have been a captive here for too long, but now I can return to guiding the Burun. Good luck in the future, friend. Scout Leader Tmauruk will want to speak with you when you return to Kor-Gursha."
+
+[[weenie.emote.action]]
+type = "LocalSignal"
+order = 2
+extent = 1.0
+message = "PlayerFreed"
+
+[[weenie.emote.action]]
+type = "DeleteSelf"
+order = 3
+delay = 5.0
+extent = 1.0

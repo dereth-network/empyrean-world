@@ -1,0 +1,50 @@
+[[weenie]]
+class = 36691
+class_name = "ace36691-altar"
+type = "Creature"
+last_modified = "2024-07-15 02:34:18"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "by id: class id between classes named in 2007-11-children-of-the-prodigal-lord" }
+
+[weenie.int]
+ItemType = 16
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+PhysicsState = 6292504
+RadarBlipColor = 3
+
+[weenie.bool]
+Stuck = true
+Attackable = false
+AiImmobile = true
+DontTurnOrMoveWhenGiving = true
+NpcLooksLikeObject = true
+
+[weenie.float]
+UseRadius = 2.0
+
+[weenie.string]
+Name = "Altar"
+
+[weenie.did]
+Setup = 0x02001762
+MotionTable = 0x090000CB
+SoundTable = 0x20000084
+Icon = 0x0600134F
+
+[weenie.iid]
+ActivationTarget = 0x7009F06B
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You notice some deep gouges in the stone. Virindi implements are scattered about matted with blood and white fur."
+
+[[weenie.emote.action]]
+type = "Activate"
+order = 1
+extent = 1.0

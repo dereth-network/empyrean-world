@@ -1,0 +1,403 @@
+[[weenie]]
+class = 35344
+class_name = "ace35344-guardwinterborn"
+type = "Creature"
+last_modified = "2022-12-04 19:04:52"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/Strange_Sightings)" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 31
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+Level = 120
+PhysicsState = 6292504
+RadarBlipColor = 8
+Gender = 1
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+HeritageGroup = 1
+DamageRating = 5
+
+[weenie.bool]
+Stuck = true
+AllowGive = true
+Attackable = false
+
+[weenie.float]
+HeartbeatInterval = 5.0
+HeartbeatTimestamp = 0.0
+HealthRate = 30.0
+StaminaRate = 25.0
+ManaRate = 1.0
+Shade = 0.5
+ArmorModVsSlash = 1.05
+ArmorModVsPierce = 1.0
+ArmorModVsBludgeon = 1.05
+ArmorModVsCold = 0.95
+ArmorModVsFire = 1.05
+ArmorModVsAcid = 0.75
+ArmorModVsElectric = 1.0
+VisualAwarenessRange = 115.0
+PowerupTime = 1.0
+ChargeSpeed = 1.0
+UseRadius = 3.0
+ResistSlash = 0.75
+ResistPierce = 0.75
+ResistBludgeon = 0.75
+ResistFire = 0.8
+ResistCold = 0.65
+ResistAcid = 0.9
+ResistElectric = 0.35
+ResistHealthBoost = 1.0
+ResistStaminaDrain = 1.0
+ResistStaminaBoost = 1.0
+ResistManaDrain = 1.0
+ResistManaBoost = 1.0
+ObviousRadarRange = 10.0
+ResistHealthDrain = 1.0
+
+[weenie.string]
+Name = "Guard Winterborn"
+Template = "Guard"
+
+[weenie.did]
+Setup = 0x02000001
+MotionTable = 0x09000001
+SoundTable = 0x20000001
+PaletteBase = 0x0400007E
+Icon = 0x06001036
+
+[weenie.attribute]
+Strength = { init_level = 160 }
+Endurance = { init_level = 180 }
+Quickness = { init_level = 90 }
+Coordination = { init_level = 100 }
+Focus = { init_level = 220 }
+Self = { init_level = 240 }
+
+[weenie.vital]
+MaxHealth = { init_level = 125, current_level = 215 }
+MaxStamina = { init_level = 110, current_level = 290 }
+MaxMana = { init_level = 105, current_level = 345 }
+
+[weenie.skill]
+MeleeDefense = { sac = 3, init_level = 215 }
+MissileDefense = { sac = 3, init_level = 320 }
+UnarmedCombat = { sac = 3, init_level = 100 }
+ArcaneLore = { sac = 2, init_level = 200 }
+MagicDefense = { sac = 3, init_level = 157 }
+Deception = { sac = 2, init_level = 100 }
+Jump = { sac = 2, init_level = 10 }
+Run = { sac = 2, init_level = 10 }
+CreatureEnchantment = { sac = 3, init_level = 110 }
+LifeMagic = { sac = 3, init_level = 110 }
+WarMagic = { sac = 3, init_level = 110 }
+
+[weenie.body_part]
+Head = { d_type = 4, base_armor = 150, armor_vs_slash = 158, armor_vs_pierce = 150, armor_vs_bludgeon = 158, armor_vs_cold = 143, armor_vs_fire = 158, armor_vs_acid = 113, armor_vs_electric = 150, bh = 1, hlf = 0.33, hrf = 0.33, hlb = 0.33, hrb = 0.33 }
+Chest = { d_type = 4, base_armor = 150, armor_vs_slash = 158, armor_vs_pierce = 150, armor_vs_bludgeon = 158, armor_vs_cold = 143, armor_vs_fire = 158, armor_vs_acid = 113, armor_vs_electric = 150, bh = 2, hlf = 0.44, mlf = 0.17, hrf = 0.44, mrf = 0.17, hlb = 0.44, mlb = 0.17, hrb = 0.44, mrb = 0.17 }
+Abdomen = { d_type = 4, base_armor = 150, armor_vs_slash = 158, armor_vs_pierce = 150, armor_vs_bludgeon = 158, armor_vs_cold = 143, armor_vs_fire = 158, armor_vs_acid = 113, armor_vs_electric = 150, bh = 3, mlf = 0.17, mrf = 0.17, mlb = 0.17, mrb = 0.17 }
+UpperArm = { d_type = 4, base_armor = 150, armor_vs_slash = 158, armor_vs_pierce = 150, armor_vs_bludgeon = 158, armor_vs_cold = 143, armor_vs_fire = 158, armor_vs_acid = 113, armor_vs_electric = 150, bh = 1, hlf = 0.23, mlf = 0.03, hrf = 0.23, mrf = 0.03, hlb = 0.23, mlb = 0.03, hrb = 0.23, mrb = 0.03 }
+LowerArm = { d_type = 4, base_armor = 150, armor_vs_slash = 158, armor_vs_pierce = 150, armor_vs_bludgeon = 158, armor_vs_cold = 143, armor_vs_fire = 158, armor_vs_acid = 113, armor_vs_electric = 150, bh = 2, mlf = 0.3, mrf = 0.3, mlb = 0.3, mrb = 0.3 }
+Hand = { d_type = 4, d_val = 65, d_var = 0.75, base_armor = 150, armor_vs_slash = 158, armor_vs_pierce = 150, armor_vs_bludgeon = 158, armor_vs_cold = 143, armor_vs_fire = 158, armor_vs_acid = 113, armor_vs_electric = 150, bh = 2, mlf = 0.2, mrf = 0.2, mlb = 0.2, mrb = 0.2 }
+UpperLeg = { d_type = 4, base_armor = 150, armor_vs_slash = 158, armor_vs_pierce = 150, armor_vs_bludgeon = 158, armor_vs_cold = 143, armor_vs_fire = 158, armor_vs_acid = 113, armor_vs_electric = 150, bh = 3, mlf = 0.13, llf = 0.18, mrf = 0.13, lrf = 0.18, mlb = 0.13, llb = 0.18, mrb = 0.13, lrb = 0.18 }
+LowerLeg = { d_type = 4, base_armor = 150, armor_vs_slash = 158, armor_vs_pierce = 150, armor_vs_bludgeon = 158, armor_vs_cold = 143, armor_vs_fire = 158, armor_vs_acid = 113, armor_vs_electric = 150, bh = 3, llf = 0.6, lrf = 0.6, llb = 0.6, lrb = 0.6 }
+Foot = { d_type = 4, d_val = 65, d_var = 0.75, base_armor = 150, armor_vs_slash = 158, armor_vs_pierce = 150, armor_vs_bludgeon = 158, armor_vs_cold = 143, armor_vs_fire = 158, armor_vs_acid = 113, armor_vs_electric = 150, bh = 3, llf = 0.22, lrf = 0.22, llb = 0.22, lrb = 0.22 }
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 10870
+palette = 17
+shade = 0.7
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 118
+palette = 14
+shade = 1.0
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 20153
+stack_size = 1
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.085
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000051
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.1
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000052
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.15
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000053
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.2
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000054
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 87338
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Another Dagger Shard? Wonderful."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "Guard Winterborn murmurs something while passing a hand over the shard."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+delay = 1.0
+extent = 1.0
+message = "I wonder who replaces this thing for him. From what I've heard, he doesn't sound capable of making such a thing... Thank you. I'll pass this information along to my superiors. Whatever this creature is, he's obviously not an accident, and that troubles me."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 4
+delay = 1.0
+extent = 1.0
+message = "As for this shard..."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 5
+delay = 1.0
+extent = 1.0
+message = "Guard Winterborn pulls out some salvaged metal, chants softly, and quickly fits the shard into a newly crafted hilt."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 6
+delay = 1.0
+extent = 1.0
+message = "Another Dagger from the shards of another. Here you go."
+
+[[weenie.emote.action]]
+type = "AwardLevelProportionalXP"
+order = 7
+extent = 1.0
+min_64 = 0
+max_64 = 16241572
+display = false
+percent = 0.05
+
+[[weenie.emote.action]]
+type = "AwardLuminance"
+order = 8
+extent = 1.0
+amount_64 = 12000
+
+[[weenie.emote.action]]
+type = "Give"
+order = 9
+extent = 1.0
+destination_type = 0
+weenie_class_id = 35345
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 10
+extent = 1.0
+message = "AerbaxsProdigalBanderling_Start"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 11
+extent = 1.0
+message = "HarraagsLairFlag"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 12
+extent = 1.0
+message = "AerbaxsProdigalBanderling_Wait"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 13
+extent = 1.0
+message = "GuardWinterbornFlag"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 14
+delay = 1.0
+extent = 1.0
+message = "If you have no need for the Dagger, give it back to me and I can send it along with the information you have brought me, for further study into this situation."
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 35345
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Very well, I will send this one along for further study. Here, accept this reward in its place."
+
+[[weenie.emote.action]]
+type = "AwardLevelProportionalXP"
+order = 2
+extent = 1.0
+min_64 = 0
+max_64 = 6496629
+display = false
+percent = 0.02
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+order = 1
+extent = 1.0
+message = "Level_120-999"
+min = 120
+max = 999
+stat = 25
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "AerbaxsProdigalBanderling_Wait"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You have already assisted me, please return later."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "AerbaxsProdigalBanderling_Start"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Were you able to locate the Banderlings at 60.2S, 81.9W?"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "AerbaxsProdigalBanderling_Wait"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "AerbaxsProdigalBanderling_Start"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "AerbaxsProdigalBanderling_Start"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Greetings Citizen. I wonder if I could request your aid with something."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "Recently, there have been reports of a strange, large Banderling-like creature in the area. Several of the local shopkeeps are rather concerned."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "There are a small group of amicable Banderlings I am acquainted with at 60.2S, 81.9W, who may know more of this situation. If you are willing, could you see if they know anything useful? Don't worry, he'll know I sent you."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+delay = 1.0
+extent = 1.0
+message = "Also, if you find anything unusual, please bring it to me, so I may add it to the body of information we have gathered on these sightings."
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 4
+extent = 1.0
+message = "AerbaxsProdigalBanderling_Start"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "Level_120-999"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "AerbaxsProdigalBanderling_Wait"
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "Level_120-999"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Greetings Citizen. I am here researching several strange sightings that have been reported in this area. Perhaps, when you are a bit more experienced, I may have a task for you."

@@ -1,0 +1,175 @@
+[[weenie]]
+class = 34036
+class_name = "ace34036-torgash"
+type = "Creature"
+last_modified = "2022-08-22 03:09:27"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/Dance_of_the_Dead)" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 81
+PaletteTemplate = 77
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+Level = 150
+Tolerance = 40
+PhysicsState = 6292504
+RadarBlipColor = 8
+Gender = 1
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+
+[weenie.bool]
+Stuck = true
+AllowGive = true
+IgnoreCollisions = true
+ReportCollisions = true
+GravityStatus = true
+Attackable = false
+ReportCollisionsAsEnvironment = true
+AllowEdgeSlide = true
+NeverAttack = true
+
+[weenie.float]
+DefaultScale = 1.15
+UseRadius = 3.0
+
+[weenie.string]
+Name = "Torgash"
+Template = "Hunter of Knights"
+
+[weenie.did]
+Setup = 0x02001240
+MotionTable = 0x09000007
+SoundTable = 0x200000BD
+PaletteBase = 0x040019B7
+ClothingBase = 0x100005D2
+Icon = 0x060036FD
+
+[weenie.attribute]
+Strength = { init_level = 10 }
+Endurance = { init_level = 10 }
+Quickness = { init_level = 10 }
+Coordination = { init_level = 10 }
+Focus = { init_level = 10 }
+Self = { init_level = 10 }
+
+[weenie.vital]
+MaxHealth = { current_level = 5 }
+MaxStamina = {}
+MaxMana = {}
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 87222
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+extent = 1.0
+message = "The Ruschk looks greatly pleased. He presses his right fist into his left hand and bows to you."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "The Ruschk then looks at you quizzically, seeming to wonder if you wished to hunt more Knights."
+
+[[weenie.emote.action]]
+type = "AwardXP"
+order = 3
+extent = 1.0
+amount_64 = 8700000
+hero_xp_64 = 0
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 4
+extent = 1.0
+message = "KillTaskTorgashsTasks_0301"
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+order = 1
+extent = 1.0
+message = "KillTaskTorgashsTasks_0301@1-29"
+min = 1
+max = 29
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "KillTaskTorgashsTasks_0301@1-29"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "The Ruschk sees you have been busy, he wonders why you have not completed the tasks he has asked for."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "KillTaskTorgashsTasks_0301@30"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "The Ruschk sees you have killed all the Viamontian Knights he has asked you to. Have you recieved the Vial of strange fluid 93.5N, 51.4W?"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "KillTaskTorgashsTasks_0301@1-29"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "KillTaskTorgashsTasks_0301@30"
+min = 30
+max = 2147483647
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "KillTaskTorgashsTasks_0301@30"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "A chill passes through your body, numbing you to the core. For a single moment, you feel like you're going to die from the sensation alone. The Ruschk opens his mouth; his speech comes out in but a whisper..."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "%tn"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "In your mind, the following information becomes apparent to you. The Ruchk standing before you wishes you to kill 30 of the Viamontian Knights in the valley below. Once this is complete, he wishes you to retrieve a vial from the westernmost Knight Encampment in the valley, near 93.5N, 51.4W. You get the impression that the vial is in a small building, toward the back of the encampment."
+
+[[weenie.emote.action]]
+type = "SetQuestCompletions"
+order = 3
+extent = 1.0
+message = "KillTaskTorgashsTasks_0301"
+amount = 0

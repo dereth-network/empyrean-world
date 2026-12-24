@@ -1,0 +1,99 @@
+[[weenie]]
+class = 38776
+class_name = "ace38776-rock"
+type = "Creature"
+last_modified = "2022-08-22 03:09:27"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "by id: class id between classes named in 2008-08-ancient-powers" }
+
+[weenie.int]
+ItemType = 16
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+PhysicsState = 6292504
+RadarBlipColor = 3
+
+[weenie.bool]
+Stuck = true
+Attackable = false
+AiImmobile = true
+DontTurnOrMoveWhenGiving = true
+NpcLooksLikeObject = true
+NpcInteractsSilently = true
+
+[weenie.float]
+DefaultScale = 1.2
+UseRadius = 3.0
+
+[weenie.string]
+Name = "Rock"
+
+[weenie.did]
+Setup = 0x02001024
+MotionTable = 0x09000141
+SoundTable = 0x2000008C
+Icon = 0x06002CEE
+PhysicsEffectTable = 0x3400002A
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "InqOwnsItems"
+extent = 1.0
+message = "OwnsItem-38615"
+destination_type = 0
+weenie_class_id = 38615
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TaskDISocietyRocksFound"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You take the small crystal that was given to you and slowly pass it over the stone. The crystal glows blue briefly, then stops. You feel nothing."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "TaskDISocietyRocksFound"
+
+[[weenie.emote.action]]
+type = "SetQuestBitsOn"
+extent = 1.0
+message = "TaskDISocietyRocksFound"
+amount = 2
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+extent = 1.0
+message = "You take the small crystal that was given to you and slowly pass it over the stone. The crystal glows blue briefly, then stops. You feel a warm sensation pass over your skin, followed by a chill. You think that the crystal might have done something to you, but you're not sure what."
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "OwnsItem-38615"
+
+[[weenie.emote.action]]
+type = "InqQuestBitsOn"
+extent = 1.0
+message = "TaskDISocietyRocksFound"
+amount = 2
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "OwnsItem-38615"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You reach out to touch the stone and decide its best not to."

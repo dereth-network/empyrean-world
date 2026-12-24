@@ -1,0 +1,183 @@
+[[weenie]]
+class = 31655
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: the experience of this patch, as its page tells. https://wiki.dereth.network/wiki/Polardillo_Kill_Task" }
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.085
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000051
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.1
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000052
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.15
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000053
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.2
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000054
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 2
+extent = 1.0
+message = "PolarDilloTask"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "PolarDilloTask"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Ah, friend, it is good to see you back again! But we must take care not to wipe out all the Polardillos, yes? Give them a day to replenish their numbers, then come see me again!"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "PolarDilloKills@10"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Excellent work, friend! You have slain many of the terrible beasts! Allow me to reward you!"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 1
+extent = 1.0
+message = "PolarDilloTask"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 2
+extent = 1.0
+message = "PolarDilloKills"
+
+[[weenie.emote.action]]
+type = "AwardLevelProportionalXP"
+order = 3
+extent = 1.0
+min_64 = 0
+max_64 = 250000
+display = false
+percent = 1.33
+
+[[weenie.emote.action]]
+type = "AddCharacterTitle"
+order = 4
+extent = 1.0
+amount = 105
+
+[[weenie.emote.action]]
+type = "Give"
+order = 5
+extent = 1.0
+destination_type = 0
+weenie_class_id = 31615
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 6
+delay = 1.0
+extent = 1.0
+message = "Congratulations! You are now truly a Polardillo Pummeler!"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "PolarDilloKills@1-9"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "I see that the hunt is progressing! Keep up the good work, and return to me when you've killed 10 Polardillos for me."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "PolarDilloTask"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "PolarDilloKills@10"
+min = 10
+max = 2147483647
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "PolarDilloKills@10"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "PolarDilloKills@1-9"
+min = 1
+max = 9
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "PolarDilloKills@1-9"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "So, you wish to prove your hunting prowess? Well then. Track down and slay 10 of the terrible Polardillos for me, and I will reward you appropriately."
+
+[[weenie.emote.action]]
+type = "SetQuestCompletions"
+order = 1
+extent = 1.0
+message = "PolarDilloKills"
+amount = 0

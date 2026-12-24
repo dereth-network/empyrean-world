@@ -1,0 +1,133 @@
+[[weenie]]
+class = 45750
+class_name = "ace45750-acidcrystal"
+type = "Creature"
+last_modified = "2022-12-04 19:04:52"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/Retributions)" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 47
+PaletteTemplate = 8
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 1
+Level = 200
+TargetingTactic = 5
+MaxGeneratedObjects = 2
+InitGeneratedObjects = 2
+PhysicsState = 3080
+ShowableOnRadar = 4
+XpOverride = 1100000
+
+[weenie.bool]
+Stuck = true
+AllowEdgeSlide = true
+
+[weenie.float]
+HeartbeatInterval = 5.0
+HeartbeatTimestamp = 0.0
+HealthRate = 8.0
+StaminaRate = 5.0
+ManaRate = 2.0
+Shade = 0.0
+ArmorModVsSlash = 1.0
+ArmorModVsPierce = 1.0
+ArmorModVsBludgeon = 1.0
+ArmorModVsCold = 1.0
+ArmorModVsFire = 1.0
+ArmorModVsAcid = 1.0
+ArmorModVsElectric = 1.0
+VisualAwarenessRange = 12.0
+ChargeSpeed = 1.0
+DefaultScale = 1.5
+RegenerationInterval = 180.0
+ResistSlash = 1.0
+ResistPierce = 1.0
+ResistBludgeon = 1.0
+ResistFire = 1.0
+ResistCold = 1.0
+ResistAcid = 1.0
+ResistElectric = 1.0
+AiUseMagicDelay = 2.0
+ObviousRadarRange = 10.0
+AiAcquireHealth = 2.0
+ResistHealthDrain = 0.0
+
+[weenie.string]
+Name = "Acid Crystal"
+
+[weenie.did]
+Setup = 0x020008FC
+MotionTable = 0x09000097
+SoundTable = 0x20000059
+CombatTable = 0x30000027
+PaletteBase = 0x04000BEF
+ClothingBase = 0x10000193
+Icon = 0x06001B4B
+PhysicsEffectTable = 0x34000073
+
+[weenie.attribute]
+Strength = { init_level = 300 }
+Endurance = { init_level = 300 }
+Quickness = { init_level = 150 }
+Coordination = { init_level = 300 }
+Focus = { init_level = 350 }
+Self = { init_level = 350 }
+
+[weenie.vital]
+MaxHealth = { init_level = 2850, current_level = 3000 }
+MaxStamina = { init_level = 500, current_level = 800 }
+MaxMana = { init_level = 1000, current_level = 1350 }
+
+[weenie.skill]
+MeleeDefense = { sac = 2, init_level = 132 }
+MissileDefense = { sac = 2, init_level = 149 }
+MagicDefense = { sac = 2, init_level = 170 }
+ManaConversion = { sac = 2, init_level = 149 }
+CreatureEnchantment = { sac = 2, init_level = 149 }
+LifeMagic = { sac = 2, init_level = 149 }
+WarMagic = { sac = 2, init_level = 149 }
+TwoHandedCombat = { sac = 2, init_level = 132 }
+VoidMagic = { sac = 2, init_level = 149 }
+HeavyWeapons = { sac = 2, init_level = 132 }
+LightWeapons = { sac = 2, init_level = 132 }
+FinesseWeapons = { sac = 2, init_level = 132 }
+
+[weenie.body_part]
+Head = { d_type = 4, d_val = 400, d_var = 0.75, base_armor = 200, armor_vs_slash = 200, armor_vs_pierce = 200, armor_vs_bludgeon = 200, armor_vs_cold = 200, armor_vs_fire = 200, armor_vs_acid = 200, armor_vs_electric = 200, bh = 1, hlf = 0.5, mlf = 0.2, hrf = 0.5, mrf = 0.2 }
+FrontLeg = { d_type = 4, base_armor = 200, armor_vs_slash = 200, armor_vs_pierce = 200, armor_vs_bludgeon = 200, armor_vs_cold = 200, armor_vs_fire = 200, armor_vs_acid = 200, armor_vs_electric = 200, bh = 2, hlf = 0.2, mlf = 0.4, llf = 0.5, hrf = 0.2, mrf = 0.4, lrf = 0.5 }
+FrontFoot = { d_type = 4, d_val = 400, d_var = 0.75, base_armor = 200, armor_vs_slash = 200, armor_vs_pierce = 200, armor_vs_bludgeon = 200, armor_vs_cold = 200, armor_vs_fire = 200, armor_vs_acid = 200, armor_vs_electric = 200, bh = 3, llf = 0.25, lrf = 0.25 }
+RearLeg = { d_type = 4, base_armor = 200, armor_vs_slash = 200, armor_vs_pierce = 200, armor_vs_bludgeon = 200, armor_vs_cold = 200, armor_vs_fire = 200, armor_vs_acid = 200, armor_vs_electric = 200, bh = 2, hlb = 0.3, mlb = 0.4, llb = 0.5, hrb = 0.3, mrb = 0.4, lrb = 0.5 }
+RearFoot = { d_type = 4, d_val = 400, d_var = 0.75, base_armor = 200, armor_vs_slash = 200, armor_vs_pierce = 200, armor_vs_bludgeon = 200, armor_vs_cold = 200, armor_vs_fire = 200, armor_vs_acid = 200, armor_vs_electric = 200, bh = 3, llb = 0.25, lrb = 0.25 }
+Torso = { d_type = 4, base_armor = 200, armor_vs_slash = 200, armor_vs_pierce = 200, armor_vs_bludgeon = 200, armor_vs_cold = 200, armor_vs_fire = 200, armor_vs_acid = 200, armor_vs_electric = 200, bh = 2, hlf = 0.3, mlf = 0.4, llf = 0.25, hrf = 0.3, mrf = 0.4, lrf = 0.25, hlb = 0.6, mlb = 0.5, llb = 0.25, hrb = 0.6, mrb = 0.5, lrb = 0.25 }
+Tail = { d_type = 4, d_val = 400, d_var = 0.75, base_armor = 200, armor_vs_slash = 200, armor_vs_pierce = 200, armor_vs_bludgeon = 200, armor_vs_cold = 200, armor_vs_fire = 200, armor_vs_acid = 200, armor_vs_electric = 200, bh = 2, hlb = 0.1, mlb = 0.1, hrb = 0.1, mrb = 0.1 }
+
+[[weenie.emote]]
+category = "Death"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "LocalSignal"
+extent = 1.0
+message = "TwistedRefugeKillCount"
+
+[[weenie.generator]]
+probability = -1.0
+weenie_class_id = 45700
+delay = 60.0
+init_create = 2
+max_create = 2
+when_create = 2
+where_create = 2
+stack_size = 0
+palette_id = 0
+shade = 0.0
+obj_cell_id = 0x00000000
+origin_x = 0.0
+origin_y = 0.0
+origin_z = 0.0
+angles_w = 1.0
+angles_x = 0.0
+angles_y = 0.0
+angles_z = 0.0

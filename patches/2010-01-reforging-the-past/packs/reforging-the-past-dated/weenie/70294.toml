@@ -1,0 +1,229 @@
+[[weenie]]
+class = 70294
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: the experience of this patch, as its page tells. https://wiki.dereth.network/wiki/Collegium_Occultus_Ring_Quest" }
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 70289
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "This is the artifact that was sought. I am empowered to reward you for this effort. But I cannot serve as the crystal's guardian. Please bring the crystal to Harlune. It has become his responsibility to safeguard the artifact."
+
+[[weenie.emote.action]]
+type = "AwardXP"
+order = 2
+extent = 1.0
+amount_64 = 45000000
+hero_xp_64 = 0
+
+[[weenie.emote.action]]
+type = "Give"
+order = 3
+extent = 1.0
+destination_type = 0
+weenie_class_id = 80023
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 4
+extent = 1.0
+message = "Please bring the Void Crystal to Harlune, the sole Empyrean currently extant on Ireth Lassel."
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 5
+extent = 1.0
+message = "voidcrystalfinished"
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 1
+extent = 1.0
+message = "occultusringtimer"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "brokenoccultusseal"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "brokenoccultussealgiven"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "brokenoccultussealgiven"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "voidcrystalflag"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "voidcrystalflag"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "voidcrystalfinished"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "voidcrystalfinished"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Please bring the Void Crystal to Harlune, the sole Empyrean currently extant on Ireth Lassel."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "occultusringtimer"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 100.0
+message = "Too Soon"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "brokenoccultusseal"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "A human entrant? Perhaps you are the one who can help. The sanctity of the Collegium Occultus has been violated, and my master has not responded. I discovered a broken seal that signals the presence of intruders."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Please take this broken seal and bring it to a knowledgeable Empyrean. In the absence of my master, I believe the only other extant Empyrean in Ireth Lassel is one who has secluded himself in a cave, in the northern mountains of the island. Bring the Broken Occultus Seal to that one, human."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 2
+extent = 1.0
+destination_type = 0
+weenie_class_id = 70288
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 3
+extent = 1.0
+message = "brokenoccultusseal"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "brokenoccultussealgiven"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Time is precious, human. Please bring the Broken Occultus Seal to a knowledgeable Empyrean. As I said, I believe the one I seek makes his home in a cave in the northern mountains of this Ireth Lassel."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "voidcrystalfinished"
+
+[[weenie.emote.action]]
+type = "InqOwnsItems"
+extent = 1.0
+message = "Has_Void_Crystal"
+destination_type = 0
+weenie_class_id = 70289
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "voidcrystalflag"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "I am grateful that you found the one that you call Harlune and alerted him to the danger. Now you must take up arms against the intruders in the Collegium Occultus."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Go through this portal and seek out the one called Master Malsivir. He has looted a very dangerous artifact from the Collegium called the Void Crystal. There is no telling what kind of catastrophe could result if such foolish and short-sighted beings abused its powers."
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 2
+extent = 1.0
+message = "voidcrystalflag"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "occultusringtimer"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "brokenoccultusseal"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "Has_Void_Crystal"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You have retrieved the crystal from the human despoiler. Please, give it to me."
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "Has_Void_Crystal"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "We have spoken, but you do not yet have the Void Crystal. Why do you delay? I can wait millennia to receive the crystal, but your short-lived kind have only fleeting moments in which to achieve their goals"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Surely the trespassers within the Collegium Occultus are moving quickly to achieve their own ends."

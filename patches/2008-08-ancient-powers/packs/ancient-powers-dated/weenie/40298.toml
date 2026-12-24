@@ -1,0 +1,130 @@
+[[weenie]]
+class = 40298
+class_name = "ace40298-ardentmoar"
+type = "Creature"
+last_modified = "2022-12-04 19:04:52"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: by its own page, earlier than its class id. https://wiki.dereth.network/wiki/Ancient_Powers" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 86
+PaletteTemplate = 64
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 1
+Level = 220
+PhysicsState = 1032
+ShowableOnRadar = 2
+XpOverride = 1400000
+
+[weenie.bool]
+Stuck = true
+
+[weenie.float]
+HeartbeatInterval = 5.0
+HeartbeatTimestamp = 0.0
+HealthRate = 2.0
+StaminaRate = 5.0
+ManaRate = 2.0
+ArmorModVsSlash = 0.65
+ArmorModVsPierce = 0.85
+ArmorModVsBludgeon = 0.85
+ArmorModVsCold = 0.65
+ArmorModVsFire = 0.85
+ArmorModVsAcid = 0.65
+ArmorModVsElectric = 0.75
+VisualAwarenessRange = 18.0
+PowerupTime = 1.0
+ChargeSpeed = 1.0
+DefaultScale = 1.0
+WeaponOffense = 1.5
+ResistSlash = 0.9
+ResistPierce = 0.55
+ResistBludgeon = 0.4
+ResistFire = 0.4
+ResistCold = 0.85
+ResistAcid = 0.85
+ResistElectric = 1.0
+ResistHealthBoost = 1.0
+ResistStaminaDrain = 1.0
+ResistStaminaBoost = 1.0
+ResistManaDrain = 1.0
+ResistManaBoost = 1.0
+PhysicsScriptIntensity = 1.0
+ObviousRadarRange = 10.0
+ResistHealthDrain = 1.0
+
+[weenie.string]
+Name = "Ardent Moar"
+
+[weenie.did]
+Setup = 0x0200149F
+MotionTable = 0x09000192
+SoundTable = 0x2000006A
+CombatTable = 0x30000023
+PaletteBase = 0x04001ECC
+ClothingBase = 0x10000638
+Icon = 0x06001ED1
+PhysicsEffectTable = 0x340000B7
+PhysicsScript = 0x00000054
+DeathTreasureType = 0x000003E8
+
+[weenie.attribute]
+Strength = { init_level = 260 }
+Endurance = { init_level = 240 }
+Quickness = { init_level = 260 }
+Coordination = { init_level = 260 }
+Focus = { init_level = 220 }
+Self = { init_level = 220 }
+
+[weenie.vital]
+MaxHealth = { init_level = 1300, current_level = 1420 }
+MaxStamina = { init_level = 1100, current_level = 1340 }
+MaxMana = { init_level = 100, current_level = 320 }
+
+[weenie.skill]
+MeleeDefense = { sac = 3, init_level = 280 }
+MissileDefense = { sac = 3, init_level = 367 }
+MagicDefense = { sac = 3, init_level = 380 }
+Deception = { sac = 3, init_level = 420 }
+LifeMagic = { sac = 3, init_level = 290 }
+WarMagic = { sac = 3, init_level = 290 }
+UnarmedCombat = { sac = 3, init_level = 380 }
+
+[weenie.body_part]
+Head = { d_val = 100, d_var = 0.75, base_armor = 420, armor_vs_slash = 273, armor_vs_pierce = 357, armor_vs_bludgeon = 357, armor_vs_cold = 273, armor_vs_fire = 357, armor_vs_acid = 273, armor_vs_electric = 315, bh = 2, hlf = 0.4, mlf = 0.1, hrf = 0.4, mrf = 0.1 }
+FrontLeg = { d_type = 2, d_val = 100, d_var = 0.3, base_armor = 400, armor_vs_slash = 260, armor_vs_pierce = 340, armor_vs_bludgeon = 340, armor_vs_cold = 260, armor_vs_fire = 340, armor_vs_acid = 260, armor_vs_electric = 300, bh = 3, mlf = 0.2, llf = 0.8, mrf = 0.2, lrf = 0.8 }
+RearLeg = { d_type = 2, d_val = 100, d_var = 0.3, base_armor = 400, armor_vs_slash = 260, armor_vs_pierce = 340, armor_vs_bludgeon = 340, armor_vs_cold = 260, armor_vs_fire = 340, armor_vs_acid = 260, armor_vs_electric = 300, bh = 3, hlb = 0.1, mlb = 0.3, llb = 0.7, hrb = 0.1, mrb = 0.3, lrb = 0.7 }
+Torso = { d_type = 2, d_val = 100, d_var = 0.75, base_armor = 420, armor_vs_slash = 273, armor_vs_pierce = 357, armor_vs_bludgeon = 357, armor_vs_cold = 273, armor_vs_fire = 357, armor_vs_acid = 273, armor_vs_electric = 315, bh = 2, hlf = 0.6, mlf = 0.7, llf = 0.2, hrf = 0.6, mrf = 0.7, lrf = 0.2, hlb = 0.8, mlb = 0.6, llb = 0.3, hrb = 0.8, mrb = 0.6, lrb = 0.3 }
+Tail = { d_type = 2, d_val = 100, d_var = 0.9, base_armor = 420, armor_vs_slash = 273, armor_vs_pierce = 357, armor_vs_bludgeon = 357, armor_vs_cold = 273, armor_vs_fire = 357, armor_vs_acid = 273, armor_vs_electric = 315, bh = 2, hlb = 0.1, mlb = 0.1, hrb = 0.1, mrb = 0.1 }
+Breath = { d_type = 16, d_val = 150, d_var = 0.4, base_armor = 425, armor_vs_slash = 276, armor_vs_pierce = 361, armor_vs_bludgeon = 361, armor_vs_cold = 276, armor_vs_fire = 361, armor_vs_acid = 276, armor_vs_electric = 319 }
+
+[[weenie.create_list]]
+destination_type = 9
+weenie_class_id = 24477
+stack_size = 1
+shade = 0.04
+
+[[weenie.create_list]]
+destination_type = 9
+shade = 0.96
+
+[[weenie.create_list]]
+destination_type = 9
+weenie_class_id = 38405
+stack_size = 1
+shade = 0.35
+
+[[weenie.create_list]]
+destination_type = 9
+shade = 0.65
+
+[[weenie.create_list]]
+destination_type = 9
+weenie_class_id = 38459
+stack_size = 1
+shade = 0.03
+
+[[weenie.create_list]]
+destination_type = 9
+shade = 0.97

@@ -1,0 +1,429 @@
+[[weenie]]
+class = 38547
+class_name = "ace38547-societybreastplatearmorsmith"
+type = "Creature"
+last_modified = "2022-08-22 03:09:27"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/Ancient_Powers)" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 31
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+Level = 185
+PhysicsState = 6292504
+RadarBlipColor = 8
+Gender = 1
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+HeritageGroup = 4
+Faction1Bits = 1
+SocietyRankCelhan = 601
+
+[weenie.bool]
+Stuck = true
+AllowGive = true
+Attackable = false
+
+[weenie.float]
+UseRadius = 3.0
+
+[weenie.string]
+Name = "Society Breastplate Armorsmith"
+Template = "Society Armorsmith"
+
+[weenie.did]
+Setup = 0x02000001
+MotionTable = 0x09000001
+SoundTable = 0x20000001
+PaletteBase = 0x0400007E
+Icon = 0x06000FF1
+
+[weenie.attribute]
+Strength = { init_level = 290 }
+Endurance = { init_level = 200 }
+Quickness = { init_level = 290 }
+Coordination = { init_level = 290 }
+Focus = { init_level = 200 }
+Self = { init_level = 200 }
+
+[weenie.vital]
+MaxHealth = { init_level = 196, current_level = 296 }
+MaxStamina = { init_level = 196, current_level = 396 }
+MaxMana = { init_level = 196, current_level = 396 }
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 2587
+palette = 91
+shade = 0.5
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 2597
+palette = 4
+shade = 0.5
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 115
+palette = 13
+shade = 0.3
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 38392
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+order = 1
+extent = 1.0
+message = "SocietyRankCelhan_601-1001"
+min = 601
+max = 1001
+stat = 287
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 38463
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "This piece didn't meet your needs?"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "Very well, I can recompense you for it. Here you go."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 3
+extent = 1.0
+destination_type = 0
+weenie_class_id = 38234
+stack_size = 5
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 38544
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+order = 1
+extent = 1.0
+message = "SocietyRankCelhan_601-1001_2"
+min = 601
+max = 1001
+stat = 287
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 80438
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+order = 1
+extent = 1.0
+message = "SocietyRankCelhan_601-1001_3"
+min = 601
+max = 1001
+stat = 287
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+order = 1
+extent = 1.0
+message = "SocietyRankCelhan_601-1001_4"
+min = 601
+max = 1001
+stat = 287
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "SocietyArmorWritWait"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You can only receive one key in exchange for an Armor Writ every day."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 38392
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "SocietyArmorWritWait@2"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You can only receive one key in exchange for an Armor Writ every day."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 38544
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "SocietyArmorWritWait"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Everything seems to be in order, here you go."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 38517
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 2
+extent = 1.0
+message = "SocietyArmorWritWait"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "SocietyArmorWritWait@2"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Everything seems to be in order, here you go."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 38517
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 2
+extent = 1.0
+message = "SocietyArmorWritWait"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "SocietyRankCelhan_601-1001"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "%n reads over the writ."
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "SocietyArmorWritWait"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "SocietyRankCelhan_601-1001_2"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "%n reads over the writ."
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "SocietyArmorWritWait@2"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "SocietyRankCelhan_601-1001_3"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "%n reads over the writ and gets an odd blank expression."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 0.5
+extent = 1.0
+message = "Everything, ah... seems to be in order... Here you go."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 2
+delay = 0.5
+extent = 1.0
+message = "%n looks slightly confused."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 3
+extent = 1.0
+destination_type = 0
+weenie_class_id = 38517
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "SocietyRankCelhan_601-1001_4"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "If you bring me an Armor Writ from the Quartermaster, I can give you a key for my chest."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "You can only receive one key in exchange for an Armor Writ every day, so choose wisely."
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "SocietyRankCelhan_601-1001"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You must be at least a Lord within the Society to trade me an Armor Writ for my key to this chest, sorry."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 38392
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "SocietyRankCelhan_601-1001_2"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You must be at least a Lord within the Society to trade me an Armor Writ for my key to this chest, sorry."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 38544
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "SocietyRankCelhan_601-1001_3"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You must be at least a Lord within the Society to trade me an Armor Writ for my key to this chest, sorry."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 80438
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "SocietyRankCelhan_601-1001_4"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You must be at least a Lord within the Society to trade me an Armor Writ for my key to this chest, sorry."

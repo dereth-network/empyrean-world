@@ -1,0 +1,112 @@
+[[weenie]]
+class = 72256
+class_name = "ace72256-jesterscell"
+type = "Creature"
+last_modified = "2021-12-21 17:24:33"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "inferred: shares its quest flags with classes of this patch" }
+
+[weenie.int]
+ItemType = 16
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+PhysicsState = 6294552
+RadarBlipColor = 4
+ShowableOnRadar = 4
+
+[weenie.bool]
+Stuck = true
+IgnoreCollisions = true
+ReportCollisions = true
+Ethereal = false
+GravityStatus = true
+LightsStatus = true
+Attackable = false
+ReportCollisionsAsEnvironment = true
+AllowEdgeSlide = true
+AiImmobile = true
+DontTurnOrMoveWhenGiving = true
+NpcLooksLikeObject = true
+
+[weenie.float]
+UseRadius = 0.1
+
+[weenie.string]
+Name = "Jester's Cell"
+
+[weenie.did]
+Setup = 0x02001651
+MotionTable = 0x0900016F
+SoundTable = 0x20000014
+Icon = 0x060035CE
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "JesterReachedCell"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "JesterReachedCell"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "Portal"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "OnJesterPart2"
+
+[[weenie.emote.action]]
+type = "CastSpellInstant"
+extent = 1.0
+spell_id = 4253
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "JesterReachedCell"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+extent = 1.0
+message = "JesterReachedHallway"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 1
+extent = 1.0
+message = "JesterReachedCell"
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 2
+extent = 1.0
+message = "Portal"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "OnJesterPart2"
+
+[[weenie.emote.action]]
+type = "CastSpellInstant"
+extent = 1.0
+spell_id = 4252
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "Portal"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "OnJesterPart2"

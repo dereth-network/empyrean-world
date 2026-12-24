@@ -1,0 +1,300 @@
+[[weenie]]
+class = 45865
+class_name = "ace45865-omarah"
+type = "Creature"
+last_modified = "2022-12-04 19:04:52"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/Noble_Sacrifice); pays a share of the character's level up to a most, where ACE's data has a flat amount, as sessions of January 2017 show (https://wiki.dereth.network/wiki/Virindi_Rescue): Essence of Dravann (30% of the level, at most 297,235,856)" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 19
+PaletteTemplate = 61
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+Level = 30
+PhysicsState = 6292504
+RadarBlipColor = 8
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+XpOverride = 5000
+
+[weenie.bool]
+Stuck = true
+AllowGive = true
+Attackable = false
+
+[weenie.float]
+HeartbeatInterval = 5.0
+HeartbeatTimestamp = 0.0
+HealthRate = 0.6
+StaminaRate = 0.5
+ManaRate = 2.0
+Shade = 0.5
+ArmorModVsSlash = 1.0
+ArmorModVsPierce = 1.0
+ArmorModVsBludgeon = 1.0
+ArmorModVsCold = 1.0
+ArmorModVsFire = 1.0
+ArmorModVsAcid = 1.0
+ArmorModVsElectric = 1.0
+VisualAwarenessRange = 18.0
+PowerupTime = 1.0
+ChargeSpeed = 1.0
+UseRadius = 1.5
+ResistSlash = 1.0
+ResistPierce = 1.0
+ResistBludgeon = 1.0
+ResistFire = 1.0
+ResistCold = 1.0
+ResistAcid = 1.0
+ResistElectric = 1.0
+AiUseMagicDelay = 3.0
+ObviousRadarRange = 10.0
+AiAcquireHealth = 2.0
+ResistHealthDrain = 1.0
+
+[weenie.string]
+Name = "Omarah"
+
+[weenie.did]
+Setup = 0x02000041
+MotionTable = 0x09000028
+SoundTable = 0x20000012
+CombatTable = 0x3000000D
+PaletteBase = 0x040009B2
+ClothingBase = 0x100000C1
+Icon = 0x06001227
+
+[weenie.attribute]
+Strength = { init_level = 140 }
+Endurance = { init_level = 100 }
+Quickness = { init_level = 150 }
+Coordination = { init_level = 100 }
+Focus = { init_level = 190 }
+Self = { init_level = 190 }
+
+[weenie.vital]
+MaxHealth = { init_level = 46, current_level = 96 }
+MaxStamina = { init_level = 46, current_level = 146 }
+MaxMana = { init_level = 106, current_level = 296 }
+
+[weenie.skill]
+MeleeDefense = { sac = 2, init_level = 132 }
+MissileDefense = { sac = 2, init_level = 149 }
+MagicDefense = { sac = 2, init_level = 170 }
+ManaConversion = { sac = 2, init_level = 149 }
+CreatureEnchantment = { sac = 2, init_level = 149 }
+LifeMagic = { sac = 2, init_level = 149 }
+WarMagic = { sac = 2, init_level = 149 }
+TwoHandedCombat = { sac = 2, init_level = 132 }
+VoidMagic = { sac = 2, init_level = 149 }
+HeavyWeapons = { sac = 2, init_level = 132 }
+LightWeapons = { sac = 2, init_level = 132 }
+FinesseWeapons = { sac = 2, init_level = 132 }
+
+[weenie.body_part]
+Head = { d_type = 1, base_armor = 120, armor_vs_slash = 120, armor_vs_pierce = 120, armor_vs_bludgeon = 120, armor_vs_cold = 120, armor_vs_fire = 120, armor_vs_acid = 120, armor_vs_electric = 120, bh = 1, hlf = 0.33, hrf = 0.33, hlb = 0.33, hrb = 0.33 }
+Chest = { d_type = 1, base_armor = 120, armor_vs_slash = 120, armor_vs_pierce = 120, armor_vs_bludgeon = 120, armor_vs_cold = 120, armor_vs_fire = 120, armor_vs_acid = 120, armor_vs_electric = 120, bh = 2, hlf = 0.44, mlf = 0.23, hrf = 0.44, mrf = 0.23, hlb = 0.44, mlb = 0.17, hrb = 0.44, mrb = 0.17 }
+Abdomen = { d_type = 1, base_armor = 120, armor_vs_slash = 120, armor_vs_pierce = 120, armor_vs_bludgeon = 120, armor_vs_cold = 120, armor_vs_fire = 120, armor_vs_acid = 120, armor_vs_electric = 120, bh = 3, mlf = 0.23, llf = 0.1, mrf = 0.23, lrf = 0.2, mlb = 0.17, llb = 0.45, mrb = 0.17, lrb = 0.45 }
+UpperArm = { d_type = 1, base_armor = 100, armor_vs_slash = 100, armor_vs_pierce = 100, armor_vs_bludgeon = 100, armor_vs_cold = 100, armor_vs_fire = 100, armor_vs_acid = 100, armor_vs_electric = 100, bh = 1, hlf = 0.23, mlf = 0.04, llf = 0.2, hrf = 0.23, mrf = 0.04, lrf = 0.1, hlb = 0.23, mlb = 0.03, hrb = 0.23, mrb = 0.03 }
+LowerArm = { d_type = 1, base_armor = 100, armor_vs_slash = 100, armor_vs_pierce = 100, armor_vs_bludgeon = 100, armor_vs_cold = 100, armor_vs_fire = 100, armor_vs_acid = 100, armor_vs_electric = 100, bh = 2, mlf = 0.3, llf = 0.3, mrf = 0.3, lrf = 0.4, mlb = 0.3, llb = 0.1, mrb = 0.3, lrb = 0.1 }
+Hand = { d_type = 1, d_val = 15, d_var = 0.75, base_armor = 100, armor_vs_slash = 100, armor_vs_pierce = 100, armor_vs_bludgeon = 100, armor_vs_cold = 100, armor_vs_fire = 100, armor_vs_acid = 100, armor_vs_electric = 100, bh = 2, mlf = 0.2, llf = 0.3, mrf = 0.2, lrf = 0.2, mlb = 0.2, mrb = 0.2 }
+Tail = { d_type = 1, base_armor = 100, armor_vs_slash = 100, armor_vs_pierce = 100, armor_vs_bludgeon = 100, armor_vs_cold = 100, armor_vs_fire = 100, armor_vs_acid = 100, armor_vs_electric = 100, bh = 3, llf = 0.1, lrf = 0.1, mlb = 0.13, llb = 0.45, mrb = 0.13, lrb = 0.45 }
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 45858
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "Omarah takes the Essence and stares at it intently."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Success! You have freed the enlightened and stopped the Reaver of Dreams, for the time being at least."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "We are in your debt brave one, this could never have happened without the strength, wisdom and bravery of one such as yourself."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+extent = 1.0
+message = "The losses are tragic. Few and far between are my kind gifted with this freedom, such a shame to have lost so many to the Reaver."
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 4
+extent = 1.0
+message = "VirindiRescueCompleted0612"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 5
+extent = 1.0
+message = "VirindiRescueStarted0612"
+
+[[weenie.emote.action]]
+type = "AwardLevelProportionalXP"
+order = 6
+extent = 1.0
+min_64 = 0
+max_64 = 297235856
+display = false
+percent = 0.3
+
+[[weenie.emote.action]]
+type = "AwardLuminance"
+order = 7
+extent = 1.0
+amount_64 = 15000
+
+[[weenie.emote.action]]
+type = "Give"
+order = 8
+extent = 1.0
+destination_type = 0
+weenie_class_id = 38456
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+order = 1
+extent = 1.0
+message = "Level_150-999"
+min = 150
+max = 999
+stat = 25
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "VirindiRescueCompleted0612"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You have done all you can for now."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+extent = 1.0
+message = "You may complete this quest again in %tqt."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "VirindiRescueStarted0612"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Have you freed the enlightened? Return to me when you have stopped the Reaver of Dreams. Please hurry before it is too late!"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "VirindiRescueCompleted0612"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "VirindiRescueStarted0612"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "VirindiRescueStarted0612"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "The Virindi motions you towards it."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Greetings fellow Derethian. You look brave enough to complete a task to free the ones like me - ones that have escaped the oppressing control of the Quiddity."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "Rarely our kind will show signs of individual thought, signs that we have become enlightened and free from the grip of the single-minded."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+extent = 1.0
+message = "See the crater to the south? A strange portal appeared recently and I can feel the call of my brethren from within. I can feel their identity being ripped away from them."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 4
+extent = 1.0
+message = "I was drawn to the portal by the voices but I saw one of the Reaver of Dreams' minions guarding the entrance, so I hid here before they discovered me and dragged me into their facility. I am too little to attempt a rescue - the Virindi within are far too powerful for me to handle by myself."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 5
+extent = 1.0
+message = "I do not know what the Reaver of Dreams is doing in there, but it can't be good and we must put a stop to this evil."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 6
+extent = 1.0
+message = "Free any of the enlightened within and slay the one in charge. This will not stop the Reaver, no, but it will show that we will not crumble to their will."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 7
+extent = 1.0
+message = "Return to me when you have put an end to their experiments and I will reward you."
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 8
+extent = 1.0
+message = "VirindiRescueStarted0612"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "Level_150-999"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "VirindiRescueCompleted0612"
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "Level_150-999"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "I'm sorry, but you are not yet strong enough to help me. Only the mightiest have a chance to accomplish my task. I will not send you on a suicide mission."

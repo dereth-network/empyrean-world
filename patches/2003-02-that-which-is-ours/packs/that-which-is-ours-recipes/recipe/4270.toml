@@ -1,0 +1,20 @@
+[[recipe]]
+id = 4270
+success_wcid = 6876
+success_amount = 1
+success_message = "You remove one key from the keyring."
+fail_message = "You fail to remove a key from the keyring. Impossible!"
+prov = { from = "source", source = "ACE-World-16PY", revision = "v0.8.8", note = "inferred: the first month with its tool, target and product; it can have come later" }
+
+[[recipe.mod]]
+executes_on_success = true
+
+[[recipe.mod.int]]
+stat = 193
+value = -1
+enum = 2
+
+[[recipe.require_int]]
+stat = 193
+enum = 1
+message = "This keyring is already empty!"

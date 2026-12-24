@@ -1,0 +1,318 @@
+[[weenie]]
+class = 30073
+remove_fields = ["body_part.Abdomen", "body_part.Chest", "body_part.Foot", "body_part.Hand", "body_part.Head", "body_part.LowerArm", "body_part.LowerLeg", "body_part.UpperArm", "body_part.UpperLeg", "bool.AiImmobile", "bool.Ethereal", "did.ClothingBase", "did.CombatTable", "float.ArmorModVsAcid", "float.ArmorModVsBludgeon", "float.ArmorModVsCold", "float.ArmorModVsElectric", "float.ArmorModVsFire", "float.ArmorModVsPierce", "float.ArmorModVsSlash", "float.HealthRate", "float.ManaRate", "float.ObviousRadarRange", "float.ResistAcid", "float.ResistBludgeon", "float.ResistCold", "float.ResistElectric", "float.ResistFire", "float.ResistHealthBoost", "float.ResistHealthDrain", "float.ResistManaBoost", "float.ResistManaDrain", "float.ResistPierce", "float.ResistSlash", "float.ResistStaminaBoost", "float.ResistStaminaDrain", "float.Shade", "float.StaminaRate", "int.ArmorType", "int.Mass", "int.PaletteTemplate", "int.XpOverride", "string.HeritageGroup", "string.Sex"]
+class_name = "sanamarluressi"
+type = "Creature"
+last_modified = "2021-11-17 16:56:08"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page; February 2005's database holds it unused (https://wiki.dereth.network/wiki/Throne_of_Destiny_(expansion))" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 31
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+Level = 124
+PhysicsState = 6292504
+RadarBlipColor = 8
+Gender = 1
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+HeritageGroup = 4
+
+[weenie.bool]
+Stuck = true
+AllowGive = true
+IgnoreCollisions = true
+ReportCollisions = true
+GravityStatus = true
+Attackable = false
+ReportCollisionsAsEnvironment = true
+AllowEdgeSlide = true
+
+[weenie.float]
+UseRadius = 3.0
+
+[weenie.string]
+Name = "Luressi di Maki"
+Template = "Viamontian Guard"
+
+[weenie.did]
+Setup = 0x02000001
+MotionTable = 0x09000001
+SoundTable = 0x20000001
+PaletteBase = 0x0400007E
+Icon = 0x06000FF1
+
+[weenie.attribute]
+Strength = { init_level = 60 }
+Endurance = { init_level = 70 }
+Quickness = { init_level = 80 }
+Coordination = { init_level = 50 }
+Focus = { init_level = 120 }
+Self = { init_level = 130 }
+
+[weenie.vital]
+MaxHealth = { current_level = 45 }
+MaxStamina = { current_level = 80 }
+MaxMana = { current_level = 140 }
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 92
+stack_size = 1
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 30561
+stack_size = 1
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 28628
+stack_size = 1
+palette = 21
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 28618
+stack_size = 1
+palette = 21
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 28621
+stack_size = 1
+palette = 21
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 28625
+stack_size = 1
+palette = 21
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 28632
+stack_size = 1
+palette = 21
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 28633
+stack_size = 1
+palette = 21
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 28623
+stack_size = 1
+palette = 21
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 28627
+stack_size = 1
+palette = 21
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.085
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000051
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.1
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000052
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.15
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000053
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.2
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000054
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 2622
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "Do with this as you see fit, friend."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+delay = 1.5
+extent = 1.0
+destination_type = 1
+weenie_class_id = 30046
+stack_size = 1
+palette = 0
+shade = 1.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 1
+delay = 0.1
+extent = 1.0
+message = "SilyunFlagged"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "SilyunFlagged"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+delay = 1.0
+extent = 1.0
+message = "Luressi di Maki lowers his voice to a whisper."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.5
+extent = 1.0
+message = "I see you and I share a common bond, my friend."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "May the Stag of Bellenesse live on."
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 3
+extent = 1.0
+message = "ResetFacing"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "SanamarFlagged"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+delay = 1.0
+extent = 1.0
+message = "Luressi di Maki straightens his back and clears his throat."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.5
+extent = 1.0
+message = "Ah, a loyal subject of the rightful King of Dereth. The Viamontian Guard thanks you for your assistance."
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 2
+extent = 1.0
+message = "ResetFacing"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "SilyunFlagged"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+delay = 0.1
+extent = 1.0
+message = "SanamarFlagged"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "SanamarFlagged"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "I know I'm taking a grave risk in talking to you, but I must follow my conscience."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.5
+extent = 1.0
+message = "There is a town on the island north of here where the rebels of Bellenesse make their home. They call this place Silyun. You can find it at 87.1N 70.6W"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 2.0
+extent = 1.0
+message = "Go there. Speak to the Grand Mother. I think she will convince you, as she did me, that the rebels of Silyun should be aided in their rightful struggle against the King."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+delay = 2.0
+extent = 1.0
+message = "If you would like, I could sell you a portal gem to Silyun. One V note is all I ask. As a gesture of goodwill."
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 4
+extent = 1.0
+message = "ResetFacing"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "ResetFacing"
+
+[[weenie.emote.action]]
+type = "Turn"
+delay = 2.0
+extent = 1.0
+origin_x = 129.357
+origin_y = 87.2847
+origin_z = 52.005
+angles_w = 0.440398
+angles_x = 0.0
+angles_y = 0.0
+angles_z = -0.897803

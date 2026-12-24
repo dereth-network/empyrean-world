@@ -1,0 +1,165 @@
+[[weenie]]
+class = 51657
+class_name = "ace51657-aetheriumore"
+type = "Creature"
+last_modified = "2022-08-22 03:09:27"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "by id: class id between classes named in 2013-08-emotions-unbound" }
+
+[weenie.int]
+ItemType = 16
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 1
+MaxGeneratedObjects = 1
+InitGeneratedObjects = 0
+PhysicsState = 1032
+RadarBlipColor = 8
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+
+[weenie.bool]
+Stuck = true
+Attackable = false
+AiImmobile = true
+DontTurnOrMoveWhenGiving = true
+NpcLooksLikeObject = true
+
+[weenie.float]
+RegenerationInterval = 0.0
+Translucency = 0.6
+
+[weenie.string]
+Name = "Aetherium Ore"
+
+[weenie.did]
+Setup = 0x0200195F
+MotionTable = 0x090000CB
+SoundTable = 0x20000059
+Icon = 0x06006A88
+PhysicsEffectTable = 0x34000060
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 51658
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "Tainted3_0813@3"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "Tainted3_0813@3"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You have already contaminated this Aetherium Ore cache."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "Tainted1_0813@4"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "Tainted2_0813@4"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "Tainted2_0813@4"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "Tainted3_0813@4"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "Tainted3_0813@4"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+extent = 1.0
+message = "Tainted1_0813"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 1
+extent = 1.0
+message = "Tainted2_0813"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 2
+extent = 1.0
+message = "Tainted3_0813"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 3
+extent = 1.0
+message = "TaintedAll_0813"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "Tainted3_0813@3"
+
+[[weenie.emote.action]]
+type = "TakeItems"
+extent = 1.0
+destination_type = 0
+weenie_class_id = 51658
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Generate"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 2
+extent = 1.0
+message = "You pour the Tainted Oil onto the Aetherium Ore. A strange chemical reaction begins as the ore emits a blue glow. You have ruined the third Aetherium Ore cache!"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 3
+extent = 1.0
+message = "Tainted3_0813"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 4
+extent = 1.0
+message = "Tainted1_0813@4"
+
+[[weenie.generator]]
+probability = -1.0
+weenie_class_id = 51659
+delay = 0.0
+init_create = 1
+max_create = 1
+when_create = 1
+where_create = 1
+stack_size = -1
+palette_id = 0
+shade = 0.0
+obj_cell_id = 0x00000000
+origin_x = 0.0
+origin_y = 0.0
+origin_z = 0.0
+angles_w = 1.0
+angles_x = 0.0
+angles_y = 0.0
+angles_z = 0.0

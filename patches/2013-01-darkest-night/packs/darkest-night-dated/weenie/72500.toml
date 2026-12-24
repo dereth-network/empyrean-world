@@ -1,0 +1,118 @@
+[[weenie]]
+class = 72500
+class_name = "ace72500-largeenchantedmnemosyne"
+type = "Creature"
+last_modified = "2021-11-01 00:00:00"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "inferred: its dungeon opens this month by its quest's page (https://wiki.dereth.network/wiki/Hoshino_Must_Die)" }
+
+[weenie.int]
+ItemType = 16
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+PhysicsState = 6292508
+
+[weenie.bool]
+Stuck = true
+Attackable = false
+AiImmobile = true
+DontTurnOrMoveWhenGiving = true
+NpcLooksLikeObject = true
+
+[weenie.float]
+DefaultScale = 1.1
+UseRadius = 3.0
+
+[weenie.string]
+Name = "Large Enchanted Mnemosyne"
+
+[weenie.did]
+Setup = 0x02001A52
+MotionTable = 0x09000208
+SoundTable = 0x20000014
+Icon = 0x06001FBF
+PhysicsEffectTable = 0x3400002B
+
+[weenie.attribute]
+Strength = {}
+Endurance = {}
+Quickness = {}
+Coordination = {}
+Focus = {}
+Self = {}
+
+[weenie.vital]
+MaxHealth = {}
+MaxStamina = {}
+MaxMana = {}
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "InqEvent"
+extent = 1.0
+message = "HoshinoPhase1"
+
+[[weenie.emote]]
+category = "EventFailure"
+probability = 1.0
+quest = "HoshinoPhase1"
+
+[[weenie.emote.action]]
+type = "InqEvent"
+extent = 1.0
+message = "HoshinoPhase2"
+
+[[weenie.emote]]
+category = "EventFailure"
+probability = 1.0
+quest = "HoshinoPhase2"
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000051
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+extent = 1.0
+message = "As you touch the mnemosyne, the enchantment, empowered by the wards you have already found, forms into a magical trap that summons the specter of Hoshino Kei."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 2
+extent = 1.0
+message = "As the magics form, you hear a trio of faint female voices, \"She knows of our coming. We sense three ward crystals designed to keep us at bay. Destroy the crystals, so our ritual to seal her away may begin."
+
+[[weenie.emote.action]]
+type = "StartEvent"
+order = 3
+extent = 1.0
+message = "HoshinoPhase1"
+
+[[weenie.emote.action]]
+type = "StartEvent"
+order = 4
+extent = 1.0
+message = "HoshinoGuards"
+
+[[weenie.emote.action]]
+type = "StartEvent"
+order = 5
+extent = 1.0
+message = "DecayWardUp"
+
+[[weenie.emote.action]]
+type = "StartEvent"
+order = 6
+extent = 1.0
+message = "BlightWardUp"
+
+[[weenie.emote.action]]
+type = "StartEvent"
+order = 7
+extent = 1.0
+message = "DarknessWardUp"

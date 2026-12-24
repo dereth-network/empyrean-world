@@ -1,0 +1,378 @@
+[[weenie]]
+class = 88247
+class_name = "ace88247-lordpyrovor"
+type = "Creature"
+last_modified = "2022-08-22 03:09:27"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/Shattering_the_Dark)" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 14
+PaletteTemplate = 9
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+Level = 100
+ArmorType = 0
+PhysicsState = 6292504
+RadarBlipColor = 8
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+
+[weenie.bool]
+Stuck = true
+AllowGive = true
+IgnoreCollisions = true
+ReportCollisions = true
+GravityStatus = true
+Attackable = false
+ReportCollisionsAsEnvironment = true
+AllowEdgeSlide = true
+
+[weenie.float]
+HeartbeatInterval = 5.0
+HeartbeatTimestamp = 0.0
+HealthRate = 0.16
+StaminaRate = 5.0
+ManaRate = 1.0
+ResetInterval = 300.0
+ArmorModVsSlash = 0.9
+ArmorModVsPierce = 1.0
+ArmorModVsBludgeon = 1.1
+ArmorModVsCold = 0.4
+ArmorModVsFire = 0.4
+ArmorModVsAcid = 1.0
+ArmorModVsElectric = 0.6
+UseRadius = 3.0
+ResistSlash = 1.0
+ResistPierce = 1.0
+ResistBludgeon = 1.0
+ResistFire = 1.0
+ResistCold = 1.0
+ResistAcid = 1.0
+ResistElectric = 1.0
+ResistHealthBoost = 1.0
+ResistStaminaDrain = 1.0
+ResistStaminaBoost = 1.0
+ResistManaDrain = 1.0
+ResistManaBoost = 1.0
+Translucency = 0.5
+ObviousRadarRange = 10.0
+ResistHealthDrain = 1.0
+
+[weenie.string]
+Name = "Lord Pyrovor"
+Template = "Dericost Emissionary"
+
+[weenie.did]
+Setup = 0x02001120
+MotionTable = 0x09000166
+SoundTable = 0x200000B6
+CombatTable = 0x3000003D
+PaletteBase = 0x040018F3
+ClothingBase = 0x10000563
+Icon = 0x06003447
+
+[weenie.attribute]
+Strength = { init_level = 300 }
+Endurance = { init_level = 250 }
+Quickness = { init_level = 340 }
+Coordination = { init_level = 340 }
+Focus = { init_level = 300 }
+Self = { init_level = 300 }
+
+[weenie.vital]
+MaxHealth = { init_level = 425, current_level = 550 }
+MaxStamina = { current_level = 250 }
+MaxMana = { init_level = 200, current_level = 500 }
+
+[weenie.skill]
+MeleeDefense = { sac = 2, init_level = 2 }
+MissileDefense = { sac = 2, init_level = 2 }
+UnarmedCombat = { sac = 2, init_level = 2 }
+
+[weenie.body_part]
+Head = { d_type = 4, bh = 1, hlf = 0.33, hrf = 0.33, hlb = 0.33, hrb = 0.33 }
+Chest = { d_type = 4, bh = 2, hlf = 0.44, mlf = 0.17, hrf = 0.44, mrf = 0.17, hlb = 0.44, mlb = 0.17, hrb = 0.44, mrb = 0.17 }
+Abdomen = { d_type = 4, bh = 3, mlf = 0.17, mrf = 0.17, mlb = 0.17, mrb = 0.17 }
+UpperArm = { d_type = 4, bh = 1, hlf = 0.23, mlf = 0.03, hrf = 0.23, mrf = 0.03, hlb = 0.23, mlb = 0.03, hrb = 0.23, mrb = 0.03 }
+LowerArm = { d_type = 4, bh = 2, mlf = 0.3, mrf = 0.3, mlb = 0.3, mrb = 0.3 }
+Hand = { d_type = 4, d_val = 2, d_var = 0.75, bh = 2, mlf = 0.2, mrf = 0.2, mlb = 0.2, mrb = 0.2 }
+UpperLeg = { d_type = 4, bh = 3, mlf = 0.13, llf = 0.18, mrf = 0.13, lrf = 0.18, mlb = 0.13, llb = 0.18, mrb = 0.13, lrb = 0.18 }
+LowerLeg = { d_type = 4, bh = 3, llf = 0.6, lrf = 0.6, llb = 0.6, lrb = 0.6 }
+Foot = { d_type = 4, d_val = 2, d_var = 0.75, bh = 3, llf = 0.22, lrf = 0.22, llb = 0.22, lrb = 0.22 }
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 87564
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 1
+extent = 1.0
+message = "RuschkAspectofGrael_Start"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 2
+extent = 1.0
+message = "RuschkAspectofGraelDericostVault_Start"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 3
+extent = 1.0
+message = "DericostVault_Flag"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 4
+extent = 1.0
+message = "BlackSpearTemple_Flag"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 5
+extent = 1.0
+message = "The Phylactery, and it appears unharmed, wonderful. With this, I can now truly help you with this Ruschk Aspect. I have managed to divine the location that the Aspect is hiding in. Go to 74.0 N, 28.6 W. Find the Aspect, kill it, and I will do the rest. Bring back proof of your involvement. From this range, it will be difficult to tell exactly who took part in this task."
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 87572
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "You were able to defeat the Aspect! Perhaps this shard will also make a suitable reward..."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "Lord Pyrovor chants over the shattered remains, which reform into a spear."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+delay = 1.0
+extent = 1.0
+message = "The power of the spear is strong, I've augmented it a bit myself. Place it somewhere secure and you should be able to tap its power there."
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 4
+extent = 1.0
+message = "RuschkAspectofGrael_Wait"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 5
+extent = 1.0
+message = "BlackSpearTemple_Flag"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 6
+extent = 1.0
+message = "RuschkAspectofGrael_Start"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 7
+extent = 1.0
+message = "GraelsChamber_Flag"
+
+[[weenie.emote.action]]
+type = "AwardLevelProportionalXP"
+order = 8
+extent = 1.0
+min_64 = 0
+max_64 = 64000000
+display = false
+percent = 1.0
+
+[[weenie.emote.action]]
+type = "Give"
+order = 9
+extent = 1.0
+destination_type = 0
+weenie_class_id = 33717
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Give"
+order = 10
+extent = 1.0
+destination_type = 0
+weenie_class_id = 87588
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 33717
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "The Spear does not suit you? Very well, take this instead."
+
+[[weenie.emote.action]]
+type = "AwardXP"
+order = 2
+extent = 1.0
+amount_64 = 3500000
+hero_xp_64 = 0
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+order = 1
+extent = 1.0
+message = "Level_0-100"
+min = 0
+max = 100
+stat = 25
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "RuschkAspectofGrael_Wait"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "I have nothing more for you at this time."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "RuschkAspectofGrael_Start"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Have you met with any success in gaining access to the Ruschk Aspect of Grael? You will find the portal to his 'Sanctuary' at 74.0 N, 28.6 W."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "RuschkAspectofGraelDericostVault_Start"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Any success with getting me the Phylactery? The Vault is located at 74.7 N, 24.6 W."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "RuschkAspectofGrael_Wait"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "RuschkAspectofGrael_Start"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "RuschkAspectofGrael_Start"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "RuschkAspectofGraelDericostVault_Start"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "RuschkAspectofGraelDericostVault_Start"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Greetings to you, child of Ispar. I have studied your kind for some time, which is why I was chosen to meet with you now. If you seek to bring battle to the Ruschk Aspect of Grael, I can set you upon that path. First, you must gain for me something that belongs to my people, but was recently lost to us. It is a Phylactery, which I can use, with some small modification, to aid in containing the Ruschk Aspect of Grael for some time."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "I have opened the portal to the Vault the Phylactery was contained in at 74.7 N, 24.6 W. Go there, defeat whatever of Grael's forces gets in your way. Bring the Phylactery back to me, so that I can use it to aid you."
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 2
+extent = 1.0
+message = "DericostVault_Flag"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 3
+delay = 1.0
+extent = 1.0
+message = "Lord Pyrovor chants for a moment, and a slight chill covers your body."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 4
+delay = 1.0
+extent = 1.0
+message = "There, I have attuned your essence to the portal, so you may gain entry to the Vault. Good luck, Isparian."
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 5
+extent = 1.0
+message = "RuschkAspectofGraelDericostVault_Start"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "Level_0-100"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "RuschkAspectofGrael_Wait"
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "Level_0-100"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "I appreciate your enthusiasm, Isparian, but I cannot use your aid. There are magics in place, set by Grael, to prohibit one of your strength from entering the hiding place of his Ruschk Aspect. Seek those aiding with the other Aspects."

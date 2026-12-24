@@ -1,0 +1,101 @@
+[[weenie]]
+class = 88436
+class_name = "ace88436-obsidianaltar"
+type = "Creature"
+last_modified = "2023-04-09 17:44:47"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "inferred: shares its quest flags with classes of this patch" }
+
+[weenie.int]
+ItemType = 16
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+PhysicsState = 6292504
+RadarBlipColor = 8
+ShowableOnRadar = 4
+
+[weenie.bool]
+Stuck = true
+AllowGive = true
+Attackable = false
+AiImmobile = true
+DontTurnOrMoveWhenGiving = true
+NpcLooksLikeObject = true
+
+[weenie.float]
+UseRadius = 3.0
+
+[weenie.string]
+Name = "Obsidian Altar"
+
+[weenie.did]
+Setup = 0x0200096A
+MotionTable = 0x0900013D
+SoundTable = 0x20000015
+Icon = 0x0600698C
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 88430
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You present the head of the Blight Lord to the Altar, and the device seems to absorb the foul, rotting head into itself with an unmistakable air of satisfaction. There is a flash of light, and you find that something has been dropped into your pack..."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+delay = 1.0
+extent = 1.0
+destination_type = 0
+weenie_class_id = 38456
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "AwardLevelProportionalXP"
+order = 2
+extent = 1.0
+min_64 = 0
+max_64 = 65782362
+display = false
+percent = 0.1
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 3
+delay = 1.0
+extent = 1.0
+message = "The altar whispers in your mind, \"You have cleansed the taint... for now. Receive your reward, and be on your way...\""
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 4
+extent = 1.0
+message = "BlightLordLairWait1008"
+
+[[weenie.emote.action]]
+type = "TeleportTarget"
+order = 5
+extent = 1.0
+obj_cell_id = 0x312A002C
+origin_x = 128.686
+origin_y = 87.4922
+origin_z = 68.9517
+angles_w = 0.403651
+angles_x = 0.0
+angles_y = 0.0
+angles_z = -0.914913
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "A voice whispers in your head, \"Ashes for ashes, blood for blood... Give us the head of the desecrator and the Wheel shall turn anew.\""

@@ -1,0 +1,241 @@
+[[weenie]]
+class = 32107
+class_name = "ace32107-aunruperea"
+type = "Creature"
+last_modified = "2022-08-22 03:09:27"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/Under_Cover_of_Night)" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 57
+PaletteTemplate = 8
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+Level = 80
+PhysicsState = 6292504
+RadarBlipColor = 8
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+
+[weenie.bool]
+Stuck = true
+IgnoreCollisions = true
+ReportCollisions = true
+GravityStatus = true
+Attackable = false
+ReportCollisionsAsEnvironment = true
+AllowEdgeSlide = true
+
+[weenie.float]
+DefaultScale = 1.2
+UseRadius = 3.0
+
+[weenie.string]
+Name = "Aun Ruperea"
+Template = "Voracious Hunter"
+
+[weenie.did]
+Setup = 0x02000A7D
+MotionTable = 0x09000001
+SoundTable = 0x20000013
+PaletteBase = 0x04001140
+ClothingBase = 0x100002E1
+Icon = 0x0600210C
+
+[weenie.attribute]
+Strength = { init_level = 145 }
+Endurance = { init_level = 150 }
+Quickness = { init_level = 130 }
+Coordination = { init_level = 125 }
+Focus = { init_level = 40 }
+Self = { init_level = 20 }
+
+[weenie.vital]
+MaxHealth = { init_level = 100, current_level = 175 }
+MaxStamina = { init_level = 100, current_level = 250 }
+MaxMana = { init_level = 100, current_level = 120 }
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 11296
+palette = 8
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.085
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000051
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.1
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000052
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.15
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000053
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.2
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000054
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 1
+extent = 1.0
+message = "VoraciousEaterKillTask"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "VoraciousEaterKillTask"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Many beasts of tooth and boil have you slain. You do your xuta proud."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "VoraciousEaterKillcount@50"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Ah, buhdi, you do my xuta a grand service. I thank you."
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 1
+extent = 1.0
+message = "VoraciousEaterKillcount"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 2
+extent = 1.0
+message = "VoraciousEaterKillTask"
+
+[[weenie.emote.action]]
+type = "AwardNoShareXP"
+order = 3
+extent = 1.0
+amount_64 = 2600000
+hero_xp_64 = 0
+
+[[weenie.emote.action]]
+type = "AddCharacterTitle"
+order = 4
+extent = 1.0
+amount = 149
+
+[[weenie.emote.action]]
+type = "Give"
+order = 5
+extent = 1.0
+destination_type = 0
+weenie_class_id = 32112
+stack_size = 0
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 6
+delay = 1.0
+extent = 1.0
+message = "You are indeed a Voracious Hunter."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "VoraciousEaterKillcount@1-49"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Return to me when you have slayed 50 of the Voracious Eaters."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "VoraciousEaterKillTask"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "VoraciousEaterKillcount@50"
+min = 50
+max = 2147483647
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "VoraciousEaterKillcount@50"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "VoraciousEaterKillcount@1-49"
+min = 1
+max = 49
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "VoraciousEaterKillcount@1-49"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "With the arrival of the blue-skins come the creatures of tooth and boil. The gray ones call them simply Eaters, and aptly named they are."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "These Eaters have wrought much destruction on my brothers. I require assistance in ridding the Aun of these beasts. There is a particular breed of Eater, the one they call Voracious. You must aid me. Slay 50 of the Voracious Eater and I will sing your name to the elders of my xuta."
+
+[[weenie.emote.action]]
+type = "SetQuestCompletions"
+order = 2
+extent = 1.0
+message = "VoraciousEaterKillcount"
+amount = 0

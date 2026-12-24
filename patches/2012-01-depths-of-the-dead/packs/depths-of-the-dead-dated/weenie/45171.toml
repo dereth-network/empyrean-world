@@ -1,0 +1,165 @@
+[[weenie]]
+class = 45171
+class_name = "ace45171-guardianstatue"
+type = "Creature"
+last_modified = "2025-08-05 05:31:31"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "by id: class id between classes named in 2012-01-depths-of-the-dead" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 13
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 1
+Level = 220
+TargetingTactic = 9
+PhysicsState = 1032
+RadarBlipColor = 8
+ShowableOnRadar = 4
+XpOverride = 1400000
+
+[weenie.bool]
+Stuck = true
+AiUsesMana = true
+IgnoreCollisions = false
+ReportCollisions = true
+Ethereal = false
+NpcLooksLikeObject = true
+
+[weenie.float]
+HeartbeatInterval = 5.0
+HeartbeatTimestamp = 0.0
+HealthRate = 8.0
+StaminaRate = 3.0
+ManaRate = 5.0
+ArmorModVsSlash = 1.0
+ArmorModVsPierce = 1.0
+ArmorModVsBludgeon = 0.75
+ArmorModVsCold = 1.0
+ArmorModVsFire = 1.0
+ArmorModVsAcid = 1.0
+ArmorModVsElectric = 1.0
+VisualAwarenessRange = 12.0
+PowerupTime = 1.0
+ChargeSpeed = 1.0
+DefaultScale = 1.2
+ResistSlash = 0.55
+ResistPierce = 0.55
+ResistBludgeon = 0.75
+ResistFire = 0.45
+ResistCold = 0.45
+ResistAcid = 0.55
+ResistElectric = 0.45
+ResistHealthBoost = 1.0
+ResistStaminaDrain = 1.0
+ResistStaminaBoost = 1.0
+ResistManaDrain = 1.0
+ResistManaBoost = 1.0
+AiUseMagicDelay = 2.0
+ObviousRadarRange = 10.0
+AiAcquireHealth = 2.0
+ResistHealthDrain = 1.0
+
+[weenie.string]
+Name = "Guardian Statue"
+KillQuest = "KillTaskGuardianStatue"
+
+[weenie.did]
+Setup = 0x0200101A
+MotionTable = 0x090001E8
+SoundTable = 0x20000015
+CombatTable = 0x3000003A
+ClothingBase = 0x10000728
+Icon = 0x0600304D
+DeathTreasureType = 0x000003E8
+
+[weenie.attribute]
+Strength = { init_level = 420 }
+Endurance = { init_level = 500 }
+Quickness = { init_level = 420 }
+Coordination = { init_level = 450 }
+Focus = { init_level = 400 }
+Self = { init_level = 400 }
+
+[weenie.vital]
+MaxHealth = { init_level = 7750, current_level = 8000 }
+MaxStamina = { init_level = 5000, current_level = 4500 }
+MaxMana = { init_level = 4600, current_level = 5000 }
+
+[weenie.skill]
+MeleeDefense = { sac = 3, init_level = 340 }
+MissileDefense = { sac = 3, init_level = 420 }
+MagicDefense = { sac = 3, init_level = 300 }
+CreatureEnchantment = { sac = 3, init_level = 150 }
+ItemEnchantment = { sac = 3, init_level = 150 }
+LifeMagic = { sac = 3, init_level = 150 }
+WarMagic = { sac = 3, init_level = 150 }
+UnarmedCombat = { sac = 3, init_level = 340 }
+
+[weenie.body_part]
+Head = { d_type = 2, d_val = 200, d_var = 0.75, base_armor = 650, armor_vs_slash = 650, armor_vs_pierce = 650, armor_vs_bludgeon = 488, armor_vs_cold = 650, armor_vs_fire = 650, armor_vs_acid = 650, armor_vs_electric = 650, bh = 1, hlf = 0.4, mlf = 0.1, hrf = 0.4, mrf = 0.1 }
+FrontLeg = { d_type = 1, d_val = 200, d_var = 0.75, base_armor = 650, armor_vs_slash = 650, armor_vs_pierce = 650, armor_vs_bludgeon = 488, armor_vs_cold = 650, armor_vs_fire = 650, armor_vs_acid = 650, armor_vs_electric = 650, bh = 3, mlf = 0.2, llf = 0.8, mrf = 0.2, lrf = 0.8 }
+RearLeg = { d_type = 1, d_val = 200, d_var = 0.75, base_armor = 650, armor_vs_slash = 650, armor_vs_pierce = 650, armor_vs_bludgeon = 488, armor_vs_cold = 650, armor_vs_fire = 650, armor_vs_acid = 650, armor_vs_electric = 650, bh = 3, hlb = 0.1, mlb = 0.3, llb = 0.7, hrb = 0.1, mrb = 0.3, lrb = 0.7 }
+Torso = { d_type = 4, base_armor = 650, armor_vs_slash = 650, armor_vs_pierce = 650, armor_vs_bludgeon = 488, armor_vs_cold = 650, armor_vs_fire = 650, armor_vs_acid = 650, armor_vs_electric = 650, bh = 2, hlf = 0.6, mlf = 0.7, llf = 0.2, hrf = 0.6, mrf = 0.7, lrf = 0.2, hlb = 0.9, mlb = 0.7, llb = 0.3, hrb = 0.9, mrb = 0.7, lrb = 0.3 }
+Breath = { d_type = 8, d_val = 200, d_var = 0.5 }
+
+[weenie.spell_book]
+2074 = 2.02
+2166 = 2.02
+2168 = 2.03
+2172 = 2.03
+2212 = 2.02
+2264 = 2.02
+2318 = 2.02
+2320 = 2.02
+4425 = 2.05
+4426 = 2.06
+4427 = 2.05
+4447 = 2.05
+4451 = 2.06
+4455 = 2.05
+
+[[weenie.create_list]]
+destination_type = 9
+weenie_class_id = 45151
+shade = 0.8
+
+[[weenie.create_list]]
+destination_type = 9
+shade = 0.2
+
+[[weenie.create_list]]
+destination_type = 9
+weenie_class_id = 45151
+shade = 0.8
+
+[[weenie.create_list]]
+destination_type = 9
+shade = 0.2
+
+[[weenie.create_list]]
+destination_type = 9
+weenie_class_id = 45151
+shade = 0.8
+
+[[weenie.create_list]]
+destination_type = 9
+shade = 0.2
+
+[[weenie.create_list]]
+destination_type = 9
+weenie_class_id = 6353
+shade = 0.04
+
+[[weenie.create_list]]
+destination_type = 9
+shade = 0.96
+
+[[weenie.create_list]]
+destination_type = 9
+weenie_class_id = 45193
+shade = 0.8
+
+[[weenie.create_list]]
+destination_type = 9
+shade = 0.2

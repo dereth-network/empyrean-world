@@ -1,0 +1,262 @@
+[[weenie]]
+class = 70264
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "set again as what its lists name comes; dated: the Harvest Reapers come in October 2007 (https://wiki.dereth.network/wiki/The_Majestic_Pumpkin)" }
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 32204
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "These appear to be the cause of the problem. Someone has sown the seed of anger in my patches. Here, take this Golden Pumpkin as a reward my friend."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 2
+extent = 1.0
+destination_type = 0
+weenie_class_id = 32202
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 34082
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Amazing this little seed resisted the corruption of the Pumpkin Lord. I shall give this seed the gift of growth."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 2
+delay = 0.5
+extent = 1.0
+message = "The Majestic Pumpkin blows it's warm loamy breath over the seed. The seed splits, unfolding green leaves and growing into a thick vine dotted with small orange pumpkin buds."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+delay = 0.5
+extent = 1.0
+message = "Please take care of this vine for me. It will thrive on your caring and attention."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 4
+extent = 1.0
+destination_type = 0
+weenie_class_id = 34087
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 5
+delay = 0.5
+extent = 1.0
+message = "Be sure to take it's pumpkins out for a walk every once in awhile."
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 1
+extent = 1.0
+message = "KillTaskPumpkinLord"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "KillTask-PumpkinLord@KillTaskInProgress"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "KillTask-PumpkinLord@KillTaskCompleted"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "KillTask-PumpkinLord@KillTaskCompleted"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+extent = 1.0
+message = "KillTask-PumpkinLord"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "My thanks to you child. You have killed three of the Pumpkin Lords."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "The corruption of my spirit has subsided. I will soon be be able to set down roots and sleep for another year."
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 3
+extent = 1.0
+message = "KillTaskPumpkinLordRewards"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "KillTask-PumpkinLord@KillTaskCompleted"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You must find more Pumpkin Lords. Return to me when you have ensured the safety of Dereth's Pumpkin Patches."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "KillTask-PumpkinLord@KillTaskInProgress"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Do not fear me friend. I am a spirit of the earth and I would have you help me."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 0.5
+extent = 1.0
+message = "A few days ago I witnessed a terrible evil while visiting one of the growing places. A monstrous form was moving in the patch. It's shape was that of a huge man, but it's body was made of my kin. I do not wish to speak of what :I found in the patch after destroying the abomination. Know that it fills me with a great sadness and rage."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "I will not abide with these perversions of my kin. Find three of these Pumpkin Lords, as they call themselves, and destroy them. Return to me when your task is complete and I will reward you as best I can."
+
+[[weenie.emote.action]]
+type = "SetQuestCompletions"
+order = 3
+extent = 1.0
+message = "KillTask-PumpkinLord"
+amount = 0
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 4
+delay = 0.5
+extent = 1.0
+message = "Kill 3 Pumpkin Lords and return to the Majestic Pumpkin."
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "KillTaskPumpkinLord"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "KillTask-PumpkinLord@KillTaskInProgress"
+min = 1
+max = 2147483647
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.2
+quest = "KillTaskPumpkinLordRewards"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+destination_type = 0
+weenie_class_id = 32211
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.4
+quest = "KillTaskPumpkinLordRewards"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+destination_type = 0
+weenie_class_id = 32198
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.6
+quest = "KillTaskPumpkinLordRewards"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+destination_type = 0
+weenie_class_id = 32206
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.8
+quest = "KillTaskPumpkinLordRewards"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+destination_type = 0
+weenie_class_id = 34190
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "KillTaskPumpkinLordRewards"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+destination_type = 0
+weenie_class_id = 34095
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false

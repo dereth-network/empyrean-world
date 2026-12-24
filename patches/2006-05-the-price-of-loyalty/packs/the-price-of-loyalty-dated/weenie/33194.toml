@@ -1,0 +1,362 @@
+[[weenie]]
+class = 33194
+class_name = "ace33194-barsinni"
+type = "Creature"
+last_modified = "2022-08-22 03:09:27"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/The_Price_of_Loyalty)" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 31
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+Level = 100
+PhysicsState = 6292504
+RadarBlipColor = 8
+Gender = 1
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+HeritageGroup = 4
+
+[weenie.bool]
+Stuck = true
+AllowGive = true
+Attackable = false
+
+[weenie.float]
+HeartbeatInterval = 5.0
+HeartbeatTimestamp = 0.0
+HealthRate = 0.16
+StaminaRate = 5.0
+ManaRate = 1.0
+ResetInterval = 300.0
+ArmorModVsSlash = 0.9
+ArmorModVsPierce = 1.0
+ArmorModVsBludgeon = 1.1
+ArmorModVsCold = 0.4
+ArmorModVsFire = 0.4
+ArmorModVsAcid = 1.0
+ArmorModVsElectric = 0.6
+UseRadius = 3.0
+ResistSlash = 1.0
+ResistPierce = 1.0
+ResistBludgeon = 1.0
+ResistFire = 1.0
+ResistCold = 1.0
+ResistAcid = 1.0
+ResistElectric = 1.0
+ResistHealthBoost = 1.0
+ResistStaminaDrain = 1.0
+ResistStaminaBoost = 1.0
+ResistManaDrain = 1.0
+ResistManaBoost = 1.0
+ObviousRadarRange = 10.0
+ResistHealthDrain = 1.0
+
+[weenie.string]
+Name = "Barsinni"
+
+[weenie.did]
+Setup = 0x02000001
+MotionTable = 0x09000001
+SoundTable = 0x20000001
+Icon = 0x06001036
+
+[weenie.attribute]
+Strength = { init_level = 260 }
+Endurance = { init_level = 250 }
+Quickness = { init_level = 260 }
+Coordination = { init_level = 320 }
+Focus = { init_level = 210 }
+Self = { init_level = 200 }
+
+[weenie.vital]
+MaxHealth = { current_level = 125 }
+MaxStamina = { current_level = 250 }
+MaxMana = { current_level = 200 }
+
+[weenie.skill]
+MeleeDefense = { sac = 2, init_level = 2 }
+MissileDefense = { sac = 2, init_level = 2 }
+UnarmedCombat = { sac = 2, init_level = 2 }
+
+[weenie.body_part]
+Head = { d_type = 4, bh = 1, hlf = 0.33, hrf = 0.33, hlb = 0.33, hrb = 0.33 }
+Chest = { d_type = 4, bh = 2, hlf = 0.44, mlf = 0.17, hrf = 0.44, mrf = 0.17, hlb = 0.44, mlb = 0.17, hrb = 0.44, mrb = 0.17 }
+Abdomen = { d_type = 4, bh = 3, mlf = 0.17, mrf = 0.17, mlb = 0.17, mrb = 0.17 }
+UpperArm = { d_type = 4, bh = 1, hlf = 0.23, mlf = 0.03, hrf = 0.23, mrf = 0.03, hlb = 0.23, mlb = 0.03, hrb = 0.23, mrb = 0.03 }
+LowerArm = { d_type = 4, bh = 2, mlf = 0.3, mrf = 0.3, mlb = 0.3, mrb = 0.3 }
+Hand = { d_type = 4, d_val = 2, d_var = 0.75, bh = 2, mlf = 0.2, mrf = 0.2, mlb = 0.2, mrb = 0.2 }
+UpperLeg = { d_type = 4, bh = 3, mlf = 0.13, llf = 0.18, mrf = 0.13, lrf = 0.18, mlb = 0.13, llb = 0.18, mrb = 0.13, lrb = 0.18 }
+LowerLeg = { d_type = 4, bh = 3, llf = 0.6, lrf = 0.6, llb = 0.6, lrb = 0.6 }
+Foot = { d_type = 4, d_val = 2, d_var = 0.75, bh = 3, llf = 0.22, lrf = 0.22, llb = 0.22, lrb = 0.22 }
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 28607
+palette = 93
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 28606
+palette = 14
+shade = 1.0
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 32687
+palette = 1
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 87536
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "So it seems to me that our messenger was intercepted, and most likely by these people he spotted... You must investigate this assassins' hideout he wrote of. It says here that the hideout is not that far east of where he was brought down. Go there and retrieve the message he was carrying for us. For now, I will reward you for finding this page of the messenger's note..."
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 2
+extent = 1.0
+message = "LostMessengerQuest_Start"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 3
+extent = 1.0
+message = "LostMessengerInterceptedQuest_Start"
+
+[[weenie.emote.action]]
+type = "AwardLevelProportionalXP"
+order = 4
+extent = 1.0
+min_64 = 0
+max_64 = 16000000
+display = false
+percent = 0.01
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 87537
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+extent = 1.0
+message = "Barsinni calms himself down and looks steadily at you."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "The betraying bastards. How dare they double-cross us on our own double-cross! The information we gave them was valid, but incomplete. The ritual will fail catastrophically without Count Dardante there to guide their clumsy efforts! Those fools of the Raven Hand may have doomed us all!"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+delay = 1.0
+extent = 1.0
+message = "Very well. Preparations must be made. We will all be terribly busy in the coming days, I am sure. I must reward you for your loyal service."
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 4
+extent = 1.0
+message = "LostMessengerQuest_Wait"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 5
+extent = 1.0
+message = "LostMessengerInterceptedQuest_Start"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 6
+extent = 1.0
+message = "AssassinsHideout_Flag"
+
+[[weenie.emote.action]]
+type = "AwardLevelProportionalXP"
+order = 7
+extent = 1.0
+min_64 = 0
+max_64 = 68000000
+display = false
+percent = 0.06
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+order = 1
+extent = 1.0
+message = "Level_120-999"
+min = 120
+max = 999
+stat = 25
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "LostMessengerQuest_Wait"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You've already retrieved the Intercepted Note for me, haven't you? I don't have anything else for you at the moment."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "LostMessengerQuest_Start"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "I told you, our messenger vanished in a Direlands valley northeast of Ayan Baqur, somewhere around 83 W, 54 S."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "LostMessengerInterceptedQuest_Start"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Did you need me to remind you of the location of the Assassin Hideout? It's east of where our messenger was brought down. So I would start with the corpse and head east."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "LostMessengerQuest_Wait"
+
+[[weenie.emote.action]]
+type = "InqOwnsItems"
+extent = 1.0
+message = "OwnsItem-87536"
+destination_type = 0
+weenie_class_id = 87536
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "LostMessengerQuest_Start"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "LostMessengerInterceptedQuest_Start"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "LostMessengerInterceptedQuest_Start"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Come closer, friend, you might be able to help me. One of our messengers vanished on the way back from a meeting with some, ah, new associates. He was last seen in a wooded Direlands valley, around 83 W, 54 S. He was bringing back some very important information for us. We must assume he was intercepted. Find him, but most importantly, find the information he was bringing back to us!"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 1
+extent = 1.0
+message = "LostMessengerQuest_Start"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 2
+extent = 1.0
+message = "AssassinsHideout_Flag"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "Level_120-999"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "LostMessengerQuest_Wait"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "OwnsItem-87536"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You found the lost messenger's journal? That would be valuable information... Please hand it over."
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "OwnsItem-87537"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You have the Intercepted Note? What are you waiting for? Please hand it over."
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "OwnsItem-87536"
+
+[[weenie.emote.action]]
+type = "InqOwnsItems"
+extent = 1.0
+message = "OwnsItem-87537"
+destination_type = 0
+weenie_class_id = 87537
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "OwnsItem-87537"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "LostMessengerQuest_Start"
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "Level_120-999"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Return to me when you are stronger."

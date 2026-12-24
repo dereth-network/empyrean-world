@@ -1,0 +1,113 @@
+[[weenie]]
+class = 42431
+class_name = "ace42431-ciriaco"
+type = "Vendor"
+last_modified = "2021-11-17 16:56:08"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/Shedding_Skin)" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 31
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+Level = 135
+MerchandiseItemTypes = 0
+MerchandiseMinValue = 0
+MerchandiseMaxValue = 100000
+PhysicsState = 2098200
+Gender = 1
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+HeritageGroup = 4
+
+[weenie.bool]
+Stuck = true
+IgnoreCollisions = true
+ReportCollisions = true
+Ethereal = false
+GravityStatus = true
+Attackable = false
+DealMagicalItems = true
+ReportCollisionsAsEnvironment = true
+
+[weenie.float]
+BuyPrice = 1.0
+SellPrice = 1.0
+UseRadius = 3.0
+
+[weenie.string]
+Name = "Ciriaco"
+Template = "Master Tailor"
+
+[weenie.did]
+Setup = 0x02000001
+MotionTable = 0x09000001
+SoundTable = 0x20000001
+PaletteBase = 0x0400007E
+Icon = 0x06001036
+EyesTexture = 0x05001131
+NoseTexture = 0x0500117F
+MouthTexture = 0x050011DF
+EyesPalette = 0x040004B0
+SkinPalette = 0x04001B84
+AlternateCurrency = 0x00005096
+
+[weenie.attribute]
+Strength = { init_level = 260 }
+Endurance = { init_level = 290 }
+Quickness = { init_level = 200 }
+Coordination = { init_level = 290 }
+Focus = { init_level = 290 }
+Self = { init_level = 200 }
+
+[weenie.vital]
+MaxHealth = { init_level = 10, current_level = 495 }
+MaxStamina = { init_level = 10, current_level = 790 }
+MaxMana = { init_level = 10, current_level = 700 }
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 25703
+palette = 2
+shade = 1.0
+
+[[weenie.create_list]]
+destination_type = 4
+weenie_class_id = 42724
+stack_size = -1
+
+[[weenie.create_list]]
+destination_type = 4
+weenie_class_id = 42726
+stack_size = -1
+
+[[weenie.emote]]
+category = "Vendor"
+probability = 0.8
+vendor_type = 1
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Welcome. We master tailors have arrived to cure all your fashion ills."
+
+[[weenie.emote]]
+category = "Vendor"
+probability = 0.8
+vendor_type = 2
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Thank you for your business. Please return soon."
+
+[[weenie.emote]]
+category = "Vendor"
+probability = 0.8
+vendor_type = 4
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "I could tell you how it works, I know everything! And it says how right on the package."

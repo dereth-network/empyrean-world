@@ -1,0 +1,564 @@
+[[weenie]]
+class = 42237
+class_name = "ace42237-operationsspecialist"
+type = "Creature"
+last_modified = "2022-12-04 19:04:52"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/Winter's_Knight)" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 31
+PaletteTemplate = 9
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+Level = 200
+TargetingTactic = 13
+PhysicsState = 6292504
+RadarBlipColor = 8
+Gender = 1
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+XpOverride = 1100000
+HeritageGroup = 3
+Faction1Bits = 2
+SocietyRankEldweb = 1001
+
+[weenie.bool]
+Stuck = true
+Attackable = false
+
+[weenie.float]
+HeartbeatInterval = 5.0
+HeartbeatTimestamp = 0.0
+HealthRate = 2.0
+StaminaRate = 5.0
+ManaRate = 1.0
+ArmorModVsSlash = 1.0
+ArmorModVsPierce = 1.0
+ArmorModVsBludgeon = 1.0
+ArmorModVsCold = 1.0
+ArmorModVsFire = 1.0
+ArmorModVsAcid = 1.0
+ArmorModVsElectric = 1.0
+VisualAwarenessRange = 18.0
+UseRadius = 3.0
+ResistSlash = 1.0
+ResistPierce = 1.0
+ResistBludgeon = 1.0
+ResistFire = 1.0
+ResistCold = 1.0
+ResistAcid = 1.0
+ResistElectric = 1.0
+AiUseMagicDelay = 2.0
+ObviousRadarRange = 10.0
+AiAcquireHealth = 2.0
+ResistHealthDrain = 1.0
+
+[weenie.string]
+Name = "Operations Specialist"
+Template = "Society Officer"
+
+[weenie.did]
+Setup = 0x02000001
+MotionTable = 0x09000001
+SoundTable = 0x20000001
+CombatTable = 0x30000000
+PaletteBase = 0x0400007E
+ClothingBase = 0x10000757
+Icon = 0x06000FF1
+
+[weenie.attribute]
+Strength = { init_level = 240 }
+Endurance = { init_level = 200 }
+Quickness = { init_level = 250 }
+Coordination = { init_level = 200 }
+Focus = { init_level = 290 }
+Self = { init_level = 290 }
+
+[weenie.vital]
+MaxHealth = { init_level = 196, current_level = 296 }
+MaxStamina = { init_level = 196, current_level = 396 }
+MaxMana = { init_level = 196, current_level = 486 }
+
+[weenie.skill]
+MeleeDefense = { sac = 2, init_level = 132 }
+MissileDefense = { sac = 2, init_level = 149 }
+MagicDefense = { sac = 2, init_level = 170 }
+ManaConversion = { sac = 2, init_level = 149 }
+CreatureEnchantment = { sac = 2, init_level = 149 }
+LifeMagic = { sac = 2, init_level = 149 }
+WarMagic = { sac = 2, init_level = 149 }
+TwoHandedCombat = { sac = 2, init_level = 132 }
+UnarmedCombat = { sac = 2, init_level = 132 }
+
+[weenie.body_part]
+Head = { d_type = 4, base_armor = 250, armor_vs_slash = 250, armor_vs_pierce = 250, armor_vs_bludgeon = 250, armor_vs_cold = 250, armor_vs_fire = 250, armor_vs_acid = 250, armor_vs_electric = 250, bh = 1, hlf = 0.33, hrf = 0.33, hlb = 0.33, hrb = 0.33 }
+Chest = { d_type = 4, base_armor = 250, armor_vs_slash = 250, armor_vs_pierce = 250, armor_vs_bludgeon = 250, armor_vs_cold = 250, armor_vs_fire = 250, armor_vs_acid = 250, armor_vs_electric = 250, bh = 2, hlf = 0.44, mlf = 0.17, hrf = 0.44, mrf = 0.17, hlb = 0.44, mlb = 0.17, hrb = 0.44, mrb = 0.17 }
+Abdomen = { d_type = 4, base_armor = 250, armor_vs_slash = 250, armor_vs_pierce = 250, armor_vs_bludgeon = 250, armor_vs_cold = 250, armor_vs_fire = 250, armor_vs_acid = 250, armor_vs_electric = 250, bh = 3, mlf = 0.17, mrf = 0.17, mlb = 0.17, mrb = 0.17 }
+UpperArm = { d_type = 4, base_armor = 250, armor_vs_slash = 250, armor_vs_pierce = 250, armor_vs_bludgeon = 250, armor_vs_cold = 250, armor_vs_fire = 250, armor_vs_acid = 250, armor_vs_electric = 250, bh = 1, hlf = 0.23, mlf = 0.03, hrf = 0.23, mrf = 0.03, hlb = 0.23, mlb = 0.03, hrb = 0.23, mrb = 0.03 }
+LowerArm = { d_type = 4, base_armor = 250, armor_vs_slash = 250, armor_vs_pierce = 250, armor_vs_bludgeon = 250, armor_vs_cold = 250, armor_vs_fire = 250, armor_vs_acid = 250, armor_vs_electric = 250, bh = 2, mlf = 0.3, mrf = 0.3, mlb = 0.3, mrb = 0.3 }
+Hand = { d_type = 4, d_val = 4, d_var = 0.75, base_armor = 250, armor_vs_slash = 250, armor_vs_pierce = 250, armor_vs_bludgeon = 250, armor_vs_cold = 250, armor_vs_fire = 250, armor_vs_acid = 250, armor_vs_electric = 250, bh = 2, mlf = 0.2, mrf = 0.2, mlb = 0.2, mrb = 0.2 }
+UpperLeg = { d_type = 4, base_armor = 250, armor_vs_slash = 250, armor_vs_pierce = 250, armor_vs_bludgeon = 250, armor_vs_cold = 250, armor_vs_fire = 250, armor_vs_acid = 250, armor_vs_electric = 250, bh = 3, mlf = 0.13, llf = 0.18, mrf = 0.13, lrf = 0.18, mlb = 0.13, llb = 0.18, mrb = 0.13, lrb = 0.18 }
+LowerLeg = { d_type = 4, base_armor = 250, armor_vs_slash = 250, armor_vs_pierce = 250, armor_vs_bludgeon = 250, armor_vs_cold = 250, armor_vs_fire = 250, armor_vs_acid = 250, armor_vs_electric = 250, bh = 3, llf = 0.6, lrf = 0.6, llb = 0.6, lrb = 0.6 }
+Foot = { d_type = 4, d_val = 8, d_var = 0.75, base_armor = 250, armor_vs_slash = 250, armor_vs_pierce = 250, armor_vs_bludgeon = 250, armor_vs_cold = 250, armor_vs_fire = 250, armor_vs_acid = 250, armor_vs_electric = 250, bh = 3, llf = 0.22, lrf = 0.22, llb = 0.22, lrb = 0.22 }
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 1.0
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "InqMyQuest"
+extent = 1.0
+message = "SocietyAugNeedReward_0210@Countdown"
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "SocAugDocumentsRead"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "SocietyAugNeedReward_0210@Countdown"
+
+[[weenie.emote.action]]
+type = "InqMyQuest"
+extent = 1.0
+message = "SocietyAugInProgress_0611@Countdown"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "SocietyAugInProgressWait@Cooldown"
+
+[[weenie.emote.action]]
+type = "InqMyQuest"
+extent = 1.0
+message = "SocietyAugInProgress_0611@Cooldown"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "SocietyAugInProgress_0611@Cooldown"
+
+[[weenie.emote.action]]
+type = "EraseMyQuest"
+extent = 1.0
+message = "SocietyAugInProgress_0611"
+
+[[weenie.emote.action]]
+type = "EraseMyQuest"
+order = 1
+extent = 1.0
+message = "SocietyAugInProgressWait"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "SocAugDocumentsRead"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "HasReadDocumentsGiveReward"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "SocietyAugReward_0210"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Please do not waste my time any further, I must find a soldier brave enough to embark on this mission."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+extent = 1.0
+message = "You must wait %tqt before attempting this quest again."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "SocietyAugInProgress_0611"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Please do not waste my time any further, I must find a soldier brave enough to embark on this mission."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+extent = 1.0
+message = "You must wait %tqt before attempting this quest again"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "SocietyAugInProgress_0611@Use"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "We currently have operatives in the field, if you check back shortly I may have a new mission for you."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+extent = 1.0
+message = "There are %mxqt left until the next mission can depart."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "SocietyAugInProgress_0611@Countdown"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "CleanupMission"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "SocietyAugNeedReward_0210@Countdown"
+
+[[weenie.emote.action]]
+type = "InqMyQuest"
+extent = 1.0
+message = "SocietyAugInProgressWait@Cooldown"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "SocietyAugInProgress_0611@Cooldown"
+
+[[weenie.emote.action]]
+type = "StampMyQuest"
+extent = 1.0
+message = "SocietyAugInProgress_0611"
+
+[[weenie.emote.action]]
+type = "StopEvent"
+order = 1
+extent = 1.0
+message = "WebAugRunVersusBlood"
+
+[[weenie.emote.action]]
+type = "StopEvent"
+order = 2
+extent = 1.0
+message = "WebAugRunVersusWeb"
+
+[[weenie.emote.action]]
+type = "StopEvent"
+order = 3
+extent = 1.0
+message = "WebAugRunVersusHand"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "SocAugDocumentsRead"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "SocietyAugReward_0210"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "SocietyAugReward_0210"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "SocietyAugInProgress_0611"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "SocietyAugInProgress_0611"
+
+[[weenie.emote.action]]
+type = "InqMyQuest"
+extent = 1.0
+message = "SocietyAugInProgress_0611@Use"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "SocietyAugInProgress_0611@Use"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "We have an important mission if you feel up to it, we need you to infiltrate a society and find out what their plans are."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Also while inside see what you can do to sabotage the society."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "We need you to do this alone to minimize the risk to our own society. Do you think you are up to it?"
+
+[[weenie.emote.action]]
+type = "InqYesNo"
+order = 3
+extent = 1.0
+message = "InqYesNo"
+test_string = "You will have 40 minutes to complete this quest. Do you wish to begin?"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "InqYesNo"
+
+[[weenie.emote.action]]
+type = "StopEvent"
+extent = 1.0
+message = "WebAugRunBooter"
+
+[[weenie.emote.action]]
+type = "TakeItems"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 42313
+stack_size = -1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "TakeItems"
+order = 2
+extent = 1.0
+destination_type = 0
+weenie_class_id = 42311
+stack_size = -1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "TakeItems"
+order = 3
+extent = 1.0
+destination_type = 0
+weenie_class_id = 42312
+stack_size = -1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "TakeItems"
+order = 4
+extent = 1.0
+destination_type = 0
+weenie_class_id = 42346
+stack_size = -1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "TakeItems"
+order = 5
+extent = 1.0
+destination_type = 0
+weenie_class_id = 42344
+stack_size = -1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "TakeItems"
+order = 6
+extent = 1.0
+destination_type = 0
+weenie_class_id = 42345
+stack_size = -1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 7
+extent = 1.0
+message = "Very well, do not disappoint me."
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 8
+extent = 1.0
+message = "SocietyAugNeedReward_0210"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 9
+extent = 1.0
+message = "SocietyAugInProgress_0611"
+
+[[weenie.emote.action]]
+type = "StampMyQuest"
+order = 10
+extent = 1.0
+message = "SocietyAugNeedReward_0210"
+
+[[weenie.emote.action]]
+type = "StampMyQuest"
+order = 11
+extent = 1.0
+message = "SocietyAugInProgress_0611"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 12
+extent = 1.0
+message = "AugRunCaptiveFreed"
+
+[[weenie.emote.action]]
+type = "CastSpellInstant"
+order = 13
+extent = 1.0
+spell_id = 5181
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 14
+extent = 1.0
+message = "StartMission"
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "InqYesNo"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Please do not waste my time any further, I must find a soldier brave enough to embark on this mission."
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "HasReadDocumentsGiveReward"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+extent = 1.0
+message = "SocAugDocumentsRead"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 1
+extent = 1.0
+message = "SocAugCommanderDefeated"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 2
+extent = 1.0
+message = "SocietyAugReward_0210"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 3
+extent = 1.0
+message = "SocietyAugNeedReward_0210"
+
+[[weenie.emote.action]]
+type = "Give"
+order = 4
+extent = 1.0
+destination_type = 0
+weenie_class_id = 29295
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 5
+extent = 1.0
+message = "Ahh that is most useful, you did well soldier."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 6
+extent = 1.0
+message = "You have certainly earned this, we will certainly be able to use you again in the future."
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 7
+extent = 1.0
+message = "CleanupMission"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.5
+quest = "StartMission"
+
+[[weenie.emote.action]]
+type = "StartEvent"
+extent = 1.0
+message = "WebAugRunVersusHand"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "StartMission"
+
+[[weenie.emote.action]]
+type = "StartEvent"
+extent = 1.0
+message = "WebAugRunVersusBlood"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "CleanupMission"
+
+[[weenie.emote.action]]
+type = "EraseMyQuest"
+extent = 1.0
+message = "SocietyAugNeedReward_0210"
+
+[[weenie.emote.action]]
+type = "EraseMyQuest"
+order = 1
+extent = 1.0
+message = "SocietyAugInProgress_0611"
+
+[[weenie.emote.action]]
+type = "StartEvent"
+order = 2
+extent = 1.0
+message = "WebAugRunBooter"
+
+[[weenie.emote.action]]
+type = "StampMyQuest"
+order = 3
+extent = 1.0
+message = "SocietyAugInProgressWait"

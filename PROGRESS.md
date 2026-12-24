@@ -1,6 +1,6 @@
 # Progress
 
-As of 2026-11-26.
+As of 2026-12-21.
 
 ## The lineage
 
@@ -9,16 +9,138 @@ As of 2026-11-26.
   `patches/`. Every one has its `patch.toml` and a `NOTES.md` (a short summary and links to the wiki).
   `PATCHES.toml` lists them all with their links and what is known of their data files.
 - **All 63 patches before Infiltration have drafted rows** (below, "Drafted from ids"), all
-  unwritten. The rest have no packs yet.
+  unwritten.
+- **All 101 patches from Throne of Destiny to Spring 2014 have drafted rows** ("Drafted from ids, from
+  Throne of Destiny on"), all unwritten. The academy, Pathwardens, starting supplies, Facility Hub and Town
+  Network have hand-made packs beside them, which win. Changes to
+  older content, and removals, are drafted where something dates them.
+- **Returning characters** can cross four changes to training. Repercussions
+  refunds Appraisal, Festivus converts the specialization bonus, All That They
+  Survey grants Salvaging and Master of Arms consolidates the weapon skills.
+  These use the saved character and the last layer applied at login. The
+  first available tables after a missing capture supply the changed skills
+  and creation costs. See each patch's notes for the dates and assumptions.
 - **Two are checkpoints**, each pinned in its `checkpoint.toml`, its placements keyed in `keys.toml`:
   - `2005-02-infiltration`, to ACE-World-16PY v0.8.8;
   - `2014-05-may-patch`, the last monthly patch, to ACE-World-16PY-Patches v0.9.296. It is the game at the
     shutdown on 2017-01-31: the May 2014 content plus the hotfixes of 2015-05-14 and 2015-06-12, each
     with a new client and a small data update. No content patch shipped after May 2014.
 
-  The drafted rows below Infiltration are its release's own rows, so its world is still its release's
-  exactly, with no drift to acknowledge; the patches between the two checkpoints are empty. The changes
-  below are what each release changed of the snapshot before it.
+  The Infiltration checkpoint takes its pinned values for two portal destinations, the winter
+  encounter generator, a Mosswart spell and a Frost Infusion in Bandit Castle. Its
+  `drift.toml` records why.
+
+### Starting a character
+
+- [The Widening Gyre](patches/2001-10-the-widening-gyre/) raises the starting purse
+  to 500 pyreals. Infiltration keeps that amount in its own starter table.
+- [Throne of Destiny](patches/2005-07-throne-of-destiny/NOTES.md) opens 100 academies.
+  In January 2009 the starting list drops to five copies per town.
+- [Toward Ancient Shores](patches/2006-07-toward-ancient-shores/) adds the
+  Pathwardens, tokens and chests. The next patch raises the purse to 10,000.
+  Robes follow in March 2009, trinkets in October and town guides in November 2011.
+- Weapon grants follow the older skills until Master of Arms. The starting weapons
+  and ammunition at the expansion are reconstructed. The new heritages and skills
+  receive their letters, tools and equipment as they arrive.
+
+### Travel and treasure
+
+- [Reforging the Past](patches/2010-01-reforging-the-past/NOTES.md) adds the
+  Facility Hub. Graduates receive a Teleportation Device. In February 2013
+  new graduates receive a portal gem and returning characters keep their devices.
+- [Shifting Gears](patches/2010-06-shifting-gears/NOTES.md) replaces the
+  towers with the first Town Network. Its wings move with their destinations
+  in [Dark Deliveries](patches/2011-04-dark-deliveries/NOTES.md).
+- Saved locations move with the [Night Club](patches/2006-10-dance-of-the-dead/NOTES.md)
+  in October 2006, the [retiring academies](patches/2009-01-shifting-tactics/NOTES.md)
+  in January 2009 and both dungeons in the April 2011 swap. A player in
+  a removed corridor returns to a nearby hall or entrance.
+- From Throne of Destiny through Spring 2014, generated treasure uses the
+  items and spells available that month. Keeping the older tables until
+  Master of Arms is an estimate based on the change of weapon skills.
+
+### Linked placements before Infiltration
+
+The dated drafts include 1,552 placements that depend on a parent to create them.
+The `-links` packs connect them to 367 parents in 288 blocks. A parent first
+appears with its earliest dated child. When siblings arrive in a later layer,
+that layer extends the list. Counts for the original drafts exclude these
+additions. A missing room can still keep a placement from working until the
+map catches up with the draft.
+
+### Restoring the client files
+
+The base and 165 patches have a `restore.toml`. The last patch uses the closing files
+unchanged. The [build instructions](README.md#preparing-a-month-from-the-source)
+explain how to carry a returning player's downloads forward.
+
+| Layers | Files to start with | How the month is reconstructed |
+|---|---|---|
+| Launch through Infiltration (65) | February 2005 | Whole and partial captures, with selected records for missing months and seasons |
+| Throne of Destiny through Spring 2014 (101) | End of retail | Latest available version of each record before the next patch |
+| May 2014 (1) | End of retail | Restore the originals for players who downloaded earlier versions |
+
+These recipes describe the best available records. When several months fall between
+captures, a record that was added and removed in the gap can still be missing. The
+January 2014 cell capture has damaged records. The recipes use other copies instead.
+For January 2010 the next surviving spell table supplies just the missing
+Facility Hub spell. The rest of the earlier table stays in place.
+
+### The first winter
+
+[Sudden Season](patches/1999-12-sudden-season/NOTES.md) and
+[Dark Thaw](patches/2000-01-dark-thaw/NOTES.md) now have additional packs over the drafts.
+The same shard can run the Great Work, keep the one earned Ivory Staff and then serve the
+return trip after the thaw. Later packs retire the winter news, change the castle rewards
+and rebuild the mines, the ice cave and Frore. These months remain `unwritten` while their
+other rows and the estimates in the notes await review.
+
+### Looting monsters
+
+The killer gets 15 seconds at Launch and 30 from June 2000. In November
+2002 monster corpses last five minutes and take unclaimed loot with them.
+The 30-second lock continues up to the Infiltration checkpoint, where the
+world takes that era's defaults. The historical date of the next change
+is unknown.
+
+### Housing
+
+The release announcements give totals by type. Assigning individual
+estate numbers to those openings is an inference. Buildings, sellers,
+prices, fixtures, doors and portals use the Infiltration snapshot.
+These rows supersede the initial dates from class numbers below.
+Count an estate once even when it has several buildings.
+
+| Opening | New landscape homes | New apartments | Running total |
+|---|---:|---:|---:|
+| Dark Majesty | 1,000 | 0 | 1,000 |
+| [The Gathering Storm](https://www.bartleskeet.com/archives/acpedia/site/m/Announcements_-_2001-11_-_The_Gathering_Storm.html) | 150 | 0 | 1,150 |
+| The First Strike | 300 | 0 | 1,450 |
+| Flesh and Blood | 500 | 0 | 1,950 |
+| Fever Dreams | 500 | 0 | 2,450 |
+| [Persuasion](https://sunderingac.com/index.php/Announcements_-_2002/03_-_Persuasion) | 200 | 0 | 2,650 |
+| Betrayal | 200 | 1,000 | 3,850 |
+| Castling | 200 | 0 | 4,050 |
+| Repercussions | 200 | 500 | 4,750 |
+| Atonement | 0 | 500 | 5,250 |
+| Verdict | 0 | 500 | 5,750 |
+| Festivus | 0 | 500 | 6,250 |
+
+The [apartment halls](https://asheron.info/wiki/index.php/Apartments) open
+in order from Sanctum to Atrium, Oriel, Haven and Victory. Use later
+captures for gaps in the terrain, building headers and wing maps until
+the month's own files contain them. Two extra houses numbered 10000
+and 10001 sit outside the announced totals.
+
+### Atlan weapons
+
+[Shadows of the Past](patches/2000-02-shadows-of-the-past/NOTES.md) brings
+the golem drops and 396 recipes for the forge, the stones and the Stone Tool.
+Each vault has its original entrance, surface exits and occupants. Characters
+who return to Jahannan or Serac after a map change follow their rooms. Heart
+of Woe adds a second entrance to each vault. The earlier populations use
+the surviving lists and later positions. Exact numbers remain open, as do the
+original skill checks and drop rates, which use Infiltration values.
 
 The names, months and dates are the wiki's
 [patch list](https://wiki.dereth.network/wiki/Patches). Where it disagrees with itself:
@@ -187,7 +309,7 @@ ahead. A two-patch window may be a patch early.
 Weenies changed goes up: a drafted weenie's left-out lists come at the checkpoint. Launch's loot policy
 and grouped treasure no longer go there: they go at Flesh and Blood.
 
-**Left at the checkpoint:**
+**Left at the checkpoint by the draft generator**
 - weenies whose window is wider than two patches (918), beyond the last named class (101),
   Infiltration's own or named in its notes or later (147), ACE's own (186), or at Launch though the base
   lacks them (188, pruned by ac1999);
@@ -196,7 +318,8 @@ and grouped treasure no longer go there: they go at Flesh and Blood.
   ids say only when they were last built;
 - placements whose bracket is wider than two patches, crosses, or has no upper bound (about 10,700);
 - stat, name and value changes, which neither clock sees, and art whose window holds more than one patch;
-- recipes, cook books, encounters, quests and events.
+- recipes, cook books, encounters, quests and events. Separate packs supply
+  some of these earlier, including the winter quests and Atlan recipes.
 
 **2001-08 and 2001-09.** Dark Majesty's classes were numbered months before the expansion shipped, below
 the classes of the patches between. With the notes deciding, Crests of a Turbulent Sea gets 201 weenies
@@ -206,6 +329,80 @@ portals (12,466 to 12,571) go in The Gathering Storm, whose page names 99 of the
 Uziz and Baishi hubs, which The First Strike's page names; each brings its one placement. The first
 settlement sign (12,572) joins its siblings at The Gathering Storm. Hammer of Might (12,465), which nothing
 places, gives or drops, stays at the checkpoint.
+
+## Drafted from ids, from Throne of Destiny on
+
+The 101 patches from Throne of Destiny (2005-07) to Spring 2014 (2014-03) are drafted from
+ACE-World-16PY-Patches, the May 2014 checkpoint's release. Each has a pack, `packs/<name>-dated/`, listed
+before the hand-made ones, and stays unwritten. A script writes the packs, so change a row in a hand-made
+pack, not there. Every row's note begins with how it was dated:
+
+- **dated:** the patch's page names the class under a "New ..." heading, or the class's own page says which patch introduced
+  it. A name that comes later than the class's number wins over the number; an earlier one does not.
+- **by id:** the class's number falls between classes the pages name. Tested on named classes, this gives the
+  right patch 96% of the time and one within a patch of it 99%.
+- **inferred:** the named classes either side are further apart; or it is one of ACE's own classes (69,500 up),
+  whose numbers say nothing. Those go by their quest flags, their dungeon, and what uses them or they name:
+  the right patch 83% of the time, within one 89%.
+- **inferred, weak:** one of the three rules that test worst decided alone: the dungeon's own date, most of
+  what a generator spawns, or most of a class's quest flags.
+
+Spells are numbered in order as classes are. Quests, events, recipes, cook books, treasure and encounters come
+with the classes that use them, and so do placements, though never before their dungeon is in the cell files. A
+list keeps only what names something the world has by then, and is set again as the rest comes. Before Master
+of Arms, weapons and creatures have their old weapon skills; which old skill a creature used is not known, so
+it is Unarmed Combat or Bow.
+
+| | 2005 | 2006 | 2007 | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | all |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| classes | 1,963 | 1,329 | 1,595 | 1,858 | 1,453 | 935 | 1,049 | 1,830 | 2,191 | 653 | 14,856 |
+| … dated | 1,569 | 911 | 892 | 1,162 | 845 | 585 | 645 | 1,100 | 840 | 289 | 8,838 |
+| … by id | 164 | 168 | 293 | 350 | 360 | 158 | 205 | 476 | 626 | 139 | 2,939 |
+| … inferred | 230 | 250 | 410 | 346 | 248 | 192 | 199 | 254 | 725 | 225 | 3,079 |
+| placements | 8,144 | 5,384 | 5,044 | 4,547 | 3,610 | 2,327 | 1,521 | 3,097 | 5,273 | 610 | 39,557 |
+| spells | 248 | 163 | 193 | 512 | 241 | 347 | 239 | 282 | 110 | 186 | 2,521 |
+| quests | 348 | 307 | 330 | 322 | 253 | 137 | 137 | 138 | 221 | 57 | 2,250 |
+| events | 66 | 6 | 79 | 99 | 24 | 64 | 8 | 28 | 74 | 16 | 464 |
+| recipes | 261 | 82 | 151 | 294 | 281 | 26 | 182 | 500 | 400 | 91 | 2,268 |
+| cook books | 8,340 | 2,490 | 4,338 | 490 | 1,480 | 121 | 833 | 1,107 | 707 | 4,309 | 24,215 |
+| encounters | 1,905 | 40 | 0 | 1,207 | 717 | 122 | 435 | 73 | 44 | 4 | 4,547 |
+
+The 2005 classes include 997 that the February 2005 checkpoint already holds and its world never places: 138 placeholders,
+level 7 drudges and mages under the numbers of creatures to come, and 859 of the expansion's own classes. They get their
+real rows in Throne of Destiny.
+
+**Files.** A row waits for the first month whose files have its room or its model; an icon, a palette or a sound waits alone, and
+an item is lent an earlier icon of its kind meanwhile. Where a month had something of which only a later version
+survives, its recipe brings that. The months from 2005-07 on name 17 things their files lack, all of older classes.
+
+**Changes and removals** go in only where something dates them:
+
+- **Master of Arms** (2012-02) merges the weapon skills on creatures, weapons and spells.
+- **Lessons from the Past** (2012-09) turns the weapon enchantments into auras.
+- **Reforging the Past** (2010-01) gives 1,007 older quests their standard timers, and **The Quest for Freedom** (2013-09)
+  cuts nearly every timer to 20 hours, as their pages say. 284 drafted quests start with the timer their own page gives;
+  586 have 20 hours from the start, because no page settles the one before.
+- **Learning from Experience** (2011-01) raises what 594 quest and trophy rewards pay, and the Undead Mechanic's 20 parts. ACE's data still has the older amounts
+  for 479 of the first and all of the second. Sessions recorded in January 2017 pay the raised ones, so the checkpoint keeps those
+  ([May Patch](patches/2014-05-may-patch/NOTES.md)).
+- **Shares of the level:** 15 hand-ins pay a percentage of the character's level up to a most, where ACE's data has a flat amount:
+  Behdo Yii's and Brighteyes' low ones and three of Fanzen San's tomes from 2010-01, and Omarah's from the start.
+- **Shedding Skin** (2010-04) raises 20 rares from the numbers their retired pages keep, and rare armor and weapons join
+  their sets.
+- **Rares** drop from Throne of Destiny (2005-07) on, each class from the patch that brought it. 49 of the 2005 rares go
+  when their replacements come, in 2012-02 and 2013-09. A rare by the time since a character's last one starts in 2006-02.
+- The other changes to older classes come with the spell, skill, quest or item they name, or at the patch
+  whose page, or their own, says they changed. A number ACE's last row doesn't have is not set: it is a newer class's.
+- 2,462 placements and 300 encounters go, most at the patch where the cell files changed their landblock. What
+  replaced them comes with it. The spawns of the December 2001 academy go in 2005-07, whose files no longer have its rooms;
+  ACE keeps them to the end, and the checkpoint's `drift.toml` leaves them out.
+
+**What the May 2014 checkpoint still brings:** 65 classes, 103 placements and 272 quests that March 2014 lacks. It takes
+away 24 classes, 101 placements and 5 quests, and changes 7,329 classes, 14,100 placements and 1,136 quests. Where
+recordings of retail differ from ACE's data, the recordings stay.
+
+**What the rows cannot show.** Most are the class as it stood at the end of retail. A stat or text that changed in
+between is known only where a page gives it.
 
 ## Data file iterations
 
@@ -262,14 +459,14 @@ and 2014-01-09, the installs aside.
 
 ## Era systems
 
-Each of the 83 era systems (the era tables' `EraFeatures`) is placed at the patch that brought it or took it
-away: `FEATURES.toml` lists them with the wiki page that says so, and each of the 44 patches that changes
+Each of the 88 era systems (the era tables' `EraFeatures`) is placed at the patch that brought it or took it
+away: `FEATURES.toml` lists them with the wiki page that says so, and each of the 47 patches that changes
 any has a `features.toml` beside its `patch.toml`. The world's builder reads them: each layer has the base
 era's systems, switched by every patch up to it, and its pack carries them, so a 2008 layer plays 2008's
 systems. Throne of Destiny's `features.toml` starts the end of retail's era (`era = "eor"`): from 2005-07
 the world is drawn from the later data files.
 
-- **78 dated:** the linked patch page or its release notes name the change.
+- **83 dated:** the linked patch page or its release notes name the change.
 - **4 inferred**, each with its reason:
   - `fellowship_share_loot`, at A Reign of Stone (2001-04): a later letter names "fellowship
     loot-sharing" among April 2001's features;
@@ -279,7 +476,8 @@ the world is drawn from the later data files.
   - `allegiance_house_commands`, at The Price of Loyalty (2006-05): the client gained it between June 2005
     and May 2006.
 - **1 unmapped:** `component_burn_skill_discount`. Nothing dates it.
-- **The base has five** that later patches take away: `spell_research`, `spell_charge`, `spell_economy`
+- **The base has seven** that later patches take away: `still_creatures_on_radar` (December 1999, until March 2002),
+  `fellowship_bonus` (December 1999, until November 2001), `spell_research`, `spell_charge`, `spell_economy`
   (all at Castling, 2002-06), `creation_skill_bonus_as_experience` (Festivus, 2002-10) and `swear_xp_cost`
   (Throne of Destiny, 2005-07).
 
@@ -305,7 +503,6 @@ checked.
 
 Some flags hold more than one change: the date is when the first part arrived.
 - `fellowship_auto_accept`: before 2002-11 no fellowship request asked at all.
-- `apartments`: it also gates house and mansion recalls, which arrived 2001 to 2002.
 - `pre_order_items_and_rares`: rares came 2005-07, real-time rares 2006-02.
 - Others came in stages: `ratings` (2009 to 2013), `item_enchantment_redirection` (armor 2004-06),
   `allegiance_officers_and_bans`, `tinkering` and `spell_tabs`.

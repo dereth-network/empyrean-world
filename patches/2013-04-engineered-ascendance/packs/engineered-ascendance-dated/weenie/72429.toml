@@ -1,0 +1,126 @@
+[[weenie]]
+class = 72429
+class_name = "ace72429-olthoihivequeensremains"
+type = "Creature"
+last_modified = "2022-08-22 03:09:27"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "inferred: shares its quest flags with classes of this patch" }
+
+[weenie.int]
+ItemType = 16
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+PhysicsState = 6294556
+RadarBlipColor = 3
+ShowableOnRadar = 0
+PlayerKillerStatus = 16
+Lifespan = 300
+
+[weenie.bool]
+Stuck = true
+Attackable = false
+AiImmobile = true
+DontTurnOrMoveWhenGiving = true
+NpcLooksLikeObject = true
+
+[weenie.float]
+DefaultScale = 1.5
+UseRadius = 3.0
+
+[weenie.string]
+Name = "Olthoi Hive Queen's Remains"
+
+[weenie.did]
+Setup = 0x02000AAD
+SoundTable = 0x2000007D
+CombatTable = 0x30000033
+Icon = 0x060010E7
+PhysicsEffectTable = 0x34000093
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "HiveQueenKill"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "HiveQueenKill"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+extent = 1.0
+message = "HiveQueenKill"
+
+[[weenie.emote.action]]
+type = "AddCharacterTitle"
+order = 1
+extent = 1.0
+amount = 780
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 2
+extent = 1.0
+message = "You have been awarded the title of \"Hive Queenslayer\"."
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 3
+extent = 1.0
+message = "Reward"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "IDOQCompleted_0413"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You search the remains but find nothing else of interest."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "HiveQueenKill"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "Reward"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "IDOQCompleted_0413"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+extent = 1.0
+message = "IDOQCompleted_0413"
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 72430
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "Reward"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "IDOQCompleted_0413"

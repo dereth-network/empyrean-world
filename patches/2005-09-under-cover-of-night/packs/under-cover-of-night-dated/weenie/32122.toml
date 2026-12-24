@@ -1,0 +1,221 @@
+[[weenie]]
+class = 32122
+class_name = "ace32122-merwartpelagurg"
+type = "Creature"
+last_modified = "2022-08-22 03:09:27"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/Under_Cover_of_Night)" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 90
+PaletteTemplate = 77
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+Level = 130
+PhysicsState = 6292504
+RadarBlipColor = 8
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+DamageRating = 5
+
+[weenie.bool]
+Stuck = true
+AllowGive = true
+IgnoreCollisions = true
+ReportCollisions = true
+GravityStatus = true
+Attackable = false
+ReportCollisionsAsEnvironment = true
+AllowEdgeSlide = true
+
+[weenie.float]
+UseRadius = 3.0
+
+[weenie.string]
+Name = "Merwart Pelagurg"
+Template = "Maw Crafter"
+
+[weenie.did]
+Setup = 0x0200003A
+MotionTable = 0x09000009
+SoundTable = 0x2000002F
+PaletteBase = 0x040001BE
+ClothingBase = 0x1000006A
+Icon = 0x06001039
+
+[weenie.attribute]
+Strength = { init_level = 220 }
+Endurance = { init_level = 240 }
+Quickness = { init_level = 200 }
+Coordination = { init_level = 250 }
+Focus = { init_level = 150 }
+Self = { init_level = 150 }
+
+[weenie.vital]
+MaxHealth = { init_level = 100, current_level = 220 }
+MaxStamina = { init_level = 150, current_level = 390 }
+MaxMana = { current_level = 150 }
+
+[weenie.skill]
+UnarmedCombat = { sac = 3, init_level = 400 }
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 32121
+stack_size = 1
+palette = 15
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.085
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000051
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.1
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000052
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.15
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000053
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.2
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000054
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 70051
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "AwardNoShareXP"
+order = 1
+extent = 1.0
+amount_64 = 2500000
+hero_xp_64 = 0
+
+[[weenie.emote.action]]
+type = "Give"
+order = 2
+extent = 1.0
+destination_type = 0
+weenie_class_id = 32121
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+delay = 1.0
+extent = 1.0
+message = "I thank you, human. This means Bloodmouth have died and that makes me less sad. Let me reward you..."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 4
+delay = 1.0
+extent = 1.0
+message = "If you don't like that weapon, give it back to me and I will share knowledge with you."
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 5
+extent = 1.0
+message = "BloodmouthMawRepeat"
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 32121
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "You don't like the weapon I made? Too bad. But not everyone fights the same way. I will share knowledge with you instead."
+
+[[weenie.emote.action]]
+type = "AwardNoShareXP"
+order = 2
+extent = 1.0
+amount_64 = 13000000
+hero_xp_64 = 0
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 1
+extent = 1.0
+message = "BloodmouthMawRepeat"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "BloodmouthMawRepeat"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Ah, it is you, who showed me kindness before. I thank you, human. If you get another Bloodmouth Maw, I can make you another Remoran Fist weapon... And if you don't like your Remoran Fist, you can give it to me and I will share knowledge with you."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "BloodmouthMawRepeat"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Help me, human! Before Angry Grandfather showed us the way of the blue stone, my family was killed, eaten, devoured by horrible Bloodmouth Remoran! I seek vengeance!"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "Go find Bloodmouth Remoran by the ruin of my house near the bay east of here. Kill them, and bring me back a Bloodmouth Maw! It may be difficult, because their wicked jaws are so well concealed inside their hateful little heads! But I will reward you with a weapon like the one I hold!"

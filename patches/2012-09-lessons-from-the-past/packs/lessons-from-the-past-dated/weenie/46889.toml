@@ -1,0 +1,293 @@
+[[weenie]]
+class = 46889
+class_name = "ace46889-shorikan"
+type = "Creature"
+last_modified = "2022-11-05 05:26:30"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "by id: class id between classes named in 2012-09-lessons-from-the-past and 2012-10-seeds-of-hope, nearer this one" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 77
+PaletteTemplate = 39
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+Level = 275
+PhysicsState = 6292504
+RadarBlipColor = 8
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+DamageRating = 35
+DamageResistRating = 30
+CritDamageRating = 35
+CritDamageResistRating = 30
+
+[weenie.bool]
+Stuck = true
+Attackable = false
+
+[weenie.float]
+Shade = 0.333
+UseRadius = 3.0
+
+[weenie.string]
+Name = "Shorikan"
+Template = "Spectral Commander"
+
+[weenie.did]
+Setup = 0x02001B87
+MotionTable = 0x09000001
+SoundTable = 0x20000001
+PaletteBase = 0x0400007E
+ClothingBase = 0x1000083B
+Icon = 0x060016C4
+
+[weenie.attribute]
+Strength = { init_level = 350 }
+Endurance = { init_level = 300 }
+Quickness = { init_level = 380 }
+Coordination = { init_level = 400 }
+Focus = { init_level = 350 }
+Self = { init_level = 290 }
+
+[weenie.vital]
+MaxHealth = { init_level = 19275, current_level = 19425 }
+MaxStamina = { init_level = 16410, current_level = 16710 }
+MaxMana = { init_level = 13275, current_level = 13565 }
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+order = 1
+extent = 1.0
+message = "Level_200-999"
+min = 200
+max = 999
+stat = 25
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TanadaSlaughterScrollFinished_0912@1-9999"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "TanadaSlaughterFinished_0912@1-9999"
+min = 1
+max = 9999
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TanadaSlaughterFinished_0912@1-9999"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "Intro"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "NanjouStockadeFinished_1012"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "I trust that we have an agreement."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+extent = 1.0
+message = "You must wait %tqt before completing this quest again."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "NanjouStockadeStarted_1012"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "Shorikan looks your way. You cannot see his face but you can feel the tension in the air."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "Impossible! This cannot be! We will not fail again."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "Shorikan reaches towards you and places a single finger on your shoulder."
+
+[[weenie.emote.action]]
+type = "CastSpell"
+order = 3
+extent = 1.0
+spell_id = 6032
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "TanadaSlaughterFinished_0912@1-9999"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "I see that you have aided Kinchou in our battle against the Tanada. If you seek more work, Kousha may have a use for you."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "TanadaSlaughterScrollFinished_0912@1-9999"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You are unknown to me. If you seek work, find Kinchou and Kousha. But beware, they will not speak with you unless you first prove yourself to Darviss."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "NanjouStockadeFinished_1012"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "NanjouStockadeStarted_1012"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "NanjouStockadeStarted_1012"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+extent = 1.0
+message = "NanjouStockadeStarted_1012"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "You have proven to be instrumental in our battle with the Tanada. The tide surely swings in our favor due to your actions."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "We are grateful, but the situation is...delicate. None can know of what has transpired. The Tanada would surely wage an all out war and many of our own may view our actions as dishonorable and cowardly."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+delay = 1.0
+extent = 1.0
+message = "Nothing is beyond reproach, not to ensure our victory."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 4
+extent = 1.0
+message = "Shorikan pauses for a moment."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 5
+delay = 1.0
+extent = 1.0
+message = "I must be sure the news of what we have accomplished dies with you. Our success is far more important than your life."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 6
+delay = 1.0
+extent = 1.0
+message = "It truly pains me, but I have little choice. Your actions and our involvement end on this day."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 7
+delay = 1.0
+extent = 1.0
+message = "Shorikan reaches towards you and places a single finger on your shoulder."
+
+[[weenie.emote.action]]
+type = "CastSpell"
+order = 8
+extent = 1.0
+spell_id = 6032
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "LegendaryQuestsB"
+
+[[weenie.emote.action]]
+type = "SetQuestBitsOn"
+extent = 1.0
+message = "LegendaryQuestsB"
+amount = 2048
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 1
+extent = 1.0
+message = "LegendaryQuestCounter_0913"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "Level_200-999"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "CheckPrereq"
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "Level_200-999"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You are too weak to be of use. Leave this place."
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "CheckPrereq"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "TanadaSlaughterScrollFinished_0912@1-9999"
+min = 1
+max = 9999
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "Intro"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "NanjouStockadeFinished_1012"

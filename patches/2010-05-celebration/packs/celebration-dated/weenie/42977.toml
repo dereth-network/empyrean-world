@@ -1,0 +1,544 @@
+[[weenie]]
+class = 42977
+class_name = "ace42977-gamecoordinator"
+type = "Creature"
+last_modified = "2022-08-22 03:09:27"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/Celebration)" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 31
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+Level = 15
+PhysicsState = 6292504
+RadarBlipColor = 8
+Gender = 1
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+HeritageGroup = 4
+
+[weenie.bool]
+Stuck = true
+Attackable = false
+
+[weenie.float]
+UseRadius = 3.0
+
+[weenie.string]
+Name = "Game Coordinator"
+Template = "Coordinator"
+
+[weenie.did]
+Setup = 0x02000001
+MotionTable = 0x09000001
+SoundTable = 0x20000001
+PaletteBase = 0x0400007E
+Icon = 0x06001036
+
+[weenie.attribute]
+Strength = { init_level = 110 }
+Endurance = { init_level = 120 }
+Quickness = { init_level = 120 }
+Coordination = { init_level = 120 }
+Focus = { init_level = 100 }
+Self = { init_level = 100 }
+
+[weenie.vital]
+MaxHealth = { init_level = 5, current_level = 65 }
+MaxStamina = { init_level = 110, current_level = 230 }
+MaxMana = { init_level = 5, current_level = 105 }
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 28615
+stack_size = 1
+palette = 2
+shade = 0.5
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 56
+stack_size = 1
+palette = 93
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqEvent"
+order = 1
+extent = 1.0
+message = "ReceptionGames"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "EggRetrievalWait"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "My records indicate that you have already collected your prize for this week."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "EggRetrievalTopHatWait"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+destination_type = 0
+weenie_class_id = 42667
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 1
+extent = 1.0
+message = "AdditionalPrize"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "EggRetrievalTopHatWait@2"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+destination_type = 0
+weenie_class_id = 42667
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "EggRetrievalStarted"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "There is still time on the clock! You haven't yet found enough eggs, find more and you could earn a prize."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "EggRetrievalStarted@1-2"
+
+[[weenie.emote.action]]
+type = "TakeItems"
+extent = 1.0
+destination_type = 0
+weenie_class_id = 80227
+stack_size = -1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 1
+extent = 1.0
+message = "EggRetrievalStarted"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 2
+extent = 1.0
+message = "EggRetrievalProgress"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+extent = 1.0
+message = "You didn't find enough eggs, find more and you could earn a prize."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "EggRetrievalPrize"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+destination_type = 0
+weenie_class_id = 36376
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 1
+extent = 1.0
+message = "EggRetrievalPrize"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 2
+extent = 1.0
+message = "EggRetrievalWait"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "EggRetrievalPrize@2"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+destination_type = 0
+weenie_class_id = 35383
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 1
+extent = 1.0
+message = "EggRetrievalPrize"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 2
+extent = 1.0
+message = "EggRetrievalWait"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "EggRetrievalPrize@1"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+destination_type = 0
+weenie_class_id = 36518
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 1
+extent = 1.0
+message = "EggRetrievalPrize"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 2
+extent = 1.0
+message = "EggRetrievalWait"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "EggRetrievalWait"
+
+[[weenie.emote.action]]
+type = "InqOwnsItems"
+extent = 1.0
+message = "OwnsItem-80227"
+destination_type = 0
+weenie_class_id = 80227
+stack_size = 8
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "EggRetrievalTopHatWait"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "AdditionalPrize"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "EggRetrievalTopHatWait@2"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You have already received a prize for finding five eggs."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "If you find eight or more eggs I have additional prizes."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "EggRetrievalStarted"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "EggRetrievalStarted@1-2"
+min = 1
+max = 2
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "EggRetrievalStarted@1-2"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Search the rock piles inside the structure to find hidden eggs."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "You have three minutes to look, starting... NOW!"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "Return to me with the eggs you find and I'll reward you if you find enough."
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 3
+extent = 1.0
+message = "EggRetrievalStarted"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 4
+extent = 1.0
+message = "EggRetrievalProgress"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "EggRetrievalPrize"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "EggRetrievalPrize@2"
+min = 2
+max = 2147483647
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "EggRetrievalPrize@2"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "EggRetrievalPrize@1"
+min = 1
+max = 2147483647
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "EggRetrievalPrize@1"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+destination_type = 0
+weenie_class_id = 39287
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 1
+extent = 1.0
+message = "EggRetrievalPrize"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 2
+extent = 1.0
+message = "EggRetrievalWait"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "Level_50-9999"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "EggRetrievalWait"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "OwnsItem-80227"
+
+[[weenie.emote.action]]
+type = "TakeItems"
+extent = 1.0
+destination_type = 0
+weenie_class_id = 80227
+stack_size = -1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 1
+extent = 1.0
+message = "EggRetrievalStarted"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 2
+extent = 1.0
+message = "EggRetrievalProgress"
+
+[[weenie.emote.action]]
+type = "UpdateQuest"
+order = 3
+extent = 1.0
+message = "EggRetrievalTopHatWait"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "OwnsItem-80227_2"
+
+[[weenie.emote.action]]
+type = "TakeItems"
+extent = 1.0
+destination_type = 0
+weenie_class_id = 80227
+stack_size = -1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 1
+extent = 1.0
+message = "EggRetrievalStarted"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 2
+extent = 1.0
+message = "EggRetrievalProgress"
+
+[[weenie.emote.action]]
+type = "UpdateQuest"
+order = 3
+extent = 1.0
+message = "EggRetrievalTopHatWait@2"
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "OwnsItem-80227"
+
+[[weenie.emote.action]]
+type = "InqOwnsItems"
+extent = 1.0
+message = "OwnsItem-80227_2"
+destination_type = 0
+weenie_class_id = 80227
+stack_size = 5
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "OwnsItem-80227_2"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "EggRetrievalStarted"
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "Level_50-9999"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "I don't have prizes for adventurers of all experience levels."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Return when you're a bit more experienced"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 2
+extent = 1.0
+message = "You must be level 50 or greater to participate in this game."
+
+[[weenie.emote]]
+category = "EventSuccess"
+probability = 1.0
+quest = "ReceptionGames"
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+extent = 1.0
+message = "Level_50-9999"
+min = 50
+max = 9999
+stat = 25
+
+[[weenie.emote]]
+category = "EventFailure"
+probability = 1.0
+quest = "ReceptionGames"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "It's not the season for playing this game. I'm only here to maintain the area and make sure nobody's makin trouble."
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "AdditionalPrize"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "EggRetrievalPrize"

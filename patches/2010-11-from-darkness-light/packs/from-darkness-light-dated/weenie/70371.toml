@@ -1,0 +1,205 @@
+[[weenie]]
+class = 70371
+class_name = "ace70371-filthymattekar"
+type = "Creature"
+last_modified = "2022-12-04 19:04:52"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/From_Darkness,_Light)" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 23
+PaletteTemplate = 14
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 1
+Level = 40
+CombatMode = 2
+TargetingTactic = 3
+FriendType = 5
+PhysicsState = 1032
+ShowableOnRadar = 4
+XpOverride = 7000
+
+[weenie.bool]
+Stuck = true
+IgnoreCollisions = false
+ReportCollisions = true
+Ethereal = false
+GravityStatus = true
+Attackable = true
+
+[weenie.float]
+HeartbeatInterval = 5.0
+HeartbeatTimestamp = 0.0
+HealthRate = 0.55
+StaminaRate = 5.0
+ManaRate = 2.0
+Shade = 0.5
+ArmorModVsSlash = 0.46
+ArmorModVsPierce = 0.75
+ArmorModVsBludgeon = 0.69
+ArmorModVsCold = 0.07
+ArmorModVsFire = 0.69
+ArmorModVsAcid = 0.61
+ArmorModVsElectric = 0.07
+VisualAwarenessRange = 24.0
+PowerupTime = 2.8
+ChargeSpeed = 1.0
+DefaultScale = 2.0
+ResistSlash = 0.58
+ResistPierce = 0.9
+ResistBludgeon = 0.9
+ResistFire = 0.25
+ResistCold = 1.0
+ResistAcid = 0.75
+ResistElectric = 0.25
+ResistHealthBoost = 1.0
+ResistStaminaDrain = 1.0
+ResistStaminaBoost = 1.0
+ResistManaDrain = 1.0
+ResistManaBoost = 1.0
+PhysicsScriptIntensity = 1.0
+ObviousRadarRange = 10.0
+ResistHealthDrain = 1.0
+
+[weenie.string]
+Name = "Filthy Mattekar"
+
+[weenie.did]
+Setup = 0x02000486
+MotionTable = 0x09000067
+SoundTable = 0x2000003E
+CombatTable = 0x30000031
+PaletteBase = 0x04000BD5
+ClothingBase = 0x10000111
+Icon = 0x060016C1
+ActivationAnimation = 0x00000054
+PhysicsEffectTable = 0x3400002E
+PhysicsScript = 0x00000054
+DeathTreasureType = 0x000001C9
+
+[weenie.attribute]
+Strength = { init_level = 175 }
+Endurance = { init_level = 145 }
+Quickness = { init_level = 155 }
+Coordination = { init_level = 155 }
+Focus = { init_level = 130 }
+Self = { init_level = 130 }
+
+[weenie.vital]
+MaxHealth = { init_level = 98, current_level = 171 }
+MaxStamina = { init_level = 200, current_level = 345 }
+MaxMana = { current_level = 130 }
+
+[weenie.skill]
+MeleeDefense = { sac = 3, init_level = 120 }
+MissileDefense = { sac = 3, init_level = 205 }
+MagicDefense = { sac = 3, init_level = 135 }
+Deception = { sac = 2, init_level = 70 }
+Jump = { sac = 2, init_level = 40 }
+Run = { sac = 2, init_level = 40 }
+UnarmedCombat = { sac = 3, init_level = 160 }
+
+[weenie.body_part]
+Head = { d_type = 2, d_val = 28, d_var = 0.75, base_armor = 180, armor_vs_slash = 83, armor_vs_pierce = 135, armor_vs_bludgeon = 124, armor_vs_cold = 13, armor_vs_fire = 124, armor_vs_acid = 110, armor_vs_electric = 13, bh = 1, hlf = 0.4, mlf = 0.1, hrf = 0.4, mrf = 0.1 }
+FrontLeg = { d_type = 2, d_val = 21, d_var = 0.5, base_armor = 140, armor_vs_slash = 64, armor_vs_pierce = 105, armor_vs_bludgeon = 97, armor_vs_cold = 10, armor_vs_fire = 97, armor_vs_acid = 85, armor_vs_electric = 10, bh = 3, mlf = 0.2, llf = 0.8, mrf = 0.2, lrf = 0.8 }
+RearLeg = { d_type = 2, d_val = 21, d_var = 0.5, base_armor = 130, armor_vs_slash = 60, armor_vs_pierce = 98, armor_vs_bludgeon = 90, armor_vs_cold = 9, armor_vs_fire = 90, armor_vs_acid = 79, armor_vs_electric = 9, bh = 3, hlb = 0.1, mlb = 0.3, llb = 0.7, hrb = 0.1, mrb = 0.3, lrb = 0.7 }
+Torso = { d_type = 4, base_armor = 160, armor_vs_slash = 74, armor_vs_pierce = 120, armor_vs_bludgeon = 110, armor_vs_cold = 11, armor_vs_fire = 110, armor_vs_acid = 98, armor_vs_electric = 11, bh = 2, hlf = 0.6, mlf = 0.7, llf = 0.2, hrf = 0.6, mrf = 0.7, lrf = 0.2, hlb = 0.9, mlb = 0.7, llb = 0.3, hrb = 0.9, mrb = 0.7, lrb = 0.3 }
+Breath = { d_type = 16, d_val = 30, d_var = 0.5 }
+
+[[weenie.create_list]]
+destination_type = 9
+weenie_class_id = 9413
+shade = 0.02
+
+[[weenie.create_list]]
+destination_type = 9
+shade = 0.98
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.05
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000051
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.075
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000052
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.125
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000053
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.15
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000054
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.05
+style = 0x8000003C
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000051
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.075
+style = 0x8000003C
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000052
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.125
+style = 0x8000003C
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000053
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.15
+style = 0x8000003C
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000054

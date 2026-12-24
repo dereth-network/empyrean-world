@@ -1,0 +1,572 @@
+[[weenie]]
+class = 34010
+class_name = "ace34010-maqudhalnishadina"
+type = "Creature"
+last_modified = "2021-11-17 16:56:08"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/Come_What_Follows)" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 31
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+Level = 80
+PhysicsState = 6292504
+RadarBlipColor = 8
+Gender = 1
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+HeritageGroup = 2
+DamageRating = 5
+
+[weenie.bool]
+Stuck = true
+AllowGive = true
+Attackable = false
+
+[weenie.float]
+UseRadius = 3.0
+
+[weenie.string]
+Name = "Maqudh al Nishadina"
+Template = "Desecrator of Temples"
+
+[weenie.did]
+Setup = 0x02000001
+MotionTable = 0x09000001
+SoundTable = 0x20000001
+Icon = 0x06000FF1
+
+[weenie.attribute]
+Strength = { init_level = 210 }
+Endurance = { init_level = 190 }
+Quickness = { init_level = 220 }
+Coordination = { init_level = 240 }
+Focus = { init_level = 180 }
+Self = { init_level = 120 }
+
+[weenie.vital]
+MaxHealth = { current_level = 95 }
+MaxStamina = { current_level = 190 }
+MaxMana = { current_level = 120 }
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 34024
+palette = 14
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 6046
+palette = 20
+shade = 1.0
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 6047
+palette = 9
+shade = 0.9818
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 107
+palette = 20
+shade = 1.0
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 22951
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 1
+extent = 1.0
+message = "SilifiofCrimsonNightComplete@GiveSpine"
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 6624
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 1
+extent = 1.0
+message = "SilifiofCrimsonNightComplete@GiveFrag"
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 70034
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Excellent. This is the final ingredient I require. I can now construct for you a new gem setting to add to your Silifi of the Crimson Stars. As I said, it will imbue your Silifi, with whatever combination of jewels you currently have, with the power of Critical Strike and Lightning Cleaving. However, this new gem setting can only be applied to a Silifi that already has three gems attached to it. You will not be able to use this on an incomplete Silifi. Take this, and go forth with your new Silifi of Crimson Night."
+
+[[weenie.emote.action]]
+type = "AwardLevelProportionalXP"
+order = 2
+delay = 1.0
+extent = 1.0
+min_64 = 0
+max_64 = 6882669
+display = true
+percent = 0.07
+
+[[weenie.emote.action]]
+type = "Give"
+order = 3
+delay = 1.0
+extent = 1.0
+destination_type = 0
+weenie_class_id = 34004
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 4
+extent = 1.0
+message = "SilifiofCrimsonNightComplete"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 5
+delay = 1.0
+extent = 1.0
+message = "If your are not an axe wielder and do not want this item, while I have to wonder why you bothered to speak with me, then I will take back the gem setting in exchange for some practical knowledge."
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 6
+extent = 1.0
+message = "TurnedInPlateSpine"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 7
+extent = 1.0
+message = "RubyCrimsonNightPickup"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 8
+extent = 1.0
+message = "SpoketoMaqudh"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 9
+extent = 1.0
+message = "CryptCrimsonNightFlagged"
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 34004
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "A pity you have no use for this... Then again, we can't all be strong enough to wield such a mighty axe. Perhaps some practical knowledge will serve you better."
+
+[[weenie.emote.action]]
+type = "AwardLevelProportionalXP"
+order = 2
+delay = 1.0
+extent = 1.0
+min_64 = 0
+max_64 = 2064801
+display = true
+percent = 0.03
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+order = 1
+extent = 1.0
+message = "IsLevel70"
+min = 70
+max = 999
+stat = 25
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "SilifiofCrimsonNightComplete"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "I've already given you an infusion to improve your Silifi of the Crimson Stars, I believe."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "You must wait %tqt to complete this quest again."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "RubyCrimsonNightPickup"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "I can see the light of the ruby shining out of your pack. Please hand it over."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "CryptCrimsonNightFlagged"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "I've received the Shadow Fragment and the Plate Armoredillo Spine from you... But what of the ruby? I asked you to take Darayavaush's ruby. That old undead lords over a crypt located at 12.3 N, 8.2 E. Go there and take his ruby."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TurnedInPlateSpine"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Yes, you've given me the Plate Armoredillo Spine... I asked you to assemble a Shadow Fragment for me, didn't I? Hunt those terrible blights upon creation until you have collected enough material to combine into a Shadow Fragment. Once you give me the Fragment, we can discuss final steps to improving your Silifi."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "SpoketoMaqudh"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Have you found a Plate Armoredillo Spine yet? I cannot help you until you've brought me one of those."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TurnedInPlateSpine@GiveSpine"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Yes, you've given me the Plate Armoredillo Spine... I asked you to assemble a Shadow Fragment for me, didn't I? Hunt those terrible blights upon creation until you have collected enough material to combine into a Shadow Fragment. Once you give me the Fragment, we can discuss final steps to improving your Silifi."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+delay = 1.0
+extent = 1.0
+destination_type = 0
+weenie_class_id = 22951
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "CryptCrimsonNightFlagged@GiveFrag"
+
+[[weenie.emote.action]]
+type = "Give"
+delay = 1.0
+extent = 1.0
+destination_type = 0
+weenie_class_id = 6624
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "I've received the Shadow Fragment and the Plate Armoredillo Spine from you... But what of the ruby? I asked you to take Darayavaush's ruby. That old undead lords over a crypt located at 12.3 N, 8.2 E. Go there and take his ruby."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TurnedInPlateSpine@GiveFrag"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Excellent. This Shadow Fragment will help me repair the setting on the axe... But in the meantime, you need to seek out the final ingredient... There is a crypt not too far from here, ruled by a terrible undead lord named Darayavaush. In life he was a great king, but in undeath he is a terrible tyrant. Go and destroy Darayavaush, and bring me the ruby he carries. It is his ruby that will provide the enchantment for your improved Silifi. Darayavaush resides in a crypt among his minions located at 12.3 N, 8.2 E."
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 1
+extent = 1.0
+message = "CryptCrimsonNightFlagged"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "CryptCrimsonNightFlagged@GiveSpine"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "I've received the Shadow Fragment and the Plate Armoredillo Spine from you... But what of the ruby? I asked you to take Darayavaush's ruby. That old undead lords over a crypt located at 12.3 N, 8.2 E. Go there and take his ruby."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+delay = 1.0
+extent = 1.0
+destination_type = 0
+weenie_class_id = 22951
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "SilifiofCrimsonNightComplete@GiveSpine"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "I've already given you an infusion to improve your Silifi of the Crimson Stars, I believe."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+delay = 1.0
+extent = 1.0
+destination_type = 0
+weenie_class_id = 22951
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "You must wait %tqt to complete this quest again."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "SilifiofCrimsonNightComplete@GiveFrag"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "I've already given you an infusion to improve your Silifi of the Crimson Stars, I believe."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+delay = 1.0
+extent = 1.0
+destination_type = 0
+weenie_class_id = 6624
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "You must wait %tqt to complete this quest again."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "SilifiofCrimsonNightComplete"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "RubyCrimsonNightPickup"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "RubyCrimsonNightPickup"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "CryptCrimsonNightFlagged"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "CryptCrimsonNightFlagged"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "TurnedInPlateSpine"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "TurnedInPlateSpine"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "SpoketoMaqudh"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "SpoketoMaqudh"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Do you wield the Silifi of Crimson Stars? Would you like to wield a Silifi like mine? If so, I can help you improve the weapon, to add the Critical Strike ability and Lightning Cleaving properties to it... Yes, I have a way of repairing one of the damaged jewel settings. But my method demands a very particular ruby... Never mind that for now. If you wish to start on the path to improving your Silifi, you must first bring me a Plate Armoredillo Spine. Do not trouble me with the specifics. Just bring me a spine."
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 1
+extent = 1.0
+message = "SpoketoMaqudh"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "TurnedInPlateSpine@GiveSpine"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Yes, this will do. I need this to reinforce the blade, which will break under the power of the enchantments I plan to - but that is not important right now. The next step is for you to bring me a Shadow Fragment. Yes, you must slay Shadows, those blots of corruption. Collect enough of their shards until you have combined them into a Shadow Fragment. We can go no further until you bring me that."
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 1
+extent = 1.0
+message = "TurnedInPlateSpine"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "CryptCrimsonNightFlagged@GiveFrag"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "TurnedInPlateSpine@GiveFrag"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "TurnedInPlateSpine@GiveFrag"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Have you found a Plate Armoredillo Spine yet? I cannot help you until you've brought me one of those."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+delay = 1.0
+extent = 1.0
+destination_type = 0
+weenie_class_id = 6624
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "CryptCrimsonNightFlagged@GiveSpine"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "TurnedInPlateSpine@GiveSpine"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "SilifiofCrimsonNightComplete@GiveSpine"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "CryptCrimsonNightFlagged@GiveSpine"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "SilifiofCrimsonNightComplete@GiveFrag"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "CryptCrimsonNightFlagged@GiveFrag"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "IsLevel70"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "SilifiofCrimsonNightComplete"
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "IsLevel70"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "I don't think you're strong enough to bother with.  Come back when you are tougher."

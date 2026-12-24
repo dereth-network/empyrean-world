@@ -1,0 +1,445 @@
+[[weenie]]
+class = 53130
+class_name = "ace53130-ancientstatueoftheviridianrise"
+type = "Creature"
+last_modified = "2023-08-16 16:16:56"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: by its own page (https://wiki.dereth.network/wiki/Access_to_the_Viridian_Rise)" }
+
+[weenie.int]
+ItemType = 16
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+PhysicsState = 6294552
+RadarBlipColor = 8
+ShowableOnRadar = 4
+
+[weenie.bool]
+Stuck = true
+IgnoreCollisions = true
+ReportCollisions = true
+GravityStatus = true
+LightsStatus = true
+Attackable = false
+ReportCollisionsAsEnvironment = true
+AllowEdgeSlide = true
+AiImmobile = true
+DontTurnOrMoveWhenGiving = true
+NpcLooksLikeObject = true
+
+[weenie.float]
+UseRadius = 3.0
+
+[weenie.string]
+Name = "Ancient Statue of the Viridian Rise"
+LongDesc = "An ancient statue infused with the magic of the Viridian Rise."
+
+[weenie.did]
+Setup = 0x020011AA
+MotionTable = 0x090000CB
+SoundTable = 0x2000008C
+Icon = 0x060061B7
+PhysicsEffectTable = 0x3400002A
+
+[weenie.attribute]
+Strength = { init_level = 10 }
+Endurance = { init_level = 10 }
+Quickness = { init_level = 10 }
+Coordination = { init_level = 10 }
+Focus = { init_level = 10 }
+Self = { init_level = 10 }
+
+[weenie.vital]
+MaxHealth = {}
+MaxStamina = {}
+MaxMana = {}
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "viridianFlag"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "viridianFlag"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "viridianRecharge"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "viridianRecharge"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "The statue seems to be recharging its energies."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "viridianRitualFail"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+extent = 1.0
+message = "viridianRitual1"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 1
+extent = 1.0
+message = "viridianRitual2"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 2
+extent = 1.0
+message = "viridianRitual3"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 3
+extent = 1.0
+message = "viridianRitual4"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 4
+extent = 1.0
+message = "viridianRitual5"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 5
+extent = 1.0
+message = "viridianRitual6"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 6
+extent = 1.0
+message = "viridianRitual7"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 7
+extent = 1.0
+message = "viridianRitual8"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 8
+extent = 1.0
+message = "viridianRitualFail"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 9
+extent = 1.0
+message = "You feel as though you are cleansed of the magics of the Guardians and can begin the ritual from the beginning."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "viridianRecharge"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+extent = 1.0
+message = "viridianRecharge"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+extent = 1.0
+message = "The mark of the Viridian Guardians briefly burns with blue flame."
+
+[[weenie.emote.action]]
+type = "LocalSignal"
+order = 2
+extent = 1.0
+message = "viridianentrance"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "viridianFlag"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "viridianRitualFail"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "viridianRitualFail"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "The statue remains inert."
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "OwnsItem-52970"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "Your Viridian Essence energies flare and burn up as you pass through the portal."
+
+[[weenie.emote.action]]
+type = "TakeItems"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 52970
+stack_size = -1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "TeleportTarget"
+order = 2
+extent = 1.0
+obj_cell_id = 0xB34B0031
+origin_x = 152.182
+origin_y = 9.04844
+origin_z = 110.687
+angles_w = -0.880964
+angles_x = 0.0
+angles_y = 0.0
+angles_z = 0.473183
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "OwnsItem-52970_2"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "Your Viridian Essence energies flare and burn up as you pass through the portal."
+
+[[weenie.emote.action]]
+type = "TakeItems"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 52970
+stack_size = -1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "TeleportTarget"
+order = 2
+extent = 1.0
+obj_cell_id = 0xB54B0001
+origin_x = 9.0121
+origin_y = 7.85388
+origin_z = 113.507
+angles_w = -0.999932
+angles_x = 0.0
+angles_y = 0.0
+angles_z = 0.011686
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "OwnsItem-52970_3"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "Your Viridian Essence energies flare and burn up as you pass through the portal."
+
+[[weenie.emote.action]]
+type = "TakeItems"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 52970
+stack_size = -1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "TeleportTarget"
+order = 2
+extent = 1.0
+obj_cell_id = 0xB64B0002
+origin_x = 9.97978
+origin_y = 28.5159
+origin_z = 112.381
+angles_w = -0.999591
+angles_x = 0.0
+angles_y = 0.0
+angles_z = 0.028581
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "OwnsItem-52970_4"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "Your Viridian Essence energies flare and burn up as you pass through the portal."
+
+[[weenie.emote.action]]
+type = "TakeItems"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 52970
+stack_size = -1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "TeleportTarget"
+order = 2
+extent = 1.0
+obj_cell_id = 0xB6490035
+origin_x = 147.199
+origin_y = 101.62
+origin_z = 116.005
+angles_w = 0.999837
+angles_x = 0.0
+angles_y = 0.0
+angles_z = 0.018044
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "OwnsItem-52970_5"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "Your Viridian Essence energies flare and burn up as you pass through the portal."
+
+[[weenie.emote.action]]
+type = "TakeItems"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 52970
+stack_size = -1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "TeleportTarget"
+order = 2
+extent = 1.0
+obj_cell_id = 0xB549003E
+origin_x = 170.693
+origin_y = 139.533
+origin_z = 118.005
+angles_w = 0.084838
+angles_x = 0.0
+angles_y = 0.0
+angles_z = -0.996395
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "OwnsItem-52970"
+
+[[weenie.emote.action]]
+type = "TeleportTarget"
+extent = 1.0
+obj_cell_id = 0xB34B0031
+origin_x = 152.182
+origin_y = 9.04844
+origin_z = 110.687
+angles_w = -0.880964
+angles_x = 0.0
+angles_y = 0.0
+angles_z = 0.473183
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "OwnsItem-52970_2"
+
+[[weenie.emote.action]]
+type = "TeleportTarget"
+extent = 1.0
+obj_cell_id = 0xB54B0001
+origin_x = 9.0121
+origin_y = 7.85388
+origin_z = 113.507
+angles_w = -0.999932
+angles_x = 0.0
+angles_y = 0.0
+angles_z = 0.011686
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "OwnsItem-52970_3"
+
+[[weenie.emote.action]]
+type = "TeleportTarget"
+extent = 1.0
+obj_cell_id = 0xB64B0002
+origin_x = 9.97978
+origin_y = 28.5159
+origin_z = 112.381
+angles_w = -0.999591
+angles_x = 0.0
+angles_y = 0.0
+angles_z = 0.028581
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "OwnsItem-52970_4"
+
+[[weenie.emote.action]]
+type = "TeleportTarget"
+extent = 1.0
+obj_cell_id = 0xB6490035
+origin_x = 147.199
+origin_y = 101.62
+origin_z = 116.005
+angles_w = 0.999837
+angles_x = 0.0
+angles_y = 0.0
+angles_z = 0.018044
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "OwnsItem-52970_5"
+
+[[weenie.emote.action]]
+type = "TeleportTarget"
+extent = 1.0
+obj_cell_id = 0xB549003E
+origin_x = 170.693
+origin_y = 139.533
+origin_z = 118.005
+angles_w = 0.084838
+angles_x = 0.0
+angles_y = 0.0
+angles_z = -0.996395

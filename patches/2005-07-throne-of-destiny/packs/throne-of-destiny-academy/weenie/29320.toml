@@ -1,0 +1,125 @@
+[[weenie]]
+class = 29320
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "Exploration Society academy, reconstructed from the later world. https://asheron.info/wiki/index.php/Training_Academy_Quest" }
+remove_fields = ["bool.AiImmobile", "did.ClothingBase", "did.CombatTable", "float.ArmorModVsAcid", "float.ArmorModVsBludgeon", "float.ArmorModVsCold", "float.ArmorModVsElectric", "float.ArmorModVsFire", "float.ArmorModVsPierce", "float.ArmorModVsSlash", "float.HealthRate", "float.ManaRate", "float.ObviousRadarRange", "float.ResistAcid", "float.ResistBludgeon", "float.ResistCold", "float.ResistElectric", "float.ResistFire", "float.ResistHealthBoost", "float.ResistHealthDrain", "float.ResistManaBoost", "float.ResistManaDrain", "float.ResistPierce", "float.ResistSlash", "float.ResistStaminaBoost", "float.ResistStaminaDrain", "float.Shade", "float.StaminaRate", "int.ArmorType", "int.Mass", "int.PaletteTemplate", "int.XpOverride", "string.HeritageGroup", "string.Sex"]
+
+[weenie.int]
+Level = 45
+Gender = 1
+HeritageGroup = 3
+
+[weenie.bool]
+IgnoreCollisions = true
+GravityStatus = true
+
+[weenie.string]
+Name = "Training Master"
+Template = "Exploration Society Agent"
+
+[weenie.did]
+Icon = 0x06000FF1
+
+[weenie.attribute]
+Strength = { init_level = 180 }
+Endurance = { init_level = 150 }
+Quickness = { init_level = 160 }
+Coordination = { init_level = 150 }
+
+[weenie.vital]
+MaxHealth = { init_level = 10, current_level = 175 }
+MaxStamina = { init_level = 10, current_level = 250 }
+MaxMana = { init_level = 10, current_level = 220 }
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 12309
+palette = 90
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 12310
+palette = 93
+shade = 0.4
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 29335
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "Ah, you must have confused me with Jonathan. Give this token to Jonathan and he will let you exit the Training Academy early. But beware! If you leave before you've been fully trained, you may be in for frequent trips to the Life Stone!"
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 12709
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "AcademyTokenGiven"
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 1090519043
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "As you proceed through the Training Area, warriors should read the signs on the left. Spellcasters should read the signs on the right."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+delay = 1.0
+extent = 1.0
+message = "The signs will tell you how to retrieve the Academy Token. Bring that token back to me."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "AcademyTokenGiven"
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 1090519043
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "Excellent work! You have completed your combat training! You may now take the portal to the Central Courtyard. Once you have teleported to the Central Courtyard, speak to the Academy Foreman to continue your training."
+
+[[weenie.emote.action]]
+type = "AwardXP"
+order = 3
+extent = 1.0
+amount_64 = 1000
+hero_xp_64 = 0
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 4
+extent = 1.0
+message = "AcademyTokenGiven"

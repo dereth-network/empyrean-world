@@ -1,0 +1,345 @@
+[[weenie]]
+class = 80102
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "set again as what its lists name comes" }
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 80101
+
+[[weenie.emote.action]]
+type = "InqOwnsItems"
+extent = 1.0
+message = "OwnsItem-80101"
+destination_type = 0
+weenie_class_id = 80101
+stack_size = 10
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "DCADeathStatueTimeout"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "DCADeathStatueTimeout"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "DCADeathStatueCooldown"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "DCADeathStatueCooldown"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "The Statue is not ready to mark you again."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "DCADeathStatueTimeout@0-0"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "The statue marks you with having arrived. You must reuse the statue every 5 minutes to receive your reward."
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 1
+extent = 1.0
+message = "Stamp"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "DCAMarksTurnedIn@400-410"
+
+[[weenie.emote.action]]
+type = "AddCharacterTitle"
+extent = 1.0
+amount = 680
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+extent = 1.0
+message = "You have been awarded the title of \"Darkness in the Light\""
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "DCAMarksTurnedIn@300-310"
+
+[[weenie.emote.action]]
+type = "AddCharacterTitle"
+extent = 1.0
+amount = 679
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+extent = 1.0
+message = "You have been awarded the title of \"I Am Darktide\""
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "DCAMarksTurnedIn@200-210"
+
+[[weenie.emote.action]]
+type = "AddCharacterTitle"
+extent = 1.0
+amount = 678
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+extent = 1.0
+message = "You have been awarded the title of \"Bathed in Blood\""
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "DCAMarksTurnedIn@100-110"
+
+[[weenie.emote.action]]
+type = "AddCharacterTitle"
+extent = 1.0
+amount = 677
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+extent = 1.0
+message = "You have been awarded the title of \"Player Slayer\""
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "DCADeathStatueCooldown"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "The Statue has marked you once again, return in 5 minutes."
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 1
+extent = 1.0
+message = "RollForReward"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "DCADeathStatueTimeout"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "DCADeathStatueTimeout@0-0"
+min = 0
+max = 0
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "DCADeathStatueTimeout@0-0"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "The statue marks you with having returned late. You must reuse the statue every 5 minutes to receive your reward."
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 1
+extent = 1.0
+message = "Stamp"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "DCAMarksTurnedIn@400-410"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "DCAMarksTurnedIn@300-310"
+min = 300
+max = 310
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "DCAMarksTurnedIn@300-310"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "DCAMarksTurnedIn@200-210"
+min = 200
+max = 210
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "DCAMarksTurnedIn@200-210"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "DCAMarksTurnedIn@100-110"
+min = 100
+max = 110
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "OwnsItem-80101"
+
+[[weenie.emote.action]]
+type = "TakeItems"
+extent = 1.0
+destination_type = 0
+weenie_class_id = 80101
+stack_size = 10
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 51954
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Give"
+order = 2
+extent = 1.0
+destination_type = 0
+weenie_class_id = 20630
+stack_size = 2
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "AwardLuminance"
+order = 3
+extent = 1.0
+amount_64 = 1000
+
+[[weenie.emote.action]]
+type = "IncrementQuest"
+order = 4
+extent = 1.0
+message = "DCAMarksTurnedIn"
+amount = 10
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 5
+extent = 1.0
+message = "TitleRewards"
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "OwnsItem-80101"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "The %n is not impressed with your meager offering."
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.05
+quest = "RollForReward"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "The statue seems to radiate energy before dropping a key into your hand."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 51954
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "LocalBroadcast"
+order = 2
+extent = 1.0
+message = "%s has received a Durable Legendary Key."
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 3
+extent = 1.0
+message = "Stamp"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "RollForReward"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "Stamp"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "Stamp"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+extent = 1.0
+message = "DCADeathStatueTimeout"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 1
+extent = 1.0
+message = "DCADeathStatueCooldown"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "TitleRewards"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "DCAMarksTurnedIn@400-410"
+min = 400
+max = 410

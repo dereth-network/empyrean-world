@@ -1,0 +1,164 @@
+[[weenie]]
+class = 30265
+remove_fields = ["int.PaletteTemplate", "int.Mass", "int.ArmorType", "int.XpOverride", "bool.AllowGive", "bool.ReportCollisions", "bool.Ethereal", "bool.ReportCollisionsAsEnvironment", "bool.AllowEdgeSlide", "bool.AiImmobile", "float.HealthRate", "float.StaminaRate", "float.ManaRate", "float.Shade", "float.ArmorModVsSlash", "float.ArmorModVsPierce", "float.ArmorModVsBludgeon", "float.ArmorModVsCold", "float.ArmorModVsFire", "float.ArmorModVsAcid", "float.ArmorModVsElectric", "float.ResistSlash", "float.ResistPierce", "float.ResistBludgeon", "float.ResistFire", "float.ResistCold", "float.ResistAcid", "float.ResistElectric", "float.ResistHealthBoost", "float.ResistStaminaDrain", "float.ResistStaminaBoost", "float.ResistManaDrain", "float.ResistManaBoost", "float.ObviousRadarRange", "float.ResistHealthDrain", "string.Sex", "string.HeritageGroup", "did.CombatTable", "did.PaletteBase", "did.ClothingBase", "body_part.Head", "body_part.Chest", "body_part.Abdomen", "body_part.UpperArm", "body_part.LowerArm", "body_part.Hand", "body_part.UpperLeg", "body_part.LowerLeg", "body_part.Foot"]
+class_name = "sanamarfabian"
+type = "Creature"
+last_modified = "2022-08-22 03:09:27"
+
+[weenie.int]
+ItemType = 16
+CreatureType = 31
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+Level = 24
+PhysicsState = 6292504
+RadarBlipColor = 8
+Gender = 1
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+HeritageGroup = 4
+
+[weenie.bool]
+Stuck = true
+Attackable = false
+
+[weenie.float]
+UseRadius = 3.0
+
+[weenie.string]
+Name = "Fabian Strinjelli"
+Template = "Townsperson"
+
+[weenie.did]
+Setup = 0x02000001
+MotionTable = 0x09000001
+SoundTable = 0x20000001
+Icon = 0x06000FF1
+
+[weenie.attribute]
+Strength = { init_level = 60 }
+Endurance = { init_level = 70 }
+Quickness = { init_level = 80 }
+Coordination = { init_level = 50 }
+Focus = { init_level = 120 }
+Self = { init_level = 130 }
+
+[weenie.vital]
+MaxHealth = { init_level = 10, current_level = 45 }
+MaxStamina = { init_level = 10, current_level = 80 }
+MaxMana = { init_level = 10, current_level = 140 }
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 28605
+palette = 85
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 28606
+palette = 4
+shade = 0.6047
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 28607
+palette = 14
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 28611
+palette = 4
+shade = 0.5
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 32591
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 1
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "Yes, I have seen this man. He shops in town quite often. I believe his name is Andrilos. He lives somewhere in the Northern woods of Lotila Island."
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 5
+extent = 1.0
+message = "thrungaldenportal"
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 1
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+order = 2
+extent = 1.0
+message = "fabiantest"
+min = 4
+max = 4
+stat = 188
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "fabiantest"
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 1
+extent = 1.0
+motion = 0x1300007D
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "It is wonderful to see new Viamontian arrivals on Dereth! Be glad you did not arrive here when we did. The war with the Duke was bad enough, but the siege of the Olthoi nearly destroyed us all. May King Varicci be forever blessed by the glory of Karlun!"
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "fabiantest"
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 1
+extent = 1.0
+motion = 0x13000079
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "You Bloodless swear loyalty to that fool Asheron. But where was he when the Olthoi laid siege to our city? He helped us not, just as he has abandoned you now."

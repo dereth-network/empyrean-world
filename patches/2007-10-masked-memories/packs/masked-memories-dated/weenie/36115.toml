@@ -1,0 +1,176 @@
+[[weenie]]
+class = 36115
+class_name = "ace36115-claudethearchmage"
+type = "Creature"
+last_modified = "2021-11-29 06:19:28"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/Masked_Memories)" }
+
+[weenie.int]
+ItemType = 16
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+PhysicsState = 2098204
+ShowableOnRadar = 4
+
+[weenie.bool]
+Stuck = true
+AllowGive = true
+Attackable = false
+
+[weenie.float]
+UseRadius = 3.0
+
+[weenie.string]
+Name = "Claude the Archmage"
+
+[weenie.did]
+Setup = 0x0200173D
+MotionTable = 0x09000028
+SoundTable = 0x20000012
+Icon = 0x06001227
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 36065
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You take the twisted key, which feels amorphous here in this shadowed, shattered place. At first it is not very apparent what to do with the key. You hold it out in front of you, hoping for some reaction."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+extent = 1.0
+message = "Claude takes the key from you, and begins to press it into its chest. It sinks slowly in until it has been absorbed fully. Claude then regards you and, for a split second, you think you see its mask turn from a frown to a smile."
+
+[[weenie.emote.action]]
+type = "FellowBroadcast"
+order = 2
+extent = 1.0
+message = "A key springs from your fellowship member to Claude and disappears into Claude's robe. Suddenly, you find yourself spinning."
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 3
+extent = 1.0
+message = "CheckArena"
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Welcome to my shop. My name is Claude. How are you today..."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "A pleasant day, is it not, fellow human? What interests you in my shop..."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "Please, enjoy my one hundred and four items for purchase. I cast dispels in exchange for metals or promissory notes. My one hundred and fourth item is a rumor about the Obsidian Plains..."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+extent = 1.0
+message = "I will eat your soul! What would you like to purchase from my normal human store, fellow normal human..."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "VisionQuest1@3"
+
+[[weenie.emote.action]]
+type = "CastSpellInstant"
+extent = 1.0
+spell_id = 4156
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "VisionQuest2@3"
+
+[[weenie.emote.action]]
+type = "CastSpellInstant"
+extent = 1.0
+spell_id = 4157
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "VisionQuest3@3"
+
+[[weenie.emote.action]]
+type = "CastSpellInstant"
+extent = 1.0
+spell_id = 4158
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "VisionQuest4@3"
+
+[[weenie.emote.action]]
+type = "CastSpellInstant"
+extent = 1.0
+spell_id = 4159
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "VisionQuest1@3"
+
+[[weenie.emote.action]]
+type = "InqFellowQuest"
+extent = 1.0
+message = "VisionQuest2@3"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "VisionQuest2@3"
+
+[[weenie.emote.action]]
+type = "InqFellowQuest"
+extent = 1.0
+message = "VisionQuest3@3"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "VisionQuest3@3"
+
+[[weenie.emote.action]]
+type = "InqFellowQuest"
+extent = 1.0
+message = "VisionQuest4@3"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "VisionQuest4@3"
+
+[[weenie.emote.action]]
+type = "CastSpellInstant"
+extent = 1.0
+spell_id = 4150
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "CheckArena"
+
+[[weenie.emote.action]]
+type = "InqFellowQuest"
+extent = 1.0
+message = "VisionQuest1@3"

@@ -1,0 +1,177 @@
+[[weenie]]
+class = 30991
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "Exploration Society academy, reconstructed from the later world. https://asheron.info/wiki/index.php/Training_Academy_Quest" }
+remove_fields = ["bool.AiImmobile", "did.CombatTable", "float.ArmorModVsAcid", "float.ArmorModVsBludgeon", "float.ArmorModVsCold", "float.ArmorModVsElectric", "float.ArmorModVsFire", "float.ArmorModVsPierce", "float.ArmorModVsSlash", "float.HealthRate", "float.ManaRate", "float.ObviousRadarRange", "float.ResistAcid", "float.ResistBludgeon", "float.ResistCold", "float.ResistElectric", "float.ResistFire", "float.ResistHealthBoost", "float.ResistHealthDrain", "float.ResistManaBoost", "float.ResistManaDrain", "float.ResistPierce", "float.ResistSlash", "float.ResistStaminaBoost", "float.ResistStaminaDrain", "float.Shade", "float.StaminaRate", "int.ArmorType", "int.Mass", "int.PaletteTemplate", "int.XpOverride", "string.HeritageGroup", "string.Sex"]
+
+[weenie.int]
+Level = 15
+Gender = 2
+HeritageGroup = 3
+
+[weenie.bool]
+IgnoreCollisions = true
+GravityStatus = true
+
+[weenie.string]
+Name = "Society Greeter"
+Template = "Exploration Society Agent"
+
+[weenie.attribute]
+Strength = { init_level = 65 }
+Endurance = { init_level = 85 }
+Quickness = { init_level = 95 }
+Coordination = { init_level = 45 }
+Focus = { init_level = 85 }
+Self = { init_level = 85 }
+
+[weenie.vital]
+MaxHealth = { init_level = 10, current_level = 53 }
+MaxStamina = { init_level = 10, current_level = 95 }
+MaxMana = { init_level = 10, current_level = 95 }
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 12309
+palette = 88
+shade = 0.0179
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 12310
+palette = 88
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 30985
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "This is yours. Keep it if you like, or just put it on the ground to get rid of it. Of course, if you want to keep the world free from litter, you can give this note - and any other trash you might have - to a Town Crier."
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 30986
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "This is yours. Keep it if you like, or just put it on the ground to get rid of it. Of course, if you want to keep the world free from litter, you can give this note - and any other trash you might have - to a Town Crier."
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 30987
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "This is yours. Keep it if you like, or just put it on the ground to get rid of it. Of course, if you want to keep the world free from litter, you can give this note - and any other trash you might have - to a Town Crier."
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 30988
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "This is yours. Keep it if you like, or just put it on the ground to get rid of it. Of course, if you want to keep the world free from litter, you can give this note - and any other trash you might have - to a Town Crier."
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 5084
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 1090519043
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "Why don't you go talk to the Agent in the next room? Double-click the doors to open them."
+
+[[weenie.emote.action]]
+type = "PopUp"
+order = 3
+delay = 1.0
+extent = 1.0
+message = "If you wish to skip this tutorial, go talk to Jonathan in the next room. He will reward you with all the items and experience you would have otherwise received by completing the Academy. But be warned; once you leave the Academy, you can never come back."
+stat = 0
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 4
+extent = 1.0
+message = "CallingStoneGiven"
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 1090519043
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 2
+extent = 1.0
+message = "CallingStoneGiven"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "CallingStoneGiven"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "Why don't you go talk to the Agent in the next room? Double-click the doors to open them."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "CallingStoneGiven"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "Hail and welcome to Dereth! No time to chat! Time to get on with your training!"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "Click on the Backpack in the lower right corner of your screen to open your Inventory. Click on the blue Calling Stone, and drag it to me."
+
+[[weenie.emote.action]]
+type = "PopUp"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "When a character speaks to you, her chat is displayed in the chat box at the bottom of your screen. Read the text in your chat window to see what the Society Greeter has to say."
+stat = 0

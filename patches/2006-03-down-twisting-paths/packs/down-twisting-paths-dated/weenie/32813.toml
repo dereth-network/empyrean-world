@@ -1,0 +1,692 @@
+[[weenie]]
+class = 32813
+class_name = "ace32813-lydda"
+type = "Creature"
+last_modified = "2021-11-01 00:00:00"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/Down_Twisting_Paths)" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 31
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+Level = 60
+PhysicsState = 6292504
+RadarBlipColor = 8
+Gender = 2
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+HeritageGroup = 1
+
+[weenie.bool]
+Stuck = true
+AllowGive = true
+Attackable = false
+
+[weenie.float]
+HeartbeatInterval = 5.0
+HeartbeatTimestamp = 0.0
+HealthRate = 0.16
+StaminaRate = 5.0
+ManaRate = 1.0
+ArmorModVsSlash = 0.9
+ArmorModVsPierce = 1.0
+ArmorModVsBludgeon = 1.1
+ArmorModVsCold = 0.4
+ArmorModVsFire = 0.4
+ArmorModVsAcid = 1.0
+ArmorModVsElectric = 0.6
+UseRadius = 3.0
+ResistSlash = 1.0
+ResistPierce = 1.0
+ResistBludgeon = 1.0
+ResistFire = 1.0
+ResistCold = 1.0
+ResistAcid = 1.0
+ResistElectric = 1.0
+ResistHealthBoost = 1.0
+ResistStaminaDrain = 1.0
+ResistStaminaBoost = 1.0
+ResistManaDrain = 1.0
+ResistManaBoost = 1.0
+ObviousRadarRange = 10.0
+ResistHealthDrain = 1.0
+
+[weenie.string]
+Name = "Lydda"
+Template = "Plumber"
+
+[weenie.did]
+Setup = 0x0200004E
+MotionTable = 0x09000001
+SoundTable = 0x20000002
+Icon = 0x06001036
+
+[weenie.attribute]
+Strength = { init_level = 100 }
+Endurance = { init_level = 90 }
+Quickness = { init_level = 100 }
+Coordination = { init_level = 120 }
+Focus = { init_level = 150 }
+Self = { init_level = 150 }
+
+[weenie.vital]
+MaxHealth = { current_level = 45 }
+MaxStamina = { current_level = 90 }
+MaxMana = { current_level = 150 }
+
+[weenie.skill]
+MeleeDefense = { sac = 2, init_level = 1 }
+MissileDefense = { sac = 2, init_level = 1 }
+UnarmedCombat = { sac = 2, init_level = 1 }
+
+[weenie.body_part]
+Head = { d_type = 4, bh = 1, hlf = 0.33, hrf = 0.33, hlb = 0.33, hrb = 0.33 }
+Chest = { d_type = 4, bh = 2, hlf = 0.44, mlf = 0.17, hrf = 0.44, mrf = 0.17, hlb = 0.44, mlb = 0.17, hrb = 0.44, mrb = 0.17 }
+Abdomen = { d_type = 4, bh = 3, mlf = 0.17, mrf = 0.17, mlb = 0.17, mrb = 0.17 }
+UpperArm = { d_type = 4, bh = 1, hlf = 0.23, mlf = 0.03, hrf = 0.23, mrf = 0.03, hlb = 0.23, mlb = 0.03, hrb = 0.23, mrb = 0.03 }
+LowerArm = { d_type = 4, bh = 2, mlf = 0.3, mrf = 0.3, mlb = 0.3, mrb = 0.3 }
+Hand = { d_type = 4, d_val = 2, d_var = 0.75, bh = 2, mlf = 0.2, mrf = 0.2, mlb = 0.2, mrb = 0.2 }
+UpperLeg = { d_type = 4, bh = 3, mlf = 0.13, llf = 0.18, mrf = 0.13, lrf = 0.18, mlb = 0.13, llb = 0.18, mrb = 0.13, lrb = 0.18 }
+LowerLeg = { d_type = 4, bh = 3, llf = 0.6, lrf = 0.6, llb = 0.6, lrb = 0.6 }
+Foot = { d_type = 4, d_val = 2, d_var = 0.75, bh = 3, llf = 0.22, lrf = 0.22, llb = 0.22, lrb = 0.22 }
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 130
+palette = 9
+shade = 0.0909
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 127
+palette = 9
+shade = 0.9821
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 133
+palette = 9
+shade = 0.1667
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 20630
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 1
+extent = 1.0
+message = "RossuMortaLoyaltyReset@GiveMMD"
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 71272
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 1
+extent = 1.0
+message = "AccessRossuMortaChapterhouse@GiveFetish"
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 1
+extent = 1.0
+message = "silyunflagged@Use"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "AccessRossuMortaChapterhouse@Use"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "Oh, this just won't do. I can see you are already a full member of the Ordina Rossu Morta. My associates and I cannot do anything about those records. I cannot help you."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "silyunflagged@Use"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "If you have been helping the rebels and Queen Elysa and seek to clear your record to take service with King Varicci, I suggest you speak with my associate, Giordonni, in Sanamar."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "WhisperingBladeInfiltrationComplete@Use"
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+extent = 1.0
+message = "TestLevel60"
+min = 60
+max = 999
+stat = 25
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "redbullcomplete@Use"
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+extent = 1.0
+message = "TestLevel60"
+min = 60
+max = 999
+stat = 25
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "knightsofkarluncomplete@Use"
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+extent = 1.0
+message = "TestLevel60"
+min = 60
+max = 999
+stat = 25
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "sanamarflagged@Use"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "You've just done the one thing in Queen Elysa's service?"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "For the price of an MMD note, my associates and I can erase any evidence that you served on that single occasion."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "Be warned, however, that neither I nor my associates will be able to do anything like this for you again."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "RossuMortaLoyaltyReset@Use"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "Ah, I can see that some of my associates have already helped you erase the evidence of your previous loyalty to Queen Elysa. We can do no more for you."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "AccessRossuMortaChapterhouse@GiveMMD"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "Oh, this just won't do. I can see you are already a full member of the Ordina Rossu Morta. My associates and I cannot do anything about those records. I cannot help you."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+delay = 1.0
+extent = 1.0
+destination_type = 0
+weenie_class_id = 20630
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "silyunflagged@GiveMMD"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "If you have been helping the rebels and Queen Elysa and seek to clear your record to take service with King Varicci, I suggest you speak with my associate, Giordonni, in Sanamar."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+delay = 1.0
+extent = 1.0
+destination_type = 0
+weenie_class_id = 20630
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "WhisperingBladeInfiltrationComplete@GiveMMD"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "I see that you have gone to some great lengths to serve Queen Elysa. If you regret what you have done my associates and I can help you. Speak with me if you wish to wipe your record clean."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+delay = 1.0
+extent = 1.0
+destination_type = 0
+weenie_class_id = 20630
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "redbullcomplete@GiveMMD"
+
+[[weenie.emote.action]]
+type = "Give"
+delay = 1.0
+extent = 1.0
+destination_type = 0
+weenie_class_id = 20630
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "I see that you have gone to some great lengths to serve Queen Elysa. If you regret what you have done my associates and I can help you. Speak with me if you wish to wipe your record clean."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "knightsofkarluncomplete@GiveMMD"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "I see that you have gone to some great lengths to serve Queen Elysa. If you regret what you have done my associates and I can help you. Speak with me if you wish to wipe your record clean."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+delay = 1.0
+extent = 1.0
+destination_type = 0
+weenie_class_id = 20630
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "sanamarflagged@GiveMMD"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+extent = 1.0
+message = "sanamarflagged"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 1
+extent = 1.0
+message = "knightsofkarluncomplete"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 2
+extent = 1.0
+message = "redbullcomplete"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 3
+extent = 1.0
+message = "WhisperingBladeInfiltrationComplete"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 4
+delay = 1.0
+extent = 1.0
+message = "Excellent work. I will make sure that the royal archives no longer have any trace of your cooperation with King Varicci. However, this does not mean the Queen's agents or the Grand Mother will trust you. You will have to earn their trust."
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 5
+extent = 1.0
+message = "RossuMortaLoyaltyReset"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "RossuMortaLoyaltyReset@GiveMMD"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "Ah, I can see that some of my associates have already helped you erase the evidence of your previous loyalty to Queen Elysa. We can do no more for you."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+delay = 1.0
+extent = 1.0
+destination_type = 0
+weenie_class_id = 20630
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "AccessRossuMortaChapterhouse@GiveFetish"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "Oh, this just won't do. I can see you are already a full member of the Ordina Rossu Morta. My associates and I cannot do anything about those records. I cannot help you."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "AccessRossuMortaChapterhouse@Use"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "WhisperingBladeInfiltrationComplete@Use"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "silyunflagged@Use"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "RossuMortaLoyaltyReset@Use"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "WhisperingBladeInfiltrationComplete@Use"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "redbullcomplete@Use"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "redbullcomplete@Use"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "knightsofkarluncomplete@Use"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "knightsofkarluncomplete@Use"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "sanamarflagged@Use"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "sanamarflagged@Use"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "So you still have not chosen a side in the war between Queen Elysa and King Varicci?  Neutrality has its perks, I suppose."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "RossuMortaLoyaltyReset@Use"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "AccessRossuMortaChapterhouse@Use"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "AccessRossuMortaChapterhouse@GiveMMD"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "WhisperingBladeInfiltrationComplete@GiveMMD"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "silyunflagged@GiveMMD"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "RossuMortaLoyaltyReset@GiveMMD"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "WhisperingBladeInfiltrationComplete@GiveMMD"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "redbullcomplete@GiveMMD"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "redbullcomplete@GiveMMD"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "knightsofkarluncomplete@GiveMMD"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "knightsofkarluncomplete@GiveMMD"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "sanamarflagged@GiveMMD"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "sanamarflagged@GiveMMD"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "So you still have not chosen a side in the war between Queen Elysa and King Varicci?  Neutrality has its perks, I suppose."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+delay = 1.0
+extent = 1.0
+destination_type = 0
+weenie_class_id = 20630
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "RossuMortaLoyaltyReset@GiveMMD"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "AccessRossuMortaChapterhouse@GiveMMD"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "AccessRossuMortaChapterhouse@GiveFetish"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+extent = 1.0
+message = "sanamarflagged"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 1
+extent = 1.0
+message = "knightsofkarluncomplete"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 2
+extent = 1.0
+message = "redbullcomplete"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 3
+extent = 1.0
+message = "WhisperingBladeInfiltrationComplete"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 4
+extent = 1.0
+message = "AccessRuschkBurialMound"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 5
+extent = 1.0
+message = "RossuMortaLoyaltyReset"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 6
+delay = 1.0
+extent = 1.0
+message = "Excellent work. I will make sure that the royal archives no longer have any trace of your cooperation with King Varicci. However, this does not mean the Queen's agents or the Grand Mother will trust you. You will have to earn their trust."
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "TestLevel60"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+extent = 1.0
+message = "AccessRuschkBurialMound"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "I see that you have gone to some great lengths to serve King Varicci's interests. If you regret what you have done, and wish to take service under Queen Elysa, my associates and I can help you. We can arrange to have all evidence of your... transgressions disappear."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "But first you must do something for me. I seek an artifact, a Ruschk funerary fetish, from the Ruschk burial mound at 91.5 N, 68.8 W. Bring me the artifact, and your record will be wiped clean."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+delay = 1.0
+extent = 1.0
+message = "Be warned, this is a very difficult and risky operation, so neither I nor my associates will do this for you again. We will only help you change your allegiance once."
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "TestLevel60"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "I see that you have gone to some great lengths to serve Queen Elysa. "
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "Return when you are stronger and we can arrange to have all evidence of your... transgressions disappear."

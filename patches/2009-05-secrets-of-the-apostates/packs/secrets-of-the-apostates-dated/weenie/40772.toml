@@ -1,0 +1,519 @@
+[[weenie]]
+class = 40772
+class_name = "ace40772-derethiancombatarenamaster"
+type = "Creature"
+last_modified = "2022-08-22 03:09:27"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: by its own page" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 31
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+Level = 150
+PhysicsState = 6292504
+RadarBlipColor = 8
+Gender = 1
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+HeritageGroup = 4
+
+[weenie.bool]
+Stuck = true
+Attackable = false
+
+[weenie.float]
+UseRadius = 3.0
+
+[weenie.string]
+Name = "Derethian Combat Arena Master"
+
+[weenie.did]
+Setup = 0x02000001
+MotionTable = 0x09000001
+SoundTable = 0x20000001
+PaletteBase = 0x0400007E
+Icon = 0x06001036
+
+[weenie.attribute]
+Strength = { init_level = 120 }
+Endurance = { init_level = 100 }
+Quickness = { init_level = 180 }
+Coordination = { init_level = 180 }
+Focus = { init_level = 120 }
+Self = { init_level = 120 }
+
+[weenie.vital]
+MaxHealth = { init_level = 5, current_level = 55 }
+MaxStamina = { init_level = 110, current_level = 210 }
+MaxMana = { init_level = 5, current_level = 125 }
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 21374
+stack_size = 39
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 20630
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 1
+extent = 1.0
+message = "DCAAccess"
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 80101
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 1
+extent = 1.0
+message = "TakeMarkLoop"
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+order = 1
+extent = 1.0
+message = "Level_150-9999_2"
+min = 150
+max = 9999
+stat = 25
+
+[[weenie.emote]]
+category = "Generation"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "InqEvent"
+extent = 1.0
+message = "EventIsPKWorld"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "DCAAccess"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You have already been attuned with the portal's energy and may enter."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "DCAMarksTurnedIn@400-400"
+
+[[weenie.emote.action]]
+type = "AddCharacterTitle"
+extent = 1.0
+amount = 680
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+extent = 1.0
+message = "You have been awarded the title of \"Darkness in the Light\""
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "DCAMarksTurnedIn@300-300"
+
+[[weenie.emote.action]]
+type = "AddCharacterTitle"
+extent = 1.0
+amount = 679
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+extent = 1.0
+message = "You have been awarded the title of \"I Am Darktide\""
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "DCAMarksTurnedIn@200-200"
+
+[[weenie.emote.action]]
+type = "AddCharacterTitle"
+extent = 1.0
+amount = 678
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+extent = 1.0
+message = "You have been awarded the title of \"Bathed in Blood\""
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "DCAMarksTurnedIn@100-100"
+
+[[weenie.emote.action]]
+type = "AddCharacterTitle"
+extent = 1.0
+amount = 677
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+extent = 1.0
+message = "You have been awarded the title of \"Player Slayer\""
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "DCAAccess"
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+extent = 1.0
+message = "Level_150-9999"
+min = 150
+max = 9999
+stat = 25
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "DCAMarksTurnedIn@400-400"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "DCAMarksTurnedIn@300-300"
+min = 300
+max = 300
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "DCAMarksTurnedIn@300-300"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "DCAMarksTurnedIn@200-200"
+min = 200
+max = 200
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "DCAMarksTurnedIn@200-200"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "DCAMarksTurnedIn@100-100"
+min = 100
+max = 100
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "Level_150-9999"
+
+[[weenie.emote.action]]
+type = "InqOwnsItems"
+extent = 1.0
+message = "OwnsItem-20630"
+destination_type = 0
+weenie_class_id = 20630
+stack_size = 4
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "OwnsItem-20630"
+
+[[weenie.emote.action]]
+type = "InqEvent"
+extent = 1.0
+message = "DCAActive"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "Level_150-9999_2"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Behind me is the entrance to the Derethian Combat Arena. This is a dungeon filled with devices to aid in combat."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Upon entering the dungeon you will receive a Mark. Collect 10 of these Marks to turn in at the statue located in the bottom of the arena to receive a Durable Legendary Key, Luminance, and a few MMD Trade Notes."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "However if you die in the dungeon all of your marks will drop allowing another player to reap the reward for all your hard work."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+extent = 1.0
+message = "If you have already been in the arena you may turn in any remaining Marks for 2 MMDs each."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 4
+extent = 1.0
+message = "If you wish to enter this arena give me 4 MMDs and I will attune you to the portal's energy."
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "OwnsItem-80101"
+
+[[weenie.emote.action]]
+type = "TakeItems"
+extent = 1.0
+destination_type = 0
+weenie_class_id = 80101
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 20630
+stack_size = 2
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 2
+extent = 1.0
+message = "DCAMarksTurnedIn"
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 3
+extent = 1.0
+message = "TitleRewards"
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "OwnsItem-20630"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "If you wish to enter this arena give me 4 MMDs and I will attune you to the portal's energy."
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "Level_150-9999"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You are not yet ready for the Derethian Combat Arena."
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "Level_150-9999_2"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You are not yet ready for the Derethian Combat Arena."
+
+[[weenie.emote]]
+category = "EventSuccess"
+probability = 1.0
+quest = "DCAActive"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "TakeMMDsGrantAccess"
+
+[[weenie.emote]]
+category = "EventSuccess"
+probability = 1.0
+quest = "DCPActive"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "TakeMMDsGrantAccess"
+
+[[weenie.emote]]
+category = "EventSuccess"
+probability = 1.0
+quest = "EventIsPKWorld"
+
+[[weenie.emote.action]]
+type = "InqEvent"
+extent = 1.0
+message = "DCAActive@2"
+
+[[weenie.emote]]
+category = "EventFailure"
+probability = 1.0
+quest = "DCAActive"
+
+[[weenie.emote.action]]
+type = "InqEvent"
+extent = 1.0
+message = "DCPActive"
+
+[[weenie.emote]]
+category = "EventFailure"
+probability = 1.0
+quest = "DCPActive"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "The Derethian Combat Arena is not open at this time."
+
+[[weenie.emote]]
+category = "EventFailure"
+probability = 1.0
+quest = "DCAActive@2"
+
+[[weenie.emote.action]]
+type = "InqEvent"
+extent = 1.0
+message = "DCPActive@2"
+
+[[weenie.emote]]
+category = "EventFailure"
+probability = 1.0
+quest = "DCPActive@2"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "RollForArena"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "TakeMarkLoop"
+
+[[weenie.emote.action]]
+type = "InqOwnsItems"
+extent = 1.0
+message = "OwnsItem-80101"
+destination_type = 0
+weenie_class_id = 80101
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "TitleRewards"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "DCAMarksTurnedIn@400-400"
+min = 400
+max = 400
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "TakeMMDsGrantAccess"
+
+[[weenie.emote.action]]
+type = "TakeItems"
+extent = 1.0
+destination_type = 0
+weenie_class_id = 20630
+stack_size = 4
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 1
+extent = 1.0
+message = "DCAAccess"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "You have now been attuned with the portal's energy and may enter."
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.5
+quest = "RollForArena"
+
+[[weenie.emote.action]]
+type = "StartEvent"
+extent = 1.0
+message = "DCAActive"
+
+[[weenie.emote.action]]
+type = "StartEvent"
+order = 1
+extent = 1.0
+message = "DCALum1Active"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "RollForArena"
+
+[[weenie.emote.action]]
+type = "StartEvent"
+extent = 1.0
+message = "DCPActive"
+
+[[weenie.emote.action]]
+type = "StartEvent"
+order = 1
+extent = 1.0
+message = "DCALum1Active"

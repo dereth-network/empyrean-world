@@ -75,6 +75,21 @@ Your own Asheron's Call data files for the era. None of them are in this reposit
 The world at a patch is the base plus every patch up to it, folded in order, field by field. A patch only says
 what it changes. A checkpoint's rows are never stored here: a build converts them from the pinned release.
 
+## Hosting any month
+
+From a clone of this repository, one command makes a month ready to host: its world, its data files and its rules.
+
+```text
+empyrean-import world host 2003-06 --out ~/dereth-2003-06
+```
+
+`empyrean-import world host --list` shows every month. Running it again for a later month in the same folder keeps the
+characters. Empyrean's [MONTHS.md](https://github.com/dereth-network/dereth/blob/main/empyrean/MONTHS.md) covers what
+it needs, what it makes and how to join.
+
+The months between the three worlds above are drafts: they can be played, but some of what each patch changed is still
+missing or estimated. Each patch's `NOTES.md` says what.
+
 ## Changing the world and releases
 
 For maintainers. Check the world before anything goes to `main`:

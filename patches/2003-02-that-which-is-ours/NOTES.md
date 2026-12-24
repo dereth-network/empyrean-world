@@ -1,6 +1,10 @@
 # That Which Is Ours
 
 The update of February 2003. It went live on 2003-02-20.
+The [specialization limit](https://www.drunkenfell.com/index.php?title=That_Which_Is_Ours)
+rises from 50 to 64 credits. This remains in effect at Infiltration and
+through the change of data files at Throne of Destiny.
+
 New quests, as the wiki lists them: Sanguinary Aegis Quest; Spear of the Given Heart Quest.
 New places: Abandoned Armory; An Archive; Tower Base Dungeon.
 

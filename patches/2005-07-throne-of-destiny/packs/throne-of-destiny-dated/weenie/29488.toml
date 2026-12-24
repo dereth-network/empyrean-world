@@ -1,0 +1,402 @@
+[[weenie]]
+class = 29488
+remove_fields = ["body_part.Abdomen", "body_part.Chest", "body_part.Foot", "body_part.Hand", "body_part.Head", "body_part.LowerArm", "body_part.LowerLeg", "body_part.UpperArm", "body_part.UpperLeg", "bool.AiImmobile", "bool.Ethereal", "did.ClothingBase", "did.CombatTable", "float.ArmorModVsAcid", "float.ArmorModVsBludgeon", "float.ArmorModVsCold", "float.ArmorModVsElectric", "float.ArmorModVsFire", "float.ArmorModVsPierce", "float.ArmorModVsSlash", "float.HealthRate", "float.HeartbeatInterval", "float.HeartbeatTimestamp", "float.ManaRate", "float.ObviousRadarRange", "float.ResetInterval", "float.ResistAcid", "float.ResistBludgeon", "float.ResistCold", "float.ResistElectric", "float.ResistFire", "float.ResistHealthBoost", "float.ResistHealthDrain", "float.ResistManaBoost", "float.ResistManaDrain", "float.ResistPierce", "float.ResistSlash", "float.ResistStaminaBoost", "float.ResistStaminaDrain", "float.Shade", "float.StaminaRate", "int.ArmorType", "int.Mass", "int.PaletteTemplate", "int.XpOverride", "skill.Leadership", "skill.MeleeDefense", "skill.MissileDefense", "skill.UnarmedCombat", "string.HeritageGroup", "string.Sex", "string.TownName"]
+class_name = "npcknightkarlunsirginazio"
+type = "Creature"
+last_modified = "2022-08-22 03:09:27"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page; February 2005's database holds it unused (https://wiki.dereth.network/wiki/Throne_of_Destiny_(expansion))" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 31
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+Level = 36
+PhysicsState = 6292504
+RadarBlipColor = 8
+Gender = 1
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+HeritageGroup = 4
+
+[weenie.bool]
+Stuck = true
+AllowGive = true
+IgnoreCollisions = true
+ReportCollisions = true
+GravityStatus = true
+Attackable = false
+ReportCollisionsAsEnvironment = true
+AllowEdgeSlide = true
+
+[weenie.float]
+UseRadius = 3.0
+
+[weenie.string]
+Name = "Sir Ginazio"
+Template = "Eyes of Karlun"
+
+[weenie.did]
+Setup = 0x02000001
+MotionTable = 0x09000001
+SoundTable = 0x20000001
+PaletteBase = 0x0400007E
+Icon = 0x06000FF1
+
+[weenie.attribute]
+Strength = { init_level = 200 }
+Endurance = { init_level = 200 }
+Quickness = { init_level = 180 }
+Coordination = { init_level = 190 }
+Focus = { init_level = 120 }
+Self = { init_level = 120 }
+
+[weenie.vital]
+MaxHealth = { current_level = 170 }
+MaxStamina = { current_level = 300 }
+MaxMana = { current_level = 140 }
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 31026
+stack_size = 1
+palette = 20
+shade = 0.5
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 28624
+stack_size = 1
+palette = 20
+shade = 0.5
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 28622
+stack_size = 1
+palette = 20
+shade = 0.5
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 9021
+stack_size = 1
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.085
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000051
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.1
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000052
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.15
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000053
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.2
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000054
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.25
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Say"
+message = "Fighting alongside one of those foul Eater things would make me feel as debased as a Milantean..."
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.3
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Say"
+message = "Karlun would not have approved of using fiendish beasts to do our fighting..."
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 29492
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Well done. You have my thanks, but you have not proven yourself to the Knights of Karlun just yet. Now I must ask you to take on a more sensitive task. One of our leading warriors, a knight of great virtue named Sir Coretto, journeyed into the Heart of Madness to discover what afflicts the Fiun who have gone mad. It has been some time since we heard from him. Please follow him into the Heart of Madness at 84.8N, 68.6W and discover what has become of him."
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 2
+extent = 1.0
+message = "GinSword"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 3
+extent = 1.0
+message = "heartofmadness"
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 4
+delay = 1.0
+extent = 1.0
+message = "ResetFacing"
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 29495
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.5
+extent = 1.0
+message = "This is... heartbreaking. We all will mourn the great man that Sir Coretto was, and I thank you for putting him out of his misery. You have proven yourself to me. I will give you permission to enter the Hall of Karlun and speak with our Grand Master. You have also been judged worthy to receive a piece of armor of the Knights of Karlun. Wear it with honor."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 2
+delay = 0.2
+extent = 1.0
+destination_type = 0
+weenie_class_id = 29494
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 3
+extent = 1.0
+message = "SirCoretto"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 4
+extent = 1.0
+message = "heartofmadness"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 5
+extent = 1.0
+message = "Eaterpit"
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 6
+delay = 1.0
+extent = 1.0
+message = "ResetFacing"
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 1
+delay = 0.1
+extent = 1.0
+message = "GinSword"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "GinSword"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+delay = 0.1
+extent = 1.0
+message = "SirCoretto"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "SirCoretto"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "This is... heartbreaking. We all will mourn the great man that Sir Coretto was, and I thank you for putting him out of his misery. You have proven yourself to me. I will give you permission to enter the Hall of Karlun and speak with our Grand Master. You have also been judged worthy to receive a piece of armor of the Knights of Karlun. Wear it with honor."
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "ResetFacing"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "corettoTestament"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "Well done. I see you have succeeded in making contact with Sir Coretto. Give me his last testament, and I will grant you permission to enter the Hall of Karlun and speak with our Grand Master, the honorable Sir Belfelor."
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "ResetFacing"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "sirginaziosword"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "Ah, you found my sword. Wonderful. Please give it to me, and I will tell you how else you might aid the Knights of Karlun."
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "ResetFacing"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "SirCoretto"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+delay = 0.1
+extent = 1.0
+message = "corettoTestament"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "corettoTestament"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "Well done. You have my thanks, but you have not proven yourself to the Knights of Karlun just yet. Now I must ask you to take on a more sensitive task. One of our leading warriors, a knight of great virtue named Sir Coretto, journeyed into the Heart of Madness to discover what afflicts the Fiun who have gone mad. It has been some time since we heard from him. Please follow him into the Heart of Madness at 84.8N, 68.6W and discover what has become of him."
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "ResetFacing"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "GinSword"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+delay = 0.1
+extent = 1.0
+message = "sirginaziosword"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "sirginaziosword"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "Ah, have you come to join the Knights of Karlun? I do not trust you enough to send you on to speak with our Grand Master. Perhaps if you could prove yourself trustworthy..."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 2.0
+extent = 1.0
+message = "If you would enter our confidence, seek out the vile Eater-thing that swallowed my sword. It can be found at the heart of the Eater Pit, located at 88.8N, 72.6W. Bring me my sword, and we will speak further."
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 2
+extent = 1.0
+message = "Eaterpit"
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 3
+delay = 1.0
+extent = 1.0
+message = "ResetFacing"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "ResetFacing"
+
+[[weenie.emote.action]]
+type = "Turn"
+delay = 3.0
+extent = 1.0
+origin_x = 0.0
+origin_y = 0.0
+origin_z = 0.0
+angles_w = 1.0
+angles_x = 0.0
+angles_y = 0.0
+angles_z = 0.0

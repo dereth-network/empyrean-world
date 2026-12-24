@@ -1,0 +1,728 @@
+[[weenie]]
+class = 35839
+class_name = "ace35839-corporalliaochen"
+type = "Creature"
+last_modified = "2022-08-22 03:09:27"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/Intelligent_Designs)" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 31
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+Level = 87
+PhysicsState = 6292504
+RadarBlipColor = 8
+Gender = 1
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+HeritageGroup = 3
+DamageRating = 5
+
+[weenie.bool]
+Stuck = true
+AllowGive = true
+Attackable = false
+
+[weenie.float]
+UseRadius = 3.0
+
+[weenie.string]
+Name = "Corporal Liao Chen"
+Template = "Guard"
+
+[weenie.did]
+Setup = 0x02000001
+MotionTable = 0x09000001
+SoundTable = 0x20000001
+PaletteBase = 0x0400007E
+Icon = 0x06001036
+
+[weenie.attribute]
+Strength = { init_level = 150 }
+Endurance = { init_level = 100 }
+Quickness = { init_level = 90 }
+Coordination = { init_level = 150 }
+Focus = { init_level = 90 }
+Self = { init_level = 60 }
+
+[weenie.vital]
+MaxHealth = { init_level = 70, current_level = 120 }
+MaxStamina = { init_level = 90, current_level = 190 }
+MaxMana = { init_level = 10, current_level = 70 }
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 32698
+stack_size = 1
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 351
+stack_size = 1
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 127
+stack_size = 1
+palette = 14
+shade = 0.4
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 130
+stack_size = 1
+palette = 14
+shade = 0.4
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 21152
+stack_size = 1
+palette = 21
+shade = 0.4286
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 21157
+stack_size = 1
+palette = 21
+shade = 0.4286
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 21151
+stack_size = 1
+palette = 21
+shade = 0.4286
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 21153
+stack_size = 1
+palette = 21
+shade = 0.4286
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 21154
+stack_size = 1
+palette = 21
+shade = 0.4286
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 21159
+stack_size = 1
+palette = 21
+shade = 0.4286
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 21155
+stack_size = 1
+palette = 21
+shade = 0.4286
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 21150
+stack_size = 1
+palette = 21
+shade = 0.4286
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 35842
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 1
+extent = 1.0
+message = "RepeatMonougaExperimentLog"
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 87357
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 1
+extent = 1.0
+message = "RepeatOlthoiExperimentLog"
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 87356
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 1
+extent = 1.0
+message = "RepeatTuskerExperimentLog"
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+order = 1
+extent = 1.0
+message = "Level_80-999"
+min = 80
+max = 999
+stat = 25
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "ProdigalMonougaCompleted0707"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "I thank you for the assistance you've given us. We are still analyzing the notes, and I'll let you know if we need more help."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "ProdigalMonougaStarted0707"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Have you had any luck on the task I asked of you?"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "ProdigalMonougaRepeat0707"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Greetings to you again, %tn. We could use your assistance again. It seems that some of the researchers want additional information from inside the research laboratory you investigated for me before. Here, take another of the portal gems the researchers created and get yourself back to the lab."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 35852
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 2
+extent = 1.0
+message = "ProdigalMonougaStarted0707"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "RepeatMonougaExperimentLog"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "The guard nods at the journal."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "While I've seen a similar notebook before, I'm sure the researchers will appreciate any new information they might glean from this. Thank you."
+
+[[weenie.emote.action]]
+type = "AwardLevelProportionalXP"
+order = 2
+extent = 1.0
+min_64 = 0
+max_64 = 259787017
+display = false
+percent = 0.1
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 3
+extent = 1.0
+message = "ProdigalMonougaStarted0707"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 4
+extent = 1.0
+message = "LabPortalGem80"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 5
+extent = 1.0
+message = "LabPortalGem120"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 6
+extent = 1.0
+message = "LabPortalGem150"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 7
+extent = 1.0
+message = "ProdigalMonougaCompleted0707"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "RepeatOlthoiExperimentLog"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "The guard nods at the journal."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "While I've seen a similar notebook before, I'm sure the researchers will appreciate any new information they might glean from this. Thank you."
+
+[[weenie.emote.action]]
+type = "AwardXP"
+order = 2
+extent = 1.0
+amount_64 = 68500000
+hero_xp_64 = 0
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 3
+extent = 1.0
+message = "ProdigalMonougaStarted0707"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 4
+extent = 1.0
+message = "LabPortalGem80"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 5
+extent = 1.0
+message = "LabPortalGem120"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 6
+extent = 1.0
+message = "LabPortalGem150"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 7
+extent = 1.0
+message = "ProdigalMonougaCompleted0707"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "RepeatTuskerExperimentLog"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "The guard nods at the journal."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "While I've seen a similar notebook before, I'm sure the researchers will appreciate any new information they might glean from this. Thank you."
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 2
+extent = 1.0
+message = "ProdigalMonougaStarted0707"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 3
+extent = 1.0
+message = "LabPortalGem80"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 4
+extent = 1.0
+message = "LabPortalGem120"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 5
+extent = 1.0
+message = "LabPortalGem150"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 6
+extent = 1.0
+message = "ProdigalMonougaCompleted0707"
+
+[[weenie.emote.action]]
+type = "AwardLevelProportionalXP"
+order = 7
+extent = 1.0
+min_64 = 0
+max_64 = 20673188
+display = false
+percent = 0.15
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "ProdigalMonougaCompleted0707"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "ProdigalMonougaStarted0707"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "ProdigalMonougaStarted0707"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "ProdigalMonougaRepeat0707"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "ProdigalMonougaRepeat0707"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Greetings, adventurer. I greet you in the name of Queen Elysa, whose command brings me here today."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 35852
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "We seek intrepid adventurers like yourself, who might be willing to help us investigate a concerning development. It seems that some travelers have discovered a cavern in which drudges have been keeping monougas captive. What is unusual is that the drudges have very sophisticated portal sending enchantments which would seem to be beyond their means. We suspect Virindi involvement of some sort."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+delay = 1.0
+extent = 1.0
+message = "Therefore, Prince Borelean led an expedition to investigate this drudge cavern. When he was finished, he had determined a way to reverse the portal sending - to open a portal from that location to the source of the monougas. These portal gems are the result of that determination."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 4
+delay = 1.0
+extent = 1.0
+message = "The Queen has commanded that whatever lay on the other side of that portal transit should be explored carefully, with the assumption that whatever is there is hostile. To do so, take the gem I have given you and charge it against the feeding bell. It will reverse the workings of the bell's portal sending magic, and, instead of summoning a drudge and a monouga, will open portals to the source of these monsters."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 5
+delay = 1.0
+extent = 1.0
+message = "You are welcome to explore the drudge cave, although many have explored it before now. The Queen seeks adventurers to enter the portal from which the monougas come, and hopefully more fully identify exactly what all of this humanoid activity means to the Isparian inhabitants of Dereth."
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 6
+extent = 1.0
+message = "ProdigalMonougaStarted0707"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "RepeatMonougaExperimentLog"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "The guard skims the book, then looks at you with a blank expression."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "This doesn't bode well for the future. Not well at all."
+
+[[weenie.emote.action]]
+type = "AwardLevelProportionalXP"
+order = 2
+extent = 1.0
+min_64 = 0
+max_64 = 1017135420
+display = false
+percent = 0.4
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+delay = 1.0
+extent = 1.0
+message = "I'd better get this to the royals post-haste. They'll want to see this."
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 4
+extent = 1.0
+message = "ProdigalMonougaStarted0707"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 5
+extent = 1.0
+message = "LabPortalGem80"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 6
+extent = 1.0
+message = "LabPortalGem120"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 7
+extent = 1.0
+message = "LabPortalGem150"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 8
+extent = 1.0
+message = "RepeatMonougaExperimentLog"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 9
+extent = 1.0
+message = "ProdigalMonougaCompleted0707"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 10
+extent = 1.0
+message = "ProdigalMonougaRepeat0707"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "RepeatOlthoiExperimentLog"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "The guard skims the book, then looks at you with a blank expression."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "This doesn't bode well for the future. Not well at all."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "I'd better get this to the royals post-haste. They'll want to see this."
+
+[[weenie.emote.action]]
+type = "AwardLevelProportionalXP"
+order = 3
+extent = 1.0
+min_64 = 0
+max_64 = 116450000
+display = false
+percent = 0.3
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 4
+extent = 1.0
+message = "RepeatOlthoiExperimentLog"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 5
+extent = 1.0
+message = "ProdigalMonougaStarted0707"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 6
+extent = 1.0
+message = "LabPortalGem80"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 7
+extent = 1.0
+message = "LabPortalGem120"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 8
+extent = 1.0
+message = "LabPortalGem150"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 9
+extent = 1.0
+message = "ProdigalMonougaCompleted0707"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 10
+extent = 1.0
+message = "ProdigalMonougaRepeat0707"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "RepeatTuskerExperimentLog"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "The guard skims the book, then looks at you with a blank expression."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "This doesn't bode well for the future. Not well at all."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "I'd better get this to the royals post-haste. They'll want to see this."
+
+[[weenie.emote.action]]
+type = "AwardLevelProportionalXP"
+order = 3
+extent = 1.0
+min_64 = 0
+max_64 = 41346376
+display = false
+percent = 0.3
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 4
+extent = 1.0
+message = "RepeatTuskerExperimentLog"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 5
+extent = 1.0
+message = "ProdigalMonougaStarted0707"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 6
+extent = 1.0
+message = "LabPortalGem80"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 7
+extent = 1.0
+message = "LabPortalGem120"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 8
+extent = 1.0
+message = "LabPortalGem150"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 9
+extent = 1.0
+message = "ProdigalMonougaCompleted0707"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 10
+extent = 1.0
+message = "ProdigalMonougaRepeat0707"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "Level_80-999"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "ProdigalMonougaCompleted0707"
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "Level_80-999"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Greetings, friend. I am afraid that you are unlikely to be able to help me. Please, return to me when you are more experienced."

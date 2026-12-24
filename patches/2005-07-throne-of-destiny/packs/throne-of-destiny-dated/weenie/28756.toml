@@ -1,0 +1,44 @@
+[[weenie]]
+class = 28756
+remove_fields = ["int.Attuned", "int.Bonded", "int.Mass", "int.ValidLocations", "string.ShortDesc"]
+class_name = "noteanton"
+type = "Book"
+last_modified = "2021-11-17 16:56:08"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page; February 2005's database holds it unused (https://wiki.dereth.network/wiki/Throne_of_Destiny_(expansion))" }
+
+[weenie.int]
+ItemType = 8192
+EncumbranceVal = 25
+ItemUseable = 8
+Value = 5
+PhysicsState = 1044
+
+[weenie.bool]
+IgnoreCollisions = true
+Ethereal = true
+GravityStatus = true
+Inscribable = true
+
+[weenie.float]
+UseRadius = 1.0
+
+[weenie.string]
+Name = "Trade Contacts"
+LongDesc = "Neatly penned instructions and locations of trade contacts."
+
+[weenie.did]
+Setup = 0x02000158
+SoundTable = 0x20000014
+Icon = 0x06001310
+PhysicsEffectTable = 0x3400002B
+
+[weenie.book]
+max_num_pages = 1
+max_num_chars_per_page = 1000
+
+[[weenie.book_page]]
+author_id = 0xFFFFFFFF
+author_name = "Anton Sillezi"
+author_account = "prewritten"
+ignore_author = true
+page_text = "Deliver trade proposals to the following people, then return to me with their answers. I suggest you pursue these merchants in the order in which they are listed herein:\n\nName: Lubziklan al-Luq\nLocation: Yaraq\n\nName: Renald the Eldest\nLocation: Holtburg\n\nName: Gonjoku Den\nLocation: Shoushi"

@@ -1,0 +1,106 @@
+[[weenie]]
+class = 33915
+class_name = "ace33915-abyssaltotemgateway"
+type = "Creature"
+last_modified = "2024-05-26 19:09:10"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "inferred: its quest is new this month by its page (https://wiki.dereth.network/wiki/Splitting_Grael_(High))" }
+
+[weenie.int]
+ItemType = 16
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+PhysicsState = 6292504
+RadarBlipColor = 8
+ShowableOnRadar = 4
+
+[weenie.bool]
+Stuck = true
+AllowGive = true
+Attackable = false
+AiImmobile = true
+DontTurnOrMoveWhenGiving = true
+NpcLooksLikeObject = true
+
+[weenie.float]
+UseRadius = 3.0
+
+[weenie.string]
+Name = "Abyssal Totem Gateway"
+
+[weenie.did]
+Setup = 0x02000629
+MotionTable = 0x0900013D
+SoundTable = 0x20000015
+Icon = 0x060064B0
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 33886
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "The Gateway of the Abyssal Totem seems to approve of the token you have presented to it and opens the way for you..."
+
+[[weenie.emote.action]]
+type = "TeleportTarget"
+order = 1
+extent = 1.0
+obj_cell_id = 0x009801BC
+origin_x = 10.0
+origin_y = -540.0
+origin_z = 0.005
+angles_w = 1.0
+angles_x = 0.0
+angles_y = 0.0
+angles_z = 0.0
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 2
+extent = 1.0
+message = "AbyssalTotemGatewayFlag"
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "AbyssalTotemGatewayFlag"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "AbyssalTotemGatewayFlag"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "The Gateway of the Abyssal Totem seems to sense your presence and recognizes you. It teleports you into the Temple of the Abyssal Totem..."
+
+[[weenie.emote.action]]
+type = "TeleportTarget"
+order = 1
+extent = 1.0
+obj_cell_id = 0x009801BC
+origin_x = 10.0
+origin_y = -540.0
+origin_z = 0.005
+angles_w = 1.0
+angles_x = 0.0
+angles_y = 0.0
+angles_z = 0.0
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "AbyssalTotemGatewayFlag"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "The Gateway of the Abyssal Totem remains still, dark, and cold."

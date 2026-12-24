@@ -1,0 +1,806 @@
+[[weenie]]
+class = 37065
+class_name = "ace37065-emissaryofasheron"
+type = "Creature"
+last_modified = "2026-03-26 05:59:29"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/The_Beast_With_Many_Heads); rewards as its month had them, inferred from the quest pages" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 62
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+Level = 150
+PhysicsState = 6292504
+RadarBlipColor = 8
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+
+[weenie.bool]
+Stuck = true
+AllowGive = true
+Attackable = false
+
+[weenie.float]
+UseRadius = 3.0
+
+[weenie.string]
+Name = "Emissary of Asheron"
+Template = "Emissary"
+
+[weenie.did]
+Setup = 0x020009BB
+MotionTable = 0x0900008F
+SoundTable = 0x20000056
+Icon = 0x06001B42
+
+[weenie.attribute]
+Strength = { init_level = 245 }
+Endurance = { init_level = 220 }
+Quickness = { init_level = 210 }
+Coordination = { init_level = 215 }
+Focus = { init_level = 235 }
+Self = { init_level = 230 }
+
+[weenie.vital]
+MaxHealth = { init_level = 80, current_level = 190 }
+MaxStamina = { init_level = 110, current_level = 330 }
+MaxMana = { init_level = 40, current_level = 270 }
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 36785
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "blackdeathcatacombsquidditywait"
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 36944
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Well, I suppose Olthoi will eat anything. Perhaps you should hold on to this for awhile."
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 36747
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Perhaps you would rather have some experience in exchange for this?"
+
+[[weenie.emote.action]]
+type = "InqYesNo"
+order = 1
+extent = 1.0
+message = "InqYesNo"
+test_string = "Hand over your item for experience?"
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 36749
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Perhaps you would rather have some experience in exchange for this?"
+
+[[weenie.emote.action]]
+type = "InqYesNo"
+order = 1
+extent = 1.0
+message = "InqYesNo_2"
+test_string = "Hand over your item for experience?"
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 36757
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "knorrquiddityseedquestrepeat"
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 36748
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Perhaps you would rather have some experience in exchange for this?"
+
+[[weenie.emote.action]]
+type = "InqYesNo"
+order = 1
+extent = 1.0
+message = "InqYesNo_3"
+test_string = "Hand over your item for experience?"
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 36942
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Ah Yes, I see that you have broken the hold Aerbax had on the memories of poor Ilservian."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 20630
+stack_size = 8
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+order = 1
+extent = 1.0
+message = "Level_130-999"
+min = 130
+max = 999
+stat = 25
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "blackdeathcatacombsquidditywait"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You must wait %tqt to turn this item in again."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "knorrquiddityseedquestrepeat"
+
+[[weenie.emote.action]]
+type = "TakeItems"
+extent = 1.0
+destination_type = 0
+weenie_class_id = 36757
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "Thank you, a memento from the memory of Knorr?"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "Thank you for preventing Aerbax from changing the memory at Knorr. Take this as a small reward."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 4
+extent = 1.0
+destination_type = 0
+weenie_class_id = 36748
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Give"
+order = 5
+extent = 1.0
+destination_type = 0
+weenie_class_id = 36944
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "AwardLevelProportionalXP"
+order = 6
+extent = 1.0
+min_64 = 0
+max_64 = 131000000
+display = false
+percent = 0.4
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 7
+delay = 1.0
+extent = 1.0
+message = "And take the Spherule back as a souvenir of your visit to the past... wait a moment, there's something jammed in it."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 8
+delay = 1.0
+extent = 1.0
+message = "The Emissary removes a small sliver of metal from the Spherule. It glows faintly white."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 9
+delay = 1.0
+extent = 1.0
+message = "Hmmm, perhaps you should keep this too, it may come in handy later."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 10
+extent = 1.0
+destination_type = 0
+weenie_class_id = 36946
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 11
+delay = 1.0
+extent = 1.0
+message = "While you humans defended the memories of this world from Aerbax. Lord Asheron discovered a way to search Aerbax's memories. He used the same link Aerbax had formed to invade his mind."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 12
+delay = 1.0
+extent = 1.0
+message = "My master also wished for me to grant you this title."
+
+[[weenie.emote.action]]
+type = "AddCharacterTitle"
+order = 13
+extent = 1.0
+amount = 559
+
+[[weenie.emote.action]]
+type = "LocalBroadcast"
+order = 14
+delay = 1.0
+extent = 1.0
+message = "For valor and bravery in the face of the unknown I award %tn the title \"Protector of the Past.\""
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 15
+delay = 1.0
+extent = 1.0
+message = "Aerbax has built a floating structure over the Obsidian Plains. Large amounts of energy are being focused there. Lord Ashron left you further instructions in his Sanctum."
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 16
+extent = 1.0
+message = "shadeofduleportal"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 17
+extent = 1.0
+message = "shadeofduleportalfellow"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "quiddityseedquestflag"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "Let's see if you have had any success with the Quiddity Seeds I told you of."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "The first Quiddity Seed lies in the Planar Collegium in the Lyceum at Knorr."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "The second alludes me. Speak with the Aun Tumeroks at Fort Tethana."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+delay = 1.0
+extent = 1.0
+message = "The third is known to an apparition in the Northern Desert."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "blackdeathcatacombsquidditywait"
+
+[[weenie.emote.action]]
+type = "TakeItems"
+extent = 1.0
+destination_type = 0
+weenie_class_id = 36785
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "What is this that you give me, Isparian?"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "It is like the head of the old Olthoi Queen, but insubstantial. Tell me how you came about this?"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 3
+delay = 1.0
+extent = 1.0
+message = "You detail your pursuit of Elysa's remembrances."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 4
+delay = 1.0
+extent = 1.0
+message = "It would seem that Aerbax's minion have been manipulating the memory of the defeat of the Olthoi Queen. Perhaps Aerbax thought that it would prove easier to turn the Isparians if they were still held in bondage to the Olthoi."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 5
+delay = 1.0
+extent = 1.0
+message = "There is a strange core to the Olthoi head...I have extracted it for your use."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 7
+extent = 1.0
+destination_type = 0
+weenie_class_id = 36944
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Give"
+order = 8
+extent = 1.0
+destination_type = 0
+weenie_class_id = 36747
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "AwardLevelProportionalXP"
+order = 9
+extent = 1.0
+min_64 = 0
+max_64 = 131000000
+display = false
+percent = 0.25
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 10
+delay = 1.0
+extent = 1.0
+message = "Elysa is safe. You have restored the past to what should be, and I believe Aerbax will not be able to gain a foothold against you through that means. Elysa is safe, but more importantly, all of your kind is safe by your actions."
+
+[[weenie.emote.action]]
+type = "AddCharacterTitle"
+order = 11
+extent = 1.0
+amount = 560
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 12
+delay = 1.0
+extent = 1.0
+message = "For valor and bravery in the face of the unknown I award %tn the title \"Warrior of the Past.\""
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 13
+extent = 1.0
+message = "blackdeathcatacombsquidditywait"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "knorrquiddityseedquestrepeat"
+
+[[weenie.emote.action]]
+type = "TakeItems"
+extent = 1.0
+destination_type = 0
+weenie_class_id = 36757
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "Thank you, a memento from the memory of Knorr?"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "Thank you for preventing Aerbax from changing the memory at Knorr. Take this as a small reward."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 4
+extent = 1.0
+destination_type = 0
+weenie_class_id = 36748
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Give"
+order = 5
+extent = 1.0
+destination_type = 0
+weenie_class_id = 36942
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "AwardLevelProportionalXP"
+order = 6
+extent = 1.0
+min_64 = 0
+max_64 = 263130000
+display = false
+percent = 0.4
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 7
+delay = 1.0
+extent = 1.0
+message = "And take the Spherule back as a souvenir of your visit to the past... wait a moment, there's something jammed in it."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 8
+delay = 1.0
+extent = 1.0
+message = "The Emissary removes a small sliver of metal from the Spherule. It glows faintly white."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 9
+delay = 1.0
+extent = 1.0
+message = "Hmmm, perhaps you should keep this too, it may come in handy later."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 10
+extent = 1.0
+destination_type = 0
+weenie_class_id = 36946
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 11
+delay = 1.0
+extent = 1.0
+message = "While you humans defended the memories of this world from Aerbax. Lord Asheron discovered a way to search Aerbax's memories. He used the same link Aerbax had formed to invade his mind."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 12
+delay = 1.0
+extent = 1.0
+message = "My master also wished for me to grant you this title."
+
+[[weenie.emote.action]]
+type = "AddCharacterTitle"
+order = 13
+extent = 1.0
+amount = 559
+
+[[weenie.emote.action]]
+type = "LocalBroadcast"
+order = 14
+delay = 1.0
+extent = 1.0
+message = "For valor and bravery in the face of the unknown I award %tn the title \"Protector of the Past.\""
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 15
+delay = 1.0
+extent = 1.0
+message = "Aerbax has built a floating structure over the Obsidian Plains. Large amounts of energy are being focused there. Lord Ashron left you further instructions in his Sanctum."
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 16
+extent = 1.0
+message = "knorrquiddityseedquestrepeat"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 17
+extent = 1.0
+message = "shadeofduleportal"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 18
+extent = 1.0
+message = "shadeofduleportalfellow"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "quiddityseedquestflag"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Welcome, I'm glad you've come."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "From observations Lord Asheron has made and from reports he received from your Queen he surmised that Aerbax is attempting something quite unheard of."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "It would seem our enemy has been tampering with the collective memories of three critical events in the past. He has built three dream structures using Quiddity Seeds to allow him to attack these memories and change our perspective in the present."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+delay = 1.0
+extent = 1.0
+message = "The first Quiddity Seed is in Knorr where Lord Asheron first summoned the portals that sent his people into portal space."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 4
+delay = 1.0
+extent = 1.0
+message = "The second Quiddity Seed's location was unknown to my master. He believes that the Aun Tumeroks may have more experience in locating these dream structures. Visit Fort Tethana where an emissary of the Tumeroks has been sent to meet you."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 5
+delay = 1.0
+extent = 1.0
+message = "The third and final Quiddity Seed was not found by Lord Asheron's divinations. He only has a vague idea of what memory is at risk. Seek out an apparition in the Northern Desert who I have been told will help you."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 6
+delay = 1.0
+extent = 1.0
+message = "Do not take these tasks lightly. Memories form the way we see the world around us. Change our memories and change reality. This is a very real threat."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 7
+delay = 1.0
+extent = 1.0
+message = "If Aerbax succeeds you may not even remember you were trying to stop him."
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 8
+extent = 1.0
+message = "quiddityseedquestflag"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "InqYesNo"
+
+[[weenie.emote.action]]
+type = "TakeItems"
+extent = 1.0
+destination_type = 0
+weenie_class_id = 36747
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "Very well"
+
+[[weenie.emote.action]]
+type = "AwardLevelProportionalXP"
+order = 2
+extent = 1.0
+min_64 = 0
+max_64 = 16241571
+display = false
+percent = 0.05
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "InqYesNo_2"
+
+[[weenie.emote.action]]
+type = "TakeItems"
+extent = 1.0
+destination_type = 0
+weenie_class_id = 36749
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "Very well"
+
+[[weenie.emote.action]]
+type = "AwardLevelProportionalXP"
+order = 2
+extent = 1.0
+min_64 = 0
+max_64 = 16241571
+display = false
+percent = 0.05
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "InqYesNo_3"
+
+[[weenie.emote.action]]
+type = "TakeItems"
+extent = 1.0
+destination_type = 0
+weenie_class_id = 36748
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "Very well"
+
+[[weenie.emote.action]]
+type = "AwardLevelProportionalXP"
+order = 2
+extent = 1.0
+min_64 = 0
+max_64 = 16241571
+display = false
+percent = 0.05
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "Level_130-999"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "quiddityseedquestflag"
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "InqYesNo"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Very well"
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "InqYesNo_2"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Very well"
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "InqYesNo_3"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Very well"
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "Level_130-999"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "I'm afraid you cannot help me with my task yet. Keep improving your skills and I will revaluate you for this mission."

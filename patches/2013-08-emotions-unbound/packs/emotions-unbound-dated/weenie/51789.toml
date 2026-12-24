@@ -1,0 +1,535 @@
+[[weenie]]
+class = 51789
+class_name = "ace51789-rinnegorber"
+type = "Creature"
+last_modified = "2022-08-22 03:09:27"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/Emotions_Unbound)" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 31
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+Level = 225
+PhysicsState = 6292504
+RadarBlipColor = 8
+Gender = 1
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+HeritageGroup = 1
+
+[weenie.bool]
+Stuck = true
+Attackable = false
+
+[weenie.float]
+UseRadius = 3.0
+
+[weenie.string]
+Name = "Rinne Gorber"
+Template = "Paranormal Scholar"
+
+[weenie.did]
+Setup = 0x02000001
+MotionTable = 0x09000001
+SoundTable = 0x20000001
+PaletteBase = 0x0400007E
+Icon = 0x06000FF1
+EyesTexture = 0x05001119
+NoseTexture = 0x05001158
+MouthTexture = 0x050011E0
+HairPalette = 0x04001FE0
+EyesPalette = 0x040002BF
+SkinPalette = 0x040002BA
+
+[weenie.attribute]
+Strength = { init_level = 175 }
+Endurance = { init_level = 190 }
+Quickness = { init_level = 180 }
+Coordination = { init_level = 150 }
+Focus = { init_level = 290 }
+Self = { init_level = 290 }
+
+[weenie.vital]
+MaxHealth = { init_level = 200, current_level = 295 }
+MaxStamina = { init_level = 170, current_level = 360 }
+MaxMana = { init_level = 100, current_level = 390 }
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 5851
+palette = 93
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 51784
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "TakeItems"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 51784
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "How magnificent! This crystal is teaming with incredible power!"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 3
+extent = 1.0
+message = "Rinne takes the crystal and closes his eyes. He begins to whisper softly to himself as he clasps both hands tightly around the Spirit Crystal."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 4
+extent = 1.0
+message = "The horror! Such unspeakable evil! Only with the assistance of my guardian spirits was I able to take something so vile and create something so beautiful."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 5
+extent = 1.0
+message = "May this item guide and protect you from the wicked influences of this plagued land."
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 6
+extent = 1.0
+message = "SpiritedCompleted_0813"
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 7
+extent = 1.0
+message = "chooseReward"
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+extent = 1.0
+message = "Level_180-999_5"
+min = 180
+max = 999
+stat = 25
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "SpiritedCompleted_0813@2"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Come back later and I might have more work for you."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+extent = 1.0
+message = "You may complete this quest again in %tqt."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "SpiritedStarted_0813@2"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "I am bubbling with anticipation! What have you discovered about the increased unusual activity in the area?"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "SpiritedCompleted_0813@2"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "SpiritedStarted_0813@2"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "SpiritedStarted_0813@2"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "Rinne appears to be engrossed in thought. He smiles as he notices your presence."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Why hello there. With such a drastic change to the Obsidian Plains by our new visitors, it's of little surprise that a surge of strange and unnatural activity has permeated the area."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "The energy I am detecting from the area is riddled with feelings of destruction, jealousy and malice. There are forces at work here that we can't yet hope to understand."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+extent = 1.0
+message = "This is why I am here, to learn all I can from the spirits that now reside here. But I can't hope to do this alone, I am a scholar not a warrior and the Rynthid would tear me to pieces."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 4
+extent = 1.0
+message = "If you can find the source of these spirits, retrieve any artifacts or relics and bring them to me. I will reward you handsomely for your efforts."
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 5
+extent = 1.0
+message = "SpiritedStarted_0813"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "LegendaryQuestsB@5"
+
+[[weenie.emote.action]]
+type = "SetQuestBitsOn"
+extent = 1.0
+message = "LegendaryQuestsB"
+amount = 4
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 1
+extent = 1.0
+message = "LegendaryQuestCounter_0913"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "Level_180-999_5"
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 1
+extent = 1.0
+message = "SpiritedCompleted_0813@2"
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "Level_180-999_5"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "Rinne appears to be engrossed in thought and does not notice your presence."
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.8
+quest = "chooseReward"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+destination_type = 0
+weenie_class_id = 51848
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 1
+extent = 1.0
+message = "otherReward"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.16
+quest = "chooseReward"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+destination_type = 0
+weenie_class_id = 51849
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 1
+extent = 1.0
+message = "otherReward"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.24
+quest = "chooseReward"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+destination_type = 0
+weenie_class_id = 72036
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 1
+extent = 1.0
+message = "otherReward"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.32
+quest = "chooseReward"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+destination_type = 0
+weenie_class_id = 51853
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 1
+extent = 1.0
+message = "otherReward"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.4
+quest = "chooseReward"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+destination_type = 0
+weenie_class_id = 72037
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 1
+extent = 1.0
+message = "otherReward"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.48
+quest = "chooseReward"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+destination_type = 0
+weenie_class_id = 72038
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 1
+extent = 1.0
+message = "otherReward"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.56
+quest = "chooseReward"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+destination_type = 0
+weenie_class_id = 51785
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 1
+extent = 1.0
+message = "otherReward"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.64
+quest = "chooseReward"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+destination_type = 0
+weenie_class_id = 51847
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 1
+extent = 1.0
+message = "otherReward"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.72
+quest = "chooseReward"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+destination_type = 0
+weenie_class_id = 72034
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 1
+extent = 1.0
+message = "otherReward"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.81
+quest = "chooseReward"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+destination_type = 0
+weenie_class_id = 51787
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 1
+extent = 1.0
+message = "otherReward"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.9
+quest = "chooseReward"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+destination_type = 0
+weenie_class_id = 51851
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 1
+extent = 1.0
+message = "otherReward"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "chooseReward"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+destination_type = 0
+weenie_class_id = 72035
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 1
+extent = 1.0
+message = "otherReward"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "otherReward"
+
+[[weenie.emote.action]]
+type = "AwardNoShareXP"
+extent = 1.0
+amount_64 = 250000000
+hero_xp_64 = 0
+
+[[weenie.emote.action]]
+type = "AwardLuminance"
+order = 1
+extent = 1.0
+amount_64 = 20000
+
+[[weenie.emote.action]]
+type = "Give"
+order = 2
+extent = 1.0
+destination_type = 0
+weenie_class_id = 20630
+stack_size = 9
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "InqQuestBitsOn"
+order = 3
+extent = 1.0
+message = "LegendaryQuestsB@5"
+amount = 4

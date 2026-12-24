@@ -1,0 +1,197 @@
+[[weenie]]
+class = 32755
+class_name = "ace32755-whisperingblademage"
+type = "Creature"
+last_modified = "2022-12-04 19:04:52"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/A_Change_in_Tactics)" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 83
+PaletteTemplate = 11
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 1
+Level = 115
+ArmorType = 1
+CombatMode = 8
+TargetingTactic = 13
+PhysicsState = 1032
+AiAllowedCombatStyle = 512
+Gender = 1
+ShowableOnRadar = 2
+XpOverride = 125000
+HeritageGroup = 1
+
+[weenie.bool]
+Stuck = true
+AiUsesMana = false
+AllowEdgeSlide = true
+
+[weenie.float]
+HeartbeatInterval = 5.0
+HeartbeatTimestamp = 0.0
+HealthRate = 0.67
+StaminaRate = 3.0
+ManaRate = 1.0
+Shade = 0.18
+ArmorModVsSlash = 1.2
+ArmorModVsPierce = 1.2
+ArmorModVsBludgeon = 1.0
+ArmorModVsCold = 1.0
+ArmorModVsFire = 0.8
+ArmorModVsAcid = 1.0
+ArmorModVsElectric = 0.8
+VisualAwarenessRange = 20.0
+DefaultScale = 1.0
+ResistSlash = 0.8
+ResistPierce = 0.8
+ResistBludgeon = 0.9
+ResistFire = 1.15
+ResistCold = 0.9
+ResistAcid = 0.9
+ResistElectric = 1.2
+ResistHealthBoost = 1.0
+ResistStaminaDrain = 1.0
+ResistStaminaBoost = 1.0
+ResistManaDrain = 1.0
+ResistManaBoost = 1.0
+AiUseMagicDelay = 4.0
+ObviousRadarRange = 12.0
+ResistHealthDrain = 1.0
+
+[weenie.string]
+Name = "Whispering Blade Mage"
+
+[weenie.did]
+Setup = 0x02000001
+MotionTable = 0x09000001
+SoundTable = 0x20000001
+CombatTable = 0x30000000
+PaletteBase = 0x0400007E
+Icon = 0x06001036
+PhysicsEffectTable = 0x34000004
+DeathTreasureType = 0x000001C6
+
+[weenie.attribute]
+Strength = { init_level = 235 }
+Endurance = { init_level = 175 }
+Quickness = { init_level = 290 }
+Coordination = { init_level = 260 }
+Focus = { init_level = 395 }
+Self = { init_level = 395 }
+
+[weenie.vital]
+MaxHealth = { init_level = 402, current_level = 490 }
+MaxStamina = { init_level = 340, current_level = 515 }
+MaxMana = { init_level = 300, current_level = 695 }
+
+[weenie.skill]
+MeleeDefense = { sac = 3, init_level = 270 }
+MissileDefense = { sac = 3, init_level = 280 }
+MagicDefense = { sac = 3, init_level = 250 }
+CreatureEnchantment = { sac = 3, init_level = 225 }
+LifeMagic = { sac = 3, init_level = 225 }
+WarMagic = { sac = 3, init_level = 225 }
+UnarmedCombat = { sac = 3, init_level = 260 }
+Bow = { sac = 3, init_level = 160 }
+
+[weenie.body_part]
+Head = { d_type = 4, base_armor = 544, armor_vs_slash = 653, armor_vs_pierce = 653, armor_vs_bludgeon = 544, armor_vs_cold = 544, armor_vs_fire = 435, armor_vs_acid = 544, armor_vs_electric = 435, bh = 1, hlf = 0.33, hrf = 0.33, hlb = 0.33, hrb = 0.33 }
+Chest = { d_type = 4, base_armor = 544, armor_vs_slash = 653, armor_vs_pierce = 653, armor_vs_bludgeon = 544, armor_vs_cold = 544, armor_vs_fire = 435, armor_vs_acid = 544, armor_vs_electric = 435, bh = 2, hlf = 0.44, mlf = 0.17, hrf = 0.44, mrf = 0.17, hlb = 0.44, mlb = 0.17, hrb = 0.44, mrb = 0.17 }
+Abdomen = { d_type = 4, base_armor = 544, armor_vs_slash = 653, armor_vs_pierce = 653, armor_vs_bludgeon = 544, armor_vs_cold = 544, armor_vs_fire = 435, armor_vs_acid = 544, armor_vs_electric = 435, bh = 3, mlf = 0.17, mrf = 0.17, mlb = 0.17, mrb = 0.17 }
+UpperArm = { d_type = 4, base_armor = 544, armor_vs_slash = 653, armor_vs_pierce = 653, armor_vs_bludgeon = 544, armor_vs_cold = 544, armor_vs_fire = 435, armor_vs_acid = 544, armor_vs_electric = 435, bh = 1, hlf = 0.23, mlf = 0.03, hrf = 0.23, mrf = 0.03, hlb = 0.23, mlb = 0.03, hrb = 0.23, mrb = 0.03 }
+LowerArm = { d_type = 4, base_armor = 544, armor_vs_slash = 653, armor_vs_pierce = 653, armor_vs_bludgeon = 544, armor_vs_cold = 544, armor_vs_fire = 435, armor_vs_acid = 544, armor_vs_electric = 435, bh = 2, mlf = 0.3, mrf = 0.3, mlb = 0.3, mrb = 0.3 }
+Hand = { d_type = 4, d_val = 125, d_var = 0.4, base_armor = 544, armor_vs_slash = 653, armor_vs_pierce = 653, armor_vs_bludgeon = 544, armor_vs_cold = 544, armor_vs_fire = 435, armor_vs_acid = 544, armor_vs_electric = 435, bh = 2, mlf = 0.2, mrf = 0.2, mlb = 0.2, mrb = 0.2 }
+UpperLeg = { d_type = 4, base_armor = 544, armor_vs_slash = 653, armor_vs_pierce = 653, armor_vs_bludgeon = 544, armor_vs_cold = 544, armor_vs_fire = 435, armor_vs_acid = 544, armor_vs_electric = 435, bh = 3, mlf = 0.13, llf = 0.18, mrf = 0.13, lrf = 0.18, mlb = 0.13, llb = 0.18, mrb = 0.13, lrb = 0.18 }
+LowerLeg = { d_type = 4, base_armor = 544, armor_vs_slash = 653, armor_vs_pierce = 653, armor_vs_bludgeon = 544, armor_vs_cold = 544, armor_vs_fire = 435, armor_vs_acid = 544, armor_vs_electric = 435, bh = 3, llf = 0.6, lrf = 0.6, llb = 0.6, lrb = 0.6 }
+Foot = { d_type = 4, d_val = 125, d_var = 0.4, base_armor = 544, armor_vs_slash = 653, armor_vs_pierce = 653, armor_vs_bludgeon = 544, armor_vs_cold = 544, armor_vs_fire = 435, armor_vs_acid = 544, armor_vs_electric = 435, bh = 3, llf = 0.22, lrf = 0.22, llb = 0.22, lrb = 0.22 }
+
+[weenie.spell_book]
+69 = 2.57
+74 = 2.57
+85 = 2.57
+91 = 2.57
+130 = 2.47
+134 = 2.47
+154 = 2.47
+233 = 2.67
+525 = 2.67
+1052 = 2.67
+1064 = 2.67
+1088 = 2.67
+1107 = 2.67
+1155 = 2.67
+1326 = 2.67
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 5850
+palette = 93
+shade = 0.4727
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 32630
+palette = 39
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 2547
+stack_size = 1
+shade = 1.0
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.025
+style = 0x8000003C
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000052
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.03
+style = 0x8000003C
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000051
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.05
+style = 0x8000003E
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000051
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.025
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000052
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.03
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000051

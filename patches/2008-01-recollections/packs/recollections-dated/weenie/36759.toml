@@ -1,0 +1,231 @@
+[[weenie]]
+class = 36759
+class_name = "ace36759-virindiportal"
+type = "Creature"
+last_modified = "2022-12-04 19:04:52"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/Recollections)" }
+
+[weenie.int]
+ItemType = 16
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 1
+MaxGeneratedObjects = 5
+InitGeneratedObjects = 5
+PhysicsState = 3084
+RadarBlipColor = 4
+GeneratorDestructionType = 3
+ShowableOnRadar = 4
+
+[weenie.bool]
+Stuck = true
+Attackable = true
+NoCorpse = true
+AiImmobile = true
+DontTurnOrMoveWhenGiving = true
+NpcLooksLikeObject = true
+NonProjectileMagicImmune = true
+NeverAttack = true
+
+[weenie.float]
+HeartbeatInterval = 5.0
+HeartbeatTimestamp = 0.0
+HealthRate = 0.5
+StaminaRate = 3.0
+ManaRate = 1.0
+Shade = 0.0
+ArmorModVsSlash = 1.3
+ArmorModVsPierce = 1.0
+ArmorModVsBludgeon = 1.1
+ArmorModVsCold = 0.88
+ArmorModVsFire = 0.8
+ArmorModVsAcid = 0.65
+ArmorModVsElectric = 0.84
+VisualAwarenessRange = 5.0
+PowerupTime = 1.0
+ChargeSpeed = 1.0
+RegenerationInterval = 360.0
+GeneratorRadius = 5.0
+ResistSlash = 0.76
+ResistPierce = 0.75
+ResistBludgeon = 0.66
+ResistFire = 0.65
+ResistCold = 0.6
+ResistAcid = 0.89
+ResistElectric = 0.79
+ResistHealthBoost = 1.0
+ResistStaminaDrain = 0.5
+ResistStaminaBoost = 1.0
+ResistManaDrain = 0.5
+ResistManaBoost = 1.0
+ObviousRadarRange = 12.0
+GeneratorInitialDelay = 2.0
+ResistHealthDrain = 0.5
+
+[weenie.string]
+Name = "Virindi Portal"
+
+[weenie.did]
+Setup = 0x020005D5
+MotionTable = 0x09000003
+SoundTable = 0x20000014
+CombatTable = 0x30000040
+Icon = 0x0600106B
+
+[weenie.attribute]
+Strength = { init_level = 400 }
+Endurance = { init_level = 500 }
+Quickness = { init_level = 500 }
+Coordination = { init_level = 350 }
+Focus = { init_level = 490 }
+Self = { init_level = 490 }
+
+[weenie.vital]
+MaxHealth = { init_level = 5750, current_level = 6000 }
+MaxStamina = { init_level = 5000, current_level = 5500 }
+MaxMana = { init_level = 5000, current_level = 5490 }
+
+[weenie.skill]
+MeleeDefense = { sac = 3, init_level = 385 }
+MissileDefense = { sac = 3, init_level = 365 }
+MagicDefense = { sac = 3, init_level = 225 }
+Deception = { sac = 2, init_level = 100 }
+Run = { sac = 2, init_level = 10 }
+CreatureEnchantment = { sac = 3, init_level = 100 }
+LifeMagic = { sac = 3, init_level = 100 }
+WarMagic = { sac = 3, init_level = 100 }
+UnarmedCombat = { sac = 3, init_level = 250 }
+
+[weenie.body_part]
+Head = { d_type = 4, base_armor = 200, armor_vs_slash = 260, armor_vs_pierce = 200, armor_vs_bludgeon = 220, armor_vs_cold = 176, armor_vs_fire = 160, armor_vs_acid = 130, armor_vs_electric = 168, bh = 1, hlf = 0.33, hrf = 0.33, hlb = 0.33, hrb = 0.33 }
+Chest = { d_type = 4, base_armor = 200, armor_vs_slash = 260, armor_vs_pierce = 200, armor_vs_bludgeon = 220, armor_vs_cold = 176, armor_vs_fire = 160, armor_vs_acid = 130, armor_vs_electric = 168, bh = 2, hlf = 0.44, mlf = 0.17, hrf = 0.44, mrf = 0.17, hlb = 0.44, mlb = 0.17, hrb = 0.44, mrb = 0.17 }
+Abdomen = { d_type = 4, base_armor = 200, armor_vs_slash = 260, armor_vs_pierce = 200, armor_vs_bludgeon = 220, armor_vs_cold = 176, armor_vs_fire = 160, armor_vs_acid = 130, armor_vs_electric = 168, bh = 3, mlf = 0.17, mrf = 0.17, mlb = 0.17, mrb = 0.17 }
+UpperArm = { d_type = 4, base_armor = 200, armor_vs_slash = 260, armor_vs_pierce = 200, armor_vs_bludgeon = 220, armor_vs_cold = 176, armor_vs_fire = 160, armor_vs_acid = 130, armor_vs_electric = 168, bh = 1, hlf = 0.23, mlf = 0.03, hrf = 0.23, mrf = 0.03, hlb = 0.23, mlb = 0.03, hrb = 0.23, mrb = 0.03 }
+LowerArm = { d_type = 4, base_armor = 200, armor_vs_slash = 260, armor_vs_pierce = 200, armor_vs_bludgeon = 220, armor_vs_cold = 176, armor_vs_fire = 160, armor_vs_acid = 130, armor_vs_electric = 168, bh = 2, mlf = 0.3, mrf = 0.3, mlb = 0.3, mrb = 0.3 }
+Hand = { d_type = 4, d_val = 1, d_var = 0.75, base_armor = 200, armor_vs_slash = 260, armor_vs_pierce = 200, armor_vs_bludgeon = 220, armor_vs_cold = 176, armor_vs_fire = 160, armor_vs_acid = 130, armor_vs_electric = 168, bh = 2, mlf = 0.2, mrf = 0.2, mlb = 0.2, mrb = 0.2 }
+UpperLeg = { d_type = 4, base_armor = 200, armor_vs_slash = 260, armor_vs_pierce = 200, armor_vs_bludgeon = 220, armor_vs_cold = 176, armor_vs_fire = 160, armor_vs_acid = 130, armor_vs_electric = 168, bh = 3, mlf = 0.13, llf = 0.18, mrf = 0.13, lrf = 0.18, mlb = 0.13, llb = 0.18, mrb = 0.13, lrb = 0.18 }
+LowerLeg = { d_type = 4, base_armor = 200, armor_vs_slash = 260, armor_vs_pierce = 200, armor_vs_bludgeon = 220, armor_vs_cold = 176, armor_vs_fire = 160, armor_vs_acid = 130, armor_vs_electric = 168, bh = 3, llf = 0.6, lrf = 0.6, llb = 0.6, lrb = 0.6 }
+Foot = { d_type = 4, d_val = 1, d_var = 0.75, base_armor = 200, armor_vs_slash = 260, armor_vs_pierce = 200, armor_vs_bludgeon = 220, armor_vs_cold = 176, armor_vs_fire = 160, armor_vs_acid = 130, armor_vs_electric = 168, bh = 3, llf = 0.22, lrf = 0.22, llb = 0.22, lrb = 0.22 }
+
+[[weenie.emote]]
+category = "Death"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "StartEvent"
+extent = 1.0
+message = "VirindiPortalTwoEvent"
+
+[[weenie.emote.action]]
+type = "StopEvent"
+order = 1
+extent = 1.0
+message = "VirindiPortalOneEvent"
+
+[[weenie.emote]]
+category = "Generation"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "Generate"
+extent = 1.0
+
+[[weenie.generator]]
+probability = -1.0
+weenie_class_id = 24309
+delay = 5.0
+init_create = 1
+max_create = 1
+when_create = 1
+where_create = 2
+stack_size = 1
+palette_id = 0
+shade = 0.0
+obj_cell_id = 0x00000000
+origin_x = 0.0
+origin_y = 0.0
+origin_z = 0.0
+angles_w = 1.0
+angles_x = 0.0
+angles_y = 0.0
+angles_z = 0.0
+
+[[weenie.generator]]
+probability = -1.0
+weenie_class_id = 24302
+delay = 5.0
+init_create = 1
+max_create = 1
+when_create = 1
+where_create = 2
+stack_size = 1
+palette_id = 0
+shade = 0.0
+obj_cell_id = 0x00000000
+origin_x = 0.0
+origin_y = 0.0
+origin_z = 0.0
+angles_w = 1.0
+angles_x = 0.0
+angles_y = 0.0
+angles_z = 0.0
+
+[[weenie.generator]]
+probability = -1.0
+weenie_class_id = 23988
+delay = 5.0
+init_create = 1
+max_create = 1
+when_create = 1
+where_create = 2
+stack_size = 1
+palette_id = 0
+shade = 0.0
+obj_cell_id = 0x00000000
+origin_x = 0.0
+origin_y = 0.0
+origin_z = 0.0
+angles_w = 1.0
+angles_x = 0.0
+angles_y = 0.0
+angles_z = 0.0
+
+[[weenie.generator]]
+probability = -1.0
+weenie_class_id = 23482
+delay = 5.0
+init_create = 1
+max_create = 1
+when_create = 1
+where_create = 2
+stack_size = 1
+palette_id = 0
+shade = 0.0
+obj_cell_id = 0x00000000
+origin_x = 0.0
+origin_y = 0.0
+origin_z = 0.0
+angles_w = 1.0
+angles_x = 0.0
+angles_y = 0.0
+angles_z = 0.0
+
+[[weenie.generator]]
+probability = -1.0
+weenie_class_id = 22914
+delay = 5.0
+init_create = 1
+max_create = 1
+when_create = 1
+where_create = 2
+stack_size = 1
+palette_id = 0
+shade = 0.0
+obj_cell_id = 0x00000000
+origin_x = 0.0
+origin_y = 0.0
+origin_z = 0.0
+angles_w = 1.0
+angles_x = 0.0
+angles_y = 0.0
+angles_z = 0.0

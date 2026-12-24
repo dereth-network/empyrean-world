@@ -1,0 +1,95 @@
+[[weenie]]
+class = 32290
+class_name = "ace32290-bierofantiusblackmoor"
+type = "Creature"
+last_modified = "2022-08-22 03:09:27"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "by id: class id between classes named in 2005-11-ashes-and-dust" }
+
+[weenie.int]
+ItemType = 16
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+PhysicsState = 6292504
+RadarBlipColor = 3
+
+[weenie.bool]
+Stuck = true
+IgnoreCollisions = true
+ReportCollisions = true
+GravityStatus = true
+Attackable = false
+ReportCollisionsAsEnvironment = true
+AllowEdgeSlide = true
+AiImmobile = true
+DontTurnOrMoveWhenGiving = true
+NpcLooksLikeObject = true
+
+[weenie.float]
+UseRadius = 20.0
+
+[weenie.string]
+Name = "Bier of Antius Blackmoor"
+Use = "You may pay your last respects, if you wish"
+ShortDesc = "The body of Antius Blackmoor is here, laying in state. "
+
+[weenie.did]
+Setup = 0x020000CE
+MotionTable = 0x09000024
+SoundTable = 0x20000014
+Icon = 0x060012C7
+PhysicsEffectTable = 0x3400002B
+
+[weenie.attribute]
+Strength = { init_level = 10 }
+Endurance = { init_level = 10 }
+Quickness = { init_level = 10 }
+Coordination = { init_level = 10 }
+Focus = { init_level = 10 }
+Self = { init_level = 10 }
+
+[weenie.vital]
+MaxHealth = {}
+MaxStamina = {}
+MaxMana = {}
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You bow your head in a moment of silence for Antius Blackmoor. Despite any political feelings you may hold, you cannot help but feel sadness for a warrior slain in the course of this war."
+
+[[weenie.emote.action]]
+type = "ForceMotion"
+order = 1
+delay = 1.0
+extent = 1.0
+motion = 0x1300007F
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 2
+extent = 1.0
+message = "paidrespectstoantiusblackmoor"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "paidrespectstoantiusblackmoor"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+extent = 1.0
+message = "paidrespectstoantiusblackmoor"
+
+[[weenie.emote.action]]
+type = "AwardLevelProportionalXP"
+order = 1
+extent = 1.0
+min_64 = 1
+max_64 = 33904514
+display = false
+percent = 0.01

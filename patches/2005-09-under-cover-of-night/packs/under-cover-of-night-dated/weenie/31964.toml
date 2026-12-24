@@ -1,0 +1,237 @@
+[[weenie]]
+class = 31964
+class_name = "ace31964-shemza"
+type = "Creature"
+last_modified = "2023-04-09 17:44:47"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "by id: class id between classes named in 2005-09-under-cover-of-night" }
+
+[weenie.int]
+ItemType = 16
+PaletteTemplate = 8
+ItemsCapacity = -1
+ContainersCapacity = -1
+Mass = 120
+ItemUseable = 32
+Level = 105
+ArmorType = 0
+PhysicsState = 6292504
+RadarBlipColor = 8
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+
+[weenie.bool]
+Stuck = true
+AllowGive = true
+ReportCollisions = true
+Ethereal = false
+Attackable = false
+ReportCollisionsAsEnvironment = true
+AllowEdgeSlide = true
+AiImmobile = true
+DontTurnOrMoveWhenGiving = true
+NpcLooksLikeObject = true
+
+[weenie.float]
+HeartbeatInterval = 5.0
+HeartbeatTimestamp = 0.0
+HealthRate = 0.16
+StaminaRate = 5.0
+ManaRate = 1.0
+ArmorModVsSlash = 0.9
+ArmorModVsPierce = 1.0
+ArmorModVsBludgeon = 1.1
+ArmorModVsCold = 0.4
+ArmorModVsFire = 0.4
+ArmorModVsAcid = 1.0
+ArmorModVsElectric = 0.6
+UseRadius = 3.0
+ResistSlash = 1.0
+ResistPierce = 1.0
+ResistBludgeon = 1.0
+ResistFire = 1.0
+ResistCold = 1.0
+ResistAcid = 1.0
+ResistElectric = 1.0
+ResistHealthBoost = 1.0
+ResistStaminaDrain = 1.0
+ResistStaminaBoost = 1.0
+ResistManaDrain = 1.0
+ResistManaBoost = 1.0
+ObviousRadarRange = 10.0
+ResistHealthDrain = 1.0
+
+[weenie.string]
+Name = "Shemza"
+
+[weenie.did]
+Setup = 0x020010A2
+MotionTable = 0x0900015A
+SoundTable = 0x20000059
+PaletteBase = 0x04001394
+ClothingBase = 0x100003DB
+Icon = 0x06003344
+
+[weenie.attribute]
+Strength = { init_level = 180 }
+Endurance = { init_level = 190 }
+Quickness = { init_level = 165 }
+Coordination = { init_level = 175 }
+Focus = { init_level = 150 }
+Self = { init_level = 160 }
+
+[weenie.vital]
+MaxHealth = { init_level = 100, current_level = 195 }
+MaxStamina = { init_level = 100, current_level = 290 }
+MaxMana = { init_level = 100, current_level = 260 }
+
+[weenie.skill]
+MeleeDefense = { sac = 2, init_level = 1, last_used_time = 446.262329101563 }
+MissileDefense = { sac = 2, init_level = 1, last_used_time = 446.262329101563 }
+UnarmedCombat = { sac = 2, init_level = 1, last_used_time = 446.262329101563 }
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 31879
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "The Radiant Shard is meant for Lurza, and none other."
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 7604
+
+[[weenie.emote.action]]
+type = "StampQuest"
+delay = 0.3
+extent = 1.0
+message = "ShemzaYellowJewelGiven"
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 1
+extent = 1.0
+message = "Teleport"
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+delay = 0.2
+extent = 1.0
+message = "GateKeepersFlagComplete@2"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "GateKeepersFlagComplete@2"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+delay = 0.2
+extent = 1.0
+message = "ShemzaYellowJewelGiven@2"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "ShemzaYellowJewelGiven@2"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "Teleport"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "ShemzaYellowJewelGiven@2"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "I seek a boon. One small boon. The masters of the portal carry a token of golden hue. A token that I would claim as mine own. Find it and deliver it to me. Then the first part of your quest shall begin."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "GateKeepersFlagComplete@2"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+delay = 0.3
+extent = 1.0
+message = "GateKeepersFlagComplete"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "A warrior! A warrior comes! Brothers, feast your eyes on one who would give their lives willingly to the great lord!"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "You seek to bask in the glory of Grael, do you not? You seek to join us in the worship of he who is more powerful, more glorious, than all who have come before? My brothers and I, we were the first to join his side. We were there when he led us to victory over the old ones. We helped him slay the mages and lay waste to their cities. We were there when he led an army upon the heretics of the light."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+delay = 1.0
+extent = 1.0
+message = "When defeat fell upon us, we knew that our ascendance was only delayed. One day, we knew that our god would rise from the depths and claim that which is his. And we knew that ones such as you would seek to free him from his chains."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 4
+delay = 1.0
+extent = 1.0
+message = "And now you are here. You seek to barter with us who have given our souls in exchange for life eternal. Those of us who have lengthened our lives for the sole purpose of delivering warriors unto him."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 5
+delay = 1.0
+extent = 1.0
+message = "Yes. You are here now. And now you will aid me. And then you will aid my brothers."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 6
+delay = 1.0
+extent = 1.0
+message = "I seek a boon. One small boon. The masters of the portal carry a token of golden hue. A token that I would claim as mine own. Find it and deliver it to me. Then the first part of your quest shall begin."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 7
+delay = 1.0
+extent = 1.0
+message = "I have altered your body. You may now use our portal near Ayan Baqur."
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "Teleport"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "Seek out the Radiant Crystal. Bring a shard to my brother Lurza. Then he will treat with you."
+
+[[weenie.emote.action]]
+type = "CastSpell"
+order = 1
+delay = 2.0
+extent = 1.0
+spell_id = 3845

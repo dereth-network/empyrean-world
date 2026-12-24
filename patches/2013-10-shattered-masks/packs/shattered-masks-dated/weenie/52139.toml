@@ -1,0 +1,687 @@
+[[weenie]]
+class = 52139
+class_name = "ace52139-varinia"
+type = "Creature"
+last_modified = "2021-11-17 16:56:08"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/Shattered_Masks)" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 31
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+Level = 30
+PhysicsState = 6292504
+RadarBlipColor = 8
+Gender = 2
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+HeritageGroup = 10
+
+[weenie.bool]
+Stuck = true
+AllowGive = true
+IgnoreCollisions = true
+ReportCollisions = true
+GravityStatus = true
+Attackable = false
+ReportCollisionsAsEnvironment = true
+AllowEdgeSlide = true
+
+[weenie.float]
+UseRadius = 3.0
+
+[weenie.string]
+Name = "Varinia"
+Template = "Keeper of Whispered Lore"
+
+[weenie.did]
+Setup = 0x0200196D
+MotionTable = 0x09000001
+SoundTable = 0x20000002
+PaletteBase = 0x0400007E
+Icon = 0x06001036
+EyesTexture = 0x0500106C
+NoseTexture = 0x0500108D
+MouthTexture = 0x050010B4
+HairPalette = 0x04002002
+EyesPalette = 0x04001F38
+SkinPalette = 0x04001F2E
+HeadObject = 0x0100481A
+
+[weenie.attribute]
+Strength = { init_level = 110 }
+Endurance = { init_level = 120 }
+Quickness = { init_level = 120 }
+Coordination = { init_level = 120 }
+Focus = { init_level = 100 }
+Self = { init_level = 100 }
+
+[weenie.vital]
+MaxHealth = { init_level = 5, current_level = 65 }
+MaxStamina = { init_level = 110, current_level = 230 }
+MaxMana = { init_level = 5, current_level = 105 }
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 23356
+stack_size = 1
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 28070
+stack_size = 1
+palette = 91
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 107
+stack_size = 1
+palette = 91
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 31865
+stack_size = 1
+palette = 91
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 52189
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "All hail the Pumpkin... Lord? I guess it works."
+
+[[weenie.emote.action]]
+type = "AddCharacterTitle"
+order = 2
+extent = 1.0
+amount = 850
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 3
+extent = 1.0
+message = "You've been granted the title, 'Pumpkin Lord'!"
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "It is an honor to meet you."
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 2
+extent = 1.0
+motion = 0x1300007D
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "VariniaFails"
+
+[[weenie.emote.action]]
+type = "CastSpellInstant"
+extent = 1.0
+spell_id = 2046
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 1
+extent = 1.0
+message = "VariniaFails"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.077
+quest = "WrongWord"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "No, no, wrong wrong WRONG! It must be exact!"
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 1
+extent = 1.0
+message = "TethPortal"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.154
+quest = "WrongWord"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Wait, you're trying to guess, aren't you?"
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 1
+extent = 1.0
+message = "TethPortal"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.231
+quest = "WrongWord"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Are you sure you want to do this?"
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 1
+extent = 1.0
+message = "TethPortal"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.308
+quest = "WrongWord"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "If you're trying to guess one of my passwords, you're not doing very well."
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 1
+extent = 1.0
+message = "TethPortal"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.385
+quest = "WrongWord"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "This is going to end... poorly for you."
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 1
+extent = 1.0
+message = "TethPortal"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.462
+quest = "WrongWord"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Are you sure you want to do this?"
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 1
+extent = 1.0
+message = "TethPortal"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.539
+quest = "WrongWord"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "I think I've been more than patient with you."
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 1
+extent = 1.0
+message = "TethPortal"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.616
+quest = "WrongWord"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You again? Seriously? I tire of your insolence."
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 1
+extent = 1.0
+message = "TethPortal"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.693
+quest = "WrongWord"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Nope, still not it. Go learn something useful."
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 1
+extent = 1.0
+message = "TethPortal"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.77
+quest = "WrongWord"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You're a persistent little morsel, aren't you..."
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 1
+extent = 1.0
+message = "TethPortal"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.847
+quest = "WrongWord"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "Varinia looks aggravated."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Again!?! What did I ever do to you?"
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 2
+extent = 1.0
+message = "TethPortal"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.924
+quest = "WrongWord"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "Varinia smiles."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Here, I'll be nice and... whoops, I changed my mind!"
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 2
+extent = 1.0
+message = "TethPortal"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "WrongWord"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "Varinia looks aggravated."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "You could just, oh I don't know, EARN the password"
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 2
+extent = 1.0
+message = "TethPortal"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "TethPortal"
+
+[[weenie.emote.action]]
+type = "UpdateQuest"
+extent = 1.0
+message = "VariniaFails"
+
+[[weenie.emote]]
+category = "ReceiveTalkDirect"
+probability = 1.0
+quest = "You Suck"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "I... wow, just. Wow. I think this calls for a different title for you."
+
+[[weenie.emote.action]]
+type = "AddCharacterTitle"
+order = 1
+extent = 1.0
+amount = 832
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 2
+extent = 1.0
+message = "You've been granted the title, 'Epic Fail'!"
+
+[[weenie.emote]]
+category = "ReceiveTalkDirect"
+probability = 1.0
+quest = "Your a really nice person!"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "I... wow, just. Wow. I think this calls for a different title for you."
+
+[[weenie.emote.action]]
+type = "AddCharacterTitle"
+order = 1
+extent = 1.0
+amount = 832
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 2
+extent = 1.0
+message = "You've been granted the title, 'Epic Fail'!"
+
+[[weenie.emote]]
+category = "ReceiveTalkDirect"
+probability = 1.0
+quest = "You're a really nice person!"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "I appreciate that. One day you'll change your mind."
+
+[[weenie.emote.action]]
+type = "AddCharacterTitle"
+order = 1
+extent = 1.0
+amount = 831
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 2
+extent = 1.0
+message = "You've been granted the title, 'Epic Win'!"
+
+[[weenie.emote]]
+category = "ReceiveTalkDirect"
+probability = 1.0
+quest = "I've always \"liked\" this game"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "I'm afraid that password has expired.  Look for new ones in the future!"
+
+[[weenie.emote]]
+category = "ReceiveTalkDirect"
+probability = 1.0
+quest = "A lil birdy told me about you"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Duly noted. Here, have a title."
+
+[[weenie.emote.action]]
+type = "AddCharacterTitle"
+order = 1
+extent = 1.0
+amount = 805
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 2
+extent = 1.0
+message = "You've been granted the title, 'Follower of Asheron'!"
+
+[[weenie.emote]]
+category = "ReceiveTalkDirect"
+probability = 1.0
+quest = "Hey Varinia! Tweet tweet tweet!"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You sure must like birds."
+
+[[weenie.emote.action]]
+type = "AddCharacterTitle"
+order = 1
+extent = 1.0
+amount = 804
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 2
+extent = 1.0
+message = "You've been granted the title, 'Fowl Follower'!"
+
+[[weenie.emote]]
+category = "ReceiveTalkDirect"
+probability = 1.0
+quest = "There is no blue, only PENGUINS!"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Ah, madness after my own heart."
+
+[[weenie.emote.action]]
+type = "AddCharacterTitle"
+order = 1
+extent = 1.0
+amount = 822
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 2
+extent = 1.0
+message = "You've been granted the title, 'Harbinger of Madness'!"
+
+[[weenie.emote]]
+category = "ReceiveTalkDirect"
+probability = 1.0
+quest = "What's seen can't be unseen."
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "I was just thinking that when I saw you coming around the corner."
+
+[[weenie.emote.action]]
+type = "AddCharacterTitle"
+order = 1
+extent = 1.0
+amount = 817
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 2
+extent = 1.0
+message = "You've been granted the title, 'Haunts Your Dreams'!"
+
+[[weenie.emote]]
+category = "ReceiveTalkDirect"
+probability = 1.0
+quest = "Asheron is the bestest mage!"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "I'm glad we agree."
+
+[[weenie.emote.action]]
+type = "AddCharacterTitle"
+order = 1
+extent = 1.0
+amount = 808
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 2
+extent = 1.0
+message = "You've been granted the title, 'Likes Asheron'!"
+
+[[weenie.emote]]
+category = "ReceiveTalkDirect"
+probability = 1.0
+quest = "Can I have a title too?"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "This one seemed appropriate."
+
+[[weenie.emote.action]]
+type = "AddCharacterTitle"
+order = 1
+extent = 1.0
+amount = 809
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 2
+extent = 1.0
+message = "You've been granted the title, 'Likes Getting Titles'!"
+
+[[weenie.emote]]
+category = "ReceiveTalkDirect"
+probability = 1.0
+quest = "The password is \"Cute\""
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "And I don't let just anyone in. Remember that!"
+
+[[weenie.emote.action]]
+type = "AddCharacterTitle"
+order = 1
+extent = 1.0
+amount = 830
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 2
+extent = 1.0
+message = "You've been granted the title, 'The Cool Kids Club'!"
+
+[[weenie.emote]]
+category = "ReceiveTalkDirect"
+probability = 1.0
+quest = "Grisly ghouls from every tomb"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Yes, but can you do the dance too?"
+
+[[weenie.emote.action]]
+type = "AddCharacterTitle"
+order = 1
+extent = 1.0
+amount = 816
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 2
+extent = 1.0
+message = "You've been granted the title, 'Thriller'!"
+
+[[weenie.emote]]
+category = "ReceiveTalkDirect"
+probability = 1.0
+quest = "Dance"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "I'm not dancing alone for your amusement... DANCE!"
+
+[[weenie.emote.action]]
+type = "ForceMotion"
+order = 1
+extent = 1.0
+motion = 0x13000151
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 2
+extent = 1.0
+motion = 0x13000151
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+extent = 1.0
+message = "Yay! That was fun."
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 4
+extent = 1.0
+motion = 0x1300004C
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 5
+extent = 1.0
+message = "VariniaFails"
+
+[[weenie.emote]]
+category = "ReceiveTalkDirect"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "WrongWord"

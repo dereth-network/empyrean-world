@@ -1,0 +1,203 @@
+[[weenie]]
+class = 32650
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: the experience of this patch, as its page tells. https://wiki.dereth.network/wiki/Tumerok_Gladiator_Kill_Task" }
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 87436
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Ahh the mark of the Overlord, you are a brave adventurer indeed. Let me reward your efforts."
+
+[[weenie.emote.action]]
+type = "AwardLevelProportionalXP"
+order = 2
+extent = 1.0
+min_64 = 0
+max_64 = 18000000
+display = false
+percent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 3
+extent = 1.0
+message = "MarkoftheOverlord_PickUp"
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 2
+extent = 1.0
+message = "KilltaskTumerokGladiatorWait"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "KilltaskTumerokGladiatorWait"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "The Queen thanks you for your assistance in the defense of Dryreach."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "Return to me later and I may have need of your skills again. For now, the Tumeroks have withdrawn, and we do not wish to press them into more drastic actions."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "The wind carries a strong odor of tumeroks."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 3
+delay = 1.0
+extent = 1.0
+message = "You may complete this quest again in %tqt."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "KilltaskTumerokGladiator@KillTaskInProgress"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "KilltaskTumerokGladiator@KillTaskCompleted"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "KilltaskTumerokGladiator@KillTaskCompleted"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Excellent work, friend! You have slain many of those who lay siege to this fair town! Allow me to reward you!"
+
+[[weenie.emote.action]]
+type = "AwardLevelProportionalXP"
+order = 1
+delay = 1.0
+extent = 1.0
+min_64 = 1
+max_64 = 5000000
+display = false
+percent = 1.33
+
+[[weenie.emote.action]]
+type = "AddCharacterTitle"
+order = 2
+extent = 1.0
+amount = 158
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 3
+extent = 1.0
+message = "KilltaskTumerokGladiatorWait"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 4
+extent = 1.0
+message = "KilltaskTumerokGladiator"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 5
+delay = 1.0
+extent = 1.0
+message = "In the name of Queen Elysa, I officially recognize you as a member of the Dryreach Militia. May you serve long and well."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "MarkoftheOverlord_PickUp"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+delay = 1.0
+extent = 1.0
+message = "You must wait %tqt to retreive the Mark of the Overlord again."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "KilltaskTumerokGladiatorWait"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "KilltaskTumerokGladiator@KillTaskInProgress"
+min = 1
+max = 2147483647
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "KilltaskTumerokGladiator@KillTaskCompleted"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You've killed %tqc out of %tqm Tumerok Gladiators."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "Return to me after you have killed %tqm Tumerok Gladiators and I will reward you."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "KilltaskTumerokGladiator@KillTaskInProgress"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "The Queen is concerned that the Tumerok siege here is growing, and we do not have the resources to stop it. To this problem, I have been authorized to reward those stout and loyal souls who will go outside the walls and thin the numbers of the Tumeroks a bit."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "Track down and slay %tqm of the Tumerok Gladiators for me, and I will reward you for your aid in the defense of Dryreach."
+
+[[weenie.emote.action]]
+type = "SetQuestCompletions"
+order = 2
+extent = 1.0
+message = "KilltaskTumerokGladiator"
+amount = 0

@@ -1,0 +1,672 @@
+[[weenie]]
+class = 33244
+class_name = "ace33244-talartheapprentice"
+type = "Creature"
+last_modified = "2021-11-17 16:56:08"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/The_Price_of_Loyalty)" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 31
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+Level = 32
+PhysicsState = 6292504
+RadarBlipColor = 8
+Gender = 1
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+HeritageGroup = 2
+
+[weenie.bool]
+Stuck = true
+AllowGive = true
+IgnoreCollisions = true
+ReportCollisions = true
+GravityStatus = true
+Attackable = false
+ReportCollisionsAsEnvironment = true
+AllowEdgeSlide = true
+
+[weenie.float]
+HeartbeatInterval = 5.0
+HeartbeatTimestamp = 0.0
+HealthRate = 0.16
+StaminaRate = 5.0
+ManaRate = 1.0
+ArmorModVsSlash = 0.9
+ArmorModVsPierce = 1.0
+ArmorModVsBludgeon = 1.1
+ArmorModVsCold = 0.4
+ArmorModVsFire = 0.4
+ArmorModVsAcid = 1.0
+ArmorModVsElectric = 0.6
+UseRadius = 3.0
+ResistSlash = 1.0
+ResistPierce = 1.0
+ResistBludgeon = 1.0
+ResistFire = 1.0
+ResistCold = 1.0
+ResistAcid = 1.0
+ResistElectric = 1.0
+ResistHealthBoost = 1.0
+ResistStaminaDrain = 1.0
+ResistStaminaBoost = 1.0
+ResistManaDrain = 1.0
+ResistManaBoost = 1.0
+ObviousRadarRange = 10.0
+ResistHealthDrain = 1.0
+
+[weenie.string]
+Name = "Talar the Apprentice"
+Template = "Apprentice Alchemist"
+
+[weenie.did]
+Setup = 0x02000001
+MotionTable = 0x09000001
+SoundTable = 0x20000001
+Icon = 0x06001036
+
+[weenie.attribute]
+Strength = { init_level = 215 }
+Endurance = { init_level = 215 }
+Quickness = { init_level = 200 }
+Coordination = { init_level = 260 }
+Focus = { init_level = 290 }
+Self = { init_level = 290 }
+
+[weenie.vital]
+MaxHealth = { current_level = 108 }
+MaxStamina = { current_level = 215 }
+MaxMana = { current_level = 290 }
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 5852
+palette = 5
+shade = 0.0139
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 32730
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "SetQuestBitsOn"
+order = 3
+extent = 1.0
+message = "DecanterOfEssencesGiven"
+amount = 1
+
+[[weenie.emote.action]]
+type = "InqQuestBitsOn"
+order = 4
+extent = 1.0
+message = "DecanterOfEssencesGiven@Artifice15"
+amount = 15
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 32729
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "SetQuestBitsOn"
+order = 3
+extent = 1.0
+message = "DecanterOfEssencesGiven"
+amount = 2
+
+[[weenie.emote.action]]
+type = "InqQuestBitsOn"
+order = 4
+extent = 1.0
+message = "DecanterOfEssencesGiven@Enchantment15"
+amount = 15
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 32732
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "SetQuestBitsOn"
+order = 3
+extent = 1.0
+message = "DecanterOfEssencesGiven"
+amount = 4
+
+[[weenie.emote.action]]
+type = "InqQuestBitsOn"
+order = 4
+extent = 1.0
+message = "DecanterOfEssencesGiven@Strife15"
+amount = 15
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 70988
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "SetQuestBitsOn"
+order = 3
+extent = 1.0
+message = "DecanterOfEssencesGiven"
+amount = 8
+
+[[weenie.emote.action]]
+type = "InqQuestBitsOn"
+order = 4
+extent = 1.0
+message = "DecanterOfEssencesGiven@Verdancy15"
+amount = 15
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 32758
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "No problem, let's see, I think you've earned this."
+
+[[weenie.emote.action]]
+type = "AwardNoShareXP"
+order = 3
+delay = 2.0
+extent = 1.0
+amount_64 = 6500000
+hero_xp_64 = 0
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+order = 1
+extent = 1.0
+message = "TestLevel"
+min = 100
+max = 999
+stat = 25
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "DecanterOfEssencesGiven@Artifice15"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+destination_type = 0
+weenie_class_id = 32758
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 32968
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "Ah, Essence of Artifice! I can't wait to start testing this. These Essences react differently to various alchemical tests than the pure essence we collect from the Fathomless Chasm."
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 3
+extent = 1.0
+message = "RewardFinal"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "DecanterOfEssencesGiven@Enchantment15"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+destination_type = 0
+weenie_class_id = 32758
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 32968
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "Ah, Essence of Enchantment! You didn't get any on you I hope. I theorize that this essence could have dangerous effects if it comes in contact with a creature. I'll have to be very careful while I'm testing this."
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 3
+extent = 1.0
+message = "RewardFinal"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "DecanterOfEssencesGiven@Strife15"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+destination_type = 0
+weenie_class_id = 32758
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 32968
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "Ah, Essence of Strife! War in a bottle eh? I don't know where to begin testing this. I'll have to confer with some of the Arcanum's War Magic specialists."
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 3
+extent = 1.0
+message = "RewardFinal"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "DecanterOfEssencesGiven@Verdancy15"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+destination_type = 0
+weenie_class_id = 32758
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 32968
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "Ah, Essence of Verdancy! It's a good thing this decanter is enchanted or the essence would have eaten right through it and through the floor stones and through the ground beneath. In fact I don't think it would stop until it reached its source."
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 3
+extent = 1.0
+message = "RewardFinal"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "DecanterOfEssencesGiven@1"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You still need to retrieve a sample of the Essence of Artifice for me."
+
+[[weenie.emote.action]]
+type = "InqQuestBitsOff"
+order = 1
+extent = 1.0
+message = "DecanterOfEssencesGiven@2"
+amount = 2
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "DecanterOfEssencesGiven@2"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You still need to retrieve a sample of the Essence of Enchantment for me."
+
+[[weenie.emote.action]]
+type = "InqQuestBitsOff"
+order = 1
+extent = 1.0
+message = "DecanterOfEssencesGiven@4"
+amount = 4
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "DecanterOfEssencesGiven@4"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You still need to retrieve a sample of the Essence of Strife for me."
+
+[[weenie.emote.action]]
+type = "InqQuestBitsOff"
+order = 1
+extent = 1.0
+message = "DecanterOfEssencesGiven@8"
+amount = 8
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "DecanterOfEssencesGiven@8"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You still need to retrieve a sample of the Essence of Verdancy for me."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "DecanterOfEssencesGiven@Artifice15"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Ah, Essence of Artifice! I can't wait to start testing this. These Essences react differently to various alchemical tests than the pure essence we collect from the Fathomless Chasm."
+
+[[weenie.emote.action]]
+type = "InqQuestBitsOff"
+order = 1
+extent = 1.0
+message = "DecanterOfEssencesGiven@1"
+amount = 1
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "DecanterOfEssencesGiven@Enchantment15"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Ah, Essence of Enchantment! You didn't get any on you I hope. I theorize that this essence could have dangerous effects if it comes in contact with a creature. I'll have to be very careful while I'm testing this."
+
+[[weenie.emote.action]]
+type = "InqQuestBitsOff"
+order = 1
+extent = 1.0
+message = "DecanterOfEssencesGiven@1"
+amount = 1
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "DecanterOfEssencesGiven@Strife15"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Ah, Essence of Strife! War in a bottle eh? I don't know where to begin testing this. I'll have to confer with some of the Arcanum's War Magic specialists."
+
+[[weenie.emote.action]]
+type = "InqQuestBitsOff"
+order = 1
+extent = 1.0
+message = "DecanterOfEssencesGiven@1"
+amount = 1
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "DecanterOfEssencesGiven@Verdancy15"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Ah, Essence of Verdancy! It's a good thing this decanter is enchanted or the essence would have eaten right through it and through the floor stones and through the ground beneath. In fact I don't think it would stop until it reached its source."
+
+[[weenie.emote.action]]
+type = "InqQuestBitsOff"
+order = 1
+extent = 1.0
+message = "DecanterOfEssencesGiven@1"
+amount = 1
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "DecanterOfEssencesGiven@1"
+
+[[weenie.emote.action]]
+type = "InqQuestBitsOff"
+order = 1
+extent = 1.0
+message = "DecanterOfEssencesGiven@2"
+amount = 2
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "DecanterOfEssencesGiven@2"
+
+[[weenie.emote.action]]
+type = "InqQuestBitsOff"
+order = 1
+extent = 1.0
+message = "DecanterOfEssencesGiven@4"
+amount = 4
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "DecanterOfEssencesGiven@4"
+
+[[weenie.emote.action]]
+type = "InqQuestBitsOff"
+order = 1
+extent = 1.0
+message = "DecanterOfEssencesGiven@8"
+amount = 8
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "TestLevel"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "The four Essences have sunken into the ground below Old Yanshi. The Menhir rings that once focused and held them have been overpowered by the Harbinger's magic and he now feeds from their power."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "Yes, you look skilled enough to help me. I require a sample from each of the four Essences below Old Yanshi."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "All of the Arcanum's attempts at collecting these samples ourselves have failed. Fifteen of our best agents were defeated in a recent attempt on the Essence of Verdancy. Find yourself a group of adventurers at least as powerful as you before you go anywhere near these new Essences."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+delay = 1.0
+extent = 1.0
+message = "First, you need to retrieve four Enchanted Decanters from the Arcanum Research Facility outside of Al-Jalima. You will use these decanters to collect each Essence's essence. The details are in these instructions."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 4
+extent = 1.0
+destination_type = 0
+weenie_class_id = 32750
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 5
+delay = 1.0
+extent = 1.0
+message = "Good luck and don't underestimate the power of the Essences. They are raw magic after all."
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "TestLevel"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "No offense, but you aren't powerful enough to help me collect samples of the Essences. Keep improving yourself and I'm sure that you will be able to help me in the future."
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "RewardFinal"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+delay = 1.0
+extent = 1.0
+message = "DecanterOfEssencesGiven"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "Let's see, where did I put those enchanted gloves."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "Excellent, more essence samples. These will prove invaluable in my continuing research. Let me mix your reward."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 3
+extent = 1.0
+message = "Talar combines a small amount of each essence into a small vial of viscous red oil. He holds the bottle up to the light and watches as the oil clears and prismatic colors can be seen spinning in vial."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 4
+delay = 1.0
+extent = 1.0
+message = "Here you go. This oil works on the same principle of elemental energies that the Prismatic Plume uses. Apply this oil to a piece of Greater Amuli Shadow Armor and you should be able to instill it with an impressive amount of elemental protection. If you would prefer a different reward then give me back the Prismatic Oil and I'll see what I can do."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 5
+delay = 1.0
+extent = 1.0
+message = "If you wish to apply the Prismatic Oil to one of the other Greater Shadow Armor pieces you should read this report we received from an Arcanum Researcher on Aerlinthe Island. He found a buried structure there which may hold the required intermediary you need to instill the other armor sets with the Prismatic Oil."

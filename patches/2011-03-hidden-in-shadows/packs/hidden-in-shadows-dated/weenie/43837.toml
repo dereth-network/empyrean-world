@@ -1,0 +1,90 @@
+[[weenie]]
+class = 43837
+class_name = "ace43837-enchantedmnemosyne"
+type = "Creature"
+last_modified = "2023-03-23 00:00:00"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "by id: class id between classes named in 2011-02-blood-from-stone and 2011-03-hidden-in-shadows, nearer this one" }
+
+[weenie.int]
+ItemType = 16
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+PhysicsState = 6292508
+
+[weenie.bool]
+Stuck = true
+Attackable = false
+AiImmobile = true
+DontTurnOrMoveWhenGiving = true
+NpcLooksLikeObject = true
+
+[weenie.float]
+UseRadius = 3.0
+
+[weenie.string]
+Name = "Enchanted Mnemosyne"
+
+[weenie.did]
+Setup = 0x02001A52
+MotionTable = 0x09000208
+SoundTable = 0x20000014
+Icon = 0x06001FBF
+PhysicsEffectTable = 0x3400002B
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "RitualHuntStarted_0311"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "RitualHuntStarted_0311"
+
+[[weenie.emote.action]]
+type = "InqQuestBitsOn"
+extent = 1.0
+message = "EnchantedMnemosynesFound"
+amount = 1
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "EnchantedMnemosynesFound"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "The enchantment Sir Learth bestowed upon you begins to interact with the enchanted mnemosyne, but then the power recedes, as you have already gained all you can from this mnemosyne."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "EnchantedMnemosynesFound"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You use the enchantment Sir Learth bestowed upon you to extract the information from the enchanted mnemosyne."
+
+[[weenie.emote.action]]
+type = "SetQuestBitsOn"
+order = 1
+extent = 1.0
+message = "EnchantedMnemosynesFound"
+amount = 1
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "RitualHuntStarted_0311"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "Nothing happens."

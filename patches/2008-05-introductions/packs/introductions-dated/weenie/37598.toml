@@ -1,0 +1,128 @@
+[[weenie]]
+class = 37598
+class_name = "ace37598-qurakhaltaal"
+type = "Creature"
+last_modified = "2022-08-22 03:09:27"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/Introductions)" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 31
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+Level = 100
+PhysicsState = 6292504
+RadarBlipColor = 8
+Gender = 1
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+HeritageGroup = 2
+
+[weenie.bool]
+Stuck = true
+AllowGive = true
+Attackable = false
+
+[weenie.float]
+UseRadius = 3.0
+
+[weenie.string]
+Name = "Qurakh al-Taal"
+Template = "Web Recruiter"
+
+[weenie.did]
+Setup = 0x02000001
+MotionTable = 0x09000001
+SoundTable = 0x20000001
+PaletteBase = 0x0400007E
+Icon = 0x06001036
+
+[weenie.attribute]
+Strength = { init_level = 140 }
+Endurance = { init_level = 180 }
+Quickness = { init_level = 130 }
+Coordination = { init_level = 160 }
+Focus = { init_level = 200 }
+Self = { init_level = 200 }
+
+[weenie.vital]
+MaxHealth = { init_level = 75, current_level = 165 }
+MaxStamina = { init_level = 110, current_level = 290 }
+MaxMana = { init_level = 55, current_level = 255 }
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 2588
+palette = 13
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 2597
+palette = 13
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 104
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 83
+palette = 39
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 57
+palette = 39
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 107
+palette = 39
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 37619
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Young Temo's note tells me that you helped him recover the scepter of Menilesh... We thank you for your devotion and your interest in the glories of ages long past. Perhaps, in time, you can join the Eldrytch Web and do your part to bring those glories back to Dereth, from the ruins and forgotten memories of the present day. We are not accepting new members now, but your assistance in this matter has been noted, and will not be forgotten. We will watch you with interest from this day forward. For now, perhaps you would wish to look through this book and learn some more about the Eldrytch Web."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 2
+extent = 1.0
+destination_type = 0
+weenie_class_id = 37615
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "SetQuestBitsOn"
+order = 3
+extent = 1.0
+message = "SocietyFlag"
+amount = 2
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Do I know you? I will not treat with you unless you have a letter of introduction from one of my fellows."

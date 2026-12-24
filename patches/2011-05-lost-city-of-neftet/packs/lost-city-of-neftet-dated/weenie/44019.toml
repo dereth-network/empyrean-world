@@ -1,0 +1,170 @@
+[[weenie]]
+class = 44019
+class_name = "ace44019-wararmoredillo"
+type = "Creature"
+last_modified = "2022-12-04 19:04:52"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/Lost_City_of_Neftet)" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 17
+PaletteTemplate = 13
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 1
+Level = 265
+CombatMode = 2
+TargetingTactic = 9
+PhysicsState = 1032
+ShowableOnRadar = 2
+XpOverride = 1850000
+CritDamageResistRating = 15
+LuminanceAward = 200
+
+[weenie.bool]
+Stuck = true
+IgnoreCollisions = false
+ReportCollisions = true
+Ethereal = false
+GravityStatus = true
+Attackable = true
+
+[weenie.float]
+HeartbeatInterval = 5.0
+HeartbeatTimestamp = 0.0
+HealthRate = 1.79
+StaminaRate = 1.79
+ManaRate = 2.0
+Shade = 0.0
+ArmorModVsSlash = 0.6
+ArmorModVsPierce = 0.5
+ArmorModVsBludgeon = 0.75
+ArmorModVsCold = 1.0
+ArmorModVsFire = 0.95
+ArmorModVsAcid = 0.95
+ArmorModVsElectric = 1.0
+VisualAwarenessRange = 32.0
+PowerupTime = 1.0
+ChargeSpeed = 1.0
+DefaultScale = 1.6
+ResistSlash = 0.65
+ResistPierce = 0.75
+ResistBludgeon = 0.5
+ResistFire = 0.3
+ResistCold = 0.3
+ResistAcid = 0.3
+ResistElectric = 0.7
+ResistHealthBoost = 1.0
+ResistStaminaDrain = 1.0
+ResistStaminaBoost = 1.0
+ResistManaDrain = 1.0
+ResistManaBoost = 1.0
+AiUseMagicDelay = 3.0
+ObviousRadarRange = 10.0
+FocusedProbability = 0.5
+AiAcquireHealth = 2.0
+ResistHealthDrain = 1.0
+ResistNether = 1.0
+
+[weenie.string]
+Name = "War Armoredillo"
+KillQuest = "KilltaskDesertAreaArmoredillo_0511"
+
+[weenie.did]
+Setup = 0x02000004
+MotionTable = 0x0900001C
+SoundTable = 0x20000003
+CombatTable = 0x3000000E
+PaletteBase = 0x040001B5
+ClothingBase = 0x1000005B
+Icon = 0x0600121F
+PhysicsEffectTable = 0x34000015
+DeathTreasureType = 0x000007D0
+
+[weenie.attribute]
+Strength = { init_level = 350 }
+Endurance = { init_level = 310 }
+Quickness = { init_level = 330 }
+Coordination = { init_level = 330 }
+Focus = { init_level = 120 }
+Self = { init_level = 120 }
+
+[weenie.vital]
+MaxHealth = { init_level = 2060, current_level = 2060 }
+MaxStamina = { init_level = 2820, current_level = 2820 }
+MaxMana = { current_level = 130 }
+
+[weenie.skill]
+MeleeDefense = { sac = 3, init_level = 520 }
+MissileDefense = { sac = 3, init_level = 470 }
+MagicDefense = { sac = 3, init_level = 430 }
+Jump = { sac = 3, init_level = 25 }
+Run = { sac = 3, init_level = 400 }
+UnarmedCombat = { sac = 3, init_level = 480 }
+
+[weenie.body_part]
+Head = { d_type = 1, d_val = 600, d_var = 0.75, base_armor = 520, armor_vs_slash = 312, armor_vs_pierce = 260, armor_vs_bludgeon = 390, armor_vs_cold = 520, armor_vs_fire = 494, armor_vs_acid = 494, armor_vs_electric = 520, bh = 1, hlf = 0.7, mlf = 0.34, hrf = 0.7, mrf = 0.34 }
+Horn = { d_type = 1, d_val = 600, d_var = 0.75, base_armor = 520, armor_vs_slash = 312, armor_vs_pierce = 260, armor_vs_bludgeon = 390, armor_vs_cold = 520, armor_vs_fire = 494, armor_vs_acid = 494, armor_vs_electric = 520, bh = 1, hlf = 0.3, mlf = 0.33, hrf = 0.3, mrf = 0.33 }
+Torso = { d_type = 1, d_val = 600, d_var = 0.5, base_armor = 520, armor_vs_slash = 312, armor_vs_pierce = 260, armor_vs_bludgeon = 390, armor_vs_cold = 520, armor_vs_fire = 494, armor_vs_acid = 494, armor_vs_electric = 520, bh = 2, mlf = 0.33, llf = 0.3, mrf = 0.33, lrf = 0.3, hlb = 0.5, mlb = 0.34, llb = 0.3, hrb = 0.5, mrb = 0.34, lrb = 0.3 }
+Tail = { d_type = 4, base_armor = 520, armor_vs_slash = 312, armor_vs_pierce = 260, armor_vs_bludgeon = 390, armor_vs_cold = 520, armor_vs_fire = 494, armor_vs_acid = 494, armor_vs_electric = 520, bh = 2, hlb = 0.5, mlb = 0.33, hrb = 0.5, mrb = 0.33 }
+Leg = { d_type = 4, base_armor = 520, armor_vs_slash = 312, armor_vs_pierce = 260, armor_vs_bludgeon = 390, armor_vs_cold = 520, armor_vs_fire = 494, armor_vs_acid = 494, armor_vs_electric = 520, bh = 3, llf = 0.7, lrf = 0.7, mlb = 0.33, llb = 0.7, mrb = 0.33, lrb = 0.7 }
+
+[[weenie.create_list]]
+destination_type = 9
+weenie_class_id = 44240
+stack_size = 1
+shade = 0.1
+
+[[weenie.create_list]]
+destination_type = 9
+shade = 0.9
+
+[[weenie.create_list]]
+destination_type = 9
+weenie_class_id = 44293
+stack_size = 1
+shade = 0.02
+
+[[weenie.create_list]]
+destination_type = 9
+weenie_class_id = 44296
+stack_size = 1
+shade = 0.02
+
+[[weenie.create_list]]
+destination_type = 9
+weenie_class_id = 44295
+stack_size = 1
+shade = 0.02
+
+[[weenie.create_list]]
+destination_type = 9
+weenie_class_id = 44294
+stack_size = 1
+shade = 0.02
+
+[[weenie.create_list]]
+destination_type = 9
+shade = 0.92
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.05
+style = 0x8000003C
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000051
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.1
+style = 0x8000003C
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000052

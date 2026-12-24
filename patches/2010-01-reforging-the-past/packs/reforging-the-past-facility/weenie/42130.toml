@@ -1,0 +1,361 @@
+[[weenie]]
+class = 42130
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "Facility Hub or equipment used by its wardens. https://asheron.info/wiki/index.php/Facility_Hub" }
+class_name = "ace42130-warden"
+type = "Creature"
+
+[weenie.int]
+ItemType = 16
+CreatureType = 31
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+Level = 150
+PhysicsState = 6292504
+RadarBlipColor = 8
+Gender = 1
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+HeritageGroup = 1
+
+[weenie.bool]
+Stuck = true
+IgnoreCollisions = true
+ReportCollisions = true
+GravityStatus = true
+Attackable = false
+ReportCollisionsAsEnvironment = true
+AllowEdgeSlide = true
+
+[weenie.float]
+UseRadius = 3.0
+
+[weenie.string]
+Name = "Warden"
+Template = "Portal Warden"
+
+[weenie.did]
+Setup = 0x02000001
+MotionTable = 0x09000001
+SoundTable = 0x20000001
+PaletteBase = 0x0400007E
+Icon = 0x06001036
+
+[weenie.attribute]
+Strength = { init_level = 180 }
+Endurance = { init_level = 190 }
+Quickness = { init_level = 165 }
+Coordination = { init_level = 175 }
+Focus = { init_level = 150 }
+Self = { init_level = 160 }
+
+[weenie.vital]
+MaxHealth = { init_level = 65, current_level = 160 }
+MaxStamina = { init_level = 90, current_level = 280 }
+MaxMana = { init_level = 45, current_level = 205 }
+
+[weenie.body_part]
+Head = { d_type = 4, bh = 1, hlf = 0.33, hrf = 0.33, hlb = 0.33, hrb = 0.33 }
+Chest = { d_type = 4, bh = 2, hlf = 0.44, mlf = 0.17, hrf = 0.44, mrf = 0.17, hlb = 0.44, mlb = 0.17, hrb = 0.44, mrb = 0.17 }
+Abdomen = { d_type = 4, bh = 3, mlf = 0.17, mrf = 0.17, mlb = 0.17, mrb = 0.17 }
+UpperArm = { d_type = 4, bh = 1, hlf = 0.23, mlf = 0.03, hrf = 0.23, mrf = 0.03, hlb = 0.23, mlb = 0.03, hrb = 0.23, mrb = 0.03 }
+LowerArm = { d_type = 4, bh = 2, mlf = 0.3, mrf = 0.3, mlb = 0.3, mrb = 0.3 }
+Hand = { d_type = 4, d_val = 2, d_var = 0.75, bh = 2, mlf = 0.2, mrf = 0.2, mlb = 0.2, mrb = 0.2 }
+UpperLeg = { d_type = 4, bh = 3, mlf = 0.13, llf = 0.18, mrf = 0.13, lrf = 0.18, mlb = 0.13, llb = 0.18, mrb = 0.13, lrb = 0.18 }
+LowerLeg = { d_type = 4, bh = 3, llf = 0.6, lrf = 0.6, llb = 0.6, lrb = 0.6 }
+Foot = { d_type = 4, d_val = 2, d_var = 0.75, bh = 3, llf = 0.22, lrf = 0.22, llb = 0.22, lrb = 0.22 }
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 8396
+palette = 39
+shade = 0.0139
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 82
+palette = 39
+shade = 0.0139
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 72
+palette = 39
+shade = 0.0139
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 107
+palette = 39
+shade = 0.0139
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 57
+palette = 39
+shade = 0.0139
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 5016
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+order = 1
+extent = 1.0
+message = "Level_10-999"
+min = 10
+max = 999
+stat = 25
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 5017
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+order = 1
+extent = 1.0
+message = "Level_10-999_2"
+min = 10
+max = 999
+stat = 25
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 1090519043
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+order = 2
+extent = 1.0
+message = "Level_10-999_3"
+min = 10
+max = 999
+stat = 25
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "fachubfolthid"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "Success"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "fachubfolthid@2"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "Success"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "fachubfolthid@3"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "I have already rewarded you, please assist one of the others."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "fachubfolthid"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "Failure"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "fachubfolthid@2"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "Failure"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "fachubfolthid@3"
+
+[[weenie.emote.action]]
+type = "Motion"
+delay = 1.0
+extent = 1.0
+motion = 318767242
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "The Folthid family has an estate near 8.8S, 53.7E not too far from the town of Yanshi."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "Raxanza Folthid is the lady of the estate. She's always looking for brave individuals to recover goods from her Celar."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+delay = 1.0
+extent = 1.0
+message = "The portal behind me will take you to her estate. Talk to her and she'll direct you from there."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 4
+delay = 1.0
+extent = 1.0
+message = "Raxanza has a strong thirst for an Empyrean drink called Old Nectar but this isn't what we're interested in."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 5
+delay = 1.0
+extent = 1.0
+message = "Return to me with the Dull Dagger or the Dagger of Tikola and I'll reward you for your work."
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "Level_10-999"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "fachubfolthid"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "Level_10-999_2"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "fachubfolthid@2"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "Level_10-999_3"
+
+[[weenie.emote.action]]
+type = "SetQuestCompletions"
+extent = 1.0
+message = "fachubfolthidportal_flag"
+amount = 1
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 1
+extent = 1.0
+message = "fachubfolthid@3"
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "Level_10-999"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You're not yet strong enough to do the quest I require. Ask one of the others."
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "Level_10-999_2"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You're not yet strong enough to do the quest I require. Ask one of the others."
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "Level_10-999_3"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You're not yet strong enough to do the quest I require. Ask one of the others."
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "Success"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.8
+extent = 1.0
+message = "I have already rewarded you for recovering this dagger."
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "Failure"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.8
+extent = 1.0
+message = "Very well done indeed. If you are trained or specialized in the use of daggers you may find this useful."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.8
+extent = 1.0
+message = "If not I'm sure a shopkeep would be willing to offer you a small stack of pyreals in exchange for it."
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 2
+delay = 1.8
+extent = 1.0
+message = "fachubfolthid"
+
+[[weenie.emote.action]]
+type = "AwardNoShareXP"
+order = 3
+extent = 1.0
+amount_64 = 100000
+hero_xp_64 = 0

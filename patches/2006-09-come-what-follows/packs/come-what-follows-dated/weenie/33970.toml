@@ -1,0 +1,456 @@
+[[weenie]]
+class = 33970
+class_name = "ace33970-dwennon"
+type = "Creature"
+last_modified = "2022-08-22 03:09:27"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/Come_What_Follows)" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 31
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+Level = 1
+ArmorType = 0
+PhysicsState = 6292504
+RadarBlipColor = 8
+Gender = 1
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+HeritageGroup = 1
+
+[weenie.bool]
+Stuck = true
+IgnoreCollisions = true
+ReportCollisions = true
+GravityStatus = true
+Attackable = false
+ReportCollisionsAsEnvironment = true
+AllowEdgeSlide = true
+
+[weenie.float]
+HeartbeatInterval = 5.0
+HeartbeatTimestamp = 0.0
+HealthRate = 0.16
+StaminaRate = 5.0
+ManaRate = 1.0
+ArmorModVsSlash = 0.9
+ArmorModVsPierce = 1.0
+ArmorModVsBludgeon = 1.1
+ArmorModVsCold = 0.4
+ArmorModVsFire = 0.4
+ArmorModVsAcid = 1.0
+ArmorModVsElectric = 0.6
+UseRadius = 3.0
+ResistSlash = 1.0
+ResistPierce = 1.0
+ResistBludgeon = 1.0
+ResistFire = 1.0
+ResistCold = 1.0
+ResistAcid = 1.0
+ResistElectric = 1.0
+ResistHealthBoost = 1.0
+ResistStaminaDrain = 1.0
+ResistStaminaBoost = 1.0
+ResistManaDrain = 1.0
+ResistManaBoost = 1.0
+ObviousRadarRange = 10.0
+ResistHealthDrain = 1.0
+
+[weenie.string]
+Name = "Dwennon"
+Template = "Covert Operative"
+
+[weenie.did]
+Setup = 0x02000001
+MotionTable = 0x09000001
+SoundTable = 0x20000001
+PaletteBase = 0x0400007E
+Icon = 0x06001036
+
+[weenie.attribute]
+Strength = { init_level = 100 }
+Endurance = { init_level = 40 }
+Quickness = { init_level = 40 }
+Coordination = { init_level = 100 }
+Focus = { init_level = 40 }
+Self = { init_level = 40 }
+
+[weenie.vital]
+MaxHealth = { init_level = 20, current_level = 40 }
+MaxStamina = { init_level = 30, current_level = 70 }
+MaxMana = { init_level = 10, current_level = 50 }
+
+[weenie.skill]
+MeleeDefense = { sac = 2, init_level = 1, last_used_time = 439.896193192232 }
+MissileDefense = { sac = 2, init_level = 1, last_used_time = 439.896193192232 }
+UnarmedCombat = { sac = 2, init_level = 1, last_used_time = 439.896193192232 }
+
+[weenie.body_part]
+Head = { d_type = 4, bh = 1, hlf = 0.33, hrf = 0.33, hlb = 0.33, hrb = 0.33 }
+Chest = { d_type = 4, bh = 2, hlf = 0.44, mlf = 0.17, hrf = 0.44, mrf = 0.17, hlb = 0.44, mlb = 0.17, hrb = 0.44, mrb = 0.17 }
+Abdomen = { d_type = 4, bh = 3, mlf = 0.17, mrf = 0.17, mlb = 0.17, mrb = 0.17 }
+UpperArm = { d_type = 4, bh = 1, hlf = 0.23, mlf = 0.03, hrf = 0.23, mrf = 0.03, hlb = 0.23, mlb = 0.03, hrb = 0.23, mrb = 0.03 }
+LowerArm = { d_type = 4, bh = 2, mlf = 0.3, mrf = 0.3, mlb = 0.3, mrb = 0.3 }
+Hand = { d_type = 4, d_val = 2, d_var = 0.75, bh = 2, mlf = 0.2, mrf = 0.2, mlb = 0.2, mrb = 0.2 }
+UpperLeg = { d_type = 4, bh = 3, mlf = 0.13, llf = 0.18, mrf = 0.13, lrf = 0.18, mlb = 0.13, llb = 0.18, mrb = 0.13, lrb = 0.18 }
+LowerLeg = { d_type = 4, bh = 3, llf = 0.6, lrf = 0.6, llb = 0.6, lrb = 0.6 }
+Foot = { d_type = 4, d_val = 2, d_var = 0.75, bh = 3, llf = 0.22, lrf = 0.22, llb = 0.22, lrb = 0.22 }
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 134
+stack_size = 1
+palette = 5
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 10696
+stack_size = 1
+palette = 5
+shade = 0.5
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 127
+stack_size = 1
+palette = 5
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 132
+stack_size = 1
+palette = 4
+shade = 0.75
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 1
+extent = 1.0
+message = "CowTipWait"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "CowTipWait"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Good, those cows will be set for a while, you can take a break. I expect you to report back here tomorrow to continue though, we can't let down our guard. Even better, search out cows around the world and tip them. They must all be stopped."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "OnCowTipQuest"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "CowTipCounter"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "CowTipCounter"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Good, those cows will be set for a while, you can take a break. I expect you to report back here tomorrow to continue though, we can't let down our guard. Even better, search out cows around the world and tip them. They must all be stopped."
+
+[[weenie.emote.action]]
+type = "AwardNoShareXP"
+order = 1
+extent = 1.0
+amount_64 = 10000
+hero_xp_64 = 0
+
+[[weenie.emote.action]]
+type = "AddCharacterTitle"
+order = 2
+extent = 1.0
+amount = 433
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 3
+extent = 1.0
+message = "You are Obviously Bored, maybe you should check your titles."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 4
+extent = 1.0
+destination_type = 0
+weenie_class_id = 33965
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 5
+extent = 1.0
+message = "Don't tell them I gave that to you, you don't want to see them when they get very mad."
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 6
+extent = 1.0
+message = "CowTipCounter"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 7
+extent = 1.0
+message = "OnCowTipQuest"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 8
+extent = 1.0
+message = "CowTipWait"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "CowTipCounter@250"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "We're almost there, I can sense it. The cow brain waves have been interupted. I know you can sense it also."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "CowTipCounter@200"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Don't stop tipping now, you've tipped 200 or so by my count. Have you got your tippin' calluses yet? Those are a sign of distinction my friend."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "CowTipCounter@150"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Which sounds to you more like \"Could I have another piece of pie please?\""
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Moo Mo mooo moooooo moooo mo moo mooooo?"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "Ahem, or... Moo Mo  mooo mooooo mooo moo mo moooo?"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "CowTipCounter@150_2"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "They've been herding at night again. They can't fool me though. No one can sleep standing up! I can see their lips moving in cow whispers. I can hear the whispers late at night. They're up to something! You tip those cows. Give those treacherous bovine a good shove for me!"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "CowTipCounter@100"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Mooooooooooo!!!! Mooo! Mo."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "I'm practicing my cow speak. Now if only I could lose this darn accent."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "You should return to the field. I've never met a more formidable tipper. You shall be a hero of the people when the Cow Insurgence is stopped!"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "CowTipCounter@50"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Huh!? What's that!"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Oh... my... goodness. The cows must have had control of my brain, I didn't even know you were there."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "They're in my head, get them out. Get them out! Tip more cows!"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "CowTipCounter@1"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Good, good, our plans are working, they're being distracted. We've bought some time but you need to buy us more time. We need more time!"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "CowTipWait"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "OnCowTipQuest"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "CowTipCounter"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "CowTipCounter@250"
+min = 250
+max = 2147483647
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "CowTipCounter@250"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "CowTipCounter@200"
+min = 200
+max = 2147483647
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "CowTipCounter@200"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "CowTipCounter@150"
+min = 150
+max = 2147483647
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "CowTipCounter@150"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "CowTipCounter@150_2"
+min = 150
+max = 2147483647
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "CowTipCounter@150_2"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "CowTipCounter@100"
+min = 100
+max = 2147483647
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "CowTipCounter@100"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "CowTipCounter@50"
+min = 50
+max = 2147483647
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "CowTipCounter@50"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "CowTipCounter@1"
+min = 1
+max = 2147483647
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "CowTipCounter@1"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Go, go tip the cows, they must be stopped!"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "OnCowTipQuest"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You've seen them lingering around town, haven't you? They've been here all along, you know that, don't you? They have spies all over the place. They see and hear everything. They must be stopped, and stopped the only way we know how. Simply killing them isn't good enough, we need to tip them and tip them often. Go, go tip the cows, they must be stopped!"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 1
+extent = 1.0
+message = "OnCowTipQuest"
+
+[[weenie.emote.action]]
+type = "SetQuestCompletions"
+order = 2
+extent = 1.0
+message = "CowTipCounter"
+amount = 0

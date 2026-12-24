@@ -1,0 +1,149 @@
+[[weenie]]
+class = 71380
+class_name = "ace71380-altaroftheredcrystal"
+type = "Creature"
+last_modified = "2022-08-22 03:09:27"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "inferred: shares its quest flags with classes of this patch" }
+
+[weenie.int]
+ItemType = 16
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+PhysicsState = 4195348
+RadarBlipColor = 8
+ShowableOnRadar = 4
+
+[weenie.bool]
+Stuck = true
+IgnoreCollisions = true
+Ethereal = true
+GravityStatus = true
+Attackable = false
+AllowEdgeSlide = true
+AiImmobile = true
+DontTurnOrMoveWhenGiving = true
+NpcLooksLikeObject = true
+
+[weenie.float]
+DefaultScale = 0.7
+UseRadius = 3.0
+
+[weenie.string]
+Name = "Altar of the Red Crystal"
+LongDesc = "This ancient altar has remained undisturbed for eons. It is covered with strange symbols."
+
+[weenie.did]
+Setup = 0x02001762
+MotionTable = 0x0900019B
+SoundTable = 0x20000001
+Icon = 0x0600134F
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "InqOwnsItems"
+extent = 1.0
+message = "OwnsItem-71382"
+destination_type = 0
+weenie_class_id = 71382
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "SandMiniOne_CrittersKilled_0511@20-20"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "Sensing you have completed its test, the altar opens and a crystal staff is revealed."
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 1
+extent = 1.0
+message = "SandMiniOne_CrittersKilled_0511"
+
+[[weenie.emote.action]]
+type = "Give"
+order = 2
+extent = 1.0
+destination_type = 0
+weenie_class_id = 71382
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "SandMiniOne_CrittersKilled_0511@1-19"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "As if sensing you have not yet destroyed 20 guardians in this place the altar remains still and quiet."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "SandMiniOne_CrittersKilled_0511@20-20"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "SandMiniOne_CrittersKilled_0511@1-19"
+min = 1
+max = 19
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "SandMiniOne_CrittersKilled_0511@1-19"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You decipher the hierglyphs using the writings and instructions from the ancient tablet."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+extent = 1.0
+message = "The writings say \"Prove yourself by defeating 20 guardians within these catacombs.\""
+
+[[weenie.emote.action]]
+type = "SetQuestCompletions"
+order = 2
+extent = 1.0
+message = "SandMiniOne_CrittersKilled_0511"
+amount = 0
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "OwnsItem-71382"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "The altar senses you have already completed your task. Return when time has passed."
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "OwnsItem-71382"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "SandMiniOne_CrittersKilled_0511@20-20"
+min = 20
+max = 20

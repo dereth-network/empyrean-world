@@ -3,13 +3,21 @@
 # regenerate it, never edit by hand.
 #
 # Portal: no capture of 2002-07's own; the month before's, with what 2002-08's adds.
+# The next character and skill tables replace Appraisal with Tinkering.
+# The next spell table has this month's life bolts, transfer spells and Blade Volleys; its arcs have no scroll
+# until August.
 # Cell: no capture of 2002-07's own; the month before's, with what 2002-11's adds.
+# The apartment wings use later maps from the first complete surviving set.
+# Missing housing maps use later captures until the local data catches up.
+# Dungeons and buildings the month's own maps lack come from the first later map that holds them.
 
 [portal]
 base = 2112
 steps = [
   { whole = "portal-2002-06-28", removes = true },
   { adds = "portal-2002-08-15" },
+  { records = [0x0E000002, 0x0E000004], from = "portal-2002-08-15" },
+  { records = [0x0E00000E], from = "portal-2002-08-15" },
 ]
 
 [cell]
@@ -17,4 +25,37 @@ base = 1593
 steps = [
   { whole = "cell-2002-06-07", removes = true },
   { adds = "cell-2002-11-24" },
+  { landblocks = [
+    0x7200, 0x7300, 0x7400, 0x7500, 0x7600, 0x7700, 0x7800, 0x7900, 0x7A00, 0x7B00,
+  ], from = "cell-2003-08-15" },
+  { records = [
+    0x42CCFFFE, 0x42CCFFFF, 0x42D0FFFE, 0x42D0FFFF, 0x53A8FFFE, 0x53A8FFFF, 0x54E4FFFE, 0x54E4FFFF,
+    0x5BA1FFFE, 0x5BA1FFFF, 0x5EB5FFFE, 0x5EB5FFFF, 0x5FA1FFFE, 0x5FA1FFFF, 0x64E5FFFE, 0x64E5FFFF,
+    0x679CFFFE, 0x679CFFFF, 0x75ABFFFE, 0x75ABFFFF, 0x7791FFFE, 0x7791FFFF, 0x79A2FFFE, 0x79A2FFFF,
+    0x80AFFFFE, 0x80AFFFFF, 0x81AAFFFE, 0x81AAFFFF, 0x86C4FFFE, 0x86C4FFFF, 0x8918FFFE, 0x8918FFFF,
+    0x8A0EFFFE, 0x8A0EFFFF, 0x8B5FFFFE, 0x8B5FFFFF, 0x8BABFFFE, 0x8BABFFFF, 0x8CB3FFFE, 0x8CB3FFFF,
+    0x8D9DFFFE, 0x8D9DFFFF, 0x8E49FFFE, 0x8E49FFFF, 0x9133FFFE, 0x9133FFFF, 0x916CFFFE, 0x916CFFFF,
+    0x9659FFFE, 0x9659FFFF, 0x9885FFFE, 0x9885FFFF, 0x995AFFFE, 0x995AFFFF, 0xA08EFFFE, 0xA08EFFFF,
+    0xA777FFFE, 0xA777FFFF, 0xABBFFFFE, 0xABBFFFFF, 0xAECFFFFE, 0xAECFFFFF, 0xB15DFFFE, 0xB15DFFFF,
+    0xB17DFFFE, 0xB17DFFFF, 0xB257FFFE, 0xB257FFFF, 0xB28CFFFE, 0xB28CFFFF, 0xC053FFFE, 0xC053FFFF,
+    0xD1CBFFFE, 0xD1CBFFFF, 0xD7C3FFFE, 0xD7C3FFFF, 0xD9CFFFFE, 0xD9CFFFFF,
+  ], from = "cell-2002-11-24" },
+  { landblocks = [
+    0x5552, 0x5559,
+  ], from = "cell-2003-04-10" },
+  { landblocks = [
+    0x4993,
+  ], from = "cell-2003-06-11" },
+  { landblocks = [
+    0x5546, 0x5551, 0x5662, 0x5664, 0x5665, 0x5667, 0x566B, 0x566F, 0x5674, 0x5675,
+  ], from = "cell-2003-08-15" },
+  { landblocks = [
+    0x5543, 0x5544, 0x5545, 0x5547, 0x5548, 0x5549, 0x554A, 0x554B, 0x554C, 0x554D,
+    0x554E, 0x554F, 0x5550, 0x5553, 0x5554, 0x5555, 0x5556, 0x5557, 0x5558, 0x555A,
+    0x555B, 0x5663, 0x5666, 0x5668, 0x5669, 0x566A, 0x566C, 0x566D, 0x566E, 0x5670,
+    0x5671, 0x5672, 0x5673, 0x5676, 0x5677, 0x5678, 0x5679, 0x567A,
+  ], from = "cell-2004-02-16" },
+  { landblocks = [
+    0x565A,
+  ], from = "cell-2004-02-16" },
 ]

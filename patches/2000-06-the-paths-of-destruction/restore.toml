@@ -3,13 +3,30 @@
 # regenerate it, never edit by hand.
 #
 # Portal: no capture of 2000-06's own; the month before's, with what 2000-07's adds.
+# Portal: the crystal's motions from August 2000.
+# Portal: the Return to Frore icon from October 2000.
+# The spells this month's rows name come from the next table.
+# Portal: the skill table, as Magic Defense divides by 7 from May 2000.
 # Cell: no capture of 2000-06's own; the month before's, with what 2000-07's adds.
+# Rooms this month's buildings open onto, which its own captures lack.
+# Buildings and dungeons this month's rows stand in, from the first capture that has them.
+# Land this month had by the wiki's pages, from the first capture that shows it.
 
 [portal]
 base = 2112
 steps = [
   { whole = "portal-2000-02-29", removes = true },
   { adds = "portal-2000-07-26" },
+  { records = [
+    0x09000097, 0x030007C0, 0x030007C1, 0x09000098, 0x09000099, 0x030007C2, 0x030007C3, 0x030007C4,
+    0x030007C5,
+  ], from = "portal-2000-08-22" },
+  { records = [0x06001DFA], from = "portal-2000-10-08" },
+  { take_spells = [
+    1782, 1783, 1784, 1785, 1786, 1787, 1788, 1789, 1839, 1840, 1841, 1842, 1843, 1844, 1845, 1877,
+    1991,
+  ], from = "portal-2000-07-26" },
+  { records = [0x0E000004], from = "portal-2000-07-26" },
 ]
 
 [cell]
@@ -17,4 +34,20 @@ base = 1593
 steps = [
   { whole = "cell-2000-02-29", removes = true },
   { adds = "cell-2000-07-26" },
+  { landblocks = [
+    0x0101, 0x0102, 0x0103, 0x0104, 0x0106, 0x0107, 0x0108, 0x0113, 0x0114, 0x02EE,
+    0x02F6, 0x02F7, 0x02F8, 0x02FB, 0x02FD,
+  ], from = "cell-2000-08-22" },
+  { landblocks = [
+    0x0116, 0x018A, 0x1134, 0x1135, 0xAB6B, 0xAD7D, 0xDB74, 0xE53D,
+  ], from = "cell-2000-07-26" },
+  { landblocks = [
+    0x010A, 0x010B, 0x010C, 0x02F4, 0x02F5, 0x8B6E, 0x994F, 0xB099, 0xC79C, 0xD488,
+  ], from = "cell-2000-08-22" },
+  { landblocks = [
+    0x02F0, 0x02F2,
+  ], from = "cell-2000-08-22" },
+  { landblocks = [
+    0xD777,
+  ], from = "cell-2000-07-26" },
 ]

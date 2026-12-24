@@ -1,0 +1,56 @@
+[[weenie]]
+class = 41728
+class_name = "ace41728-swordstampedsilveraningot"
+type = "CraftTool"
+last_modified = "2022-08-22 03:09:27"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/Gears_of_Change)" }
+
+[weenie.int]
+ItemType = 128
+EncumbranceVal = 10
+MaxStackSize = 1
+StackSize = 1
+StackUnitEncumbrance = 10
+StackUnitValue = 1
+ItemUseable = 8
+Value = 1
+Bonded = -1
+PhysicsState = 1044
+TargetType = 16
+Attuned = 0
+
+[weenie.bool]
+Inscribable = true
+NpcInteractsSilently = true
+
+[weenie.string]
+Name = "Sword Stamped Silveran Ingot"
+LongDesc = "A Silveran ingot that summons a Silveran Sword when used."
+
+[weenie.did]
+Setup = 0x020006FF
+SoundTable = 0x20000014
+PaletteBase = 0x04000BF8
+Icon = 0x060067E9
+PhysicsEffectTable = 0x3400002B
+IconOverlay = 0x060028F7
+IconUnderlay = 0x060065FC
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+destination_type = 0
+weenie_class_id = 33053
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "DeleteSelf"
+order = 1
+extent = 1.0

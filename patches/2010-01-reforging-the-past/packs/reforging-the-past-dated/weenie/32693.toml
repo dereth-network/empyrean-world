@@ -1,0 +1,308 @@
+[[weenie]]
+class = 32693
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: the experience of this patch, as its page tells. https://wiki.dereth.network/wiki/Whispering_Blade_Infiltration" }
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 70989
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 2
+extent = 1.0
+message = "WhisperingBladeInfiltrationStarted@refuse"
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.085
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000051
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.1
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000052
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.15
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000053
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.15
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000054
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 2
+extent = 1.0
+message = "RedBullComplete"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "RedBullComplete"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "WhisperingBladeInfiltrationWait"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "WhisperingBladeInfiltrationWait"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "Yes, you brought us Commander Jin Zo's notes recently. Have you forgotten already? The crown has no further need of your services yet."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "WhisperingBladeInfiltrationStarted@use"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "AccessSilyunChapterhouse"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "AccessSilyunChapterhouse"
+
+[[weenie.emote.action]]
+type = "InqOwnsItems"
+extent = 1.0
+message = "CommanderJinZoNotes"
+destination_type = 0
+weenie_class_id = 70989
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "WhisperingBladeInfiltrationStarted@refuse"
+
+[[weenie.emote.action]]
+type = "TakeItems"
+extent = 1.0
+destination_type = 0
+weenie_class_id = 70989
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "Splendid work. But you were attacked as you entered the Chapterhouse? Ah, I see, these notes explain much... A fine job, then, of battling through an operation gone wrong. Yes, I do believe you possess the skills and loyalty required to join us..."
+
+[[weenie.emote.action]]
+type = "AwardNoShareXP"
+order = 2
+extent = 1.0
+amount_64 = 25000000
+hero_xp_64 = 0
+
+[[weenie.emote.action]]
+type = "Give"
+order = 3
+delay = 1.0
+extent = 1.0
+destination_type = 0
+weenie_class_id = 32687
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 4
+extent = 1.0
+message = "WhisperingBladeInfiltrationWait"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 5
+extent = 1.0
+message = "WhisperingBladeInfiltrationStarted"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 6
+extent = 1.0
+message = "AccessSilyunChapterhouse"
+
+[[weenie.emote.action]]
+type = "SetQuestCompletions"
+order = 7
+extent = 1.0
+message = "WhisperingBladeInfiltrationComplete"
+amount = 1
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "WhisperingBladeInfiltrationWait"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "WhisperingBladeInfiltrationStarted@use"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "WhisperingBladeInfiltrationStarted@use"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+extent = 1.0
+message = "WhisperingBladeInfiltrationStarted"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "Aha! You helped us in the delicate matter of the bull, did you? His Majesty has need of your services again. We seek to infiltrate an organization known as the Whispering Blade, which seems to be some gathering of assassins and spies cobbled together by the desperate followers of the Bloodless Queen."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "Bring this note to a Gharu'ndim named Hashina, in the rebel town of Silyun... It is a forgery that should gain you entrance to their base of operations..."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+delay = 1.0
+extent = 1.0
+message = "I want you to enter their secret lair and, by whatever means necessary, obtain their commander's notes."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 4
+delay = 1.0
+extent = 1.0
+destination_type = 0
+weenie_class_id = 70971
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "RedBullComplete"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "If you seek to gain the King's favor, I suggest you speak with the Grand Knight of Sanamar. Once he has deemed you worthy, you may seek me out again."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "WhisperingBladeInfiltrationStarted@refuse"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "Yes, you brought us Commander Jin Zo's notes recently. Have you forgotten already? The crown has no further need of your services yet."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "AccessSilyunChapterhouse"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "What are you waiting for? Go to Silyun and make contact with Hashina."
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "CommanderJinZoNotes"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "I see you have Commander Jin Zo's notes. Please hand them over."
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "CommanderJinZoNotes"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "So you've made contact with Hashina and been granted access to the Silyun Chapterhouse. I believe your orders were to proceed into the Whispering Blade compound and get the commander's notes. Is there some reason you are dawdling?"

@@ -1,0 +1,76 @@
+[[weenie]]
+class = 199
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: changed in place; its own page says it changed at this patch and its page gives this number from this patch" }
+
+[weenie.attribute]
+Endurance = { init_level = 250 }
+
+[weenie.body_part]
+Abdomen = { d_type = 4, base_armor = 200, armor_vs_slash = 360, armor_vs_pierce = 160, armor_vs_bludgeon = 160, armor_vs_cold = 140, armor_vs_fire = 20000, armor_vs_acid = 150, armor_vs_electric = 160, bh = 3, mlf = 0.17, mrf = 0.17, mlb = 0.17, mrb = 0.17 }
+Chest = { d_type = 4, base_armor = 200, armor_vs_slash = 360, armor_vs_pierce = 160, armor_vs_bludgeon = 160, armor_vs_cold = 140, armor_vs_fire = 20000, armor_vs_acid = 150, armor_vs_electric = 160, bh = 2, hlf = 0.44, mlf = 0.17, hrf = 0.44, mrf = 0.17, hlb = 0.44, mlb = 0.17, hrb = 0.44, mrb = 0.17 }
+Foot = { d_type = 4, d_val = 75, d_var = 0.75, base_armor = 200, armor_vs_slash = 360, armor_vs_pierce = 160, armor_vs_bludgeon = 160, armor_vs_cold = 140, armor_vs_fire = 20000, armor_vs_acid = 150, armor_vs_electric = 160, bh = 3, llf = 0.22, lrf = 0.22, llb = 0.22, lrb = 0.22 }
+Hand = { d_type = 4, d_val = 75, d_var = 0.75, base_armor = 200, armor_vs_slash = 360, armor_vs_pierce = 160, armor_vs_bludgeon = 160, armor_vs_cold = 140, armor_vs_fire = 20000, armor_vs_acid = 150, armor_vs_electric = 160, bh = 2, mlf = 0.2, mrf = 0.2, mlb = 0.2, mrb = 0.2 }
+Head = { d_type = 4, base_armor = 200, armor_vs_slash = 360, armor_vs_pierce = 160, armor_vs_bludgeon = 160, armor_vs_cold = 140, armor_vs_fire = 20000, armor_vs_acid = 150, armor_vs_electric = 160, bh = 1, hlf = 0.33, hrf = 0.33, hlb = 0.33, hrb = 0.33 }
+LowerArm = { d_type = 4, base_armor = 200, armor_vs_slash = 360, armor_vs_pierce = 160, armor_vs_bludgeon = 160, armor_vs_cold = 140, armor_vs_fire = 20000, armor_vs_acid = 150, armor_vs_electric = 160, bh = 2, mlf = 0.3, mrf = 0.3, mlb = 0.3, mrb = 0.3 }
+LowerLeg = { d_type = 4, base_armor = 200, armor_vs_slash = 360, armor_vs_pierce = 160, armor_vs_bludgeon = 160, armor_vs_cold = 140, armor_vs_fire = 20000, armor_vs_acid = 150, armor_vs_electric = 160, bh = 3, llf = 0.6, lrf = 0.6, llb = 0.6, lrb = 0.6 }
+UpperArm = { d_type = 4, base_armor = 200, armor_vs_slash = 360, armor_vs_pierce = 160, armor_vs_bludgeon = 160, armor_vs_cold = 140, armor_vs_fire = 20000, armor_vs_acid = 150, armor_vs_electric = 160, bh = 1, hlf = 0.23, mlf = 0.03, hrf = 0.23, mrf = 0.03, hlb = 0.23, mlb = 0.03, hrb = 0.23, mrb = 0.03 }
+UpperLeg = { d_type = 4, base_armor = 200, armor_vs_slash = 360, armor_vs_pierce = 160, armor_vs_bludgeon = 160, armor_vs_cold = 140, armor_vs_fire = 20000, armor_vs_acid = 150, armor_vs_electric = 160, bh = 3, mlf = 0.13, llf = 0.18, mrf = 0.13, lrf = 0.18, mlb = 0.13, llb = 0.18, mrb = 0.13, lrb = 0.18 }
+
+[weenie.bool]
+Attackable = true
+GravityStatus = true
+
+[weenie.did]
+DeathTreasureType = 0x000001C4
+
+[weenie.float]
+ArmorModVsBludgeon = 0.8
+ArmorModVsElectric = 0.8
+ArmorModVsPierce = 0.8
+ArmorModVsSlash = 1.8
+
+[weenie.int]
+Level = 100
+XpOverride = 80000
+
+[weenie.vital]
+MaxHealth = { init_level = 330, current_level = 455 }
+MaxMana = { init_level = 275, current_level = 425 }
+MaxStamina = { init_level = 220, current_level = 470 }
+
+[[weenie.emote]]
+category = "Death"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "LocalSignal"
+extent = 1.0
+message = "StoneFistsCrittersKilled"
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.075
+style = 0x8000003C
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000051
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 1.0
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 1
+extent = 1.0
+motion = 0x41000014

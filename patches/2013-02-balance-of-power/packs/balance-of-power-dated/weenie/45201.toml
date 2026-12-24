@@ -1,0 +1,254 @@
+[[weenie]]
+class = 45201
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "set again as what its lists name comes" }
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.042
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Say"
+extent = 20.0
+message = "Our traitorous magelord stirs with corruption."
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqOwnsItems"
+order = 1
+extent = 1.0
+message = "OwnsItem-45200"
+destination_type = 0
+weenie_class_id = 45200
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "PickedUpTokenOublietteBoss_0112@1-1"
+
+[[weenie.emote.action]]
+type = "AwardNoShareXP"
+extent = 1.0
+amount_64 = 1700000000
+hero_xp_64 = 0
+
+[[weenie.emote.action]]
+type = "AwardLuminance"
+order = 1
+extent = 1.0
+amount_64 = 40000
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 2
+extent = 1.0
+message = "Reward"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "PickedUpTokenOublietteBoss_0112"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You have proven yourself a great champion with the destruction of the traitor Hovoros. I salute you."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+extent = 1.0
+message = "You must wait %tqt before repeating this task."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "PickedUpTokenOublietteBoss_0112@1-1"
+
+[[weenie.emote.action]]
+type = "AwardNoShareXP"
+extent = 1.0
+amount_64 = 1100000000
+hero_xp_64 = 0
+
+[[weenie.emote.action]]
+type = "AwardLuminance"
+order = 1
+extent = 1.0
+amount_64 = 30000
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 2
+extent = 1.0
+message = "Reward"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "PickedUpTokenOublietteBoss_0112"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Though many ghosts and undead trapped in Castle Mhoire have been purified and freed, the corruption laid on this place by Rytheran seeks to more firmly root itself in our midst."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "In ancient days the House was betrayed by one of our strongest Archmages, Hovoros, who succumbed to Rytheran's temptation of power. Although the corruption that empowered him prevented him from truly being slain, he was thrown into the deepest chambers of the Oubliette of House Mhoire."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "Now the corruption manifests within him, taking the form of a spectral page of magical text. He is using the corruption of this page to torment and tempt spirits here. I ask that you travel into the Oubliette, destroy Hovoros, and bring me one of these pages so I might purify it."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+extent = 1.0
+message = "Search for the entrance to the Oubliette behind the throne room and down into the lowest catacombs under the castle."
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 4
+extent = 1.0
+message = "StartedOublietteBoss_0112"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "LegendaryQuestsA@4"
+
+[[weenie.emote.action]]
+type = "SetQuestBitsOn"
+extent = 1.0
+message = "LegendaryQuestsA"
+amount = 1024
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 1
+extent = 1.0
+message = "LegendaryQuestCounter_0913"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "OwnsItem-45200"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "I sense the corruption of the spectral page upon you. This must mean you have destroyed the traitor and have taken his corrupt power from him!"
+
+[[weenie.emote.action]]
+type = "TakeItems"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 45200
+stack_size = -1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "With the purification of this page and its terrible magic the onslaught of corruption will be slowed to a trickle. We could not approach the Oubliette for fear of madness, but the plans of the traitorous Hovoros have been foiled thanks to your heroic efforts! Let me reward you."
+
+[[weenie.emote.action]]
+type = "AddCharacterTitle"
+order = 3
+extent = 1.0
+amount = 751
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 4
+extent = 1.0
+message = "You have been awarded the title Master of the Mhoire Oubliette!"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+order = 5
+extent = 1.0
+message = "PickedUpTokenOublietteBoss_0112@1-1"
+min = 1
+max = 1
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "OwnsItem-45200"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "PickedUpTokenOublietteBoss_0112"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "Reward"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+extent = 1.0
+message = "StartedOublietteBoss_0112"
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 35383
+stack_size = 4
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Give"
+order = 2
+extent = 1.0
+destination_type = 0
+weenie_class_id = 48750
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Give"
+order = 3
+extent = 1.0
+destination_type = 0
+weenie_class_id = 20630
+stack_size = 9
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "InqQuestBitsOn"
+order = 4
+extent = 1.0
+message = "LegendaryQuestsA@4"
+amount = 1024

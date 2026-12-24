@@ -1,0 +1,123 @@
+[[weenie]]
+class = 44473
+class_name = "ace44473-guardianspirit"
+type = "Creature"
+last_modified = "2023-05-15 03:25:02"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page, later than its class id (2011-07-shifting-shadows) (https://wiki.dereth.network/wiki/Wayward_Prince)" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 62
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+Level = 800
+PhysicsState = 6292504
+RadarBlipColor = 8
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+
+[weenie.bool]
+Stuck = true
+Attackable = false
+
+[weenie.float]
+HeartbeatInterval = 5.0
+HeartbeatTimestamp = 0.0
+HealthRate = 1.0
+StaminaRate = 5.0
+ManaRate = 1.0
+ArmorModVsSlash = 1.0
+ArmorModVsPierce = 1.0
+ArmorModVsBludgeon = 1.0
+ArmorModVsCold = 1.0
+ArmorModVsFire = 1.0
+ArmorModVsAcid = 1.0
+ArmorModVsElectric = 1.0
+VisualAwarenessRange = 10.0
+GeneratorRadius = 10.0
+UseRadius = 3.0
+ResistSlash = 1.0
+ResistPierce = 1.0
+ResistBludgeon = 1.0
+ResistFire = 1.0
+ResistCold = 1.0
+ResistAcid = 1.0
+ResistElectric = 1.0
+ResistHealthBoost = 1.0
+ResistStaminaDrain = 1.0
+ResistStaminaBoost = 1.0
+ResistManaDrain = 1.0
+ResistManaBoost = 1.0
+ObviousRadarRange = 10.0
+ResistHealthDrain = 1.0
+EmotePriority = 1.0
+
+[weenie.string]
+Name = "Guardian Spirit"
+Template = "Guardian of the Deru"
+
+[weenie.did]
+Setup = 0x020009BB
+MotionTable = 0x0900008F
+SoundTable = 0x20000056
+Icon = 0x06001B42
+
+[weenie.attribute]
+Strength = { init_level = 800 }
+Endurance = { init_level = 1000 }
+Quickness = { init_level = 800 }
+Coordination = { init_level = 800 }
+Focus = { init_level = 1000 }
+Self = { init_level = 1000 }
+
+[weenie.vital]
+MaxHealth = { init_level = 99855, current_level = 100000 }
+MaxStamina = { init_level = 99710, current_level = 100000 }
+MaxMana = { init_level = 99820, current_level = 100000 }
+
+[weenie.skill]
+MeleeDefense = { sac = 2, init_level = 1 }
+MissileDefense = { sac = 2, init_level = 1 }
+UnarmedCombat = { sac = 2, init_level = 1 }
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 1
+extent = 1.0
+message = "SealBookGuardianTalk"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 2
+extent = 1.0
+message = "The Guardian Spirit looks you over carefully for a moment, and then you hear a voice echo in your mind, \"I see you, %s. I see why you have come.\""
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 3
+delay = 0.5
+extent = 1.0
+message = "A voice in your mind says, \"You have brought great evil here, %s. I would turn you away, but I can also see the need that brought you here.\""
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 4
+delay = 0.5
+extent = 1.0
+message = "A voice in your mind says, \"But, to bear such as you carry in front of the Avatar, you must be tested, and you must gain wisdom. Enter the portal here, and proceed on your trial. Those here will try to stop you. Have no fear, you can cause them no permanent harm.\""
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 5
+delay = 0.5
+extent = 1.0
+message = "A voice in your mind says, \"You will also see five visions, so you will gain greater understanding of the peril that brought you here this day. Good luck, and may the Blessings of the Deru go with you.\""

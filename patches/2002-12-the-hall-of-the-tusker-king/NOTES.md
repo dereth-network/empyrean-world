@@ -9,3 +9,9 @@ The patch notes themselves are the original game's text, so they are linked here
 - [The wiki's page for The Hall of the Tusker King](https://wiki.dereth.network/wiki/The_Hall_of_the_Tusker_King)
 - [Announcements](https://wiki.dereth.network/wiki/Announcements_-_2002/12_-_The_Hall_of_the_Tusker_King)
 - [Release notes](https://wiki.dereth.network/wiki/Announcements_-_2002/12_-_The_Hall_of_the_Tusker_King#Release_Notes)
+
+## Holtburg Dungeon
+
+[Its page](https://wiki.dereth.network/wiki/Holtburg_Dungeon) says the drudges, skeletons and lich that stood there were changed this month, not for what.
+August 2003's release notes name what came then. So the skeletons leave now and the undead, shreth and golem that those
+notes don't name come; the drudges of before stay until August 2003.

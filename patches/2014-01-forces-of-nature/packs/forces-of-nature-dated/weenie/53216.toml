@@ -1,0 +1,44 @@
+[[weenie]]
+class = 53216
+class_name = "ace53216-scatterednotes"
+type = "Creature"
+last_modified = "2021-11-01 00:00:00"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: by its own page (https://wiki.dereth.network/wiki/Access_to_the_Viridian_Rise)" }
+
+[weenie.int]
+ItemType = 16
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+PhysicsState = 6294556
+RadarBlipColor = 8
+
+[weenie.bool]
+Stuck = true
+Attackable = false
+AiImmobile = true
+DontTurnOrMoveWhenGiving = true
+NpcLooksLikeObject = true
+
+[weenie.float]
+UseRadius = 3.0
+
+[weenie.string]
+Name = "Scattered Notes"
+LongDesc = "Scattered notes that appear to have magical writing scrawled upon them."
+
+[weenie.did]
+Setup = 0x02000155
+MotionTable = 0x090000CB
+SoundTable = 0x2000008C
+Icon = 0x06006920
+PhysicsEffectTable = 0x3400002A
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You find pages with indecipherable magical notes and symbols. You recognize two things among the magical glyphs, however. The first is the mark of Asheron. The second is a phrase or name written on the pages: Viridian Rise."

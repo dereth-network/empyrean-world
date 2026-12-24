@@ -1,0 +1,47 @@
+[[weenie]]
+class = 227
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: changed in place; its own page says it changed at this patch and its page gives this number from this patch" }
+
+[weenie.bool]
+Attackable = true
+GravityStatus = true
+
+[weenie.did]
+ClothingBase = 0x1000061E
+DeathTreasureType = 0x000001C0
+PaletteBase = 0x04001E51
+Setup = 0x02001410
+
+[weenie.float]
+Shade = 0.571
+
+[weenie.int]
+Level = 80
+PaletteTemplate = 17
+XpOverride = 30000
+
+[[weenie.create_list]]
+destination_type = 9
+shade = 0.97
+
+[[weenie.create_list]]
+destination_type = 9
+shade = 0.99
+
+[[weenie.emote]]
+category = "Death"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "LocalSignal"
+extent = 1.0
+message = "ColoCritterKilled"
+
+[[weenie.emote]]
+category = "Generation"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "LocalSignal"
+extent = 1.0
+message = "ColoCritterSpawned"

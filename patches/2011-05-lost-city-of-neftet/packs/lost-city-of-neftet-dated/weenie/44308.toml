@@ -1,0 +1,119 @@
+[[weenie]]
+class = 44308
+class_name = "ace44308-ancientportal"
+type = "Creature"
+last_modified = "2022-07-02 15:33:11"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/Lost_City_of_Neftet)" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 63
+PaletteTemplate = 76
+ItemsCapacity = -1
+ContainersCapacity = -1
+Mass = 120
+ItemUseable = 32
+Level = 171
+ArmorType = 0
+PhysicsState = 6294556
+RadarBlipColor = 4
+ShowableOnRadar = 4
+
+[weenie.bool]
+Stuck = true
+IgnoreCollisions = true
+ReportCollisions = true
+Ethereal = true
+GravityStatus = true
+LightsStatus = true
+Attackable = false
+ReportCollisionsAsEnvironment = true
+AllowEdgeSlide = true
+AiImmobile = true
+DontTurnOrMoveWhenGiving = true
+NpcLooksLikeObject = true
+
+[weenie.float]
+DefaultScale = 1.0
+UseRadius = 3.0
+
+[weenie.string]
+Name = "Ancient Portal"
+LongDesc = "An ancient portal created by the A'nekshay."
+
+[weenie.did]
+Setup = 0x020001B3
+MotionTable = 0x09000003
+SoundTable = 0x2000008C
+Icon = 0x0600106B
+PhysicsEffectTable = 0x3400002A
+
+[weenie.vital]
+MaxHealth = { init_level = 200, current_level = 370 }
+MaxStamina = { init_level = 151, current_level = 491 }
+MaxMana = { init_level = 201, current_level = 486 }
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+extent = 1.0
+message = "Level_180-999"
+min = 180
+max = 999
+stat = 25
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "SandMiniOne_CanEnter_0511"
+
+[[weenie.emote.action]]
+type = "TeleportTarget"
+extent = 1.0
+obj_cell_id = 0x57540261
+origin_x = 80.0
+origin_y = -130.0
+origin_z = 0.0049
+angles_w = 1.0
+angles_x = 0.0
+angles_y = 0.0
+angles_z = 0.0
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+extent = 1.0
+message = "You use the writings of the ancient tablet to open this portal."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "SandMiniOne_CanEnter_0511"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You cannot open this portal."
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "Level_180-999"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "SandMiniOne_CanEnter_0511"
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "Level_180-999"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You are not strong enough to enter this portal."

@@ -1,0 +1,125 @@
+[[weenie]]
+class = 51832
+class_name = "ace51832-acidictendril"
+type = "Creature"
+last_modified = "2022-12-04 19:04:52"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/Emotions_Unbound)" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 36
+PaletteTemplate = 7
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 1
+Level = 200
+ArmorType = 0
+TargetingTactic = 13
+PhysicsState = 1032
+AiAllowedCombatStyle = 524288
+ShowableOnRadar = 2
+XpOverride = 0
+
+[weenie.bool]
+Stuck = true
+AiUsesMana = false
+IgnoreCollisions = false
+ReportCollisions = true
+Ethereal = false
+NeverFailCasting = true
+AiImmobile = true
+
+[weenie.float]
+HeartbeatInterval = 5.0
+HeartbeatTimestamp = 0.0
+HealthRate = 0.4
+StaminaRate = 0.5
+ManaRate = 2.0
+Shade = 0.5
+ArmorModVsSlash = 1.0
+ArmorModVsPierce = 1.0
+ArmorModVsBludgeon = 1.0
+ArmorModVsCold = 1.0
+ArmorModVsFire = 1.0
+ArmorModVsAcid = 1.0
+ArmorModVsElectric = 0.8
+VisualAwarenessRange = 15.0
+PowerupTime = 0.8
+ChargeSpeed = 1.0
+DefaultScale = 1.2
+ResistSlash = 0.5
+ResistPierce = 0.5
+ResistBludgeon = 0.5
+ResistFire = 0.5
+ResistCold = 0.5
+ResistAcid = 0.5
+ResistElectric = 0.7
+ResistHealthBoost = 1.0
+ResistStaminaDrain = 1.0
+ResistStaminaBoost = 1.0
+ResistManaDrain = 1.0
+ResistManaBoost = 1.0
+Translucency = 0.6
+AiUseMagicDelay = 3.0
+ObviousRadarRange = 10.0
+AiAcquireHealth = 2.0
+ResistHealthDrain = 1.0
+ArmorModVsNether = 1.0
+ResistNether = 1.0
+
+[weenie.string]
+Name = "Acidic Tendril"
+
+[weenie.did]
+Setup = 0x02001059
+MotionTable = 0x0900007B
+SoundTable = 0x20000067
+CombatTable = 0x30000024
+ClothingBase = 0x10000277
+Icon = 0x06001ED2
+PhysicsEffectTable = 0x34000064
+
+[weenie.attribute]
+Strength = { init_level = 340 }
+Endurance = { init_level = 360 }
+Quickness = { init_level = 340 }
+Coordination = { init_level = 360 }
+Focus = { init_level = 360 }
+Self = { init_level = 400 }
+
+[weenie.vital]
+MaxHealth = { init_level = 1810, current_level = 1810 }
+MaxStamina = { init_level = 1260, current_level = 1260 }
+MaxMana = { init_level = 1350, current_level = 1350 }
+
+[weenie.skill]
+MeleeDefense = { sac = 2, init_level = 380 }
+MissileDefense = { sac = 2, init_level = 430 }
+MagicDefense = { sac = 2, init_level = 270 }
+ManaConversion = { sac = 2, init_level = 350 }
+CreatureEnchantment = { sac = 2, init_level = 400 }
+LifeMagic = { sac = 2, init_level = 400 }
+WarMagic = { sac = 2, init_level = 400 }
+TwoHandedCombat = { sac = 2, init_level = 500 }
+VoidMagic = { sac = 2, init_level = 400 }
+HeavyWeapons = { sac = 2, init_level = 500 }
+LightWeapons = { sac = 2, init_level = 500 }
+FinesseWeapons = { sac = 2, init_level = 500 }
+MissileWeapons = { sac = 2, init_level = 430 }
+
+[weenie.body_part]
+Head = { d_type = 16, d_val = 140, d_var = 0.75, base_armor = 310, armor_vs_slash = 310, armor_vs_pierce = 310, armor_vs_bludgeon = 310, armor_vs_cold = 310, armor_vs_fire = 310, armor_vs_acid = 310, armor_vs_electric = 248, armor_vs_nether = 310, bh = 1, hlf = 0.2, mlf = 0.2, llf = 0.2, hrf = 0.2, mrf = 0.2, lrf = 0.2, hlb = 0.2, mlb = 0.2, llb = 0.2, hrb = 0.2, mrb = 0.2, lrb = 0.2 }
+Tentacle = { d_type = 4, d_val = 140, base_armor = 320, armor_vs_slash = 320, armor_vs_pierce = 320, armor_vs_bludgeon = 320, armor_vs_cold = 320, armor_vs_fire = 320, armor_vs_acid = 320, armor_vs_electric = 256, armor_vs_nether = 320, bh = 2, hlf = 0.2, mlf = 0.2, llf = 0.2, hrf = 0.2, mrf = 0.2, lrf = 0.2, hlb = 0.2, mlb = 0.2, llb = 0.2, hrb = 0.2, mrb = 0.2, lrb = 0.2 }
+UpperTentacle = { d_type = 4, d_val = 140, base_armor = 320, armor_vs_slash = 320, armor_vs_pierce = 320, armor_vs_bludgeon = 320, armor_vs_cold = 320, armor_vs_fire = 320, armor_vs_acid = 320, armor_vs_electric = 256, armor_vs_nether = 320, bh = 2, hlf = 0.4, mlf = 0.4, llf = 0.4, hrf = 0.4, mrf = 0.4, lrf = 0.4, hlb = 0.4, mlb = 0.4, llb = 0.4, hrb = 0.4, mrb = 0.4, lrb = 0.4 }
+LowerTentacle = { d_type = 4, d_val = 140, d_var = 0.75, base_armor = 320, armor_vs_slash = 320, armor_vs_pierce = 320, armor_vs_bludgeon = 320, armor_vs_cold = 320, armor_vs_fire = 320, armor_vs_acid = 320, armor_vs_electric = 256, armor_vs_nether = 320, bh = 3, hlf = 0.2, mlf = 0.2, llf = 0.2, hrf = 0.2, mrf = 0.2, lrf = 0.2, hlb = 0.2, mlb = 0.2, llb = 0.2, hrb = 0.2, mrb = 0.2, lrb = 0.2 }
+
+[weenie.spell_book]
+2159 = 2.056
+4432 = 2.05
+4473 = 2.053
+4489 = 2.059
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 51833
+stack_size = 10
