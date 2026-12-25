@@ -1,6 +1,6 @@
 [[weenie]]
 class = 22081
-prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: he takes the seal and the crystal until Roderick takes his place; his words are unknown: https://wiki.dereth.network/wiki/Collegium_Occultus_Ring" }
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: he takes the seal and the crystal until Roderick takes his place; his words are unknown: https://wiki.dereth.network/wiki/Collegium_Occultus_Ring; his words by the quest page (https://wiki.dereth.network/wiki/Collegium_Occultus_Ring_Quest)" }
 
 [[weenie.emote]]
 category = "Refuse"
@@ -720,8 +720,20 @@ type = "TurnToTarget"
 extent = 1.0
 
 [[weenie.emote.action]]
-type = "StampQuest"
+type = "Tell"
 order = 1
+extent = 1.0
+message = "Zounds! This broken seal can only mean that there are intruders in... Welll, never mind. You must go back to the Golem Balior in Knorr and help it with whatever it asks you to do."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "No doubt it will be a secret and sensitive task. Be discreet. I won't mention this to you again, until you return with some sign from Balior that you have helped."
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 3
 extent = 1.0
 message = "brokenoccultussealgiven"
 
@@ -735,38 +747,50 @@ type = "TurnToTarget"
 extent = 1.0
 
 [[weenie.emote.action]]
-type = "StampQuest"
+type = "Tell"
 order = 1
+extent = 1.0
+message = "Oh ho! So Balior is passing the hot potato to me! That fussy old Golem was always a little too eager to remind people of their duties. Well, it is technically correct. If the Collegium Occultus has been compromised, a Golem cannot be relied upon to protect this thing."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "I suppose I must hang on to it and keep it out of that blue-skinned devil's clutches until, uh... Well, for a while. Thanks, youngster."
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 3
 extent = 1.0
 message = "occultusringtimer"
 
 [[weenie.emote.action]]
 type = "EraseQuest"
-order = 2
+order = 4
 extent = 1.0
 message = "voidcrystalfinished"
 
 [[weenie.emote.action]]
 type = "EraseQuest"
-order = 3
+order = 5
 extent = 1.0
 message = "brokenoccultussealgiven"
 
 [[weenie.emote.action]]
 type = "EraseQuest"
-order = 4
+order = 6
 extent = 1.0
 message = "brokenoccultusseal"
 
 [[weenie.emote.action]]
 type = "EraseQuest"
-order = 5
+order = 7
 extent = 1.0
 message = "voidcrystalflag"
 
 [[weenie.emote.action]]
 type = "Give"
-order = 6
+order = 8
 extent = 1.0
 destination_type = 0
 weenie_class_id = 32278
@@ -774,3 +798,9 @@ stack_size = 1
 palette = 0
 shade = 0.0
 try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 9
+extent = 1.0
+message = "I know, I ought to reward you for all your hard work, and lugging this thing back to me... What's this I have in my pocket? There you go. Enjoy. Where did I get such a thing, you ask? Ask me no questions and I'll tell you no lies."
