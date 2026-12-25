@@ -4,7 +4,7 @@
 
 - End of retail: trophies and many quests give the higher experience retail paid from January 2011.
 - End of retail: shadow armor altered with an elemental stone has 20 more armor.
-- End of retail: Mad Cow and Sephal Niffis have their last levels, and three armor pieces cover less.
+- End of retail: twelve creatures have their last levels and experience, and three armor pieces cover less.
 - Launch: creatures stand in the right rooms in nine dungeons, and four empty places have theirs.
 
 ## 0.2.0 (2026-12-24)
