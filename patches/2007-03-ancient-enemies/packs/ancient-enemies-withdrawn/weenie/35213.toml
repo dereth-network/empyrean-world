@@ -1,0 +1,85 @@
+[[weenie]]
+class = 35213
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "his words at Candeth Keep (https://wiki.dereth.network/wiki/Missing_Persons_Investigation); inferred: all four of him stand at once for the month, each paid once; 3,289,118 is half a percent of level 180" }
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "Greetings, traveler. If you'll excuse me, I am in the middle of examining a crime scene here."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "This is at least a more conventional crime, even if we have no leads yet. Dojiro Sargi has been the grocer here in Candeth Keep for some time, but no one is aware of any enemies that he may have made. One night, Talira Dain's servant, Gilly, went out to pick up cheese for her mistress's late night snack, and discovered that Grocer Sargi was missing."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+delay = 1.0
+extent = 1.0
+message = "The local guard report that they might have seen the purple glow of someone portalling earlier that evening, but they assumed it was one of the many adventurers who often come here to reprovision."
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 29647
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "Aha! A clue!"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "Wait...this isn't a clue."
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 1003472
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "We're beginning to develop a collection of these, I must say. We'll take a look and see what it means."
+
+[[weenie.emote.action]]
+type = "UpdateQuest"
+order = 1
+extent = 1.0
+message = "MissingPersonsCandethKeep_0307"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "MissingPersonsCandethKeep_0307"
+
+[[weenie.emote.action]]
+type = "AwardLevelProportionalXP"
+extent = 1.0
+min_64 = 0
+max_64 = 3289118
+display = true
+percent = 0.005
