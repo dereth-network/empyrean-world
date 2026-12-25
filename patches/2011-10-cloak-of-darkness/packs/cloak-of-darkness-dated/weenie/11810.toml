@@ -1,6 +1,6 @@
 [[weenie]]
 class = 11810
-prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "inferred: changed in place; what its lists name comes" }
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "inferred: changed in place; what its lists name comes; what he does for the contract kept from May 2011" }
 
 [[weenie.emote]]
 category = "Give"
@@ -3204,30 +3204,6 @@ extent = 1.0
 message = "I must remain at my station, but if you happen to come across them, please let me know where they are. Any information you find will put my mind at ease."
 
 [[weenie.emote]]
-category = "QuestFailure"
-probability = 1.0
-quest = "50to11BrokerContractsA"
-
-[[weenie.emote.action]]
-type = "SetQuestBitsOn"
-extent = 1.0
-message = "50to11BrokerContractsA"
-amount = 4096
-
-[[weenie.emote.action]]
-type = "StampQuest"
-order = 1
-extent = 1.0
-message = "ContractQuestcounter_0511"
-
-[[weenie.emote.action]]
-type = "Goto"
-order = 2
-delay = 1.0
-extent = 1.0
-message = "DecrepitTowerReward"
-
-[[weenie.emote]]
 category = "GotoSet"
 probability = 0.25
 quest = "RewardCowlSand"
@@ -4015,8 +3991,47 @@ extent = 1.0
 message = "I thank you for this. We were right to suspect the Order of the Raven Hand were up to no good. Take this as a reward for your efforts."
 
 [[weenie.emote.action]]
-type = "Goto"
+type = "StampQuest"
 order = 8
-delay = 1.0
+extent = 1.0
+message = "DecrepitTowerComplete_0511"
+
+[[weenie.emote.action]]
+type = "InqQuestBitsOn"
+order = 9
+extent = 1.0
+message = "50to11BrokerContractsA"
+amount = 4096
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "50to11BrokerContractsA"
+
+[[weenie.emote.action]]
+type = "SetQuestBitsOn"
+extent = 1.0
+message = "50to11BrokerContractsA"
+amount = 4096
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 1
+extent = 1.0
+message = "ContractQuestcounter_0511"
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 2
+extent = 1.0
+message = "DecrepitTowerReward"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "50to11BrokerContractsA"
+
+[[weenie.emote.action]]
+type = "Goto"
 extent = 1.0
 message = "DecrepitTowerReward"
