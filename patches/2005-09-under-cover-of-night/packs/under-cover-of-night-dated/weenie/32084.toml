@@ -3,7 +3,7 @@ class = 32084
 class_name = "ace32084-enricodibellenesse"
 type = "Creature"
 last_modified = "2022-08-22 03:09:27"
-prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/Under_Cover_of_Night)" }
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/Under_Cover_of_Night); 500,000 experience for each letter until 2010 (https://wiki.dereth.network/wiki/Enrico%27s_Betrayal)" }
 
 [weenie.int]
 ItemType = 16
@@ -277,13 +277,11 @@ extent = 1.0
 message = "You have done me a service. I thank you for that. Here is your reward."
 
 [[weenie.emote.action]]
-type = "AwardLevelProportionalXP"
+type = "AwardNoShareXP"
 order = 3
 extent = 1.0
-min_64 = 1800000
-max_64 = 5000000
-display = false
-percent = 0.38
+amount_64 = 500000
+hero_xp_64 = 0
 
 [[weenie.emote.action]]
 type = "Give"

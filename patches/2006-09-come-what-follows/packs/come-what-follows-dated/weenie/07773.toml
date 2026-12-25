@@ -1,6 +1,6 @@
 [[weenie]]
 class = 7773
-prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: changed in place; its own page says it changed at this patch" }
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: changed in place; its own page says it changed at this patch; 2,078,355 experience for the finished jitte until 2011 (https://wiki.dereth.network/wiki/Mi_Krau-Li%27s_Jitte_Quest)" }
 
 [[weenie.emote]]
 category = "Refuse"
@@ -286,11 +286,13 @@ extent = 1.0
 message = "Yes, yes, the components you gathered for me will work perfectly here... This will only take a moment, since I already prepared everything else... I've got a lot of free time down here, you see."
 
 [[weenie.emote.action]]
-type = "AwardXP"
+type = "AwardLevelProportionalXP"
 order = 1
 extent = 1.0
-amount_64 = 15000000
-hero_xp_64 = 0
+min_64 = 0
+max_64 = 2078355
+display = false
+percent = 0.07
 
 [[weenie.emote.action]]
 type = "Give"
@@ -406,15 +408,6 @@ type = "StampQuest"
 order = 3
 extent = 1.0
 message = "RemasteredJitteStarted"
-
-[[weenie.emote.action]]
-type = "AwardLevelProportionalXP"
-order = 4
-extent = 1.0
-min_64 = 0
-max_64 = 2078355
-display = false
-percent = 0.07
 
 [[weenie.emote]]
 category = "TestSuccess"

@@ -3,7 +3,7 @@ class = 33805
 class_name = "ace33805-royalguard"
 type = "Creature"
 last_modified = "2022-08-22 03:09:27"
-prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/Shattering_the_Dark)" }
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/Shattering_the_Dark); 10,000 experience until 2011 (https://wiki.dereth.network/wiki/Small_Fledgling_Mukkir_Kill_Task)" }
 
 [weenie.int]
 ItemType = 16
@@ -117,13 +117,11 @@ extent = 1.0
 message = "Excellent! The Queen will be most pleased. With their numbers thinned, we should be able to keep the local infestation of Mukkir in check for a time. Here, you've earned this reward."
 
 [[weenie.emote.action]]
-type = "AwardLevelProportionalXP"
+type = "AwardXP"
 order = 1
 extent = 1.0
-min_64 = 0
-max_64 = 150000
-display = false
-percent = 1.33
+amount_64 = 10000
+hero_xp_64 = 0
 
 [[weenie.emote.action]]
 type = "AddCharacterTitle"
