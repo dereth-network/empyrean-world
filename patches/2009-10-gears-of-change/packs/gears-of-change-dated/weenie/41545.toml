@@ -3,7 +3,7 @@ class = 41545
 class_name = "ace41545-siryanov"
 type = "Creature"
 last_modified = "2024-07-15 02:34:18"
-prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: two Adventurer's Tokens and not ACE's key; inferred: until March 2014, no page says when that changed (https://wiki.dereth.network/wiki/Gear_Knight_Kill_Task)" }
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: one task of 25 until May 2013, two Adventurer's Tokens and not ACE's key; inferred: until March 2014, no page says when that changed (https://wiki.dereth.network/wiki/Gear_Knight_Kill_Task)" }
 
 [weenie.int]
 ItemType = 16
@@ -167,88 +167,12 @@ stat = 25
 [[weenie.emote]]
 category = "QuestSuccess"
 probability = 1.0
-quest = "GearknightInvasionSquireKillWait_0513"
-
-[[weenie.emote.action]]
-type = "Tell"
-extent = 1.0
-message = "Given the time it takes for these Squires to regroup, I'll have more work for you by this time tomorrow."
-
-[[weenie.emote.action]]
-type = "DirectBroadcast"
-order = 1
-delay = 0.5
-extent = 1.0
-message = "You may complete this quest again in %tqt."
-
-[[weenie.emote.action]]
-type = "Goto"
-order = 2
-extent = 1.0
-message = "Knights"
-
-[[weenie.emote]]
-category = "QuestSuccess"
-probability = 1.0
-quest = "GearknightInvasionSquireKilltask_0513@KillTaskInProgress"
-
-[[weenie.emote.action]]
-type = "InqQuest"
-extent = 1.0
-message = "GearknightInvasionSquireKilltask_0513@KillTaskCompleted"
-
-[[weenie.emote]]
-category = "QuestSuccess"
-probability = 1.0
-quest = "GearknightInvasionSquireKilltask_0513@KillTaskCompleted"
-
-[[weenie.emote.action]]
-type = "Tell"
-extent = 1.0
-message = "Congratulations, you survived and succeeded. Here, allow me to reward you for your assistance to our Queen."
-
-[[weenie.emote.action]]
-type = "StampQuest"
-order = 1
-extent = 1.0
-message = "GearknightInvasionSquireKillWait_0513"
-
-[[weenie.emote.action]]
-type = "EraseQuest"
-order = 2
-extent = 1.0
-message = "GearknightInvasionSquireKilltask_0513"
-
-[[weenie.emote.action]]
-type = "AwardNoShareXP"
-order = 3
-extent = 1.0
-amount_64 = 15000000
-hero_xp_64 = 0
-
-[[weenie.emote.action]]
-type = "Give"
-order = 4
-extent = 1.0
-destination_type = 0
-weenie_class_id = 39984
-stack_size = 2
-
-[[weenie.emote.action]]
-type = "Goto"
-order = 5
-extent = 1.0
-message = "Knights"
-
-[[weenie.emote]]
-category = "QuestSuccess"
-probability = 1.0
 quest = "GearknightInvasionHighKillWait_1009"
 
 [[weenie.emote.action]]
 type = "Tell"
 extent = 1.0
-message = "Given the time it takes for these Knights to regroup, I'll have more work for you by this time tomorrow."
+message = "Given the time it takes for these things to regroup, I'll have more work for you by this time tomorrow."
 
 [[weenie.emote.action]]
 type = "DirectBroadcast"
@@ -275,7 +199,7 @@ quest = "GearknightInvasionHighKilltask_1009@KillTaskCompleted"
 [[weenie.emote.action]]
 type = "Tell"
 extent = 1.0
-message = "You have the thanks of the Royal Guard. The Gearknight Knights you destroyed here have helped considerably in quelling this invasion force. If you come back later, I'll have more work for you by this time tomorrow."
+message = "Congratulations, you survived and succeeded.  Here, allow me to reward you for your assistance to our Queen."
 
 [[weenie.emote.action]]
 type = "StampQuest"
@@ -307,69 +231,6 @@ stack_size = 2
 [[weenie.emote]]
 category = "QuestFailure"
 probability = 1.0
-quest = "GearknightInvasionSquireKillWait_0513"
-
-[[weenie.emote.action]]
-type = "InqQuestSolves"
-extent = 1.0
-message = "GearknightInvasionSquireKilltask_0513@KillTaskInProgress"
-min = 1
-max = 2147483647
-
-[[weenie.emote]]
-category = "QuestFailure"
-probability = 1.0
-quest = "GearknightInvasionSquireKilltask_0513@KillTaskCompleted"
-
-[[weenie.emote.action]]
-type = "DirectBroadcast"
-extent = 1.0
-message = "You've killed %tqc out of %tqm Squires."
-
-[[weenie.emote.action]]
-type = "Tell"
-order = 1
-extent = 1.0
-message = "Return to me after you have killed %tqm Squires and I will reward you."
-
-[[weenie.emote.action]]
-type = "Goto"
-order = 2
-extent = 1.0
-message = "Knights"
-
-[[weenie.emote]]
-category = "QuestFailure"
-probability = 1.0
-quest = "GearknightInvasionSquireKilltask_0513@KillTaskInProgress"
-
-[[weenie.emote.action]]
-type = "Tell"
-extent = 1.0
-message = "Greetings, I am Sir Yanov, and I am in charge of recruiting assistance against this mechanical invasion. If you wish to help me, just head over to the area these 'Gear Knights' have occupied. Thin their numbers for me and I'll reward you."
-
-[[weenie.emote.action]]
-type = "Tell"
-order = 1
-extent = 1.0
-message = "Kill 10 Gearknight Squires and I will reward you for your efforts."
-
-[[weenie.emote.action]]
-type = "SetQuestCompletions"
-order = 2
-extent = 1.0
-message = "GearknightInvasionSquireKilltask_0513"
-amount = 0
-
-[[weenie.emote.action]]
-type = "Goto"
-order = 3
-extent = 1.0
-message = "Knights"
-
-[[weenie.emote]]
-category = "QuestFailure"
-probability = 1.0
 quest = "GearknightInvasionHighKillWait_1009"
 
 [[weenie.emote.action]]
@@ -387,13 +248,13 @@ quest = "GearknightInvasionHighKilltask_1009@KillTaskCompleted"
 [[weenie.emote.action]]
 type = "DirectBroadcast"
 extent = 1.0
-message = "You've killed %tqc out of %tqm Knights."
+message = "You've killed %tqc out of %tqm Gear Knights."
 
 [[weenie.emote.action]]
 type = "Tell"
 order = 1
 extent = 1.0
-message = "Return to me after you have killed %tqm Knights and I will reward you."
+message = "Return to me after you have killed %tqm Gear Knights and I will reward you."
 
 [[weenie.emote]]
 category = "QuestFailure"
@@ -403,7 +264,7 @@ quest = "GearknightInvasionHighKilltask_1009@KillTaskInProgress"
 [[weenie.emote.action]]
 type = "Tell"
 extent = 1.0
-message = "Kill 10 Gearknight Knights and I will reward you for your efforts."
+message = "Greetings, I am Sir Yanov, and I am in charge of recruiting assistance against this mechanical invasion.  If you wish to help me, just head over to the area these 'Gear Knights' have occupied and kill 25 of them.  Thin their numbers for me and I'll reward you."
 
 [[weenie.emote.action]]
 type = "SetQuestCompletions"
@@ -420,7 +281,7 @@ quest = "Level_150-999"
 [[weenie.emote.action]]
 type = "InqQuest"
 extent = 1.0
-message = "GearknightInvasionSquireKillWait_0513"
+message = "GearknightInvasionHighKillWait_1009"
 
 [[weenie.emote]]
 category = "TestFailure"
@@ -431,13 +292,3 @@ quest = "Level_150-999"
 type = "Tell"
 extent = 1.0
 message = "You do not meet the requirements to do this task, grow stronger and return."
-
-[[weenie.emote]]
-category = "GotoSet"
-probability = 1.0
-quest = "Knights"
-
-[[weenie.emote.action]]
-type = "InqQuest"
-extent = 1.0
-message = "GearknightInvasionHighKillWait_1009"
