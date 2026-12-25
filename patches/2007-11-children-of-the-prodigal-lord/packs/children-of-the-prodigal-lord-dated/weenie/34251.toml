@@ -1,9 +1,9 @@
 [[weenie]]
-class = 34250
-class_name = "ace34250-diseasedpolarcarenziliver"
+class = 34251
+class_name = "ace34251-diseasedcarenzistalkerliver"
 type = "Creature"
 last_modified = "2022-08-22 03:09:27"
-prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "by id: class id between classes named in 2006-11-remembering-the-past; not before 2007-02-rekindling-the-light, whose files first have its model, destination or skill" }
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: by its page, with the plague it is of (https://wiki.dereth.network/wiki/Diseased_Carenzi_Stalker_Liver)" }
 
 [weenie.int]
 ItemType = 16
@@ -30,8 +30,8 @@ NpcLooksLikeObject = true
 UseRadius = 5.0
 
 [weenie.string]
-Name = "Diseased Polar Carenzi Liver"
-ShortDesc = "This is a liver from a now-deceased carenzi. You can use it to more closely examine it, but you can't bring yourself to put it in your pack - you have no idea how healthy it is. Aun Teriona, near the town of Bluespire, is said to concern himself with the carenzi population."
+Name = "Diseased Carenzi Stalker Liver"
+ShortDesc = "This is the liver from a now-deceased carenzi.  You can use it to more closely examine it, but you can't bring yourself to put it into your pack - you have no idea how healthy it is.  Aun Teriona, near the town of Bluespire, is said to concern himself with the carenzi population."
 
 [weenie.did]
 Setup = 0x0200164A
@@ -70,12 +70,12 @@ quest = "AunTeriona_Flag"
 [[weenie.emote.action]]
 type = "InqQuest"
 extent = 1.0
-message = "DiseasedPolarLiver_Completed"
+message = "DiseasedStalkerLiver_Completed"
 
 [[weenie.emote]]
 category = "QuestSuccess"
 probability = 1.0
-quest = "DiseasedPolarLiver_Completed"
+quest = "DiseasedStalkerLiver_Completed"
 
 [[weenie.emote.action]]
 type = "DirectBroadcast"
@@ -90,41 +90,41 @@ quest = "CarenziPlagueStarted"
 [[weenie.emote.action]]
 type = "IncrementQuest"
 extent = 1.0
-message = "DiseasedPolarLiver_Counter"
+message = "DiseasedStalkerLiver_Counter"
 amount = 1
 
 [[weenie.emote.action]]
 type = "InqQuestSolves"
 order = 1
 extent = 1.0
-message = "DiseasedPolarLiver_Counter@5"
-min = 5
+message = "DiseasedStalkerLiver_Counter@35"
+min = 35
 max = 2147483647
 
 [[weenie.emote]]
 category = "QuestSuccess"
 probability = 1.0
-quest = "DiseasedPolarLiver_Counter@5"
+quest = "DiseasedStalkerLiver_Counter@35"
 
 [[weenie.emote.action]]
 type = "DirectBroadcast"
 extent = 1.0
-message = "You've slain all the sick Polar Carenzi that you needed to in order to prevent the sickness from spreading!"
+message = "You've slain all the sick Carenzi Stalkers that you needed to in order to prevent the sickness from spreading!"
 
 [[weenie.emote.action]]
 type = "AwardLevelProportionalXP"
 order = 1
 extent = 1.0
 min_64 = 0
-max_64 = 141050
+max_64 = 1190826
 display = false
-percent = 0.6
+percent = 0.5
 
 [[weenie.emote.action]]
 type = "StampQuest"
 order = 2
 extent = 1.0
-message = "DiseasedPolarLiver_Completed"
+message = "DiseasedStalkerLiver_Completed"
 
 [[weenie.emote.action]]
 type = "DeleteSelf"
@@ -134,7 +134,7 @@ extent = 1.0
 [[weenie.emote]]
 category = "QuestSuccess"
 probability = 1.0
-quest = "DiseasedPolarLiver_Counter@4"
+quest = "DiseasedStalkerLiver_Counter@26-35"
 
 [[weenie.emote.action]]
 type = "DirectBroadcast"
@@ -149,7 +149,7 @@ extent = 1.0
 [[weenie.emote]]
 category = "QuestSuccess"
 probability = 1.0
-quest = "DiseasedPolarLiver_Counter@3"
+quest = "DiseasedStalkerLiver_Counter@10-25"
 
 [[weenie.emote.action]]
 type = "DirectBroadcast"
@@ -164,7 +164,7 @@ extent = 1.0
 [[weenie.emote]]
 category = "QuestSuccess"
 probability = 1.0
-quest = "DiseasedPolarLiver_Counter@1-2"
+quest = "DiseasedStalkerLiver_Counter@1-9"
 
 [[weenie.emote.action]]
 type = "DirectBroadcast"
@@ -179,7 +179,7 @@ extent = 1.0
 [[weenie.emote]]
 category = "QuestSuccess"
 probability = 1.0
-quest = "DiseasedPolarLiver_Counter@1-4"
+quest = "DiseasedStalkerLiver_Counter@1-34"
 
 [[weenie.emote.action]]
 type = "DirectBroadcast"
@@ -189,7 +189,7 @@ message = "You look closely at this liver, and realize that it is too late! The 
 [[weenie.emote]]
 category = "QuestFailure"
 probability = 1.0
-quest = "DiseasedPolarLiver_Completed"
+quest = "DiseasedStalkerLiver_Completed"
 
 [[weenie.emote.action]]
 type = "InqQuest"
@@ -199,38 +199,38 @@ message = "CarenziPlagueStarted"
 [[weenie.emote]]
 category = "QuestFailure"
 probability = 1.0
-quest = "DiseasedPolarLiver_Counter@5"
+quest = "DiseasedStalkerLiver_Counter@35"
 
 [[weenie.emote.action]]
 type = "InqQuestSolves"
 extent = 1.0
-message = "DiseasedPolarLiver_Counter@4"
-min = 4
-max = 2147483647
+message = "DiseasedStalkerLiver_Counter@26-35"
+min = 26
+max = 35
 
 [[weenie.emote]]
 category = "QuestFailure"
 probability = 1.0
-quest = "DiseasedPolarLiver_Counter@4"
+quest = "DiseasedStalkerLiver_Counter@26-35"
 
 [[weenie.emote.action]]
 type = "InqQuestSolves"
 extent = 1.0
-message = "DiseasedPolarLiver_Counter@3"
-min = 3
-max = 2147483647
+message = "DiseasedStalkerLiver_Counter@10-25"
+min = 10
+max = 25
 
 [[weenie.emote]]
 category = "QuestFailure"
 probability = 1.0
-quest = "DiseasedPolarLiver_Counter@3"
+quest = "DiseasedStalkerLiver_Counter@10-25"
 
 [[weenie.emote.action]]
 type = "InqQuestSolves"
 extent = 1.0
-message = "DiseasedPolarLiver_Counter@1-2"
+message = "DiseasedStalkerLiver_Counter@1-9"
 min = 1
-max = 2
+max = 9
 
 [[weenie.emote]]
 category = "QuestFailure"
@@ -240,25 +240,25 @@ quest = "CarenziPlagueStarted"
 [[weenie.emote.action]]
 type = "InqQuestSolves"
 extent = 1.0
-message = "DiseasedPolarLiver_Counter@1-4"
+message = "DiseasedStalkerLiver_Counter@1-34"
 min = 1
-max = 4
+max = 34
 
 [[weenie.emote]]
 category = "QuestFailure"
 probability = 1.0
-quest = "DiseasedPolarLiver_Counter@1-4"
+quest = "DiseasedStalkerLiver_Counter@1-34"
 
 [[weenie.emote.action]]
 type = "DirectBroadcast"
 extent = 1.0
-message = "As you examine this liver more closely, you are convinced that the local population of Carenzi has fallen ill. They are going to die no matter what, but the damage can be mitigated to the rest of the carenzi population if you were to kill the ill ones in the area within two hours. Culling 4 additional Carenzi with diseased livers should solve the problem."
+message = "As you examine this liver more closely, you are convinced that the local population of Carenzi has fallen ill. They are going to die no matter what, but the damage can be mitigated to the rest of the carenzi population if you were to kill the ill ones in the area within two hours. Culling 34 additional Carenzi with diseased livers should solve the problem."
 
 [[weenie.emote.action]]
 type = "IncrementQuest"
 order = 1
 extent = 1.0
-message = "DiseasedPolarLiver_Counter"
+message = "DiseasedStalkerLiver_Counter"
 amount = 1
 
 [[weenie.emote.action]]

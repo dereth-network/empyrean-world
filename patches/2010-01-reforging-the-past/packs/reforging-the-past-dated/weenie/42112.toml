@@ -3,7 +3,7 @@ class = 42112
 class_name = "ace42112-atamarr"
 type = "Creature"
 last_modified = "2025-08-05 05:31:31"
-prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: Atamarr's own page has these words, and he took the parts that Kaytin takes from March 2010 (https://wiki.dereth.network/wiki/Atamarr); inferred: his answers to the box and at 200 parts are Kaytin's" }
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: Atamarr's own page has these words, and he took the parts that Kaytin takes from March 2010 (https://wiki.dereth.network/wiki/Atamarr); his second task is the box (https://wiki.dereth.network/wiki/Gear_Knight_Construction_(Server_Quest)); inferred: his answers to the box and at 200 parts are Kaytin's, and he gives that task from level 80, which that page suggests" }
 
 [weenie.int]
 ItemType = 16
@@ -311,8 +311,40 @@ extent = 1.0
 message = "The Primus looks you over carefully."
 
 [[weenie.emote.action]]
-type = "Tell"
+type = "InqIntStat"
 order = 7
+delay = 1.0
+extent = 1.0
+message = "AtamarrSecondTask"
+stat = 25
+min = 80
+max = 999
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "AtamarrSecondTask"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "Also, if you are willing, I have a secondary task for you. The Iron Blade invasion in the Direlands will have a storage box placed deep in their defenses. It is common for their House to hide updates, orders, etc. in these boxes, where they will go unnoticed by invading forces."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "Acquisition for me one of these boxes, and I will see what we can learn about their plans and reasonings in this invasion."
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "AtamarrSecondTask"
+
+[[weenie.emote.action]]
+type = "Tell"
 delay = 1.0
 extent = 1.0
 message = "When you have grown in strength and skill, I may also have a second task for you."
