@@ -3,7 +3,7 @@ class = 31296
 class_name = "ace31296-fiungaya"
 type = "Creature"
 last_modified = "2021-11-01 00:00:00"
-prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/Friend_and_Foe)" }
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/Friend_and_Foe); asks only for the pyre until January 2006 (https://wiki.dereth.network/wiki/Lunnum%27s_Disappearance)" }
 
 [weenie.int]
 ItemType = 16
@@ -296,112 +296,10 @@ order = 1
 extent = 1.0
 
 [[weenie.emote.action]]
-type = "InqQuest"
-order = 2
-extent = 1.0
-message = "LunnumsDisappearanceCompleted0106"
-
-[[weenie.emote]]
-category = "QuestSuccess"
-probability = 1.0
-quest = "LunnumsDisappearanceCompleted0106"
-
-[[weenie.emote.action]]
-type = "Motion"
-extent = 1.0
-motion = 0x41000003
-
-[[weenie.emote.action]]
-type = "TurnToTarget"
-order = 1
-extent = 1.0
-
-[[weenie.emote.action]]
-type = "Tell"
-order = 2
-extent = 1.0
-message = "You have aided me in re-stoking the pyre and finding Lunnum's thief. Please, leave me to tend the pyre until something more I need of you."
-
-[[weenie.emote.action]]
 type = "DirectBroadcast"
-order = 3
-extent = 1.0
-message = "LunnumsDisappearanceCompleted0106@%tqt"
-
-[[weenie.emote]]
-category = "QuestSuccess"
-probability = 1.0
-quest = "LunnumsDisappearanceStarted0106"
-
-[[weenie.emote.action]]
-type = "Motion"
-extent = 1.0
-motion = 0x41000003
-
-[[weenie.emote.action]]
-type = "TurnToTarget"
-order = 1
-extent = 1.0
-
-[[weenie.emote.action]]
-type = "InqQuest"
 order = 2
 extent = 1.0
-message = "AndrilosLives"
-
-[[weenie.emote]]
-category = "QuestSuccess"
-probability = 1.0
-quest = "AndrilosLives"
-
-[[weenie.emote.action]]
-type = "Motion"
-extent = 1.0
-motion = 0x41000003
-
-[[weenie.emote.action]]
-type = "TurnToTarget"
-order = 1
-extent = 1.0
-
-[[weenie.emote.action]]
-type = "Tell"
-order = 2
-extent = 1.0
-message = "You found the thief, but you didn't slay him? I have great respect for life so I can see why you made such a decision. I however do not hold this Andrilos to be worthy of sympathy. He is beneath contempt."
-
-[[weenie.emote.action]]
-type = "Tell"
-order = 3
-extent = 1.0
-message = "Be that as it may, you have done what you believe is right and I must respect that. You found the snatcher of hope, but her light is still lost to me."
-
-[[weenie.emote.action]]
-type = "Tell"
-order = 4
-extent = 1.0
-message = "I have word that Fiun Layeel at the Fiun Outpost whishes to speak with you. Please, leave me now."
-
-[[weenie.emote.action]]
-type = "AwardLevelProportionalXP"
-order = 5
-extent = 1.0
-min_64 = 1000000
-max_64 = 18730000
-display = false
-percent = 0.5
-
-[[weenie.emote.action]]
-type = "EraseQuest"
-order = 6
-extent = 1.0
-message = "LunnumsDisappearanceStarted0106"
-
-[[weenie.emote.action]]
-type = "StampQuest"
-order = 7
-extent = 1.0
-message = "LunnumsDisappearanceCompleted0106"
+message = "LunnumsPyreQuestCompleted0805@%tqt"
 
 [[weenie.emote]]
 category = "QuestSuccess"
@@ -430,27 +328,6 @@ order = 3
 extent = 1.0
 amount_64 = 800000
 hero_xp_64 = 0
-
-[[weenie.emote]]
-category = "QuestFailure"
-probability = 1.0
-quest = "AndrilosLives"
-
-[[weenie.emote.action]]
-type = "Motion"
-extent = 1.0
-motion = 0x41000003
-
-[[weenie.emote.action]]
-type = "TurnToTarget"
-order = 1
-extent = 1.0
-
-[[weenie.emote.action]]
-type = "Tell"
-order = 2
-extent = 1.0
-message = "Hurry, you need to find the thief who stole Lunnum. She must be returned to the light! The thief was fairly large, perhaps it left some footprints nearby."
 
 [[weenie.emote]]
 category = "QuestFailure"
@@ -533,92 +410,19 @@ try_to_bond = false
 type = "Tell"
 order = 8
 extent = 1.0
-message = "If you would hear of a dark deed then ask me you must."
+message = "Another favor I might ask. Should a Snow Lily be found, perhaps you may bring it to me?"
 
 [[weenie.emote.action]]
 type = "Tell"
 order = 9
 extent = 1.0
-message = "Another favor I might ask. Should a Snow Lily be found, perhaps you may bring it to me?"
-
-[[weenie.emote.action]]
-type = "Tell"
-order = 10
-extent = 1.0
 message = "Good journey, friend."
 
 [[weenie.emote.action]]
 type = "StampQuest"
-order = 11
+order = 10
 extent = 1.0
 message = "LunnumsPyreQuestStarted0805"
-
-[[weenie.emote]]
-category = "QuestFailure"
-probability = 1.0
-quest = "LunnumsDisappearanceCompleted0106"
-
-[[weenie.emote.action]]
-type = "InqQuest"
-extent = 1.0
-message = "LunnumsDisappearanceStarted0106"
-
-[[weenie.emote]]
-category = "QuestFailure"
-probability = 1.0
-quest = "LunnumsDisappearanceStarted0106"
-
-[[weenie.emote.action]]
-type = "Motion"
-extent = 1.0
-motion = 0x41000003
-
-[[weenie.emote.action]]
-type = "TurnToTarget"
-order = 1
-extent = 1.0
-
-[[weenie.emote.action]]
-type = "Tell"
-order = 2
-extent = 1.0
-message = "A dark deed must you uncover."
-
-[[weenie.emote.action]]
-type = "Tell"
-order = 3
-extent = 1.0
-message = "In the night a thief crept to the Pyre while I slept. Awoke I did, the moment the Pyre was disturbed, but quick and sneaky was the thief. It stayed in darkness, but managed to snatch Lunnum from the light. I raged at the thief, but alas I was too weak to stop it. I remember red eyes and then the fog of dreams."
-
-[[weenie.emote.action]]
-type = "Tell"
-order = 4
-extent = 1.0
-message = "My need is to be here and keep the light. Your need is to catch the thief and return Lunnum. Please, find the thief, she must be returned to the light!"
-
-[[weenie.emote.action]]
-type = "EraseQuest"
-order = 5
-extent = 1.0
-message = "AndrilosLives"
-
-[[weenie.emote.action]]
-type = "EraseQuest"
-order = 6
-extent = 1.0
-message = "AndrilosAccused"
-
-[[weenie.emote.action]]
-type = "EraseQuest"
-order = 7
-extent = 1.0
-message = "AndrilosShownSketch"
-
-[[weenie.emote.action]]
-type = "StampQuest"
-order = 8
-extent = 1.0
-message = "LunnumsDisappearanceStarted0106"
 
 [[weenie.emote]]
 category = "QuestFailure"
