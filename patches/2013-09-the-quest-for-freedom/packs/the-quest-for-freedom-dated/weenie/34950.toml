@@ -1,0 +1,354 @@
+[[weenie]]
+class = 34950
+prov = { from = "authored", by = "Dereth Network", note = "inferred: the patch's page cuts quest timers to 20 hours, and these are the answers of May 2014 (https://wiki.dereth.network/wiki/The_Quest_for_Freedom)" }
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.045
+style = 0x8000003C
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000053
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.095
+style = 0x8000003C
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000052
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.1
+style = 0x8000003C
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000051
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.05
+style = 0x8000003E
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000051
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.045
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000053
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.095
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000052
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.1
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000051
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 34968
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Thank you. I shall put this to good use - save it for a time of need, rather than consuming it incessantly as the Kukuur do."
+
+[[weenie.emote.action]]
+type = "AwardLevelProportionalXP"
+order = 2
+delay = 1.0
+extent = 1.0
+min_64 = 0
+max_64 = 32891181
+display = false
+percent = 0.05
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 1
+extent = 1.0
+message = "BurunLiberator_Repeat"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "BurunLiberator_Repeat"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "EnhancingMucor_Wait"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "EnhancingMucor_Wait"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Thank you for doing your part to stabilize our home. If you return when it is safe for you to enhance more mucor, I will give you more inert mucor to use."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "EnhancingMucor_Start"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Greetings to you who would help us. I can give you no more information except what I have already told you. If you have lost your inert mucor, however, I can give you more."
+
+[[weenie.emote.action]]
+type = "InqYesNo"
+order = 1
+extent = 1.0
+message = "InqYesNo"
+test_string = "Would you like another Inert Mucor?"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "EnhancingMucor_Repeat"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "The smell of preparing mucor has faded from you - I can still tell you have ever done it, but it should be safe for you to go again. The cavern of the ley line is reached through one of the statues alogn the southern edge of the upper catacomb."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 34967
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "Here is some more inert mucor. Once again, do not consume it until it is prepared - it is dangerous otherwise."
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 3
+extent = 1.0
+message = "EnhancingMucor_Start"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "EnhancingMucor_Wait"
+
+[[weenie.emote.action]]
+type = "InqOwnsItems"
+extent = 1.0
+message = "OwnsItem-34968"
+destination_type = 0
+weenie_class_id = 34968
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "EnhancingMucor_Start"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "EnhancingMucor_Repeat"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "EnhancingMucor_Repeat"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "I see that you are aware of the upper catacomb. Doubtless, you are also aware of the mana barrier within and what lays beyond? I have mused on how to remove the barrier, and I think I have a way. Listen closely."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "The mana barrier must be powered, and most likely that power comes from what you term \"ley lines\". Asheron has told me of these things, and the Ruuk have in fact encountered them on occasion. The Falatacot have manipulated the ley lines of this world in the past for their own purposes, often eventually causing upheaval. I believe this is what has caused earthquakes and other disasters in the past."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "You may have heard of mucor - the fungus that the shamans of the Burun consume for its power and recollection to the past? It does not begin as safe for consumption - it must be prepared. I think that if you were to siphon a small part of the power of the ley line into some inert mucor, it may disrupt the mana barrier for a short period of time - perhaps a day. By doing this, you would also be helping to stabilize our world by minimizing the ley line's potential energy. Finally, you would then have some enhanced mucor of your own."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+delay = 1.0
+extent = 1.0
+message = "Be warned that one can only enhance mucor safely every so often. I would recommend that you wait a day after you enhance your mucor."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 4
+delay = 1.0
+extent = 1.0
+message = "The ley line exists in a chamber off of the upper catacomb. There will be a Falatacot statue along the southern edge of the catacomb.  If you focus upon it and put into your mind the image of a cavern with a great glowing line, you will reach your destination."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 5
+delay = 1.0
+extent = 1.0
+message = "I would take the enhanced mucor if you were to bring it to me. I cannot demand it of you, though. I also cannot tell you what effect enhanced mucor may have on your - you would have to try it for yourself. Finally, I'm told our weaponcrafter, Kuurak, has some ideas on how enhanced mucor might be used in weaponcrafting. Speak to him for more information on that."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 6
+extent = 1.0
+destination_type = 0
+weenie_class_id = 34967
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 7
+delay = 1.0
+extent = 1.0
+message = "Take this. But heed my warning. Do not consume it before you have prepared it within the ley line. It has a generally fatal effect on our people and, which you are different, I suspect it would harm you as well."
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 8
+extent = 1.0
+message = "EnhancingMucor_Start"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "BurunLiberator_Repeat"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "While I have an idea for a task you may wish to undertake, it requires traveling to the upper catacomb of the Falatacot. Speak to Scout Leader Tmauruk - he will tell you how to reach it, if he judges you able enough to survive there."
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "OwnsItem-34968"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "I see you have prepared mucor recently - you have the smell of it about you. If you wish to give me the mucor, you are welcome to do so, of course."
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "InqYesNo"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "Here, take this."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 34967
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "Remember, mucor can be dangerous, even to Burun - do not consume it while it has not been properly prepared, and do not try to prepare more than one piece of mucor within a day or grave consequences may result. You should be safe to prepare mucor currently."
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "OwnsItem-34968"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "EnhancingMucor_Start"
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "InqYesNo"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "As you wish. Remember, mucor can be dangerous, even to Burun - do not consume it while it has not been properly prepared, and do not try to prepare more than one piece of mucor within a day or grave consequences may result. You should be safe to prepare mucor currently."

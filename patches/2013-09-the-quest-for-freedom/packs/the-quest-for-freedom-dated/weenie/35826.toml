@@ -1,0 +1,158 @@
+[[weenie]]
+class = 35826
+prov = { from = "authored", by = "Dereth Network", note = "inferred: the patch's page cuts quest timers to 20 hours, and these are the answers of May 2014 (https://wiki.dereth.network/wiki/The_Quest_for_Freedom)" }
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.085
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000051
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.1
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000052
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.15
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000053
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.2
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000054
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 1
+extent = 1.0
+message = "ParadoxNymphKillTaskWait"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "ParadoxNymphKillTaskWait"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You have done well. I offer my thanks to you, and humbly ask that you return in a day, to help keep their numbers down."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "ParadoxNymphKillTask@50"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You have done well. With the losses you have inflicted upon their young, it should slow their expansion considerably. I offer my thanks to you, and humbly ask that you return in a day, to help keep their numbers down."
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 1
+extent = 1.0
+message = "ParadoxNymphKillTaskWait"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 2
+extent = 1.0
+message = "ParadoxNymphKillTask"
+
+[[weenie.emote.action]]
+type = "AwardNoShareXP"
+order = 3
+extent = 1.0
+amount_64 = 5000000
+hero_xp_64 = 0
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "ParadoxNymphKillTask@1-49"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "I sense that your hunt progresses well.  Please, continue.  Return when 50 Paradox-touched Nymphs have died by your hand."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "ParadoxNymphKillTaskWait"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "ParadoxNymphKillTask@50"
+min = 50
+max = 2147483647
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "ParadoxNymphKillTask@50"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "ParadoxNymphKillTask@1-49"
+min = 1
+max = 49
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "ParadoxNymphKillTask@1-49"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Greetings to you.  I am glad you have come up this way.  If you are willing to aid us against these strange new Olthoi, I could set you to a task that you may find enlightening."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "In large numbers nearby, but seen throughout this 'Olthoi North', there are young Olthoi, those Nymphs of their species, touched by a strange Paradox of energies.  Slay them, 50 should do for now, and return to me.  Do this task and you shall be rewarded for it."
+
+[[weenie.emote.action]]
+type = "SetQuestCompletions"
+order = 2
+extent = 1.0
+message = "ParadoxNymphKillTask"
+amount = 0

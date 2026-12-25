@@ -1,0 +1,313 @@
+[[weenie]]
+class = 38606
+prov = { from = "authored", by = "Dereth Network", note = "its words about the wait: inferred: the patch's announcement has everyone who names a society's wait say 3 days (https://wiki.dereth.network/wiki/Announcements_-_2009/12_-_Gaining_Ground)" }
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 38614
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 1
+extent = 1.0
+message = "TaskDIReportStarted"
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.085
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000051
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.1
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000052
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.15
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000053
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+order = 1
+extent = 1.0
+message = "SocietyRankEldweb_101-1001_2"
+min = 101
+max = 1001
+stat = 288
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TaskDIReportStarted"
+
+[[weenie.emote.action]]
+type = "InqOwnsItems"
+extent = 1.0
+message = "OwnsItem-38614"
+destination_type = 0
+weenie_class_id = 38614
+stack_size = 10
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TaskDIReportWait"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 0.5
+extent = 1.0
+message = "Any more and we risk being discovered!"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+delay = 0.5
+extent = 1.0
+message = "You must wait %tqt before attempting this quest again."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TaskDIReportWait@2"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 0.5
+extent = 1.0
+message = "Any more and we risk being discovered!"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+delay = 0.5
+extent = 1.0
+message = "You must wait %tqt before attempting this quest again."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "TaskDIReportStarted"
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+extent = 1.0
+message = "SocietyRankEldweb_101-1001"
+min = 101
+max = 1001
+stat = 288
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "TaskDIReportWait"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Greetings, friend. The Falatacot have begun activities of their own on Dark Isle, and it is almost to be guaranteed that they don't intend well for our interests. We must monitor their intentions closely."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 0.5
+extent = 1.0
+message = "Go to Dark Isle and collect the Falatacot reports. Now, while the Falatacot themselves are almost guaranteed to have a report for their superiors, you may also be able to find them on the other creatures of the island who may have had hostile encounters with the Falatacot."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 0.5
+extent = 1.0
+message = "Come back when you have 10 - this should be a sufficient number to get a good idea what the Falatacot intend in the near future. I don't need any more than that."
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 3
+extent = 1.0
+message = "TaskDIReportStarted"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "TaskDIReportWait@2"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Greetings, friend. The Falatacot have begun activities of their own on Dark Isle, and it is almost to be guaranteed that they don't intend well for our interests. We must monitor their intentions closely."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 0.5
+extent = 1.0
+message = "Go to Dark Isle and collect the Falatacot reports. Now, while the Falatacot themselves are almost guaranteed to have a report for their superiors, you may also be able to find them on the other creatures of the island who may have had hostile encounters with the Falatacot."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 0.5
+extent = 1.0
+message = "Come back when you have 10 - this should be a sufficient number to get a good idea what the Falatacot intend in the near future. I don't need any more than that."
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 3
+extent = 1.0
+message = "TaskDIReportStarted"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "OwnsItem-38614"
+
+[[weenie.emote.action]]
+type = "TakeItems"
+extent = 1.0
+destination_type = 0
+weenie_class_id = 38614
+stack_size = -1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 0.5
+extent = 1.0
+message = "Ah, here we go. Hand those over."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 0.5
+extent = 1.0
+message = "I'd say we could use this kind of survey work again in about 3 days. Come back then, and I should have more work for you."
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 3
+extent = 1.0
+message = "TaskDIReportWait"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 4
+extent = 1.0
+message = "TaskDIReportStarted"
+
+[[weenie.emote.action]]
+type = "Give"
+order = 5
+extent = 1.0
+destination_type = 0
+weenie_class_id = 38229
+stack_size = 15
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "AwardNoShareXP"
+order = 6
+extent = 1.0
+amount_64 = 15000000
+hero_xp_64 = 0
+
+[[weenie.emote.action]]
+type = "Give"
+order = 7
+extent = 1.0
+destination_type = 0
+weenie_class_id = 38237
+stack_size = 4
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "SocietyRankEldweb_101-1001"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "TaskDIReportWait"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "SocietyRankEldweb_101-1001_2"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "TaskDIReportWait@2"
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "OwnsItem-38614"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "No, I asked for 10 reports.  Come back when you've got enough."
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "SocietyRankEldweb_101-1001"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You are not powerful enough to assist me, climb the ranks to adept or above and I may have a task for you."
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "SocietyRankEldweb_101-1001_2"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You are not powerful enough to assist me, climb the ranks to adept or above and I may have a task for you."

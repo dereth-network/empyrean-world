@@ -1,0 +1,332 @@
+[[weenie]]
+class = 38700
+prov = { from = "authored", by = "Dereth Network", note = "inferred: the patch's page cuts quest timers to 20 hours, and these are the answers of May 2014 (https://wiki.dereth.network/wiki/The_Quest_for_Freedom)" }
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 38714
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 1
+extent = 1.0
+message = "TaskGrave1JawCollectStarted"
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.085
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000051
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.1
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000052
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.15
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000053
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+order = 1
+extent = 1.0
+message = "SocietyRankRadblo_1-1001_2"
+min = 1
+max = 1001
+stat = 289
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TaskGrave1JawCollectStarted"
+
+[[weenie.emote.action]]
+type = "InqOwnsItems"
+extent = 1.0
+message = "OwnsItem-38714"
+destination_type = 0
+weenie_class_id = 38714
+stack_size = 8
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TaskGrave1JawCollectWait"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 0.5
+extent = 1.0
+message = "You've already completed the jawbone collection task for me. Sorry, I have nothing else for you now."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+delay = 0.5
+extent = 1.0
+message = "You must wait %tqt before attempting this quest again."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TaskGrave1JawCollectStarted@2"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Haven't picked up any jaws yet? Get to it, youngster! The Society waits for no one."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TaskGrave1JawCollectWait@2"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 0.5
+extent = 1.0
+message = "You've already completed the jawbone collection task for me. Sorry, I have nothing else for you now."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+delay = 0.5
+extent = 1.0
+message = "You must wait %tqt before attempting this quest again."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "TaskGrave1JawCollectStarted"
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+extent = 1.0
+message = "SocietyRankRadblo_1-1001"
+min = 1
+max = 1001
+stat = 289
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "TaskGrave1JawCollectWait"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Ah, here to prove yourself to the Society, are you? I commend you for your pro-active nature. You can help me, and earn yourself some rewards, by venturing into the Graveyard in the Direlands and bringing me eight jawbones. I seek a special kind of jawbone. You can't just dig up a skull and bring me a bone."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 0.5
+extent = 1.0
+message = "The only jawbones that I would find useful are the ones from magically enchanted skeletons: Pyre Minions, Pyre Skeletons, and Pyre Champions carry the kinds of bones I need. Be on your way, and come talk to me when you have eight!"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 2
+extent = 1.0
+message = "TaskGrave1JawCollectStarted"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "TaskGrave1JawCollectStarted@2"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "TaskGrave1JawCollectWait@2"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "TaskGrave1JawCollectWait@2"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Ah, here to prove yourself to the Society, are you? I commend you for your pro-active nature. You can help me, and earn yourself some rewards, by venturing into the Graveyard in the Direlands and bringing me eight jawbones. I seek a special kind of jawbone. You can't just dig up a skull and bring me a bone."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 0.5
+extent = 1.0
+message = "The only jawbones that I would find useful are the ones from magically enchanted skeletons: Pyre Minions, Pyre Skeletons, and Pyre Champions carry the kinds of bones I need. Be on your way, and come talk to me when you have eight!"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 2
+extent = 1.0
+message = "TaskGrave1JawCollectStarted"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "OwnsItem-38714"
+
+[[weenie.emote.action]]
+type = "TakeItems"
+extent = 1.0
+destination_type = 0
+weenie_class_id = 38714
+stack_size = 8
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 0.5
+extent = 1.0
+message = "Well done. Let me take those from you..."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 0.5
+extent = 1.0
+message = "Now I can reward you for your service to the Society."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+delay = 0.5
+extent = 1.0
+message = "If you wish to serve me again, come back in a day. I will need more jaws then."
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 4
+extent = 1.0
+message = "TaskGrave1JawCollectWait"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 5
+extent = 1.0
+message = "TaskGrave1JawCollectStarted"
+
+[[weenie.emote.action]]
+type = "Give"
+order = 6
+extent = 1.0
+destination_type = 0
+weenie_class_id = 38230
+stack_size = 10
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "AwardNoShareXP"
+order = 7
+extent = 1.0
+amount_64 = 15000000
+hero_xp_64 = 0
+
+[[weenie.emote.action]]
+type = "AwardLuminance"
+order = 8
+extent = 1.0
+amount_64 = 1500
+
+[[weenie.emote.action]]
+type = "Give"
+order = 9
+extent = 1.0
+destination_type = 0
+weenie_class_id = 38236
+stack_size = 4
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "SocietyRankRadblo_1-1001"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "TaskGrave1JawCollectWait"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "SocietyRankRadblo_1-1001_2"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "TaskGrave1JawCollectStarted@2"
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "OwnsItem-38714"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You still haven't gotten eight jawbones, have you? Get to it youngster! The Society waits for no one."
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "SocietyRankRadblo_1-1001"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You are not powerful enough to assist me, climb the ranks to initiate or above and I may have a task for you."
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "SocietyRankRadblo_1-1001_2"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You are not powerful enough to assist me, climb the ranks to initiate or above and I may have a task for you."

@@ -1,0 +1,368 @@
+[[weenie]]
+class = 40997
+prov = { from = "authored", by = "Dereth Network", note = "inferred: the patch's page cuts quest timers to 20 hours, and these are the answers of May 2014 (https://wiki.dereth.network/wiki/The_Quest_for_Freedom)" }
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.042
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "IdleChat"
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 1
+extent = 1.0
+message = "MarcusTalkWeek1"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "MarcusTalkWeek1"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "MaruunTestWeek1"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "MaruunTestWeek1"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Thank you for all your assistance. We have gathered what we can from our understanding of your personal properties, the sum of the things you've done and how that interacted with our experimental portals."
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 1
+extent = 1.0
+message = "CheckMarcusWarned"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "MarcusWarned@2"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "CheckWrenTalk"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "WrenTalkWeek1"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "MaruunWeek1Done"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "MaruunWeek1Done"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You think you have already done everything you can here for now."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "MaruunTestWeek1"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Talk to my assistant if you would like to help further our understanding of portals."
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 1
+extent = 1.0
+message = "CheckMarcusWarned"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "MarcusTalkWeek1"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+extent = 1.0
+message = "MarcusTalkWeek1"
+
+[[weenie.emote.action]]
+type = "Say"
+order = 1
+message = "Starting next iteration..."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "Sorry about that, I needed to finish initializing the current iteration of our portal experiments."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+extent = 1.0
+message = "Our current experimentation is intended to further understand and possibly bypass the restrictions of certain portals."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 4
+extent = 1.0
+message = "This is only our current round of experiments. We're hoping to unlock all the secrets of portal space and time."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 5
+extent = 1.0
+message = "You can talk to me again if you would like to assist us."
+
+[[weenie.emote.action]]
+type = "Say"
+order = 6
+message = "Process complete. Observe the results and make the proper notations."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "MarcusWarned@2"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You tell Marcus about what you've seen in Mar'uun."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "We're here to do serious research, I'm really not interested in your ghost stories."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 2
+extent = 1.0
+message = "You think you need to find some way to make him believe you."
+
+[[weenie.emote.action]]
+type = "LocalSignal"
+order = 3
+extent = 1.0
+message = "wren3"
+
+[[weenie.emote.action]]
+type = "InqYesNo"
+order = 4
+extent = 1.0
+message = "InqYesNo_4"
+test_string = "Would you like to tell Marcus about the Virindi who will soon move into Mar'uun?"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "MaruunWeek1Done"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+extent = 1.0
+message = "MaruunWeek1Done"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 1
+extent = 1.0
+message = "MaruunTimeout"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 2
+extent = 1.0
+message = "You think you have already done everything you can here for now."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 3
+extent = 1.0
+message = "It seems like a good idea to check back in a day's time."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 4
+extent = 1.0
+message = "If time progresses in this lost place the people here will soon learn more."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "WrenTalkWeek1"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "It seems like it would be a good idea to talk to the assistant as well."
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "InqYesNo_4"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+extent = 1.0
+message = "MarcusWarned"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+extent = 1.0
+message = "You tell Marcus about the Virindi, Jean and Luc who will soon be moving into town."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "You expect me to believe that Virindi are going to materialize here out of the blue?"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+extent = 1.0
+message = "I'm not certain which of your stories is the least likely..."
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 4
+extent = 1.0
+message = "CheckWrenTalk"
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "InqYesNo_4"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You elect not to tell Marcus about the Virindi, it may be best not to upset him any further."
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 1
+extent = 1.0
+message = "CheckWrenTalk"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "CheckMarcusWarned"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "MarcusWarned@2"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "CheckWrenTalk"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "WrenTalkWeek1"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.25
+quest = "IdleChat"
+
+[[weenie.emote.action]]
+type = "Say"
+message = "Continue to monitor the mana flow."
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.5
+quest = "IdleChat"
+
+[[weenie.emote.action]]
+type = "Say"
+message = "We're never going to make any progress at this rate. We need to bring in some test subjects."
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.75
+quest = "IdleChat"
+
+[[weenie.emote.action]]
+type = "Say"
+message = "Examining portal differential."
+
+[[weenie.emote.action]]
+type = "LocalSignal"
+order = 1
+extent = 1.0
+message = "wren1"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "IdleChat"
+
+[[weenie.emote.action]]
+type = "Say"
+message = "We need to examine the properties associated with this modulation."
+
+[[weenie.emote.action]]
+type = "LocalSignal"
+order = 1
+extent = 1.0
+message = "wren2"
+
+[[weenie.emote]]
+category = "ReceiveLocalSignal"
+probability = 1.0
+quest = "marcus1"
+
+[[weenie.emote.action]]
+type = "Say"
+message = "Don't get discouraged and be patient."
+
+[[weenie.emote]]
+category = "ReceiveLocalSignal"
+probability = 1.0
+quest = "marcus2"
+
+[[weenie.emote.action]]
+type = "Say"
+message = "We should have more subjects any time now. This place has no lack of adventurers."
+
+[[weenie.emote]]
+category = "ReceiveLocalSignal"
+probability = 1.0
+quest = "marcus3"
+
+[[weenie.emote.action]]
+type = "Say"
+message = "We need to stay organized to maintain the validity of our experiments."

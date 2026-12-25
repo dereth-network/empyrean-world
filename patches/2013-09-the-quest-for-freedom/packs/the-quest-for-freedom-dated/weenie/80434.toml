@@ -1,0 +1,242 @@
+[[weenie]]
+class = 80434
+prov = { from = "authored", by = "Dereth Network", note = "inferred: the patch's page cuts quest timers to 20 hours, and these are the answers of May 2014 (https://wiki.dereth.network/wiki/The_Quest_for_Freedom)" }
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.085
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000051
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.1
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000052
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.15
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000053
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+extent = 1.0
+message = "SocietyRankCelhan_601"
+min = 601
+max = 2147483647
+stat = 287
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "BlackMarketBlackCoralGolemKilltaskWait"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "If you return to me in a days time, I may have another task for you in the Dark Isle."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+delay = 0.5
+extent = 1.0
+message = "You must wait %tqt before attempting this quest again."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "BlackMarketBlackCoralGolemKilltask@KillTaskInProgress"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "BlackMarketBlackCoralGolemKilltask@KillTaskCompleted"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "BlackMarketBlackCoralGolemKilltask@KillTaskCompleted"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Well done, well done indeed. You have proven your skill and honored my task. I thank you. Here is the reward promised."
+
+[[weenie.emote.action]]
+type = "AwardNoShareXP"
+order = 1
+extent = 1.0
+amount_64 = 100000000
+hero_xp_64 = 0
+
+[[weenie.emote.action]]
+type = "Give"
+order = 2
+extent = 1.0
+destination_type = 0
+weenie_class_id = 48746
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 3
+extent = 1.0
+message = "BlackMarketBlackCoralGolemKilltaskWait"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 4
+extent = 1.0
+message = "BlackMarketBlackCoralGolemKilltask"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "BlackMarketBlackCoralGolemKilltaskWait"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "BlackMarketBlackCoralGolemKilltask@KillTaskInProgress"
+min = 1
+max = 2147483647
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "BlackMarketBlackCoralGolemKilltask@KillTaskCompleted"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You've killed %tqc out of %tqm Black Coral Golems."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "Once you've killed 20 Black Coral Golems, I will reward you. Keep up the good work."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "BlackMarketBlackCoralGolemKilltask@KillTaskInProgress"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "It is an honor to greet you. I have a proposition for you, if you are interested. There are some recent additions to the Isle known as the Dark Isle, specifically the Black Coral Golems. If you would be willing to go there and prove your prowess by destroying 20 of these strange golems, I will reward you handsomely for your actions."
+
+[[weenie.emote.action]]
+type = "SetQuestCompletions"
+order = 1
+extent = 1.0
+message = "BlackMarketBlackCoralGolemKilltask"
+amount = 0
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "SocietyRankCelhan_601"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "QuestDialouge"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "SocietyRankEldweb_601"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "QuestDialouge"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "SocietyRankRadblo_601"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "QuestDialouge"
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "SocietyRankCelhan_601"
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+extent = 1.0
+message = "SocietyRankEldweb_601"
+min = 601
+max = 2147483647
+stat = 288
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "SocietyRankEldweb_601"
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+extent = 1.0
+message = "SocietyRankRadblo_601"
+min = 601
+max = 2147483647
+stat = 289
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "SocietyRankRadblo_601"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You must be a Lord in your Society to assist me."
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "QuestDialouge"
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 1
+extent = 1.0
+message = "BlackMarketBlackCoralGolemKilltaskWait"

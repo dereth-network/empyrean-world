@@ -1,0 +1,205 @@
+[[weenie]]
+class = 31932
+prov = { from = "authored", by = "Dereth Network", note = "inferred: the patch's page cuts quest timers to 20 hours, and these are the answers of May 2014 (https://wiki.dereth.network/wiki/The_Quest_for_Freedom)" }
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.085
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000051
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.1
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000052
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.15
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000053
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.2
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000054
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+extent = 1.0
+message = "Dayla Bint Kazm awakens from her trance."
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 2
+extent = 1.0
+message = "ShallowsGorgerKillTask"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "ShallowsGorgerKillTask"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "I speak for it."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "It bids me to tell you that it is pleased."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "Return in a day and perhaps another task may be asked of you."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "shallowsgorgerkillcount@50"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "I speak for it."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "It has chosen to reward you for completing the task it set before you."
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 2
+extent = 1.0
+message = "ShallowsGorgerKillTask"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 3
+extent = 1.0
+message = "shallowsgorgerkillcount"
+
+[[weenie.emote.action]]
+type = "AwardNoShareXP"
+order = 4
+extent = 1.0
+amount_64 = 35000000
+hero_xp_64 = 0
+
+[[weenie.emote.action]]
+type = "AddCharacterTitle"
+order = 5
+extent = 1.0
+amount = 121
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 6
+delay = 1.0
+extent = 1.0
+message = "It awards you the title of Shallows Shark Nemesis."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "shallowsgorgerkillcount@1-49"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "It sees you haven't completed your task. Return to me when you've killed 50 Shallows Gorgers."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "ShallowsGorgerKillTask"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "shallowsgorgerkillcount@50"
+min = 50
+max = 2147483647
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "shallowsgorgerkillcount@50"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "shallowsgorgerkillcount@1-49"
+min = 1
+max = 49
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "shallowsgorgerkillcount@1-49"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "I speak for it."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "It bids me to tell you to kill 50 of the Shallows Gorgers."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "Go now!"
+
+[[weenie.emote.action]]
+type = "SetQuestCompletions"
+order = 3
+extent = 1.0
+message = "shallowsgorgerkillcount"
+amount = 0

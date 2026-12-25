@@ -1,0 +1,152 @@
+[[weenie]]
+class = 34822
+prov = { from = "authored", by = "Dereth Network", note = "inferred: the patch's page cuts quest timers to 20 hours, and these are the answers of May 2014 (https://wiki.dereth.network/wiki/The_Quest_for_Freedom)" }
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.045
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000053
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.095
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000052
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.1
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000051
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 1
+extent = 1.0
+message = "GurukFiendKillTask"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "GurukFiendKillTask"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "After seeing you hunt down those Guruk I'm not sure who's more fiendish you or them! You've certainly made them think twice about threatening our town. Come back tomorrow though, they may decide that it's safe to start their fiendish schemes again."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "gurukfiendkillcount@30"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "By the fungal roots, you humans can hunt better than anyone I've ever seen! Maybe you can stay around for awhile. Here's your reward."
+
+[[weenie.emote.action]]
+type = "AwardNoShareXP"
+order = 1
+extent = 1.0
+amount_64 = 70000000
+hero_xp_64 = 0
+
+[[weenie.emote.action]]
+type = "AddCharacterTitle"
+order = 2
+extent = 1.0
+amount = 479
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+extent = 1.0
+message = "You will be forever remembered as a \"Fiendish Huntsman\"."
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 4
+extent = 1.0
+message = "GurukFiendKillTask"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 5
+extent = 1.0
+message = "gurukfiendkillcount"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "gurukfiendkillcount@1-29"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "I see that the hunt is progressing! Keep up the good work, and return to me when you have killed all 30 Guruk Fiend."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "GurukFiendKillTask"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "gurukfiendkillcount@30"
+min = 30
+max = 2147483647
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "gurukfiendkillcount@30"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "gurukfiendkillcount@1-29"
+min = 1
+max = 29
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "gurukfiendkillcount@1-29"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "If there's a more dangerous Guruk than the Guruk Fiend I don't know of it. They are more cunning than the average Guruk and stronger too. They've been trying to get into our town's caverns ever since Torgluuk passed through. Go and kill 30 of the cunning fiends lurking in the lower Southern Catacombs and I'll reward you for your help."
+
+[[weenie.emote.action]]
+type = "SetQuestCompletions"
+order = 1
+extent = 1.0
+message = "gurukfiendkillcount"
+amount = 0

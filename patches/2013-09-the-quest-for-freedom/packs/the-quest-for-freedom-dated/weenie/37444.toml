@@ -1,0 +1,67 @@
+[[weenie]]
+class = 37444
+prov = { from = "authored", by = "Dereth Network", note = "inferred: the patch's page cuts quest timers to 20 hours, and these are the answers of May 2014 (https://wiki.dereth.network/wiki/The_Quest_for_Freedom)" }
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 37450
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "An egg has been found within the keep?  I shall remain vigilant, then, though for now the threat is lessened.  Thank you.  Come back in a day - we may have need of your services again."
+
+[[weenie.emote.action]]
+type = "AwardLevelProportionalXP"
+order = 2
+extent = 1.0
+min_64 = 0
+max_64 = 11876313
+display = false
+percent = 0.4
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 3
+extent = 1.0
+message = "BeachFortMoarsmenComplete_0508"
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 1
+extent = 1.0
+message = "BeachFortMoarsmenComplete_0508"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "BeachFortMoarsmenComplete_0508"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Greetings, valiant one. Relative peace currently reigns over this place."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "BeachFortMoarsmenComplete_0508"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Greetings, valiant one. I would defend this place from harm, but this fort is far from reinforcements, and I cannot leave to fight the monsters upon the beach. Destroy them and bring me a token of your victory."

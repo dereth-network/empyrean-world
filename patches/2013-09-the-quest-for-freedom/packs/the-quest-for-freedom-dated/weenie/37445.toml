@@ -1,0 +1,67 @@
+[[weenie]]
+class = 37445
+prov = { from = "authored", by = "Dereth Network", note = "inferred: the patch's page cuts quest timers to 20 hours, and these are the answers of May 2014 (https://wiki.dereth.network/wiki/The_Quest_for_Freedom)" }
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 37451
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "I see that the evil continues to spawn.  We may need you in a day - come back then, if you are willing to fight these things off once more."
+
+[[weenie.emote.action]]
+type = "AwardLevelProportionalXP"
+order = 2
+extent = 1.0
+min_64 = 0
+max_64 = 20648005
+display = false
+percent = 0.3
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 3
+extent = 1.0
+message = "AyanBaqurMoarsmenComplete_0508"
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 1
+extent = 1.0
+message = "AyanBaqurMoarsmenComplete_0508"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "AyanBaqurMoarsmenComplete_0508"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "The moarsmen have not stirred since you dealt with them.  Thank you again."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "AyanBaqurMoarsmenComplete_0508"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Would you like to do us a favor, sir? There is a fortress of moarsmen down near the festival stone. I think they may potentially pose a threat to the town, unless we strike first. If you find anything of interest there, come back and give it to me."
