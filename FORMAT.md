@@ -342,6 +342,8 @@ empyrean-import world build --world world.toml [--layer <id>] --out world.pack [
     than the iteration, among the pair's and the captures'.
   - `{ records = [<record id>, ...], from = "<capture>" }`: the named records as that capture holds
     them, including a season or a changed dungeon missing from the month's own captures.
+  - `{ base_records = [<record id>, ...] }`: the named records as the base pair has them, however late,
+    for what a later patch sent again and no capture holds as it was.
   - A cell step `{ landblocks = [0x7200, 0x7300], from = "<capture>" }`
     takes each named block's terrain, header and rooms together. Use distinct
     16-bit block numbers and a capture of the same file era. Missing rooms
