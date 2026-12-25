@@ -488,20 +488,22 @@ and 2014-01-09, the installs aside.
 
 ## Era systems
 
-Each of the 88 era systems (the era tables' `EraFeatures`) is placed at the patch that brought it or took it
-away: `FEATURES.toml` lists them with the wiki page that says so, and each of the 47 patches that changes
+Each of the 92 era systems (the era tables' `EraFeatures`) is placed at the patch that brought it or took it
+away: `FEATURES.toml` lists them with the wiki page that says so, and each of the 49 patches that changes
 any has a `features.toml` beside its `patch.toml`. The world's builder reads them: each layer has the base
 era's systems, switched by every patch up to it, and its pack carries them, so a 2008 layer plays 2008's
 systems. Throne of Destiny's `features.toml` starts the end of retail's era (`era = "eor"`): from 2005-07
 the world is drawn from the later data files.
 
-- **83 dated:** the linked patch page or its release notes name the change.
-- **4 inferred**, each with its reason:
+- **86 dated:** the linked patch page or its release notes name the change.
+- **5 inferred**, each with its reason:
   - `fellowship_share_loot`, at A Reign of Stone (2001-04): a later letter names "fellowship
     loot-sharing" among April 2001's features;
   - `spell_charge`, taken to have gone with the spell economy at Castling (2002-06);
   - `swear_xp_cost`, off at Throne of Destiny: the wiki has it only as current before the expansion,
     and the client lost it then;
+  - `level_eight_filter`, at Foolish Ambition (2008-03): the letter only says that the spellbook "has been
+    reorganized in preparation for level 8 spells", which came that August;
   - `allegiance_house_commands`, at The Price of Loyalty (2006-05): the client gained it between June 2005
     and May 2006.
 - **1 unmapped:** `component_burn_skill_discount`. Nothing dates it.
@@ -525,6 +527,9 @@ their patch notes, the client's builds giving the bracket.
 (2010-11), Shield, Recklessness, Sneak Attack and Dirty Fighting (2012-02, with the weapon skill revamp) and
 Summoning (2013-02). Without one a character can neither start with the skill nor train it.
 
+**The spellcasting panel's tabs came in three steps** (table version 10): five in 2000-05 (`spell_tabs`), seven in
+2002-05 (`seven_spell_tabs`), eight in 2010-11 (`eighth_spell_tab`).
+
 **Against the era tables, nothing disagrees.** Launch's set is exactly the base's, Infiltration's is what
 the patches up to 2005-02 have turned on, and the end of retail's is what they have by 2014-05. The one
 exception is that `component_burn_skill_discount`, on in Infiltration and the end of retail, can't be
@@ -534,7 +539,7 @@ Some flags hold more than one change: the date is when the first part arrived.
 - `fellowship_auto_accept`: before 2002-11 no fellowship request asked at all.
 - `pre_order_items_and_rares`: rares came 2005-07, real-time rares 2006-02.
 - Others came in stages: `ratings` (2009 to 2013), `item_enchantment_redirection` (armor 2004-06),
-  `allegiance_officers_and_bans`, `tinkering` and `spell_tabs`.
+  `allegiance_officers_and_bans` and `tinkering`.
 
 **Changes the wiki shows arriving that no flag covers** are `FEATURES.toml`'s `[[unflagged]]` rows, each at
 its patch: content, or rules the server has no switch for. Nothing reads them.
@@ -550,7 +555,7 @@ its patch: content, or rules the server has no switch for. Nothing reads them.
 - the Olthoi's player-killer island and its Slag currency (2010-11);
 - loot tier 8 (2013-02);
 - weapon tailoring (2013-08);
-- the Coliseum, Paragon weapons and Enlightenment (2014-03).
+- the Coliseum, Paragon weapons, and Enlightenment beyond its line on an appraised character (2014-03).
 
 ## Settled (2026-11-23)
 

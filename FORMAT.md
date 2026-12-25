@@ -434,8 +434,9 @@ empyrean-import world build --world world.toml [--layer <id>] --out world.pack [
   ```
 
   A `keep` holds only where the snapshot's own value is the one of the checkpoint before. A field the two
-  snapshots give different values is a change of the checkpoint, not drift: it is set whatever `drift.toml`
-  says. To keep another value there, set it in a row of the checkpoint's own layer.
+  snapshots give different values is a change of the checkpoint, not drift, and so is every field of an item
+  that only the later one has: it is set whatever `drift.toml` says, and no check mentions it. To keep
+  another value there, set it in a row of the checkpoint's own layer.
 
 `empyrean-world-db checkpoints <world.toml>` prints, for each checkpoint, how its placements were keyed,
 what it changed of the snapshot before it, kind by kind, and what the fold finds.
