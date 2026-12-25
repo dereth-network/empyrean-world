@@ -1,0 +1,283 @@
+[[weenie]]
+class = 87752
+class_name = "ace87752-diseasedtaintedcarenziliver"
+type = "Creature"
+last_modified = "2022-08-22 03:09:27"
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: one of the livers of the quest that comes with this patch (https://wiki.dereth.network/wiki/Carenzi_Plague)" }
+
+[weenie.int]
+ItemType = 16
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+PhysicsState = 6292504
+RadarBlipColor = 3
+Lifespan = 240
+
+[weenie.bool]
+Stuck = true
+IgnoreCollisions = true
+ReportCollisions = true
+GravityStatus = true
+Attackable = false
+ReportCollisionsAsEnvironment = true
+AllowEdgeSlide = true
+AiImmobile = true
+DontTurnOrMoveWhenGiving = true
+NpcLooksLikeObject = true
+
+[weenie.float]
+UseRadius = 5.0
+
+[weenie.string]
+Name = "Diseased Tainted Carenzi Liver"
+ShortDesc = "This is the liver from a now-deceased carenzi.  You can use it to more closely examine it, but you can't bring yourself to put it into your pack - you have no idea how healthy it is.  Aun Teriona, near the town of Bluespire, is said to concern himself with the carenzi population."
+
+[weenie.did]
+Setup = 0x0200164B
+MotionTable = 0x09000024
+SoundTable = 0x20000014
+Icon = 0x06006713
+PhysicsEffectTable = 0x3400002B
+
+[weenie.attribute]
+Strength = { init_level = 10 }
+Endurance = { init_level = 10 }
+Quickness = { init_level = 10 }
+Coordination = { init_level = 10 }
+Focus = { init_level = 10 }
+Self = { init_level = 10 }
+
+[weenie.vital]
+MaxHealth = {}
+MaxStamina = {}
+MaxMana = {}
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "AunTeriona_Flag"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "AunTeriona_Flag"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "DiseasedTaintedLiver_Completed"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "DiseasedTaintedLiver_Completed"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You look for any sign of illness, but this liver looks healthy."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "CarenziPlagueStarted"
+
+[[weenie.emote.action]]
+type = "IncrementQuest"
+extent = 1.0
+message = "DiseasedTaintedLiver_Counter"
+amount = 1
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+order = 1
+extent = 1.0
+message = "DiseasedTaintedLiver_Counter@13"
+min = 13
+max = 2147483647
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "DiseasedTaintedLiver_Counter@13"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You've slain all the sick Tainted Carenzi that you needed to in order to prevent the sickness from spreading!"
+
+[[weenie.emote.action]]
+type = "AwardLevelProportionalXP"
+order = 1
+extent = 1.0
+min_64 = 0
+max_64 = 56184660
+display = false
+percent = 0.3
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 2
+extent = 1.0
+message = "DiseasedTaintedLiver_Completed"
+
+[[weenie.emote.action]]
+type = "DeleteSelf"
+order = 3
+extent = 1.0
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "DiseasedTaintedLiver_Counter@10-12"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You've slain over three-quarters of the total number of diseased carenzi that you must to halt the spread of the plague."
+
+[[weenie.emote.action]]
+type = "DeleteSelf"
+order = 1
+extent = 1.0
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "DiseasedTaintedLiver_Counter@4-9"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You've slain over half the total number of diseased carenzi that you must to halt the spread of the plague."
+
+[[weenie.emote.action]]
+type = "DeleteSelf"
+order = 1
+extent = 1.0
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "DiseasedTaintedLiver_Counter@1-3"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You've slain over a quarter of the total number of diseased carenzi that you must to halt the spread of the plague."
+
+[[weenie.emote.action]]
+type = "DeleteSelf"
+order = 1
+extent = 1.0
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "DiseasedTaintedLiver_Counter@1-12"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You look closely at this liver, and realize that it is too late! The plague has spread too far, and you have condemned a portion of the carenzi population to horrible, slow, painful deaths."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "DiseasedTaintedLiver_Completed"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "CarenziPlagueStarted"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "DiseasedTaintedLiver_Counter@13"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "DiseasedTaintedLiver_Counter@10-12"
+min = 10
+max = 12
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "DiseasedTaintedLiver_Counter@10-12"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "DiseasedTaintedLiver_Counter@4-9"
+min = 4
+max = 9
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "DiseasedTaintedLiver_Counter@4-9"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "DiseasedTaintedLiver_Counter@1-3"
+min = 1
+max = 3
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "CarenziPlagueStarted"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "DiseasedTaintedLiver_Counter@1-12"
+min = 1
+max = 12
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "DiseasedTaintedLiver_Counter@1-12"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "As you examine this liver more closely, you are convinced that the local population of Carenzi has fallen ill. They are going to die no matter what, but the damage can be mitigated to the rest of the carenzi population if you were to kill the ill ones in the area within two hours. Culling 12 additional Carenzi with diseased livers should solve the problem."
+
+[[weenie.emote.action]]
+type = "IncrementQuest"
+order = 1
+extent = 1.0
+message = "DiseasedTaintedLiver_Counter"
+amount = 1
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 2
+extent = 1.0
+message = "CarenziPlagueStarted"
+
+[[weenie.emote.action]]
+type = "DeleteSelf"
+order = 3
+extent = 1.0
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "AunTeriona_Flag"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You examine the liver, but, since you're not really sure what you're looking for, find nothing."
