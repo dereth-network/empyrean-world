@@ -3,6 +3,7 @@
 ## Unreleased
 
 - End of retail: trophies and many quests give the higher experience retail paid from January 2011.
+- End of retail: shadow armor altered with an elemental stone has 20 more armor.
 - Launch: creatures stand in the right rooms in nine dungeons, and four empty places have theirs.
 
 ## 0.2.0 (2026-12-24)
