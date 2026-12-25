@@ -21,6 +21,9 @@ What the recordings change, in the pack `may-patch-recorded` and by the `keep` l
 - **Two more ways in:** Crossing the Threshold of Darkness and the descent into the Mhoire catacombs lead where players
   arrived, not to Fort Tununska.
 - **Nine generators** in 0194, 01E4, 01EF and 665E stand in the room the things recorded beside them were in.
+- **Hot spots:** the shadow floor of 00A7, whose rooms copy 02B0's; one spot of hot air in 0056, two of spores in 007A and one of mana in
+  C4F2, each where players were hit or fed. The hot air's damage is inferred. Two acid floors, the electric floor of 5953 and the ley
+  lines say what the recordings have.
 - **Weapon glyphs:** loot gives 37370 for Light Weapons and 37371 for Missile Weapons, where ACE's data has 37339 and 37338.
   Every kind makes its scroll, and the Component Exchanger takes and gives each (`may-patch-glyphs`).
 - **The Lyceum Hood** is in loot of tier 6 and up, as often as it lay in corpses, and loot makes it from the recorded numbers
