@@ -18,4 +18,4 @@ The Tumerok clans that had stood in the open since August 2001 move into their t
 ## Ulgrim at home
 
 [Ulgrim is back in his house](https://wiki.dereth.network/wiki/Ulgrim's_Recall_Scroll) on his island from this month, and gives the Casting Stein for his brew. He stands where his small
-copy does from March 2004, when he leaves for Ayan Baqur. That spot is inferred.
+copy does from March 2004, when he leaves for Dryreach. That spot is inferred.

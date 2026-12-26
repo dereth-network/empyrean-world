@@ -21,3 +21,9 @@ notes don't name come; the drudges of before stay until August 2003.
 "[Jewelry now has a chance to be generated with heritage requirements](https://wiki.dereth.network/wiki/Announcements_-_2002/12_-_The_Hall_of_the_Tusker_King)": a tenth
 of it, the share in the recordings of 2017. A third of magic casters are for one heritage from here on too. The share is
 the recordings'; the month is inferred, for no page says when casters began.
+
+## Ulgrim's Recall
+
+The spell is new, and [leads to where Ulgrim is](https://wiki.dereth.network/wiki/Ulgrim's_Recall_Scroll), which changes in January, February, March and April 2003, April and October
+2004, and October and November 2005. In Ayan Baqur and at the Mountain Retreat it uses retail's own spots; the others
+are inferred, a few steps from him. In September 2002 he left for Xarabydun, and this month he is home again.
