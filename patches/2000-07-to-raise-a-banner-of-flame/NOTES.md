@@ -21,10 +21,11 @@ What isn't recorded:
 - The letter of September (https://wiki.dereth.network/wiki/Announcements_-_2000/09_-_Twilight's_Gleaming) says the Firestorm of Mount Esper, the Hellfires of Mount Lethe and Tenkarrdun and the
   Relic Bones of the port had stats of their own until then. They have their brethren's from the first.
 - What stood with the Tenkarrdun Hellfire where January 2003's golems stand later: nothing does.
-- Both mountains had another shape until August 2004. The spots are February 2005's, on this month's ground.
+- Both mountains had another shape until August 2004. The spots are February 2005's, on this month's ground. The fifteen
+  of Mount Esper's island come with it in August 2004: until then they are open water, where nothing stands.
 - Where the Firestorm of Mount Esper stood. The [wiki](https://wiki.dereth.network/wiki/Mount_Esper_Firestorm) has it in the middle of the crater, but
   [the island there](https://wiki.dereth.network/wiki/From_the_Darkness_Born) came in 2004, and nothing can stand on the lake before it. Until then it is on the shore
-  by the village. Most of its lesser flames have their spots on the water, so few of them appear.
+  by the village.
 
 ## Creatures whose own pages say later
 

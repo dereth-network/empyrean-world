@@ -15,6 +15,7 @@ The patch notes themselves are the original game's text, so they are linked here
 [The month's page](https://wiki.dereth.network/wiki/From_the_Darkness_Born) gives Mount Esper a volcanic island in the middle of its lake and Mount Lethe a flow of magma
 up to its peak. No data file of this month has either mountain, so their land is September's. The eruption's creatures and
 fires take February 2005's spots on it with this month, and the Firestorm leaves the shore for the island (`from-the-darkness-born-eruption`).
+The island's own fifteen spots of lesser flames and steam come with it.
 
 ## The month's other land
 
