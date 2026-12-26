@@ -24,6 +24,12 @@ What the recordings change, in the pack `may-patch-recorded` and by the `keep` l
 - **Hot spots:** the shadow floor of 00A7, whose rooms copy 02B0's; one spot of hot air in 0056, two of spores in 007A and one of mana in
   C4F2, each where players were hit or fed. The hot air's damage is inferred. Two acid floors, the electric floor of 5953 and the ley
   lines say what the recordings have.
+- **Spots where nothing stood** (`may-patch-spots`): four levers of 008B, two Empyrean Sun Stones in 0188, Haruko the barber,
+  three Scorching Flames in 5861 and an Ensorcelled Weapon in 5863. Which door each lever opens is inferred. ACE's data has 37
+  more creatures and things that nothing brings up. They stay out: 17 are made by something else, 5 are second copies, 13 weren't
+  there and no recording reaches the other 2.
+- **Ley Lines** stand in the three Mana Forges, in 8B64 and at Northwatch Castle, and burn for 300 to 400 before protection. The
+  damage is inferred from hits on well-protected players.
 - **Weapon glyphs:** loot gives 37370 for Light Weapons and 37371 for Missile Weapons, where ACE's data has 37339 and 37338.
   Every kind makes its scroll, and the Component Exchanger takes and gives each (`may-patch-glyphs`).
 - **The Lyceum Hood** is in loot of tier 6 and up, as often as it lay in corpses, and loot makes it from the recorded numbers

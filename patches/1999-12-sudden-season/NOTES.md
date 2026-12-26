@@ -9,6 +9,12 @@ The patch notes themselves are the original game's text, so they are linked here
 - [Announcements](https://wiki.dereth.network/wiki/Announcements_-_1999/12_-_Sudden_Season)
 - [Release notes](https://wiki.dereth.network/wiki/Announcements_-_1999/12_-_Sudden_Season#Release_Notes)
 
+## The Advocates
+
+The [Advocate Dungeon](https://wiki.dereth.network/wiki/Advocate_Dungeon)'s portal stands in the hall of the Advocate Ruins until February 2001, for level 126 and up.
+Its page gives the hall; the spot inside is inferred. Nothing shows an exit. Launch doesn't have the portal yet:
+[`proposed/advocate-portal`](../../proposed/advocate-portal/README.md) says why.
+
 ## The first winter
 
 The packs after the dated rows reconstruct the following parts of the patch. The
