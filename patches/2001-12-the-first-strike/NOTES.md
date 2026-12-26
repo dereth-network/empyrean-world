@@ -16,3 +16,8 @@ The patch notes themselves are the original game's text, so they are linked here
 
 The coats can be lost at a death this month. [January's
 letter](https://wiki.dereth.network/wiki/Announcements_-_2002/01_-_Flesh_and_Blood) ends that.
+
+## The low creatures do not attack first
+
+Seventeen of the weakest creatures leave players alone until they are attacked, as the [letter of January 2002](https://wiki.dereth.network/wiki/Announcements_-_2002/01_-_Flesh_and_Blood) says
+of this month. In May 2002 they attack again, and peaceful ones of their own take their place in the open.

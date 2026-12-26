@@ -2,7 +2,7 @@
 class = 19713
 class_name = "arcanumalchemist"
 type = "Creature"
-prov = { from = "source", source = "ACE-World-16PY", revision = "v0.8.8", note = "named in the notes of 2002-05-hidden-vein (listed as new)" }
+prov = { from = "source", source = "ACE-World-16PY", revision = "v0.8.8", note = "named in the notes of 2002-05-hidden-vein (listed as new); inferred: she gives the two books she wrote until her apprentice does in June 2003, as the Emissary of this month sends players to her; her words are of later months and of Alaine's (https://wiki.dereth.network/wiki/Isparian_Weapons_Quest)" }
 
 [weenie.int]
 ItemType = 16
@@ -121,3 +121,59 @@ substyle = 0x41000003
 type = "Motion"
 extent = 1.0
 motion = 0x13000088
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x41000003
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "Welcome to the Arcanum Alchemists Guild! My name is Ciandra, I'm the guild's leading Alchemist."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+delay = 1.0
+extent = 1.0
+message = "Here -- I have literature that explains all this."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 4
+extent = 1.0
+destination_type = 0
+weenie_class_id = 20014
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Give"
+order = 5
+extent = 1.0
+destination_type = 0
+weenie_class_id = 20015
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 6
+delay = 1.0
+extent = 1.0
+message = "The locations of the Research Facility and the Fathomless Chasm are written on the flyleaves."

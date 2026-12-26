@@ -25,5 +25,5 @@ came with them.
 
 ## The Staff of the Nomads
 
-Its two halves lie in [Anadil's Tomb](https://wiki.dereth.network/wiki/Anadil's_Tomb) and make the first staff, until March 2003 brings the present one. The tomb was
+Its two halves lie in [Anadil's Tomb](https://wiki.dereth.network/wiki/Anadil's_Tomb) and make the first staff, as Anadil's own have since November 2000, until March 2003 brings the present one. The tomb was
 locked then. No source says how hard the lock was or what opened it, so it is open.

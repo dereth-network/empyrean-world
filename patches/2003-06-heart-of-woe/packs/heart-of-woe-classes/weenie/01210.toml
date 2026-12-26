@@ -1,0 +1,123 @@
+[[weenie]]
+class = 1210
+class_name = "mercenary"
+type = "Creature"
+prov = { from = "source", source = "ACE-World-16PY", revision = "v0.8.8", note = "inferred: the Mercenary of level 115, whose page says Heart of Woe; it stands only in Heart of Innocence, which came with it" }
+
+[weenie.attribute]
+Coordination = { init_level = 230 }
+Endurance = { init_level = 200 }
+Focus = { init_level = 80 }
+Quickness = { init_level = 210 }
+Self = { init_level = 80 }
+Strength = { init_level = 230 }
+
+[weenie.body_part]
+Abdomen = { armor_vs_acid = 225, armor_vs_bludgeon = 248, armor_vs_cold = 90, armor_vs_electric = 135, armor_vs_fire = 90, armor_vs_pierce = 225, armor_vs_slash = 203, base_armor = 225, bh = 3, d_type = 4, mlb = 0.17, mlf = 0.17, mrb = 0.17, mrf = 0.17 }
+Chest = { armor_vs_acid = 225, armor_vs_bludgeon = 248, armor_vs_cold = 90, armor_vs_electric = 135, armor_vs_fire = 90, armor_vs_pierce = 225, armor_vs_slash = 203, base_armor = 225, bh = 2, d_type = 4, hlb = 0.44, hlf = 0.44, hrb = 0.44, hrf = 0.44, mlb = 0.17, mlf = 0.17, mrb = 0.17, mrf = 0.17 }
+Foot = { armor_vs_acid = 225, armor_vs_bludgeon = 248, armor_vs_cold = 90, armor_vs_electric = 135, armor_vs_fire = 90, armor_vs_pierce = 225, armor_vs_slash = 203, base_armor = 225, bh = 3, d_type = 4, d_val = 2, d_var = 0.75, llb = 0.22, llf = 0.22, lrb = 0.22, lrf = 0.22 }
+Hand = { armor_vs_acid = 225, armor_vs_bludgeon = 248, armor_vs_cold = 90, armor_vs_electric = 135, armor_vs_fire = 90, armor_vs_pierce = 225, armor_vs_slash = 203, base_armor = 225, bh = 2, d_type = 4, d_val = 2, d_var = 0.75, mlb = 0.2, mlf = 0.2, mrb = 0.2, mrf = 0.2 }
+Head = { armor_vs_acid = 225, armor_vs_bludgeon = 248, armor_vs_cold = 90, armor_vs_electric = 135, armor_vs_fire = 90, armor_vs_pierce = 225, armor_vs_slash = 203, base_armor = 225, bh = 1, d_type = 4, hlb = 0.33, hlf = 0.33, hrb = 0.33, hrf = 0.33 }
+LowerArm = { armor_vs_acid = 225, armor_vs_bludgeon = 248, armor_vs_cold = 90, armor_vs_electric = 135, armor_vs_fire = 90, armor_vs_pierce = 225, armor_vs_slash = 203, base_armor = 225, bh = 2, d_type = 4, mlb = 0.3, mlf = 0.3, mrb = 0.3, mrf = 0.3 }
+LowerLeg = { armor_vs_acid = 225, armor_vs_bludgeon = 248, armor_vs_cold = 90, armor_vs_electric = 135, armor_vs_fire = 90, armor_vs_pierce = 225, armor_vs_slash = 203, base_armor = 225, bh = 3, d_type = 4, llb = 0.6, llf = 0.6, lrb = 0.6, lrf = 0.6 }
+UpperArm = { armor_vs_acid = 225, armor_vs_bludgeon = 248, armor_vs_cold = 90, armor_vs_electric = 135, armor_vs_fire = 90, armor_vs_pierce = 225, armor_vs_slash = 203, base_armor = 225, bh = 1, d_type = 4, hlb = 0.23, hlf = 0.23, hrb = 0.23, hrf = 0.23, mlb = 0.03, mlf = 0.03, mrb = 0.03, mrf = 0.03 }
+UpperLeg = { armor_vs_acid = 225, armor_vs_bludgeon = 248, armor_vs_cold = 90, armor_vs_electric = 135, armor_vs_fire = 90, armor_vs_pierce = 225, armor_vs_slash = 203, base_armor = 225, bh = 3, d_type = 4, llb = 0.18, llf = 0.18, lrb = 0.18, lrf = 0.18, mlb = 0.13, mlf = 0.13, mrb = 0.13, mrf = 0.13 }
+
+[weenie.bool]
+Ethereal = false
+IgnoreCollisions = false
+ReportCollisions = true
+Stuck = true
+
+[[weenie.create_list]]
+destination_type = 9
+shade = 0.95
+
+[[weenie.create_list]]
+destination_type = 9
+shade = 0.95
+
+[[weenie.create_list]]
+destination_type = 9
+shade = 0.95
+
+[weenie.did]
+CombatTable = 0x30000000
+Icon = 0x06001036
+MotionTable = 0x09000001
+PhysicsEffectTable = 0x34000004
+Setup = 0x02000001
+SoundTable = 0x20000001
+
+[[weenie.event_filter]]
+event = 94
+
+[[weenie.event_filter]]
+event = 414
+
+[weenie.float]
+ArmorModVsAcid = 1.0
+ArmorModVsBludgeon = 1.1
+ArmorModVsCold = 0.4
+ArmorModVsElectric = 0.6
+ArmorModVsFire = 0.4
+ArmorModVsPierce = 1.0
+ArmorModVsSlash = 0.9
+FocusedProbability = 0.5
+HealthRate = 0.16
+HeartbeatInterval = 5.0
+HeartbeatTimestamp = 0.0
+ManaRate = 1.0
+ObviousRadarRange = 10.0
+ResistAcid = 0.35
+ResistBludgeon = 0.35
+ResistCold = 0.35
+ResistElectric = 0.35
+ResistFire = 0.35
+ResistHealthBoost = 1.0
+ResistHealthDrain = 1.0
+ResistManaBoost = 1.0
+ResistManaDrain = 1.0
+ResistPierce = 0.35
+ResistSlash = 0.35
+ResistStaminaBoost = 1.0
+ResistStaminaDrain = 1.0
+StaminaRate = 2.5
+VisualAwarenessRange = 30.0
+
+[weenie.int]
+AiAllowedCombatStyle = 131
+ArmorType = 0
+CombatMode = 2
+ContainersCapacity = -1
+CreatureType = 31
+ItemType = 16
+ItemUseable = 1
+ItemsCapacity = -1
+Level = 115
+Mass = 120
+PhysicsState = 1032
+ShowableOnRadar = 2
+TargetingTactic = 13
+XpOverride = 24650
+
+[weenie.skill]
+ArcaneLore = { init_level = 250, last_used_time = 298.9567528573418, sac = 3 }
+Bow = { init_level = 160, last_used_time = 298.9567528573418, sac = 3 }
+Crossbow = { init_level = 160, last_used_time = 298.9567528573418, sac = 3 }
+Dagger = { last_used_time = 298.9567528573418, sac = 3 }
+MagicDefense = { init_level = 300, last_used_time = 298.9567528573418, sac = 3 }
+MeleeDefense = { init_level = 275, last_used_time = 298.9567528573418, sac = 3 }
+MissileDefense = { init_level = 400, last_used_time = 298.9567528573418, sac = 3 }
+Sword = { init_level = 270, last_used_time = 298.9567528573418, sac = 3 }
+ThrownWeapon = { init_level = 160, last_used_time = 298.9567528573418, sac = 3 }
+
+[weenie.string]
+HeritageGroup = "Aluvian"
+Name = "Mercenary"
+Sex = "Male"
+
+[weenie.vital]
+MaxHealth = { current_level = 250, init_level = 150 }
+MaxMana = { current_level = 80 }
+MaxStamina = { current_level = 330, init_level = 130 }

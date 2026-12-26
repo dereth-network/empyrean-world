@@ -37,8 +37,9 @@ The wiki's pages for a few creatures drafted here give a later patch. They stay,
 - the Ascendant Drudge (7091, September 2001) and the Platinum Golem (7097, September 2002) are inferred: their camps
   (7139, 7145) are numbered with the camps of Aerlinthe, which opened this month, and its caldera's generator makes both.
 
-The Ashen Bones (7780, February 2003) and June's Titanium Armoredillo (7083, February 2003) are drafted by their numbers,
-but nothing a player can reach makes the Armoredillo before January 2003, or the Bones before February.
+The Ashen Bones (7780) are drafted by their number, but nothing a player can reach makes them before February 2003, the
+month of their page. June's Titanium Armoredillo (7083) comes in January 2003, with the spawner that first brings up its
+camp.
 
 ## The Shadow armor
 
