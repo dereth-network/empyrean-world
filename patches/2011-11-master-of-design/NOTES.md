@@ -14,3 +14,9 @@ The patch notes themselves are the original game's text, so they are linked here
 - [The wiki's page for Master of Design](https://wiki.dereth.network/wiki/Master_of_Design)
 - [Announcements](https://wiki.dereth.network/wiki/Announcements_-_2011/11_-_Master_of_Design)
 - [Release notes](https://wiki.dereth.network/wiki/Master_of_Design#Release_Notes)
+
+## Halvor's wait
+
+Halvor keeps a player waiting after he has had Wardley's things. In ACE's data he asks for marks nobody sets
+(`FrozenWightLairComplete1111_2` and `_3`) when he is handed them, so he paid every time. They are a second and a third answer to
+the one mark he sets, `@2` and `@3`.

@@ -98,3 +98,21 @@ The patch notes themselves are the original game's text, so they are linked here
 - [Release notes](https://wiki.dereth.network/wiki/May_Patch#Release_Notes)
 - [The 2015-05-14 hotfix](https://wiki.dereth.network/wiki/May_2015_Hotfix)
 - [The 2015-06-12 hotfix](https://wiki.dereth.network/wiki/June_2015_Hotfix)
+
+## Waits
+
+Three kinds are changed here:
+
+- **Misspelled marks** (`may-patch-waits`): Selaina's wait for the Ornate Armor Writ and Halvor's for Wardley's things hold, as in the
+  months before. ACE's data has them ask for marks nobody sets.
+- **Recorded waits** (`may-patch-recorded`): the skill and attribute resets wait 27 days, not 30. Both were refused in January 2017,
+  with 26d 23h 41m and 26d 23h 29m left.
+- **By the pages and the release notes** (`may-patch-waits`), by the owner's ruling of 2026-12-26 (#2041), though no recording shows
+  them. ACE's data has 60 days for the first two and 30 for the others:
+  - Selaina's forgiveness and Mana Forge Key: six days, the week [she speaks of](https://wiki.dereth.network/wiki/Selaina_the_Subtle);
+  - the Snowy Cabin Snowglobe: 20 hours, by [its giver's page](https://wiki.dereth.network/wiki/The_Blind_Snowman);
+  - the Black Market's Ornate Armor Writ: 27 days, the four weeks of [its givers' pages](https://wiki.dereth.network/wiki/Pak_Li-Shung);
+  - the three gems of A'nekshay: 3 days, by [September 2013's notes](https://wiki.dereth.network/wiki/Announcements_-_2013/09_-_The_Quest_for_Freedom).
+
+By the same ruling Ryukai Hiro pays his first reward once, and Ennio di Cinghalle's wait starts when a translation is handed in (inferred),
+as in the months before. ACE's data never sets either mark.

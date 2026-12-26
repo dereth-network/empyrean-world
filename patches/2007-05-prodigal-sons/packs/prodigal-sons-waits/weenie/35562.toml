@@ -1,0 +1,230 @@
+[[weenie]]
+class = 35562
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "inferred: his answers, with both hand-ins stamping TheArchivist_Wait, the \"Player wait timer for The Archivist Quest\" by its own row, which he asks for; the quest's page has a wait (https://wiki.dereth.network/wiki/The_Archivist_Quest); ACE's data never stamps it" }
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 35561
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "What is this? Some sort of odd crystal? Ahh, I've heard of these. The Virindi use these much as we use letters."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "Go, get this translated, and bring it back to me. I do not have the time to deal with such things."
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 35565
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 1
+extent = 1.0
+message = "TheArchivist_Repeat"
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 1
+extent = 1.0
+message = "GuardWinterbornFlag"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "GuardWinterbornFlag"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "TheArchivist_Wait"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TheArchivist_Wait"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Please return to me later, I may need more assistance."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TheArchivist_Start"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Have you found anything useful?"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TheArchivist_Repeat"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Ahh, the translation. Thank you for this. I will forward this on to my superiors, and those to whom I am aiding in this investigation. Here, take a copy of this for yourself, and also, the reward I've promised you."
+
+[[weenie.emote.action]]
+type = "AwardLevelProportionalXP"
+order = 1
+extent = 1.0
+min_64 = 0
+max_64 = 32483143
+display = false
+percent = 0.1
+
+[[weenie.emote.action]]
+type = "Give"
+order = 2
+extent = 1.0
+destination_type = 0
+weenie_class_id = 35566
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 3
+extent = 1.0
+message = "TheArchivist_Wait"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "TheArchivist_Wait"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "TheArchivist_Start"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "TheArchivist_Start"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Greetings. Your name is on the list of people Guard Winterborn has given me. It seems you were helpful to him in his investigations. My King has graciously lent my skills to the... Queen, Elysa, for further investigation into this mutual threat."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "Guard Winterborn has been telling me of this 'Harraag' and his apparently massive increase in power over that of his kin. He has also told me of the findings brought by those, such as yourself. These shards, filled with the power of both the Virindi and the Shadows."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "Given what information Guard Winterborn could provide, I was able to locate a Cave, off to the north of the Banderling-creature, where a large gathering of 'Chaos-Virindi' have gathered, and seem to be monitoring the Banderling-creature's present predicament."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+delay = 1.0
+extent = 1.0
+message = "My job for you is simply this: Go to that cave, located at 58.6S, 81.5W and bring me back any information that you find. Do this for me, and you will be well rewarded."
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 4
+extent = 1.0
+message = "TheArchivist_Start"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "GuardWinterbornFlag"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Hmmm... You could be useful to the investigation I am aiding with. Go speak with Guard Winterborn. If he deems your help valuable, I may have a job for you."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "TheArchivist_Repeat"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Ahh, the translation. Thank you for this. I will forward this on to my superiors, and those to whom I am aiding in this investigation. Here, take a copy of this for yourself, and also, the reward I've promised you."
+
+[[weenie.emote.action]]
+type = "AwardXP"
+order = 1
+extent = 1.0
+amount_64 = 96549429
+hero_xp_64 = 0
+
+[[weenie.emote.action]]
+type = "Give"
+order = 2
+extent = 1.0
+destination_type = 0
+weenie_class_id = 35566
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "AddCharacterTitle"
+order = 3
+extent = 1.0
+amount = 506
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 4
+delay = 1.0
+extent = 1.0
+message = "Ennio di Cinghalle awards you the title, \"Royal Investigator\"."
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 5
+extent = 1.0
+message = "TheArchivist_Repeat"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 6
+extent = 1.0
+message = "TheArchivist_Wait"

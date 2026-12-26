@@ -34,3 +34,9 @@ The patch notes themselves are the original game's text, so they are linked here
 - [The wiki's page for Reforging the Past](https://wiki.dereth.network/wiki/Reforging_the_Past)
 - [Announcements](https://wiki.dereth.network/wiki/Announcements_-_2010/01_-_Reforging_the_Past)
 - [Release notes](https://wiki.dereth.network/wiki/Announcements_-_2010/01_-_Reforging_the_Past#Release_Notes)
+
+## The longest wait
+
+[This patch](https://wiki.dereth.network/wiki/Reforging_the_Past) made 27 days the longest wait of any quest. ACE's data has 30 for some, which are 27 from here on, or
+from the month they come: the Ornate Armor Writ of the Black Market, the change of innate abilities (September 2010), the skill and
+attribute resets (May and November 2011) and the gems of A'nekshay (March 2013, three days from September 2013 by that patch's notes).
