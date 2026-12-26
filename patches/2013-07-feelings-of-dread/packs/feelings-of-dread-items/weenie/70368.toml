@@ -1,6 +1,9 @@
 [[weenie]]
 class = 70368
-prov = { from = "authored", by = "Dereth Network", note = "dated: drops nine Legendary Keys from this patch (https://wiki.dereth.network/wiki/Bloodstone_Investigation)" }
+prov = { from = "authored", by = "Dereth Network", note = "dated: drops nine Legendary Keys from this patch, and opens the door to the room it brought (https://wiki.dereth.network/wiki/Bloodstone_Investigation)" }
+
+[weenie.iid]
+ActivationTarget = 0x779E90A9
 
 [[weenie.create_list]]
 destination_type = 9
@@ -91,3 +94,23 @@ shade = 1.0
 destination_type = 9
 weenie_class_id = 43826
 shade = 1.0
+
+[[weenie.emote]]
+category = "Death"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "Activate"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "StartEvent"
+order = 1
+extent = 1.0
+message = "bloodstonestockpilealive"
+
+[[weenie.emote.action]]
+type = "StopEvent"
+order = 2
+extent = 1.0
+message = "bloodstonestockpiledead"
