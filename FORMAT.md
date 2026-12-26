@@ -6,8 +6,8 @@ AC1, in ACE's world tables and names.
 ## Layers
 
 - **The base** (the packs `world.toml` lists in `packs`) is a whole known world: `base/`, written by a tool, and
-  `base-corrections/`, people's corrections to it, folded over it. A patch never edits them; it changes the
-  world on top of them.
+  over it `base-corrections/`, people's corrections to it, and `base-names/`, the names of its places. A patch
+  never edits them; it changes the world on top of them.
 - **A patch** (`patches/<yyyy-mm>-<name>/`) is a delta on the layer before it (`after` in its `patch.toml`).
   Its folder is the month it is the game of, and its name in lowercase letters, digits and hyphens.
 - **The lineage** (`lineage` in `world.toml`) lists every patch, oldest first.
@@ -27,12 +27,13 @@ patch (Sudden Season, 1999-12), and each patch is the game just before the next 
 it settled, its fixes and quality-of-life changes in, rather than every patch and slip along the way.
 
 ```text
-world.toml                                packs = ["base", "base-corrections"], lineage, [base] date, [ids] classes
+world.toml                                packs (the base's), lineage, [base] date, [ids] classes
 world.lock                                the world builder's ids for its records and cells, generated
 restore.toml                              the base's month: its data files, built over [land]'s pair from captures
 base/pack.toml, base/world-db.toml        the base's header and source; its rows' format, era and stamp
 base/<kind>/...                           its rows
 base-corrections/                         the base's second pack: people's corrections to those rows
+base-names/                               the base's third pack: its named places
 patches/<yyyy-mm>-<name>/patch.toml       id, title, date, after, packs, status, <dat>_iteration
 patches/<yyyy-mm>-<name>/NOTES.md         a summary of the patch, and links to its notes
 patches/<yyyy-mm>-<name>/features.toml    the era systems it turns on or off: features_on, features_off
@@ -115,6 +116,10 @@ message = "Hello"
 - Ids a dump numbers freely (a property row's own id, a child's parent's) are never written. Reading numbers
   them by one rule, so the same rows always build the same pack.
 - Ids are written in hexadecimal (`0x020002EE`), the rest as the server holds them.
+
+A named place (`[[poi]]`) is a name an admin can travel to with `@telepoi`, and the portal class whose destination it
+is. A month's names are spelled as May 2014's. A name comes in the month that has both the place and a portal class
+that leads there (`<patch>-names`), and takes another class when a later one leads into the town and the first doesn't.
 
 ## What a patch's row can do
 

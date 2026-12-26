@@ -6,6 +6,7 @@
 - End of retail: shadow armor altered with an elemental stone has 20 more armor.
 - End of retail: twelve creatures have their last levels and experience, and three armor pieces cover less.
 - Launch: creatures stand in the right rooms in nine dungeons, and four empty places have theirs.
+- Launch: `@telepoi` finds the towns by name.
 
 ## 0.2.0 (2026-12-24)
 

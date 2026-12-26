@@ -5,7 +5,8 @@ Sudden Season. A whole known world, its rows written by `empyrean-world-db rows`
 pack and never edited by hand. A patch changes the world on top of it; it never changes these files.
 
 What Launch has otherwise is in the base's second pack, [`base-corrections/`](../base-corrections/), which
-`world.toml` lists after this one. Its rows go over these, so writing these again loses none of them.
+`world.toml` lists after this one. Its rows go over these, so writing these again loses none of them. The
+third, [`base-names/`](../base-names/), names Launch's places by portal classes of these rows.
 
 `pack.toml` says where a row came from when it says nothing (`prov`, ac1999 at its commit);
 `world-db.toml` says the rows' format and era and the time a row carries when it names none.
@@ -22,7 +23,8 @@ empyrean-world-db rows <bundle>/world.pack <empty folder> --source ac1999 --revi
 this file with the new folder. The same pack always writes the same bytes.
 
 `empyrean-world-db check world.toml <bundle>/world.pack` folds the world and lists every record of the pack
-the rows don't rebuild, field for field, ids aside: none but what `base-corrections/` changes.
+the rows don't rebuild, field for field, ids aside: none but what `base-corrections/` changes and
+`base-names/` adds.
 
 When a newer commit of ac1999 is taken in:
 
