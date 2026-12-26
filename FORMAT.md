@@ -260,8 +260,9 @@ empyrean-import world build --world world.toml [--layer <id>] --out world.pack [
 - **Written and unwritten patches.** A patch is unwritten until its `patch.toml` says
   `status = "written"`: what closure and the rooms find there is listed as warnings and doesn't stop a
   build. Once a patch is written, they are its errors. The base and the checkpoints are always written.
-  A writer marks a patch written when its rows hold everything that month changed, the rows its data
-  files call for among them; no patch here is written yet.
+  A patch is marked written when its rows hold what the dated sources give of that month, the rows its
+  data files call for among them, and the month can be played. What the sources leave out is added by
+  hand later. Every patch here is written.
 - **`world build`** folds the world up to `--layer` (the last, when left out), refuses it when the check
   finds an error in any layer up to it, and writes Empyrean's pack, the same bytes for the same rows.
   `--sql` also writes the layer's world as ACE's SQL: `world.sql`, ACE's world schema (WorldBase.sql at

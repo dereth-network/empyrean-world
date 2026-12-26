@@ -8,10 +8,9 @@ As of 2026-12-21.
 - **166 patches** follow it, from `1999-12-sudden-season` to `2014-05-may-patch`, one folder each under
   `patches/`. Every one has its `patch.toml` and a `NOTES.md` (a short summary and links to the wiki).
   `PATCHES.toml` lists them all with their links and what is known of their data files.
-- **All 63 patches before Infiltration have drafted rows** (below, "Drafted from ids"), all
-  unwritten.
-- **All 101 patches from Throne of Destiny to Spring 2014 have drafted rows** ("Drafted from ids, from
-  Throne of Destiny on"), all unwritten. The academy, Pathwardens, starting supplies, Facility Hub and Town
+- **All 63 patches before Infiltration are written** (below, "Drafted from ids").
+- **All 101 patches from Throne of Destiny to Spring 2014 are written** ("Drafted from ids, from
+  Throne of Destiny on"). The academy, Pathwardens, starting supplies, Facility Hub and Town
   Network have hand-made packs beside them, which win. Changes to
   older content, and removals, are drafted where something dates them.
 - **Returning characters** can cross four changes to training. Repercussions
@@ -118,8 +117,7 @@ Facility Hub spell. The rest of the earlier table stays in place.
 [Dark Thaw](patches/2000-01-dark-thaw/NOTES.md) now have additional packs over the drafts.
 The same shard can run the Great Work, keep the one earned Ivory Staff and then serve the
 return trip after the thaw. Later packs retire the winter news, change the castle rewards
-and rebuild the mines, the ice cave and Frore. These months remain `unwritten` while their
-other rows and the estimates in the notes await review.
+and rebuild the mines, the ice cave and Frore. The estimates in their notes still await review.
 
 ### Looting monsters
 
@@ -235,7 +233,7 @@ The patches from Sudden Season (1999-12) to Assault (2005-01) are drafted from A
 Infiltration checkpoint's release, by dating its content with its own ids and its patch notes. Every
 drafted patch has a pack, `packs/<name>-dated/`, most before Flesh and Blood a second,
 `packs/<name>-launch-loot/`, Flesh and Blood also `packs/flesh-and-blood-ace-loot/` and The Madness of
-Men `packs/the-madness-of-men-loot-tiers/`, and each stays `status = "unwritten"` until someone reviews it. Every row says where it came from and how it was dated
+Men `packs/the-madness-of-men-loot-tiers/`. Every row says where it came from and how it was dated
 (`prov = { from = "source", source = "ACE-World-16PY", revision = "v0.8.8", note = "..." }`); the
 removals and the loot say why.
 
@@ -363,7 +361,7 @@ places, gives or drops, stays at the checkpoint.
 
 The 101 patches from Throne of Destiny (2005-07) to Spring 2014 (2014-03) are drafted from
 ACE-World-16PY-Patches, the May 2014 checkpoint's release. Each has a pack, `packs/<name>-dated/`, listed
-before the hand-made ones, and stays unwritten. A script writes the packs, so change a row in a hand-made
+before the hand-made ones. A script writes the packs, so change a row in a hand-made
 pack, not there. Every row's note begins with how it was dated:
 
 - **dated:** the patch's page names the class under a "New ..." heading, or the class's own page says which patch introduced

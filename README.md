@@ -90,8 +90,9 @@ empyrean-import world host 2003-06 --out ~/dereth-2003-06
 characters. Empyrean's [MONTHS.md](https://github.com/dereth-network/dereth/blob/main/empyrean/MONTHS.md) covers what
 it needs, what it makes and how to join.
 
-The months between the three worlds above are drafts: they can be played, but some of what each patch changed is still
-missing or estimated. Each patch's `NOTES.md` says what.
+The months between the three worlds above hold what retail's files, the recordings, ACE's worlds and the patch pages give.
+Some of what each patch changed is still missing or estimated, and is filled in by hand from here on. Each patch's
+`NOTES.md` says what.
 
 ## Changing the world and releases
 
@@ -115,10 +116,11 @@ on the checks that every record a layer names is in its files. FORMAT.md says wh
 
   A layer keeps its version until its digest or its pack changes. A release whose version isn't the rule's, or
   whose changed layer kept its version, is refused.
-- **What a release holds.** The pack and world SQL of each written layer (the base, the checkpoints, and any patch
-  whose `patch.toml` says `status = "written"`) whose world no earlier release holds; `manifest.json`, naming
-  every layer with its digest, version, dataset id, era and where its pack is; and `SHA256SUMS`. The newest
-  manifest says where every layer's world is, so old releases are never deleted. Dereth's
+- **What a release holds.** The pack and world SQL of the base and of each checkpoint whose world no earlier
+  release holds; `manifest.json`, naming every layer with its digest, version, dataset id, era and where its pack
+  is; and `SHA256SUMS`. The other months have no pack: whoever hosts one builds it from these rows
+  (`empyrean-import world host <month>`). The newest manifest says where every packed world is, so old releases are
+  never deleted. Dereth's
   [docs/formats/51-world-release.md](https://github.com/dereth-network/dereth/blob/main/docs/formats/51-world-release.md)
   is the manifest's format.
 - **Making one.** Add a line a player reads to `CHANGES.md` under `## Unreleased`. To release, date that section
