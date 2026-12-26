@@ -5,7 +5,7 @@
 - End of retail: trophies and many quests give the higher experience retail paid from January 2011.
 - End of retail: shadow armor altered with an elemental stone has 20 more armor.
 - End of retail: twelve creatures have their last levels and experience, and three armor pieces cover less.
-- End of retail: crowns from loot vary in weight and protections.
+- End of retail: crowns from loot vary in weight and protections, and drop at every tier.
 - Launch: creatures stand in the right rooms in nine dungeons, and four empty places have theirs.
 - Launch: `@telepoi` finds the towns by name.
 
