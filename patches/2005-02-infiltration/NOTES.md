@@ -23,3 +23,13 @@ The patch notes themselves are the original game's text, so they are linked here
 - [The wiki's page for Infiltration](https://wiki.dereth.network/wiki/Infiltration)
 - [Announcements](https://wiki.dereth.network/wiki/Announcements_-_2005/02_-_Infiltration)
 - [Release notes](https://wiki.dereth.network/wiki/Announcements_-_2005/02_-_Infiltration#Release_Notes)
+
+## The Renegades
+
+The Renegades of June 2004 are still there: the Burun Cavern, the four Renegade Strongholds, their camps, and
+[General Fostok and War Chief Amanua](https://wiki.dereth.network/wiki/2004/06_-_Burun_and_Renegade_Meeting). ACE's data of February 2005 has them off, though
+nothing says they left, and without them the
+[Carved Gemstone Lockpicks](https://wiki.dereth.network/wiki/Carved_Gemstone_Lockpicks_Quest) and the
+[Ornate Tumerok Breastplate and the Horned Lugian Helm](https://wiki.dereth.network/wiki/Ornate_Tumerok_Breastplate_and_Horned_Lugian_Helm) can't be had. Its
+data of May 2014 has them on. Recordings of January 2017 have the four strongholds' portals and a camp's chest standing, and players
+with the maps, the lockpicks, the helm and the breastplate.

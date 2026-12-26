@@ -13,3 +13,10 @@ The patch notes themselves are the original game's text, so they are linked here
 ## The gambling dens
 
 The dens move from the open air into houses by Holtburg, Shoushi and Yaraq. The month's files take the old tables away.
+
+## Nuhmudira's student
+
+[Camryn](https://wiki.dereth.network/wiki/Camryn,_Nuhmudira%27s_Student) took Nuhmudira's place in Xi Ru's Chapel with this month, for the
+[Soul Stone Quest](https://wiki.dereth.network/wiki/Soul_Stone_Quest). The same change puts [Guard Audrey](https://wiki.dereth.network/wiki/Guard_Audrey) where Antius
+Blackmoor stood in Arwic; she tells of the student. ACE's data of February 2005 still has the two of November, its data of May 2014
+has Camryn and Guard Audrey, and so do the recordings of January 2017.

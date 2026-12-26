@@ -22,3 +22,8 @@ lair's portal.
 [The Steel Chest](https://wiki.dereth.network/wiki/Steel_Chest) is new, and came up at random in the open land. Here it only stands with
 Virindi camps, the first of them in July 2001: February 2005's lists don't have it by itself, so nothing says which
 spawners brought it up before.
+
+## The Shard Vigil Memorial
+
+[The memorial](https://wiki.dereth.network/wiki/Shard_Vigil_Memorial) stood on the Thistledown server only, so the event `thistledownmonument` is off here and in
+every later month. An operator who wants it starts it with `@event start thistledownmonument`.

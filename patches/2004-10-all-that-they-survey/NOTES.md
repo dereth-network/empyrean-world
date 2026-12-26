@@ -14,3 +14,8 @@ The patch notes themselves are the original game's text, so they are linked here
 - [The wiki's page for All That They Survey](https://wiki.dereth.network/wiki/All_That_They_Survey)
 - [Announcements](https://wiki.dereth.network/wiki/Announcements_-_2004/10_-_All_That_They_Survey)
 - [Release notes](https://wiki.dereth.network/wiki/Announcements_-_2004/10_-_All_That_They_Survey#Release_Notes)
+
+## Run live: the raid on Izji Qo's Temple
+
+[Mgrauleshk's raid](https://wiki.dereth.network/wiki/2004/11_-_The_Burun_Kings) was run live on October 19, 2004. It waits on the event `eventizjiqoraid`, and the
+sealed door that goes with it on `eventizjiqostopgap`; both are off, and the temple's quest needs neither.

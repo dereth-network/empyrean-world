@@ -7,6 +7,7 @@
 - End of retail: twelve creatures have their last levels and experience, and three armor pieces cover less.
 - End of retail: crowns from loot vary in weight and protections, and drop at every tier.
 - Infiltration: all six Burun Kings, and the Watchers who lead to them, are there from the start.
+- Infiltration: the Renegades' strongholds, camps and generals are back.
 - Launch: creatures stand in the right rooms in nine dungeons, and four empty places have theirs.
 - Launch: `@telepoi` finds the towns by name.
 

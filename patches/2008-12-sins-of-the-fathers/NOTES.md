@@ -14,3 +14,9 @@ The patch notes themselves are the original game's text, so they are linked here
 
 The scouts have left the twelve places. The raids' events (see October's notes) stay, off, until February 2009, because
 the raids were run once more on the night of 9 January 2009 ([the raids' page](https://wiki.dereth.network/wiki/T'Thuun's_Marauders)).
+
+## Run live: the summoning of T'thuun
+
+[The ritual](https://wiki.dereth.network/wiki/2008/12_-_Summoning_Ritual_of_T%27thuun) was run live on December 12, 2008, and became
+[a quest anyone starts](https://wiki.dereth.network/wiki/Summoning_T%27thuun) in February 2009. Here it waits on the event `summoningtthuunstarted`, which is off. An
+operator starts it with `@event start summoningtthuunstarted`.
