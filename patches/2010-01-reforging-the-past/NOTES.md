@@ -40,3 +40,16 @@ The patch notes themselves are the original game's text, so they are linked here
 [This patch](https://wiki.dereth.network/wiki/Reforging_the_Past) made 27 days the longest wait of any quest. ACE's data has 30 for some, which are 27 from here on, or
 from the month they come: the Ornate Armor Writ of the Black Market, the change of innate abilities (September 2010), the skill and
 attribute resets (May and November 2011) and the gems of A'nekshay (March 2013, three days from September 2013 by that patch's notes).
+
+## Quoted waits
+
+Players wrote down what a giver answered while the wait ran. ACE's data has the 20 hours of September 2013's cut, or near it.
+
+- The Blind Snowman's perfect eye: 27 days, for [its page](https://wiki.dereth.network/wiki/The_Blind_Snowman) quotes "26d 23h 59m 50s".
+- The Magnificent Bracelet: 13 days, for [its page](https://wiki.dereth.network/wiki/Oswald's_Dirk_Quest) quotes "12d 23h 39m 28s".
+- The palm fort: 2 days and 20 hours, for [its page](https://wiki.dereth.network/wiki/Supply_Saboteur) quotes "2d 19h 48m 11s".
+- Shadow Kresovus: 13 days, for [its page](https://wiki.dereth.network/wiki/Aerbax's_Prodigal_Lugian) quotes "Return in 13d".
+- The Sword of Bellenesse: 27 days, for [its page](https://wiki.dereth.network/wiki/Sword_of_Bellenesse) quotes "26d 23h 58m 35s".
+- The Whispering Blade Infiltration: 27 days, for [its page](https://wiki.dereth.network/wiki/Whispering_Blade_Infiltration) quotes "27d 0s".
+
+Behdo Yii's eight pincers wait 6 days from here on: [the release notes](https://wiki.dereth.network/wiki/Announcements_-_2010/01_-_Reforging_the_Past) lower them to a week. Captain Tulmada's reward goes from 29 days to 27 with the longest wait, and Pon Mi's confession from 24 hours to 20. What the quoted ones waited before this patch isn't known.

@@ -9,3 +9,9 @@ The patch notes themselves are the original game's text, so they are linked here
 - [The wiki's page for Lost City of Neftet](https://wiki.dereth.network/wiki/Lost_City_of_Neftet)
 - [Announcements](https://wiki.dereth.network/wiki/Announcements_-_2011/05_-_Lost_City_of_Neftet)
 - [Release notes](https://wiki.dereth.network/wiki/Announcements_-_2011/05_-_Lost_City_of_Neftet#Release_Notes)
+
+## Quoted waits
+
+[The page of May 2011's patch](https://wiki.dereth.network/wiki/Lost_City_of_Neftet) says that until then players waited 27 days after one stage of the Shadow Invasion to start the next. From here on they wait 20 hours, as ACE's data and [the chain's page](https://wiki.dereth.network/wiki/Shadow_Invasion_Quest_Chain) have it.
+
+October 2011's last stage, the only one that repeats, is quoted with "26d 23h 59m 55s" left ([its page](https://wiki.dereth.network/wiki/Stop_the_Rebuilding)). It shares its mark with the other stages, so it waits 20 hours here too.

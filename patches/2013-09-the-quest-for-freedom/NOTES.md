@@ -8,3 +8,7 @@ The patch notes themselves are the original game's text, so they are linked here
 - [The wiki's page for The Quest for Freedom](https://wiki.dereth.network/wiki/The_Quest_for_Freedom)
 - [Announcements](https://wiki.dereth.network/wiki/Announcements_-_2013/09_-_The_Quest_for_Freedom)
 - [Release notes](https://wiki.dereth.network/wiki/Announcements_-_2013/09_-_The_Quest_for_Freedom#Release_Notes)
+
+## Quoted waits
+
+The waits that earlier months have from players' quotes go back to ACE's numbers here (`the-quest-for-freedom-waits`): [this patch](https://wiki.dereth.network/wiki/Announcements_-_2013/09_-_The_Quest_for_Freedom) cut quest waits to 20 hours. The societies' stipends go from 6 days and 22 hours to 6 days and 20; when that changed isn't said.

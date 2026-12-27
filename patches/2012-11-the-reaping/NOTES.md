@@ -9,3 +9,9 @@ The patch notes themselves are the original game's text, so they are linked here
 - [The wiki's page for The Reaping](https://wiki.dereth.network/wiki/The_Reaping)
 - [Announcements](https://wiki.dereth.network/wiki/Announcements_-_2012/11_-_The_Reaping)
 - [Release notes](https://wiki.dereth.network/wiki/Announcements_-_2012/11_-_The_Reaping#Release_Notes)
+
+## Quoted waits
+
+Players wrote down what a giver answered while the wait ran. ACE's data has the 20 hours of September 2013's cut, or near it.
+
+- Neelic's depot: 27 days, for [its page](https://wiki.dereth.network/wiki/Neelic) quotes "26d 23h 56m 5s".

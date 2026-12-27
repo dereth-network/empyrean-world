@@ -14,3 +14,7 @@ The patch notes themselves are the original game's text, so they are linked here
 - [The wiki's page for Hidden In Shadows](https://wiki.dereth.network/wiki/Hidden_In_Shadows)
 - [Announcements](https://wiki.dereth.network/wiki/Announcements_-_2011/03_-_Hidden_In_Shadows)
 - [Release notes](https://wiki.dereth.network/wiki/Announcements_-_2011/03_-_Hidden_In_Shadows#Release_Notes)
+
+## Quoted waits
+
+[The page of May 2011's patch](https://wiki.dereth.network/wiki/Lost_City_of_Neftet) says that until then players waited 27 days after one stage of the Shadow Invasion to start the next. So the stages wait 27 days in this month and the next. ACE's data has 20 hours.

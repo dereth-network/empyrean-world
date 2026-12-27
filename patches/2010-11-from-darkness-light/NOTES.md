@@ -12,3 +12,9 @@ The patch notes themselves are the original game's text, so they are linked here
 - [Announcements](https://wiki.dereth.network/wiki/Announcements_-_2010/11_-_From_Darkness,_Light)
 - [Release notes](https://wiki.dereth.network/wiki/Announcements_-_2010/11_-_From_Darkness,_Light#Release_Notes)
 - [Preview](https://wiki.dereth.network/wiki/Announcements_-_11th_Anniversary_Preview)
+
+## Quoted waits
+
+Players wrote down what a giver answered while the wait ran. ACE's data has the 20 hours of September 2013's cut, or near it.
+
+- Gurog Creation: 13 days, for [its page](https://wiki.dereth.network/wiki/Gurog_Creation) quotes "13d 0h 0m 0s".

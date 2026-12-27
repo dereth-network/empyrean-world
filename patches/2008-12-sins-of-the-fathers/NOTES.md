@@ -20,3 +20,9 @@ the raids were run once more on the night of 9 January 2009 ([the raids' page](h
 [The ritual](https://wiki.dereth.network/wiki/2008/12_-_Summoning_Ritual_of_T%27thuun) was run live on December 12, 2008, and became
 [a quest anyone starts](https://wiki.dereth.network/wiki/Summoning_T%27thuun) in February 2009. Here it waits on the event `summoningtthuunstarted`, which is off. An
 operator starts it with `@event start summoningtthuunstarted`.
+
+## Quoted waits
+
+Players wrote down what a giver answered while the wait ran. ACE's data has the 20 hours of September 2013's cut, or near it.
+
+- Captain Tulmada's reward for the summoning ritual: 29 days, for [its page](https://wiki.dereth.network/wiki/2008/12_-_Summoning_Ritual_of_T'thuun) quotes "28d 23h 58m 45s".
