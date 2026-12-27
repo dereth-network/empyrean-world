@@ -1,6 +1,6 @@
 [[weenie]]
 class = 5046
-prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: the letters keep their rewards until the quest changes in 2012-08 (https://wiki.dereth.network/wiki/Exploration_Society_Letters/Archive)" }
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: the letters keep their rewards until the quest changes in 2012-08 (https://wiki.dereth.network/wiki/Exploration_Society_Letters/Archive); dated: the dew brings 3,000 experience until November 2010 (https://wiki.dereth.network/wiki/Floating_City_Quest); dated: the nectar and the ambrosia bring what they always did until August 2012 (https://wiki.dereth.network/wiki/Lost_Distillery_Quest)" }
 
 [[weenie.emote]]
 category = "Refuse"
@@ -273,24 +273,44 @@ type = "Tell"
 order = 2
 delay = 1.0
 extent = 1.0
-message = "At the very bottom is a cellar where the best ancient drinks were found. The key I gave you earlier should open it. If you bring me back a bottle of distillery ambrosia, I will reward you well."
+message = "At the very bottom is a cellar where the best ancient drinks were found. I have a key to this cellar. If you bring me back a bottle of distillery ambrosia, I will reward you well."
 
 [[weenie.emote.action]]
-type = "AwardLevelProportionalXP"
+type = "Give"
 order = 3
 extent = 1.0
-min_64 = 0
-max_64 = 2200000
-display = false
-percent = 0.85
+destination_type = 0
+weenie_class_id = 273
+stack_size = 200
+palette = 0
+shade = 0.0
+try_to_bond = false
 
 [[weenie.emote.action]]
 type = "Give"
 order = 4
 extent = 1.0
 destination_type = 0
-weenie_class_id = 27320
+weenie_class_id = 377
 stack_size = 2
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "AwardXP"
+order = 5
+extent = 1.0
+amount_64 = 3000
+hero_xp_64 = 0
+
+[[weenie.emote.action]]
+type = "Give"
+order = 6
+extent = 1.0
+destination_type = 0
+weenie_class_id = 4894
+stack_size = 1
 palette = 0
 shade = 0.0
 try_to_bond = false
@@ -323,17 +343,28 @@ type = "Give"
 order = 3
 extent = 1.0
 destination_type = 0
-weenie_class_id = 27325
-stack_size = 10
+weenie_class_id = 273
+stack_size = 200
 palette = 0
 shade = 0.0
 try_to_bond = false
 
 [[weenie.emote.action]]
-type = "AwardNoShareXP"
+type = "Give"
 order = 4
 extent = 1.0
-amount_64 = 100000000
+destination_type = 0
+weenie_class_id = 377
+stack_size = 2
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "AwardXP"
+order = 5
+extent = 1.0
+amount_64 = 3000
 hero_xp_64 = 0
 
 [[weenie.emote]]
@@ -924,3 +955,55 @@ type = "Goto"
 order = 1
 extent = 1.0
 message = "RewardText"
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 4889
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 1
+delay = 1.0
+extent = 1.0
+motion = 318767235
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "Ah, this is a fine bottle! You have done well. Please take these presents as a token of my gratitude."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 3
+extent = 1.0
+destination_type = 0
+weenie_class_id = 273
+stack_size = 200
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Give"
+order = 4
+extent = 1.0
+destination_type = 0
+weenie_class_id = 377
+stack_size = 2
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "AwardXP"
+order = 5
+extent = 1.0
+amount_64 = 3000
+hero_xp_64 = 0

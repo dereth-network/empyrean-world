@@ -1,6 +1,6 @@
 [[weenie]]
 class = 5152
-prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: the letters keep their rewards until the quest changes in 2012-08 (https://wiki.dereth.network/wiki/Exploration_Society_Letters/Archive)" }
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: the letters keep their rewards until the quest changes in 2012-08 (https://wiki.dereth.network/wiki/Exploration_Society_Letters/Archive); dated: the dew brings 3,000 experience until November 2010 (https://wiki.dereth.network/wiki/Floating_City_Quest)" }
 
 [[weenie.emote]]
 category = "Refuse"
@@ -239,19 +239,31 @@ order = 2
 delay = 1.0
 extent = 1.0
 destination_type = 0
-weenie_class_id = 27318
-stack_size = 10
+weenie_class_id = 377
+stack_size = 3
 palette = 0
 shade = 0.0
 try_to_bond = false
 
 [[weenie.emote.action]]
-type = "AwardNoShareXP"
+type = "AwardXP"
 order = 3
 delay = 1.0
 extent = 1.0
-amount_64 = 100000000
+amount_64 = 3000
 hero_xp_64 = 0
+
+[[weenie.emote.action]]
+type = "Give"
+order = 4
+delay = 1.0
+extent = 1.0
+destination_type = 0
+weenie_class_id = 273
+stack_size = 400
+palette = 0
+shade = 0.0
+try_to_bond = false
 
 [[weenie.emote]]
 category = "Give"
