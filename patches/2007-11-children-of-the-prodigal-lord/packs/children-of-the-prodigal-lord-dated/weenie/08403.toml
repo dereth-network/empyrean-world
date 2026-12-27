@@ -1,6 +1,6 @@
 [[weenie]]
 class = 8403
-prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "inferred: changed in place; what its lists name comes" }
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "inferred: changed in place; what its lists name comes; inferred: a wand for the old mask as soon as there is one (https://wiki.dereth.network/wiki/Mosswart_Wand)" }
 
 [[weenie.emote]]
 category = "Refuse"
@@ -3246,3 +3246,31 @@ order = 2
 delay = 1.0
 extent = 1.0
 message = "The desert is quite hot during the day. Don't wear your mask too much in direct sunlight, or you may suffer from heat stroke."
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 22023
+
+[[weenie.emote.action]]
+extent = 1.0
+type = "TurnToTarget"
+
+[[weenie.emote.action]]
+delay = 1.0
+extent = 1.0
+message = "Considering that you do not seem pleased with the masks, perhaps you would enjoy this instead?"
+order = 1
+type = "Tell"
+
+[[weenie.emote.action]]
+delay = 1.0
+destination_type = 0
+extent = 1.0
+order = 2
+palette = 0
+shade = 0.0
+stack_size = 1
+try_to_bond = false
+type = "Give"
+weenie_class_id = 12222

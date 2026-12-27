@@ -3,7 +3,7 @@ class = 80102
 class_name = "ace80102-statueofdeath"
 type = "Creature"
 last_modified = "2022-08-22 03:09:27"
-prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "inferred: its dungeon opens this month by its page (https://wiki.dereth.network/wiki/Derethian_Combat_Arena); no luminance yet" }
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "inferred: its dungeon opens this month by its page (https://wiki.dereth.network/wiki/Derethian_Combat_Arena); no luminance yet; dated: a Mana Forge Key for the marks and now and then for the visit (https://wiki.dereth.network/wiki/Derethian_Combat_Arena_Quest)" }
 
 [weenie.int]
 ItemType = 16
@@ -323,6 +323,16 @@ try_to_bond = false
 
 [[weenie.emote.action]]
 type = "Give"
+order = 1
+extent = 1.0
+weenie_class_id = 38456
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Give"
 order = 2
 extent = 1.0
 destination_type = 0
@@ -358,16 +368,6 @@ message = "The %n is not impressed with your meager offering."
 [[weenie.emote]]
 category = "GotoSet"
 probability = 1.0
-quest = "RollForReward"
-
-[[weenie.emote.action]]
-type = "Goto"
-extent = 1.0
-message = "Stamp"
-
-[[weenie.emote]]
-category = "GotoSet"
-probability = 1.0
 quest = "Stamp"
 
 [[weenie.emote.action]]
@@ -392,3 +392,46 @@ extent = 1.0
 message = "DCAMarksTurnedIn@400-410"
 min = 400
 max = 410
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.05
+quest = "RollForReward"
+
+[[weenie.emote.action]]
+extent = 1.0
+message = "The statue seems to radiate energy before dropping a key into your hand."
+type = "DirectBroadcast"
+
+[[weenie.emote.action]]
+destination_type = 0
+extent = 1.0
+order = 1
+palette = 0
+shade = 0.0
+stack_size = 1
+try_to_bond = false
+type = "Give"
+weenie_class_id = 38456
+
+[[weenie.emote.action]]
+extent = 1.0
+message = "%s has received a Mana Forge Key."
+order = 2
+type = "LocalBroadcast"
+
+[[weenie.emote.action]]
+extent = 1.0
+message = "Stamp"
+order = 3
+type = "Goto"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "RollForReward"
+
+[[weenie.emote.action]]
+extent = 1.0
+message = "Stamp"
+type = "Goto"

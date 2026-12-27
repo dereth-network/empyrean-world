@@ -1,6 +1,6 @@
 [[weenie]]
 class = 8402
-prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "inferred: changed in place; what its lists name comes" }
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "inferred: changed in place; what its lists name comes; inferred: a wand for the old mask as soon as there is one (https://wiki.dereth.network/wiki/Mosswart_Wand)" }
 
 [[weenie.emote]]
 category = "Refuse"
@@ -3044,3 +3044,31 @@ order = 3
 delay = 1.0
 extent = 1.0
 message = "During the ancient days, strong Sho warriors used to decorate their helmets with fearsome guises, in order to instill fear into their enemies."
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 22023
+
+[[weenie.emote.action]]
+extent = 1.0
+type = "TurnToTarget"
+
+[[weenie.emote.action]]
+delay = 1.0
+extent = 1.0
+message = "Masks chafe if you wear them to long, not to mention you may have more protective head gear you wish to wear.  Perhaps this will suit you better?"
+order = 1
+type = "Tell"
+
+[[weenie.emote.action]]
+delay = 1.0
+destination_type = 0
+extent = 1.0
+order = 2
+palette = 0
+shade = 0.0
+stack_size = 1
+try_to_bond = false
+type = "Give"
+weenie_class_id = 12222

@@ -1,6 +1,6 @@
 [[weenie]]
 class = 46684
-prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "set again as what its lists name comes; rewards as its month had them, inferred from the quest pages" }
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "set again as what its lists name comes; rewards as its month had them, inferred from the quest pages; inferred: two Adventurer's Tokens until February 2013, as the other hunters give; the page has the token without a number (https://wiki.dereth.network/wiki/Spectral_Nanjou_Shou-jen_Kill_Task)" }
 
 [[weenie.emote]]
 category = "Refuse"
@@ -246,6 +246,16 @@ shade = 0.0
 try_to_bond = false
 
 [[weenie.emote.action]]
+type = "Give"
+order = 4
+extent = 1.0
+weenie_class_id = 39984
+stack_size = 2
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
 type = "StampQuest"
 order = 5
 extent = 1.0
@@ -339,6 +349,44 @@ quest = "Level_200-999_3"
 type = "Tell"
 extent = 1.0
 message = "I'm afraid the tasks I have are too difficult for you at this time, come back when you are more experienced."
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 39984
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqOwnsItems"
+order = 1
+extent = 1.0
+message = "OwnsItem-39984"
+destination_type = 0
+weenie_class_id = 39984
+stack_size = 10
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "OwnsItem-39984"
+
+[[weenie.emote.action]]
+type = "TakeItems"
+extent = 1.0
+destination_type = 0
+weenie_class_id = 39984
+stack_size = 10
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 38456
+stack_size = 1
 
 [[weenie.create_list]]
 destination_type = 2

@@ -1,6 +1,6 @@
 [[weenie]]
 class = 8402
-prov = { from = "source", source = "ACE-World-16PY", revision = "v0.8.8", note = "emote as the classes they name come: named in the notes of 2000-10-hollow-victory (listed as new)" }
+prov = { from = "source", source = "ACE-World-16PY", revision = "v0.8.8", note = "emote as the classes they name come: named in the notes of 2000-10-hollow-victory (listed as new); inferred: a wand for the old mask as soon as there is one (https://wiki.dereth.network/wiki/Mosswart_Wand)" }
 
 [[weenie.emote]]
 category = "Refuse"
@@ -1958,3 +1958,31 @@ stack_size = 1
 palette = 2
 shade = 0.0
 try_to_bond = false
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 22023
+
+[[weenie.emote.action]]
+extent = 1.0
+type = "TurnToTarget"
+
+[[weenie.emote.action]]
+delay = 1.0
+extent = 1.0
+message = "Masks chafe if you wear them to long, not to mention you may have more protective head gear you wish to wear.  Perhaps this will suit you better?"
+order = 1
+type = "Tell"
+
+[[weenie.emote.action]]
+delay = 1.0
+destination_type = 0
+extent = 1.0
+order = 2
+palette = 0
+shade = 0.0
+stack_size = 1
+try_to_bond = false
+type = "Give"
+weenie_class_id = 12222

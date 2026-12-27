@@ -1,6 +1,6 @@
 [[weenie]]
 class = 80102
-prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "set again as what its lists name comes" }
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "set again as what its lists name comes; dated: Aged Legendary Keys for the visit from this patch (https://wiki.dereth.network/wiki/Announcements_-_2013/03_-_Disturbance_in_the_Desert), a Mana Forge Key for the marks until January 2014 (https://wiki.dereth.network/wiki/Derethian_Combat_Arena_Quest)" }
 
 [[weenie.emote]]
 category = "Refuse"
@@ -226,8 +226,7 @@ try_to_bond = false
 type = "Give"
 order = 1
 extent = 1.0
-destination_type = 0
-weenie_class_id = 51954
+weenie_class_id = 38456
 stack_size = 1
 palette = 0
 shade = 0.0
@@ -275,49 +274,6 @@ message = "The %n is not impressed with your meager offering."
 
 [[weenie.emote]]
 category = "GotoSet"
-probability = 0.05
-quest = "RollForReward"
-
-[[weenie.emote.action]]
-type = "DirectBroadcast"
-extent = 1.0
-message = "The statue seems to radiate energy before dropping a key into your hand."
-
-[[weenie.emote.action]]
-type = "Give"
-order = 1
-extent = 1.0
-destination_type = 0
-weenie_class_id = 51954
-stack_size = 1
-palette = 0
-shade = 0.0
-try_to_bond = false
-
-[[weenie.emote.action]]
-type = "LocalBroadcast"
-order = 2
-extent = 1.0
-message = "%s has received a Durable Legendary Key."
-
-[[weenie.emote.action]]
-type = "Goto"
-order = 3
-extent = 1.0
-message = "Stamp"
-
-[[weenie.emote]]
-category = "GotoSet"
-probability = 1.0
-quest = "RollForReward"
-
-[[weenie.emote.action]]
-type = "Goto"
-extent = 1.0
-message = "Stamp"
-
-[[weenie.emote]]
-category = "GotoSet"
 probability = 1.0
 quest = "Stamp"
 
@@ -343,3 +299,46 @@ extent = 1.0
 message = "DCAMarksTurnedIn@400-410"
 min = 400
 max = 410
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.05
+quest = "RollForReward"
+
+[[weenie.emote.action]]
+extent = 1.0
+message = "The statue seems to radiate energy before dropping a key into your hand."
+type = "DirectBroadcast"
+
+[[weenie.emote.action]]
+destination_type = 0
+extent = 1.0
+order = 1
+palette = 0
+shade = 0.0
+stack_size = 1
+try_to_bond = false
+type = "Give"
+weenie_class_id = 48746
+
+[[weenie.emote.action]]
+extent = 1.0
+message = "%s has received an Aged Legendary Key."
+order = 2
+type = "LocalBroadcast"
+
+[[weenie.emote.action]]
+extent = 1.0
+message = "Stamp"
+order = 3
+type = "Goto"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "RollForReward"
+
+[[weenie.emote.action]]
+extent = 1.0
+message = "Stamp"
+type = "Goto"

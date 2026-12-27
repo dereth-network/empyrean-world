@@ -1,6 +1,6 @@
 [[weenie]]
 class = 43183
-prov = { from = "authored", by = "Dereth Network", note = "dated: he has no message to send from this patch on, by the quest's page (https://wiki.dereth.network/wiki/Asheron_Entreats_Deewain_Quest); until July 2011" }
+prov = { from = "authored", by = "Dereth Network", note = "dated: he has no message to send from this patch on, by the quest's page (https://wiki.dereth.network/wiki/Asheron_Entreats_Deewain_Quest); until July 2011; dated: he takes the message himself, as he is quoted on 14 April 2011, until the Emissary of May 2012 (https://wiki.dereth.network/wiki/Strange_Crystal_Quest)" }
 
 [[weenie.emote]]
 category = "Use"
@@ -22,11 +22,149 @@ probability = 1.0
 weenie_class_id = 43894
 
 [[weenie.emote.action]]
-type = "TurnToTarget"
 extent = 1.0
+max = 1
+message = "ShadowInvasion@1-1_2"
+min = 1
+type = "InqQuestSolves"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "ShadowInvasion@1-1_2"
 
 [[weenie.emote.action]]
-type = "Tell"
-order = 1
+destination_type = 0
 extent = 1.0
-message = "Bring this to my Emissary, right over there. He's presently handling all research involving Tou-Tou."
+message = "OwnsItem-43895_3"
+palette = 0
+shade = 0.0
+stack_size = 1
+try_to_bond = false
+type = "InqOwnsItems"
+weenie_class_id = 43895
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "ShadowInvasion@1-1_2"
+
+[[weenie.emote.action]]
+extent = 1.0
+message = "You already delivered the note and crystal sample."
+type = "DirectBroadcast"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "OwnsItem-43895_3"
+
+[[weenie.emote.action]]
+extent = 1.0
+message = "ShadowInvasion"
+type = "StampQuest"
+
+[[weenie.emote.action]]
+extent = 1.0
+message = "DuleCounter"
+order = 1
+type = "StampQuest"
+
+[[weenie.emote.action]]
+extent = 1.0
+message = "ShadowInvasionWait"
+order = 2
+type = "StampQuest"
+
+[[weenie.emote.action]]
+extent = 1.0
+message = "StrangeCrystalStart"
+order = 3
+type = "EraseQuest"
+
+[[weenie.emote.action]]
+destination_type = 0
+extent = 1.0
+order = 4
+palette = 0
+shade = 0.0
+stack_size = -1
+try_to_bond = false
+type = "TakeItems"
+weenie_class_id = 43894
+
+[[weenie.emote.action]]
+destination_type = 0
+extent = 1.0
+order = 5
+palette = 0
+shade = 0.0
+stack_size = -1
+try_to_bond = false
+type = "TakeItems"
+weenie_class_id = 43895
+
+[[weenie.emote.action]]
+extent = 1.0
+message = "Asheron reads the note and then examines the crystal briefly."
+order = 6
+type = "DirectBroadcast"
+
+[[weenie.emote.action]]
+delay = 0.5
+extent = 1.0
+message = "This is troubling news indeed."
+order = 7
+type = "Tell"
+
+[[weenie.emote.action]]
+extent = 1.0
+message = "I will get to work on studying this crystal right away. Thank you for bringing me this."
+order = 8
+type = "Tell"
+
+[[weenie.emote.action]]
+amount_64 = 350000000
+extent = 1.0
+hero_xp_64 = 0
+order = 9
+type = "AwardNoShareXP"
+
+[[weenie.emote.action]]
+amount_64 = 30000
+extent = 1.0
+order = 10
+type = "AwardLuminance"
+
+[[weenie.emote.action]]
+amount = 719
+extent = 1.0
+order = 11
+type = "AddCharacterTitle"
+
+[[weenie.emote.action]]
+extent = 1.0
+message = "You have been awarded the title of Illuminating the Shadows."
+order = 12
+type = "DirectBroadcast"
+
+[[weenie.emote.action]]
+destination_type = 0
+extent = 1.0
+order = 13
+palette = 0
+shade = 0.0
+stack_size = 1
+try_to_bond = false
+type = "Give"
+weenie_class_id = 38919
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "OwnsItem-43895_3"
+
+[[weenie.emote.action]]
+extent = 1.0
+message = "Asheron appears busy. Perhaps you should come back when you have a sample of the crystal."
+type = "DirectBroadcast"
