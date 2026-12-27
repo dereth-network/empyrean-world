@@ -1,6 +1,6 @@
 [[weenie]]
 class = 33293
-prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "set again as what its lists name comes" }
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "set again as what its lists name comes; 10% of the level, up to 46,949,665 (https://wiki.dereth.network/wiki/Raising_Grael%27s_Island)" }
 
 [[weenie.create_list]]
 destination_type = 2
@@ -165,11 +165,13 @@ extent = 1.0
 message = "Please, accept this humble reward for your continued efforts to keep the Dark Isle above the waves."
 
 [[weenie.emote.action]]
-type = "AwardNoShareXP"
+type = "AwardLevelProportionalXP"
 order = 4
 extent = 1.0
-amount_64 = 48949665
-hero_xp_64 = 0
+min_64 = 0
+max_64 = 46949665
+display = false
+percent = 0.1
 
 [[weenie.emote.action]]
 type = "Give"

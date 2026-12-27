@@ -2,7 +2,7 @@
 class = 36205
 class_name = "emissaryofasheronyanshi"
 type = "Creature"
-prov = { from = "source", source = "retail captures", revision = "2017", note = "seen in January 2017: number, looks, attributes, place and words, all but its creature type those of 21136, which stood here before; the month is inferred from its number and the page's change (https://wiki.dereth.network/wiki/Emissary_of_Asheron_(Yanshi)); no luminance yet" }
+prov = { from = "source", source = "retail captures", revision = "2017", note = "seen in January 2017: number, looks, attributes, place and words, all but its creature type those of 21136, which stood here before; the month is inferred from its number and the page's change (https://wiki.dereth.network/wiki/Emissary_of_Asheron_(Yanshi)); no luminance yet; 15% of the level, up to 256,322,255, until January 2011, inferred from the sum (https://wiki.dereth.network/wiki/Empowered_Harbinger_Quest)" }
 
 [weenie.attribute.Coordination]
 init_level = 215
@@ -248,12 +248,13 @@ order = 2
 type = "AddCharacterTitle"
 
 [[weenie.emote.action]]
-amount_64 = 256322255
-delay = 1.0
-extent = 1.0
-hero_xp_64 = 0
+type = "AwardLevelProportionalXP"
 order = 3
-type = "AwardNoShareXP"
+extent = 1.0
+min_64 = 0
+max_64 = 256322255
+display = false
+percent = 0.15
 
 [[weenie.emote.action]]
 extent = 1.0

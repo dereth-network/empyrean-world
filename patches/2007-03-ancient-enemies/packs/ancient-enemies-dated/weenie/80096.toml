@@ -3,7 +3,7 @@ class = 80096
 class_name = "ace80096-chowdoun"
 type = "Creature"
 last_modified = "2022-08-22 03:09:27"
-prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/Ancient_Enemies)" }
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/Ancient_Enemies); 50% of the level, up to 117,542 (https://wiki.dereth.network/wiki/Tanada_House_of_Pancakes_Quest)" }
 
 [weenie.int]
 ItemType = 16
@@ -154,11 +154,13 @@ extent = 1.0
 message = "You hand the confession to Chow Doun and explain what you saw."
 
 [[weenie.emote.action]]
-type = "AwardXP"
+type = "AwardLevelProportionalXP"
 order = 5
 extent = 1.0
-amount_64 = 117542
-hero_xp_64 = 0
+min_64 = 0
+max_64 = 117542
+display = false
+percent = 0.5
 
 [[weenie.emote.action]]
 type = "Tell"

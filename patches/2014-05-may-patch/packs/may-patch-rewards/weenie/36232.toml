@@ -1,0 +1,356 @@
+[[weenie]]
+class = 36232
+prov = { from = "source", source = "retail captures", revision = "2017", note = "150,000,000 for the Umbral Rifts and what Solange says, as recorded at the end of retail; ACE's data has 225,000,000 (https://wiki.dereth.network/wiki/Umbral_Rift_Kill_Task)" }
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 1
+extent = 1.0
+message = "KillTaskRiftUmbralWait0907"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "KillTaskRiftUmbralWait0907"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+delay = 0.5
+extent = 1.0
+message = "You must wait %tqt before attempting the Umbral Rift kill quest again."
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 1
+extent = 1.0
+message = "TenebrousRiftKillTaskCheck"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "KillTaskRiftUmbral0907@KillTaskCompleted"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Truly amazing isn't it. You are one of us. You are a Rift Walker."
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 1
+extent = 1.0
+message = "KillTaskRiftUmbralWait0907"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 2
+extent = 1.0
+message = "KillTaskRiftUmbral0907"
+
+[[weenie.emote.action]]
+type = "AwardLevelProportionalXP"
+order = 3
+extent = 1.0
+min_64 = 1
+max_64 = 150000000
+display = false
+percent = 0.5
+
+[[weenie.emote.action]]
+type = "Give"
+order = 4
+extent = 1.0
+destination_type = 0
+weenie_class_id = 36229
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 5
+extent = 1.0
+message = "UmbralRiftTitle"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "KillTaskRiftUmbral0907@KillTaskInProgress"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You've killed %tqc out of %tqm Umbral Rifts."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "I see you've followed my advice. Come back and tell me more when you've been in the proximity of 30 dying Umbral Rifts."
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 2
+extent = 1.0
+message = "TenebrousRiftKillTaskCheck"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "KillTaskRiftTenebrousWait0907"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+delay = 0.5
+extent = 1.0
+message = "You must wait %tqt before attempting the Tenebrous Rift kill quest again."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "KillTaskRiftTenebrous0907@KillTaskCompleted"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You truly live on the edge of the rift."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "To have experienced that many rifts you must truly be chosen."
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 2
+extent = 1.0
+message = "KillTaskRiftTenebrousWait0907"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 3
+extent = 1.0
+message = "KillTaskRiftTenebrous0907"
+
+[[weenie.emote.action]]
+type = "AwardLevelProportionalXP"
+order = 4
+extent = 1.0
+min_64 = 1
+max_64 = 150000000
+display = false
+percent = 0.5
+
+[[weenie.emote.action]]
+type = "Give"
+order = 5
+extent = 1.0
+destination_type = 0
+weenie_class_id = 36230
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 6
+extent = 1.0
+message = "TenebrousRiftTitle"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "KillTaskRiftTenebrous0907@KillTaskInProgress"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You've killed %tqc out of %tqm Tenebrous Rifts."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "You need to be patient my friend, come back and tell me about your adventures when you've killed 350 Tenebrous Rifts."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "KillTaskRiftUmbralWait0907"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "KillTaskRiftUmbral0907@KillTaskCompleted"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "KillTaskRiftUmbral0907@KillTaskCompleted"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "KillTaskRiftUmbral0907@KillTaskInProgress"
+min = 1
+max = 2147483647
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "KillTaskRiftUmbral0907@KillTaskInProgress"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "I've spent many of my days in the place known as Singularity Caul. It was in my travels that I made an amazing discovery, one that would surely change anyone's life. I've experienced that proximity to a dieing rift has certain effects on the psyche."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "It's truly amazing. Go out and experience it for yourself. Different rifts seem to have different effects."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "Kill 30 Umbral Rifts and let me know of your adventures."
+
+[[weenie.emote.action]]
+type = "SetQuestCompletions"
+order = 3
+extent = 1.0
+message = "KillTaskRiftUmbral0907"
+amount = 0
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 4
+extent = 1.0
+message = "TenebrousRiftKillTaskCheck"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "KillTaskRiftTenebrousWait0907"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "KillTaskRiftTenebrous0907@KillTaskCompleted"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "KillTaskRiftTenebrous0907@KillTaskCompleted"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "KillTaskRiftTenebrous0907@KillTaskInProgress"
+min = 1
+max = 2147483647
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "KillTaskRiftTenebrous0907@KillTaskInProgress"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "The experience of hunting Umbral Rifts appears to have a heavy but short lasted effect on the psyche, on the other hand Tenebrous Rifts have a minor but long lasting effect. If you seek to truly explore your own essence I'd suggest you kill 350 or more Tenebrous Rifts, it's truly amazing."
+
+[[weenie.emote.action]]
+type = "SetQuestCompletions"
+order = 1
+extent = 1.0
+message = "KillTaskRiftTenebrous0907"
+amount = 0
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.1
+quest = "UmbralRiftTitle"
+
+[[weenie.emote.action]]
+type = "AddCharacterTitle"
+extent = 1.0
+amount = 531
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+extent = 1.0
+message = "You have been given the title of Rift Shifter."
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 2
+extent = 1.0
+message = "TenebrousRiftKillTaskCheck"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "UmbralRiftTitle"
+
+[[weenie.emote.action]]
+type = "AddCharacterTitle"
+extent = 1.0
+amount = 532
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+extent = 1.0
+message = "You have been given the title of Rift Walker."
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 2
+extent = 1.0
+message = "TenebrousRiftKillTaskCheck"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "TenebrousRiftKillTaskCheck"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "KillTaskRiftTenebrousWait0907"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "TenebrousRiftTitle"
+
+[[weenie.emote.action]]
+type = "AddCharacterTitle"
+extent = 1.0
+amount = 530
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+extent = 1.0
+message = "You have been given the title of Chosen of the Rift."

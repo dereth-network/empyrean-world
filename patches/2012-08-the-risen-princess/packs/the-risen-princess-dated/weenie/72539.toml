@@ -3,7 +3,7 @@ class = 72539
 class_name = "ace72539-freedtempleexarch"
 type = "Creature"
 last_modified = "2022-12-04 19:04:52"
-prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/The_Risen_Princess); rewards as its month had them, inferred from the quest pages; dated: 8,000 luminance until May 2013 (https://wiki.dereth.network/wiki/Hoshino_Fortress_Infiltration)" }
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/The_Risen_Princess); rewards as its month had them, inferred from the quest pages; dated: 8,000 luminance until May 2013 (https://wiki.dereth.network/wiki/Hoshino_Fortress_Infiltration); 30% of the level, up to 297,235,856 (https://wiki.dereth.network/wiki/Hoshino_Fortress_Infiltration)" }
 
 [weenie.int]
 ItemType = 16
@@ -160,11 +160,13 @@ extent = 1.0
 message = "I hope the little I can give helps to repay my debt to you."
 
 [[weenie.emote.action]]
-type = "AwardNoShareXP"
+type = "AwardLevelProportionalXP"
 order = 4
 extent = 1.0
-amount_64 = 300000000
-hero_xp_64 = 0
+min_64 = 0
+max_64 = 297235856
+display = false
+percent = 0.3
 
 [[weenie.emote.action]]
 type = "AwardLuminance"

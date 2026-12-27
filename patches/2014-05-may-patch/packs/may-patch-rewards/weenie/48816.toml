@@ -1,0 +1,262 @@
+[[weenie]]
+class = 48816
+prov = { from = "source", source = "retail captures", revision = "2017", note = "50% of the level, up to 321,876,566, as recorded at the end of retail; ACE's data has 321,876,548 for everyone (https://wiki.dereth.network/wiki/Janthef%27s_Release)" }
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+extent = 1.0
+motion = 1090519043
+type = "Motion"
+
+[[weenie.emote.action]]
+extent = 1.0
+order = 1
+type = "TurnToTarget"
+
+[[weenie.emote.action]]
+extent = 1.0
+max = 999
+message = "Level_180-999"
+min = 180
+order = 2
+stat = 25
+type = "InqIntStat"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "EscapeStarted_0213"
+
+[[weenie.emote.action]]
+extent = 1.0
+message = "I....I..."
+type = "Tell"
+
+[[weenie.emote.action]]
+delay = 0.5
+extent = 1.0
+message = "%n seems disoriented and confused."
+order = 1
+type = "LocalBroadcast"
+
+[[weenie.emote.action]]
+delay = 0.5
+extent = 1.0
+message = "The nightmare is over. You, you freed me. My torture ends this day."
+order = 2
+type = "Tell"
+
+[[weenie.emote.action]]
+delay = 0.5
+extent = 1.0
+message = "A lifetime in the blink of an eye. The priestess can hide from me no more. Revenge will be mine."
+order = 3
+type = "Tell"
+
+[[weenie.emote.action]]
+delay = 0.5
+extent = 1.0
+message = "My eternal thanks."
+order = 4
+type = "Tell"
+
+[[weenie.emote.action]]
+extent = 1.0
+message = "EscapeCompleted_0213"
+order = 5
+type = "StampQuest"
+
+[[weenie.emote.action]]
+extent = 1.0
+message = "EscapeStarted_0213"
+order = 6
+type = "EraseQuest"
+
+[[weenie.emote.action]]
+type = "AwardLevelProportionalXP"
+order = 7
+extent = 1.0
+min_64 = 0
+max_64 = 321876566
+display = false
+percent = 0.5
+
+[[weenie.emote.action]]
+amount_64 = 20000
+extent = 1.0
+order = 8
+type = "AwardLuminance"
+
+[[weenie.emote.action]]
+delay = 0.5
+destination_type = 0
+extent = 1.0
+order = 9
+palette = 0
+shade = 0.0
+stack_size = 1
+try_to_bond = false
+type = "Give"
+weenie_class_id = 48748
+
+[[weenie.emote.action]]
+delay = 0.5
+destination_type = 0
+extent = 1.0
+order = 10
+palette = 0
+shade = 0.0
+stack_size = 8
+try_to_bond = false
+type = "Give"
+weenie_class_id = 20630
+
+[[weenie.emote.action]]
+amount = 2
+extent = 1.0
+message = "LegendaryQuestsB"
+order = 11
+type = "InqQuestBitsOn"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "LegendaryQuestsB"
+
+[[weenie.emote.action]]
+amount = 2
+extent = 1.0
+message = "LegendaryQuestsB"
+type = "SetQuestBitsOn"
+
+[[weenie.emote.action]]
+extent = 1.0
+message = "LegendaryQuestCounter_0913"
+order = 1
+type = "StampQuest"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "EscapeStarted_0213"
+
+[[weenie.emote.action]]
+extent = 1.0
+message = "Did you speak with Nekshla before embarking on this journey?"
+type = "Tell"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "Level_180-999"
+
+[[weenie.emote.action]]
+extent = 1.0
+message = "EscapeStarted_0213"
+type = "InqQuest"
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "Level_180-999"
+
+[[weenie.emote.action]]
+extent = 1.0
+message = "You do not meet the requirements for this task."
+type = "Tell"
+
+[weenie.float]
+ArmorModVsAcid = 1.0
+ArmorModVsBludgeon = 1.1
+ArmorModVsCold = 0.4
+ArmorModVsElectric = 0.6
+ArmorModVsFire = 0.4
+ArmorModVsPierce = 1.0
+ArmorModVsSlash = 0.9
+DefaultScale = 1.1
+HealthRate = 0.6
+HeartbeatInterval = 5.0
+HeartbeatTimestamp = 0.0
+ManaRate = 1.0
+ObviousRadarRange = 10.0
+ResistAcid = 1.0
+ResistBludgeon = 1.0
+ResistCold = 1.0
+ResistElectric = 1.0
+ResistFire = 1.0
+ResistHealthBoost = 1.0
+ResistHealthDrain = 1.0
+ResistManaBoost = 1.0
+ResistManaDrain = 1.0
+ResistPierce = 1.0
+ResistSlash = 1.0
+ResistStaminaBoost = 1.0
+ResistStaminaDrain = 1.0
+Shade = 0.1
+StaminaRate = 5.0
+Translucency = 0.4
+UseRadius = 3.0
+
+[weenie.int]
+ContainersCapacity = -1
+CreatureType = 77
+ItemType = 16
+ItemUseable = 32
+ItemsCapacity = -1
+Level = 240
+Lifespan = 420
+PaletteTemplate = 19
+PhysicsState = 2098200
+PlayerKillerStatus = 16
+RadarBlipColor = 8
+ShowableOnRadar = 4
+
+[weenie.skill.FinesseWeapons]
+init_level = 600
+sac = 3
+
+[weenie.skill.LifeMagic]
+init_level = 500
+sac = 2
+
+[weenie.skill.LightWeapons]
+init_level = 600
+sac = 3
+
+[weenie.skill.MagicDefense]
+init_level = 400
+sac = 2
+
+[weenie.skill.MeleeDefense]
+init_level = 470
+sac = 2
+
+[weenie.skill.MissileDefense]
+init_level = 390
+sac = 2
+
+[weenie.skill.Run]
+init_level = 255
+sac = 2
+
+[weenie.skill.WarMagic]
+init_level = 480
+sac = 2
+
+[weenie.string]
+Name = "Spirit of Janthef"
+
+[weenie.vital.MaxHealth]
+current_level = 16425
+init_level = 16225
+
+[weenie.vital.MaxMana]
+current_level = 1880
+init_level = 1550
+
+[weenie.vital.MaxStamina]
+current_level = 5620
+init_level = 5400

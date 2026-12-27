@@ -1,6 +1,6 @@
 [[weenie]]
 class = 72539
-prov = { from = "authored", by = "Dereth Network", note = "dated: this patch raises the luminance; 12,000, which with the other two makes the 55,000 of the page (https://wiki.dereth.network/wiki/Hoshino_Fortress_Infiltration)" }
+prov = { from = "authored", by = "Dereth Network", note = "dated: this patch raises the luminance; 12,000, which with the other two makes the 55,000 of the page (https://wiki.dereth.network/wiki/Hoshino_Fortress_Infiltration); 30% of the level, up to 297,235,856 (https://wiki.dereth.network/wiki/Hoshino_Fortress_Infiltration)" }
 
 [[weenie.emote]]
 category = "Use"
@@ -61,11 +61,13 @@ extent = 1.0
 message = "I hope the little I can give helps to repay my debt to you."
 
 [[weenie.emote.action]]
-type = "AwardNoShareXP"
+type = "AwardLevelProportionalXP"
 order = 4
 extent = 1.0
-amount_64 = 300000000
-hero_xp_64 = 0
+min_64 = 0
+max_64 = 297235856
+display = false
+percent = 0.3
 
 [[weenie.emote.action]]
 type = "AwardLuminance"

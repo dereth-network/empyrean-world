@@ -3,7 +3,7 @@ class = 39054
 class_name = "ace39054-aunkimintari"
 type = "Creature"
 last_modified = "2023-09-08 17:32:38"
-prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/Seeds_of_Corruption); takes the Royal Olthoi Jelly; its words about the wait: dated: its words on the page (https://wiki.dereth.network/wiki/Guardian_of_the_Deru_Trees_of_Marae_Lassel)" }
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/Seeds_of_Corruption); takes the Royal Olthoi Jelly; its words about the wait: dated: its words on the page (https://wiki.dereth.network/wiki/Guardian_of_the_Deru_Trees_of_Marae_Lassel); 50% of the level, up to 328,911,808, and 25% on a repeat (https://wiki.dereth.network/wiki/Guardian_of_the_Deru_Trees_of_Marae_Lassel)" }
 
 [weenie.int]
 ItemType = 16
@@ -224,10 +224,14 @@ category = "QuestSuccess"
 probability = 1.0
 quest = "GuardianoftheDeruTrees_FetishHandedIn"
 
+
+
 [[weenie.emote.action]]
 type = "Tell"
 extent = 1.0
 message = "You honor the Tonk, the Aun and your Xuta by your actions and sacrifice. I thank you. I have been given a number of these keys by our Tah, who has gotten them from Elysatah of the Ispar Xuta. I am told your people prize them highly, and will take them as a proper reward for the risks you have taken."
+
+
 
 [[weenie.emote.action]]
 type = "EraseQuest"
@@ -235,11 +239,15 @@ order = 1
 extent = 1.0
 message = "GuardianoftheDeruTrees_FetishHandedIn"
 
+
+
 [[weenie.emote.action]]
 type = "EraseQuest"
 order = 2
 extent = 1.0
 message = "GuardianoftheDeruTrees_StartFetish"
+
+
 
 [[weenie.emote.action]]
 type = "EraseQuest"
@@ -247,11 +255,15 @@ order = 3
 extent = 1.0
 message = "GuardianoftheDeruTrees_StartShard"
 
+
+
 [[weenie.emote.action]]
 type = "EraseQuest"
 order = 4
 extent = 1.0
 message = "GuardianoftheDeruTrees_StartJelly"
+
+
 
 [[weenie.emote.action]]
 type = "EraseQuest"
@@ -259,29 +271,53 @@ order = 5
 extent = 1.0
 message = "GuardianoftheDeruTrees_Flag"
 
+
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+order = 6
+extent = 1.0
+message = "GuardianoftheDeruTrees_Completed@1-9999"
+min = 1
+max = 9999
+
+
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "GuardianoftheDeruTrees_Completed@1-9999"
+
 [[weenie.emote.action]]
 type = "StampQuest"
-order = 6
 extent = 1.0
 message = "GuardianoftheDeruTrees_Completed"
 
+
+
 [[weenie.emote.action]]
 type = "Tell"
-order = 7
+order = 1
 delay = 1.0
 extent = 1.0
 message = "Our trap will not end the threat, but will keep them from progressing for a time, and keep the Deru safe until a better answer can be found. Return to me in a month, and we should be able to trick them once again."
 
+
+
 [[weenie.emote.action]]
-type = "AwardXP"
-order = 8
+type = "AwardLevelProportionalXP"
+order = 2
 extent = 1.0
-amount_64 = 328911808
-hero_xp_64 = 0
+min_64 = 0
+max_64 = 164455904
+display = false
+percent = 0.25
+
+
 
 [[weenie.emote.action]]
 type = "Give"
-order = 9
+order = 3
 extent = 1.0
 destination_type = 0
 weenie_class_id = 20630
@@ -290,9 +326,11 @@ palette = 0
 shade = 0.0
 try_to_bond = false
 
+
+
 [[weenie.emote.action]]
 type = "Give"
-order = 10
+order = 4
 extent = 1.0
 destination_type = 0
 weenie_class_id = 38917
@@ -300,6 +338,66 @@ stack_size = 1
 palette = 0
 shade = 0.0
 try_to_bond = false
+
+
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "GuardianoftheDeruTrees_Completed@1-9999"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+extent = 1.0
+message = "GuardianoftheDeruTrees_Completed"
+
+
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "Our trap will not end the threat, but will keep them from progressing for a time, and keep the Deru safe until a better answer can be found. Return to me in a month, and we should be able to trick them once again."
+
+
+
+[[weenie.emote.action]]
+type = "AwardLevelProportionalXP"
+order = 2
+extent = 1.0
+min_64 = 0
+max_64 = 328911808
+display = false
+percent = 0.5
+
+
+
+[[weenie.emote.action]]
+type = "Give"
+order = 3
+extent = 1.0
+destination_type = 0
+weenie_class_id = 20630
+stack_size = 8
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+
+
+[[weenie.emote.action]]
+type = "Give"
+order = 4
+extent = 1.0
+destination_type = 0
+weenie_class_id = 38917
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+
 
 [[weenie.emote]]
 category = "QuestSuccess"

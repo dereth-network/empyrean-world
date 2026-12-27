@@ -1,6 +1,6 @@
 [[weenie]]
 class = 19713
-prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "inferred: the words of the page, which name Beldin, who sells it from this month (https://wiki.dereth.network/wiki/Ciandra,_Arcanum_Alchemist)" }
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "inferred: the words of the page, which name Beldin, who sells it from this month (https://wiki.dereth.network/wiki/Ciandra,_Arcanum_Alchemist); 15% of the level, up to 256,322,255, until January 2011, inferred from the sum (https://wiki.dereth.network/wiki/Empowered_Harbinger_Quest)" }
 
 [[weenie.emote]]
 category = "Refuse"
@@ -565,12 +565,13 @@ extent = 1.0
 message = "No problem, let's see, I think you've earned this."
 
 [[weenie.emote.action]]
-type = "AwardNoShareXP"
+type = "AwardLevelProportionalXP"
 order = 3
-delay = 2.0
 extent = 1.0
-amount_64 = 256322255
-hero_xp_64 = 0
+min_64 = 0
+max_64 = 256322255
+display = false
+percent = 0.15
 
 [[weenie.emote]]
 category = "Use"

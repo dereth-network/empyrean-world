@@ -1,6 +1,6 @@
 [[weenie]]
 class = 36205
-prov = { from = "authored", by = "Dereth Network", note = "dated: no luminance before this patch, which brought it (https://wiki.dereth.network/wiki/From_Darkness,_Light)" }
+prov = { from = "authored", by = "Dereth Network", note = "dated: no luminance before this patch, which brought it (https://wiki.dereth.network/wiki/From_Darkness,_Light); 15% of the level, up to 256,322,255, until January 2011, inferred from the sum (https://wiki.dereth.network/wiki/Empowered_Harbinger_Quest)" }
 
 [[weenie.emote]]
 category = "Refuse"
@@ -216,12 +216,13 @@ order = 2
 type = "AddCharacterTitle"
 
 [[weenie.emote.action]]
-amount_64 = 256322255
-delay = 1.0
-extent = 1.0
-hero_xp_64 = 0
+type = "AwardLevelProportionalXP"
 order = 3
-type = "AwardNoShareXP"
+extent = 1.0
+min_64 = 0
+max_64 = 256322255
+display = false
+percent = 0.15
 
 [[weenie.emote.action]]
 amount_64 = 15000

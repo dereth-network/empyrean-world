@@ -1,6 +1,6 @@
 [[weenie]]
 class = 31296
-prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: the experience of this patch, as its page tells. https://wiki.dereth.network/wiki/Lunnum%27s_Pyre" }
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: the experience of this patch, as its page tells. https://wiki.dereth.network/wiki/Lunnum%27s_Pyre; 1.5% of the level for a lily (https://wiki.dereth.network/wiki/Snow_Lilies); 5% of the level for the thief, as the page has it, where ACE's data has 50% (https://wiki.dereth.network/wiki/Lunnum%27s_Disappearance)" }
 
 [[weenie.emote]]
 category = "Refuse"
@@ -179,10 +179,10 @@ message = "I have word that Fiun Layeel at the Fiun Outpost whishes to speak wit
 type = "AwardLevelProportionalXP"
 order = 5
 extent = 1.0
-min_64 = 1000000
+min_64 = 0
 max_64 = 18730000
 display = false
-percent = 0.5
+percent = 0.05
 
 [[weenie.emote.action]]
 type = "EraseQuest"
@@ -403,10 +403,10 @@ message = "I have word that Fiun Layeel at the Fiun Outpost whishes to speak wit
 type = "AwardLevelProportionalXP"
 order = 5
 extent = 1.0
-min_64 = 1000000
+min_64 = 0
 max_64 = 18730000
 display = false
-percent = 0.5
+percent = 0.05
 
 [[weenie.emote.action]]
 type = "EraseQuest"
@@ -442,11 +442,13 @@ extent = 1.0
 message = "Place this on Lunnum's Pyre I shall. Thank you."
 
 [[weenie.emote.action]]
-type = "AwardNoShareXP"
+type = "AwardLevelProportionalXP"
 order = 3
 extent = 1.0
-amount_64 = 800000
-hero_xp_64 = 0
+min_64 = 0
+max_64 = 800000
+display = false
+percent = 0.015
 
 [[weenie.emote]]
 category = "QuestFailure"
@@ -737,11 +739,13 @@ extent = 1.0
 message = "So I killed she who had done no wrong...my beloved Lunnum. I stand here today in penance for my deeds."
 
 [[weenie.emote.action]]
-type = "AwardNoShareXP"
+type = "AwardLevelProportionalXP"
 order = 16
 extent = 1.0
-amount_64 = 800000
-hero_xp_64 = 0
+min_64 = 0
+max_64 = 800000
+display = false
+percent = 0.015
 
 [[weenie.emote.action]]
 type = "StampQuest"

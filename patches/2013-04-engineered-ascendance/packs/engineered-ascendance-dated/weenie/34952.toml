@@ -1,0 +1,402 @@
+[[weenie]]
+class = 34952
+prov = { from = "authored", by = "Dereth Network", note = "dated: 25% of the level the first time, as recorded at the end of retail; the page has the raise from this month on (https://wiki.dereth.network/wiki/Enhancing_Mucor)" }
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "InqOwnsItems"
+extent = 1.0
+message = "OwnsItem-34967"
+destination_type = 0
+weenie_class_id = 34967
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "EnhancingMucor_Repeat"
+
+[[weenie.emote.action]]
+type = "InqEvent"
+extent = 1.0
+message = "SavingAsheronsManaBarrierUpEvent"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "EnhancingMucor_Wait"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+delay = 1.0
+extent = 1.0
+message = "Without warning, you feel a sudden sapping of mana from you! You have prepared mucor too recently, and as a result the ley line and mucor have sapped energy from the active spells surrounding you!"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "As you were delayed by the backlash, you are unable to retrieve the piece of mucor you inserted into the ley line, and it becomes part of the stream of mana."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "EnhancingMucor_Wait"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "EnhancingMucor_Repeat"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "EnhancingMucor_Repeat"
+
+[[weenie.emote.action]]
+type = "InqEvent"
+extent = 1.0
+message = "SavingAsheronsManaBarrierUpEvent@2"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "OwnsItem-34967"
+
+[[weenie.emote.action]]
+type = "InqYesNo"
+extent = 1.0
+message = "InqYesNo"
+test_string = "Do you wish to place your inert mucor into the ley line?"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "InqYesNo"
+
+[[weenie.emote.action]]
+type = "TakeItems"
+extent = 1.0
+destination_type = 0
+weenie_class_id = 34967
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 1
+extent = 1.0
+message = "EnhancingMucor_Wait"
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "InqYesNo"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You decide not to hand over your mucor."
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "OwnsItem-34967"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You do not have any mucor."
+
+[[weenie.emote]]
+category = "EventSuccess"
+probability = 1.0
+quest = "SavingAsheronsManaBarrierUpEvent"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You insert the mucor very cautiously into the ley line, being careful not to put your hand in."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "You begin the familiar process of preparing your mucor. In a few moments, it is ready and you remove it from the ley line."
+
+[[weenie.emote.action]]
+type = "WorldBroadcast"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "Due to the actions of an intrepid adventurer, the mana barrier in the Falatacot upper catacomb on Bur has been lowered, and will remain so for a full day."
+
+[[weenie.emote.action]]
+type = "StopEvent"
+order = 3
+extent = 1.0
+message = "SavingAsheronsManaBarrierUpEvent"
+
+[[weenie.emote.action]]
+type = "StartEvent"
+order = 4
+extent = 1.0
+message = "SavingAsheronsManaBarrierControllerEvent"
+
+[[weenie.emote.action]]
+type = "Give"
+order = 5
+extent = 1.0
+destination_type = 0
+weenie_class_id = 34968
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "AwardLevelProportionalXP"
+order = 6
+extent = 1.0
+min_64 = 0
+max_64 = 98673543
+display = false
+percent = 1.8
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 7
+extent = 1.0
+message = "EnhancingMucor_Wait"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 8
+extent = 1.0
+message = "EnhancingMucor_Start"
+
+[[weenie.emote]]
+category = "EventSuccess"
+probability = 1.0
+quest = "SavingAsheronsManaBarrierUpEvent@2"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You insert the mucor very cautiously into the ley line, being careful not to put your hand in."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "After a few moments, you remove the mucor by the stray edge still sticking out of the ley line. Initially warm to the touch, it rapidly cools as you take it further from the ley line. You have prepared your first enhanced mucor!"
+
+[[weenie.emote.action]]
+type = "WorldBroadcast"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "Due to the actions of an intrepid adventurer, the mana barrier in the Falatacot upper catacomb on Bur has been lowered, and will remain so for a full day."
+
+[[weenie.emote.action]]
+type = "StopEvent"
+order = 3
+extent = 1.0
+message = "SavingAsheronsManaBarrierUpEvent"
+
+[[weenie.emote.action]]
+type = "StartEvent"
+order = 4
+extent = 1.0
+message = "SavingAsheronsManaBarrierControllerEvent"
+
+[[weenie.emote.action]]
+type = "Give"
+order = 5
+extent = 1.0
+destination_type = 0
+weenie_class_id = 34968
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "AwardLevelProportionalXP"
+order = 6
+extent = 1.0
+min_64 = 0
+max_64 = 164455905
+display = false
+percent = 0.25
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 7
+extent = 1.0
+message = "EnhancingMucor_Repeat"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 8
+extent = 1.0
+message = "EnhancingMucor_Wait"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 9
+extent = 1.0
+message = "EnhancingMucor_Start"
+
+[[weenie.emote]]
+category = "EventFailure"
+probability = 1.0
+quest = "SavingAsheronsManaBarrierUpEvent"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You insert the mucor very cautiously into the ley line, being careful not to put your hand in."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "You begin the familiar process of preparing your mucor. In a few moments, it is ready and you remove it from the ley line."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "Because the mana barrier is down, you determine that enhancing your mucor will have no effect upon it."
+
+[[weenie.emote.action]]
+type = "StopEvent"
+order = 3
+extent = 1.0
+message = "SavingAsheronsManaBarrierUpEvent"
+
+[[weenie.emote.action]]
+type = "StartEvent"
+order = 4
+extent = 1.0
+message = "SavingAsheronsManaBarrierControllerEvent"
+
+[[weenie.emote.action]]
+type = "Give"
+order = 5
+extent = 1.0
+destination_type = 0
+weenie_class_id = 34968
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "AwardLevelProportionalXP"
+order = 6
+extent = 1.0
+min_64 = 0
+max_64 = 98673543
+display = false
+percent = 1.8
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 7
+extent = 1.0
+message = "EnhancingMucor_Wait"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 8
+extent = 1.0
+message = "EnhancingMucor_Start"
+
+[[weenie.emote]]
+category = "EventFailure"
+probability = 1.0
+quest = "SavingAsheronsManaBarrierUpEvent@2"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You insert the mucor very cautiously into the ley line, being careful not to put your hand in."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "After a few moments, you remove the mucor by the stray edge still sticking out of the ley line. Initially warm to the touch, it rapidly cools as you take it further from the ley line. You have prepared your first enhanced mucor!"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "Because the mana barrier is down, you determine that enhancing your mucor will have no effect upon it."
+
+[[weenie.emote.action]]
+type = "StopEvent"
+order = 3
+extent = 1.0
+message = "SavingAsheronsManaBarrierUpEvent"
+
+[[weenie.emote.action]]
+type = "StartEvent"
+order = 4
+extent = 1.0
+message = "SavingAsheronsManaBarrierControllerEvent"
+
+[[weenie.emote.action]]
+type = "Give"
+order = 5
+extent = 1.0
+destination_type = 0
+weenie_class_id = 34968
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "AwardLevelProportionalXP"
+order = 6
+extent = 1.0
+min_64 = 0
+max_64 = 164455905
+display = false
+percent = 0.25
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 7
+extent = 1.0
+message = "EnhancingMucor_Repeat"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 8
+extent = 1.0
+message = "EnhancingMucor_Wait"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 9
+extent = 1.0
+message = "EnhancingMucor_Start"

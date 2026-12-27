@@ -3,7 +3,7 @@ class = 35606
 class_name = "ace35606-corporalmassein"
 type = "Creature"
 last_modified = "2022-08-22 03:09:27"
-prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/Prodigal_Sons)" }
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/Prodigal_Sons); 10% of the level, up to 1,022,688, until January 2011 (https://wiki.dereth.network/wiki/Mosswart_Townsfolk_Kill_Task)" }
 
 [weenie.int]
 ItemType = 16
@@ -100,11 +100,13 @@ extent = 1.0
 message = "Well done, warrior. You have slain all the Mosswarts that I requested of you."
 
 [[weenie.emote.action]]
-type = "AwardXP"
+type = "AwardLevelProportionalXP"
 order = 1
 extent = 1.0
-amount_64 = 1022688
-hero_xp_64 = 0
+min_64 = 0
+max_64 = 1022688
+display = false
+percent = 0.1
 
 [[weenie.emote.action]]
 type = "DirectBroadcast"

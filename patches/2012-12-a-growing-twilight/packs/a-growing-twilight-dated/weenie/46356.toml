@@ -1,6 +1,6 @@
 [[weenie]]
 class = 46356
-prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "inferred: he takes the seed for a key, as its page says, in the words of the later one: https://wiki.dereth.network/wiki/Seed_of_Harvests; its words about the wait: dated: its words on the page (https://wiki.dereth.network/wiki/Lost_Lore); it sends no one to the Neftet Treasury until February 2013, when its chests and the Legendary Key come (https://wiki.dereth.network/wiki/Legendary_Chests, https://wiki.dereth.network/wiki/Balance_of_Power), though one line on his quest's page, Lost Lore, has him give that key from Darkest Night, January 2013; dated: 198,157,237 experience until September 2013 (https://wiki.dereth.network/wiki/Lost_Lore)" }
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "inferred: he takes the seed for a key, as its page says, in the words of the later one: https://wiki.dereth.network/wiki/Seed_of_Harvests; its words about the wait: dated: its words on the page (https://wiki.dereth.network/wiki/Lost_Lore); it sends no one to the Neftet Treasury until February 2013, when its chests and the Legendary Key come (https://wiki.dereth.network/wiki/Legendary_Chests, https://wiki.dereth.network/wiki/Balance_of_Power), though one line on his quest's page, Lost Lore, has him give that key from Darkest Night, January 2013; dated: 198,157,237 experience until September 2013 (https://wiki.dereth.network/wiki/Lost_Lore); 20% of the level, up to 198,157,237 (https://wiki.dereth.network/wiki/Popkin_of_the_Gate)" }
 
 [[weenie.emote]]
 category = "Refuse"
@@ -735,11 +735,13 @@ extent = 1.0
 message = "LostLorePageCompleted_0712"
 
 [[weenie.emote.action]]
-type = "AwardNoShareXP"
+type = "AwardLevelProportionalXP"
 order = 5
 extent = 1.0
-amount_64 = 198157237
-hero_xp_64 = 0
+min_64 = 0
+max_64 = 198157237
+display = false
+percent = 0.2
 
 [[weenie.emote.action]]
 type = "AwardLuminance"

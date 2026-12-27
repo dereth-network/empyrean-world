@@ -1,0 +1,351 @@
+[[weenie]]
+class = 45201
+prov = { from = "source", source = "retail captures", revision = "2017", note = "50% of the level, 1,695,225,700 at the last one, as recorded at the end of retail; ACE's data has 1,700,000,000 and 1,100,000,000 for everyone (https://wiki.dereth.network/wiki/Oubliette_of_Mhoire_Castle_Quest)" }
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.042
+style = 2147483709
+substyle = 1090519043
+
+[[weenie.emote.action]]
+extent = 20.0
+message = "Our traitorous magelord stirs with corruption."
+type = "Say"
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+extent = 1.0
+type = "TurnToTarget"
+
+[[weenie.emote.action]]
+destination_type = 0
+extent = 1.0
+message = "OwnsItem-45200"
+order = 1
+palette = 0
+shade = 0.0
+stack_size = 1
+try_to_bond = false
+type = "InqOwnsItems"
+weenie_class_id = 45200
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "PickedUpTokenOublietteBoss_0112@1-1"
+
+[[weenie.emote.action]]
+type = "AwardLevelProportionalXP"
+extent = 1.0
+min_64 = 0
+max_64 = 0
+display = false
+percent = 0.5
+
+[[weenie.emote.action]]
+amount_64 = 40000
+extent = 1.0
+order = 1
+type = "AwardLuminance"
+
+[[weenie.emote.action]]
+extent = 1.0
+message = "Reward"
+order = 2
+type = "Goto"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "PickedUpTokenOublietteBoss_0112"
+
+[[weenie.emote.action]]
+extent = 1.0
+message = "You have proven yourself a great champion with the destruction of the traitor Hovoros. I salute you."
+type = "Tell"
+
+[[weenie.emote.action]]
+extent = 1.0
+message = "You must wait %tqt before repeating this task."
+order = 1
+type = "DirectBroadcast"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "PickedUpTokenOublietteBoss_0112@1-1"
+
+[[weenie.emote.action]]
+type = "AwardLevelProportionalXP"
+extent = 1.0
+min_64 = 0
+max_64 = 0
+display = false
+percent = 0.5
+
+[[weenie.emote.action]]
+amount_64 = 30000
+extent = 1.0
+order = 1
+type = "AwardLuminance"
+
+[[weenie.emote.action]]
+extent = 1.0
+message = "Reward"
+order = 2
+type = "Goto"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "PickedUpTokenOublietteBoss_0112"
+
+[[weenie.emote.action]]
+extent = 1.0
+message = "Though many ghosts and undead trapped in Castle Mhoire have been purified and freed, the corruption laid on this place by Rytheran seeks to more firmly root itself in our midst."
+type = "Tell"
+
+[[weenie.emote.action]]
+extent = 1.0
+message = "In ancient days the House was betrayed by one of our strongest Archmages, Hovoros, who succumbed to Rytheran's temptation of power. Although the corruption that empowered him prevented him from truly being slain, he was thrown into the deepest chambers of the Oubliette of House Mhoire."
+order = 1
+type = "Tell"
+
+[[weenie.emote.action]]
+extent = 1.0
+message = "Now the corruption manifests within him, taking the form of a spectral page of magical text. He is using the corruption of this page to torment and tempt spirits here. I ask that you travel into the Oubliette, destroy Hovoros, and bring me one of these pages so I might purify it."
+order = 2
+type = "Tell"
+
+[[weenie.emote.action]]
+extent = 1.0
+message = "Search for the entrance to the Oubliette behind the throne room and down into the lowest catacombs under the castle."
+order = 3
+type = "Tell"
+
+[[weenie.emote.action]]
+extent = 1.0
+message = "StartedOublietteBoss_0112"
+order = 4
+type = "StampQuest"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "LegendaryQuestsA@4"
+
+[[weenie.emote.action]]
+amount = 1024
+extent = 1.0
+message = "LegendaryQuestsA"
+type = "SetQuestBitsOn"
+
+[[weenie.emote.action]]
+extent = 1.0
+message = "LegendaryQuestCounter_0913"
+order = 1
+type = "StampQuest"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "OwnsItem-45200"
+
+[[weenie.emote.action]]
+extent = 1.0
+message = "I sense the corruption of the spectral page upon you. This must mean you have destroyed the traitor and have taken his corrupt power from him!"
+type = "Tell"
+
+[[weenie.emote.action]]
+destination_type = 0
+extent = 1.0
+order = 1
+palette = 0
+shade = 0.0
+stack_size = -1
+try_to_bond = false
+type = "TakeItems"
+weenie_class_id = 45200
+
+[[weenie.emote.action]]
+extent = 1.0
+message = "With the purification of this page and its terrible magic the onslaught of corruption will be slowed to a trickle. We could not approach the Oubliette for fear of madness, but the plans of the traitorous Hovoros have been foiled thanks to your heroic efforts! Let me reward you."
+order = 2
+type = "Tell"
+
+[[weenie.emote.action]]
+amount = 751
+extent = 1.0
+order = 3
+type = "AddCharacterTitle"
+
+[[weenie.emote.action]]
+extent = 1.0
+message = "You have been awarded the title Master of the Mhoire Oubliette!"
+order = 4
+type = "DirectBroadcast"
+
+[[weenie.emote.action]]
+extent = 1.0
+max = 1
+message = "PickedUpTokenOublietteBoss_0112@1-1"
+min = 1
+order = 5
+type = "InqQuestSolves"
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "OwnsItem-45200"
+
+[[weenie.emote.action]]
+extent = 1.0
+message = "PickedUpTokenOublietteBoss_0112"
+type = "InqQuest"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "Reward"
+
+[[weenie.emote.action]]
+extent = 1.0
+message = "StartedOublietteBoss_0112"
+type = "EraseQuest"
+
+[[weenie.emote.action]]
+destination_type = 0
+extent = 1.0
+order = 1
+palette = 0
+shade = 0.0
+stack_size = 4
+try_to_bond = false
+type = "Give"
+weenie_class_id = 35383
+
+[[weenie.emote.action]]
+destination_type = 0
+extent = 1.0
+order = 2
+palette = 0
+shade = 0.0
+stack_size = 1
+try_to_bond = false
+type = "Give"
+weenie_class_id = 48750
+
+[[weenie.emote.action]]
+destination_type = 0
+extent = 1.0
+order = 3
+palette = 0
+shade = 0.0
+stack_size = 9
+try_to_bond = false
+type = "Give"
+weenie_class_id = 20630
+
+[[weenie.emote.action]]
+amount = 1024
+extent = 1.0
+message = "LegendaryQuestsA@4"
+order = 4
+type = "InqQuestBitsOn"
+
+[weenie.float]
+ArmorModVsAcid = 1.0
+ArmorModVsBludgeon = 1.0
+ArmorModVsCold = 1.0
+ArmorModVsElectric = 1.0
+ArmorModVsFire = 1.0
+ArmorModVsPierce = 1.0
+ArmorModVsSlash = 1.0
+DefaultScale = 1.2
+ResistAcid = 1.0
+ResistBludgeon = 1.0
+ResistCold = 1.0
+ResistElectric = 1.0
+ResistFire = 1.0
+ResistPierce = 1.0
+ResistSlash = 1.0
+Translucency = 0.5
+
+[weenie.int]
+ContainersCapacity = -1
+CreatureType = 77
+ItemType = 16
+ItemUseable = 32
+ItemsCapacity = -1
+Level = 200
+PhysicsState = 2098200
+RadarBlipColor = 8
+ShowableOnRadar = 4
+
+[weenie.skill.CreatureEnchantment]
+init_level = 149
+sac = 2
+
+[weenie.skill.FinesseWeapons]
+init_level = 132
+sac = 2
+
+[weenie.skill.HeavyWeapons]
+init_level = 132
+sac = 2
+
+[weenie.skill.LifeMagic]
+init_level = 149
+sac = 2
+
+[weenie.skill.LightWeapons]
+init_level = 132
+sac = 2
+
+[weenie.skill.MagicDefense]
+init_level = 170
+sac = 2
+
+[weenie.skill.ManaConversion]
+init_level = 149
+sac = 2
+
+[weenie.skill.MeleeDefense]
+init_level = 132
+sac = 2
+
+[weenie.skill.MissileDefense]
+init_level = 149
+sac = 2
+
+[weenie.skill.TwoHandedCombat]
+init_level = 132
+sac = 2
+
+[weenie.skill.VoidMagic]
+init_level = 149
+sac = 2
+
+[weenie.skill.WarMagic]
+init_level = 149
+sac = 2
+
+[weenie.string]
+Name = "Shade of Terelev"
+Template = "Knight of House Mhoire"
+
+[weenie.vital.MaxHealth]
+current_level = 450
+init_level = 300
+
+[weenie.vital.MaxMana]
+current_level = 540
+init_level = 150
+
+[weenie.vital.MaxStamina]
+current_level = 450
+init_level = 150
