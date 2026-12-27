@@ -53,3 +53,5 @@ Players wrote down what a giver answered while the wait ran. ACE's data has the 
 - The Whispering Blade Infiltration: 27 days, for [its page](https://wiki.dereth.network/wiki/Whispering_Blade_Infiltration) quotes "27d 0s".
 
 Behdo Yii's eight pincers wait 6 days from here on: [the release notes](https://wiki.dereth.network/wiki/Announcements_-_2010/01_-_Reforging_the_Past) lower them to a week. Captain Tulmada's reward goes from 29 days to 27 with the longest wait, and Pon Mi's confession from 24 hours to 20. What the quoted ones waited before this patch isn't known.
+
+The Jester's three days between fights become 2 days and 20 hours here, and his key's two weeks 13 days.
