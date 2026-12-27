@@ -3,7 +3,7 @@ class = 38078
 class_name = "ace38078-lacarraavanthi"
 type = "Creature"
 last_modified = "2022-08-22 03:09:27"
-prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/Dispatch)" }
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/Dispatch); 15% of the level, up to 148,617,928, for a repeat (https://wiki.dereth.network/wiki/Disturbance_in_the_Ley_Lines)" }
 
 [weenie.int]
 ItemType = 16
@@ -85,31 +85,12 @@ type = "TurnToTarget"
 extent = 1.0
 
 [[weenie.emote.action]]
-type = "AwardLevelProportionalXP"
+type = "InqQuestSolves"
 order = 1
 extent = 1.0
-min_64 = 0
-max_64 = 297235856
-display = false
-percent = 0.3
-
-[[weenie.emote.action]]
-type = "Tell"
-order = 2
-extent = 1.0
-message = "Well done! I will not ask how you got this artifact from the hoary old tyrant. But this should contain the information we need to find out what Rytheran did wrong, and what we can do to stop what he has unleashed..."
-
-[[weenie.emote.action]]
-type = "StampQuest"
-order = 3
-extent = 1.0
-message = "turnedinrytheransmnemosynelacarra"
-
-[[weenie.emote.action]]
-type = "EraseQuest"
-order = 4
-extent = 1.0
-message = "ringofremembranceturnedin"
+message = "turnedinrytheransmnemosynelacarra@1-9999"
+min = 1
+max = 9999
 
 [[weenie.emote]]
 category = "Give"
@@ -265,3 +246,67 @@ quest = "Level_150-999"
 type = "Tell"
 extent = 1.0
 message = "You are too weak to help me, youngster. Seek me out when you have become stronger."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "turnedinrytheransmnemosynelacarra@1-9999"
+
+[[weenie.emote.action]]
+type = "AwardLevelProportionalXP"
+order = 1
+extent = 1.0
+min_64 = 0
+max_64 = 148617928
+display = false
+percent = 0.15
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "Well done! I will not ask how you got this artifact from the hoary old tyrant. But this should contain the information we need to find out what Rytheran did wrong, and what we can do to stop what he has unleashed..."
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 3
+extent = 1.0
+message = "turnedinrytheransmnemosynelacarra"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 4
+extent = 1.0
+message = "ringofremembranceturnedin"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "turnedinrytheransmnemosynelacarra@1-9999"
+
+[[weenie.emote.action]]
+type = "AwardLevelProportionalXP"
+order = 1
+extent = 1.0
+min_64 = 0
+max_64 = 297235856
+display = false
+percent = 0.3
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "Well done! I will not ask how you got this artifact from the hoary old tyrant. But this should contain the information we need to find out what Rytheran did wrong, and what we can do to stop what he has unleashed..."
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 3
+extent = 1.0
+message = "turnedinrytheransmnemosynelacarra"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 4
+extent = 1.0
+message = "ringofremembranceturnedin"

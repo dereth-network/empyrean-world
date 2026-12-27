@@ -3,7 +3,7 @@ class = 72670
 class_name = "ace72670-darviss"
 type = "Creature"
 last_modified = "2022-08-22 03:09:27"
-prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: put in the last room by this patch; 9,000 luminance and 250 million experience until August (https://wiki.dereth.network/wiki/Ninja_Academy)" }
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: put in the last room by this patch; 9,000 luminance and 250 million experience until August (https://wiki.dereth.network/wiki/Ninja_Academy); gives a Legendary Key too, from its page and not recorded (https://wiki.dereth.network/wiki/Ninja_Academy)" }
 
 [weenie.int]
 ItemType = 16
@@ -234,32 +234,43 @@ shade = 0.0
 try_to_bond = false
 
 [[weenie.emote.action]]
-type = "DirectBroadcast"
+type = "Give"
 order = 6
+extent = 1.0
+destination_type = 0
+weenie_class_id = 72669
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 7
 extent = 1.0
 message = "Darviss takes the sword from your hand."
 
 [[weenie.emote.action]]
 type = "Tell"
-order = 7
+order = 8
 extent = 1.0
 message = "Well done. Many have tried, and many have failed. This deed will show Hoshino Kei you may be worthy when the time comes."
 
 [[weenie.emote.action]]
 type = "Tell"
-order = 8
+order = 9
 extent = 1.0
 message = "Do not let this victory swell your ego. Continue to wreak havoc on your enemies throughout this land and one day she may come for you."
 
 [[weenie.emote.action]]
 type = "Tell"
-order = 9
+order = 10
 extent = 1.0
 message = "I have nothing more for you at this time. If you seek further tasks find Kousha, they may have more work for you."
 
 [[weenie.emote.action]]
 type = "InqQuestBitsOn"
-order = 10
+order = 11
 extent = 1.0
 message = "LegendaryQuestsB@4"
 amount = 262144

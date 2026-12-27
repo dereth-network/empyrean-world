@@ -1,0 +1,383 @@
+[[weenie]]
+class = 52281
+prov = { from = "source", source = "retail captures", revision = "2017", note = "20,000,000 experience and 4,500 luminance, as recorded at the end of retail; the page has 15,000,000 and 3,000 in December 2013 (https://wiki.dereth.network/wiki/Rynthid_Crystal_Kill_Task)" }
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+extent = 1.0
+type = "TurnToTarget"
+
+[[weenie.emote.action]]
+extent = 1.0
+max = 999
+message = "Level_180-999"
+min = 180
+order = 1
+stat = 25
+type = "InqIntStat"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "KillTaskRynthidCrystalsWait"
+
+[[weenie.emote.action]]
+extent = 1.0
+message = "Thank you again for your assistance. Return later, and I may have more work for you."
+type = "Tell"
+
+[[weenie.emote.action]]
+extent = 1.0
+message = "You may complete this quest again in %tqt."
+order = 1
+type = "DirectBroadcast"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "KillTaskRynthidCrystals@KillTaskInProgress"
+
+[[weenie.emote.action]]
+extent = 1.0
+message = "KillTaskRynthidCrystals@KillTaskCompleted"
+type = "InqQuest"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "KillTaskRynthidCrystals@KillTaskCompleted"
+
+[[weenie.emote.action]]
+extent = 1.0
+message = "You have done well."
+type = "Tell"
+
+[[weenie.emote.action]]
+amount_64 = 20000000
+extent = 1.0
+hero_xp_64 = 0
+order = 1
+type = "AwardNoShareXP"
+
+[[weenie.emote.action]]
+amount_64 = 4500
+extent = 1.0
+order = 2
+type = "AwardLuminance"
+
+[[weenie.emote.action]]
+extent = 1.0
+message = "KillTaskRynthidCrystalsWait"
+order = 3
+type = "StampQuest"
+
+[[weenie.emote.action]]
+extent = 1.0
+message = "KillTaskRynthidCrystals"
+order = 4
+type = "EraseQuest"
+
+[[weenie.emote.action]]
+extent = 1.0
+message = "chooseReward"
+order = 5
+type = "Goto"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "KillTaskRynthidCrystalsWait"
+
+[[weenie.emote.action]]
+extent = 1.0
+max = 9999
+message = "KillTaskRynthidCrystals@KillTaskInProgress"
+min = 1
+type = "InqQuestSolves"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "KillTaskRynthidCrystals@KillTaskCompleted"
+
+[[weenie.emote.action]]
+extent = 1.0
+message = "You've killed %tqc out of %tqm Rynthid Crystals."
+type = "DirectBroadcast"
+
+[[weenie.emote.action]]
+extent = 1.0
+message = "Return to me after you have killed %tqm Rynthid Crystals and I will reward you."
+order = 1
+type = "Tell"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "KillTaskRynthidCrystals@KillTaskInProgress"
+
+[[weenie.emote.action]]
+extent = 1.0
+message = "The Rynthid continue their assault on the landscape. Large, red crystals are appearing within their ranks and seem to give the invaders strength and focus."
+type = "Tell"
+
+[[weenie.emote.action]]
+extent = 1.0
+message = "Destroy %tqm of these Rynthid Crystals and you will be rewarded."
+order = 1
+type = "Tell"
+
+[[weenie.emote.action]]
+amount = 0
+extent = 1.0
+message = "KillTaskRynthidCrystals"
+order = 2
+type = "SetQuestCompletions"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "Level_180-999"
+
+[[weenie.emote.action]]
+extent = 1.0
+message = "KillTaskRynthidCrystalsWait"
+type = "InqQuest"
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "Level_180-999"
+
+[[weenie.emote.action]]
+extent = 1.0
+message = "I am afraid the task I have is too difficult for you."
+type = "Tell"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.07
+quest = "chooseReward"
+
+[[weenie.emote.action]]
+destination_type = 0
+extent = 1.0
+palette = 0
+shade = 0.0
+stack_size = 1
+try_to_bond = false
+type = "Give"
+weenie_class_id = 31425
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.14
+quest = "chooseReward"
+
+[[weenie.emote.action]]
+destination_type = 0
+extent = 1.0
+palette = 0
+shade = 0.0
+stack_size = 1
+try_to_bond = false
+type = "Give"
+weenie_class_id = 43189
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.21
+quest = "chooseReward"
+
+[[weenie.emote.action]]
+destination_type = 0
+extent = 1.0
+palette = 0
+shade = 0.0
+stack_size = 1
+try_to_bond = false
+type = "Give"
+weenie_class_id = 44719
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.28
+quest = "chooseReward"
+
+[[weenie.emote.action]]
+destination_type = 0
+extent = 1.0
+palette = 0
+shade = 0.0
+stack_size = 2
+try_to_bond = false
+type = "Give"
+weenie_class_id = 44720
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.35
+quest = "chooseReward"
+
+[[weenie.emote.action]]
+destination_type = 0
+extent = 1.0
+palette = 0
+shade = 0.0
+stack_size = 2
+try_to_bond = false
+type = "Give"
+weenie_class_id = 27256
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.42
+quest = "chooseReward"
+
+[[weenie.emote.action]]
+destination_type = 0
+extent = 1.0
+palette = 0
+shade = 0.0
+stack_size = 2
+try_to_bond = false
+type = "Give"
+weenie_class_id = 27257
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.49
+quest = "chooseReward"
+
+[[weenie.emote.action]]
+destination_type = 0
+extent = 1.0
+palette = 0
+shade = 0.0
+stack_size = 2
+try_to_bond = false
+type = "Give"
+weenie_class_id = 47055
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.56
+quest = "chooseReward"
+
+[[weenie.emote.action]]
+destination_type = 0
+extent = 1.0
+palette = 0
+shade = 0.0
+stack_size = 2
+try_to_bond = false
+type = "Give"
+weenie_class_id = 30813
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.63
+quest = "chooseReward"
+
+[[weenie.emote.action]]
+destination_type = 0
+extent = 1.0
+palette = 0
+shade = 0.0
+stack_size = 2
+try_to_bond = false
+type = "Give"
+weenie_class_id = 27258
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.7
+quest = "chooseReward"
+
+[[weenie.emote.action]]
+destination_type = 0
+extent = 1.0
+palette = 0
+shade = 0.0
+stack_size = 2
+try_to_bond = false
+type = "Give"
+weenie_class_id = 32672
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.77
+quest = "chooseReward"
+
+[[weenie.emote.action]]
+destination_type = 0
+extent = 1.0
+palette = 0
+shade = 0.0
+stack_size = 3
+try_to_bond = false
+type = "Give"
+weenie_class_id = 38726
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.84
+quest = "chooseReward"
+
+[[weenie.emote.action]]
+destination_type = 0
+extent = 1.0
+palette = 0
+shade = 0.0
+stack_size = 1
+try_to_bond = false
+type = "Give"
+weenie_class_id = 52033
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.91
+quest = "chooseReward"
+
+[[weenie.emote.action]]
+destination_type = 0
+extent = 1.0
+palette = 0
+shade = 0.0
+stack_size = 5
+try_to_bond = false
+type = "Give"
+weenie_class_id = 20630
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 0.96
+quest = "chooseReward"
+
+[[weenie.emote.action]]
+destination_type = 0
+extent = 1.0
+palette = 0
+shade = 0.0
+stack_size = 10
+try_to_bond = false
+type = "Give"
+weenie_class_id = 20630
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "chooseReward"
+
+[[weenie.emote.action]]
+destination_type = 0
+extent = 1.0
+palette = 0
+shade = 0.0
+stack_size = 20
+try_to_bond = false
+type = "Give"
+weenie_class_id = 20630
