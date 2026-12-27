@@ -19,6 +19,6 @@ asks for one mark (`SelainaOrnateWrit`) and sets another (`SelainaOranteWrit`), 
 
 ## The Jester's waits
 
-[The release notes](https://wiki.dereth.network/wiki/Announcements_-_2009/04_-_What_Once_was_Lost) say his key can be had "once every 2 weeks" and he can be fought "every 3 days". So the fight waits three days from here on, and the Braced
+[The release notes](https://wiki.dereth.network/wiki/Announcements_-_2009/04_-_What_Once_was_Lost) say his key can be had "once every 2 weeks" and he can be fought "every 3 days". The fight has its three days since March 2008. The Braced
 Mana Forge Key has a mark of its own, `JesterKeyWait_0409`, with 14 days. A win before that gives the rest of the reward and the answer [his page](https://wiki.dereth.network/wiki/The_Jester)
 quotes: "You must wait 12d 9h 41m 39s to be rewarded with another key." ACE's data gives the key with every win.

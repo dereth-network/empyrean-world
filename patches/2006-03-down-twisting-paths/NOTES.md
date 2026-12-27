@@ -9,3 +9,7 @@ The patch notes themselves are the original game's text, so they are linked here
 - [The wiki's page for Down Twisting Paths](https://wiki.dereth.network/wiki/Down_Twisting_Paths)
 - [Announcements](https://wiki.dereth.network/wiki/Announcements_-_2006/03_-_Down_Twisting_Paths)
 - [Release notes](https://wiki.dereth.network/wiki/Announcements_-_2006/03_-_Down_Twisting_Paths#Release_Notes)
+
+## Waits by their pages' history
+
+The Sword of Bellenesse waits 27 days: [its page](https://wiki.dereth.network/wiki/Sword_of_Bellenesse) has that from its first edit, in December 2007. That it was so from the start is inferred.

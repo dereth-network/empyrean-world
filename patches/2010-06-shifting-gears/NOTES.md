@@ -24,3 +24,7 @@ The patch notes themselves are the original game's text, so they are linked here
 - [The wiki's page for Shifting Gears](https://wiki.dereth.network/wiki/Shifting_Gears)
 - [Announcements](https://wiki.dereth.network/wiki/Announcements_-_2010/06_-_Shifting_Gears)
 - [Release notes](https://wiki.dereth.network/wiki/Announcements_-_2010/06_-_Shifting_Gears#Release_Notes)
+
+## Waits by their pages' history
+
+The Glenden Wood Invasion waits 13 days from here on. [Its page](https://wiki.dereth.network/wiki/Glenden_Wood_Invasion) goes from 20 days to 13 between 2 May and 27 July 2010, and [this patch](https://wiki.dereth.network/wiki/Announcements_-_2010/06_-_Shifting_Gears) is the one between that changed the quest. Inferred.

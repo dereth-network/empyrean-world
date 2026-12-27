@@ -18,3 +18,5 @@ The patch notes themselves are the original game's text, so they are linked here
 Players wrote down what a giver answered while the wait ran. ACE's data has the 20 hours of September 2013's cut, or near it.
 
 - Gurog Creation: 13 days, for [its page](https://wiki.dereth.network/wiki/Gurog_Creation) quotes "13d 0h 0m 0s".
+
+The fight with the Jester waits 20 hours from here on. [His page](https://wiki.dereth.network/wiki/The_Jester) has no 20 hours on 24 November 2010 and has them by 13 December, and this is the patch between. Inferred.

@@ -9,3 +9,7 @@ The patch notes themselves are the original game's text, so they are linked here
 - [The wiki's page for Strange Sightings](https://wiki.dereth.network/wiki/Strange_Sightings)
 - [Announcements](https://wiki.dereth.network/wiki/Announcements_-_2007/04_-_Strange_Sightings)
 - [Release notes](https://wiki.dereth.network/wiki/Announcements_-_2007/04_-_Strange_Sightings#Release_Notes)
+
+## Waits by their pages' history
+
+Shadow Kresovus waits 13 days: [his page](https://wiki.dereth.network/wiki/Aerbax's_Prodigal_Lugian) has that, and his words, from August 2008 on. That it was so from the start is inferred.
