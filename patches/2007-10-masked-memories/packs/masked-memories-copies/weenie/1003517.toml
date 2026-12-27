@@ -1,0 +1,60 @@
+[[weenie]]
+class = 1003517
+class_name = "dn1003517-claudeportal3gen"
+type = "Generic"
+prov = { from = "authored", by = "Dereth Network", note = "inferred: ACE has an arena and its booters for each copy of the dungeon, and this for the first alone (https://wiki.dereth.network/wiki/Delving_into_Claude's_Mind)" }
+
+[weenie.int]
+MaxGeneratedObjects = 1
+InitGeneratedObjects = 0
+PhysicsState = 1044
+GeneratorDestructionType = 2
+GeneratorEndDestructionType = 2
+HearLocalSignals = 1
+HearLocalSignalsRadius = 20
+
+[weenie.bool]
+Stuck = true
+IgnoreCollisions = true
+Visibility = true
+
+[weenie.float]
+RegenerationInterval = 0.0
+GeneratorRadius = 0.0
+
+[weenie.string]
+Name = "Claude Portal 3 Gen"
+
+[weenie.did]
+Setup = 0x0200026B
+Icon = 0x06001066
+
+[[weenie.emote]]
+category = "ReceiveLocalSignal"
+probability = 1.0
+quest = "SpawnPortal"
+
+[[weenie.emote.action]]
+type = "Generate"
+order = 1
+extent = 1.0
+
+[[weenie.generator]]
+probability = -1.0
+weenie_class_id = 1003519
+delay = 180.0
+init_create = 1
+max_create = 1
+when_create = 1
+where_create = 4
+stack_size = 0
+palette_id = 0
+shade = 0.0
+obj_cell_id = 0x00DB0146
+origin_x = 250.0
+origin_y = -188.932
+origin_z = -29.971
+angles_w = 1.0
+angles_x = 0.0
+angles_y = 0.0
+angles_z = 0.0

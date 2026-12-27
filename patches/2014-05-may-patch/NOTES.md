@@ -116,3 +116,8 @@ Three kinds are changed here:
 
 By the same ruling Ryukai Hiro pays his first reward once, and Ennio di Cinghalle's wait starts when a translation is handed in (inferred),
 as in the months before. ACE's data never sets either mark.
+
+## The four copies of Claude's Mind
+
+`may-patch-copies` keeps what October 2007 gives the second, third and fourth copies (inferred): the history scene, its ambush and the
+portal on from it, which ACE's data has for the first copy only.
