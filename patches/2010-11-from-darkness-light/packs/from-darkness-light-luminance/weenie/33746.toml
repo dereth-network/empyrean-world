@@ -1,6 +1,6 @@
 [[weenie]]
 class = 33746
-prov = { from = "authored", by = "Dereth Network", note = "dated: no luminance before this patch, which brought it (https://wiki.dereth.network/wiki/From_Darkness,_Light)" }
+prov = { from = "authored", by = "Dereth Network", note = "dated: no luminance before this patch, which brought it (https://wiki.dereth.network/wiki/From_Darkness,_Light); dated: the shard pays a tenth of the level up to 99,078,619, that of level 200; 237,788,686 was the page's sum for the whole quest (https://wiki.dereth.network/wiki/Mukkir_Aspect_of_Grael_Quest)" }
 
 [[weenie.emote]]
 category = "Give"
@@ -73,11 +73,13 @@ extent = 1.0
 message = "It is no longer a weapon of destruction, as it once was. It'd be too dangerous to leave in that state. However, the power of it is strong, and I've augmented it a bit myself. Place it somewhere secure, like those homes you build for your people, and you should be able to tap its power there."
 
 [[weenie.emote.action]]
-type = "AwardNoShareXP"
+type = "AwardLevelProportionalXP"
 order = 4
 extent = 1.0
-amount_64 = 237788686
-hero_xp_64 = 0
+min_64 = 0
+max_64 = 99078619
+display = false
+percent = 0.1
 
 [[weenie.emote.action]]
 type = "AwardLuminance"

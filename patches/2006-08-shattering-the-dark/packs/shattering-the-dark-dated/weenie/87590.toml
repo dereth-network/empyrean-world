@@ -3,7 +3,7 @@ class = 87590
 class_name = "ace87590-abbessziklir"
 type = "Creature"
 last_modified = "2022-08-22 03:09:27"
-prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/Shattering_the_Dark)" }
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/Shattering_the_Dark); dated: a tenth of the level up to 32,483,143, that of level 150, by the page (https://wiki.dereth.network/wiki/Shadow_Aspect_of_Grael_Quest)" }
 
 [weenie.int]
 ItemType = 16
@@ -191,11 +191,13 @@ extent = 1.0
 message = "GraelsChamberShadow_Flag"
 
 [[weenie.emote.action]]
-type = "AwardXP"
+type = "AwardLevelProportionalXP"
 order = 7
 extent = 1.0
-amount_64 = 80000000
-hero_xp_64 = 0
+min_64 = 0
+max_64 = 32483143
+display = false
+percent = 0.1
 
 [[weenie.emote.action]]
 type = "Give"

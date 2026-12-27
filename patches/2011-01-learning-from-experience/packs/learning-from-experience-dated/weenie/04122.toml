@@ -1,6 +1,6 @@
 [[weenie]]
 class = 4122
-prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: the experience of this patch, as its page tells. https://wiki.dereth.network/wiki/Skull_of_High_Acolyte_Quest" }
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: the experience of this patch, as its page tells. https://wiki.dereth.network/wiki/Skull_of_High_Acolyte_Quest; dated: takes the finished Focusing Stone from November 2006 on, for 35% of the level up to 1,845,177 (https://wiki.dereth.network/wiki/Focusing_Stone_Quest)" }
 
 [[weenie.emote]]
 category = "HeartBeat"
@@ -354,3 +354,46 @@ angles_w = -0.866025
 angles_x = 0.0
 angles_y = 0.0
 angles_z = -0.5
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 8904
+
+[[weenie.emote.action]]
+extent = 1.0
+motion = 1090519043
+type = "Motion"
+
+[[weenie.emote.action]]
+extent = 1.0
+order = 1
+type = "TurnToTarget"
+
+[[weenie.emote.action]]
+extent = 1.0
+message = "You adventurers always seem to be going in and taking these - I think I'd like to keep one of my own. You don't mind, do you?"
+order = 2
+type = "Tell"
+
+[[weenie.emote.action]]
+display = false
+extent = 1.0
+max_64 = 1845177
+min_64 = 100000
+order = 3
+percent = 0.35
+type = "AwardLevelProportionalXP"
+
+[[weenie.emote.action]]
+angles_w = -0.866025
+angles_x = 0.0
+angles_y = 0.0
+angles_z = -0.5
+delay = 1.0
+extent = 1.0
+order = 4
+origin_x = 0.0
+origin_y = 0.0
+origin_z = 0.0
+type = "Turn"

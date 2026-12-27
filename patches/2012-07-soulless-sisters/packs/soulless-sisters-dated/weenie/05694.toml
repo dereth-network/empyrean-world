@@ -1,6 +1,6 @@
 [[weenie]]
 class = 5694
-prov = { from = "authored", by = "Dereth Network", note = "inferred: changed in place; what its lists name comes; ACE's data, but for what it pays; pays a share of the character's level up to a most, where ACE's data has a flat amount, inferred, not seen, from the page (https://wiki.dereth.network/wiki/The_Moars https://wiki.dereth.network/wiki/Announcements_-_2010/01_-_Reforging_the_Past): Muddy Tome (100% of the level, at most 500,000), Decaying Tome (100% of the level, at most 1,000,000), Filthy Tome (100% of the level, at most 4,000,000)" }
+prov = { from = "authored", by = "Dereth Network", note = "inferred: changed in place; what its lists name comes; ACE's data, but for what it pays; pays a share of the character's level up to a most, where ACE's data has a flat amount, inferred, not seen, from the page (https://wiki.dereth.network/wiki/The_Moars https://wiki.dereth.network/wiki/Announcements_-_2010/01_-_Reforging_the_Past): Muddy Tome (100% of the level, at most 500,000), Decaying Tome (100% of the level, at most 1,000,000), Filthy Tome (100% of the level, at most 4,000,000); dated: takes the Falatacot tome, and pays up to 60,000,000 for the first (https://wiki.dereth.network/wiki/Messenger%27s_Collar_Quest)" }
 
 [[weenie.emote]]
 category = "Refuse"
@@ -2371,6 +2371,64 @@ type = "Give"
 extent = 1.0
 destination_type = 0
 weenie_class_id = 87468
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 87637
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 1
+extent = 1.0
+message = "MessengersCollar_Repeat"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "MessengersCollar_Repeat"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "This High Matriarch, this \"One of Three\", must have sent the burun messenger you intercepted."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "She may have something to do with the other recent Falatacot activities I've heard about. I may send a message to the Royal Guard concerning this. Thank you for your help friend."
+
+[[weenie.emote.action]]
+type = "AwardLevelProportionalXP"
+order = 2
+extent = 1.0
+min_64 = 0
+max_64 = 60000000
+display = false
+percent = 0.375
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 3
+extent = 1.0
+message = "MessengersCollar_Repeat"
+
+[[weenie.emote.action]]
+type = "Give"
+order = 4
+extent = 1.0
+destination_type = 0
+weenie_class_id = 34278
 stack_size = 1
 palette = 0
 shade = 0.0
