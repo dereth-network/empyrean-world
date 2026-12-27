@@ -46,6 +46,7 @@ What the recordings change, in the pack `may-patch-recorded` and by the `keep` l
 - **The value of 86 kinds of armor and clothing** is what shops stock them at in the captures, or what players' bought ones have, mostly about
   1,000 more than in ACE's data, which has 48 others at their new value already. No source dates the change, so the months before
   keep the older values.
+- The Polar Ursuin has the plural it was counted by, "Polar Ursuine".
 
 What ACE's data has and a page alone says otherwise stays ACE's: its Night Club, the guards of the Tanada House of Water,
 the Shadowfire weapons' old recipes, Sarkin Killcrane's answer to a Shadow Shard, the prince's medals' chest, the Pumpkin
