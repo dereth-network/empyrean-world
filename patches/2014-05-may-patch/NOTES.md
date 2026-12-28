@@ -41,6 +41,9 @@ What the recordings change, in the pack `may-patch-recorded` and by the `keep` l
   stock them, the Alduressa Boots and Gauntlets as loot left them, and four Haebrean pieces as older ones of their cut (inferred).
 - **19 styles of weapons,** 97 classes, start from the burden most of those that loot left alike have in the captures (`may-patch-loot`).
   The Club has 350, as 57 recorded shops stock it, and so do its four with an element.
+- **The six attribute pearls** (Lugian's, Ursuin's, Wayfarer's, Sprinter's, Magus's, Lich's) are rares of tier 2, not 1. The captures
+  announce 183 rares found in January 2017: 4 were one of these, where tier 1 would give about 24 and tier 2 about 3. The wiki has them in
+  tier 1 since 2008 and no patch notes name a move, so the months before keep them there.
 - **Leather, studded leather, scalemail, clothing and crowns** keep the protections of September 2005, one set for each kind, as the
   captures have them. Hats, shoes, gloves, Covenant armor and the plain Olthoi pieces vary in burden and protections.
 - **The value of 86 kinds of armor and clothing** is what shops stock them at in the captures, or what players' bought ones have, mostly about

@@ -6,6 +6,7 @@
 - End of retail: shadow armor altered with an elemental stone has 20 more armor.
 - End of retail: twelve creatures have their last levels and experience, and three armor pieces cover less.
 - End of retail: crowns from loot vary in weight and protections, and drop at every tier.
+- End of retail: the six attribute pearls, such as Lugian's Pearl, are rarer finds, as on retail.
 - End of retail: over 1,400 older weapons use the weapon skills retail moved them to in 2012.
 - End of retail: over 100 weapons, such as the Atlan and Isparian ones, have the damage, bonuses and spells retail gave them.
 - End of retail: over 500 items, such as armor, gems and chests, have the values and texts retail gave them.
