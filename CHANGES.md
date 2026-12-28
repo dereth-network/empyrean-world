@@ -22,6 +22,7 @@
 - Throne of Destiny on: 120 creatures, such as Armoredillos and Olthoi Rippers, attack with the damage types recorded on retail.
 - Throne of Destiny on: 396 creatures, such as Viamontians and Drudges, hold the weapons recorded on retail, most from late 2012.
 - Throne of Destiny on: 170 creatures, such as Olthoi Rippers and Crystalline Wisps, have the size or shape recorded on retail.
+- Under Cover of Night on: 19 creatures, such as bloodstones and the four Essences, no longer glow.
 - Ancient Enemies on: 14 creatures, such as Spectral Dreads and Corroding Pillars, no longer block your way.
 - From Darkness, Light on: Copper Golems stand where the Iron Golems were in low level lands.
 - Cloak of Darkness on: Tou-Tou's older and newer creatures each keep to their own part of the land.
