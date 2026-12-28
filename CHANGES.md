@@ -62,6 +62,7 @@
 - Friend and Foe on: Banished and Fallen creatures are far rarer in the open.
 - Throne of Destiny on: 165 missing creatures of camps and outposts are back, such as the Ruschk Fledgemasters, and 161 more stand where they did on retail.
 - Throne of Destiny on: the creatures of over a hundred dungeons, such as the Egg Orchard and the Empyrean vaults, stand where they did on retail.
+- Throne of Destiny on: 19 creatures of the Platinum Legion Keep stand in their rooms again.
 - Gaining Ground on: each spot in the Killer Phyntos hive has one of three kinds by chance, not several at once.
 - From September 2013: the falling stones in Presk's Bunker hit sooner.
 - From the Darkest Depths on: Shadow Storms and the shadows with them roam the Direlands.
