@@ -1,6 +1,6 @@
 [[weenie]]
 class = 11322
-prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "inferred: changed in place; what its lists name comes" }
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "inferred: changed in place; what its lists name comes; the two answers to the mark, which this list lacks, are the end of retail's" }
 
 [[weenie.emote]]
 category = "HeartBeat"
@@ -244,3 +244,65 @@ type = "InqQuest"
 order = 2
 extent = 1.0
 message = "TanuaCompleted"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TanuaCompleted"
+
+[[weenie.emote.action]]
+type = "Motion"
+delay = 1.0
+extent = 1.0
+motion = 318767239
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "Bachus tells you, \"So you're back, %s. Good to see you. I am always happy when friends stop by, especially around sunset--the view is spectacular from here! I haven't noticed anything out of the ordinary of late, but can never tell what will happen on the island! Perhaps things will have changed even by next week.\""
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "TanuaCompleted"
+
+[[weenie.emote.action]]
+type = "Motion"
+delay = 1.0
+extent = 1.0
+motion = 318767239
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Woe is me! As if it were not bad enough that I was driven out of my farm to the west by the Hea, now Varicci has taken over my town! Fortunately Micon and I are safe, but I must say that it has made it very difficult to continue my work."
+delay = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "Have you heard of my work? I am researching rumors of a Tumerok artifact, of which the few hints I have discovered are quite unbelievable. They must hold that relic in high esteem indeed. A most fanciful folk, I must say! I heard that it is a legendary spear that they dismantled and enshrined in two separate caverns on the island. It once belonged to a warrior from an opposite faction, I believe. He tried to persuade them back to traditional ways, but they would have none of it. Somehow they dispatched him but retained his spear...which is supposed to have some sort of magical, \"living\" properties to it. I'm not quite sure what to believe."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+delay = 1.0
+extent = 1.0
+message = "Perhaps the answer could be found in the caverns to the northwest along the shore.  Try the area around 40.2N 84.7W --at least that's where I saw the Tumeroks heading last. Beware, friend--it's quite likely to be well guarded. I'd go myself, but I must catch up on my journal today. If you would like to read it, here are a few pages that I wrote the other day."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 4
+delay = 1.0
+extent = 1.0
+destination_type = 0
+weenie_class_id = 11975
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false

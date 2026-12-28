@@ -1,6 +1,6 @@
 [[weenie]]
 class = 41545
-prov = { from = "source", source = "ACE-World-16PY", revision = "v0.8.8", note = "the list as it was, with the words recorded on retail in 2017" }
+prov = { from = "source", source = "ACE-World-16PY", revision = "v0.8.8", note = "the list as it was, with the words recorded on retail in 2017; at the step this page names: https://wiki.dereth.network/wiki/Gear_Knight_Kill_Task; 4 of its additions heard in one session only" }
 
 [[weenie.emote]]
 category = "HeartBeat"
@@ -77,7 +77,7 @@ quest = "GearknightInvasionSquireKillWait_0513"
 [[weenie.emote.action]]
 type = "Tell"
 extent = 1.0
-message = "Given the time it takes for these things to regroup, I'll have more work for you by this time tomorrow."
+message = "You have the thanks of the Royal Guard. The Gearknight Squires were more than just a nuisance.  I'm sure more will take their place and that we'll need your assistance again soon."
 
 [[weenie.emote.action]]
 type = "DirectBroadcast"
@@ -113,27 +113,33 @@ extent = 1.0
 message = "Congratulations, you survived and succeeded. Here, allow me to reward you for your assistance to our Queen."
 
 [[weenie.emote.action]]
-type = "StampQuest"
+type = "Tell"
+extent = 1.0
+message = "Given the time it takes for these things to regroup, I'll have more work for you by this time tomorrow."
 order = 1
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 2
 extent = 1.0
 message = "GearknightInvasionSquireKillWait_0513"
 
 [[weenie.emote.action]]
 type = "EraseQuest"
-order = 2
+order = 3
 extent = 1.0
 message = "GearknightInvasionSquireKilltask_0513"
 
 [[weenie.emote.action]]
 type = "AwardNoShareXP"
-order = 3
+order = 4
 extent = 1.0
 amount_64 = 15000000
 hero_xp_64 = 0
 
 [[weenie.emote.action]]
 type = "Give"
-order = 4
+order = 5
 extent = 1.0
 destination_type = 0
 weenie_class_id = 38456
@@ -144,7 +150,7 @@ try_to_bond = false
 
 [[weenie.emote.action]]
 type = "Goto"
-order = 5
+order = 6
 extent = 1.0
 message = "Knights"
 
@@ -156,7 +162,7 @@ quest = "GearknightInvasionHighKillWait_1009"
 [[weenie.emote.action]]
 type = "Tell"
 extent = 1.0
-message = "Given the time it takes for these Knights to regroup, I'll have more work for you by this time tomorrow."
+message = "You have the thanks of the Royal Guard.  The Gearknight Knights you destroyed here have helped considerably in quelling this invasion force.  If you come back later, I'll have more work for you."
 
 [[weenie.emote.action]]
 type = "DirectBroadcast"
@@ -183,30 +189,36 @@ quest = "GearknightInvasionHighKilltask_1009@KillTaskCompleted"
 [[weenie.emote.action]]
 type = "Tell"
 extent = 1.0
-message = "You have the thanks of the Royal Guard.  The Gearknight Knights you destroyed here have helped considerably in quelling this invasion force.  If you come back later, I'll have more work for you."
+message = "Well done. Skill such as yours deserves a reward."
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "I'll have more work for you by this time tomorrow."
+order = 1
 
 [[weenie.emote.action]]
 type = "StampQuest"
-order = 1
+order = 2
 extent = 1.0
 message = "GearknightInvasionHighKillWait_1009"
 
 [[weenie.emote.action]]
 type = "EraseQuest"
-order = 2
+order = 3
 extent = 1.0
 message = "GearknightInvasionHighKilltask_1009"
 
 [[weenie.emote.action]]
 type = "AwardNoShareXP"
-order = 3
+order = 4
 extent = 1.0
 amount_64 = 15000000
 hero_xp_64 = 0
 
 [[weenie.emote.action]]
 type = "Give"
-order = 4
+order = 5
 extent = 1.0
 destination_type = 0
 weenie_class_id = 38456
@@ -263,7 +275,7 @@ message = "Greetings, I am Sir Yanov, and I am in charge of recruiting assistanc
 type = "Tell"
 order = 1
 extent = 1.0
-message = "Kill 10 Gearknight Squires and I will reward you for your efforts."
+message = "Those Squires are becoming a serious problem. They constantly interupt the supply lines to our camp. Destroy 10 of them and I'll reward you."
 
 [[weenie.emote.action]]
 type = "SetQuestCompletions"
