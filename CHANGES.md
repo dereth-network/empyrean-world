@@ -11,6 +11,7 @@
 - End of retail: several quest waits of a month or more are shorter.
 - End of retail: a second fellowship in Claude's Mind at the same time can now finish the quest.
 - Throne of Destiny on: 105 creatures, such as Armoredillos and Olthoi Rippers, attack with the damage types recorded on retail.
+- Evolution on: Ascendant Drudges hold their weapons, and 21 creature weapons do the damage recorded on retail.
 - Infiltration: all six Burun Kings, and the Watchers who lead to them, are there from the start.
 - Infiltration: the Renegades' strongholds, camps and generals are back.
 - Launch: creatures stand in the right rooms in nine dungeons, and four empty places have theirs.
