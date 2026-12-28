@@ -23,6 +23,8 @@
 - Throne of Destiny on: 396 creatures, such as Viamontians and Drudges, hold the weapons recorded on retail, most from late 2012.
 - Throne of Destiny on: 170 creatures, such as Olthoi Rippers and Crystalline Wisps, have the size or shape recorded on retail.
 - Ancient Enemies on: 14 creatures, such as Spectral Dreads and Corroding Pillars, no longer block your way.
+- Cloak of Darkness on: Tou-Tou's older and newer creatures each keep to their own part of the land.
+- Recollections on: only creatures of the Direlands can call up a Dire Champion, as often as recorded on retail.
 - From the Darkest Depths on: Shadow Storms and the shadows with them roam the Direlands.
 - Evolution on: Ascendant Drudges hold their weapons, and 54 creature weapons do the damage they did on retail, 33 of them by estimate.
 - Infiltration: all six Burun Kings, and the Watchers who lead to them, are there from the start.
