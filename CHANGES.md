@@ -23,14 +23,17 @@
 - End of retail: 22 missing creatures are back, such as the undead by Xik Minru's shrine and more Snow Tuskers.
 - End of retail: over 60 names and prices are as recorded on retail, such as Mu-miyah Soldier and Listris Sleech.
 - End of retail: missing signs, such as Yanshi Outpost's and those to Sanamar, are back.
-- End of retail: Dark Isle's shore, middle and inner island each have their own creatures.
+- End of retail: the rabbits and chickens round Tou-Tou are back.
 - End of retail: Destroyer Grievvers no longer roam the Obsidian Plains.
 - Throne of Destiny on: 120 creatures, such as Armoredillos and Olthoi Rippers, attack with the damage types recorded on retail.
 - Throne of Destiny on: 396 creatures, such as Viamontians and Drudges, hold the weapons recorded on retail, most from late 2012.
 - Throne of Destiny on: 170 creatures, such as Olthoi Rippers and Crystalline Wisps, have the size or shape recorded on retail.
 - Throne of Destiny on: the portal to the Plains of Ruin stands where it did on retail, just outside Silyun.
 - Friend and Foe on: the Withered have spread from their atoll along the Direlands coast.
-- Shifting Shadows on: the rabbits and chickens round Tou-Tou are back.
+- Under Cover of Night on: Vissidal's creatures stand where they did on retail, alone in the west and in groups in the east.
+- Toward Ancient Shores on: Dark Isle's shore, middle and inner island each have their own creatures, where retail had them.
+- Ancient Powers on: the creatures of Freebooter Isle and round the Moarsman City stand where they did on retail.
+- From Darkness, Light on: Olthoi Island's creatures stand where they did on retail.
 - Under Cover of Night on: 19 creatures, such as bloodstones and the four Essences, no longer glow.
 - Under Cover of Night on: two chests of Field Supplies are back.
 - Ancient Enemies on: 14 creatures, such as Spectral Dreads and Corroding Pillars, no longer block your way.
