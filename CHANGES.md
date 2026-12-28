@@ -40,6 +40,7 @@
 - Evolution on: Ascendant Drudges hold their weapons, and 54 creature weapons do the damage they did on retail, 33 of them by estimate.
 - Infiltration: all six Burun Kings, and the Watchers who lead to them, are there from the start.
 - Infiltration: the Renegades' strongholds, camps and generals are back.
+- End of retail: the town criers and Ulgrim tell the last news they had on retail.
 - Throne of Destiny on: 82 vendors greet, thank and send off their customers as they did on retail.
 - Atonement on: the lightning and frost elementals' camps are back.
 - Castling on: Shoushi and Yaraq have their journeyman and full scriveners.
