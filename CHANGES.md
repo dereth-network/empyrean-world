@@ -54,6 +54,7 @@
 - Shattered Lines on: the southern Ursuin mountains have mostly Ursuins again.
 - Friend and Foe on: two Direlands swamps and the high Olthoi shore keep the creatures they had.
 - Friend and Foe on: Banished and Fallen creatures are far rarer in the open.
+- Throne of Destiny on: 165 missing creatures of camps and outposts are back, such as the Ruschk Fledgemasters, and 161 more stand where they did on retail.
 - From the Darkest Depths on: Shadow Storms and the shadows with them roam the Direlands.
 - Evolution on: Ascendant Drudges hold their weapons, and 54 creature weapons do the damage they did on retail, 33 of them by estimate.
 - Infiltration: all six Burun Kings, and the Watchers who lead to them, are there from the start.
