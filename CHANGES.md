@@ -7,6 +7,7 @@
 - End of retail: twelve creatures have their last levels and experience, and three armor pieces cover less.
 - End of retail: crowns from loot vary in weight and protections, and drop at every tier.
 - End of retail: over 1,400 older weapons use the weapon skills retail moved them to in 2012.
+- End of retail: over 100 weapons, such as the Atlan and Isparian ones, have the damage, bonuses and spells retail gave them.
 - End of retail: 173 creatures, such as Rogues and Tumerok Warriors, fight with their full weapon skill.
 - End of retail: the ley line at Mucor dispels your good spells if you come back too soon.
 - End of retail: a society's Contract for Supply Saboteur is for its own fort.
