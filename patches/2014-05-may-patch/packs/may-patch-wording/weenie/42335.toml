@@ -1,0 +1,41 @@
+[[weenie]]
+class = 42335
+prov = { from = "source", source = "ACE-World-16PY", revision = "v0.8.8", note = "the list as it was, with the words recorded on retail in 2017; at the step the line itself tells; 1 of its additions heard in one session only" }
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+extent = 1.0
+message = "SocietyRankCelhan"
+min = 1001
+max = 2147483647
+stat = 287
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "SocietyRankCelhan"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "We have an important mission if you feel up to it, speak to the Operations Specialist to receive your orders."
+
+[[weenie.emote.action]]
+type = "CastSpellInstant"
+order = 1
+extent = 1.0
+spell_id = 5176
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "SocietyRankCelhan"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You must prove your worth in this society before we send you out on such important missions, return to me when you have reached the rank of Master."

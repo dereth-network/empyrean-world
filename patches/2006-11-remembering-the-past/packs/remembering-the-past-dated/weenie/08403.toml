@@ -1,6 +1,6 @@
 [[weenie]]
 class = 8403
-prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "inferred: changed in place; what its lists name comes; inferred: a wand for the old mask as soon as there is one (https://wiki.dereth.network/wiki/Mosswart_Wand)" }
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "inferred: changed in place; what its lists name comes; inferred: a wand for the old mask as soon as there is one (https://wiki.dereth.network/wiki/Mosswart_Wand); the two answers to a Pumpkin Head, which this list lacks, are the end of retail's" }
 
 [[weenie.emote]]
 category = "Refuse"
@@ -2950,7 +2950,7 @@ probability = 0.5
 [[weenie.emote.action]]
 type = "Motion"
 extent = 1.0
-motion = 0x41000003
+motion = 1090519043
 
 [[weenie.emote.action]]
 type = "TurnToTarget"
@@ -2962,7 +2962,7 @@ type = "Motion"
 order = 2
 delay = 1.0
 extent = 1.0
-motion = 0x13000083
+motion = 318767235
 
 [[weenie.emote.action]]
 type = "Tell"
@@ -2978,7 +2978,7 @@ probability = 0.85
 [[weenie.emote.action]]
 type = "Motion"
 extent = 1.0
-motion = 0x41000003
+motion = 1090519043
 
 [[weenie.emote.action]]
 type = "TurnToTarget"
@@ -2999,7 +2999,7 @@ probability = 1.0
 [[weenie.emote.action]]
 type = "Motion"
 extent = 1.0
-motion = 0x41000003
+motion = 1090519043
 
 [[weenie.emote.action]]
 type = "TurnToTarget"
@@ -3040,3 +3040,62 @@ stack_size = 1
 try_to_bond = false
 type = "Give"
 weenie_class_id = 12222
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TurnedInHeadHollowMinion"
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "I'll just stretch the cloth over the mask and secure it and... there now you have a nice new... one of these."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 2
+delay = 2.5
+extent = 1.0
+destination_type = 0
+weenie_class_id = 25556
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 3
+extent = 1.0
+message = "TurnedInHeadHollowMinion"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "TurnedInHeadHollowMinion"
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "This already seems to be a mask of sorts.  Well, here you go."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 2
+extent = 1.0
+destination_type = 0
+weenie_class_id = 12208
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false

@@ -16,6 +16,7 @@
 - End of retail: a society's Contract for Supply Saboteur is for its own fort.
 - End of retail: Selaina and Halvor make you wait before they give again.
 - End of retail: several quest waits of a month or more are shorter.
+- From October 2005: the mask makers give a mask for a Pumpkin Head again.
 - From September 2013: the Forger's Hideout portal pass lasts 20 hours, not six days.
 - End of retail: a second fellowship in Claude's Mind at the same time can now finish the quest.
 - End of retail: over 1,600 creatures have the level, health, attributes and armor recorded on retail.
@@ -49,7 +50,7 @@
 - Infiltration: the Renegades' strongholds, camps and generals are back.
 - End of retail: the town criers and Ulgrim tell the last news they had on retail.
 - Throne of Destiny on: town criers ask for attuned items you no longer need.
-- 384 lines NPCs say are as on retail, about half of them in every month.
+- 410 lines NPCs say are as on retail, about half of them in every month.
 - Throne of Destiny on: 82 vendors greet, thank and send off their customers as they did on retail.
 - Atonement on: the lightning and frost elementals' camps are back.
 - Castling on: Shoushi and Yaraq have their journeyman and full scriveners.
