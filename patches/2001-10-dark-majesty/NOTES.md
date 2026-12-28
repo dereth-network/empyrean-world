@@ -10,6 +10,12 @@ The patch notes themselves are the original game's text, so they are linked here
 - [The wiki's page for Dark Majesty](https://wiki.dereth.network/wiki/Dark_Majesty_(expansion))
 - [Announcements](https://wiki.dereth.network/wiki/Announcements_-_2001/10_-_Dark_Majesty_(expansion))
 
+## Run live
+
+The Virindi towers and Levistras wait for an operator, as in the months before: [August 2001's
+notes](../2001-08-crests-of-a-turbulent-sea/NOTES.md) and [The Widening Gyre's](../2001-10-the-widening-gyre/NOTES.md)
+say how to start them.
+
 ## Two settlements' rooms
 
 The expansion's disc has other rooms in two housing settlements (A3BB and C0DD) than every file from January 15, 2002 on. The
