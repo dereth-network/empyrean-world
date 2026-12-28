@@ -3,7 +3,7 @@ class = 34952
 class_name = "ace34952-leyline"
 type = "Creature"
 last_modified = "2023-06-05 00:31:03"
-prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "by id: class id between classes named in 2007-02-rekindling-the-light; says what happens to one who comes back early; the spell ACE names isn't in its data; 10% of the level, up to 65,782,362 (https://wiki.dereth.network/wiki/Enhancing_Mucor)" }
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "by id: class id between classes named in 2007-02-rekindling-the-light; says what happens to one who comes back early; the spell ACE names isn't in its data; 10% of the level, up to 65,782,362 (https://wiki.dereth.network/wiki/Enhancing_Mucor); the ley line casts Nullify All Magic Other, as recorded in 2017: it took two good spells and left a vulnerability, so one of the two of that name that take only good ones" }
 
 [weenie.int]
 ItemType = 16
@@ -70,14 +70,20 @@ probability = 1.0
 quest = "EnhancingMucor_Wait"
 
 [[weenie.emote.action]]
+type = "CastSpellInstant"
+extent = 1.0
+spell_id = 1878
+
+[[weenie.emote.action]]
 type = "DirectBroadcast"
+order = 1
 delay = 1.0
 extent = 1.0
 message = "Without warning, you feel a sudden sapping of mana from you! You have prepared mucor too recently, and as a result the ley line and mucor have sapped energy from the active spells surrounding you!"
 
 [[weenie.emote.action]]
 type = "DirectBroadcast"
-order = 1
+order = 2
 delay = 1.0
 extent = 1.0
 message = "As you were delayed by the backlash, you are unable to retrieve the piece of mucor you inserted into the ley line, and it becomes part of the stream of mana."
