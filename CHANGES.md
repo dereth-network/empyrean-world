@@ -44,7 +44,7 @@
 - From Darkness, Light on: two dungeon doors and a chest are as hard to pick as on retail.
 - Shifting Gears on: five more portals to towns work or are destroyed as recorded on retail.
 - Reforging the Past on: the Baron's Key is in the Colier Mine's chest, not on the Undead Curator.
-- From Darkness, Light on: Copper Golems stand where the Iron Golems were in low level lands.
+- From Darkness, Light on: Copper Golems stand where the Iron Golems were in low level lands and the Golem Sanctum.
 - From Darkness, Light on: the creatures outside the Gurogs' caves stand where they did on retail.
 - Cloak of Darkness on: Tou-Tou's creatures stand where they did on retail, the older and newer ones each in their own part.
 - Emotions Unbound on: the Rynthid stand where they did on retail, many of them up on the platforms.
@@ -58,6 +58,7 @@
 - Friend and Foe on: two Direlands swamps and the high Olthoi shore keep the creatures they had.
 - Friend and Foe on: Banished and Fallen creatures are far rarer in the open.
 - Throne of Destiny on: 165 missing creatures of camps and outposts are back, such as the Ruschk Fledgemasters, and 161 more stand where they did on retail.
+- Throne of Destiny on: the creatures of forty dungeons, such as the Egg Orchard and the Empyrean vaults, stand where they did on retail.
 - From the Darkest Depths on: Shadow Storms and the shadows with them roam the Direlands.
 - Evolution on: Ascendant Drudges hold their weapons, and 54 creature weapons do the damage they did on retail, 33 of them by estimate.
 - Infiltration: all six Burun Kings, and the Watchers who lead to them, are there from the start.
