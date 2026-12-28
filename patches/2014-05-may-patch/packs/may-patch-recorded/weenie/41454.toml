@@ -1,4 +1,10 @@
 [[weenie]]
 class = 41454
-remove_fields = ["bool.IsSellable"]
-prov = { from = "source", source = "retail captures", revision = "2017", note = "as appraised in 2017: vendors buy it; ACE's data has it otherwise" }
+remove_fields = ["bool.IsSellable", "int.UseRequiresSkill", "int.UseRequiresSkillLevel"]
+prov = { from = "source", source = "retail captures", revision = "2017", note = "as appraised in 2017: vendors buy it; ACE's data has it otherwise; its skill, which its magic needs and not its use, as appraised in 2017" }
+
+[weenie.int]
+ItemSkillLevelLimit = 75
+
+[weenie.did]
+ItemSkillLimit = 20
