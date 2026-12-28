@@ -2,7 +2,18 @@ id = "2008-06-dispatch"
 title = "Dispatch"
 date = "2008-06-19"
 after = "2008-05-introductions"
-packs = ["dispatch-dated", "dispatch-armed", "dispatch-rumors", "dispatch-left", "dispatch-warden-gear", "dispatch-standing", "dispatch-waits", "dispatch-rewards", "dispatch-jester"]
+packs = [
+  "dispatch-dated",
+  "dispatch-armed",
+  "dispatch-rumors",
+  "dispatch-left",
+  "dispatch-fixed",
+  "dispatch-warden-gear",
+  "dispatch-standing",
+  "dispatch-waits",
+  "dispatch-rewards",
+  "dispatch-jester",
+]
 status = "written"
 
 [[override]]
@@ -23,3 +34,8 @@ items = [
   "quest JesterFocusesWait",
   "quest ringofremembrancepickuptimer",
 ]
+
+[[override]]
+pack = "dispatch-fixed"
+over = "dispatch-dated"
+items = ["spawn 0x700E514C"]
