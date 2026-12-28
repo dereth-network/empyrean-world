@@ -29,6 +29,7 @@
 - Throne of Destiny on: 170 creatures, such as Olthoi Rippers and Crystalline Wisps, have the size or shape recorded on retail.
 - Throne of Destiny on: the portal to the Plains of Ruin stands where it did on retail, just outside Silyun.
 - Friend and Foe on: the Withered have spread from their atoll along the Direlands coast.
+- Shifting Shadows on: the rabbits and chickens round Tou-Tou are back.
 - Under Cover of Night on: 19 creatures, such as bloodstones and the four Essences, no longer glow.
 - Under Cover of Night on: two chests of Field Supplies are back.
 - Ancient Enemies on: 14 creatures, such as Spectral Dreads and Corroding Pillars, no longer block your way.
