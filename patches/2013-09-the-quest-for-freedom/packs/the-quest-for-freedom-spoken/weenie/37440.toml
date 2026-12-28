@@ -1,0 +1,81 @@
+[[weenie]]
+class = 37440
+prov = { from = "source", source = "retail captures", revision = "2017", note = "the wait it names as recorded on retail in 2017; dated: the release notes cut quest waits to 20 hours this month (https://wiki.dereth.network/wiki/Announcements_-_2013/09_-_The_Quest_for_Freedom)" }
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 37446
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "The moarsmen are laying eggs?  That's ominous.  It sounds like we may need your help removing this infestation again, perhaps in a day.  In the meantime, though, congratulations on your fine work."
+
+[[weenie.emote.action]]
+type = "AwardLevelProportionalXP"
+order = 2
+extent = 1.0
+min_64 = 0
+max_64 = 235000
+display = false
+percent = 1.0
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 3
+extent = 1.0
+message = "RedspireMoarsmenComplete_0508"
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 1
+extent = 1.0
+message = "RedspireMoarsmenComplete_0508"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "RedspireMoarsmenComplete_0508"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "All is relatively quiet on this front. Keep up the good work!"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "RedspireMoarsmenComplete_0508"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Greetings, traveler. Do you think you could help with a problem we're having?"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "Recently, moarsmen have started coming from the ocean and raiding Redspire. I've never seen them be so organized before."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "They have built a fortification down in the mud flats. They must be driven back before they threaten Redspire and its people. Slay the moarsmen and bring back a token of your victory."

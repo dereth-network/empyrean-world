@@ -1,16 +1,16 @@
 [[weenie]]
-class = 28183
-prov = { from = "source", source = "ACE-World-16PY", revision = "v0.8.8", note = "the list as it was, with the words recorded on retail in 2017" }
+class = 27743
+prov = { from = "source", source = "retail captures", revision = "2017", note = "the wait it names as recorded on retail in 2017; dated: the release notes cut quest waits to 20 hours this month (https://wiki.dereth.network/wiki/Announcements_-_2013/09_-_The_Quest_for_Freedom)" }
 
 [[weenie.emote]]
 category = "Give"
 probability = 1.0
-weenie_class_id = 9344
+weenie_class_id = 4715
 
 [[weenie.emote.action]]
 type = "InqQuest"
 extent = 1.0
-message = "CollectorAlchemyGhaLow"
+message = "CollectorCookingAluNewbie"
 
 [[weenie.emote]]
 category = "Use"
@@ -24,7 +24,7 @@ extent = 1.0
 type = "Tell"
 order = 1
 extent = 1.0
-message = "Hello! My master in Glenden Wood, Tiffany Comfore, has charged me with the mission to encourage the people of Dereth to cultivate their crafting skills."
+message = "Hello! My master in Glenden Wood, Copper Vanurp, has sent me out into the world to participate in the great Mission - encouraging the young people of Dereth to embrace a life of artistry!"
 
 [[weenie.emote.action]]
 type = "Motion"
@@ -36,12 +36,25 @@ motion = 318767229
 type = "Tell"
 order = 3
 extent = 1.0
-message = "If you bring me a vial of concentrated bloodseeker oil, I will award you with the funds to further your crafting studies."
+message = "If you bring me an example of your craftsmanship - say, a bowl of chicken noodle - I will reward you with a token of encouragement."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 4
+delay = 1.0
+extent = 1.0
+message = "The apprentice coughs quietly."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 5
+extent = 1.0
+message = "Um, we're not rich yet, though, so I'm afraid I can only reward you once a day."
 
 [[weenie.emote]]
 category = "QuestSuccess"
 probability = 1.0
-quest = "CollectorAlchemyGhaLow"
+quest = "CollectorCookingAluNewbie"
 
 [[weenie.emote.action]]
 type = "TurnToTarget"
@@ -58,7 +71,7 @@ type = "Give"
 order = 2
 extent = 1.0
 destination_type = 0
-weenie_class_id = 9344
+weenie_class_id = 4715
 stack_size = 1
 palette = 0
 shade = 0.0
@@ -67,7 +80,7 @@ try_to_bond = false
 [[weenie.emote]]
 category = "QuestFailure"
 probability = 1.0
-quest = "CollectorAlchemyGhaLow"
+quest = "CollectorCookingAluNewbie"
 
 [[weenie.emote.action]]
 type = "TurnToTarget"
@@ -84,7 +97,7 @@ type = "Give"
 order = 2
 extent = 1.0
 destination_type = 0
-weenie_class_id = 7374
+weenie_class_id = 2623
 stack_size = 1
 palette = 0
 shade = 0.0
@@ -94,17 +107,11 @@ try_to_bond = false
 type = "StampQuest"
 order = 3
 extent = 1.0
-message = "CollectorAlchemyGhaLow"
+message = "CollectorCookingAluNewbie"
 
 [[weenie.emote.action]]
 type = "AwardSkillXP"
 order = 4
 extent = 1.0
-stat = 38
-amount = 10000
-
-[[weenie.emote.action]]
-type = "Tell"
-order = 5
-extent = 1.0
-message = "Apprentices don't have the deepest pockets in the world. I'm afraid that I can only help you in your studies once a day."
+stat = 39
+amount = 5000
