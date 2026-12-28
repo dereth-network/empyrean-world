@@ -17,8 +17,10 @@
 - End of retail: several quest waits of a month or more are shorter.
 - End of retail: a second fellowship in Claude's Mind at the same time can now finish the quest.
 - End of retail: over 1,600 creatures have the level, health, attributes and armor recorded on retail.
+- End of retail: 22 missing creatures are back, such as the undead by Xik Minru's shrine and more Snow Tuskers.
 - Throne of Destiny on: 120 creatures, such as Armoredillos and Olthoi Rippers, attack with the damage types recorded on retail.
 - Throne of Destiny on: 396 creatures, such as Viamontians and Drudges, hold the weapons recorded on retail, most from late 2012.
+- From the Darkest Depths on: Shadow Storms and the shadows with them roam the Direlands.
 - Evolution on: Ascendant Drudges hold their weapons, and 54 creature weapons do the damage they did on retail, 33 of them by estimate.
 - Infiltration: all six Burun Kings, and the Watchers who lead to them, are there from the start.
 - Infiltration: the Renegades' strongholds, camps and generals are back.
