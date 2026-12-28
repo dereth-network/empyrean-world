@@ -19,6 +19,7 @@
 - End of retail: a second fellowship in Claude's Mind at the same time can now finish the quest.
 - End of retail: over 1,600 creatures have the level, health, attributes and armor recorded on retail.
 - End of retail: 22 missing creatures are back, such as the undead by Xik Minru's shrine and more Snow Tuskers.
+- End of retail: over 60 names and prices are as recorded on retail, such as Mu-miyah Soldier and Listris Sleech.
 - End of retail: missing signs, such as Yanshi Outpost's and those to Sanamar, are back.
 - Throne of Destiny on: 120 creatures, such as Armoredillos and Olthoi Rippers, attack with the damage types recorded on retail.
 - Throne of Destiny on: 396 creatures, such as Viamontians and Drudges, hold the weapons recorded on retail, most from late 2012.
