@@ -6,6 +6,7 @@
 - End of retail: shadow armor altered with an elemental stone has 20 more armor.
 - End of retail: twelve creatures have their last levels and experience, and three armor pieces cover less.
 - End of retail: crowns from loot vary in weight and protections, and drop at every tier.
+- End of retail: a society's Contract for Supply Saboteur is for its own fort.
 - End of retail: Selaina and Halvor make you wait before they give again.
 - End of retail: several quest waits of a month or more are shorter.
 - End of retail: a second fellowship in Claude's Mind at the same time can now finish the quest.

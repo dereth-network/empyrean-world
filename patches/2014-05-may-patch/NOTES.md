@@ -48,6 +48,7 @@ What the recordings change, in the pack `may-patch-recorded` and by the `keep` l
   keep the older values.
 - The Polar Ursuin has the plural it was counted by, "Polar Ursuine".
 - Each society's shop sells a Contract for Forgotten Tunnels of Nyr'leha, as its own list has it. ACE's data has none of the three.
+- Each society's Contract for Supply Saboteur is for its own foothold. In ACE's data each hands out another society's.
 
 What ACE's data has and a page alone says otherwise stays ACE's: its Night Club, the guards of the Tanada House of Water,
 the Shadowfire weapons' old recipes, Sarkin Killcrane's answer to a Shadow Shard, the prince's medals' chest, the Pumpkin
