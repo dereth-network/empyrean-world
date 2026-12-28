@@ -1,0 +1,148 @@
+[[weenie]]
+class = 44631
+prov = { from = "source", source = "ACE-World-16PY", revision = "v0.8.8", note = "the list as it was; without ACE's count of the kills, which no recording has" }
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 1
+extent = 1.0
+message = "KillTaskSoldierCompleted@2"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "KillTaskSoldierCompleted@2"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Inform Ler Rhan that the resistance has been dealt with."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "KillTaskSoldier@KillTaskInProgress"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "KillTaskSoldier@KillTaskCompleted"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "KillTaskSoldier@KillTaskCompleted"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Inform Ler Rhan that the resistance has been dealt with."
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 1
+extent = 1.0
+message = "KillTaskSoldierCompleted"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 2
+extent = 1.0
+message = "KillTaskSoldier"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TalkShadowCaptain@2"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+extent = 1.0
+message = "TalkShadowSoldier"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Black Ferah sent you to assist in the siege efforts?"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "We are working on bringing Shadow Vortexes to the surface."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+extent = 1.0
+message = "You may want to stand back. These things have a mind of their own."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 4
+extent = 1.0
+message = "As you can see, I am all set over here. However, the other Shadow Soldiers have been encountering resistance."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 5
+extent = 1.0
+message = "Go assist them and kill off anyone that tries to stop them."
+
+[[weenie.emote.action]]
+type = "SetQuestCompletions"
+order = 6
+extent = 1.0
+message = "KillTaskSoldier"
+amount = 0
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "KillTaskSoldierCompleted@2"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "KillTaskSoldier@KillTaskInProgress"
+min = 1
+max = 15
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "KillTaskSoldier@KillTaskCompleted"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Report to Ler Rhan after you have killed %tqm Soldiers."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "KillTaskSoldier@KillTaskInProgress"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "TalkShadowCaptain@2"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "TalkShadowCaptain@2"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Go away."

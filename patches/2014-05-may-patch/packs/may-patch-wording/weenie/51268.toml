@@ -1,0 +1,141 @@
+[[weenie]]
+class = 51268
+prov = { from = "source", source = "ACE-World-16PY", revision = "v0.8.8", note = "the list as it was; without ACE's count of the kills, which no recording has" }
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 1
+extent = 1.0
+message = "GearknightInvasionPhalanxKillWait_0513"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "GearknightInvasionPhalanxKillWait_0513"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "The Gearknight Phalanx you destroyed in the Direlands have gained us some good standing with the people of Dereth."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+delay = 0.5
+extent = 1.0
+message = "You must wait %tqt before attempting this quest again."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "GearknightInvasionPhalanxKilltask_0513@KillTaskInProgress"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "GearknightInvasionPhalanxKilltask_0513@KillTaskCompleted"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "GearknightInvasionPhalanxKilltask_0513@KillTaskCompleted"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Satisfactory. Take these rewards as compensation for your efforts."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 38228
+stack_size = 10
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "AwardNoShareXP"
+order = 2
+extent = 1.0
+amount_64 = 10000000
+hero_xp_64 = 0
+
+[[weenie.emote.action]]
+type = "AwardLuminance"
+order = 3
+extent = 1.0
+amount_64 = 1000
+
+[[weenie.emote.action]]
+type = "Give"
+order = 4
+extent = 1.0
+destination_type = 0
+weenie_class_id = 38234
+stack_size = 4
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 5
+extent = 1.0
+message = "GearknightInvasionPhalanxKillWait_0513"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 6
+extent = 1.0
+message = "GearknightInvasionPhalanxKilltask_0513"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "GearknightInvasionPhalanxKillWait_0513"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "GearknightInvasionPhalanxKilltask_0513@KillTaskInProgress"
+min = 1
+max = 2147483647
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "GearknightInvasionPhalanxKilltask_0513@KillTaskCompleted"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "Once you've killed 10 Phalanx, I will reward you. Keep up the good work."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "GearknightInvasionPhalanxKilltask_0513@KillTaskInProgress"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Greetings, the Gearknight Phalanx in the Direlands are causing quite a problem for adventurers who travel there. Go there and defeat 10 Phalanx."
+
+[[weenie.emote.action]]
+type = "SetQuestCompletions"
+order = 1
+extent = 1.0
+message = "GearknightInvasionPhalanxKilltask_0513"
+amount = 0

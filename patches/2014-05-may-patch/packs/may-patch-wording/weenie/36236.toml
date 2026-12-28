@@ -1,0 +1,246 @@
+[[weenie]]
+class = 36236
+prov = { from = "source", source = "ACE-World-16PY", revision = "v0.8.8", note = "the list as it was; without ACE's count of the kills, which no recording has; no recording has its lines that begin with Return to me after; they are ACE's" }
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 36171
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 1090519043
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "Impressive! DeathTail is quite the beast. You are truly gifted at slaying rats!"
+
+[[weenie.emote.action]]
+type = "AwardLevelProportionalXP"
+order = 3
+extent = 1.0
+min_64 = 0
+max_64 = 100000000
+display = false
+percent = 0.2
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 4
+delay = 1.0
+extent = 1.0
+message = "You have gained the title Grave Stalker!"
+
+[[weenie.emote.action]]
+type = "AddCharacterTitle"
+order = 5
+delay = 1.0
+extent = 1.0
+amount = 536
+
+[[weenie.emote.action]]
+type = "Give"
+order = 6
+delay = 1.0
+extent = 1.0
+destination_type = 0
+weenie_class_id = 35383
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 7
+delay = 1.0
+extent = 1.0
+message = "More rats cleaned out, and DeathTail destroyed. Well done. I don't expect to see hide nor hair of DeathTail for at a day."
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 1090519043
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+order = 2
+extent = 1.0
+message = "Level_100-999"
+min = 100
+max = 999
+stat = 25
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "KilltaskGraveyardGraveRatWait_1107"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "More rats cleaned out, and DeathTail destroyed. Well done. I don't expect to see hide nor hair of DeathTail for at a day."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+extent = 1.0
+message = "You may complete this quest again in %tqt."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "KilltaskGraveyardGraveRat_1107@KillTaskInProgress"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "KilltaskGraveyardGraveRat_1107@KillTaskCompleted"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "KilltaskGraveyardGraveRat_1107@KillTaskCompleted"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Impressive. You are a capable rat catcher, even here."
+
+[[weenie.emote.action]]
+type = "AwardLevelProportionalXP"
+order = 1
+delay = 1.0
+extent = 1.0
+min_64 = 0
+max_64 = 50000000
+display = false
+percent = 0.1
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "You have gained the title Crypt Rat!"
+
+[[weenie.emote.action]]
+type = "AddCharacterTitle"
+order = 3
+extent = 1.0
+amount = 535
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 4
+extent = 1.0
+message = "KilltaskGraveyardGraveRatWait_1107"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 5
+extent = 1.0
+message = "KilltaskGraveyardGraveRat_1107"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 6
+extent = 1.0
+message = "LoShoensPackRatsKilled_1107"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 7
+delay = 1.0
+extent = 1.0
+message = "I have been hunting a dangerous beast, a spectral and corrupted creature called DeathTail. He is very dangerous and I can't kill him alone. If you get a group together you could destroy him. You'll need to find a rat burrow and place rat bait into it. DeathTail will be drawn out into the open. If you think you are up to the task, get rat bait from my pack, destroy DeathTail and bring me back a fang as proof."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "KilltaskGraveyardGraveRatWait_1107"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "KilltaskGraveyardGraveRat_1107@KillTaskInProgress"
+min = 1
+max = 2147483647
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "KilltaskGraveyardGraveRat_1107@KillTaskCompleted"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Return to me after you have killed %tqm rats and I will reward you."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "KilltaskGraveyardGraveRat_1107@KillTaskInProgress"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "The Lo family has been hunting rats for generations. My younger brother hunts them back in the capital but I came out here for bigger game."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "The rats are everywhere, and even I have trouble keeping up. Something drives them mad and makes them stronger. If you want to help me, kill %tqm of these Grave Rats. Maybe then I will have more work for you."
+
+[[weenie.emote.action]]
+type = "SetQuestCompletions"
+order = 2
+extent = 1.0
+message = "KilltaskGraveyardGraveRat_1107"
+amount = 0
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "Level_100-999"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "KilltaskGraveyardGraveRatWait_1107"
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "Level_100-999"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "The Lo family has been hunting rats for generations. My younger brother hunts them back in the capital but I came out here for bigger game."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "The rats around here are really big. Perhaps you should talk to my brother Lo Raen back in the capital."

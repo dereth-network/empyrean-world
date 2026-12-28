@@ -1,0 +1,78 @@
+[[weenie]]
+class = 81084
+prov = { from = "source", source = "ACE-World-16PY", revision = "v0.8.8", note = "the list as it was; without ACE's count of the kills, which no recording has" }
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 1
+extent = 1.0
+message = "RoostRatKillCount@KillTaskCompleted"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "RoostRatKillCount@KillTaskCompleted"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Well, you really gave up on the trial? Looking at you, I am not surprised."
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 1
+extent = 1.0
+message = "RoostRatKillCount"
+
+[[weenie.emote.action]]
+type = "CastSpellInstant"
+order = 2
+extent = 1.0
+spell_id = 4990
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "RoostRatKillCount@KillTaskInProgress"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "There's a still a chance to redeem yourself, assuming you can use your mind instead of your weapons."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "RoostRatKillCount@KillTaskCompleted"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "RoostRatKillCount@KillTaskInProgress"
+min = 1
+max = 49
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "RoostRatKillCount@KillTaskInProgress"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Generally people only come down here as a last resort or if they're too much of a brute to handle the task ahead of them. If you can prove your endurance by killing 50 of these rats I'll portal you directly to the next portion of the trials but I will think less of you."
+
+[[weenie.emote.action]]
+type = "SetQuestCompletions"
+order = 1
+extent = 1.0
+message = "RoostRatKillCount"
+amount = 0

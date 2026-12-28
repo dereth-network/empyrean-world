@@ -1,0 +1,157 @@
+[[weenie]]
+class = 42030
+prov = { from = "source", source = "ACE-World-16PY", revision = "v0.8.8", note = "the list as it was; without ACE's count of the kills, which no recording has; no recording has its lines that begin with Return to me after; they are ACE's" }
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.042
+style = 2147483709
+substyle = 1090519043
+
+[[weenie.emote.action]]
+type = "Say"
+extent = 20.0
+message = "Dreams of the battles in these halls still haunt me."
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 1
+extent = 1.0
+message = "KillTaskGuardianStatueWait"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "KillTaskGuardianStatueWait"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Your destruction of the corrupted guardians has eased the torment of the spirits here. I thank you."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+extent = 1.0
+message = "You must wait %tqt before repeating this task."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "KillTaskGuardianStatue@KillTaskInProgress"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "KillTaskGuardianStatue@KillTaskCompleted"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "KillTaskGuardianStatue@KillTaskCompleted"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Well done, champion. You must be skilled indeed. Allow me to reward you."
+
+[[weenie.emote.action]]
+type = "AwardNoShareXP"
+order = 1
+extent = 1.0
+amount_64 = 25000000
+hero_xp_64 = 0
+
+[[weenie.emote.action]]
+type = "AwardLuminance"
+order = 2
+extent = 1.0
+amount_64 = 5000
+
+[[weenie.emote.action]]
+type = "Give"
+order = 3
+extent = 1.0
+destination_type = 0
+weenie_class_id = 35383
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 4
+extent = 1.0
+message = "KillTaskGuardianStatueWait"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 5
+extent = 1.0
+message = "KillTaskGuardianStatue"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "KillTaskGuardianStatueWait"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "KillTaskGuardianStatue@KillTaskInProgress"
+min = 1
+max = 9999
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "KillTaskGuardianStatue@KillTaskCompleted"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Return to me after you have killed %tqm corrupted gargoyles and I will reward you."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "KillTaskGuardianStatue@KillTaskInProgress"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "In life I was a knight of House Mhoire."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "In ancient days, House Mhoire fashioned gargoyles, which is our heraldry, as guardians using craftsmanship and magic."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "The corruption used to destroy this place also corrupted their magic. This cannot be allowed to continue."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+extent = 1.0
+message = "Destroy %tqm of these corrupted gargoyles to ease the pain of those that wander these halls and I will reward you."
+
+[[weenie.emote.action]]
+type = "SetQuestCompletions"
+order = 4
+extent = 1.0
+message = "KillTaskGuardianStatue"
+amount = 0

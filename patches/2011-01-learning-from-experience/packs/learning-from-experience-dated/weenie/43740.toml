@@ -3,7 +3,7 @@ class = 43740
 class_name = "ace43740-hunter"
 type = "Creature"
 last_modified = "2026-03-26 05:59:29"
-prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/Learning_From_Experience); rewards as its month had them, inferred from the quest pages; dated: 2,500 luminance with the 65 million for tuskers and the 80 million for leaders, 2,000 for warriors, by the page of January 2011 (https://wiki.dereth.network/wiki/Snow_Tusker_Kill_Task); 80,000,000 for the Tuskers, 65,000,000 for the Warriors and the Leaders, as the page quotes them in January 2011 (https://wiki.dereth.network/wiki/Snow_Tusker_Kill_Task)" }
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/Learning_From_Experience); rewards as its month had them, inferred from the quest pages; dated: 2,500 luminance with the 65 million for tuskers and the 80 million for leaders, 2,000 for warriors, by the page of January 2011 (https://wiki.dereth.network/wiki/Snow_Tusker_Kill_Task); 80,000,000 for the Tuskers, 65,000,000 for the Warriors and the Leaders, as the page quotes them in January 2011 (https://wiki.dereth.network/wiki/Snow_Tusker_Kill_Task); without ACE's count of the kills, which no recording has" }
 
 [weenie.int]
 ItemType = 16
@@ -400,19 +400,13 @@ probability = 1.0
 quest = "snowtuskerkillcount@KillTaskCompleted"
 
 [[weenie.emote.action]]
-type = "DirectBroadcast"
-extent = 1.0
-message = "You've killed %tqc out of %tqm Snow Tuskers."
-
-[[weenie.emote.action]]
 type = "Tell"
-order = 1
 extent = 1.0
 message = "Once you've killed %tqm Snow Tuskers, I will reward you. Keep up the good work."
 
 [[weenie.emote.action]]
 type = "Goto"
-order = 2
+order = 1
 extent = 1.0
 message = "Warriors"
 
@@ -463,19 +457,13 @@ probability = 1.0
 quest = "snowtuskerkillwarriorcount@KillTaskCompleted"
 
 [[weenie.emote.action]]
-type = "DirectBroadcast"
-extent = 1.0
-message = "You've killed %tqc out of %tqm Snow Tusker Warriors."
-
-[[weenie.emote.action]]
 type = "Tell"
-order = 1
 extent = 1.0
 message = "Once you've killed %tqm Snow Tusker Warriors, I will reward you. Keep up the good work."
 
 [[weenie.emote.action]]
 type = "Goto"
-order = 2
+order = 1
 extent = 1.0
 message = "Leaders"
 
@@ -520,13 +508,7 @@ probability = 1.0
 quest = "snowtuskerkillleadercount@KillTaskCompleted"
 
 [[weenie.emote.action]]
-type = "DirectBroadcast"
-extent = 1.0
-message = "You've killed %tqc out of %tqm Snow Tusker Leaders."
-
-[[weenie.emote.action]]
 type = "Tell"
-order = 1
 extent = 1.0
 message = "Once you've killed %tqm Snow Tusker Leaders, I will reward you. Keep up the good work."
 

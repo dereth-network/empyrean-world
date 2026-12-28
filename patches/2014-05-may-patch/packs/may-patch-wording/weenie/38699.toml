@@ -1,0 +1,198 @@
+[[weenie]]
+class = 38699
+prov = { from = "source", source = "ACE-World-16PY", revision = "v0.8.8", note = "the list as it was; without ACE's count of the kills, which no recording has" }
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.085
+style = 2147483709
+substyle = 1090519043
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 268435537
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.1
+style = 2147483709
+substyle = 1090519043
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 268435538
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.15
+style = 2147483709
+substyle = 1090519043
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 268435539
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+order = 1
+extent = 1.0
+message = "SocietyRankRadblo_1-1001"
+min = 1
+max = 1001
+stat = 289
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TaskGrave1BossKillWait"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "If you wish to serve me again some day, come back in a day.  The Shambling Archivist will have reconstituted itself by then and will need to be put down again."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+delay = 0.5
+extent = 1.0
+message = "You must wait %tqt before attempting this quest again."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TaskGrave1BossKillStarted@KillTaskInProgress"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "TaskGrave1BossKillStarted@KillTaskCompleted"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TaskGrave1BossKillStarted@KillTaskCompleted"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+extent = 1.0
+message = "TaskGrave1BossKillWait"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 1
+extent = 1.0
+message = "TaskGrave1BossKillStarted"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 0.5
+extent = 1.0
+message = "Our scouts report that you did manage to hunt down and destroy the Shambling Archivist.  I am pleased and impressed.  I can reward you now."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 3
+extent = 1.0
+destination_type = 0
+weenie_class_id = 38230
+stack_size = 10
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "AwardNoShareXP"
+order = 4
+extent = 1.0
+amount_64 = 15000000
+hero_xp_64 = 0
+
+[[weenie.emote.action]]
+type = "AwardLuminance"
+order = 5
+extent = 1.0
+amount_64 = 1500
+
+[[weenie.emote.action]]
+type = "Give"
+order = 6
+extent = 1.0
+destination_type = 0
+weenie_class_id = 38236
+stack_size = 4
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "TaskGrave1BossKillWait"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "TaskGrave1BossKillStarted@KillTaskInProgress"
+min = 1
+max = 2147483647
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "TaskGrave1BossKillStarted@KillTaskCompleted"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "Once you've killed the Shambling Archivist, I will reward you."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "TaskGrave1BossKillStarted@KillTaskInProgress"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "So, another eager young acolyte wishes to serve the Society and climb the ranks. I have a task for you, if you are up to it. There is a particularly troublesome undead in the Empyrean Graveyard in the Direlands... For reasons beyond your need to know, we would like the Shambling Archivist destroyed. Seek out the Graveyard, find the Archivist wherever it may wander, and grant it the sweet release of temporary death."
+
+[[weenie.emote.action]]
+type = "SetQuestCompletions"
+order = 1
+extent = 1.0
+message = "TaskGrave1BossKillStarted"
+amount = 0
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "SocietyRankRadblo_1-1001"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "TaskGrave1BossKillWait"
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "SocietyRankRadblo_1-1001"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You are not powerful enough to assist me, climb the ranks to initiate or above and I may have a task for you."

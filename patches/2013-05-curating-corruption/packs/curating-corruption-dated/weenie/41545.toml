@@ -1,6 +1,6 @@
 [[weenie]]
 class = 41545
-prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: 10 Squires and 10 Knights, as the patch changes the task (https://wiki.dereth.network/wiki/Curating_Corruption)" }
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: 10 Squires and 10 Knights, as the patch changes the task (https://wiki.dereth.network/wiki/Curating_Corruption); without ACE's count of the kills, which no recording has; no recording has its lines that begin with Return to me after; they are ACE's" }
 
 [[weenie.emote]]
 category = "HeartBeat"
@@ -239,19 +239,13 @@ probability = 1.0
 quest = "GearknightInvasionSquireKilltask_0513@KillTaskCompleted"
 
 [[weenie.emote.action]]
-type = "DirectBroadcast"
-extent = 1.0
-message = "You've killed %tqc out of %tqm Squires."
-
-[[weenie.emote.action]]
 type = "Tell"
-order = 1
 extent = 1.0
 message = "Return to me after you have killed %tqm Squires and I will reward you."
 
 [[weenie.emote.action]]
 type = "Goto"
-order = 2
+order = 1
 extent = 1.0
 message = "Knights"
 
@@ -302,13 +296,7 @@ probability = 1.0
 quest = "GearknightInvasionHighKilltask_1009@KillTaskCompleted"
 
 [[weenie.emote.action]]
-type = "DirectBroadcast"
-extent = 1.0
-message = "You've killed %tqc out of %tqm Knights."
-
-[[weenie.emote.action]]
 type = "Tell"
-order = 1
 extent = 1.0
 message = "Return to me after you have killed %tqm Knights and I will reward you."
 

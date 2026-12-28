@@ -1,0 +1,236 @@
+[[weenie]]
+class = 80436
+prov = { from = "source", source = "ACE-World-16PY", revision = "v0.8.8", note = "the list as it was; without ACE's count of the kills, which no recording has" }
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.085
+style = 2147483709
+substyle = 1090519043
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 268435537
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.1
+style = 2147483709
+substyle = 1090519043
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 268435538
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.15
+style = 2147483709
+substyle = 1090519043
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 268435539
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+extent = 1.0
+message = "SocietyRankCelhan_1001"
+min = 1001
+max = 2147483647
+stat = 287
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "BlackMarketBlightedCoralGolemKilltaskWait"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "If you return to me tomorrow, I may have another task for you in the Dark Isle, Honored Master."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+delay = 0.5
+extent = 1.0
+message = "You must wait %tqt before attempting this quest again."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "BlackMarketBlightedCoralGolemKilltask@KillTaskInProgress"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "BlackMarketBlightedCoralGolemKilltask@KillTaskCompleted"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "BlackMarketBlightedCoralGolemKilltask@KillTaskCompleted"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Impressively done, Honored Master. You have accomplished all I have wished from you. Now, for your promised reward."
+
+[[weenie.emote.action]]
+type = "AwardNoShareXP"
+order = 1
+extent = 1.0
+amount_64 = 120000000
+hero_xp_64 = 0
+
+[[weenie.emote.action]]
+type = "Give"
+order = 2
+extent = 1.0
+destination_type = 0
+weenie_class_id = 48746
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 3
+extent = 1.0
+message = "BlackMarketBlightedCoralGolemKilltaskWait"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 4
+extent = 1.0
+message = "BlackMarketBlightedCoralGolemKilltask"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "BlackMarketBlightedCoralGolemKilltaskWait"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "BlackMarketBlightedCoralGolemKilltask@KillTaskInProgress"
+min = 1
+max = 2147483647
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "BlackMarketBlightedCoralGolemKilltask@KillTaskCompleted"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "Once you've killed 20 Blighted Coral Golems, I will reward you. Keep up the good work."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "BlackMarketBlightedCoralGolemKilltask@KillTaskInProgress"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "\"Ahh, a true and honored Master of the Societies. I am pleased to speak with you. I have a task for you upon the Dark Isle, one that is worthy of your obvious skill. I wish you to destroy 20 of the foul, Blighted Coral Golems upon the isle. Do this for me, and I will reward you greatly for your impressive deed."
+
+[[weenie.emote.action]]
+type = "SetQuestCompletions"
+order = 1
+extent = 1.0
+message = "BlackMarketBlightedCoralGolemKilltask"
+amount = 0
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "SocietyRankCelhan_1001"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "QuestDialouge"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "SocietyRankEldweb_1001"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "QuestDialouge"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "SocietyRankRadblo_1001"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "QuestDialouge"
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "SocietyRankCelhan_1001"
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+extent = 1.0
+message = "SocietyRankEldweb_1001"
+min = 1001
+max = 2147483647
+stat = 288
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "SocietyRankEldweb_1001"
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+extent = 1.0
+message = "SocietyRankRadblo_1001"
+min = 1001
+max = 2147483647
+stat = 289
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "SocietyRankRadblo_1001"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You must be a Master in your Society to assist me."
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "QuestDialouge"
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 1
+extent = 1.0
+message = "BlackMarketBlightedCoralGolemKilltaskWait"

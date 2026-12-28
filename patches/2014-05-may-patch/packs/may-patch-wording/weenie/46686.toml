@@ -1,6 +1,6 @@
 [[weenie]]
 class = 46686
-prov = { from = "source", source = "ACE-World-16PY", revision = "v0.8.8", note = "the list as it was, with the words recorded on retail in 2017; at the step this page names: https://wiki.dereth.network/wiki/Lieutenant_Takamaki" }
+prov = { from = "source", source = "ACE-World-16PY", revision = "v0.8.8", note = "the list as it was, with the words recorded on retail in 2017; at the step this page names: https://wiki.dereth.network/wiki/Lieutenant_Takamaki; without ACE's count of the kills, which no recording has; no recording has its lines that begin with Return to me after; they are ACE's" }
 
 [[weenie.emote]]
 category = "Use"
@@ -132,13 +132,7 @@ probability = 1.0
 quest = "KillTaskSpectralSamurai0812@KillTaskCompleted"
 
 [[weenie.emote.action]]
-type = "DirectBroadcast"
-extent = 1.0
-message = "You've killed %tqc out of %tqm Spectral Samurai."
-
-[[weenie.emote.action]]
 type = "Tell"
-order = 1
 extent = 1.0
 message = "Return to me after you have killed %tqm Spectral Samurai and I will reward you."
 
@@ -154,10 +148,10 @@ message = "It is an honor to meet you.  I am known as Lieutenant Takamaki.  I ha
 
 [[weenie.emote.action]]
 type = "Tell"
+order = 1
+delay = 1.0
 extent = 1.0
 message = "If you will do me the honor of killing 10 of the Spectral Samurai within the towns or up within the walled fortress, I will reward you for your efforts."
-delay = 1.0
-order = 1
 
 [[weenie.emote.action]]
 type = "SetQuestCompletions"

@@ -51,6 +51,7 @@
 - End of retail: the town criers and Ulgrim tell the last news they had on retail.
 - Throne of Destiny on: town criers ask for attuned items you no longer need.
 - 410 lines NPCs say are as on retail, about half of them in every month.
+- NPCs with kill tasks no longer say how many you have killed, as on retail.
 - Throne of Destiny on: 82 vendors greet, thank and send off their customers as they did on retail.
 - Atonement on: the lightning and frost elementals' camps are back.
 - Castling on: Shoushi and Yaraq have their journeyman and full scriveners.

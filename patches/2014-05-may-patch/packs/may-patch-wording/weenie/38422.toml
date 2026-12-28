@@ -1,0 +1,212 @@
+[[weenie]]
+class = 38422
+prov = { from = "source", source = "ACE-World-16PY", revision = "v0.8.8", note = "the list as it was; without ACE's count of the kills, which no recording has" }
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.085
+style = 2147483709
+substyle = 1090519043
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 268435537
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.1
+style = 2147483709
+substyle = 1090519043
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 268435538
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.15
+style = 2147483709
+substyle = 1090519043
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 268435539
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+order = 1
+extent = 1.0
+message = "SocietyRankEldweb_301-1001"
+min = 301
+max = 1001
+stat = 288
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TaskFreebooterBanditBossKillWait"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "It takes roughly a day for these Bandits to forget themselves. Return to me then, and I'll send you to teach them another lesson."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+delay = 0.5
+extent = 1.0
+message = "You must wait %tqt before attempting this quest again."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TaskFreebooterBanditBossKill@KillTaskInProgress"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "TaskFreebooterBanditBossKill@KillTaskCompleted"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TaskFreebooterBanditBossKill@KillTaskCompleted"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+extent = 1.0
+message = "TaskFreebooterBanditBossKillWait"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 1
+extent = 1.0
+message = "TaskFreebooterBanditBossKill"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 0.5
+extent = 1.0
+message = "I see from your eyes that you have taught the Bandits a lesson, and a poignant one. Here, take these in recognition of your service to our Society."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 3
+extent = 1.0
+destination_type = 0
+weenie_class_id = 38229
+stack_size = 20
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "AwardNoShareXP"
+order = 4
+extent = 1.0
+amount_64 = 40000000
+hero_xp_64 = 0
+
+[[weenie.emote.action]]
+type = "AwardLuminance"
+order = 5
+extent = 1.0
+amount_64 = 3000
+
+[[weenie.emote.action]]
+type = "Give"
+order = 6
+extent = 1.0
+destination_type = 0
+weenie_class_id = 38237
+stack_size = 4
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "TaskFreebooterBanditBossKillWait"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "TaskFreebooterBanditBossKill@KillTaskInProgress"
+min = 1
+max = 2147483647
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "TaskFreebooterBanditBossKill@KillTaskCompleted"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "Once you've killed the Bandit Mana Hunter Boss, I will reward you."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "TaskFreebooterBanditBossKill@KillTaskInProgress"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "I have an assignment for you, one important to our Society.\""
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 0.5
+extent = 1.0
+message = "The Bandits that hide in the tunnels around the volcano on the north end of Freebooter Keep Isle have been harassing our supply lines and our researchers."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 0.5
+extent = 1.0
+message = "I want you to go teach them a lesson. Go, kill the leader of the Bandits. Send them a message they will not soon forget. Do this, and I'll ensure that your efforts do not go unnoticed by our leadership."
+
+[[weenie.emote.action]]
+type = "SetQuestCompletions"
+order = 3
+extent = 1.0
+message = "TaskFreebooterBanditBossKill"
+amount = 0
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "SocietyRankEldweb_301-1001"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "TaskFreebooterBanditBossKillWait"
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "SocietyRankEldweb_301-1001"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You are not powerful enough to assist me, climb the ranks to knight or above and I may have a task for you."
