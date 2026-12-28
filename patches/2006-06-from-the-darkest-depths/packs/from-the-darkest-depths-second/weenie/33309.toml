@@ -4,125 +4,126 @@ class_name = "shadowstorm33309"
 prov = { from = "source", source = "retail captures", revision = "2017", note = "seen in 2017: number, name, level, health, attributes, stamina, mana, armor, size and look; its month is inferred from its number. Its shape and spells are as 8583 has them, and its skills, blows and gifts as 23562 has them, all inferred" }
 type = "Creature"
 
-[weenie.int]
-ItemType = 16
-CreatureType = 22
-ItemsCapacity = -1
-ContainersCapacity = -1
-Mass = 90
-ItemUseable = 1
-Level = 160
-ArmorType = 0
-TargetingTactic = 3
-PhysicsState = 1032
-AiAllowedCombatStyle = 183
-ShowableOnRadar = 2
-AiOptions = 1
-XpOverride = 51726
-
-[weenie.bool]
-Stuck = true
-AiUsesMana = true
-IgnoreCollisions = false
-ReportCollisions = true
-Ethereal = false
-
-[weenie.float]
-HeartbeatInterval = 5.0
-HeartbeatTimestamp = 0.0
-HealthRate = 0.7
-StaminaRate = 2.5
-ManaRate = 1.0
-ArmorModVsSlash = 1.0
-ArmorModVsPierce = 0.65
-ArmorModVsBludgeon = 0.77
-ArmorModVsCold = 0.38
-ArmorModVsFire = 1.0
-ArmorModVsAcid = 0.44
-ArmorModVsElectric = 0.65
-VisualAwarenessRange = 30.0
-PowerupTime = 1.1
-ChargeSpeed = 1.0
-DefaultScale = 0.8
-ResistSlash = 1.0
-ResistPierce = 0.5
-ResistBludgeon = 0.67
-ResistFire = 1.0
-ResistCold = 0.1
-ResistAcid = 0.2
-ResistElectric = 0.5
-ResistHealthBoost = 1.0
-ResistStaminaDrain = 1.0
-ResistStaminaBoost = 1.0
-ResistManaDrain = 1.0
-ResistManaBoost = 1.0
-Translucency = 0.5
-AiUseMagicDelay = 3.0
-ObviousRadarRange = 10.0
-ResistHealthDrain = 1.0
-
-[weenie.string]
-Name = "Shadow Storm"
-Sex = "Male"
-
-[weenie.did]
-Setup = 0x020015B3
-MotionTable = 0x09000018
-SoundTable = 0x20000049
-CombatTable = 0x30000008
-Icon = 0x06002762
-PhysicsEffectTable = 0x34000063
-DeathTreasureType = 0x000001CC
-
 [weenie.attribute]
-Strength = { init_level = 250 }
-Endurance = { init_level = 260 }
-Quickness = { init_level = 250 }
 Coordination = { init_level = 250 }
+Endurance = { init_level = 260 }
 Focus = { init_level = 350 }
+Quickness = { init_level = 250 }
 Self = { init_level = 350 }
-
-[weenie.vital]
-MaxHealth = { init_level = 5000, current_level = 5130 }
-MaxStamina = { init_level = 1000, current_level = 1260 }
-MaxMana = { init_level = 1000, current_level = 1350 }
-
-[weenie.skill]
-Axe = { sac = 3, init_level = 275 }
-Bow = { sac = 3, init_level = 220 }
-Crossbow = { sac = 3, init_level = 220 }
-Dagger = { sac = 3, init_level = 180 }
-Mace = { sac = 3, init_level = 275 }
-MeleeDefense = { sac = 3, init_level = 295 }
-MissileDefense = { sac = 3, init_level = 390 }
-Spear = { sac = 3, init_level = 275 }
-Staff = { sac = 3, init_level = 275 }
-Sword = { sac = 3, init_level = 275 }
-UnarmedCombat = { sac = 3, init_level = 275 }
-MagicDefense = { sac = 3, init_level = 230 }
-Deception = { sac = 3, init_level = 150 }
-CreatureEnchantment = { sac = 3, init_level = 160 }
-LifeMagic = { sac = 3, init_level = 160 }
-WarMagic = { sac = 3, init_level = 160 }
+Strength = { init_level = 250 }
 
 [weenie.body_part]
-Head = { d_type = 32, base_armor = 165, armor_vs_slash = 165, armor_vs_pierce = 107, armor_vs_bludgeon = 127, armor_vs_cold = 63, armor_vs_fire = 165, armor_vs_acid = 73, armor_vs_electric = 107, bh = 1, hlf = 0.33, hrf = 0.33, hlb = 0.33, hrb = 0.33 }
-Chest = { d_type = 4, base_armor = 165, armor_vs_slash = 165, armor_vs_pierce = 107, armor_vs_bludgeon = 127, armor_vs_cold = 63, armor_vs_fire = 165, armor_vs_acid = 73, armor_vs_electric = 107, bh = 2, hlf = 0.44, mlf = 0.17, hrf = 0.44, mrf = 0.17, hlb = 0.44, mlb = 0.17, hrb = 0.44, mrb = 0.17 }
-Abdomen = { d_type = 4, base_armor = 165, armor_vs_slash = 165, armor_vs_pierce = 107, armor_vs_bludgeon = 127, armor_vs_cold = 63, armor_vs_fire = 165, armor_vs_acid = 73, armor_vs_electric = 107, bh = 3, mlf = 0.17, mrf = 0.17, mlb = 0.17, mrb = 0.17 }
-UpperArm = { d_type = 4, base_armor = 165, armor_vs_slash = 165, armor_vs_pierce = 107, armor_vs_bludgeon = 127, armor_vs_cold = 63, armor_vs_fire = 165, armor_vs_acid = 73, armor_vs_electric = 107, bh = 1, hlf = 0.23, mlf = 0.03, hrf = 0.23, mrf = 0.03, hlb = 0.23, mlb = 0.03, hrb = 0.23, mrb = 0.03 }
-LowerArm = { d_type = 4, base_armor = 165, armor_vs_slash = 165, armor_vs_pierce = 107, armor_vs_bludgeon = 127, armor_vs_cold = 63, armor_vs_fire = 165, armor_vs_acid = 73, armor_vs_electric = 107, bh = 2, mlf = 0.3, mrf = 0.3, mlb = 0.3, mrb = 0.3 }
-Hand = { d_type = 32, d_val = 90, d_var = 0.75, base_armor = 165, armor_vs_slash = 165, armor_vs_pierce = 107, armor_vs_bludgeon = 127, armor_vs_cold = 63, armor_vs_fire = 165, armor_vs_acid = 73, armor_vs_electric = 107, bh = 2, mlf = 0.2, mrf = 0.2, mlb = 0.2, mrb = 0.2 }
-UpperLeg = { d_type = 4, base_armor = 165, armor_vs_slash = 165, armor_vs_pierce = 107, armor_vs_bludgeon = 127, armor_vs_cold = 63, armor_vs_fire = 165, armor_vs_acid = 73, armor_vs_electric = 107, bh = 3, mlf = 0.13, llf = 0.18, mrf = 0.13, lrf = 0.18, mlb = 0.13, llb = 0.18, mrb = 0.13, lrb = 0.18 }
-LowerLeg = { d_type = 4, base_armor = 165, armor_vs_slash = 165, armor_vs_pierce = 107, armor_vs_bludgeon = 127, armor_vs_cold = 63, armor_vs_fire = 165, armor_vs_acid = 73, armor_vs_electric = 107, bh = 3, llf = 0.6, lrf = 0.6, llb = 0.6, lrb = 0.6 }
-Foot = { d_type = 32, d_val = 90, d_var = 0.75, base_armor = 165, armor_vs_slash = 165, armor_vs_pierce = 107, armor_vs_bludgeon = 127, armor_vs_cold = 63, armor_vs_fire = 165, armor_vs_acid = 73, armor_vs_electric = 107, bh = 3, llf = 0.22, lrf = 0.22, llb = 0.22, lrb = 0.22 }
+Abdomen = { armor_vs_acid = 73, armor_vs_bludgeon = 127, armor_vs_cold = 63, armor_vs_electric = 107, armor_vs_fire = 165, armor_vs_pierce = 107, armor_vs_slash = 165, base_armor = 165, bh = 3, d_type = 4, mlb = 0.17, mlf = 0.17, mrb = 0.17, mrf = 0.17 }
+Chest = { armor_vs_acid = 73, armor_vs_bludgeon = 127, armor_vs_cold = 63, armor_vs_electric = 107, armor_vs_fire = 165, armor_vs_pierce = 107, armor_vs_slash = 165, base_armor = 165, bh = 2, d_type = 4, hlb = 0.44, hlf = 0.44, hrb = 0.44, hrf = 0.44, mlb = 0.17, mlf = 0.17, mrb = 0.17, mrf = 0.17 }
+Foot = { armor_vs_acid = 73, armor_vs_bludgeon = 127, armor_vs_cold = 63, armor_vs_electric = 107, armor_vs_fire = 165, armor_vs_pierce = 107, armor_vs_slash = 165, base_armor = 165, bh = 3, d_type = 32, d_val = 90, d_var = 0.75, llb = 0.22, llf = 0.22, lrb = 0.22, lrf = 0.22 }
+Hand = { armor_vs_acid = 73, armor_vs_bludgeon = 127, armor_vs_cold = 63, armor_vs_electric = 107, armor_vs_fire = 165, armor_vs_pierce = 107, armor_vs_slash = 165, base_armor = 165, bh = 2, d_type = 32, d_val = 90, d_var = 0.75, mlb = 0.2, mlf = 0.2, mrb = 0.2, mrf = 0.2 }
+Head = { armor_vs_acid = 73, armor_vs_bludgeon = 127, armor_vs_cold = 63, armor_vs_electric = 107, armor_vs_fire = 165, armor_vs_pierce = 107, armor_vs_slash = 165, base_armor = 165, bh = 1, d_type = 32, hlb = 0.33, hlf = 0.33, hrb = 0.33, hrf = 0.33 }
+LowerArm = { armor_vs_acid = 73, armor_vs_bludgeon = 127, armor_vs_cold = 63, armor_vs_electric = 107, armor_vs_fire = 165, armor_vs_pierce = 107, armor_vs_slash = 165, base_armor = 165, bh = 2, d_type = 4, mlb = 0.3, mlf = 0.3, mrb = 0.3, mrf = 0.3 }
+LowerLeg = { armor_vs_acid = 73, armor_vs_bludgeon = 127, armor_vs_cold = 63, armor_vs_electric = 107, armor_vs_fire = 165, armor_vs_pierce = 107, armor_vs_slash = 165, base_armor = 165, bh = 3, d_type = 4, llb = 0.6, llf = 0.6, lrb = 0.6, lrf = 0.6 }
+UpperArm = { armor_vs_acid = 73, armor_vs_bludgeon = 127, armor_vs_cold = 63, armor_vs_electric = 107, armor_vs_fire = 165, armor_vs_pierce = 107, armor_vs_slash = 165, base_armor = 165, bh = 1, d_type = 4, hlb = 0.23, hlf = 0.23, hrb = 0.23, hrf = 0.23, mlb = 0.03, mlf = 0.03, mrb = 0.03, mrf = 0.03 }
+UpperLeg = { armor_vs_acid = 73, armor_vs_bludgeon = 127, armor_vs_cold = 63, armor_vs_electric = 107, armor_vs_fire = 165, armor_vs_pierce = 107, armor_vs_slash = 165, base_armor = 165, bh = 3, d_type = 4, llb = 0.18, llf = 0.18, lrb = 0.18, lrf = 0.18, mlb = 0.13, mlf = 0.13, mrb = 0.13, mrf = 0.13 }
 
-[weenie.spell_book]
-2021 = 2.028
-2022 = 2.028
-2026 = 2.028
+[weenie.bool]
+AiUsesMana = true
+Ethereal = true
+IgnoreCollisions = false
+ReportCollisions = true
+Stuck = true
+ReportCollisionsAsEnvironment = true
+
+[weenie.did]
+CombatTable = 0x30000008
+DeathTreasureType = 0x000001CC
+Icon = 0x06002762
+MotionTable = 0x09000018
+PhysicsEffectTable = 0x34000063
+Setup = 0x020015B3
+SoundTable = 0x20000049
 
 [[weenie.event_filter]]
 event = 94
 
 [[weenie.event_filter]]
 event = 414
+
+[weenie.float]
+AiUseMagicDelay = 3.0
+ArmorModVsAcid = 0.44
+ArmorModVsBludgeon = 0.77
+ArmorModVsCold = 0.38
+ArmorModVsElectric = 0.65
+ArmorModVsFire = 1.0
+ArmorModVsPierce = 0.65
+ArmorModVsSlash = 1.0
+ChargeSpeed = 1.0
+DefaultScale = 0.8
+HealthRate = 0.7
+HeartbeatInterval = 5.0
+HeartbeatTimestamp = 0.0
+ManaRate = 1.0
+ObviousRadarRange = 10.0
+PowerupTime = 1.1
+ResistAcid = 0.2
+ResistBludgeon = 0.67
+ResistCold = 0.1
+ResistElectric = 0.5
+ResistFire = 1.0
+ResistHealthBoost = 1.0
+ResistHealthDrain = 1.0
+ResistManaBoost = 1.0
+ResistManaDrain = 1.0
+ResistPierce = 0.5
+ResistSlash = 1.0
+ResistStaminaBoost = 1.0
+ResistStaminaDrain = 1.0
+StaminaRate = 2.5
+Translucency = 0.5
+VisualAwarenessRange = 30.0
+
+[weenie.int]
+AiAllowedCombatStyle = 183
+AiOptions = 1
+ArmorType = 0
+ContainersCapacity = -1
+CreatureType = 22
+ItemType = 16
+ItemUseable = 1
+ItemsCapacity = -1
+Level = 160
+Mass = 90
+PhysicsState = 2098188
+ShowableOnRadar = 2
+TargetingTactic = 3
+XpOverride = 51726
+
+[weenie.skill]
+Axe = { init_level = 275, sac = 3 }
+Bow = { init_level = 220, sac = 3 }
+CreatureEnchantment = { init_level = 160, sac = 3 }
+Crossbow = { init_level = 220, sac = 3 }
+Dagger = { init_level = 180, sac = 3 }
+Deception = { init_level = 150, sac = 3 }
+LifeMagic = { init_level = 160, sac = 3 }
+Mace = { init_level = 275, sac = 3 }
+MagicDefense = { init_level = 230, sac = 3 }
+MeleeDefense = { init_level = 295, sac = 3 }
+MissileDefense = { init_level = 390, sac = 3 }
+Spear = { init_level = 275, sac = 3 }
+Staff = { init_level = 275, sac = 3 }
+Sword = { init_level = 275, sac = 3 }
+UnarmedCombat = { init_level = 275, sac = 3 }
+WarMagic = { init_level = 160, sac = 3 }
+
+[weenie.spell_book]
+2021 = 2.028
+2022 = 2.028
+2026 = 2.028
+
+[weenie.string]
+Name = "Shadow Storm"
+Sex = "Male"
+
+[weenie.vital]
+MaxHealth = { current_level = 5130, init_level = 5000 }
+MaxMana = { current_level = 1350, init_level = 1000 }
+MaxStamina = { current_level = 1260, init_level = 1000 }
