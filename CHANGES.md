@@ -29,6 +29,8 @@
 - Throne of Destiny on: 396 creatures, such as Viamontians and Drudges, hold the weapons recorded on retail, most from late 2012.
 - Throne of Destiny on: 170 creatures, such as Olthoi Rippers and Crystalline Wisps, have the size or shape recorded on retail.
 - Throne of Destiny on: the lands round Sanamar and Silyun have the creatures recorded there on retail.
+- Friend and Foe on: twelve lands have creatures they lacked, such as the Raven Hand on the Singularity Caul.
+- Come What Follows on: the Viamontian post at 96.5N, 48.1W stands as it did on retail.
 - Throne of Destiny on: the portal to the Plains of Ruin stands where it did on retail, just outside Silyun.
 - Friend and Foe on: the weapon camps round a Dirty Old Crate have five Tumeroks, as on retail.
 - Friend and Foe on: the Withered have spread from their atoll along the Direlands coast.
