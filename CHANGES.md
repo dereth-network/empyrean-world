@@ -41,6 +41,7 @@
 - Infiltration: all six Burun Kings, and the Watchers who lead to them, are there from the start.
 - Infiltration: the Renegades' strongholds, camps and generals are back.
 - End of retail: the town criers and Ulgrim tell the last news they had on retail.
+- Throne of Destiny on: town criers ask for attuned items you no longer need.
 - Throne of Destiny on: 82 vendors greet, thank and send off their customers as they did on retail.
 - Atonement on: the lightning and frost elementals' camps are back.
 - Castling on: Shoushi and Yaraq have their journeyman and full scriveners.
