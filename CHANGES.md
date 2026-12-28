@@ -45,6 +45,8 @@
 - Shifting Gears on: five more portals to towns work or are destroyed as recorded on retail.
 - Reforging the Past on: the Baron's Key is in the Colier Mine's chest, not on the Undead Curator.
 - From Darkness, Light on: Copper Golems stand where the Iron Golems were in low level lands and the Golem Sanctum.
+- Ancient Enemies on: the Graveyard's creatures stand where they did on retail, by day and by night.
+- Fowl Play on: lone Pyre Minions and Champions stand about the Graveyard day and night, and its gravestones in their eight places.
 - From Darkness, Light on: the creatures outside the Gurogs' caves stand where they did on retail.
 - Cloak of Darkness on: Tou-Tou's creatures stand where they did on retail, the older and newer ones each in their own part.
 - Gears of Change on: the Gearknights invading the Direlands stand where they did on retail, alone or in groups of three or four.
