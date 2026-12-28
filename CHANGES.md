@@ -21,6 +21,8 @@
 - End of retail: 22 missing creatures are back, such as the undead by Xik Minru's shrine and more Snow Tuskers.
 - End of retail: over 60 names and prices are as recorded on retail, such as Mu-miyah Soldier and Listris Sleech.
 - End of retail: missing signs, such as Yanshi Outpost's and those to Sanamar, are back.
+- End of retail: Dark Isle's shore, middle and inner island each have their own creatures.
+- End of retail: Destroyer Grievvers no longer roam the Obsidian Plains.
 - Throne of Destiny on: 120 creatures, such as Armoredillos and Olthoi Rippers, attack with the damage types recorded on retail.
 - Throne of Destiny on: 396 creatures, such as Viamontians and Drudges, hold the weapons recorded on retail, most from late 2012.
 - Throne of Destiny on: 170 creatures, such as Olthoi Rippers and Crystalline Wisps, have the size or shape recorded on retail.
