@@ -1,0 +1,105 @@
+[[weenie]]
+class = 42720
+prov = { from = "source", source = "ACE-World-16PY", revision = "v0.8.8", note = "the list as it was, with the words recorded on retail in 2017" }
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 20630
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Once you've hopped in the barber's seat there are no refunds for any reason."
+
+[[weenie.emote.action]]
+type = "InqYesNo"
+order = 2
+extent = 1.0
+message = "MMDyesno"
+test_string = "There will be no refund once you hop in the barber's chair. Would you like to continue?"
+stat = 1
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 1090519043
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+order = 1
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "Hello and welcome!"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+extent = 1.0
+message = "We have recently established a Barber Shop in each of the four towns where the largest numbers of new adventurers are spotted."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 4
+extent = 1.0
+message = "I wanted to name ourselves the Quartets but the others don't have an enlightened sense of humor like myself."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 5
+extent = 1.0
+message = "If you'd like a haircut, just hand me one MMD note and we can begin."
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "MMDyesno"
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "TakeItems"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 20630
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "Hope you enjoy your new look."
+
+[[weenie.emote.action]]
+type = "StartBarber"
+order = 3
+extent = 1.0
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "MMDyesno"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Let me know if you change your mind."

@@ -1,0 +1,81 @@
+[[weenie]]
+class = 37442
+prov = { from = "source", source = "ACE-World-16PY", revision = "v0.8.8", note = "the list as it was, with the words recorded on retail in 2017" }
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 37448
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "You have found an egg within the keep?  Return to me in the span of a day - I would expect for things to resume being dangerous then."
+
+[[weenie.emote.action]]
+type = "AwardLevelProportionalXP"
+order = 2
+extent = 1.0
+min_64 = 0
+max_64 = 1190826
+display = false
+percent = 0.5
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 3
+extent = 1.0
+message = "MayoiMoarsmenComplete_0508"
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 1
+extent = 1.0
+message = "MayoiMoarsmenComplete_0508"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "MayoiMoarsmenComplete_0508"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "I have no more news about threats from moarsmen. Embody patience - I am sure that at some point the attacks will resume."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "MayoiMoarsmenComplete_0508"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Traveler - would you kindly help us with a problem we are having?"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "Down on the beach, hostile moarsmen have created their own little fort."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "If you would go and destroy the inhabitants, it would help the town greatly"

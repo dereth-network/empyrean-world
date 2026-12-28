@@ -1,0 +1,44 @@
+[[weenie]]
+class = 32966
+prov = { from = "source", source = "ACE-World-16PY", revision = "v0.8.8", note = "the list as it was, with the words recorded on retail in 2017" }
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 32943
+
+[[weenie.emote.action]]
+type = "InqEvent"
+extent = 1.0
+message = "WeakenedHarbingerEventStart"
+
+[[weenie.emote]]
+category = "EventFailure"
+probability = 1.0
+quest = "WeakenedHarbingerEventStart"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You pour the Nullified Essence onto the Stone of Yanshi. It crackles and sparks on contact. Steam rises from the rock as it seeps into the stone."
+
+[[weenie.emote.action]]
+type = "StartEvent"
+order = 1
+delay = 2.0
+extent = 1.0
+message = "WeakenedHarbingerEventStart"
+
+[[weenie.emote.action]]
+type = "StartEvent"
+order = 2
+delay = 2.0
+extent = 1.0
+message = "WeakenedHarbingerWaveOne"
+
+[[weenie.emote.action]]
+type = "LocalBroadcast"
+order = 3
+delay = 1.0
+extent = 1.0
+message = "The ground shakes and you hear a howl of rage from far beneath."

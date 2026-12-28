@@ -1,0 +1,384 @@
+[[weenie]]
+class = 40922
+prov = { from = "source", source = "ACE-World-16PY", revision = "v0.8.8", note = "the list as it was, with the words recorded on retail in 2017" }
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 80230
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+order = 1
+extent = 1.0
+message = "Test_Level@Refuse"
+min = 1
+max = 99
+stat = 25
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Greetings. The Blackmist family has accepted the position of investigators of the paranormal for the Arcanum."
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+order = 2
+extent = 1.0
+message = "Test_Level@Use"
+min = 1
+max = 99
+stat = 25
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "GhostHunterWait"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "The magic in the area seem less corrupt. Due to your efforts I can continue my studies. Perhaps tomorrow I will need more help."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "SpokeWithSharia"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "The recent unearthing of Mhoire Castle has left unusual paranormal disturbances in the rubble left behind. These unseen spirits corrupt the magic in this area. I need you to find and destroy the spirits there. Unfortunately the spirits are invisible and incorporeal."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "I have developed two pieces of arcane equipment to locate and banish these spirits."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 2
+extent = 1.0
+destination_type = 0
+weenie_class_id = 40344
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+extent = 1.0
+message = "The Crystal of Spectral blood will glow red when it detects a spirit. If the spirit is close it will whisper to you."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 4
+extent = 1.0
+destination_type = 0
+weenie_class_id = 40340
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 5
+extent = 1.0
+message = "The Skull of One Thousand Torments can destroy these spirits. The problem is you must be very close to a spirit for it to work. It also takes a few seconds to recharge."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 6
+extent = 1.0
+message = "You must figure out the location of these spirits using the crystal and destroy three of them. Nothing will be left except for their corrupted, spectral hearts."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 7
+extent = 1.0
+message = "When you have obtained three hearts as proof that you have destroyed them hand one to me and I will reward you for your efforts."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "GhostHunterWait"
+
+[[weenie.emote.action]]
+type = "UpdateQuest"
+extent = 1.0
+message = "SpokeWithSharia"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "SpokeWithSharia"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Have you destroyed three of these invisible spirits and retrieved their hearts? If not you can find them in the rubble under Mhoire Castle now that it has risen into the sky."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "If you have the hearts then hand one to me."
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 2
+extent = 1.0
+message = "HasJewel"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "Test_Level@Refuse"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "I don't know why you are giving these to me but thank you."
+
+[[weenie.emote.action]]
+type = "TakeItems"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 80230
+stack_size = -1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "HasThreeHearts"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Excellent! I can now finish my studies! Take these tokens as a reward. The nobles have asked the Arcanum to acknowledge this reward and trade 10 of these tokens with forge keys."
+
+[[weenie.emote.action]]
+type = "TakeItems"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 80230
+stack_size = -1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "TakeItems"
+order = 2
+extent = 1.0
+destination_type = 0
+weenie_class_id = 40344
+stack_size = -1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "TakeItems"
+order = 3
+extent = 1.0
+destination_type = 0
+weenie_class_id = 40340
+stack_size = -1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "AwardNoShareXP"
+order = 4
+extent = 1.0
+amount_64 = 35000000
+hero_xp_64 = 0
+
+[[weenie.emote.action]]
+type = "Give"
+order = 5
+extent = 1.0
+destination_type = 0
+weenie_class_id = 39984
+stack_size = 2
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 6
+extent = 1.0
+message = "GhostHunterWait"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 7
+extent = 1.0
+message = "SpokeWithSharia"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "Test_Level@Use"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "I have a very busy schedule. Aren't you a bit... inexperienced to be traveling in this area?"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+extent = 1.0
+message = "Your level must be at least 100 to be eligible for this quest."
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "HasJewel"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "HasSkull"
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "Test_Level@Refuse"
+
+[[weenie.emote.action]]
+type = "InqOwnsItems"
+extent = 1.0
+message = "HasThreeHearts"
+destination_type = 0
+weenie_class_id = 80230
+stack_size = 3
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "HasThreeHearts"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "When you have obtained three hearts as proof that you have destroyed them hand one to me and I will reward you for your efforts."
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "Test_Level@Use"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "GhostHunterWait"
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "HasJewel"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "How did you manage to lose my Jewel? Here's another. Be careful not to lose it."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 40344
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 2
+extent = 1.0
+message = "HasSkull"
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "HasSkull"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "How did you manage to lose my Skull? Here's another. Be careful not to lose it."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 40340
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "HasJewel"
+
+[[weenie.emote.action]]
+type = "InqOwnsItems"
+extent = 1.0
+message = "HasJewel"
+destination_type = 0
+weenie_class_id = 40344
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "HasSkull"
+
+[[weenie.emote.action]]
+type = "InqOwnsItems"
+extent = 1.0
+message = "HasSkull"
+destination_type = 0
+weenie_class_id = 40340
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false

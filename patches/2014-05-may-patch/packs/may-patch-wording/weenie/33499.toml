@@ -1,0 +1,288 @@
+[[weenie]]
+class = 33499
+prov = { from = "source", source = "ACE-World-16PY", revision = "v0.8.8", note = "the list as it was, with the words recorded on retail in 2017" }
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 33500
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 1
+extent = 1.0
+message = "AltarNest_Flag"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "What a magnificent brute. Almost a pity that he had to die. He was the last of his proud bloodline, you know. Yes, this will help with my tracking methods. Now, if you would be so kind, please journey to Vissidal Island and seek the altar of Grael. Near the altar, at 75.9 N, 69.4 E, is the nest of a powerful Mukkir, who I think would help me with the second part of my tracking technique. Bring me the head of the Vargol the Scion from the Altar Nest, and I shall reward you."
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 3
+extent = 1.0
+message = "TrackingGraelWhiteSpear_Start"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 4
+extent = 1.0
+message = "TrackingGraelVargol_Start"
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 33501
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 33484
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+extent = 1.0
+message = "Truly, a fearsome head. This will serve, yes. I commend you for your excellent work and for your courage. Now, the rewards I promised... Practical training, as well as an orb that you may use to recall to this Chaperhouse..."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+delay = 1.0
+extent = 1.0
+message = "You have also earned the right to a Silveran weapon from our most closely guarded stores. Please pick a token representing your weapon of choice from the table behind me."
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 4
+extent = 1.0
+message = "AltarNest_Flag"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 5
+extent = 1.0
+message = "CanPickupSilveranToken"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 6
+extent = 1.0
+message = "TrackingGraelVargol_Start"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 7
+extent = 1.0
+message = "TrackingGrael_Wait"
+
+[[weenie.emote.action]]
+type = "AwardXP"
+order = 8
+extent = 1.0
+amount_64 = 98000000
+hero_xp_64 = 0
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+order = 1
+extent = 1.0
+message = "Level_140-999"
+min = 140
+max = 999
+stat = 25
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TrackingGrael_Wait"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "I have nothing more for you at this time."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TrackingGraelVargol_Start"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "We've spoken recently, haven't we?  I asked you to journey to the Vissidal Island and seek the altar of Grael. You should find the nest at 75.9 N, 69.4 E."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TrackingGraelWhiteSpear_Start"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "We've spoken recently, haven't we?  I asked you to journey to the eastern coast of the Isle of Ruin and bring me the head of the Ruschk known as the White Spear.  The wily old Ruschk lives in a cave at 93.8 N, 40.1 W.  And watch out for his guard penguins!"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "TrackingGrael_Wait"
+
+[[weenie.emote.action]]
+type = "InqOwnsItems"
+extent = 1.0
+message = "OwnsItem-33500"
+destination_type = 0
+weenie_class_id = 33500
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "TrackingGraelVargol_Start"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "TrackingGraelWhiteSpear_Start"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "TrackingGraelWhiteSpear_Start"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You may be a doughty enough warrior... I'll tell you my needs plainly.  I need help to track down Grael.  Yes, a tall order, but not as tough as one might think.  There are creatures we have had reports of, who might be, ah, enough like Grael to help us track him down.  It's a peculiar kind of tracking magic, not well known outside of the Whispering Blade."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "If I had the heads of a Ruschk elder of particularly rarified blood and of a Mukkir Scion, that may be enough for me to start on his trail. Please, first go to the east coast of the Isle of Ruin in the Halaetans and bring me the head of the Ruschk elder called Harrak the White Spear. He is a tough and crafty old fiend, and of surpassingly pure blood, so beware. The White Spear's cave can be found at 93.8 N, 40.1 W. Beware, he keeps a brood of vicious penguins to guard him."
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 2
+extent = 1.0
+message = "TrackingGraelWhiteSpear_Start"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "Level_140-999"
+
+[[weenie.emote.action]]
+type = "InqOwnsItems"
+extent = 1.0
+message = "OwnsItem-33484"
+destination_type = 0
+weenie_class_id = 33484
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "OwnsItem-33484"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "I have nothing more for you at this time."
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "OwnsItem-33500"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "So you got the White Spear's head? Excellent work. Please, hand it over."
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "OwnsItem-33501"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You've picked up the Mukkir's head? Excellent. Please, hand it over."
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "OwnsItem-33484"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "TrackingGrael_Wait"
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "OwnsItem-33500"
+
+[[weenie.emote.action]]
+type = "InqOwnsItems"
+extent = 1.0
+message = "OwnsItem-33501"
+destination_type = 0
+weenie_class_id = 33501
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "OwnsItem-33501"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "TrackingGraelVargol_Start"
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "Level_140-999"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Please return to me when you are more experienced."

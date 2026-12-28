@@ -1,0 +1,1718 @@
+[[weenie]]
+class = 43941
+prov = { from = "source", source = "ACE-World-16PY", revision = "v0.8.8", note = "the list as it was, with the words recorded on retail in 2017" }
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 46420
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "DoSkillReset"
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 1
+extent = 1.0
+message = "UsedFreeSkillReset"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "UsedFreeSkillReset"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "SkillReset30Day"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "SkillReset30Day"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "It is too soon to use such potent magics apon you."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "UsedSkillReset@0-1"
+
+[[weenie.emote.action]]
+type = "InqYesNo"
+extent = 1.0
+message = "InqYesNo_2"
+test_string = "Would you like to reset your skills for 10 MMDs and 100,000 Luminance?"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "UsedSkillReset@2-2"
+
+[[weenie.emote.action]]
+type = "InqYesNo"
+extent = 1.0
+message = "InqYesNo_3"
+test_string = "Would you like to reset your skills for 20 MMDs and 200,000 Luminance?"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "UsedSkillReset@3-3"
+
+[[weenie.emote.action]]
+type = "InqYesNo"
+extent = 1.0
+message = "InqYesNo_4"
+test_string = "Would you like to reset your skills for 30 MMDs and 300,000 Luminance?"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "UsedSkillReset@4-4"
+
+[[weenie.emote.action]]
+type = "InqYesNo"
+extent = 1.0
+message = "InqYesNo_5"
+test_string = "Would you like to reset your skills for 40 MMDs and 400,000 Luminance?"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "UsedSkillReset@5-5"
+
+[[weenie.emote.action]]
+type = "InqYesNo"
+extent = 1.0
+message = "InqYesNo_6"
+test_string = "Would you like to reset your skills for 50 MMDs and 500,000 Luminance?"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "UsedSkillReset@6-6"
+
+[[weenie.emote.action]]
+type = "InqYesNo"
+extent = 1.0
+message = "InqYesNo_7"
+test_string = "Would you like to reset your skills for 60 MMDs and 600,000 Luminance?"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "UsedSkillReset@7-7"
+
+[[weenie.emote.action]]
+type = "InqYesNo"
+extent = 1.0
+message = "InqYesNo_8"
+test_string = "Would you like to reset your skills for 70 MMDs and 100,000 Luminance?"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "UsedSkillReset@8-8"
+
+[[weenie.emote.action]]
+type = "InqYesNo"
+extent = 1.0
+message = "InqYesNo_9"
+test_string = "Would you like to reset your skills for 80 MMDs and 100,000 Luminance?"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "UsedSkillReset@9-9"
+
+[[weenie.emote.action]]
+type = "InqYesNo"
+extent = 1.0
+message = "InqYesNo_10"
+test_string = "Would you like to reset your skills for 90 MMDs and 900,000 Luminance?"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "SkillReset30Day"
+
+[[weenie.emote.action]]
+type = "InqInt64Stat"
+extent = 1.0
+message = "MaximumLuminance_0-0"
+min_64 = 0
+max_64 = 0
+stat = 7
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "UsedFreeSkillReset"
+
+[[weenie.emote.action]]
+type = "InqYesNo"
+extent = 1.0
+message = "InqYesNo"
+test_string = "You only get one free skill reset per character. Each additional reset costs MMDs and Luminance. Would you like to continue with your free skill reset?"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "UsedSkillReset@0-1"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "CheckUsedSkillReset2"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "UsedSkillReset@2-2"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "CheckUsedSkillReset3"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "UsedSkillReset@3-3"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "CheckUsedSkillReset4"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "UsedSkillReset@4-4"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "CheckUsedSkillReset5"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "UsedSkillReset@5-5"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "CheckUsedSkillReset6"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "UsedSkillReset@6-6"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "CheckUsedSkillReset7"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "UsedSkillReset@7-7"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "CheckUsedSkillReset8"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "UsedSkillReset@8-8"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "CheckUsedSkillReset9"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "UsedSkillReset@9-9"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "CheckUsedSkillReset10"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "MaximumLuminance_0-0"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Your free skill reset has already been used, and you must be capable of earning Luminance before you may reset your skills again."
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "InqYesNo"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+extent = 1.0
+message = "UsedFreeSkillReset"
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 1
+extent = 1.0
+message = "DoSkillReset"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "InqYesNo_2"
+
+[[weenie.emote.action]]
+type = "InqOwnsItems"
+extent = 1.0
+message = "OwnsItem-20630"
+destination_type = 0
+weenie_class_id = 20630
+stack_size = 10
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "OwnsItem-20630"
+
+[[weenie.emote.action]]
+type = "InqInt64Stat"
+extent = 1.0
+message = "AvailableLuminance_100000-1500000"
+min_64 = 100000
+max_64 = 1500000
+stat = 6
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "AvailableLuminance_100000-1500000"
+
+[[weenie.emote.action]]
+type = "TakeItems"
+extent = 1.0
+destination_type = 0
+weenie_class_id = 20630
+stack_size = 10
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "SpendLuminance"
+order = 1
+extent = 1.0
+amount_64 = 100000
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 2
+extent = 1.0
+message = "SkillReset30Day"
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 3
+extent = 1.0
+message = "DoSkillReset"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "InqYesNo_3"
+
+[[weenie.emote.action]]
+type = "InqOwnsItems"
+extent = 1.0
+message = "OwnsItem-20630_2"
+destination_type = 0
+weenie_class_id = 20630
+stack_size = 20
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "OwnsItem-20630_2"
+
+[[weenie.emote.action]]
+type = "InqInt64Stat"
+extent = 1.0
+message = "AvailableLuminance_200000-1500000"
+min_64 = 200000
+max_64 = 1500000
+stat = 6
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "AvailableLuminance_200000-1500000"
+
+[[weenie.emote.action]]
+type = "TakeItems"
+extent = 1.0
+destination_type = 0
+weenie_class_id = 20630
+stack_size = 20
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "SpendLuminance"
+order = 1
+extent = 1.0
+amount_64 = 200000
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 2
+extent = 1.0
+message = "SkillReset30Day"
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 3
+extent = 1.0
+message = "DoSkillReset"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "InqYesNo_4"
+
+[[weenie.emote.action]]
+type = "InqOwnsItems"
+extent = 1.0
+message = "OwnsItem-20630_3"
+destination_type = 0
+weenie_class_id = 20630
+stack_size = 30
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "OwnsItem-20630_3"
+
+[[weenie.emote.action]]
+type = "InqInt64Stat"
+extent = 1.0
+message = "AvailableLuminance_300000-1500000"
+min_64 = 300000
+max_64 = 1500000
+stat = 6
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "AvailableLuminance_300000-1500000"
+
+[[weenie.emote.action]]
+type = "TakeItems"
+extent = 1.0
+destination_type = 0
+weenie_class_id = 20630
+stack_size = 30
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "SpendLuminance"
+order = 1
+extent = 1.0
+amount_64 = 300000
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 2
+extent = 1.0
+message = "SkillReset30Day"
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 3
+extent = 1.0
+message = "DoSkillReset"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "InqYesNo_5"
+
+[[weenie.emote.action]]
+type = "InqOwnsItems"
+extent = 1.0
+message = "OwnsItem-20630_4"
+destination_type = 0
+weenie_class_id = 20630
+stack_size = 40
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "OwnsItem-20630_4"
+
+[[weenie.emote.action]]
+type = "InqInt64Stat"
+extent = 1.0
+message = "AvailableLuminance_400000-1500000"
+min_64 = 400000
+max_64 = 1500000
+stat = 6
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "AvailableLuminance_400000-1500000"
+
+[[weenie.emote.action]]
+type = "TakeItems"
+extent = 1.0
+destination_type = 0
+weenie_class_id = 20630
+stack_size = 40
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "SpendLuminance"
+order = 1
+extent = 1.0
+amount_64 = 400000
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 2
+extent = 1.0
+message = "SkillReset30Day"
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 3
+extent = 1.0
+message = "DoSkillReset"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "InqYesNo_6"
+
+[[weenie.emote.action]]
+type = "InqOwnsItems"
+extent = 1.0
+message = "OwnsItem-20630_5"
+destination_type = 0
+weenie_class_id = 20630
+stack_size = 50
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "OwnsItem-20630_5"
+
+[[weenie.emote.action]]
+type = "InqInt64Stat"
+extent = 1.0
+message = "AvailableLuminance_500000-1500000"
+min_64 = 500000
+max_64 = 1500000
+stat = 6
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "AvailableLuminance_500000-1500000"
+
+[[weenie.emote.action]]
+type = "TakeItems"
+extent = 1.0
+destination_type = 0
+weenie_class_id = 20630
+stack_size = 50
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "SpendLuminance"
+order = 1
+extent = 1.0
+amount_64 = 500000
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 2
+extent = 1.0
+message = "SkillReset30Day"
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 3
+extent = 1.0
+message = "DoSkillReset"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "InqYesNo_7"
+
+[[weenie.emote.action]]
+type = "InqOwnsItems"
+extent = 1.0
+message = "OwnsItem-20630_6"
+destination_type = 0
+weenie_class_id = 20630
+stack_size = 60
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "OwnsItem-20630_6"
+
+[[weenie.emote.action]]
+type = "InqInt64Stat"
+extent = 1.0
+message = "AvailableLuminance_600000-1500000"
+min_64 = 600000
+max_64 = 1500000
+stat = 6
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "AvailableLuminance_600000-1500000"
+
+[[weenie.emote.action]]
+type = "TakeItems"
+extent = 1.0
+destination_type = 0
+weenie_class_id = 20630
+stack_size = 60
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "SpendLuminance"
+order = 1
+extent = 1.0
+amount_64 = 600000
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 2
+extent = 1.0
+message = "SkillReset30Day"
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 3
+extent = 1.0
+message = "DoSkillReset"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "InqYesNo_8"
+
+[[weenie.emote.action]]
+type = "InqOwnsItems"
+extent = 1.0
+message = "OwnsItem-20630_7"
+destination_type = 0
+weenie_class_id = 20630
+stack_size = 70
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "OwnsItem-20630_7"
+
+[[weenie.emote.action]]
+type = "InqInt64Stat"
+extent = 1.0
+message = "AvailableLuminance_700000-1500000"
+min_64 = 700000
+max_64 = 1500000
+stat = 6
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "AvailableLuminance_700000-1500000"
+
+[[weenie.emote.action]]
+type = "TakeItems"
+extent = 1.0
+destination_type = 0
+weenie_class_id = 20630
+stack_size = 70
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "SpendLuminance"
+order = 1
+extent = 1.0
+amount_64 = 700000
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 2
+extent = 1.0
+message = "SkillReset30Day"
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 3
+extent = 1.0
+message = "DoSkillReset"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "InqYesNo_9"
+
+[[weenie.emote.action]]
+type = "InqOwnsItems"
+extent = 1.0
+message = "OwnsItem-20630_8"
+destination_type = 0
+weenie_class_id = 20630
+stack_size = 80
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "OwnsItem-20630_8"
+
+[[weenie.emote.action]]
+type = "InqInt64Stat"
+extent = 1.0
+message = "AvailableLuminance_800000-1500000"
+min_64 = 800000
+max_64 = 1500000
+stat = 6
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "AvailableLuminance_800000-1500000"
+
+[[weenie.emote.action]]
+type = "TakeItems"
+extent = 1.0
+destination_type = 0
+weenie_class_id = 20630
+stack_size = 80
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "SpendLuminance"
+order = 1
+extent = 1.0
+amount_64 = 800000
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 2
+extent = 1.0
+message = "SkillReset30Day"
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 3
+extent = 1.0
+message = "DoSkillReset"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "InqYesNo_10"
+
+[[weenie.emote.action]]
+type = "InqOwnsItems"
+extent = 1.0
+message = "OwnsItem-20630_9"
+destination_type = 0
+weenie_class_id = 20630
+stack_size = 90
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "OwnsItem-20630_9"
+
+[[weenie.emote.action]]
+type = "InqInt64Stat"
+extent = 1.0
+message = "AvailableLuminance_900000-1500000"
+min_64 = 900000
+max_64 = 1500000
+stat = 6
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "AvailableLuminance_900000-1500000"
+
+[[weenie.emote.action]]
+type = "TakeItems"
+extent = 1.0
+destination_type = 0
+weenie_class_id = 20630
+stack_size = 90
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "SpendLuminance"
+order = 1
+extent = 1.0
+amount_64 = 900000
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 2
+extent = 1.0
+message = "SkillReset30Day"
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 3
+extent = 1.0
+message = "DoSkillReset"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "InqYesNo_11"
+
+[[weenie.emote.action]]
+type = "InqOwnsItems"
+extent = 1.0
+message = "OwnsItem-20630_10"
+destination_type = 0
+weenie_class_id = 20630
+stack_size = 100
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "OwnsItem-20630_10"
+
+[[weenie.emote.action]]
+type = "InqInt64Stat"
+extent = 1.0
+message = "AvailableLuminance_1000000-1500000"
+min_64 = 1000000
+max_64 = 1500000
+stat = 6
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "AvailableLuminance_1000000-1500000"
+
+[[weenie.emote.action]]
+type = "TakeItems"
+extent = 1.0
+destination_type = 0
+weenie_class_id = 20630
+stack_size = 100
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "SpendLuminance"
+order = 1
+extent = 1.0
+amount_64 = 1000000
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 2
+extent = 1.0
+message = "SkillReset30Day"
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 3
+extent = 1.0
+message = "DoSkillReset"
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "MaximumLuminance_0-0"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "CheckUsedSkillReset1"
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "InqYesNo"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "Let me know if you change your mind."
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "AvailableLuminance_100000-1500000"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "You don't have enough Luminance."
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "OwnsItem-20630"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "You don't have enough MMDs."
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "InqYesNo_2"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "Let me know if you change your mind."
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "AvailableLuminance_200000-1500000"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "You don't have enough Luminance."
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "OwnsItem-20630_2"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "You don't have enough MMDs."
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "InqYesNo_3"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "Let me know if you change your mind."
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "AvailableLuminance_300000-1500000"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "You don't have enough Luminance."
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "OwnsItem-20630_3"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "You don't have enough MMDs."
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "InqYesNo_4"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "Let me know if you change your mind."
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "AvailableLuminance_400000-1500000"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "You don't have enough Luminance."
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "OwnsItem-20630_4"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "You don't have enough MMDs."
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "InqYesNo_5"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "Let me know if you change your mind."
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "AvailableLuminance_500000-1500000"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "You don't have enough Luminance."
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "OwnsItem-20630_5"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "You don't have enough MMDs."
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "InqYesNo_6"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "Let me know if you change your mind."
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "AvailableLuminance_600000-1500000"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "You don't have enough Luminance."
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "OwnsItem-20630_6"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "You don't have enough MMDs."
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "InqYesNo_7"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "Let me know if you change your mind."
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "AvailableLuminance_700000-1500000"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "You don't have enough Luminance."
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "OwnsItem-20630_7"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "You don't have enough MMDs."
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "InqYesNo_8"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "Let me know if you change your mind."
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "AvailableLuminance_800000-1500000"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "You don't have enough Luminance."
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "OwnsItem-20630_8"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "You don't have enough MMDs."
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "InqYesNo_9"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "Let me know if you change your mind."
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "AvailableLuminance_900000-1500000"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "You don't have enough Luminance."
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "OwnsItem-20630_9"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "You don't have enough MMDs."
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "InqYesNo_10"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "Let me know if you change your mind."
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "AvailableLuminance_1000000-1500000"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "You don't have enough Luminance."
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "OwnsItem-20630_10"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "You don't have enough MMDs."
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "InqYesNo_11"
+
+[[weenie.emote.action]]
+type = "Tell"
+delay = 1.0
+extent = 1.0
+message = "Let me know if you change your mind."
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "CheckUsedSkillReset1"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "UsedSkillReset@0-1"
+min = 0
+max = 1
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "CheckUsedSkillReset2"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "UsedSkillReset@2-2"
+min = 2
+max = 2
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "CheckUsedSkillReset3"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "UsedSkillReset@3-3"
+min = 3
+max = 3
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "CheckUsedSkillReset4"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "UsedSkillReset@4-4"
+min = 4
+max = 4
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "CheckUsedSkillReset1"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "UsedSkillReset@5-5"
+min = 5
+max = 5
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "CheckUsedSkillReset1"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "UsedSkillReset@6-6"
+min = 6
+max = 6
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "CheckUsedSkillReset7"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "UsedSkillReset@7-7"
+min = 7
+max = 7
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "CheckUsedSkillReset8"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "UsedSkillReset@8-8"
+min = 8
+max = 8
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "CheckUsedSkillReset1"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "UsedSkillReset@9-9"
+min = 9
+max = 9
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "CheckUsedSkillReset10"
+
+[[weenie.emote.action]]
+type = "InqYesNo"
+extent = 1.0
+message = "InqYesNo_11"
+test_string = "Would you like to reset your skills for 100 MMDs and 1,000,000 Luminance?"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "DoSkillReset"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+extent = 1.0
+message = "UsedSkillReset"
+
+[[weenie.emote.action]]
+type = "UntrainSkill"
+order = 1
+extent = 1.0
+stat = 1
+
+[[weenie.emote.action]]
+type = "UntrainSkill"
+order = 2
+extent = 1.0
+stat = 2
+
+[[weenie.emote.action]]
+type = "UntrainSkill"
+order = 3
+extent = 1.0
+stat = 3
+
+[[weenie.emote.action]]
+type = "UntrainSkill"
+order = 4
+extent = 1.0
+stat = 4
+
+[[weenie.emote.action]]
+type = "UntrainSkill"
+order = 5
+extent = 1.0
+stat = 5
+
+[[weenie.emote.action]]
+type = "UntrainSkill"
+order = 6
+extent = 1.0
+stat = 6
+
+[[weenie.emote.action]]
+type = "UntrainSkill"
+order = 7
+extent = 1.0
+stat = 7
+
+[[weenie.emote.action]]
+type = "UntrainSkill"
+order = 8
+extent = 1.0
+stat = 8
+
+[[weenie.emote.action]]
+type = "UntrainSkill"
+order = 9
+extent = 1.0
+stat = 9
+
+[[weenie.emote.action]]
+type = "UntrainSkill"
+order = 10
+extent = 1.0
+stat = 10
+
+[[weenie.emote.action]]
+type = "UntrainSkill"
+order = 11
+extent = 1.0
+stat = 11
+
+[[weenie.emote.action]]
+type = "UntrainSkill"
+order = 12
+extent = 1.0
+stat = 12
+
+[[weenie.emote.action]]
+type = "UntrainSkill"
+order = 13
+extent = 1.0
+stat = 13
+
+[[weenie.emote.action]]
+type = "UntrainSkill"
+order = 14
+extent = 1.0
+stat = 14
+
+[[weenie.emote.action]]
+type = "UntrainSkill"
+order = 15
+extent = 1.0
+stat = 15
+
+[[weenie.emote.action]]
+type = "UntrainSkill"
+order = 16
+extent = 1.0
+stat = 16
+
+[[weenie.emote.action]]
+type = "UntrainSkill"
+order = 17
+extent = 1.0
+stat = 17
+
+[[weenie.emote.action]]
+type = "UntrainSkill"
+order = 18
+extent = 1.0
+stat = 18
+
+[[weenie.emote.action]]
+type = "UntrainSkill"
+order = 19
+extent = 1.0
+stat = 19
+
+[[weenie.emote.action]]
+type = "UntrainSkill"
+order = 20
+extent = 1.0
+stat = 20
+
+[[weenie.emote.action]]
+type = "UntrainSkill"
+order = 21
+extent = 1.0
+stat = 21
+
+[[weenie.emote.action]]
+type = "UntrainSkill"
+order = 22
+extent = 1.0
+stat = 22
+
+[[weenie.emote.action]]
+type = "UntrainSkill"
+order = 23
+extent = 1.0
+stat = 23
+
+[[weenie.emote.action]]
+type = "UntrainSkill"
+order = 24
+extent = 1.0
+stat = 24
+
+[[weenie.emote.action]]
+type = "UntrainSkill"
+order = 25
+extent = 1.0
+stat = 25
+
+[[weenie.emote.action]]
+type = "UntrainSkill"
+order = 26
+extent = 1.0
+stat = 26
+
+[[weenie.emote.action]]
+type = "UntrainSkill"
+order = 27
+extent = 1.0
+stat = 27
+
+[[weenie.emote.action]]
+type = "UntrainSkill"
+order = 28
+extent = 1.0
+stat = 28
+
+[[weenie.emote.action]]
+type = "UntrainSkill"
+order = 29
+extent = 1.0
+stat = 29
+
+[[weenie.emote.action]]
+type = "UntrainSkill"
+order = 30
+extent = 1.0
+stat = 30
+
+[[weenie.emote.action]]
+type = "UntrainSkill"
+order = 31
+extent = 1.0
+stat = 31
+
+[[weenie.emote.action]]
+type = "UntrainSkill"
+order = 32
+extent = 1.0
+stat = 32
+
+[[weenie.emote.action]]
+type = "UntrainSkill"
+order = 33
+extent = 1.0
+stat = 33
+
+[[weenie.emote.action]]
+type = "UntrainSkill"
+order = 34
+extent = 1.0
+stat = 34
+
+[[weenie.emote.action]]
+type = "UntrainSkill"
+order = 35
+extent = 1.0
+stat = 35
+
+[[weenie.emote.action]]
+type = "UntrainSkill"
+order = 36
+extent = 1.0
+stat = 36
+
+[[weenie.emote.action]]
+type = "UntrainSkill"
+order = 37
+extent = 1.0
+stat = 37
+
+[[weenie.emote.action]]
+type = "UntrainSkill"
+order = 38
+extent = 1.0
+stat = 38
+
+[[weenie.emote.action]]
+type = "UntrainSkill"
+order = 39
+extent = 1.0
+stat = 39
+
+[[weenie.emote.action]]
+type = "UntrainSkill"
+order = 40
+extent = 1.0
+stat = 40
+
+[[weenie.emote.action]]
+type = "UntrainSkill"
+order = 41
+extent = 1.0
+stat = 41
+
+[[weenie.emote.action]]
+type = "UntrainSkill"
+order = 42
+extent = 1.0
+stat = 42
+
+[[weenie.emote.action]]
+type = "UntrainSkill"
+order = 43
+extent = 1.0
+stat = 43
+
+[[weenie.emote.action]]
+type = "UntrainSkill"
+order = 44
+extent = 1.0
+stat = 44
+
+[[weenie.emote.action]]
+type = "UntrainSkill"
+order = 45
+extent = 1.0
+stat = 45
+
+[[weenie.emote.action]]
+type = "UntrainSkill"
+order = 46
+extent = 1.0
+stat = 46
+
+[[weenie.emote.action]]
+type = "UntrainSkill"
+order = 47
+extent = 1.0
+stat = 47
+
+[[weenie.emote.action]]
+type = "UntrainSkill"
+order = 48
+extent = 1.0
+stat = 48
+
+[[weenie.emote.action]]
+type = "UntrainSkill"
+order = 49
+extent = 1.0
+stat = 49
+
+[[weenie.emote.action]]
+type = "UntrainSkill"
+order = 50
+extent = 1.0
+stat = 50
+
+[[weenie.emote.action]]
+type = "UntrainSkill"
+order = 51
+extent = 1.0
+stat = 51
+
+[[weenie.emote.action]]
+type = "UntrainSkill"
+order = 52
+extent = 1.0
+stat = 52
+
+[[weenie.emote.action]]
+type = "UntrainSkill"
+order = 53
+extent = 1.0
+stat = 53
+
+[[weenie.emote.action]]
+type = "UntrainSkill"
+order = 54
+extent = 1.0
+stat = 54
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 55
+delay = 1.0
+extent = 1.0
+message = "All of your skills have been reset."
