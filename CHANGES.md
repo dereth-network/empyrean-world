@@ -37,7 +37,9 @@
 - Cloak of Darkness on: Tou-Tou's older and newer creatures each keep to their own part of the land.
 - Recollections on: only creatures of the Direlands can call up a Dire Champion, as often as recorded on retail.
 - Shattered Lines on: the low central desert keeps its dolls, Ash Gromnies and Shadows.
+- Shattered Lines on: the southern Ursuin mountains have mostly Ursuins again.
 - Friend and Foe on: two Direlands swamps and the high Olthoi shore keep the creatures they had.
+- Friend and Foe on: Banished and Fallen creatures are far rarer in the open.
 - From the Darkest Depths on: Shadow Storms and the shadows with them roam the Direlands.
 - Evolution on: Ascendant Drudges hold their weapons, and 54 creature weapons do the damage they did on retail, 33 of them by estimate.
 - Infiltration: all six Burun Kings, and the Watchers who lead to them, are there from the start.
