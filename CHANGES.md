@@ -42,8 +42,10 @@
 - Shifting Gears on: five more portals to towns work or are destroyed as recorded on retail.
 - Reforging the Past on: the Baron's Key is in the Colier Mine's chest, not on the Undead Curator.
 - From Darkness, Light on: Copper Golems stand where the Iron Golems were in low level lands.
+- From Darkness, Light on: the creatures outside the Gurogs' caves stand where they did on retail.
 - Cloak of Darkness on: Tou-Tou's creatures stand where they did on retail, the older and newer ones each in their own part.
 - Lost City of Neftet on: Inner Neftet's creatures stand where they did on retail, many of them up on the plateau.
+- Curating Corruption on: archers stand on more of the towers outside the Gurogs' caves.
 - Recollections on: only creatures of the Direlands can call up a Dire Champion, as often as recorded on retail.
 - Shattered Lines on: the low central desert keeps its dolls, Ash Gromnies and Shadows.
 - Shattered Lines on: the southern Ursuin mountains have mostly Ursuins again.
