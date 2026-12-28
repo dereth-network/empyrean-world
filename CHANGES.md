@@ -19,11 +19,17 @@
 - End of retail: a second fellowship in Claude's Mind at the same time can now finish the quest.
 - End of retail: over 1,600 creatures have the level, health, attributes and armor recorded on retail.
 - End of retail: 22 missing creatures are back, such as the undead by Xik Minru's shrine and more Snow Tuskers.
+- End of retail: missing signs, such as Yanshi Outpost's and those to Sanamar, are back.
 - Throne of Destiny on: 120 creatures, such as Armoredillos and Olthoi Rippers, attack with the damage types recorded on retail.
 - Throne of Destiny on: 396 creatures, such as Viamontians and Drudges, hold the weapons recorded on retail, most from late 2012.
 - Throne of Destiny on: 170 creatures, such as Olthoi Rippers and Crystalline Wisps, have the size or shape recorded on retail.
+- Throne of Destiny on: the portal to the Plains of Ruin stands where it did on retail, just outside Silyun.
 - Under Cover of Night on: 19 creatures, such as bloodstones and the four Essences, no longer glow.
+- Under Cover of Night on: two chests of Field Supplies are back.
 - Ancient Enemies on: 14 creatures, such as Spectral Dreads and Corroding Pillars, no longer block your way.
+- From Darkness, Light on: two dungeon doors and a chest are as hard to pick as on retail.
+- Shifting Gears on: five more portals to towns work or are destroyed as recorded on retail.
+- Reforging the Past on: the Baron's Key is in the Colier Mine's chest, not on the Undead Curator.
 - From Darkness, Light on: Copper Golems stand where the Iron Golems were in low level lands.
 - Cloak of Darkness on: Tou-Tou's older and newer creatures each keep to their own part of the land.
 - Recollections on: only creatures of the Direlands can call up a Dire Champion, as often as recorded on retail.
@@ -33,6 +39,8 @@
 - Evolution on: Ascendant Drudges hold their weapons, and 54 creature weapons do the damage they did on retail, 33 of them by estimate.
 - Infiltration: all six Burun Kings, and the Watchers who lead to them, are there from the start.
 - Infiltration: the Renegades' strongholds, camps and generals are back.
+- Atonement on: the lightning and frost elementals' camps are back.
+- Castling on: Shoushi and Yaraq have their journeyman and full scriveners.
 - Launch: creatures stand in the right rooms in nine dungeons, and four empty places have theirs.
 - Launch: `@telepoi` finds the towns by name.
 
