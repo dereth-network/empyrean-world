@@ -6,7 +6,7 @@
 - End of retail: shadow armor altered with an elemental stone has 20 more armor.
 - End of retail: twelve creatures have their last levels and experience, and three armor pieces cover less.
 - End of retail: crowns from loot vary in weight and protections, and drop at every tier.
-- End of retail: 169 older weapons use the weapon skills retail had them on.
+- End of retail: 186 weapons use the skills, kinds and requirements retail had at the end.
 - End of retail: the ley line at Mucor dispels your good spells if you come back too soon.
 - End of retail: a society's Contract for Supply Saboteur is for its own fort.
 - End of retail: Selaina and Halvor make you wait before they give again.
