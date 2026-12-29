@@ -1,0 +1,105 @@
+[[weenie]]
+class = 1005011
+class_name = "dereth1005011-royalweddingcake"
+type = "Creature"
+prov = { from = "authored", by = "Dereth Network", confidence = "low", note = "dated: words, slices and messages by its page and the wedding's (https://wiki.dereth.network/wiki/Royal_Wedding_Cake, https://wiki.dereth.network/wiki/Wedding_of_Borelean_and_Hoshino); the model is the wedding cake's, on its stand as in its picture" }
+
+[weenie.int]
+ItemType = 16
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+PhysicsState = 6292504
+PlayerKillerStatus = 16
+
+[weenie.bool]
+Stuck = true
+Attackable = false
+AiImmobile = true
+DontTurnOrMoveWhenGiving = true
+NpcLooksLikeObject = true
+
+[weenie.float]
+UseRadius = 3.0
+
+[weenie.string]
+Name = "Royal Wedding Cake"
+Use = "Use this item to get a slice of cake."
+LongDesc = "The perfect feast to celebrate the joys of marriage."
+
+[weenie.did]
+Setup = 0x02000C71
+Icon = 0x060024C7
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "RoyalWeddingCakeSpecialSlices"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "RoyalWeddingCakeSpecialSlices"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "The knife is pulled to a certain section of the cake, these pieces must be special."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 42707
+stack_size = 5
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 2
+extent = 1.0
+message = "RoyalWeddingCakeSpecialSlices"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "RoyalWeddingCakeSpecialSlices"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "RoyalWeddingCakeSlice"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "RoyalWeddingCakeSlice"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You cut a slice of cake. Amazingly right before your eyes the cake becomes whole once again."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 14911
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 2
+extent = 1.0
+message = "RoyalWeddingCakeSlice"

@@ -1,0 +1,135 @@
+[[weenie]]
+class = 1005013
+class_name = "dereth1005013-boreleanstrathelar-wed"
+type = "Creature"
+prov = { from = "authored", by = "Dereth Network", confidence = "low", note = "dated: title, level and numbers by his page (https://wiki.dereth.network/wiki/Prince_Borelean_Strathelar_(Wed)), his name and words as he spoke at the wedding (https://wiki.dereth.network/wiki/Wedding_of_Borelean_and_Hoshino), the reward by the games' page (https://wiki.dereth.network/wiki/Reception_Games); inferred: the clothes, from his picture; the face is the one recorded on his apparition, with the nearest hair color of the time" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 31
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+Level = 212
+PhysicsState = 6292504
+RadarBlipColor = 8
+Gender = 1
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+HeritageGroup = 1
+
+[weenie.bool]
+Stuck = true
+Attackable = false
+AiImmobile = true
+
+[weenie.float]
+UseRadius = 3.0
+
+[weenie.string]
+Name = "Borelean Strathelar"
+Template = "Prince of New Aluvia"
+
+[weenie.did]
+Setup = 0x02000001
+MotionTable = 0x09000001
+SoundTable = 0x20000001
+PaletteBase = 0x0400007E
+Icon = 0x06001036
+EyesTexture = 0x05001130
+NoseTexture = 0x05001173
+MouthTexture = 0x050011D1
+HairPalette = 0x040002DB
+EyesPalette = 0x040004B0
+SkinPalette = 0x040002B7
+
+[weenie.attribute]
+Strength = { init_level = 290 }
+Endurance = { init_level = 200 }
+Quickness = { init_level = 290 }
+Coordination = { init_level = 290 }
+Focus = { init_level = 240 }
+Self = { init_level = 200 }
+
+[weenie.vital]
+MaxHealth = { init_level = 196, current_level = 296 }
+MaxStamina = { init_level = 196, current_level = 396 }
+MaxMana = { init_level = 196, current_level = 396 }
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 1005014
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 2587
+palette = 14
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 32839
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 30332
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 1
+extent = 1.0
+message = "WeddingCoupleReward@Borelean"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "WeddingCoupleReward@Borelean"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Thank you for coming, and thank you for your gift."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "I have something for you as well.  I think you'll find it useful."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "Borelean Strathelar touches your hand, and you feel a surge of power."
+
+[[weenie.emote.action]]
+type = "AwardLevelProportionalXP"
+order = 3
+extent = 1.0
+percent = 0.02
+max_64 = 67809028
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 4
+extent = 1.0
+message = "WeddingCoupleReward"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "WeddingCoupleReward@Borelean"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Thank you again for your gift."

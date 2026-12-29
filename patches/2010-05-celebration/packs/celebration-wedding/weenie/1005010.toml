@@ -1,0 +1,67 @@
+[[weenie]]
+class = 1005010
+class_name = "dereth1005010-weddinggiftbox"
+type = "Creature"
+prov = { from = "authored", by = "Dereth Network", confidence = "low", note = "dated: words and messages by its page (https://wiki.dereth.network/wiki/Wedding_Gift_Box); the model and icon are the gift box's of its picture" }
+
+[weenie.int]
+ItemType = 16
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+PhysicsState = 6292504
+PlayerKillerStatus = 16
+
+[weenie.bool]
+Stuck = true
+Attackable = false
+AiImmobile = true
+DontTurnOrMoveWhenGiving = true
+NpcLooksLikeObject = true
+
+[weenie.float]
+UseRadius = 3.0
+
+[weenie.string]
+Name = "Wedding Gift Box"
+Use = "Use this box to leave a small gift for the wedded couple."
+LongDesc = "A box containing gifts for the newly weds."
+
+[weenie.did]
+Setup = 0x02000E74
+Icon = 0x06002975
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "WeddingGiftGiven"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "WeddingGiftGiven"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You add a small gift to the box of presents given to the newlyweds."
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 1
+extent = 1.0
+message = "WeddingGiftGiven"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "WeddingGiftGiven"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You start to add a small gift for the newlyweds, and then remember you've already given them one."
