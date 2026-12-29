@@ -68,6 +68,7 @@ Your own Asheron's Call data files for the era. None of them are in this reposit
 | `FEATURES.toml` | The era systems (trade, housing, tinkering, Aetheria, ...): the patch each arrived or left in, and the evidence |
 | `PROGRESS.md` | What is filled in, what is planned and what is still open |
 | `FORMAT.md` | The layer format, its rows, and what the checks find |
+| `EVENTS.md` | The live events an operator can start, by month |
 | `CHANGES.md` | What each release brings |
 | `release.toml` | The builder every release is made with |
 | `.github/workflows/` | The release and pull-request workflows, and their checks |
@@ -93,6 +94,9 @@ it needs, what it makes and how to join.
 The months between the three worlds above hold what retail's files, the recordings, ACE's worlds and the patch pages give.
 Some of what each patch changed is still missing or estimated, and is filled in by hand from here on. Each patch's
 `NOTES.md` says what.
+
+Retail's live events, such as the Soul Crystals of September 2000, are in their months and off. [EVENTS.md](EVENTS.md) says how to
+start them.
 
 ## Changing the world and releases
 

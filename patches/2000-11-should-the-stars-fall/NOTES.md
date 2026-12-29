@@ -29,8 +29,25 @@ The Moarsmen Spawning Grounds' building at 69.5S, 96.5E is a small hut above gro
 portal: the server refuses one at most spots in them. So the portal stands right before the mouth of the hut, until
 July 2004 brings the later building with its own.
 
-## Run live, and not here
+## Run live: the Shard of the Herald
 
-[The Shard of the Herald](https://wiki.dereth.network/wiki/2000/11_-_Shard_of_the_Herald) was run live. Its page has the shard in
-the catacombs of Ithaenc Cathedral and Anadil's undead around the cathedral, but gives no spots. Their classes are here
-for whoever finds some.
+[The last Soul Crystal](https://wiki.dereth.network/wiki/2000/11_-_Shard_of_the_Herald) was broken on most servers within days. It is here behind the event `shardoftheherald`, which is
+off ([EVENTS.md](../../EVENTS.md)). While it runs:
+
+- **The key's three pieces:** the Chalicmere Legion Commander in the [Camp of the Latzimestal](https://wiki.dereth.network/wiki/Camp_of_the_Latzimestal), Lady Aerfalle among
+  the praying Undead at 83.2S 91.0E, and the Shadow Governess on the peak of [Savao Island](https://wiki.dereth.network/wiki/Savao_Island), with her five Children. Anadil and
+  Asmolum are in the camp too, and Shadows in disguise at the [Undead's tower](https://wiki.dereth.network/wiki/72.8S,_97.6E_-_Undead_Skytower).
+- **The ways:** the camp's portal to the tower, and a portal to Savao for levels 1 to 25 at 61.7N 48.6E. On retail
+  Shadow Children opened the way to Savao as they died; a player saw a standing portal there in April 2001.
+- **The Shard** in the lowest room of the catacombs. The whole key opens [Kelderam's Tomb](https://wiki.dereth.network/wiki/Kelderam's_Tomb), whose gem opens a portal there for player
+  killers. The open portal to the catacombs only came once the Shard was broken, so it is away while the event runs.
+  The event `ithaenccatacombs` holds it. It is on, and needs no hand.
+
+The places are the pages'. The exact spots are ours, and so are the Shard's room and the hour after which those with a
+piece of the key come back. The praying Undead are on the spots they have in March 2001.
+
+Savao Island is in this month's files for it: its page has it come with this patch, and the first capture that has it is
+December's.
+
+Not here: the long defense on Thistledown, and Bael'Zharon in the catacombs afterward, with the treasury his guards had
+the key to. December 2000 takes the event away.

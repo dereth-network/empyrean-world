@@ -39,10 +39,23 @@ of its own.
 
 ## What has no spot
 
-- The three Soul Crystals stood in the chambers of [their live events](https://wiki.dereth.network/wiki/Soul_Crystals), and were broken for good then.
 - The [Shadow Cysts](https://wiki.dereth.network/wiki/Shadow_Cyst_(Level_50)) have no place before the Caliginous Bethel.
 
 ## Ketnan
 
 [He](https://wiki.dereth.network/wiki/Ketnan) stands in the ruins of Arwic at 33.4N, 56.4E, where this patch's page has him, until he opens the Tusker Emporium in
 November 2002. A page gives a tenth of a degree, which is 24 meters, so he may have stood a few steps away.
+
+## Run live: the Soul Crystals
+
+The three [Soul Crystals](https://wiki.dereth.network/wiki/Soul_Crystals) were broken between September 21 and 26, 2000. Each is here behind an event that is off:
+`fenmalainsoulcrystal`, `caulnalainsoulcrystal` and `shendolainsoulcrystal` ([EVENTS.md](../../EVENTS.md)).
+
+While one stands, the weaker crystal of its vestibule is away. It is back by itself once the event ends: with the Soul
+Crystal's death, with `@event stop`, or with a restart. It never comes sooner than five minutes after it left, the wait of
+Turbine's own spawner. The events `fenmalaincrystal`, `caulnalaincrystal` and `shendolaincrystal` hold the
+weaker ones. They are on, and need no hand.
+
+Each Soul Crystal drops three gems, as the [wiki](https://wiki.dereth.network/wiki/Fenmalain_Soul_Gem) has it; the rows had one.
+
+The spots are the weaker crystals' own, since those replaced them. October 2000 takes the events away.

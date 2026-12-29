@@ -25,3 +25,10 @@ have been removed, and that the Tumeroks have retreated to the desert and the Di
 - The Serpent, Shreth and Reedshark clans have no camps until April 2003, so their pieces for the
   [Tumerok Banners Quest](https://wiki.dereth.network/wiki/Tumerok_Banners_Quest) can't be had until then.
 - The camps by the towers, their dungeons' creatures and their events are gone.
+
+## Run live: Dranith Menacet
+
+[Dranith Menacet](https://wiki.dereth.network/wiki/2001/11_-_Dranith_Menacet) was killed once in each world. He is here behind the event `dranithmenacet`, which is off ([EVENTS.md](../../EVENTS.md)). His
+death ends it. The envoy in the [Hollow Lair near Lytelthorpe](https://wiki.dereth.network/wiki/Hollow_Lair_near_Lytelthorpe) has him "at the end of these tunnels". That is taken as the lowest
+hall, where the note lies that a player saw on the ground at his death
+(http://www.thejackcat.com/AC/Culture/Dereth/Storm2.htm).
