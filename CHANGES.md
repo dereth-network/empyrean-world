@@ -66,6 +66,7 @@
 - Throne of Destiny on: 19 creatures of the Platinum Legion Keep stand in their rooms again.
 - Gaining Ground on: each spot in the Killer Phyntos hive has one of three kinds by chance, not several at once.
 - From September 2013: the falling stones in Presk's Bunker hit sooner.
+- Who Watches the Virindi on: the Minor Shivering Stone lies in its igloo again, and golems or Frosts stand round it.
 - From the Darkest Depths on: Shadow Storms and the shadows with them roam the Direlands.
 - Evolution on: Ascendant Drudges hold their weapons, and 54 creature weapons do the damage they did on retail, 33 of them by estimate.
 - Infiltration: all six Burun Kings, and the Watchers who lead to them, are there from the start.
