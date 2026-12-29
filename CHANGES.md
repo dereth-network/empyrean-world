@@ -93,6 +93,8 @@
 - Lay of the Land and Shedding Skin: tulips grow for the wedding, and the Florist takes them.
 - Celebration: the newlyweds, their gift boxes and the royal wedding cake are at the wedding.
 - Reign of Terror: Nuhmudira is in Zaikhal and rewards those who bring what she asks for.
+- The Nexus Core Gem and the Shroud of Levistras drop once per server; Soul Crystal and Aerbax Mask Shards come once per character.
+- September 2004: the first of Morgluuk's heads brought to each capital counts as the first.
 
 ## 0.2.0 (2026-12-24)
 
