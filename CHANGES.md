@@ -89,6 +89,7 @@
 - Shifting Tactics on: the Tactical Arena's tower defense game can be played.
 - Quiet Before the Storm on: the Forgotten Tunnels of Nyr'leha can be played, with all three society shields.
 - Launch: 273 camps, vendors, lifestones and other things wait for the month retail added them.
+- Launch: 12 lifestones that were only in the beta are gone.
 - Emotions Unbound on: Kagami and Bayani give their kill tasks to Masters and Lords of a society.
 - Lay of the Land and Shedding Skin: tulips grow for the wedding, and the Florist takes them.
 - Celebration: the newlyweds, their gift boxes and the royal wedding cake are at the wedding.
