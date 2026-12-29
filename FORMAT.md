@@ -361,6 +361,10 @@ empyrean-import world build --world world.toml [--layer <id>] --out world.pack [
     takes each named block's terrain, header and rooms together. Use distinct
     16-bit block numbers and a capture of the same file era. Missing rooms
     fail the build. The step removes any surplus rooms in these blocks.
+  - A cell step `{ swaps = [[0x01002866, 0x01001777]], blocks = [0x905C] }` has the named blocks show
+    the second model, room surface or room shape of each pair where the month so far has the first:
+    a state no capture of those blocks holds, but one of another block shows. Every block must have
+    something a pair names, and every pair something in the blocks.
   - A modern portal step `{ add_spells = [5175], from = "<capture>" }` adds just the
     named spells to the current spell table. List each missing id once. Each spell must
     exist in the source and any icon it uses must already be available. Existing spells
