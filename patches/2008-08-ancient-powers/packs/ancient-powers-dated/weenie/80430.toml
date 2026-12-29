@@ -3,7 +3,7 @@ class = 80430
 class_name = "ace80430-lormishlittlefinger"
 type = "Creature"
 last_modified = "2025-06-22 19:05:31"
-prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/Ancient_Powers)" }
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/Ancient_Powers); until August 2013 he sells the gem Ilnorra Denasta sells, for 100 notes (https://wiki.dereth.network/wiki/Black_Market_Advancement_Gem)" }
 
 [weenie.int]
 ItemType = 16
@@ -120,6 +120,21 @@ palette = 9
 [[weenie.emote]]
 category = "Refuse"
 probability = 1.0
+weenie_class_id = 71770
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Oh, our transaction is over. The Master of this hold does all the training. Bring the gem to him and he'll teach you."
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
 weenie_class_id = 20630
 
 [[weenie.emote.action]]
@@ -181,7 +196,7 @@ quest = "OwnsItem-20630_9"
 type = "InqYesNo"
 extent = 1.0
 message = "InqYesNo_11"
-test_string = "Do you wish to exchange 100 MMD notes for a 500 million experience gem?"
+test_string = "Do you wish to exchange 100 MMD notes for a 200 million experience gem?"
 
 [[weenie.emote]]
 category = "TestSuccess"
@@ -198,6 +213,44 @@ stack_size = 100
 palette = 0
 shade = 0.0
 try_to_bond = false
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "OwnsItem-20630_10"
+
+[[weenie.emote.action]]
+type = "TakeItems"
+extent = 1.0
+destination_type = 0
+weenie_class_id = 20630
+stack_size = 100
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Righto, that'll serve you. Just bring it to the Master of the Black Market and he'll train you right. Littlefinger's honor."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 2
+extent = 1.0
+destination_type = 0
+weenie_class_id = 71770
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 3
+extent = 1.0
+message = "FreebooterAdvancementWait"
 
 [[weenie.emote]]
 category = "TestFailure"

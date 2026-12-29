@@ -3,7 +3,7 @@ class = 35477
 class_name = "ace35477-oswentthepale"
 type = "Creature"
 last_modified = "2022-08-22 03:09:27"
-prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/Strange_Sightings); 10% of the level on a repeat until January 2011 (https://wiki.dereth.network/wiki/Bur_Recall_Quest)" }
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: named on the patch's page (https://wiki.dereth.network/wiki/Strange_Sightings); 10% of the level on a repeat until January 2011 (https://wiki.dereth.network/wiki/Bur_Recall_Quest); dated: without the next mission, which he has from November 2007 (https://wiki.dereth.network/wiki/Oswent_the_Pale)" }
 
 [weenie.int]
 ItemType = 16
@@ -168,16 +168,6 @@ message = "Be sure that you have him alone before you attack. We wouldn't want t
 [[weenie.emote]]
 category = "QuestSuccess"
 probability = 1.0
-quest = "BurRecall_Repeat"
-
-[[weenie.emote.action]]
-type = "Goto"
-extent = 1.0
-message = "ProdigalLugian"
-
-[[weenie.emote]]
-category = "QuestSuccess"
-probability = 1.0
 quest = "BurRecall_Start"
 
 [[weenie.emote.action]]
@@ -238,12 +228,6 @@ type = "EraseQuest"
 order = 3
 extent = 1.0
 message = "BurRecall_Start"
-
-[[weenie.emote.action]]
-type = "Goto"
-order = 4
-extent = 1.0
-message = "Question"
 
 [[weenie.emote]]
 category = "QuestFailure"
@@ -366,12 +350,6 @@ order = 6
 extent = 1.0
 message = "BurRecall_Wait"
 
-[[weenie.emote.action]]
-type = "Goto"
-order = 7
-extent = 1.0
-message = "Question"
-
 [[weenie.emote]]
 category = "TestSuccess"
 probability = 1.0
@@ -428,16 +406,6 @@ extent = 1.0
 message = "MessageShardTurnin"
 
 [[weenie.emote]]
-category = "TestSuccess"
-probability = 1.0
-quest = "InqYesNo_2"
-
-[[weenie.emote.action]]
-type = "Goto"
-extent = 1.0
-message = "ProdigalLugian"
-
-[[weenie.emote]]
 category = "TestFailure"
 probability = 1.0
 quest = "InqYesNo"
@@ -468,16 +436,6 @@ extent = 1.0
 message = "I'm sorry, I don't think you're strong enough to help me."
 
 [[weenie.emote]]
-category = "TestFailure"
-probability = 1.0
-quest = "InqYesNo_2"
-
-[[weenie.emote.action]]
-type = "Tell"
-extent = 1.0
-message = "Very well."
-
-[[weenie.emote]]
 category = "GotoSet"
 probability = 1.0
 quest = "MessageShardTurnin"
@@ -486,21 +444,3 @@ quest = "MessageShardTurnin"
 type = "InqQuest"
 extent = 1.0
 message = "BurRecall_Repeat@2"
-
-[[weenie.emote]]
-category = "GotoSet"
-probability = 1.0
-quest = "Question"
-
-[[weenie.emote.action]]
-type = "Tell"
-delay = 1.0
-extent = 1.0
-message = "I may have another mission for you, should you choose to accept it."
-
-[[weenie.emote.action]]
-type = "InqYesNo"
-order = 1
-extent = 1.0
-message = "InqYesNo_2"
-test_string = "Would you like to accept the mission?"

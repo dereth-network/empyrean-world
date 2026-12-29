@@ -99,6 +99,8 @@
 - September 2004: the first of Morgluuk's heads counts as the first and opens the Temple of Kivik Lir.
 - The First Strike: the twelve outposts of six towns are on fire; from Flesh and Blood on they are charred ruins.
 - The Calm: three lugians build the towns' crafting forges once somebody brings them a Forge Essence.
+- Several NPCs, such as the Arcanum Researcher and Fianhe, no longer fall silent or take an item for nothing.
+- August 2008 to July 2013: Lormish Littlefinger sells Ilnorra's experience gem.
 
 ## 0.2.0 (2026-12-24)
 
