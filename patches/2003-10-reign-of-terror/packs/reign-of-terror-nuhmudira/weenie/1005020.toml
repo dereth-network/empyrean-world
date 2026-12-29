@@ -2,7 +2,7 @@
 class = 1005020
 class_name = "dereth1005020-nuhmudiraritus"
 type = "Creature"
-prov = { from = "source", source = "ACE-World-16PY", revision = "v0.8.8", note = "dated: Nuhmudira in Zaikhal in October 2003, her words and gifts by the event's page (https://wiki.dereth.network/wiki/2003/10_-_Ancient_Olthoi_Queen); inferred: her numbers and robe are those she has in November 2004; that one offered twice is handed back" }
+prov = { from = "source", source = "ACE-World-16PY", revision = "v0.8.8", note = "dated: Nuhmudira in Zaikhal in October 2003, her words and gifts by the event's page (https://wiki.dereth.network/wiki/2003/10_-_Ancient_Olthoi_Queen); inferred: her numbers and robe are those she has in November 2004; that a thing she has already had is handed back, and that she then asks for the next" }
 
 [weenie.int]
 ItemType = 16
@@ -359,30 +359,24 @@ type = "TurnToTarget"
 extent = 1.0
 
 [[weenie.emote.action]]
-type = "InqQuest"
+type = "UpdateQuest"
 order = 1
 extent = 1.0
 message = "NuhmudiraEnergyCrystal"
 
 [[weenie.emote]]
-category = "QuestFailure"
+category = "QuestSuccess"
 probability = 1.0
 quest = "NuhmudiraEnergyCrystal"
 
 [[weenie.emote.action]]
-type = "StampQuest"
-extent = 1.0
-message = "NuhmudiraEnergyCrystal"
-
-[[weenie.emote.action]]
 type = "DirectBroadcast"
-order = 1
 extent = 1.0
 message = "Nuhmudira's voice echoes on the wind. \"You have done very well, %tn. For your sacrifice I gift this to you. It is a small token of my appreciation.\""
 
 [[weenie.emote.action]]
 type = "Give"
-order = 2
+order = 1
 extent = 1.0
 destination_type = 0
 weenie_class_id = 25374
@@ -393,62 +387,62 @@ try_to_bond = false
 
 [[weenie.emote.action]]
 type = "Tell"
-order = 3
+order = 2
 delay = 2.0
 extent = 1.0
 message = "We have come closer to seeing the reign of this creature ended. Now, however, I must ask you to collect something of immense wickedness. When we freed ourselves from the Olthoi, we were given a time of respite; then came the Hopeslayer."
 
 [[weenie.emote.action]]
 type = "Tell"
-order = 4
+order = 3
 delay = 2.0
 extent = 1.0
 message = "With his arrival the end of a world not our own became imminent. Yet we rose, despite our initial ignorance, to a victorious ending. One that we were able to celebrate and look back upon now with fond memories. We claimed this world when we spilled the Hopeslayer's blood."
 
 [[weenie.emote.action]]
 type = "Tell"
-order = 5
+order = 4
 delay = 2.0
 extent = 1.0
 message = "We need a fragment of that darkness; it is a powerful focus. Without it, I fear I may lose my concentration during the ritus, and fail us all."
 
 [[weenie.emote.action]]
 type = "Tell"
-order = 6
+order = 5
 delay = 2.0
 extent = 1.0
 message = "Aerbax holds this item now. In stasis, this object is protected by powerful wards. Perhaps within the confines of a dais."
 
 [[weenie.emote.action]]
 type = "Tell"
-order = 7
+order = 6
 delay = 2.0
 extent = 1.0
 message = "That is all I was able to decipher through my distant vision. I am sure that it has some bearing on what you will find there. Regardless of what you face, you must succeed and return this object to me. Without it, all is lost."
 
 [[weenie.emote.action]]
 type = "Tell"
-order = 8
+order = 7
 delay = 2.0
 extent = 1.0
 message = "He keeps it safe on his island. It is unlikely that he will know that we are making a move against this relic. Once he is aware that we have acquired such an antiquated and powerful artifact he will undoubtedly become enraged; then we shall need to face down the threat that he will pose."
 
 [[weenie.emote.action]]
 type = "Tell"
-order = 9
+order = 8
 delay = 2.0
 extent = 1.0
 message = "Yet, if we do not crush the olthoi here and now, there may not be a future for us to face Aerbax down. So this must be done. You can find his laboratory somewhere near these locations: 98 south and 98 west."
 
 [[weenie.emote.action]]
 type = "Tell"
-order = 10
+order = 9
 delay = 2.0
 extent = 1.0
 message = "Hurry, I need one of these objects as quickly as you can acquire them."
 
 [[weenie.emote]]
-category = "QuestSuccess"
+category = "QuestFailure"
 probability = 1.0
 quest = "NuhmudiraEnergyCrystal"
 
@@ -462,6 +456,13 @@ palette = 0
 shade = 0.0
 try_to_bond = false
 
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 1
+delay = 2.0
+extent = 1.0
+message = "NuhmudiraEnergyCrystal@Ask"
+
 [[weenie.emote]]
 category = "Give"
 probability = 1.0
@@ -472,30 +473,24 @@ type = "TurnToTarget"
 extent = 1.0
 
 [[weenie.emote.action]]
-type = "InqQuest"
+type = "UpdateQuest"
 order = 1
 extent = 1.0
 message = "NuhmudiraDarkEssence"
 
 [[weenie.emote]]
-category = "QuestFailure"
+category = "QuestSuccess"
 probability = 1.0
 quest = "NuhmudiraDarkEssence"
 
 [[weenie.emote.action]]
-type = "StampQuest"
-extent = 1.0
-message = "NuhmudiraDarkEssence"
-
-[[weenie.emote.action]]
 type = "DirectBroadcast"
-order = 1
 extent = 1.0
 message = "Nuhmudira smiles. \"Yes, this is the object that I needed, %tn. You have performed extraordinarily. Take this with my thanks.\""
 
 [[weenie.emote.action]]
 type = "Give"
-order = 2
+order = 1
 extent = 1.0
 destination_type = 0
 weenie_class_id = 25372
@@ -506,90 +501,90 @@ try_to_bond = false
 
 [[weenie.emote.action]]
 type = "Tell"
-order = 3
+order = 2
 delay = 2.0
 extent = 1.0
 message = "And now my child, we come to the most deadly of the tasks that I must ask of the Children of Ispar."
 
 [[weenie.emote.action]]
 type = "Tell"
-order = 4
+order = 3
 delay = 2.0
 extent = 1.0
 message = "In the farthest reaches of the western shore of Dereth, lying once beneath the waves, only now becoming present, is a temple. Ancient and timeless, a place of unknown fortune and foul intents has lain forgotten for millennia."
 
 [[weenie.emote.action]]
 type = "Tell"
-order = 5
+order = 4
 delay = 2.0
 extent = 1.0
 message = "I need you to venture within the halls of this dark temple to collect a book for me. A book that is the compliment and conclusion to the ritus that I must undertake."
 
 [[weenie.emote.action]]
 type = "Tell"
-order = 6
+order = 5
 delay = 2.0
 extent = 1.0
 message = "Now, I feel as though you must know what my intention is. The Olthoi Queen is an intelligent beast, capable of communicating with all that it views as its children. She is protective, matronly, and she has a weakness; the desire to protect and defend her young."
 
 [[weenie.emote.action]]
 type = "Tell"
-order = 7
+order = 6
 delay = 2.0
 extent = 1.0
 message = "The horde that has arrived beneath Dereth has come prepared to assail the island for as long as it may take to conquer, or destroy us. They have brought food stores, from wherever they last made their lairs. They have enough to support their horde for tens of years, perhaps hundreds."
 
 [[weenie.emote.action]]
 type = "Tell"
-order = 8
+order = 7
 delay = 2.0
 extent = 1.0
 message = "But we have been given a gift, for good or ill, by the undead that walk this world. A gift, a poison, that weakens and deadens the olthoi."
 
 [[weenie.emote.action]]
 type = "Tell"
-order = 9
+order = 8
 delay = 2.0
 extent = 1.0
 message = "With this, we can obliterate their race from Dereth once and for all; with fortune, perhaps from the world. My ritus will enable us to bring this about, my child."
 
 [[weenie.emote.action]]
 type = "Tell"
-order = 10
+order = 9
 delay = 2.0
 extent = 1.0
 message = "I will join my very essence with the Olthoi Queen and share the visions within her mind. I will know when these food stores are undefended, and then I will send those with poison to contaminate these food holds."
 
 [[weenie.emote.action]]
 type = "Tell"
-order = 11
+order = 10
 delay = 2.0
 extent = 1.0
 message = "We will poison their food and kill them all. The Queen will be vulnerable through this ritus. While she is weakened we must make a unified strike against her."
 
 [[weenie.emote.action]]
 type = "Tell"
-order = 12
+order = 11
 delay = 2.0
 extent = 1.0
 message = "I am certain that she will then bring her full forces to bear against us. We will not fail."
 
 [[weenie.emote.action]]
 type = "Tell"
-order = 13
+order = 12
 delay = 2.0
 extent = 1.0
 message = "Now, you must collect this book for me else I cannot complete this ritus. Without it the magic will be incomplete, and there will be no chance to accomplish our tasks."
 
 [[weenie.emote.action]]
 type = "Tell"
-order = 14
+order = 13
 delay = 2.0
 extent = 1.0
 message = "Go quickly. The temple is located at 33 south and 88 west. Return the book to me, our future relies upon your haste."
 
 [[weenie.emote]]
-category = "QuestSuccess"
+category = "QuestFailure"
 probability = 1.0
 quest = "NuhmudiraDarkEssence"
 
@@ -602,6 +597,13 @@ stack_size = 1
 palette = 0
 shade = 0.0
 try_to_bond = false
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 1
+delay = 2.0
+extent = 1.0
+message = "NuhmudiraDarkEssence@Ask"
 
 [[weenie.emote]]
 category = "Give"
@@ -613,30 +615,24 @@ type = "TurnToTarget"
 extent = 1.0
 
 [[weenie.emote.action]]
-type = "InqQuest"
+type = "UpdateQuest"
 order = 1
 extent = 1.0
 message = "NuhmudiraLivingTome"
 
 [[weenie.emote]]
-category = "QuestFailure"
+category = "QuestSuccess"
 probability = 1.0
 quest = "NuhmudiraLivingTome"
 
 [[weenie.emote.action]]
-type = "StampQuest"
-extent = 1.0
-message = "NuhmudiraLivingTome"
-
-[[weenie.emote.action]]
 type = "DirectBroadcast"
-order = 1
 extent = 1.0
 message = "Nuhmudira's voice carries on the wind. \"Excellent...This book is the companion to my first. I will need to translate this correctly before I can lead our assault against the Olthoi Queen. Allow me to present you with this, %tn.\""
 
 [[weenie.emote.action]]
 type = "Give"
-order = 2
+order = 1
 extent = 1.0
 destination_type = 0
 weenie_class_id = 25406
@@ -647,20 +643,20 @@ try_to_bond = false
 
 [[weenie.emote.action]]
 type = "DirectBroadcast"
-order = 3
+order = 2
 delay = 2.0
 extent = 1.0
 message = "\"It's a book I hope will one day bring cheer to the hearts of the children of this world.\""
 
 [[weenie.emote.action]]
 type = "DirectBroadcast"
-order = 4
+order = 3
 delay = 2.0
 extent = 1.0
 message = "Nuhmudira's voice echoes across the land. \"Children of Ispar, I must translate the contents of this book and prepare myself for the ritus. You have performed beyond my expectation and I swear that we shall soon rid our world of these creatures. I will call you to me within two days. Then, I shall enact the ritus and we shall strike the final blow against the Olthoi horde!\""
 
 [[weenie.emote]]
-category = "QuestSuccess"
+category = "QuestFailure"
 probability = 1.0
 quest = "NuhmudiraLivingTome"
 
