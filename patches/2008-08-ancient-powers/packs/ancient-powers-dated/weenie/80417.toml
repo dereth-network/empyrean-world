@@ -3,7 +3,7 @@ class = 80417
 class_name = "ace80417-radiantbloodbannerofthetower"
 type = "Creature"
 last_modified = "2021-11-01 00:00:00"
-prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: Land Control and Freebooter Isle came with this patch (https://wiki.dereth.network/wiki/Ancient_Powers)" }
+prov = { from = "source", source = "ACE-World-16PY-Patches", revision = "v0.9.296", note = "dated: Land Control and Freebooter Isle came with this patch (https://wiki.dereth.network/wiki/Ancient_Powers); authored by Dereth Network: taking the keep clears the count of the last hold" }
 
 [weenie.int]
 ItemType = 16
@@ -382,67 +382,74 @@ probability = 1.0
 quest = "KeepFreebooterRadblo"
 
 [[weenie.emote.action]]
+type = "SetMyQuestCompletions"
+extent = 1.0
+message = "KeepNorthwatchHold"
+amount = 0
+
+[[weenie.emote.action]]
 type = "StartEvent"
+order = 1
 extent = 1.0
 message = "KeepNorthwatchRadblo"
 
 [[weenie.emote.action]]
 type = "StopEvent"
-order = 1
+order = 2
 extent = 1.0
 message = "KeepNorthwatchCourtyardBlight"
 
 [[weenie.emote.action]]
 type = "StopEvent"
-order = 2
+order = 3
 extent = 1.0
 message = "KeepNorthwatchCourtyardRadblo"
 
 [[weenie.emote.action]]
 type = "StopEvent"
-order = 3
+order = 4
 extent = 1.0
 message = "KeepNorthwatchCourtyardRadbloClaimed"
 
 [[weenie.emote.action]]
 type = "StopEvent"
-order = 4
+order = 5
 extent = 1.0
 message = "KeepNorthwatchSpireBlight"
 
 [[weenie.emote.action]]
 type = "StopEvent"
-order = 5
+order = 6
 extent = 1.0
 message = "KeepNorthwatchSpireRadblo"
 
 [[weenie.emote.action]]
 type = "StopEvent"
-order = 6
+order = 7
 extent = 1.0
 message = "KeepNorthwatchSpireRadbloClaimed"
 
 [[weenie.emote.action]]
 type = "StopEvent"
-order = 7
+order = 8
 extent = 1.0
 message = "KeepNorthwatchTowerBlight"
 
 [[weenie.emote.action]]
 type = "StopEvent"
-order = 8
+order = 9
 extent = 1.0
 message = "KeepNorthwatchTowerRadblo"
 
 [[weenie.emote.action]]
 type = "StopEvent"
-order = 9
+order = 10
 extent = 1.0
 message = "KeepNorthwatchTowerRadbloClaimed"
 
 [[weenie.emote.action]]
 type = "StopEvent"
-order = 10
+order = 11
 extent = 1.0
 message = "KeepNorthwatchBlight"
 

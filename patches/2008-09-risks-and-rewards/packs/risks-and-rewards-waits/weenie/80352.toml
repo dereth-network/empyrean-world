@@ -1,6 +1,6 @@
 [[weenie]]
 class = 80352
-prov = { from = "authored", by = "Dereth Network", note = "a hold of 68 hours, as the page has it from the day after this patch (https://wiki.dereth.network/wiki/Land_Control); inferred: that it came with the patch; inferred: the two spaces after the claim, which 22 recordings of 2017 have; the warning at 5 minutes is from ACE's data alone" }
+prov = { from = "authored", by = "Dereth Network", note = "a hold of 68 hours, as the page has it from the day after this patch (https://wiki.dereth.network/wiki/Land_Control); inferred: that it came with the patch; inferred: the two spaces after the claim, which 22 recordings of 2017 have; the warning at 5 minutes is from ACE's data alone; authored by Dereth Network: the count is the server's, so that a hold outlasts a restart" }
 
 [[weenie.emote]]
 category = "Death"
@@ -26,18 +26,99 @@ substyle = 0x41000003
 [[weenie.emote.action]]
 type = "InqMyQuestSolves"
 extent = 1.0
-message = "KeepBannerClaimedWait@0-244800"
-min = 0
-max = 244800
+message = "KeepFreebooterHold@6-"
+min = 6
+max = 2147483647
 
 [[weenie.emote]]
 category = "Generation"
 probability = 1.0
 
 [[weenie.emote.action]]
+type = "InqEvent"
+extent = 1.0
+message = "KeepFreebooterBlight@taken"
+
+[[weenie.emote]]
+category = "EventSuccess"
+probability = 1.0
+quest = "KeepFreebooterBlight@taken"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "KeepTaken"
+
+[[weenie.emote]]
+category = "EventFailure"
+probability = 1.0
+quest = "KeepFreebooterBlight@taken"
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+extent = 1.0
+message = "KeepFreebooterHold@left"
+min = 1
+max = 244800
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "KeepFreebooterHold@left"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "KeepHeld"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "KeepFreebooterHold@left"
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+extent = 1.0
+message = "KeepFreebooterHold@longer"
+min = 244801
+max = 2147483647
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "KeepFreebooterHold@longer"
+
+[[weenie.emote.action]]
 type = "SetMyQuestCompletions"
 extent = 1.0
-message = "KeepBannerClaimedWait"
+message = "KeepFreebooterHold"
+amount = 244800
+
+[[weenie.emote.action]]
+type = "Goto"
+order = 1
+extent = 1.0
+message = "KeepHeld"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "KeepFreebooterHold@longer"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "KeepTaken"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "KeepTaken"
+
+[[weenie.emote.action]]
+type = "SetMyQuestCompletions"
+extent = 1.0
+message = "KeepFreebooterHold"
 amount = 244800
 
 [[weenie.emote.action]]
@@ -197,14 +278,51 @@ extent = 1.0
 message = "KeepNorthwatchBlight"
 
 [[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "KeepHeld"
+
+[[weenie.emote.action]]
+type = "StopEvent"
+extent = 1.0
+message = "KeepFreebooterBlight"
+
+[[weenie.emote.action]]
+type = "StopEvent"
+order = 1
+extent = 1.0
+message = "KeepFreebooterCourtyardBlight"
+
+[[weenie.emote.action]]
+type = "StopEvent"
+order = 2
+extent = 1.0
+message = "KeepFreebooterSpireBlight"
+
+[[weenie.emote.action]]
+type = "StopEvent"
+order = 3
+extent = 1.0
+message = "KeepFreebooterTowerBlight"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "KeepFreebooterHold@6-"
+
+[[weenie.emote.action]]
+type = "KillSelf"
+extent = 1.0
+
+[[weenie.emote]]
 category = "QuestSuccess"
 probability = 1.0
-quest = "KeepBannerClaimedWait@0-244800"
+quest = "KeepFreebooterHold@6-"
 
 [[weenie.emote.action]]
 type = "DecrementMyQuest"
 extent = 1.0
-message = "KeepBannerClaimedWait"
+message = "KeepFreebooterHold"
 amount = 5
 
 [[weenie.emote.action]]
@@ -216,7 +334,7 @@ message = "CheckCountdown"
 [[weenie.emote]]
 category = "QuestSuccess"
 probability = 1.0
-quest = "KeepBannerClaimedWait@3600-3600"
+quest = "KeepFreebooterHold@3600-3600"
 
 [[weenie.emote.action]]
 type = "WorldBroadcast"
@@ -226,7 +344,7 @@ message = "Freebooter Keep will fall to the Creeping Blight in 1 hour!"
 [[weenie.emote]]
 category = "QuestSuccess"
 probability = 1.0
-quest = "KeepBannerClaimedWait@1800-1800"
+quest = "KeepFreebooterHold@1800-1800"
 
 [[weenie.emote.action]]
 type = "WorldBroadcast"
@@ -236,7 +354,7 @@ message = "Freebooter Keep will fall to the Creeping Blight in 30 minutes!"
 [[weenie.emote]]
 category = "QuestSuccess"
 probability = 1.0
-quest = "KeepBannerClaimedWait@900-900"
+quest = "KeepFreebooterHold@900-900"
 
 [[weenie.emote.action]]
 type = "WorldBroadcast"
@@ -246,7 +364,7 @@ message = "Freebooter Keep will fall to the Creeping Blight in 15 minutes!"
 [[weenie.emote]]
 category = "QuestSuccess"
 probability = 1.0
-quest = "KeepBannerClaimedWait@600-600"
+quest = "KeepFreebooterHold@600-600"
 
 [[weenie.emote.action]]
 type = "WorldBroadcast"
@@ -256,7 +374,7 @@ message = "Freebooter Keep will fall to the Creeping Blight in 10 minutes!"
 [[weenie.emote]]
 category = "QuestSuccess"
 probability = 1.0
-quest = "KeepBannerClaimedWait@300-300"
+quest = "KeepFreebooterHold@300-300"
 
 [[weenie.emote.action]]
 type = "WorldBroadcast"
@@ -266,76 +384,69 @@ message = "Freebooter Keep will fall to the Creeping Blight in 5 minutes!"
 [[weenie.emote]]
 category = "QuestSuccess"
 probability = 1.0
-quest = "KeepBannerClaimedWait@0-0"
-
-[[weenie.emote.action]]
-type = "SetMyQuestCompletions"
-extent = 1.0
-message = "KeepBannerClaimedWait"
-amount = 244801
+quest = "KeepFreebooterHold@0-0"
 
 [[weenie.emote.action]]
 type = "KillSelf"
-order = 1
 extent = 1.0
 
 [[weenie.emote]]
 category = "QuestFailure"
 probability = 1.0
-quest = "KeepBannerClaimedWait@3600-3600"
+quest = "KeepFreebooterHold@3600-3600"
 
 [[weenie.emote.action]]
 type = "InqMyQuestSolves"
 extent = 1.0
-message = "KeepBannerClaimedWait@1800-1800"
+message = "KeepFreebooterHold@1800-1800"
 min = 1800
 max = 1800
 
 [[weenie.emote]]
 category = "QuestFailure"
 probability = 1.0
-quest = "KeepBannerClaimedWait@1800-1800"
+quest = "KeepFreebooterHold@1800-1800"
 
 [[weenie.emote.action]]
 type = "InqMyQuestSolves"
 extent = 1.0
-message = "KeepBannerClaimedWait@900-900"
+message = "KeepFreebooterHold@900-900"
 min = 900
 max = 900
 
 [[weenie.emote]]
 category = "QuestFailure"
 probability = 1.0
-quest = "KeepBannerClaimedWait@900-900"
+quest = "KeepFreebooterHold@900-900"
 
 [[weenie.emote.action]]
 type = "InqMyQuestSolves"
 extent = 1.0
-message = "KeepBannerClaimedWait@600-600"
+message = "KeepFreebooterHold@600-600"
 min = 600
 max = 600
 
 [[weenie.emote]]
 category = "QuestFailure"
 probability = 1.0
-quest = "KeepBannerClaimedWait@600-600"
+quest = "KeepFreebooterHold@600-600"
 
 [[weenie.emote.action]]
 type = "InqMyQuestSolves"
 extent = 1.0
-message = "KeepBannerClaimedWait@300-300"
+message = "KeepFreebooterHold@300-300"
 min = 300
 max = 300
 
 [[weenie.emote]]
 category = "QuestFailure"
 probability = 1.0
-quest = "KeepBannerClaimedWait@300-300"
+quest = "KeepFreebooterHold@300-300"
 
 [[weenie.emote.action]]
 type = "InqMyQuestSolves"
 extent = 1.0
-message = "KeepBannerClaimedWait@0-0"
+message = "KeepFreebooterHold@0-0"
 min = 0
 max = 0
 
@@ -357,7 +468,7 @@ quest = "CheckCountdown"
 [[weenie.emote.action]]
 type = "InqMyQuestSolves"
 extent = 1.0
-message = "KeepBannerClaimedWait@3600-3600"
+message = "KeepFreebooterHold@3600-3600"
 min = 3600
 max = 3600
 
@@ -367,150 +478,158 @@ probability = 1.0
 quest = "KeepReset"
 
 [[weenie.emote.action]]
-type = "StopEvent"
+type = "SetMyQuestCompletions"
 extent = 1.0
-message = "KeepFreebooterCelhan"
-
-[[weenie.emote.action]]
-type = "StopEvent"
-order = 1
-extent = 1.0
-message = "KeepFreebooterCourtyardCelhan"
-
-[[weenie.emote.action]]
-type = "StopEvent"
-order = 2
-extent = 1.0
-message = "KeepFreebooterCourtyardCelhanClaimed"
-
-[[weenie.emote.action]]
-type = "StopEvent"
-order = 3
-extent = 1.0
-message = "KeepFreebooterSpireCelhan"
-
-[[weenie.emote.action]]
-type = "StopEvent"
-order = 4
-extent = 1.0
-message = "KeepFreebooterSpireCelhanClaimed"
-
-[[weenie.emote.action]]
-type = "StopEvent"
-order = 5
-extent = 1.0
-message = "KeepFreebooterTowerCelhan"
-
-[[weenie.emote.action]]
-type = "StopEvent"
-order = 6
-extent = 1.0
-message = "KeepFreebooterTowerCelhanClaimed"
-
-[[weenie.emote.action]]
-type = "StopEvent"
-order = 7
-extent = 1.0
-message = "KeepFreebooterEldweb"
-
-[[weenie.emote.action]]
-type = "StopEvent"
-order = 8
-extent = 1.0
-message = "KeepFreebooterCourtyardEldweb"
-
-[[weenie.emote.action]]
-type = "StopEvent"
-order = 9
-extent = 1.0
-message = "KeepFreebooterCourtyardEldwebClaimed"
-
-[[weenie.emote.action]]
-type = "StopEvent"
-order = 10
-extent = 1.0
-message = "KeepFreebooterSpireEldweb"
-
-[[weenie.emote.action]]
-type = "StopEvent"
-order = 11
-extent = 1.0
-message = "KeepFreebooterSpireEldwebClaimed"
-
-[[weenie.emote.action]]
-type = "StopEvent"
-order = 12
-extent = 1.0
-message = "KeepFreebooterTowerEldweb"
-
-[[weenie.emote.action]]
-type = "StopEvent"
-order = 13
-extent = 1.0
-message = "KeepFreebooterTowerEldwebClaimed"
-
-[[weenie.emote.action]]
-type = "StopEvent"
-order = 14
-extent = 1.0
-message = "KeepFreebooterRadblo"
-
-[[weenie.emote.action]]
-type = "StopEvent"
-order = 15
-extent = 1.0
-message = "KeepFreebooterCourtyardRadblo"
-
-[[weenie.emote.action]]
-type = "StopEvent"
-order = 16
-extent = 1.0
-message = "KeepFreebooterCourtyardRadbloClaimed"
-
-[[weenie.emote.action]]
-type = "StopEvent"
-order = 17
-extent = 1.0
-message = "KeepFreebooterSpireRadblo"
-
-[[weenie.emote.action]]
-type = "StopEvent"
-order = 18
-extent = 1.0
-message = "KeepFreebooterSpireRadbloClaimed"
-
-[[weenie.emote.action]]
-type = "StopEvent"
-order = 19
-extent = 1.0
-message = "KeepFreebooterTowerRadblo"
-
-[[weenie.emote.action]]
-type = "StopEvent"
-order = 20
-extent = 1.0
-message = "KeepFreebooterTowerRadbloClaimed"
+message = "KeepFreebooterHold"
+amount = 0
 
 [[weenie.emote.action]]
 type = "StartEvent"
-order = 21
+order = 1
 extent = 1.0
 message = "KeepFreebooterBlight"
 
 [[weenie.emote.action]]
 type = "StartEvent"
-order = 22
+order = 2
 extent = 1.0
 message = "KeepFreebooterCourtyardBlight"
 
 [[weenie.emote.action]]
 type = "StartEvent"
-order = 23
+order = 3
 extent = 1.0
 message = "KeepFreebooterSpireBlight"
 
 [[weenie.emote.action]]
 type = "StartEvent"
-order = 24
+order = 4
 extent = 1.0
 message = "KeepFreebooterTowerBlight"
+
+[[weenie.emote.action]]
+type = "StopEvent"
+order = 5
+extent = 1.0
+message = "KeepFreebooterCelhan"
+
+[[weenie.emote.action]]
+type = "StopEvent"
+order = 6
+extent = 1.0
+message = "KeepFreebooterCourtyardCelhan"
+
+[[weenie.emote.action]]
+type = "StopEvent"
+order = 7
+extent = 1.0
+message = "KeepFreebooterCourtyardCelhanClaimed"
+
+[[weenie.emote.action]]
+type = "StopEvent"
+order = 8
+extent = 1.0
+message = "KeepFreebooterSpireCelhan"
+
+[[weenie.emote.action]]
+type = "StopEvent"
+order = 9
+extent = 1.0
+message = "KeepFreebooterSpireCelhanClaimed"
+
+[[weenie.emote.action]]
+type = "StopEvent"
+order = 10
+extent = 1.0
+message = "KeepFreebooterTowerCelhan"
+
+[[weenie.emote.action]]
+type = "StopEvent"
+order = 11
+extent = 1.0
+message = "KeepFreebooterTowerCelhanClaimed"
+
+[[weenie.emote.action]]
+type = "StopEvent"
+order = 12
+extent = 1.0
+message = "KeepFreebooterEldweb"
+
+[[weenie.emote.action]]
+type = "StopEvent"
+order = 13
+extent = 1.0
+message = "KeepFreebooterCourtyardEldweb"
+
+[[weenie.emote.action]]
+type = "StopEvent"
+order = 14
+extent = 1.0
+message = "KeepFreebooterCourtyardEldwebClaimed"
+
+[[weenie.emote.action]]
+type = "StopEvent"
+order = 15
+extent = 1.0
+message = "KeepFreebooterSpireEldweb"
+
+[[weenie.emote.action]]
+type = "StopEvent"
+order = 16
+extent = 1.0
+message = "KeepFreebooterSpireEldwebClaimed"
+
+[[weenie.emote.action]]
+type = "StopEvent"
+order = 17
+extent = 1.0
+message = "KeepFreebooterTowerEldweb"
+
+[[weenie.emote.action]]
+type = "StopEvent"
+order = 18
+extent = 1.0
+message = "KeepFreebooterTowerEldwebClaimed"
+
+[[weenie.emote.action]]
+type = "StopEvent"
+order = 19
+extent = 1.0
+message = "KeepFreebooterRadblo"
+
+[[weenie.emote.action]]
+type = "StopEvent"
+order = 20
+extent = 1.0
+message = "KeepFreebooterCourtyardRadblo"
+
+[[weenie.emote.action]]
+type = "StopEvent"
+order = 21
+extent = 1.0
+message = "KeepFreebooterCourtyardRadbloClaimed"
+
+[[weenie.emote.action]]
+type = "StopEvent"
+order = 22
+extent = 1.0
+message = "KeepFreebooterSpireRadblo"
+
+[[weenie.emote.action]]
+type = "StopEvent"
+order = 23
+extent = 1.0
+message = "KeepFreebooterSpireRadbloClaimed"
+
+[[weenie.emote.action]]
+type = "StopEvent"
+order = 24
+extent = 1.0
+message = "KeepFreebooterTowerRadblo"
+
+[[weenie.emote.action]]
+type = "StopEvent"
+order = 25
+extent = 1.0
+message = "KeepFreebooterTowerRadbloClaimed"
+

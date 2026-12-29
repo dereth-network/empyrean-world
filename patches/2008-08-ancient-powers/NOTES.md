@@ -31,6 +31,21 @@ The patch notes themselves are the original game's text, so they are linked here
 - [Announcements](https://wiki.dereth.network/wiki/Announcements_-_2008/08_-_Ancient_Powers)
 - [Release notes](https://wiki.dereth.network/wiki/Announcements_-_2008/08_-_Ancient_Powers#Release_Notes)
 
+## A held keep and a restart
+
+In ACE's data a restart gives a held keep back to the Creeping Blight. Whether retail did isn't known. Here the society keeps it for the time that
+was left (ours):
+
+- The seconds left are counts of the server, `KeepFreebooterHold` and `KeepNorthwatchHold`. `@qst server list keep*` shows them.
+- Time while the server is off doesn't count for the hold.
+- It does count for the supply crates of April 2009: a crate's hour and the 20 hours to the next go by the wall clock, as in ACE's data.
+- A keep that is only half taken goes back to the Blight.
+- A hold goes along to a later month. If that month's holds are shorter, it goes on from their full time.
+
+An operator can give a keep to a society with `@event start keepfreebootercelhan`, or another keep and society, while the Blight has it. The hold is a
+full one. `@event stop` with the same name ends it, and the Blight has the keep again. So does `@qst server erase keepfreebooterhold`.
+Don't give a keep away while another society holds it: both would have it.
+
 ## Not in it: society armor's heritages
 
 [Players found](https://wiki.dereth.network/wiki/Ancient_Powers) that society armor could ask for a heritage: more often Gharu'ndim from the Radiant Blood's chests,

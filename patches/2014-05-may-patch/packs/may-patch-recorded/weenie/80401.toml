@@ -1,6 +1,6 @@
 [[weenie]]
 class = 80401
-prov = { from = "source", source = "retail captures", revision = "2017", note = "a hold of 71 hours, with the array at 27, and no warning before its end: 24 were due to the recorded clients and none came; ACE's data has 68 hours and five warnings; the month retail changed it is not known; the two spaces after the claim as in 22 recordings of 2017" }
+prov = { from = "source", source = "retail captures", revision = "2017", note = "a hold of 71 hours, with the array at 27, and no warning before its end: 24 were due to the recorded clients and none came; ACE's data has 68 hours and five warnings; the month retail changed it is not known; the two spaces after the claim as in 22 recordings of 2017; authored by Dereth Network: the count is the server's, so that a hold outlasts a restart" }
 
 [[weenie.emote]]
 category = "Death"
@@ -26,239 +26,371 @@ substyle = 0x41000003
 [[weenie.emote.action]]
 type = "InqMyQuestSolves"
 extent = 1.0
-message = "KeepBannerClaimedWait@0-255600"
-min = 0
-max = 255600
+message = "KeepNorthwatchHold@6-"
+min = 6
+max = 2147483647
 
 [[weenie.emote]]
 category = "Generation"
 probability = 1.0
 
 [[weenie.emote.action]]
+type = "InqEvent"
+extent = 1.0
+message = "KeepNorthwatchBlight@taken"
+
+[[weenie.emote]]
+category = "EventSuccess"
+probability = 1.0
+quest = "KeepNorthwatchBlight@taken"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "KeepTaken"
+
+[[weenie.emote]]
+category = "EventFailure"
+probability = 1.0
+quest = "KeepNorthwatchBlight@taken"
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+extent = 1.0
+message = "KeepNorthwatchHold@left"
+min = 1
+max = 255600
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "KeepNorthwatchHold@left"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "KeepHeld"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "KeepNorthwatchHold@left"
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+extent = 1.0
+message = "KeepNorthwatchHold@longer"
+min = 255601
+max = 2147483647
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "KeepNorthwatchHold@longer"
+
+[[weenie.emote.action]]
 type = "SetMyQuestCompletions"
 extent = 1.0
-message = "KeepBannerClaimedWait"
+message = "KeepNorthwatchHold"
 amount = 255600
 
 [[weenie.emote.action]]
-type = "StopEvent"
+type = "Goto"
 order = 1
 extent = 1.0
-message = "KeepNorthwatchCelhan"
+message = "KeepHeld"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "KeepNorthwatchHold@longer"
 
 [[weenie.emote.action]]
-type = "StopEvent"
+type = "Goto"
+extent = 1.0
+message = "KeepTaken"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "KeepTaken"
+
+[[weenie.emote.action]]
+type = "SetMyQuestCompletions"
+extent = 1.0
+message = "KeepNorthwatchHold"
+amount = 255600
+
+[[weenie.emote.action]]
+type = "SetMyQuestCompletions"
+order = 1
+extent = 1.0
+message = "KeepNorthwatchSupply"
+amount = 0
+
+[[weenie.emote.action]]
+type = "SetMyQuestCompletions"
 order = 2
 extent = 1.0
-message = "KeepNorthwatchCelhanArray"
+message = "KeepNorthwatchSupplyWait"
+amount = 0
 
 [[weenie.emote.action]]
 type = "StopEvent"
 order = 3
 extent = 1.0
-message = "KeepNorthwatchCelhanRewards"
+message = "KeepNorthwatchCelhan"
 
 [[weenie.emote.action]]
 type = "StopEvent"
 order = 4
 extent = 1.0
-message = "KeepNorthwatchCelhanSupply"
+message = "KeepNorthwatchCelhanArray"
 
 [[weenie.emote.action]]
 type = "StopEvent"
 order = 5
 extent = 1.0
-message = "KeepNorthwatchCourtyardCelhan"
+message = "KeepNorthwatchCelhanRewards"
 
 [[weenie.emote.action]]
 type = "StopEvent"
 order = 6
 extent = 1.0
-message = "KeepNorthwatchCourtyardCelhanClaimed"
+message = "KeepNorthwatchCelhanSupply"
 
 [[weenie.emote.action]]
 type = "StopEvent"
 order = 7
 extent = 1.0
-message = "KeepNorthwatchSpireCelhan"
+message = "KeepNorthwatchCourtyardCelhan"
 
 [[weenie.emote.action]]
 type = "StopEvent"
 order = 8
 extent = 1.0
-message = "KeepNorthwatchSpireCelhanClaimed"
+message = "KeepNorthwatchCourtyardCelhanClaimed"
 
 [[weenie.emote.action]]
 type = "StopEvent"
 order = 9
 extent = 1.0
-message = "KeepNorthwatchTowerCelhan"
+message = "KeepNorthwatchSpireCelhan"
 
 [[weenie.emote.action]]
 type = "StopEvent"
 order = 10
 extent = 1.0
-message = "KeepNorthwatchTowerCelhanClaimed"
+message = "KeepNorthwatchSpireCelhanClaimed"
 
 [[weenie.emote.action]]
 type = "StopEvent"
 order = 11
 extent = 1.0
-message = "KeepNorthwatchEldwebArray"
+message = "KeepNorthwatchTowerCelhan"
 
 [[weenie.emote.action]]
-type = "StartEvent"
+type = "StopEvent"
 order = 12
 extent = 1.0
-message = "KeepNorthwatchEldwebRewards"
+message = "KeepNorthwatchTowerCelhanClaimed"
 
 [[weenie.emote.action]]
 type = "StopEvent"
 order = 13
 extent = 1.0
-message = "KeepNorthwatchEldwebSupply"
+message = "KeepNorthwatchEldwebArray"
 
 [[weenie.emote.action]]
-type = "StopEvent"
+type = "StartEvent"
 order = 14
 extent = 1.0
-message = "KeepNorthwatchCourtyardEldweb"
+message = "KeepNorthwatchEldwebRewards"
 
 [[weenie.emote.action]]
 type = "StopEvent"
 order = 15
 extent = 1.0
-message = "KeepNorthwatchCourtyardEldwebClaimed"
+message = "KeepNorthwatchEldwebSupply"
 
 [[weenie.emote.action]]
 type = "StopEvent"
 order = 16
 extent = 1.0
-message = "KeepNorthwatchSpireEldweb"
+message = "KeepNorthwatchCourtyardEldweb"
 
 [[weenie.emote.action]]
 type = "StopEvent"
 order = 17
 extent = 1.0
-message = "KeepNorthwatchSpireEldwebClaimed"
+message = "KeepNorthwatchCourtyardEldwebClaimed"
 
 [[weenie.emote.action]]
 type = "StopEvent"
 order = 18
 extent = 1.0
-message = "KeepNorthwatchTowerEldweb"
+message = "KeepNorthwatchSpireEldweb"
 
 [[weenie.emote.action]]
 type = "StopEvent"
 order = 19
 extent = 1.0
-message = "KeepNorthwatchTowerEldwebClaimed"
+message = "KeepNorthwatchSpireEldwebClaimed"
 
 [[weenie.emote.action]]
 type = "StopEvent"
 order = 20
 extent = 1.0
-message = "KeepNorthwatchRadblo"
+message = "KeepNorthwatchTowerEldweb"
 
 [[weenie.emote.action]]
 type = "StopEvent"
 order = 21
 extent = 1.0
-message = "KeepNorthwatchRadbloArray"
+message = "KeepNorthwatchTowerEldwebClaimed"
 
 [[weenie.emote.action]]
 type = "StopEvent"
 order = 22
 extent = 1.0
-message = "KeepNorthwatchRadbloRewards"
+message = "KeepNorthwatchRadblo"
 
 [[weenie.emote.action]]
 type = "StopEvent"
 order = 23
 extent = 1.0
-message = "KeepNorthwatchRadbloSupply"
+message = "KeepNorthwatchRadbloArray"
 
 [[weenie.emote.action]]
 type = "StopEvent"
 order = 24
 extent = 1.0
-message = "KeepNorthwatchCourtyardRadblo"
+message = "KeepNorthwatchRadbloRewards"
 
 [[weenie.emote.action]]
 type = "StopEvent"
 order = 25
 extent = 1.0
-message = "KeepNorthwatchCourtyardRadbloClaimed"
+message = "KeepNorthwatchRadbloSupply"
 
 [[weenie.emote.action]]
 type = "StopEvent"
 order = 26
 extent = 1.0
-message = "KeepNorthwatchSpireRadblo"
+message = "KeepNorthwatchCourtyardRadblo"
 
 [[weenie.emote.action]]
 type = "StopEvent"
 order = 27
 extent = 1.0
-message = "KeepNorthwatchSpireRadbloClaimed"
+message = "KeepNorthwatchCourtyardRadbloClaimed"
 
 [[weenie.emote.action]]
 type = "StopEvent"
 order = 28
 extent = 1.0
-message = "KeepNorthwatchTowerRadblo"
+message = "KeepNorthwatchSpireRadblo"
 
 [[weenie.emote.action]]
 type = "StopEvent"
 order = 29
 extent = 1.0
-message = "KeepNorthwatchTowerRadbloClaimed"
+message = "KeepNorthwatchSpireRadbloClaimed"
 
 [[weenie.emote.action]]
 type = "StopEvent"
 order = 30
 extent = 1.0
-message = "KeepNorthwatchBlight"
+message = "KeepNorthwatchTowerRadblo"
 
 [[weenie.emote.action]]
 type = "StopEvent"
 order = 31
 extent = 1.0
-message = "KeepNorthwatchCourtyardBlight"
+message = "KeepNorthwatchTowerRadbloClaimed"
 
 [[weenie.emote.action]]
 type = "StopEvent"
 order = 32
 extent = 1.0
-message = "KeepNorthwatchSpireBlight"
+message = "KeepNorthwatchBlight"
 
 [[weenie.emote.action]]
 type = "StopEvent"
 order = 33
 extent = 1.0
+message = "KeepNorthwatchCourtyardBlight"
+
+[[weenie.emote.action]]
+type = "StopEvent"
+order = 34
+extent = 1.0
+message = "KeepNorthwatchSpireBlight"
+
+[[weenie.emote.action]]
+type = "StopEvent"
+order = 35
+extent = 1.0
 message = "KeepNorthwatchTowerBlight"
 
 [[weenie.emote.action]]
 type = "WorldBroadcast"
-order = 34
+order = 36
 extent = 1.0
 message = "The Society of the Eldrytch Web has claimed Northwatch Castle!  Those members of the Society of the Eldrytch Web may now use the resources contained within the castle!"
 
 [[weenie.emote.action]]
 type = "InqEvent"
-order = 35
+order = 37
 extent = 1.0
 message = "KeepFreebooterBlight"
 
 [[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "KeepHeld"
+
+[[weenie.emote.action]]
+type = "StopEvent"
+extent = 1.0
+message = "KeepNorthwatchBlight"
+
+[[weenie.emote.action]]
+type = "StopEvent"
+order = 1
+extent = 1.0
+message = "KeepNorthwatchCourtyardBlight"
+
+[[weenie.emote.action]]
+type = "StopEvent"
+order = 2
+extent = 1.0
+message = "KeepNorthwatchSpireBlight"
+
+[[weenie.emote.action]]
+type = "StopEvent"
+order = 3
+extent = 1.0
+message = "KeepNorthwatchTowerBlight"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "KeepNorthwatchHold@6-"
+
+[[weenie.emote.action]]
+type = "KillSelf"
+extent = 1.0
+
+[[weenie.emote]]
 category = "QuestSuccess"
 probability = 1.0
-quest = "KeepBannerClaimedWait@0-255600"
+quest = "KeepNorthwatchHold@6-"
 
 [[weenie.emote.action]]
 type = "DecrementMyQuest"
 extent = 1.0
-message = "KeepBannerClaimedWait"
+message = "KeepNorthwatchHold"
 amount = 5
 
 [[weenie.emote.action]]
@@ -270,7 +402,7 @@ message = "CheckCountdown"
 [[weenie.emote]]
 category = "QuestSuccess"
 probability = 1.0
-quest = "KeepBannerClaimedWait@255000-255000"
+quest = "KeepNorthwatchHold@255000-255000"
 
 [[weenie.emote.action]]
 type = "StopEvent"
@@ -280,7 +412,7 @@ message = "KeepNorthwatchEldwebRewards"
 [[weenie.emote]]
 category = "QuestSuccess"
 probability = 1.0
-quest = "KeepBannerClaimedWait@158400-158400"
+quest = "KeepNorthwatchHold@158400-158400"
 
 [[weenie.emote.action]]
 type = "StartEvent"
@@ -296,47 +428,40 @@ message = "The Society of the Eldrytch Web has erected a Crystal Array at Northw
 [[weenie.emote]]
 category = "QuestSuccess"
 probability = 1.0
-quest = "KeepBannerClaimedWait@0-0"
-
-[[weenie.emote.action]]
-type = "SetMyQuestCompletions"
-extent = 1.0
-message = "KeepBannerClaimedWait"
-amount = 255601
+quest = "KeepNorthwatchHold@0-0"
 
 [[weenie.emote.action]]
 type = "KillSelf"
-order = 1
 extent = 1.0
 
 [[weenie.emote]]
 category = "QuestFailure"
 probability = 1.0
-quest = "KeepBannerClaimedWait@255000-255000"
+quest = "KeepNorthwatchHold@255000-255000"
 
 [[weenie.emote.action]]
 type = "InqMyQuestSolves"
 extent = 1.0
-message = "KeepBannerClaimedWait@158400-158400"
+message = "KeepNorthwatchHold@158400-158400"
 min = 158400
 max = 158400
 
 [[weenie.emote]]
 category = "QuestFailure"
 probability = 1.0
-quest = "KeepBannerClaimedWait@158400-158400"
+quest = "KeepNorthwatchHold@158400-158400"
 
 [[weenie.emote.action]]
 type = "InqMyQuestSolves"
 extent = 1.0
-message = "KeepBannerClaimedWait@0-0"
+message = "KeepNorthwatchHold@0-0"
 min = 0
 max = 0
 
 [[weenie.emote]]
 category = "QuestFailure"
 probability = 1.0
-quest = "KeepBannerClaimedWait@0-0"
+quest = "KeepNorthwatchHold@0-0"
 
 [[weenie.emote.action]]
 type = "InqEvent"
@@ -346,7 +471,7 @@ message = "KeepNorthwatchEldwebSupply"
 [[weenie.emote]]
 category = "QuestFailure"
 probability = 1.0
-quest = "KeepSupply"
+quest = "KeepNorthwatchSupply"
 
 [[weenie.emote.action]]
 type = "StopEvent"
@@ -356,7 +481,7 @@ message = "KeepNorthwatchEldwebSupply"
 [[weenie.emote]]
 category = "QuestFailure"
 probability = 1.0
-quest = "KeepSupplyWait"
+quest = "KeepNorthwatchSupplyWait"
 
 [[weenie.emote.action]]
 type = "Goto"
@@ -381,7 +506,7 @@ quest = "KeepNorthwatchEldwebSupply"
 [[weenie.emote.action]]
 type = "InqMyQuest"
 extent = 1.0
-message = "KeepSupply"
+message = "KeepNorthwatchSupply"
 
 [[weenie.emote]]
 category = "EventFailure"
@@ -391,7 +516,7 @@ quest = "KeepNorthwatchEldwebSupply"
 [[weenie.emote.action]]
 type = "InqMyQuest"
 extent = 1.0
-message = "KeepSupplyWait"
+message = "KeepNorthwatchSupplyWait"
 
 [[weenie.emote]]
 category = "GotoSet"
@@ -401,7 +526,7 @@ quest = "CheckCountdown"
 [[weenie.emote.action]]
 type = "InqMyQuestSolves"
 extent = 1.0
-message = "KeepBannerClaimedWait@255000-255000"
+message = "KeepNorthwatchHold@255000-255000"
 min = 255000
 max = 255000
 
@@ -429,13 +554,13 @@ message = "KeepNorthwatchEldwebSupply"
 type = "StampMyQuest"
 order = 1
 extent = 1.0
-message = "KeepSupplyWait"
+message = "KeepNorthwatchSupplyWait"
 
 [[weenie.emote.action]]
 type = "StampMyQuest"
 order = 2
 extent = 1.0
-message = "KeepSupply"
+message = "KeepNorthwatchSupply"
 
 [[weenie.emote]]
 category = "GotoSet"
@@ -443,204 +568,212 @@ probability = 1.0
 quest = "KeepReset"
 
 [[weenie.emote.action]]
-type = "StopEvent"
+type = "SetMyQuestCompletions"
 extent = 1.0
-message = "KeepNorthwatchCelhan"
-
-[[weenie.emote.action]]
-type = "StopEvent"
-order = 1
-extent = 1.0
-message = "KeepNorthwatchCelhanArray"
-
-[[weenie.emote.action]]
-type = "StopEvent"
-order = 2
-extent = 1.0
-message = "KeepNorthwatchCelhanRewards"
-
-[[weenie.emote.action]]
-type = "StopEvent"
-order = 3
-extent = 1.0
-message = "KeepNorthwatchCelhanSupply"
-
-[[weenie.emote.action]]
-type = "StopEvent"
-order = 4
-extent = 1.0
-message = "KeepNorthwatchCourtyardCelhan"
-
-[[weenie.emote.action]]
-type = "StopEvent"
-order = 5
-extent = 1.0
-message = "KeepNorthwatchCourtyardCelhanClaimed"
-
-[[weenie.emote.action]]
-type = "StopEvent"
-order = 6
-extent = 1.0
-message = "KeepNorthwatchSpireCelhan"
-
-[[weenie.emote.action]]
-type = "StopEvent"
-order = 7
-extent = 1.0
-message = "KeepNorthwatchSpireCelhanClaimed"
-
-[[weenie.emote.action]]
-type = "StopEvent"
-order = 8
-extent = 1.0
-message = "KeepNorthwatchTowerCelhan"
-
-[[weenie.emote.action]]
-type = "StopEvent"
-order = 9
-extent = 1.0
-message = "KeepNorthwatchTowerCelhanClaimed"
-
-[[weenie.emote.action]]
-type = "StopEvent"
-order = 10
-extent = 1.0
-message = "KeepNorthwatchEldweb"
-
-[[weenie.emote.action]]
-type = "StopEvent"
-order = 11
-extent = 1.0
-message = "KeepNorthwatchEldwebArray"
-
-[[weenie.emote.action]]
-type = "StopEvent"
-order = 12
-extent = 1.0
-message = "KeepNorthwatchEldwebRewards"
-
-[[weenie.emote.action]]
-type = "StopEvent"
-order = 13
-extent = 1.0
-message = "KeepNorthwatchEldwebSupply"
-
-[[weenie.emote.action]]
-type = "StopEvent"
-order = 14
-extent = 1.0
-message = "KeepNorthwatchCourtyardEldweb"
-
-[[weenie.emote.action]]
-type = "StopEvent"
-order = 15
-extent = 1.0
-message = "KeepNorthwatchCourtyardEldwebClaimed"
-
-[[weenie.emote.action]]
-type = "StopEvent"
-order = 16
-extent = 1.0
-message = "KeepNorthwatchSpireEldweb"
-
-[[weenie.emote.action]]
-type = "StopEvent"
-order = 17
-extent = 1.0
-message = "KeepNorthwatchSpireEldwebClaimed"
-
-[[weenie.emote.action]]
-type = "StopEvent"
-order = 18
-extent = 1.0
-message = "KeepNorthwatchTowerEldweb"
-
-[[weenie.emote.action]]
-type = "StopEvent"
-order = 19
-extent = 1.0
-message = "KeepNorthwatchTowerEldwebClaimed"
-
-[[weenie.emote.action]]
-type = "StopEvent"
-order = 20
-extent = 1.0
-message = "KeepNorthwatchRadblo"
-
-[[weenie.emote.action]]
-type = "StopEvent"
-order = 21
-extent = 1.0
-message = "KeepNorthwatchRadbloArray"
-
-[[weenie.emote.action]]
-type = "StopEvent"
-order = 22
-extent = 1.0
-message = "KeepNorthwatchRadbloRewards"
-
-[[weenie.emote.action]]
-type = "StopEvent"
-order = 23
-extent = 1.0
-message = "KeepNorthwatchRadbloSupply"
-
-[[weenie.emote.action]]
-type = "StopEvent"
-order = 24
-extent = 1.0
-message = "KeepNorthwatchCourtyardRadblo"
-
-[[weenie.emote.action]]
-type = "StopEvent"
-order = 25
-extent = 1.0
-message = "KeepNorthwatchCourtyardRadbloClaimed"
-
-[[weenie.emote.action]]
-type = "StopEvent"
-order = 26
-extent = 1.0
-message = "KeepNorthwatchSpireRadblo"
-
-[[weenie.emote.action]]
-type = "StopEvent"
-order = 27
-extent = 1.0
-message = "KeepNorthwatchSpireRadbloClaimed"
-
-[[weenie.emote.action]]
-type = "StopEvent"
-order = 28
-extent = 1.0
-message = "KeepNorthwatchTowerRadblo"
-
-[[weenie.emote.action]]
-type = "StopEvent"
-order = 29
-extent = 1.0
-message = "KeepNorthwatchTowerRadbloClaimed"
+message = "KeepNorthwatchHold"
+amount = 0
 
 [[weenie.emote.action]]
 type = "StartEvent"
-order = 30
+order = 1
 extent = 1.0
 message = "KeepNorthwatchBlight"
 
 [[weenie.emote.action]]
 type = "StartEvent"
-order = 31
+order = 2
 extent = 1.0
 message = "KeepNorthwatchCourtyardBlight"
 
 [[weenie.emote.action]]
 type = "StartEvent"
-order = 32
+order = 3
 extent = 1.0
 message = "KeepNorthwatchSpireBlight"
 
 [[weenie.emote.action]]
 type = "StartEvent"
-order = 33
+order = 4
 extent = 1.0
 message = "KeepNorthwatchTowerBlight"
+
+[[weenie.emote.action]]
+type = "StopEvent"
+order = 5
+extent = 1.0
+message = "KeepNorthwatchCelhan"
+
+[[weenie.emote.action]]
+type = "StopEvent"
+order = 6
+extent = 1.0
+message = "KeepNorthwatchCelhanArray"
+
+[[weenie.emote.action]]
+type = "StopEvent"
+order = 7
+extent = 1.0
+message = "KeepNorthwatchCelhanRewards"
+
+[[weenie.emote.action]]
+type = "StopEvent"
+order = 8
+extent = 1.0
+message = "KeepNorthwatchCelhanSupply"
+
+[[weenie.emote.action]]
+type = "StopEvent"
+order = 9
+extent = 1.0
+message = "KeepNorthwatchCourtyardCelhan"
+
+[[weenie.emote.action]]
+type = "StopEvent"
+order = 10
+extent = 1.0
+message = "KeepNorthwatchCourtyardCelhanClaimed"
+
+[[weenie.emote.action]]
+type = "StopEvent"
+order = 11
+extent = 1.0
+message = "KeepNorthwatchSpireCelhan"
+
+[[weenie.emote.action]]
+type = "StopEvent"
+order = 12
+extent = 1.0
+message = "KeepNorthwatchSpireCelhanClaimed"
+
+[[weenie.emote.action]]
+type = "StopEvent"
+order = 13
+extent = 1.0
+message = "KeepNorthwatchTowerCelhan"
+
+[[weenie.emote.action]]
+type = "StopEvent"
+order = 14
+extent = 1.0
+message = "KeepNorthwatchTowerCelhanClaimed"
+
+[[weenie.emote.action]]
+type = "StopEvent"
+order = 15
+extent = 1.0
+message = "KeepNorthwatchEldweb"
+
+[[weenie.emote.action]]
+type = "StopEvent"
+order = 16
+extent = 1.0
+message = "KeepNorthwatchEldwebArray"
+
+[[weenie.emote.action]]
+type = "StopEvent"
+order = 17
+extent = 1.0
+message = "KeepNorthwatchEldwebRewards"
+
+[[weenie.emote.action]]
+type = "StopEvent"
+order = 18
+extent = 1.0
+message = "KeepNorthwatchEldwebSupply"
+
+[[weenie.emote.action]]
+type = "StopEvent"
+order = 19
+extent = 1.0
+message = "KeepNorthwatchCourtyardEldweb"
+
+[[weenie.emote.action]]
+type = "StopEvent"
+order = 20
+extent = 1.0
+message = "KeepNorthwatchCourtyardEldwebClaimed"
+
+[[weenie.emote.action]]
+type = "StopEvent"
+order = 21
+extent = 1.0
+message = "KeepNorthwatchSpireEldweb"
+
+[[weenie.emote.action]]
+type = "StopEvent"
+order = 22
+extent = 1.0
+message = "KeepNorthwatchSpireEldwebClaimed"
+
+[[weenie.emote.action]]
+type = "StopEvent"
+order = 23
+extent = 1.0
+message = "KeepNorthwatchTowerEldweb"
+
+[[weenie.emote.action]]
+type = "StopEvent"
+order = 24
+extent = 1.0
+message = "KeepNorthwatchTowerEldwebClaimed"
+
+[[weenie.emote.action]]
+type = "StopEvent"
+order = 25
+extent = 1.0
+message = "KeepNorthwatchRadblo"
+
+[[weenie.emote.action]]
+type = "StopEvent"
+order = 26
+extent = 1.0
+message = "KeepNorthwatchRadbloArray"
+
+[[weenie.emote.action]]
+type = "StopEvent"
+order = 27
+extent = 1.0
+message = "KeepNorthwatchRadbloRewards"
+
+[[weenie.emote.action]]
+type = "StopEvent"
+order = 28
+extent = 1.0
+message = "KeepNorthwatchRadbloSupply"
+
+[[weenie.emote.action]]
+type = "StopEvent"
+order = 29
+extent = 1.0
+message = "KeepNorthwatchCourtyardRadblo"
+
+[[weenie.emote.action]]
+type = "StopEvent"
+order = 30
+extent = 1.0
+message = "KeepNorthwatchCourtyardRadbloClaimed"
+
+[[weenie.emote.action]]
+type = "StopEvent"
+order = 31
+extent = 1.0
+message = "KeepNorthwatchSpireRadblo"
+
+[[weenie.emote.action]]
+type = "StopEvent"
+order = 32
+extent = 1.0
+message = "KeepNorthwatchSpireRadbloClaimed"
+
+[[weenie.emote.action]]
+type = "StopEvent"
+order = 33
+extent = 1.0
+message = "KeepNorthwatchTowerRadblo"
+
+[[weenie.emote.action]]
+type = "StopEvent"
+order = 34
+extent = 1.0
+message = "KeepNorthwatchTowerRadbloClaimed"
+
