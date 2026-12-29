@@ -88,6 +88,7 @@
 - Launch: `@telepoi` finds the towns by name.
 - Shifting Tactics on: the Tactical Arena's tower defense game can be played.
 - Launch: 247 camps, vendors, lifestones and other things wait for the month retail added them.
+- Emotions Unbound on: Kagami and Bayani give their kill tasks to Masters and Lords of a society.
 
 ## 0.2.0 (2026-12-24)
 
