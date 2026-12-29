@@ -1,0 +1,33 @@
+[[weenie]]
+class = 1004004
+class_name = "tacticaldefenseturn"
+type = "Generic"
+prov = { from = "authored", by = "Dereth Network", confidence = "low", note = "gives others time to start a game before the same player's next (https://wiki.dereth.network/wiki/Tactical_Defense_Game)" }
+
+[weenie.int]
+ItemType = 128
+PhysicsState = 20
+HearLocalSignals = 1
+HearLocalSignalsRadius = 45
+
+[weenie.bool]
+Stuck = true
+Visibility = true
+
+[weenie.string]
+Name = "tacticaldefenseturn"
+
+[weenie.did]
+Setup = 0x0200026B
+Icon = 0x06001066
+
+[[weenie.emote]]
+category = "ReceiveLocalSignal"
+probability = 1.0
+quest = "ask"
+
+[[weenie.emote.action]]
+type = "LocalSignal"
+delay = 60.0
+extent = 1.0
+message = "asked"

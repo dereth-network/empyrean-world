@@ -1,0 +1,67 @@
+[[weenie]]
+class = 1004042
+class_name = "tacticaldefensearcherpad3"
+type = "Generic"
+prov = { from = "authored", by = "Dereth Network", confidence = "low", note = "makes the Archer Tower of level 3 on the board when the see-through one above has its tokens" }
+
+[weenie.int]
+ItemType = 128
+PhysicsState = 20
+HearLocalSignals = 1
+HearLocalSignalsRadius = 1
+MaxGeneratedObjects = 1
+InitGeneratedObjects = 0
+GeneratorDestructionType = 2
+
+[weenie.bool]
+Stuck = true
+Visibility = true
+
+[weenie.float]
+RegenerationInterval = 0.0
+GeneratorRadius = 1.0
+
+[weenie.string]
+Name = "tacticaldefensearcherpad3"
+
+[weenie.did]
+Setup = 0x0200026B
+Icon = 0x06001066
+
+[[weenie.generator]]
+probability = -1.0
+weenie_class_id = 1004022
+delay = 1.0
+init_create = 1
+max_create = 1
+when_create = 1
+where_create = 4
+stack_size = 1
+palette_id = 0
+shade = 0.0
+obj_cell_id = 0
+origin_x = 0.0
+origin_y = 0.0
+origin_z = -4.205
+angles_w = 1.0
+angles_x = 0.0
+angles_y = 0.0
+angles_z = 0.0
+
+[[weenie.emote]]
+category = "ReceiveLocalSignal"
+probability = 1.0
+quest = "T3"
+
+[[weenie.emote.action]]
+type = "Generate"
+extent = 1.0
+
+[[weenie.emote]]
+category = "ReceiveLocalSignal"
+probability = 1.0
+quest = "T4"
+
+[[weenie.emote.action]]
+type = "DeleteSelf"
+extent = 1.0

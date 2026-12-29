@@ -1,0 +1,98 @@
+[[weenie]]
+class = 1004063
+class_name = "tacticaldefenseubertowerabove"
+type = "Creature"
+prov = { from = "authored", by = "Dereth Network", confidence = "low", note = "the see-through Uber Tower over the board that takes the tokens (https://wiki.dereth.network/wiki/Tactical_Defense_Game). Model and color are the client's own; how see-through it is, and what it says to a wrong token, are ours" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 62
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 1
+Level = 1
+ArmorType = 0
+PaletteTemplate = 9
+PhysicsState = 1036
+ShowableOnRadar = 1
+
+[weenie.bool]
+Stuck = true
+Attackable = false
+NoCorpse = true
+DontTurnOrMoveWhenGiving = true
+
+[weenie.float]
+HeartbeatInterval = 60.0
+Translucency = 0.6
+DefaultScale = 1.0
+UseRadius = 3.0
+
+[weenie.string]
+Name = "Uber Tower"
+
+[weenie.did]
+Setup = 0x0200187E
+ClothingBase = 0x1000075F
+Icon = 0x06001C75
+MotionTable = 0x0900015A
+SoundTable = 0x20000059
+
+[weenie.attribute]
+Strength = { init_level = 10 }
+Endurance = { init_level = 10 }
+Coordination = { init_level = 10 }
+Quickness = { init_level = 10 }
+Focus = { init_level = 10 }
+Self = { init_level = 10 }
+
+[weenie.vital]
+MaxHealth = { init_level = 995, current_level = 1000 }
+MaxStamina = { current_level = 10 }
+MaxMana = { current_level = 10 }
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 39741
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+extent = 1.0
+message = "TowerLevel@new"
+min = 0
+max = 0
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TowerLevel@new"
+
+[[weenie.emote.action]]
+type = "TakeItems"
+extent = 1.0
+weenie_class_id = 39741
+stack_size = 1
+
+[[weenie.emote.action]]
+type = "SetMyQuestCompletions"
+order = 1
+extent = 1.0
+message = "TowerLevel"
+amount = 1
+
+[[weenie.emote.action]]
+type = "LocalSignal"
+order = 2
+extent = 1.0
+message = "T1"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "TowerLevel@new"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "There is a Uber Tower here already."

@@ -25,6 +25,14 @@ Three things are missing or inferred:
 - The flag of the Enhanced Test Portal of March and April is our own. Its
   reward and destination follow the same page.
 
+## Tactical Defense
+
+The [game of January](../2009-01-shifting-tactics/) loses its Ring Towers and
+the wait between two games, gains the Score Keeper, and is lost at 30 creatures.
+The Training Officer takes back the coins and tokens you still hold when you
+speak to them, as recorded in January 2017; the page says that nothing carries
+over from this month on.
+
 The patch notes themselves are the original game's text, so they are linked here, not copied:
 
 - [The wiki's page for Unfinished Business](https://wiki.dereth.network/wiki/Unfinished_Business)

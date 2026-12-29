@@ -1,0 +1,966 @@
+[[weenie]]
+class = 1004010
+prov = { from = "authored", by = "Dereth Network", confidence = "low", note = "the Celestial Hand's Training Officer. Only the Eldrytch Web's was recorded; the landblock has the same arena three times, so we give each society its own, with him in his society's armor" }
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "TakeItems"
+extent = 1.0
+weenie_class_id = 39637
+stack_size = -1
+
+[[weenie.emote.action]]
+type = "TakeItems"
+order = 1
+extent = 1.0
+weenie_class_id = 39736
+stack_size = -1
+
+[[weenie.emote.action]]
+type = "TakeItems"
+order = 2
+extent = 1.0
+weenie_class_id = 39737
+stack_size = -1
+
+[[weenie.emote.action]]
+type = "TakeItems"
+order = 3
+extent = 1.0
+weenie_class_id = 39740
+stack_size = -1
+
+[[weenie.emote.action]]
+type = "TakeItems"
+order = 4
+extent = 1.0
+weenie_class_id = 39741
+stack_size = -1
+
+[[weenie.emote.action]]
+type = "TakeItems"
+order = 5
+extent = 1.0
+weenie_class_id = 1004012
+stack_size = -1
+
+[[weenie.emote.action]]
+type = "TakeItems"
+order = 6
+extent = 1.0
+weenie_class_id = 39742
+stack_size = -1
+
+[[weenie.emote.action]]
+type = "TakeItems"
+order = 7
+extent = 1.0
+weenie_class_id = 39743
+stack_size = -1
+
+[[weenie.emote.action]]
+type = "TakeItems"
+order = 8
+extent = 1.0
+weenie_class_id = 39744
+stack_size = -1
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 9
+extent = 1.0
+message = "Welcome to Tactical Defense, a completly original game thought up by me and only me. The game is to test your skills of commanding in battle."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 10
+extent = 1.0
+message = "Over time you receive coins, you then use those coins to buy tower tokens. When you hand a tower token to a tower, a battle tower is created on the landscape."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 11
+extent = 1.0
+message = "If you would like to play hand me 5 society ribbons and the game will begin."
+
+[[weenie.emote]]
+category = "ReceiveLocalSignal"
+probability = 1.0
+quest = "free"
+
+[[weenie.emote.action]]
+type = "EraseMyQuest"
+extent = 1.0
+message = "TowerGamePlaying"
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 38228
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+extent = 1.0
+message = "TowerGamePlaying@38228"
+min = 0
+max = 0
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "TowerGamePlaying@38228"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "There is a game on already. You may play when it is over."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TowerGamePlaying@38228"
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+extent = 1.0
+message = "rank38228"
+stat = 287
+min = 1001
+max = 99999
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "rank38228"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Only a Master of a society may command here. You are welcome to watch."
+
+[[weenie.emote]]
+category = "TestNoQuality"
+probability = 1.0
+quest = "rank38228"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Only a Master of a society may command here. You are welcome to watch."
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "rank38228"
+
+[[weenie.emote.action]]
+type = "InqOwnsItems"
+extent = 1.0
+message = "ribbons38228"
+weenie_class_id = 38228
+stack_size = 5
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "ribbons38228"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "If you would like to play hand me 5 society ribbons and the game will begin."
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "ribbons38228"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "TacticalDefensePlayed@38228"
+min = 1
+max = 99999
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "TacticalDefensePlayed@38228"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "start38228"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TacticalDefensePlayed@38228"
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+extent = 1.0
+message = "TowerGameTurn@38228"
+min = 1
+max = 1
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TowerGameTurn@38228"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "start38228"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "TowerGameTurn@38228"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Let's see if anyone else wants a turn, if not you may play again."
+
+[[weenie.emote.action]]
+type = "Say"
+order = 1
+extent = 1.0
+message = "Would anyone else like to play?"
+
+[[weenie.emote.action]]
+type = "LocalSignal"
+order = 2
+extent = 1.0
+message = "ask"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "start38228"
+
+[[weenie.emote.action]]
+type = "SetMyQuestCompletions"
+extent = 1.0
+message = "TowerGamePlaying"
+amount = 1
+
+[[weenie.emote.action]]
+type = "EraseMyQuest"
+order = 1
+extent = 1.0
+message = "TowerGameTurn"
+
+[[weenie.emote.action]]
+type = "TakeItems"
+order = 2
+extent = 1.0
+weenie_class_id = 38228
+stack_size = 5
+
+[[weenie.emote.action]]
+type = "TakeItems"
+order = 3
+extent = 1.0
+weenie_class_id = 39637
+stack_size = -1
+
+[[weenie.emote.action]]
+type = "TakeItems"
+order = 4
+extent = 1.0
+weenie_class_id = 39736
+stack_size = -1
+
+[[weenie.emote.action]]
+type = "TakeItems"
+order = 5
+extent = 1.0
+weenie_class_id = 39737
+stack_size = -1
+
+[[weenie.emote.action]]
+type = "TakeItems"
+order = 6
+extent = 1.0
+weenie_class_id = 39740
+stack_size = -1
+
+[[weenie.emote.action]]
+type = "TakeItems"
+order = 7
+extent = 1.0
+weenie_class_id = 39741
+stack_size = -1
+
+[[weenie.emote.action]]
+type = "TakeItems"
+order = 8
+extent = 1.0
+weenie_class_id = 1004012
+stack_size = -1
+
+[[weenie.emote.action]]
+type = "TakeItems"
+order = 9
+extent = 1.0
+weenie_class_id = 39742
+stack_size = -1
+
+[[weenie.emote.action]]
+type = "TakeItems"
+order = 10
+extent = 1.0
+weenie_class_id = 39743
+stack_size = -1
+
+[[weenie.emote.action]]
+type = "TakeItems"
+order = 11
+extent = 1.0
+weenie_class_id = 39744
+stack_size = -1
+
+[[weenie.emote.action]]
+type = "Give"
+order = 12
+extent = 1.0
+weenie_class_id = 39637
+stack_size = 2
+
+[[weenie.emote.action]]
+type = "IncrementQuest"
+order = 13
+extent = 1.0
+message = "TacticalDefensePlayed"
+amount = 1
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 14
+extent = 1.0
+message = "TacticalDefenseGame"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 15
+extent = 1.0
+message = "TacticalDefenseGame"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 16
+extent = 1.0
+message = "A fine choice you will not regret. Now the game works as so. Groups of monsters will walk down that path and try to get out the end, you have to stop them. Sounds easy right?"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 17
+extent = 1.0
+message = "But you can't stop them yourself. You have to use these coins to buy towers from the Tower Distributor over there. You then hand the tower to one of those towers along the top of the game. The tower will create a battle tower on the game board."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 18
+extent = 1.0
+message = "You have to be careful because the coins you get will be limited"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 19
+extent = 1.0
+message = "Survive all the waves of monsters and you win. Good luck. The clock is already ticking."
+
+[[weenie.emote.action]]
+type = "LocalSignal"
+order = 20
+extent = 1.0
+message = "start"
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 38229
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+extent = 1.0
+message = "TowerGamePlaying@38229"
+min = 0
+max = 0
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "TowerGamePlaying@38229"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "There is a game on already. You may play when it is over."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TowerGamePlaying@38229"
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+extent = 1.0
+message = "rank38229"
+stat = 288
+min = 1001
+max = 99999
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "rank38229"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Only a Master of a society may command here. You are welcome to watch."
+
+[[weenie.emote]]
+category = "TestNoQuality"
+probability = 1.0
+quest = "rank38229"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Only a Master of a society may command here. You are welcome to watch."
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "rank38229"
+
+[[weenie.emote.action]]
+type = "InqOwnsItems"
+extent = 1.0
+message = "ribbons38229"
+weenie_class_id = 38229
+stack_size = 5
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "ribbons38229"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "If you would like to play hand me 5 society ribbons and the game will begin."
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "ribbons38229"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "TacticalDefensePlayed@38229"
+min = 1
+max = 99999
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "TacticalDefensePlayed@38229"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "start38229"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TacticalDefensePlayed@38229"
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+extent = 1.0
+message = "TowerGameTurn@38229"
+min = 1
+max = 1
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TowerGameTurn@38229"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "start38229"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "TowerGameTurn@38229"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Let's see if anyone else wants a turn, if not you may play again."
+
+[[weenie.emote.action]]
+type = "Say"
+order = 1
+extent = 1.0
+message = "Would anyone else like to play?"
+
+[[weenie.emote.action]]
+type = "LocalSignal"
+order = 2
+extent = 1.0
+message = "ask"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "start38229"
+
+[[weenie.emote.action]]
+type = "SetMyQuestCompletions"
+extent = 1.0
+message = "TowerGamePlaying"
+amount = 1
+
+[[weenie.emote.action]]
+type = "EraseMyQuest"
+order = 1
+extent = 1.0
+message = "TowerGameTurn"
+
+[[weenie.emote.action]]
+type = "TakeItems"
+order = 2
+extent = 1.0
+weenie_class_id = 38229
+stack_size = 5
+
+[[weenie.emote.action]]
+type = "TakeItems"
+order = 3
+extent = 1.0
+weenie_class_id = 39637
+stack_size = -1
+
+[[weenie.emote.action]]
+type = "TakeItems"
+order = 4
+extent = 1.0
+weenie_class_id = 39736
+stack_size = -1
+
+[[weenie.emote.action]]
+type = "TakeItems"
+order = 5
+extent = 1.0
+weenie_class_id = 39737
+stack_size = -1
+
+[[weenie.emote.action]]
+type = "TakeItems"
+order = 6
+extent = 1.0
+weenie_class_id = 39740
+stack_size = -1
+
+[[weenie.emote.action]]
+type = "TakeItems"
+order = 7
+extent = 1.0
+weenie_class_id = 39741
+stack_size = -1
+
+[[weenie.emote.action]]
+type = "TakeItems"
+order = 8
+extent = 1.0
+weenie_class_id = 1004012
+stack_size = -1
+
+[[weenie.emote.action]]
+type = "TakeItems"
+order = 9
+extent = 1.0
+weenie_class_id = 39742
+stack_size = -1
+
+[[weenie.emote.action]]
+type = "TakeItems"
+order = 10
+extent = 1.0
+weenie_class_id = 39743
+stack_size = -1
+
+[[weenie.emote.action]]
+type = "TakeItems"
+order = 11
+extent = 1.0
+weenie_class_id = 39744
+stack_size = -1
+
+[[weenie.emote.action]]
+type = "Give"
+order = 12
+extent = 1.0
+weenie_class_id = 39637
+stack_size = 2
+
+[[weenie.emote.action]]
+type = "IncrementQuest"
+order = 13
+extent = 1.0
+message = "TacticalDefensePlayed"
+amount = 1
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 14
+extent = 1.0
+message = "TacticalDefenseGame"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 15
+extent = 1.0
+message = "TacticalDefenseGame"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 16
+extent = 1.0
+message = "A fine choice you will not regret. Now the game works as so. Groups of monsters will walk down that path and try to get out the end, you have to stop them. Sounds easy right?"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 17
+extent = 1.0
+message = "But you can't stop them yourself. You have to use these coins to buy towers from the Tower Distributor over there. You then hand the tower to one of those towers along the top of the game. The tower will create a battle tower on the game board."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 18
+extent = 1.0
+message = "You have to be careful because the coins you get will be limited"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 19
+extent = 1.0
+message = "Survive all the waves of monsters and you win. Good luck. The clock is already ticking."
+
+[[weenie.emote.action]]
+type = "LocalSignal"
+order = 20
+extent = 1.0
+message = "start"
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 38230
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+extent = 1.0
+message = "TowerGamePlaying@38230"
+min = 0
+max = 0
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "TowerGamePlaying@38230"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "There is a game on already. You may play when it is over."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TowerGamePlaying@38230"
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+extent = 1.0
+message = "rank38230"
+stat = 289
+min = 1001
+max = 99999
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "rank38230"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Only a Master of a society may command here. You are welcome to watch."
+
+[[weenie.emote]]
+category = "TestNoQuality"
+probability = 1.0
+quest = "rank38230"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Only a Master of a society may command here. You are welcome to watch."
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "rank38230"
+
+[[weenie.emote.action]]
+type = "InqOwnsItems"
+extent = 1.0
+message = "ribbons38230"
+weenie_class_id = 38230
+stack_size = 5
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "ribbons38230"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "If you would like to play hand me 5 society ribbons and the game will begin."
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "ribbons38230"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "TacticalDefensePlayed@38230"
+min = 1
+max = 99999
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "TacticalDefensePlayed@38230"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "start38230"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TacticalDefensePlayed@38230"
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+extent = 1.0
+message = "TowerGameTurn@38230"
+min = 1
+max = 1
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TowerGameTurn@38230"
+
+[[weenie.emote.action]]
+type = "Goto"
+extent = 1.0
+message = "start38230"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "TowerGameTurn@38230"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Let's see if anyone else wants a turn, if not you may play again."
+
+[[weenie.emote.action]]
+type = "Say"
+order = 1
+extent = 1.0
+message = "Would anyone else like to play?"
+
+[[weenie.emote.action]]
+type = "LocalSignal"
+order = 2
+extent = 1.0
+message = "ask"
+
+[[weenie.emote]]
+category = "GotoSet"
+probability = 1.0
+quest = "start38230"
+
+[[weenie.emote.action]]
+type = "SetMyQuestCompletions"
+extent = 1.0
+message = "TowerGamePlaying"
+amount = 1
+
+[[weenie.emote.action]]
+type = "EraseMyQuest"
+order = 1
+extent = 1.0
+message = "TowerGameTurn"
+
+[[weenie.emote.action]]
+type = "TakeItems"
+order = 2
+extent = 1.0
+weenie_class_id = 38230
+stack_size = 5
+
+[[weenie.emote.action]]
+type = "TakeItems"
+order = 3
+extent = 1.0
+weenie_class_id = 39637
+stack_size = -1
+
+[[weenie.emote.action]]
+type = "TakeItems"
+order = 4
+extent = 1.0
+weenie_class_id = 39736
+stack_size = -1
+
+[[weenie.emote.action]]
+type = "TakeItems"
+order = 5
+extent = 1.0
+weenie_class_id = 39737
+stack_size = -1
+
+[[weenie.emote.action]]
+type = "TakeItems"
+order = 6
+extent = 1.0
+weenie_class_id = 39740
+stack_size = -1
+
+[[weenie.emote.action]]
+type = "TakeItems"
+order = 7
+extent = 1.0
+weenie_class_id = 39741
+stack_size = -1
+
+[[weenie.emote.action]]
+type = "TakeItems"
+order = 8
+extent = 1.0
+weenie_class_id = 1004012
+stack_size = -1
+
+[[weenie.emote.action]]
+type = "TakeItems"
+order = 9
+extent = 1.0
+weenie_class_id = 39742
+stack_size = -1
+
+[[weenie.emote.action]]
+type = "TakeItems"
+order = 10
+extent = 1.0
+weenie_class_id = 39743
+stack_size = -1
+
+[[weenie.emote.action]]
+type = "TakeItems"
+order = 11
+extent = 1.0
+weenie_class_id = 39744
+stack_size = -1
+
+[[weenie.emote.action]]
+type = "Give"
+order = 12
+extent = 1.0
+weenie_class_id = 39637
+stack_size = 2
+
+[[weenie.emote.action]]
+type = "IncrementQuest"
+order = 13
+extent = 1.0
+message = "TacticalDefensePlayed"
+amount = 1
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 14
+extent = 1.0
+message = "TacticalDefenseGame"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 15
+extent = 1.0
+message = "TacticalDefenseGame"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 16
+extent = 1.0
+message = "A fine choice you will not regret. Now the game works as so. Groups of monsters will walk down that path and try to get out the end, you have to stop them. Sounds easy right?"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 17
+extent = 1.0
+message = "But you can't stop them yourself. You have to use these coins to buy towers from the Tower Distributor over there. You then hand the tower to one of those towers along the top of the game. The tower will create a battle tower on the game board."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 18
+extent = 1.0
+message = "You have to be careful because the coins you get will be limited"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 19
+extent = 1.0
+message = "Survive all the waves of monsters and you win. Good luck. The clock is already ticking."
+
+[[weenie.emote.action]]
+type = "LocalSignal"
+order = 20
+extent = 1.0
+message = "start"
+
+[[weenie.emote]]
+category = "ReceiveLocalSignal"
+probability = 1.0
+quest = "asked"
+
+[[weenie.emote.action]]
+type = "SetMyQuestCompletions"
+extent = 1.0
+message = "TowerGameTurn"
+amount = 1

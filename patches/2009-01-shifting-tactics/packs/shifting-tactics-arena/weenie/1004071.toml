@@ -1,0 +1,6488 @@
+[[weenie]]
+class = 1004071
+class_name = "gamemaster"
+type = "Creature"
+prov = { from = "authored", by = "Dereth Network", confidence = "low", note = "attributes, words and looks from his page (https://wiki.dereth.network/wiki/Game_Master) and its picture; the clothes' classes and colors are the nearest we have" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 31
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+Level = 250
+PhysicsState = 1032
+Gender = 1
+RadarBlipColor = 8
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+HeritageGroup = 1
+HearLocalSignals = 1
+HearLocalSignalsRadius = 45
+
+[weenie.bool]
+Stuck = true
+Attackable = false
+DontTurnOrMoveWhenGiving = true
+
+[weenie.float]
+UseRadius = 3.0
+
+[weenie.string]
+Name = "Game Master"
+
+[weenie.did]
+Setup = 0x02000001
+MotionTable = 0x09000001
+SoundTable = 0x20000001
+CombatTable = 0x30000000
+PaletteBase = 0x0400007E
+Icon = 0x06001036
+
+[weenie.attribute]
+Strength = { init_level = 200 }
+Endurance = { init_level = 250 }
+Coordination = { init_level = 320 }
+Quickness = { init_level = 290 }
+Focus = { init_level = 350 }
+Self = { init_level = 350 }
+
+[weenie.vital]
+MaxHealth = { current_level = 125 }
+MaxStamina = { current_level = 250 }
+MaxMana = { current_level = 350 }
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 5913
+palette = 8
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Let's see if you have earned more tokens"
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+order = 1
+extent = 1.0
+message = "TowerCoinsPaid@0to59"
+min = 0
+max = 29
+
+[[weenie.emote]]
+category = "ReceiveLocalSignal"
+probability = 1.0
+quest = "c1"
+
+[[weenie.emote.action]]
+type = "SetMyQuestCompletions"
+extent = 1.0
+message = "TowerCoinsDue"
+amount = 1
+
+[[weenie.emote]]
+category = "ReceiveLocalSignal"
+probability = 1.0
+quest = "c2"
+
+[[weenie.emote.action]]
+type = "SetMyQuestCompletions"
+extent = 1.0
+message = "TowerCoinsDue"
+amount = 2
+
+[[weenie.emote]]
+category = "ReceiveLocalSignal"
+probability = 1.0
+quest = "c3"
+
+[[weenie.emote.action]]
+type = "SetMyQuestCompletions"
+extent = 1.0
+message = "TowerCoinsDue"
+amount = 3
+
+[[weenie.emote]]
+category = "ReceiveLocalSignal"
+probability = 1.0
+quest = "c4"
+
+[[weenie.emote.action]]
+type = "SetMyQuestCompletions"
+extent = 1.0
+message = "TowerCoinsDue"
+amount = 4
+
+[[weenie.emote]]
+category = "ReceiveLocalSignal"
+probability = 1.0
+quest = "c5"
+
+[[weenie.emote.action]]
+type = "SetMyQuestCompletions"
+extent = 1.0
+message = "TowerCoinsDue"
+amount = 5
+
+[[weenie.emote]]
+category = "ReceiveLocalSignal"
+probability = 1.0
+quest = "c6"
+
+[[weenie.emote.action]]
+type = "SetMyQuestCompletions"
+extent = 1.0
+message = "TowerCoinsDue"
+amount = 6
+
+[[weenie.emote]]
+category = "ReceiveLocalSignal"
+probability = 1.0
+quest = "c7"
+
+[[weenie.emote.action]]
+type = "SetMyQuestCompletions"
+extent = 1.0
+message = "TowerCoinsDue"
+amount = 7
+
+[[weenie.emote]]
+category = "ReceiveLocalSignal"
+probability = 1.0
+quest = "c8"
+
+[[weenie.emote.action]]
+type = "SetMyQuestCompletions"
+extent = 1.0
+message = "TowerCoinsDue"
+amount = 8
+
+[[weenie.emote]]
+category = "ReceiveLocalSignal"
+probability = 1.0
+quest = "c9"
+
+[[weenie.emote.action]]
+type = "SetMyQuestCompletions"
+extent = 1.0
+message = "TowerCoinsDue"
+amount = 9
+
+[[weenie.emote]]
+category = "ReceiveLocalSignal"
+probability = 1.0
+quest = "c10"
+
+[[weenie.emote.action]]
+type = "SetMyQuestCompletions"
+extent = 1.0
+message = "TowerCoinsDue"
+amount = 10
+
+[[weenie.emote]]
+category = "ReceiveLocalSignal"
+probability = 1.0
+quest = "c11"
+
+[[weenie.emote.action]]
+type = "SetMyQuestCompletions"
+extent = 1.0
+message = "TowerCoinsDue"
+amount = 11
+
+[[weenie.emote]]
+category = "ReceiveLocalSignal"
+probability = 1.0
+quest = "c12"
+
+[[weenie.emote.action]]
+type = "SetMyQuestCompletions"
+extent = 1.0
+message = "TowerCoinsDue"
+amount = 12
+
+[[weenie.emote]]
+category = "ReceiveLocalSignal"
+probability = 1.0
+quest = "c13"
+
+[[weenie.emote.action]]
+type = "SetMyQuestCompletions"
+extent = 1.0
+message = "TowerCoinsDue"
+amount = 13
+
+[[weenie.emote]]
+category = "ReceiveLocalSignal"
+probability = 1.0
+quest = "c14"
+
+[[weenie.emote.action]]
+type = "SetMyQuestCompletions"
+extent = 1.0
+message = "TowerCoinsDue"
+amount = 14
+
+[[weenie.emote]]
+category = "ReceiveLocalSignal"
+probability = 1.0
+quest = "c15"
+
+[[weenie.emote.action]]
+type = "SetMyQuestCompletions"
+extent = 1.0
+message = "TowerCoinsDue"
+amount = 15
+
+[[weenie.emote]]
+category = "ReceiveLocalSignal"
+probability = 1.0
+quest = "c16"
+
+[[weenie.emote.action]]
+type = "SetMyQuestCompletions"
+extent = 1.0
+message = "TowerCoinsDue"
+amount = 16
+
+[[weenie.emote]]
+category = "ReceiveLocalSignal"
+probability = 1.0
+quest = "c17"
+
+[[weenie.emote.action]]
+type = "SetMyQuestCompletions"
+extent = 1.0
+message = "TowerCoinsDue"
+amount = 17
+
+[[weenie.emote]]
+category = "ReceiveLocalSignal"
+probability = 1.0
+quest = "c18"
+
+[[weenie.emote.action]]
+type = "SetMyQuestCompletions"
+extent = 1.0
+message = "TowerCoinsDue"
+amount = 18
+
+[[weenie.emote]]
+category = "ReceiveLocalSignal"
+probability = 1.0
+quest = "c19"
+
+[[weenie.emote.action]]
+type = "SetMyQuestCompletions"
+extent = 1.0
+message = "TowerCoinsDue"
+amount = 19
+
+[[weenie.emote]]
+category = "ReceiveLocalSignal"
+probability = 1.0
+quest = "c20"
+
+[[weenie.emote.action]]
+type = "SetMyQuestCompletions"
+extent = 1.0
+message = "TowerCoinsDue"
+amount = 20
+
+[[weenie.emote]]
+category = "ReceiveLocalSignal"
+probability = 1.0
+quest = "c21"
+
+[[weenie.emote.action]]
+type = "SetMyQuestCompletions"
+extent = 1.0
+message = "TowerCoinsDue"
+amount = 21
+
+[[weenie.emote]]
+category = "ReceiveLocalSignal"
+probability = 1.0
+quest = "c22"
+
+[[weenie.emote.action]]
+type = "SetMyQuestCompletions"
+extent = 1.0
+message = "TowerCoinsDue"
+amount = 22
+
+[[weenie.emote]]
+category = "ReceiveLocalSignal"
+probability = 1.0
+quest = "c23"
+
+[[weenie.emote.action]]
+type = "SetMyQuestCompletions"
+extent = 1.0
+message = "TowerCoinsDue"
+amount = 23
+
+[[weenie.emote]]
+category = "ReceiveLocalSignal"
+probability = 1.0
+quest = "c24"
+
+[[weenie.emote.action]]
+type = "SetMyQuestCompletions"
+extent = 1.0
+message = "TowerCoinsDue"
+amount = 24
+
+[[weenie.emote]]
+category = "ReceiveLocalSignal"
+probability = 1.0
+quest = "c25"
+
+[[weenie.emote.action]]
+type = "SetMyQuestCompletions"
+extent = 1.0
+message = "TowerCoinsDue"
+amount = 25
+
+[[weenie.emote]]
+category = "ReceiveLocalSignal"
+probability = 1.0
+quest = "c26"
+
+[[weenie.emote.action]]
+type = "SetMyQuestCompletions"
+extent = 1.0
+message = "TowerCoinsDue"
+amount = 26
+
+[[weenie.emote]]
+category = "ReceiveLocalSignal"
+probability = 1.0
+quest = "c27"
+
+[[weenie.emote.action]]
+type = "SetMyQuestCompletions"
+extent = 1.0
+message = "TowerCoinsDue"
+amount = 27
+
+[[weenie.emote]]
+category = "ReceiveLocalSignal"
+probability = 1.0
+quest = "c28"
+
+[[weenie.emote.action]]
+type = "SetMyQuestCompletions"
+extent = 1.0
+message = "TowerCoinsDue"
+amount = 28
+
+[[weenie.emote]]
+category = "ReceiveLocalSignal"
+probability = 1.0
+quest = "c29"
+
+[[weenie.emote.action]]
+type = "SetMyQuestCompletions"
+extent = 1.0
+message = "TowerCoinsDue"
+amount = 29
+
+[[weenie.emote]]
+category = "ReceiveLocalSignal"
+probability = 1.0
+quest = "c30"
+
+[[weenie.emote.action]]
+type = "SetMyQuestCompletions"
+extent = 1.0
+message = "TowerCoinsDue"
+amount = 30
+
+[[weenie.emote]]
+category = "ReceiveLocalSignal"
+probability = 1.0
+quest = "c31"
+
+[[weenie.emote.action]]
+type = "SetMyQuestCompletions"
+extent = 1.0
+message = "TowerCoinsDue"
+amount = 31
+
+[[weenie.emote]]
+category = "ReceiveLocalSignal"
+probability = 1.0
+quest = "c32"
+
+[[weenie.emote.action]]
+type = "SetMyQuestCompletions"
+extent = 1.0
+message = "TowerCoinsDue"
+amount = 32
+
+[[weenie.emote]]
+category = "ReceiveLocalSignal"
+probability = 1.0
+quest = "c33"
+
+[[weenie.emote.action]]
+type = "SetMyQuestCompletions"
+extent = 1.0
+message = "TowerCoinsDue"
+amount = 33
+
+[[weenie.emote]]
+category = "ReceiveLocalSignal"
+probability = 1.0
+quest = "c34"
+
+[[weenie.emote.action]]
+type = "SetMyQuestCompletions"
+extent = 1.0
+message = "TowerCoinsDue"
+amount = 34
+
+[[weenie.emote]]
+category = "ReceiveLocalSignal"
+probability = 1.0
+quest = "c35"
+
+[[weenie.emote.action]]
+type = "SetMyQuestCompletions"
+extent = 1.0
+message = "TowerCoinsDue"
+amount = 35
+
+[[weenie.emote]]
+category = "ReceiveLocalSignal"
+probability = 1.0
+quest = "c36"
+
+[[weenie.emote.action]]
+type = "SetMyQuestCompletions"
+extent = 1.0
+message = "TowerCoinsDue"
+amount = 36
+
+[[weenie.emote]]
+category = "ReceiveLocalSignal"
+probability = 1.0
+quest = "c37"
+
+[[weenie.emote.action]]
+type = "SetMyQuestCompletions"
+extent = 1.0
+message = "TowerCoinsDue"
+amount = 37
+
+[[weenie.emote]]
+category = "ReceiveLocalSignal"
+probability = 1.0
+quest = "c38"
+
+[[weenie.emote.action]]
+type = "SetMyQuestCompletions"
+extent = 1.0
+message = "TowerCoinsDue"
+amount = 38
+
+[[weenie.emote]]
+category = "ReceiveLocalSignal"
+probability = 1.0
+quest = "c39"
+
+[[weenie.emote.action]]
+type = "SetMyQuestCompletions"
+extent = 1.0
+message = "TowerCoinsDue"
+amount = 39
+
+[[weenie.emote]]
+category = "ReceiveLocalSignal"
+probability = 1.0
+quest = "c40"
+
+[[weenie.emote.action]]
+type = "SetMyQuestCompletions"
+extent = 1.0
+message = "TowerCoinsDue"
+amount = 40
+
+[[weenie.emote]]
+category = "ReceiveLocalSignal"
+probability = 1.0
+quest = "c41"
+
+[[weenie.emote.action]]
+type = "SetMyQuestCompletions"
+extent = 1.0
+message = "TowerCoinsDue"
+amount = 41
+
+[[weenie.emote]]
+category = "ReceiveLocalSignal"
+probability = 1.0
+quest = "c42"
+
+[[weenie.emote.action]]
+type = "SetMyQuestCompletions"
+extent = 1.0
+message = "TowerCoinsDue"
+amount = 42
+
+[[weenie.emote]]
+category = "ReceiveLocalSignal"
+probability = 1.0
+quest = "c43"
+
+[[weenie.emote.action]]
+type = "SetMyQuestCompletions"
+extent = 1.0
+message = "TowerCoinsDue"
+amount = 43
+
+[[weenie.emote]]
+category = "ReceiveLocalSignal"
+probability = 1.0
+quest = "c44"
+
+[[weenie.emote.action]]
+type = "SetMyQuestCompletions"
+extent = 1.0
+message = "TowerCoinsDue"
+amount = 44
+
+[[weenie.emote]]
+category = "ReceiveLocalSignal"
+probability = 1.0
+quest = "c45"
+
+[[weenie.emote.action]]
+type = "SetMyQuestCompletions"
+extent = 1.0
+message = "TowerCoinsDue"
+amount = 45
+
+[[weenie.emote]]
+category = "ReceiveLocalSignal"
+probability = 1.0
+quest = "c46"
+
+[[weenie.emote.action]]
+type = "SetMyQuestCompletions"
+extent = 1.0
+message = "TowerCoinsDue"
+amount = 46
+
+[[weenie.emote]]
+category = "ReceiveLocalSignal"
+probability = 1.0
+quest = "c47"
+
+[[weenie.emote.action]]
+type = "SetMyQuestCompletions"
+extent = 1.0
+message = "TowerCoinsDue"
+amount = 47
+
+[[weenie.emote]]
+category = "ReceiveLocalSignal"
+probability = 1.0
+quest = "c48"
+
+[[weenie.emote.action]]
+type = "SetMyQuestCompletions"
+extent = 1.0
+message = "TowerCoinsDue"
+amount = 48
+
+[[weenie.emote]]
+category = "ReceiveLocalSignal"
+probability = 1.0
+quest = "c49"
+
+[[weenie.emote.action]]
+type = "SetMyQuestCompletions"
+extent = 1.0
+message = "TowerCoinsDue"
+amount = 49
+
+[[weenie.emote]]
+category = "ReceiveLocalSignal"
+probability = 1.0
+quest = "c50"
+
+[[weenie.emote.action]]
+type = "SetMyQuestCompletions"
+extent = 1.0
+message = "TowerCoinsDue"
+amount = 50
+
+[[weenie.emote]]
+category = "ReceiveLocalSignal"
+probability = 1.0
+quest = "c51"
+
+[[weenie.emote.action]]
+type = "SetMyQuestCompletions"
+extent = 1.0
+message = "TowerCoinsDue"
+amount = 51
+
+[[weenie.emote]]
+category = "ReceiveLocalSignal"
+probability = 1.0
+quest = "c52"
+
+[[weenie.emote.action]]
+type = "SetMyQuestCompletions"
+extent = 1.0
+message = "TowerCoinsDue"
+amount = 52
+
+[[weenie.emote]]
+category = "ReceiveLocalSignal"
+probability = 1.0
+quest = "c53"
+
+[[weenie.emote.action]]
+type = "SetMyQuestCompletions"
+extent = 1.0
+message = "TowerCoinsDue"
+amount = 53
+
+[[weenie.emote]]
+category = "ReceiveLocalSignal"
+probability = 1.0
+quest = "c54"
+
+[[weenie.emote.action]]
+type = "SetMyQuestCompletions"
+extent = 1.0
+message = "TowerCoinsDue"
+amount = 54
+
+[[weenie.emote]]
+category = "ReceiveLocalSignal"
+probability = 1.0
+quest = "c55"
+
+[[weenie.emote.action]]
+type = "SetMyQuestCompletions"
+extent = 1.0
+message = "TowerCoinsDue"
+amount = 55
+
+[[weenie.emote]]
+category = "ReceiveLocalSignal"
+probability = 1.0
+quest = "c56"
+
+[[weenie.emote.action]]
+type = "SetMyQuestCompletions"
+extent = 1.0
+message = "TowerCoinsDue"
+amount = 56
+
+[[weenie.emote]]
+category = "ReceiveLocalSignal"
+probability = 1.0
+quest = "c57"
+
+[[weenie.emote.action]]
+type = "SetMyQuestCompletions"
+extent = 1.0
+message = "TowerCoinsDue"
+amount = 57
+
+[[weenie.emote]]
+category = "ReceiveLocalSignal"
+probability = 1.0
+quest = "c58"
+
+[[weenie.emote.action]]
+type = "SetMyQuestCompletions"
+extent = 1.0
+message = "TowerCoinsDue"
+amount = 58
+
+[[weenie.emote]]
+category = "ReceiveLocalSignal"
+probability = 1.0
+quest = "c59"
+
+[[weenie.emote.action]]
+type = "SetMyQuestCompletions"
+extent = 1.0
+message = "TowerCoinsDue"
+amount = 59
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TowerCoinsPaid@0to1"
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+extent = 1.0
+message = "TowerCoinsDue@first1"
+min = 1
+max = 999
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "TowerCoinsPaid@0to1"
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+extent = 1.0
+message = "TowerCoinsDue@first2"
+min = 2
+max = 999
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TowerCoinsPaid@0to3"
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+extent = 1.0
+message = "TowerCoinsPaid@0to1"
+min = 0
+max = 0
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TowerCoinsPaid@2to3"
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+extent = 1.0
+message = "TowerCoinsDue@first3"
+min = 3
+max = 999
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "TowerCoinsPaid@2to3"
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+extent = 1.0
+message = "TowerCoinsDue@first4"
+min = 4
+max = 999
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "TowerCoinsPaid@0to3"
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+extent = 1.0
+message = "TowerCoinsPaid@2to3"
+min = 0
+max = 2
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TowerCoinsPaid@0to7"
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+extent = 1.0
+message = "TowerCoinsPaid@0to3"
+min = 0
+max = 1
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TowerCoinsPaid@4to5"
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+extent = 1.0
+message = "TowerCoinsDue@first5"
+min = 5
+max = 999
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "TowerCoinsPaid@4to5"
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+extent = 1.0
+message = "TowerCoinsDue@first6"
+min = 6
+max = 999
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TowerCoinsPaid@4to7"
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+extent = 1.0
+message = "TowerCoinsPaid@4to5"
+min = 0
+max = 4
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TowerCoinsPaid@6to7"
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+extent = 1.0
+message = "TowerCoinsDue@first7"
+min = 7
+max = 999
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "TowerCoinsPaid@6to7"
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+extent = 1.0
+message = "TowerCoinsDue@first8"
+min = 8
+max = 999
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "TowerCoinsPaid@4to7"
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+extent = 1.0
+message = "TowerCoinsPaid@6to7"
+min = 0
+max = 6
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "TowerCoinsPaid@0to7"
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+extent = 1.0
+message = "TowerCoinsPaid@4to7"
+min = 0
+max = 5
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TowerCoinsPaid@0to14"
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+extent = 1.0
+message = "TowerCoinsPaid@0to7"
+min = 0
+max = 3
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TowerCoinsPaid@8to9"
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+extent = 1.0
+message = "TowerCoinsDue@first9"
+min = 9
+max = 999
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "TowerCoinsPaid@8to9"
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+extent = 1.0
+message = "TowerCoinsDue@first10"
+min = 10
+max = 999
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TowerCoinsPaid@8to11"
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+extent = 1.0
+message = "TowerCoinsPaid@8to9"
+min = 0
+max = 8
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TowerCoinsPaid@10to11"
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+extent = 1.0
+message = "TowerCoinsDue@first11"
+min = 11
+max = 999
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "TowerCoinsPaid@10to11"
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+extent = 1.0
+message = "TowerCoinsDue@first12"
+min = 12
+max = 999
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "TowerCoinsPaid@8to11"
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+extent = 1.0
+message = "TowerCoinsPaid@10to11"
+min = 0
+max = 10
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TowerCoinsPaid@8to14"
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+extent = 1.0
+message = "TowerCoinsPaid@8to11"
+min = 0
+max = 9
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TowerCoinsPaid@12to13"
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+extent = 1.0
+message = "TowerCoinsDue@first13"
+min = 13
+max = 999
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "TowerCoinsPaid@12to13"
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+extent = 1.0
+message = "TowerCoinsDue@first14"
+min = 14
+max = 999
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TowerCoinsPaid@12to14"
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+extent = 1.0
+message = "TowerCoinsPaid@12to13"
+min = 0
+max = 12
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "TowerCoinsPaid@12to14"
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+extent = 1.0
+message = "TowerCoinsDue@first15"
+min = 15
+max = 999
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "TowerCoinsPaid@8to14"
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+extent = 1.0
+message = "TowerCoinsPaid@12to14"
+min = 0
+max = 13
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "TowerCoinsPaid@0to14"
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+extent = 1.0
+message = "TowerCoinsPaid@8to14"
+min = 0
+max = 11
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TowerCoinsPaid@0to29"
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+extent = 1.0
+message = "TowerCoinsPaid@0to14"
+min = 0
+max = 7
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TowerCoinsPaid@15to16"
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+extent = 1.0
+message = "TowerCoinsDue@first16"
+min = 16
+max = 999
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "TowerCoinsPaid@15to16"
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+extent = 1.0
+message = "TowerCoinsDue@first17"
+min = 17
+max = 999
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TowerCoinsPaid@15to18"
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+extent = 1.0
+message = "TowerCoinsPaid@15to16"
+min = 0
+max = 15
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TowerCoinsPaid@17to18"
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+extent = 1.0
+message = "TowerCoinsDue@first18"
+min = 18
+max = 999
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "TowerCoinsPaid@17to18"
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+extent = 1.0
+message = "TowerCoinsDue@first19"
+min = 19
+max = 999
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "TowerCoinsPaid@15to18"
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+extent = 1.0
+message = "TowerCoinsPaid@17to18"
+min = 0
+max = 17
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TowerCoinsPaid@15to22"
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+extent = 1.0
+message = "TowerCoinsPaid@15to18"
+min = 0
+max = 16
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TowerCoinsPaid@19to20"
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+extent = 1.0
+message = "TowerCoinsDue@first20"
+min = 20
+max = 999
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "TowerCoinsPaid@19to20"
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+extent = 1.0
+message = "TowerCoinsDue@first21"
+min = 21
+max = 999
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TowerCoinsPaid@19to22"
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+extent = 1.0
+message = "TowerCoinsPaid@19to20"
+min = 0
+max = 19
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TowerCoinsPaid@21to22"
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+extent = 1.0
+message = "TowerCoinsDue@first22"
+min = 22
+max = 999
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "TowerCoinsPaid@21to22"
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+extent = 1.0
+message = "TowerCoinsDue@first23"
+min = 23
+max = 999
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "TowerCoinsPaid@19to22"
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+extent = 1.0
+message = "TowerCoinsPaid@21to22"
+min = 0
+max = 21
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "TowerCoinsPaid@15to22"
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+extent = 1.0
+message = "TowerCoinsPaid@19to22"
+min = 0
+max = 20
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TowerCoinsPaid@15to29"
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+extent = 1.0
+message = "TowerCoinsPaid@15to22"
+min = 0
+max = 18
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TowerCoinsPaid@23to24"
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+extent = 1.0
+message = "TowerCoinsDue@first24"
+min = 24
+max = 999
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "TowerCoinsPaid@23to24"
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+extent = 1.0
+message = "TowerCoinsDue@first25"
+min = 25
+max = 999
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TowerCoinsPaid@23to26"
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+extent = 1.0
+message = "TowerCoinsPaid@23to24"
+min = 0
+max = 23
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TowerCoinsPaid@25to26"
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+extent = 1.0
+message = "TowerCoinsDue@first26"
+min = 26
+max = 999
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "TowerCoinsPaid@25to26"
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+extent = 1.0
+message = "TowerCoinsDue@first27"
+min = 27
+max = 999
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "TowerCoinsPaid@23to26"
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+extent = 1.0
+message = "TowerCoinsPaid@25to26"
+min = 0
+max = 25
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TowerCoinsPaid@23to29"
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+extent = 1.0
+message = "TowerCoinsPaid@23to26"
+min = 0
+max = 24
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TowerCoinsPaid@27to28"
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+extent = 1.0
+message = "TowerCoinsDue@first28"
+min = 28
+max = 999
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "TowerCoinsPaid@27to28"
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+extent = 1.0
+message = "TowerCoinsDue@first29"
+min = 29
+max = 999
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TowerCoinsPaid@27to29"
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+extent = 1.0
+message = "TowerCoinsPaid@27to28"
+min = 0
+max = 27
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "TowerCoinsPaid@27to29"
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+extent = 1.0
+message = "TowerCoinsDue@first30"
+min = 30
+max = 999
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "TowerCoinsPaid@23to29"
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+extent = 1.0
+message = "TowerCoinsPaid@27to29"
+min = 0
+max = 28
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "TowerCoinsPaid@15to29"
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+extent = 1.0
+message = "TowerCoinsPaid@23to29"
+min = 0
+max = 26
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "TowerCoinsPaid@0to29"
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+extent = 1.0
+message = "TowerCoinsPaid@15to29"
+min = 0
+max = 22
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TowerCoinsPaid@0to59"
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+extent = 1.0
+message = "TowerCoinsPaid@0to29"
+min = 0
+max = 14
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TowerCoinsPaid@30to31"
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+extent = 1.0
+message = "TowerCoinsDue@first31"
+min = 31
+max = 999
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "TowerCoinsPaid@30to31"
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+extent = 1.0
+message = "TowerCoinsDue@first32"
+min = 32
+max = 999
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TowerCoinsPaid@30to33"
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+extent = 1.0
+message = "TowerCoinsPaid@30to31"
+min = 0
+max = 30
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TowerCoinsPaid@32to33"
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+extent = 1.0
+message = "TowerCoinsDue@first33"
+min = 33
+max = 999
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "TowerCoinsPaid@32to33"
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+extent = 1.0
+message = "TowerCoinsDue@first34"
+min = 34
+max = 999
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "TowerCoinsPaid@30to33"
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+extent = 1.0
+message = "TowerCoinsPaid@32to33"
+min = 0
+max = 32
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TowerCoinsPaid@30to37"
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+extent = 1.0
+message = "TowerCoinsPaid@30to33"
+min = 0
+max = 31
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TowerCoinsPaid@34to35"
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+extent = 1.0
+message = "TowerCoinsDue@first35"
+min = 35
+max = 999
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "TowerCoinsPaid@34to35"
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+extent = 1.0
+message = "TowerCoinsDue@first36"
+min = 36
+max = 999
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TowerCoinsPaid@34to37"
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+extent = 1.0
+message = "TowerCoinsPaid@34to35"
+min = 0
+max = 34
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TowerCoinsPaid@36to37"
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+extent = 1.0
+message = "TowerCoinsDue@first37"
+min = 37
+max = 999
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "TowerCoinsPaid@36to37"
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+extent = 1.0
+message = "TowerCoinsDue@first38"
+min = 38
+max = 999
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "TowerCoinsPaid@34to37"
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+extent = 1.0
+message = "TowerCoinsPaid@36to37"
+min = 0
+max = 36
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "TowerCoinsPaid@30to37"
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+extent = 1.0
+message = "TowerCoinsPaid@34to37"
+min = 0
+max = 35
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TowerCoinsPaid@30to44"
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+extent = 1.0
+message = "TowerCoinsPaid@30to37"
+min = 0
+max = 33
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TowerCoinsPaid@38to39"
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+extent = 1.0
+message = "TowerCoinsDue@first39"
+min = 39
+max = 999
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "TowerCoinsPaid@38to39"
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+extent = 1.0
+message = "TowerCoinsDue@first40"
+min = 40
+max = 999
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TowerCoinsPaid@38to41"
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+extent = 1.0
+message = "TowerCoinsPaid@38to39"
+min = 0
+max = 38
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TowerCoinsPaid@40to41"
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+extent = 1.0
+message = "TowerCoinsDue@first41"
+min = 41
+max = 999
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "TowerCoinsPaid@40to41"
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+extent = 1.0
+message = "TowerCoinsDue@first42"
+min = 42
+max = 999
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "TowerCoinsPaid@38to41"
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+extent = 1.0
+message = "TowerCoinsPaid@40to41"
+min = 0
+max = 40
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TowerCoinsPaid@38to44"
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+extent = 1.0
+message = "TowerCoinsPaid@38to41"
+min = 0
+max = 39
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TowerCoinsPaid@42to43"
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+extent = 1.0
+message = "TowerCoinsDue@first43"
+min = 43
+max = 999
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "TowerCoinsPaid@42to43"
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+extent = 1.0
+message = "TowerCoinsDue@first44"
+min = 44
+max = 999
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TowerCoinsPaid@42to44"
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+extent = 1.0
+message = "TowerCoinsPaid@42to43"
+min = 0
+max = 42
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "TowerCoinsPaid@42to44"
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+extent = 1.0
+message = "TowerCoinsDue@first45"
+min = 45
+max = 999
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "TowerCoinsPaid@38to44"
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+extent = 1.0
+message = "TowerCoinsPaid@42to44"
+min = 0
+max = 43
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "TowerCoinsPaid@30to44"
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+extent = 1.0
+message = "TowerCoinsPaid@38to44"
+min = 0
+max = 41
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TowerCoinsPaid@30to59"
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+extent = 1.0
+message = "TowerCoinsPaid@30to44"
+min = 0
+max = 37
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TowerCoinsPaid@45to46"
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+extent = 1.0
+message = "TowerCoinsDue@first46"
+min = 46
+max = 999
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "TowerCoinsPaid@45to46"
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+extent = 1.0
+message = "TowerCoinsDue@first47"
+min = 47
+max = 999
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TowerCoinsPaid@45to48"
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+extent = 1.0
+message = "TowerCoinsPaid@45to46"
+min = 0
+max = 45
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TowerCoinsPaid@47to48"
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+extent = 1.0
+message = "TowerCoinsDue@first48"
+min = 48
+max = 999
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "TowerCoinsPaid@47to48"
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+extent = 1.0
+message = "TowerCoinsDue@first49"
+min = 49
+max = 999
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "TowerCoinsPaid@45to48"
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+extent = 1.0
+message = "TowerCoinsPaid@47to48"
+min = 0
+max = 47
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TowerCoinsPaid@45to52"
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+extent = 1.0
+message = "TowerCoinsPaid@45to48"
+min = 0
+max = 46
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TowerCoinsPaid@49to50"
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+extent = 1.0
+message = "TowerCoinsDue@first50"
+min = 50
+max = 999
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "TowerCoinsPaid@49to50"
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+extent = 1.0
+message = "TowerCoinsDue@first51"
+min = 51
+max = 999
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TowerCoinsPaid@49to52"
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+extent = 1.0
+message = "TowerCoinsPaid@49to50"
+min = 0
+max = 49
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TowerCoinsPaid@51to52"
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+extent = 1.0
+message = "TowerCoinsDue@first52"
+min = 52
+max = 999
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "TowerCoinsPaid@51to52"
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+extent = 1.0
+message = "TowerCoinsDue@first53"
+min = 53
+max = 999
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "TowerCoinsPaid@49to52"
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+extent = 1.0
+message = "TowerCoinsPaid@51to52"
+min = 0
+max = 51
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "TowerCoinsPaid@45to52"
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+extent = 1.0
+message = "TowerCoinsPaid@49to52"
+min = 0
+max = 50
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TowerCoinsPaid@45to59"
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+extent = 1.0
+message = "TowerCoinsPaid@45to52"
+min = 0
+max = 48
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TowerCoinsPaid@53to54"
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+extent = 1.0
+message = "TowerCoinsDue@first54"
+min = 54
+max = 999
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "TowerCoinsPaid@53to54"
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+extent = 1.0
+message = "TowerCoinsDue@first55"
+min = 55
+max = 999
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TowerCoinsPaid@53to56"
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+extent = 1.0
+message = "TowerCoinsPaid@53to54"
+min = 0
+max = 53
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TowerCoinsPaid@55to56"
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+extent = 1.0
+message = "TowerCoinsDue@first56"
+min = 56
+max = 999
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "TowerCoinsPaid@55to56"
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+extent = 1.0
+message = "TowerCoinsDue@first57"
+min = 57
+max = 999
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "TowerCoinsPaid@53to56"
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+extent = 1.0
+message = "TowerCoinsPaid@55to56"
+min = 0
+max = 55
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TowerCoinsPaid@53to59"
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+extent = 1.0
+message = "TowerCoinsPaid@53to56"
+min = 0
+max = 54
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TowerCoinsPaid@57to58"
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+extent = 1.0
+message = "TowerCoinsDue@first58"
+min = 58
+max = 999
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "TowerCoinsPaid@57to58"
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+extent = 1.0
+message = "TowerCoinsDue@first59"
+min = 59
+max = 999
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TowerCoinsPaid@57to59"
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+extent = 1.0
+message = "TowerCoinsPaid@57to58"
+min = 0
+max = 57
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "TowerCoinsPaid@57to59"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You have all the coins you currently need"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "TowerCoinsPaid@53to59"
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+extent = 1.0
+message = "TowerCoinsPaid@57to59"
+min = 0
+max = 58
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "TowerCoinsPaid@45to59"
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+extent = 1.0
+message = "TowerCoinsPaid@53to59"
+min = 0
+max = 56
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "TowerCoinsPaid@30to59"
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+extent = 1.0
+message = "TowerCoinsPaid@45to59"
+min = 0
+max = 52
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "TowerCoinsPaid@0to59"
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+extent = 1.0
+message = "TowerCoinsPaid@30to59"
+min = 0
+max = 44
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TowerCoinsDue@first1"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+weenie_class_id = 39637
+stack_size = 1
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "You have earned some more coins."
+
+[[weenie.emote.action]]
+type = "SetMyQuestCompletions"
+order = 2
+extent = 1.0
+message = "TowerCoinsPaid"
+amount = 1
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+order = 3
+extent = 1.0
+message = "TowerCoinsDue@2"
+min = 2
+max = 999
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "TowerCoinsDue@first1"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You have all the coins you currently need"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TowerCoinsDue@1"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+weenie_class_id = 39637
+stack_size = 1
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "You have earned some more coins."
+
+[[weenie.emote.action]]
+type = "SetMyQuestCompletions"
+order = 2
+extent = 1.0
+message = "TowerCoinsPaid"
+amount = 1
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+order = 3
+extent = 1.0
+message = "TowerCoinsDue@2"
+min = 2
+max = 999
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TowerCoinsDue@first2"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+weenie_class_id = 39637
+stack_size = 1
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "More coins coming up."
+
+[[weenie.emote.action]]
+type = "SetMyQuestCompletions"
+order = 2
+extent = 1.0
+message = "TowerCoinsPaid"
+amount = 2
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+order = 3
+extent = 1.0
+message = "TowerCoinsDue@3"
+min = 3
+max = 999
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "TowerCoinsDue@first2"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You have all the coins you currently need"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TowerCoinsDue@2"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+weenie_class_id = 39637
+stack_size = 1
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "More coins coming up."
+
+[[weenie.emote.action]]
+type = "SetMyQuestCompletions"
+order = 2
+extent = 1.0
+message = "TowerCoinsPaid"
+amount = 2
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+order = 3
+extent = 1.0
+message = "TowerCoinsDue@3"
+min = 3
+max = 999
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TowerCoinsDue@first3"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+weenie_class_id = 39637
+stack_size = 2
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "I'm just a coin machine."
+
+[[weenie.emote.action]]
+type = "SetMyQuestCompletions"
+order = 2
+extent = 1.0
+message = "TowerCoinsPaid"
+amount = 3
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+order = 3
+extent = 1.0
+message = "TowerCoinsDue@4"
+min = 4
+max = 999
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "TowerCoinsDue@first3"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You have all the coins you currently need"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TowerCoinsDue@3"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+weenie_class_id = 39637
+stack_size = 2
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "I'm just a coin machine."
+
+[[weenie.emote.action]]
+type = "SetMyQuestCompletions"
+order = 2
+extent = 1.0
+message = "TowerCoinsPaid"
+amount = 3
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+order = 3
+extent = 1.0
+message = "TowerCoinsDue@4"
+min = 4
+max = 999
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TowerCoinsDue@first4"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+weenie_class_id = 39637
+stack_size = 2
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Ching ching ching."
+
+[[weenie.emote.action]]
+type = "SetMyQuestCompletions"
+order = 2
+extent = 1.0
+message = "TowerCoinsPaid"
+amount = 4
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+order = 3
+extent = 1.0
+message = "TowerCoinsDue@5"
+min = 5
+max = 999
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "TowerCoinsDue@first4"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You have all the coins you currently need"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TowerCoinsDue@4"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+weenie_class_id = 39637
+stack_size = 2
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Ching ching ching."
+
+[[weenie.emote.action]]
+type = "SetMyQuestCompletions"
+order = 2
+extent = 1.0
+message = "TowerCoinsPaid"
+amount = 4
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+order = 3
+extent = 1.0
+message = "TowerCoinsDue@5"
+min = 5
+max = 999
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TowerCoinsDue@first5"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+weenie_class_id = 39637
+stack_size = 3
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "More coins coming up."
+
+[[weenie.emote.action]]
+type = "SetMyQuestCompletions"
+order = 2
+extent = 1.0
+message = "TowerCoinsPaid"
+amount = 5
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+order = 3
+extent = 1.0
+message = "TowerCoinsDue@6"
+min = 6
+max = 999
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "TowerCoinsDue@first5"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You have all the coins you currently need"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TowerCoinsDue@5"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+weenie_class_id = 39637
+stack_size = 3
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "More coins coming up."
+
+[[weenie.emote.action]]
+type = "SetMyQuestCompletions"
+order = 2
+extent = 1.0
+message = "TowerCoinsPaid"
+amount = 5
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+order = 3
+extent = 1.0
+message = "TowerCoinsDue@6"
+min = 6
+max = 999
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TowerCoinsDue@first6"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+weenie_class_id = 39637
+stack_size = 3
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "What you want even more coins? Fine."
+
+[[weenie.emote.action]]
+type = "SetMyQuestCompletions"
+order = 2
+extent = 1.0
+message = "TowerCoinsPaid"
+amount = 6
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+order = 3
+extent = 1.0
+message = "TowerCoinsDue@7"
+min = 7
+max = 999
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "TowerCoinsDue@first6"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You have all the coins you currently need"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TowerCoinsDue@6"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+weenie_class_id = 39637
+stack_size = 3
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "What you want even more coins? Fine."
+
+[[weenie.emote.action]]
+type = "SetMyQuestCompletions"
+order = 2
+extent = 1.0
+message = "TowerCoinsPaid"
+amount = 6
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+order = 3
+extent = 1.0
+message = "TowerCoinsDue@7"
+min = 7
+max = 999
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TowerCoinsDue@first7"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+weenie_class_id = 39637
+stack_size = 3
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "To be honest I didn't think you would make it this far, let me make sure I still have some coins left."
+
+[[weenie.emote.action]]
+type = "SetMyQuestCompletions"
+order = 2
+extent = 1.0
+message = "TowerCoinsPaid"
+amount = 7
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+order = 3
+extent = 1.0
+message = "TowerCoinsDue@8"
+min = 8
+max = 999
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "TowerCoinsDue@first7"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You have all the coins you currently need"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TowerCoinsDue@7"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+weenie_class_id = 39637
+stack_size = 3
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "To be honest I didn't think you would make it this far, let me make sure I still have some coins left."
+
+[[weenie.emote.action]]
+type = "SetMyQuestCompletions"
+order = 2
+extent = 1.0
+message = "TowerCoinsPaid"
+amount = 7
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+order = 3
+extent = 1.0
+message = "TowerCoinsDue@8"
+min = 8
+max = 999
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TowerCoinsDue@first8"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+weenie_class_id = 39637
+stack_size = 3
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Yeah you know the drill by now."
+
+[[weenie.emote.action]]
+type = "SetMyQuestCompletions"
+order = 2
+extent = 1.0
+message = "TowerCoinsPaid"
+amount = 8
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+order = 3
+extent = 1.0
+message = "TowerCoinsDue@9"
+min = 9
+max = 999
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "TowerCoinsDue@first8"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You have all the coins you currently need"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TowerCoinsDue@8"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+weenie_class_id = 39637
+stack_size = 3
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Yeah you know the drill by now."
+
+[[weenie.emote.action]]
+type = "SetMyQuestCompletions"
+order = 2
+extent = 1.0
+message = "TowerCoinsPaid"
+amount = 8
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+order = 3
+extent = 1.0
+message = "TowerCoinsDue@9"
+min = 9
+max = 999
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TowerCoinsDue@first9"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+weenie_class_id = 39637
+stack_size = 4
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "These coins aren't cheap to make you know"
+
+[[weenie.emote.action]]
+type = "SetMyQuestCompletions"
+order = 2
+extent = 1.0
+message = "TowerCoinsPaid"
+amount = 9
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+order = 3
+extent = 1.0
+message = "TowerCoinsDue@10"
+min = 10
+max = 999
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "TowerCoinsDue@first9"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You have all the coins you currently need"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TowerCoinsDue@9"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+weenie_class_id = 39637
+stack_size = 4
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "These coins aren't cheap to make you know"
+
+[[weenie.emote.action]]
+type = "SetMyQuestCompletions"
+order = 2
+extent = 1.0
+message = "TowerCoinsPaid"
+amount = 9
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+order = 3
+extent = 1.0
+message = "TowerCoinsDue@10"
+min = 10
+max = 999
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TowerCoinsDue@first10"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+weenie_class_id = 39637
+stack_size = 4
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Not asking you to lose, but I've got my house riding on this match and I picked the monsters."
+
+[[weenie.emote.action]]
+type = "SetMyQuestCompletions"
+order = 2
+extent = 1.0
+message = "TowerCoinsPaid"
+amount = 10
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+order = 3
+extent = 1.0
+message = "TowerCoinsDue@11"
+min = 11
+max = 999
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "TowerCoinsDue@first10"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You have all the coins you currently need"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TowerCoinsDue@10"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+weenie_class_id = 39637
+stack_size = 4
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Not asking you to lose, but I've got my house riding on this match and I picked the monsters."
+
+[[weenie.emote.action]]
+type = "SetMyQuestCompletions"
+order = 2
+extent = 1.0
+message = "TowerCoinsPaid"
+amount = 10
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+order = 3
+extent = 1.0
+message = "TowerCoinsDue@11"
+min = 11
+max = 999
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TowerCoinsDue@first11"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+weenie_class_id = 39637
+stack_size = 4
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Sorry I've run out of coins to give you. Just kidding."
+
+[[weenie.emote.action]]
+type = "SetMyQuestCompletions"
+order = 2
+extent = 1.0
+message = "TowerCoinsPaid"
+amount = 11
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+order = 3
+extent = 1.0
+message = "TowerCoinsDue@12"
+min = 12
+max = 999
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "TowerCoinsDue@first11"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You have all the coins you currently need"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TowerCoinsDue@11"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+weenie_class_id = 39637
+stack_size = 4
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Sorry I've run out of coins to give you. Just kidding."
+
+[[weenie.emote.action]]
+type = "SetMyQuestCompletions"
+order = 2
+extent = 1.0
+message = "TowerCoinsPaid"
+amount = 11
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+order = 3
+extent = 1.0
+message = "TowerCoinsDue@12"
+min = 12
+max = 999
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TowerCoinsDue@first12"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+weenie_class_id = 39637
+stack_size = 4
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "No really this time I am out of coins."
+
+[[weenie.emote.action]]
+type = "SetMyQuestCompletions"
+order = 2
+extent = 1.0
+message = "TowerCoinsPaid"
+amount = 12
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+order = 3
+extent = 1.0
+message = "TowerCoinsDue@13"
+min = 13
+max = 999
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "TowerCoinsDue@first12"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You have all the coins you currently need"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TowerCoinsDue@12"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+weenie_class_id = 39637
+stack_size = 4
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "No really this time I am out of coins."
+
+[[weenie.emote.action]]
+type = "SetMyQuestCompletions"
+order = 2
+extent = 1.0
+message = "TowerCoinsPaid"
+amount = 12
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+order = 3
+extent = 1.0
+message = "TowerCoinsDue@13"
+min = 13
+max = 999
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TowerCoinsDue@first13"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+weenie_class_id = 39637
+stack_size = 5
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Alright I was joking before which is why this is embarrasing but... I'm out of coins."
+
+[[weenie.emote.action]]
+type = "SetMyQuestCompletions"
+order = 2
+extent = 1.0
+message = "TowerCoinsPaid"
+amount = 13
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+order = 3
+extent = 1.0
+message = "TowerCoinsDue@14"
+min = 14
+max = 999
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "TowerCoinsDue@first13"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You have all the coins you currently need"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TowerCoinsDue@13"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+weenie_class_id = 39637
+stack_size = 5
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Alright I was joking before which is why this is embarrasing but... I'm out of coins."
+
+[[weenie.emote.action]]
+type = "SetMyQuestCompletions"
+order = 2
+extent = 1.0
+message = "TowerCoinsPaid"
+amount = 13
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+order = 3
+extent = 1.0
+message = "TowerCoinsDue@14"
+min = 14
+max = 999
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TowerCoinsDue@first14"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+weenie_class_id = 39637
+stack_size = 5
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Ok I do have plenty of coins, they're pretty cheap to make with all of those toxic metals."
+
+[[weenie.emote.action]]
+type = "SetMyQuestCompletions"
+order = 2
+extent = 1.0
+message = "TowerCoinsPaid"
+amount = 14
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+order = 3
+extent = 1.0
+message = "TowerCoinsDue@15"
+min = 15
+max = 999
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "TowerCoinsDue@first14"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You have all the coins you currently need"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TowerCoinsDue@14"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+weenie_class_id = 39637
+stack_size = 5
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Ok I do have plenty of coins, they're pretty cheap to make with all of those toxic metals."
+
+[[weenie.emote.action]]
+type = "SetMyQuestCompletions"
+order = 2
+extent = 1.0
+message = "TowerCoinsPaid"
+amount = 14
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+order = 3
+extent = 1.0
+message = "TowerCoinsDue@15"
+min = 15
+max = 999
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TowerCoinsDue@first15"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+weenie_class_id = 39637
+stack_size = 5
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Don't you feel at all bad that you're killing hundreds of tiny monsters?"
+
+[[weenie.emote.action]]
+type = "SetMyQuestCompletions"
+order = 2
+extent = 1.0
+message = "TowerCoinsPaid"
+amount = 15
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+order = 3
+extent = 1.0
+message = "TowerCoinsDue@16"
+min = 16
+max = 999
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "TowerCoinsDue@first15"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You have all the coins you currently need"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TowerCoinsDue@15"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+weenie_class_id = 39637
+stack_size = 5
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Don't you feel at all bad that you're killing hundreds of tiny monsters?"
+
+[[weenie.emote.action]]
+type = "SetMyQuestCompletions"
+order = 2
+extent = 1.0
+message = "TowerCoinsPaid"
+amount = 15
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+order = 3
+extent = 1.0
+message = "TowerCoinsDue@16"
+min = 16
+max = 999
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TowerCoinsDue@first16"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+weenie_class_id = 39637
+stack_size = 5
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "I can't believe I'm going to lose my house because of you."
+
+[[weenie.emote.action]]
+type = "SetMyQuestCompletions"
+order = 2
+extent = 1.0
+message = "TowerCoinsPaid"
+amount = 16
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+order = 3
+extent = 1.0
+message = "TowerCoinsDue@17"
+min = 17
+max = 999
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "TowerCoinsDue@first16"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You have all the coins you currently need"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TowerCoinsDue@16"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+weenie_class_id = 39637
+stack_size = 5
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "I can't believe I'm going to lose my house because of you."
+
+[[weenie.emote.action]]
+type = "SetMyQuestCompletions"
+order = 2
+extent = 1.0
+message = "TowerCoinsPaid"
+amount = 16
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+order = 3
+extent = 1.0
+message = "TowerCoinsDue@17"
+min = 17
+max = 999
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TowerCoinsDue@first17"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+weenie_class_id = 39637
+stack_size = 6
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "I cheer everytime a little creature makes it through that maze."
+
+[[weenie.emote.action]]
+type = "SetMyQuestCompletions"
+order = 2
+extent = 1.0
+message = "TowerCoinsPaid"
+amount = 17
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+order = 3
+extent = 1.0
+message = "TowerCoinsDue@18"
+min = 18
+max = 999
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "TowerCoinsDue@first17"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You have all the coins you currently need"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TowerCoinsDue@17"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+weenie_class_id = 39637
+stack_size = 6
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "I cheer everytime a little creature makes it through that maze."
+
+[[weenie.emote.action]]
+type = "SetMyQuestCompletions"
+order = 2
+extent = 1.0
+message = "TowerCoinsPaid"
+amount = 17
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+order = 3
+extent = 1.0
+message = "TowerCoinsDue@18"
+min = 18
+max = 999
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TowerCoinsDue@first18"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+weenie_class_id = 39637
+stack_size = 6
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Hopefully someone will make a strategy game where you build bases. Bet that would be fun too."
+
+[[weenie.emote.action]]
+type = "SetMyQuestCompletions"
+order = 2
+extent = 1.0
+message = "TowerCoinsPaid"
+amount = 18
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+order = 3
+extent = 1.0
+message = "TowerCoinsDue@19"
+min = 19
+max = 999
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "TowerCoinsDue@first18"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You have all the coins you currently need"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TowerCoinsDue@18"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+weenie_class_id = 39637
+stack_size = 6
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Hopefully someone will make a strategy game where you build bases. Bet that would be fun too."
+
+[[weenie.emote.action]]
+type = "SetMyQuestCompletions"
+order = 2
+extent = 1.0
+message = "TowerCoinsPaid"
+amount = 18
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+order = 3
+extent = 1.0
+message = "TowerCoinsDue@19"
+min = 19
+max = 999
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TowerCoinsDue@first19"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+weenie_class_id = 39637
+stack_size = 6
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Admit it, you want a mini tower to defend your house now."
+
+[[weenie.emote.action]]
+type = "SetMyQuestCompletions"
+order = 2
+extent = 1.0
+message = "TowerCoinsPaid"
+amount = 19
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+order = 3
+extent = 1.0
+message = "TowerCoinsDue@20"
+min = 20
+max = 999
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "TowerCoinsDue@first19"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You have all the coins you currently need"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TowerCoinsDue@19"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+weenie_class_id = 39637
+stack_size = 6
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Admit it, you want a mini tower to defend your house now."
+
+[[weenie.emote.action]]
+type = "SetMyQuestCompletions"
+order = 2
+extent = 1.0
+message = "TowerCoinsPaid"
+amount = 19
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+order = 3
+extent = 1.0
+message = "TowerCoinsDue@20"
+min = 20
+max = 999
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TowerCoinsDue@first20"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+weenie_class_id = 39637
+stack_size = 6
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Psst. I'm really a robot, don't tell anyone."
+
+[[weenie.emote.action]]
+type = "SetMyQuestCompletions"
+order = 2
+extent = 1.0
+message = "TowerCoinsPaid"
+amount = 20
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+order = 3
+extent = 1.0
+message = "TowerCoinsDue@21"
+min = 21
+max = 999
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "TowerCoinsDue@first20"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You have all the coins you currently need"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TowerCoinsDue@20"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+weenie_class_id = 39637
+stack_size = 6
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Psst. I'm really a robot, don't tell anyone."
+
+[[weenie.emote.action]]
+type = "SetMyQuestCompletions"
+order = 2
+extent = 1.0
+message = "TowerCoinsPaid"
+amount = 20
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+order = 3
+extent = 1.0
+message = "TowerCoinsDue@21"
+min = 21
+max = 999
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TowerCoinsDue@first21"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+weenie_class_id = 39637
+stack_size = 7
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Ok, so I'm not a robot. But can you blame me for wanting to be one?"
+
+[[weenie.emote.action]]
+type = "SetMyQuestCompletions"
+order = 2
+extent = 1.0
+message = "TowerCoinsPaid"
+amount = 21
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+order = 3
+extent = 1.0
+message = "TowerCoinsDue@22"
+min = 22
+max = 999
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "TowerCoinsDue@first21"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You have all the coins you currently need"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TowerCoinsDue@21"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+weenie_class_id = 39637
+stack_size = 7
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Ok, so I'm not a robot. But can you blame me for wanting to be one?"
+
+[[weenie.emote.action]]
+type = "SetMyQuestCompletions"
+order = 2
+extent = 1.0
+message = "TowerCoinsPaid"
+amount = 21
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+order = 3
+extent = 1.0
+message = "TowerCoinsDue@22"
+min = 22
+max = 999
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TowerCoinsDue@first22"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+weenie_class_id = 39637
+stack_size = 7
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "You're almost to halfway! There's a big celebration for making it to halfway."
+
+[[weenie.emote.action]]
+type = "SetMyQuestCompletions"
+order = 2
+extent = 1.0
+message = "TowerCoinsPaid"
+amount = 22
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+order = 3
+extent = 1.0
+message = "TowerCoinsDue@23"
+min = 23
+max = 999
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "TowerCoinsDue@first22"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You have all the coins you currently need"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TowerCoinsDue@22"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+weenie_class_id = 39637
+stack_size = 7
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "You're almost to halfway! There's a big celebration for making it to halfway."
+
+[[weenie.emote.action]]
+type = "SetMyQuestCompletions"
+order = 2
+extent = 1.0
+message = "TowerCoinsPaid"
+amount = 22
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+order = 3
+extent = 1.0
+message = "TowerCoinsDue@23"
+min = 23
+max = 999
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TowerCoinsDue@first23"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+weenie_class_id = 39637
+stack_size = 7
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "So close to halfway, get ready to party!"
+
+[[weenie.emote.action]]
+type = "SetMyQuestCompletions"
+order = 2
+extent = 1.0
+message = "TowerCoinsPaid"
+amount = 23
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+order = 3
+extent = 1.0
+message = "TowerCoinsDue@24"
+min = 24
+max = 999
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "TowerCoinsDue@first23"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You have all the coins you currently need"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TowerCoinsDue@23"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+weenie_class_id = 39637
+stack_size = 7
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "So close to halfway, get ready to party!"
+
+[[weenie.emote.action]]
+type = "SetMyQuestCompletions"
+order = 2
+extent = 1.0
+message = "TowerCoinsPaid"
+amount = 23
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+order = 3
+extent = 1.0
+message = "TowerCoinsDue@24"
+min = 24
+max = 999
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TowerCoinsDue@first24"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+weenie_class_id = 39637
+stack_size = 7
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Halfway! Congratulations you get... more tokens, sorry they told me there'd be a party."
+
+[[weenie.emote.action]]
+type = "SetMyQuestCompletions"
+order = 2
+extent = 1.0
+message = "TowerCoinsPaid"
+amount = 24
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+order = 3
+extent = 1.0
+message = "TowerCoinsDue@25"
+min = 25
+max = 999
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "TowerCoinsDue@first24"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You have all the coins you currently need"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TowerCoinsDue@24"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+weenie_class_id = 39637
+stack_size = 7
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Halfway! Congratulations you get... more tokens, sorry they told me there'd be a party."
+
+[[weenie.emote.action]]
+type = "SetMyQuestCompletions"
+order = 2
+extent = 1.0
+message = "TowerCoinsPaid"
+amount = 24
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+order = 3
+extent = 1.0
+message = "TowerCoinsDue@25"
+min = 25
+max = 999
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TowerCoinsDue@first25"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+weenie_class_id = 39637
+stack_size = 8
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Man can you believe they didn't throw you a party, jerks"
+
+[[weenie.emote.action]]
+type = "SetMyQuestCompletions"
+order = 2
+extent = 1.0
+message = "TowerCoinsPaid"
+amount = 25
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+order = 3
+extent = 1.0
+message = "TowerCoinsDue@26"
+min = 26
+max = 999
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "TowerCoinsDue@first25"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You have all the coins you currently need"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TowerCoinsDue@25"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+weenie_class_id = 39637
+stack_size = 8
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Man can you believe they didn't throw you a party, jerks"
+
+[[weenie.emote.action]]
+type = "SetMyQuestCompletions"
+order = 2
+extent = 1.0
+message = "TowerCoinsPaid"
+amount = 25
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+order = 3
+extent = 1.0
+message = "TowerCoinsDue@26"
+min = 26
+max = 999
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TowerCoinsDue@first26"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+weenie_class_id = 39637
+stack_size = 8
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "I'm still mad about the party, so I'll give you some extra tokens."
+
+[[weenie.emote.action]]
+type = "SetMyQuestCompletions"
+order = 2
+extent = 1.0
+message = "TowerCoinsPaid"
+amount = 26
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+order = 3
+extent = 1.0
+message = "TowerCoinsDue@27"
+min = 27
+max = 999
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "TowerCoinsDue@first26"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You have all the coins you currently need"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TowerCoinsDue@26"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+weenie_class_id = 39637
+stack_size = 8
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "I'm still mad about the party, so I'll give you some extra tokens."
+
+[[weenie.emote.action]]
+type = "SetMyQuestCompletions"
+order = 2
+extent = 1.0
+message = "TowerCoinsPaid"
+amount = 26
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+order = 3
+extent = 1.0
+message = "TowerCoinsDue@27"
+min = 27
+max = 999
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TowerCoinsDue@first27"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+weenie_class_id = 39637
+stack_size = 8
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Actually I can't do that I'd lose my job."
+
+[[weenie.emote.action]]
+type = "SetMyQuestCompletions"
+order = 2
+extent = 1.0
+message = "TowerCoinsPaid"
+amount = 27
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+order = 3
+extent = 1.0
+message = "TowerCoinsDue@28"
+min = 28
+max = 999
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "TowerCoinsDue@first27"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You have all the coins you currently need"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TowerCoinsDue@27"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+weenie_class_id = 39637
+stack_size = 8
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Actually I can't do that I'd lose my job."
+
+[[weenie.emote.action]]
+type = "SetMyQuestCompletions"
+order = 2
+extent = 1.0
+message = "TowerCoinsPaid"
+amount = 27
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+order = 3
+extent = 1.0
+message = "TowerCoinsDue@28"
+min = 28
+max = 999
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TowerCoinsDue@first28"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+weenie_class_id = 39637
+stack_size = 8
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "This dungeon could be pretty nice with a little bit of furniture."
+
+[[weenie.emote.action]]
+type = "SetMyQuestCompletions"
+order = 2
+extent = 1.0
+message = "TowerCoinsPaid"
+amount = 28
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+order = 3
+extent = 1.0
+message = "TowerCoinsDue@29"
+min = 29
+max = 999
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "TowerCoinsDue@first28"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You have all the coins you currently need"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TowerCoinsDue@28"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+weenie_class_id = 39637
+stack_size = 8
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "This dungeon could be pretty nice with a little bit of furniture."
+
+[[weenie.emote.action]]
+type = "SetMyQuestCompletions"
+order = 2
+extent = 1.0
+message = "TowerCoinsPaid"
+amount = 28
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+order = 3
+extent = 1.0
+message = "TowerCoinsDue@29"
+min = 29
+max = 999
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TowerCoinsDue@first29"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+weenie_class_id = 39637
+stack_size = 9
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Despite what he says, this is as far as Ulgrim made it. But to be fair he was so drunk he passed out."
+
+[[weenie.emote.action]]
+type = "SetMyQuestCompletions"
+order = 2
+extent = 1.0
+message = "TowerCoinsPaid"
+amount = 29
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+order = 3
+extent = 1.0
+message = "TowerCoinsDue@30"
+min = 30
+max = 999
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "TowerCoinsDue@first29"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You have all the coins you currently need"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TowerCoinsDue@29"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+weenie_class_id = 39637
+stack_size = 9
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Despite what he says, this is as far as Ulgrim made it. But to be fair he was so drunk he passed out."
+
+[[weenie.emote.action]]
+type = "SetMyQuestCompletions"
+order = 2
+extent = 1.0
+message = "TowerCoinsPaid"
+amount = 29
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+order = 3
+extent = 1.0
+message = "TowerCoinsDue@30"
+min = 30
+max = 999
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TowerCoinsDue@first30"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+weenie_class_id = 39637
+stack_size = 9
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Want to hear a tip on how to win this? Build towers."
+
+[[weenie.emote.action]]
+type = "SetMyQuestCompletions"
+order = 2
+extent = 1.0
+message = "TowerCoinsPaid"
+amount = 30
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+order = 3
+extent = 1.0
+message = "TowerCoinsDue@31"
+min = 31
+max = 999
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "TowerCoinsDue@first30"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You have all the coins you currently need"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TowerCoinsDue@30"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+weenie_class_id = 39637
+stack_size = 9
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Want to hear a tip on how to win this? Build towers."
+
+[[weenie.emote.action]]
+type = "SetMyQuestCompletions"
+order = 2
+extent = 1.0
+message = "TowerCoinsPaid"
+amount = 30
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+order = 3
+extent = 1.0
+message = "TowerCoinsDue@31"
+min = 31
+max = 999
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TowerCoinsDue@first31"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+weenie_class_id = 39637
+stack_size = 9
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Don't lose now, that'd be embarassing"
+
+[[weenie.emote.action]]
+type = "SetMyQuestCompletions"
+order = 2
+extent = 1.0
+message = "TowerCoinsPaid"
+amount = 31
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+order = 3
+extent = 1.0
+message = "TowerCoinsDue@32"
+min = 32
+max = 999
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "TowerCoinsDue@first31"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You have all the coins you currently need"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TowerCoinsDue@31"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+weenie_class_id = 39637
+stack_size = 9
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Don't lose now, that'd be embarassing"
+
+[[weenie.emote.action]]
+type = "SetMyQuestCompletions"
+order = 2
+extent = 1.0
+message = "TowerCoinsPaid"
+amount = 31
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+order = 3
+extent = 1.0
+message = "TowerCoinsDue@32"
+min = 32
+max = 999
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TowerCoinsDue@first32"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+weenie_class_id = 39637
+stack_size = 9
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "I think I'm starting to run out of different things to say, how much longer are you going to last?"
+
+[[weenie.emote.action]]
+type = "SetMyQuestCompletions"
+order = 2
+extent = 1.0
+message = "TowerCoinsPaid"
+amount = 32
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+order = 3
+extent = 1.0
+message = "TowerCoinsDue@33"
+min = 33
+max = 999
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "TowerCoinsDue@first32"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You have all the coins you currently need"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TowerCoinsDue@32"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+weenie_class_id = 39637
+stack_size = 9
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "I think I'm starting to run out of different things to say, how much longer are you going to last?"
+
+[[weenie.emote.action]]
+type = "SetMyQuestCompletions"
+order = 2
+extent = 1.0
+message = "TowerCoinsPaid"
+amount = 32
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+order = 3
+extent = 1.0
+message = "TowerCoinsDue@33"
+min = 33
+max = 999
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TowerCoinsDue@first33"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+weenie_class_id = 39637
+stack_size = 10
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "I'm just a change machine."
+
+[[weenie.emote.action]]
+type = "SetMyQuestCompletions"
+order = 2
+extent = 1.0
+message = "TowerCoinsPaid"
+amount = 33
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+order = 3
+extent = 1.0
+message = "TowerCoinsDue@34"
+min = 34
+max = 999
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "TowerCoinsDue@first33"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You have all the coins you currently need"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TowerCoinsDue@33"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+weenie_class_id = 39637
+stack_size = 10
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "I'm just a change machine."
+
+[[weenie.emote.action]]
+type = "SetMyQuestCompletions"
+order = 2
+extent = 1.0
+message = "TowerCoinsPaid"
+amount = 33
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+order = 3
+extent = 1.0
+message = "TowerCoinsDue@34"
+min = 34
+max = 999
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TowerCoinsDue@first34"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+weenie_class_id = 39637
+stack_size = 10
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Did I already say this one?"
+
+[[weenie.emote.action]]
+type = "SetMyQuestCompletions"
+order = 2
+extent = 1.0
+message = "TowerCoinsPaid"
+amount = 34
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+order = 3
+extent = 1.0
+message = "TowerCoinsDue@35"
+min = 35
+max = 999
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "TowerCoinsDue@first34"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You have all the coins you currently need"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TowerCoinsDue@34"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+weenie_class_id = 39637
+stack_size = 10
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Did I already say this one?"
+
+[[weenie.emote.action]]
+type = "SetMyQuestCompletions"
+order = 2
+extent = 1.0
+message = "TowerCoinsPaid"
+amount = 34
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+order = 3
+extent = 1.0
+message = "TowerCoinsDue@35"
+min = 35
+max = 999
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TowerCoinsDue@first35"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+weenie_class_id = 39637
+stack_size = 10
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "I don't know if even Asheron has gotten this far. But that was because he started opening portals bringing in extra monsters, you'd think he'd learn."
+
+[[weenie.emote.action]]
+type = "SetMyQuestCompletions"
+order = 2
+extent = 1.0
+message = "TowerCoinsPaid"
+amount = 35
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+order = 3
+extent = 1.0
+message = "TowerCoinsDue@36"
+min = 36
+max = 999
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "TowerCoinsDue@first35"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You have all the coins you currently need"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TowerCoinsDue@35"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+weenie_class_id = 39637
+stack_size = 10
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "I don't know if even Asheron has gotten this far. But that was because he started opening portals bringing in extra monsters, you'd think he'd learn."
+
+[[weenie.emote.action]]
+type = "SetMyQuestCompletions"
+order = 2
+extent = 1.0
+message = "TowerCoinsPaid"
+amount = 35
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+order = 3
+extent = 1.0
+message = "TowerCoinsDue@36"
+min = 36
+max = 999
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TowerCoinsDue@first36"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+weenie_class_id = 39637
+stack_size = 10
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Do you need a roommate?"
+
+[[weenie.emote.action]]
+type = "SetMyQuestCompletions"
+order = 2
+extent = 1.0
+message = "TowerCoinsPaid"
+amount = 36
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+order = 3
+extent = 1.0
+message = "TowerCoinsDue@37"
+min = 37
+max = 999
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "TowerCoinsDue@first36"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You have all the coins you currently need"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TowerCoinsDue@36"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+weenie_class_id = 39637
+stack_size = 10
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Do you need a roommate?"
+
+[[weenie.emote.action]]
+type = "SetMyQuestCompletions"
+order = 2
+extent = 1.0
+message = "TowerCoinsPaid"
+amount = 36
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+order = 3
+extent = 1.0
+message = "TowerCoinsDue@37"
+min = 37
+max = 999
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TowerCoinsDue@first37"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+weenie_class_id = 39637
+stack_size = 11
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "No seriously I need a place to stay, I have a gambling problem"
+
+[[weenie.emote.action]]
+type = "SetMyQuestCompletions"
+order = 2
+extent = 1.0
+message = "TowerCoinsPaid"
+amount = 37
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+order = 3
+extent = 1.0
+message = "TowerCoinsDue@38"
+min = 38
+max = 999
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "TowerCoinsDue@first37"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You have all the coins you currently need"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TowerCoinsDue@37"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+weenie_class_id = 39637
+stack_size = 11
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "No seriously I need a place to stay, I have a gambling problem"
+
+[[weenie.emote.action]]
+type = "SetMyQuestCompletions"
+order = 2
+extent = 1.0
+message = "TowerCoinsPaid"
+amount = 37
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+order = 3
+extent = 1.0
+message = "TowerCoinsDue@38"
+min = 38
+max = 999
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TowerCoinsDue@first38"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+weenie_class_id = 39637
+stack_size = 11
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Want to hear a joke?"
+
+[[weenie.emote.action]]
+type = "SetMyQuestCompletions"
+order = 2
+extent = 1.0
+message = "TowerCoinsPaid"
+amount = 38
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+order = 3
+extent = 1.0
+message = "TowerCoinsDue@39"
+min = 39
+max = 999
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "TowerCoinsDue@first38"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You have all the coins you currently need"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TowerCoinsDue@38"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+weenie_class_id = 39637
+stack_size = 11
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Want to hear a joke?"
+
+[[weenie.emote.action]]
+type = "SetMyQuestCompletions"
+order = 2
+extent = 1.0
+message = "TowerCoinsPaid"
+amount = 38
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+order = 3
+extent = 1.0
+message = "TowerCoinsDue@39"
+min = 39
+max = 999
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TowerCoinsDue@first39"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+weenie_class_id = 39637
+stack_size = 11
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Well do you want to hear a joke? You have to tell me if you do."
+
+[[weenie.emote.action]]
+type = "SetMyQuestCompletions"
+order = 2
+extent = 1.0
+message = "TowerCoinsPaid"
+amount = 39
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+order = 3
+extent = 1.0
+message = "TowerCoinsDue@40"
+min = 40
+max = 999
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "TowerCoinsDue@first39"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You have all the coins you currently need"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TowerCoinsDue@39"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+weenie_class_id = 39637
+stack_size = 11
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Well do you want to hear a joke? You have to tell me if you do."
+
+[[weenie.emote.action]]
+type = "SetMyQuestCompletions"
+order = 2
+extent = 1.0
+message = "TowerCoinsPaid"
+amount = 39
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+order = 3
+extent = 1.0
+message = "TowerCoinsDue@40"
+min = 40
+max = 999
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TowerCoinsDue@first40"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+weenie_class_id = 39637
+stack_size = 11
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Guess you didn't want to hear my joke, that's fine"
+
+[[weenie.emote.action]]
+type = "SetMyQuestCompletions"
+order = 2
+extent = 1.0
+message = "TowerCoinsPaid"
+amount = 40
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+order = 3
+extent = 1.0
+message = "TowerCoinsDue@41"
+min = 41
+max = 999
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "TowerCoinsDue@first40"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You have all the coins you currently need"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TowerCoinsDue@40"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+weenie_class_id = 39637
+stack_size = 11
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Guess you didn't want to hear my joke, that's fine"
+
+[[weenie.emote.action]]
+type = "SetMyQuestCompletions"
+order = 2
+extent = 1.0
+message = "TowerCoinsPaid"
+amount = 40
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+order = 3
+extent = 1.0
+message = "TowerCoinsDue@41"
+min = 41
+max = 999
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TowerCoinsDue@first41"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+weenie_class_id = 39637
+stack_size = 12
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "You do know that if you lose past this point... they kill you."
+
+[[weenie.emote.action]]
+type = "SetMyQuestCompletions"
+order = 2
+extent = 1.0
+message = "TowerCoinsPaid"
+amount = 41
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+order = 3
+extent = 1.0
+message = "TowerCoinsDue@42"
+min = 42
+max = 999
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "TowerCoinsDue@first41"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You have all the coins you currently need"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TowerCoinsDue@41"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+weenie_class_id = 39637
+stack_size = 12
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "You do know that if you lose past this point... they kill you."
+
+[[weenie.emote.action]]
+type = "SetMyQuestCompletions"
+order = 2
+extent = 1.0
+message = "TowerCoinsPaid"
+amount = 41
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+order = 3
+extent = 1.0
+message = "TowerCoinsDue@42"
+min = 42
+max = 999
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TowerCoinsDue@first42"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+weenie_class_id = 39637
+stack_size = 12
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "If you win this, they might give you the secret society rank above Master. But you didn't hear that from me"
+
+[[weenie.emote.action]]
+type = "SetMyQuestCompletions"
+order = 2
+extent = 1.0
+message = "TowerCoinsPaid"
+amount = 42
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+order = 3
+extent = 1.0
+message = "TowerCoinsDue@43"
+min = 43
+max = 999
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "TowerCoinsDue@first42"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You have all the coins you currently need"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TowerCoinsDue@42"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+weenie_class_id = 39637
+stack_size = 12
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "If you win this, they might give you the secret society rank above Master. But you didn't hear that from me"
+
+[[weenie.emote.action]]
+type = "SetMyQuestCompletions"
+order = 2
+extent = 1.0
+message = "TowerCoinsPaid"
+amount = 42
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+order = 3
+extent = 1.0
+message = "TowerCoinsDue@43"
+min = 43
+max = 999
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TowerCoinsDue@first43"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+weenie_class_id = 39637
+stack_size = 12
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "We kill the monsters that get to the end, it's true, it's a lose lose for them. So don't feel bad that you've kill hundreds of innocent creatures"
+
+[[weenie.emote.action]]
+type = "SetMyQuestCompletions"
+order = 2
+extent = 1.0
+message = "TowerCoinsPaid"
+amount = 43
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+order = 3
+extent = 1.0
+message = "TowerCoinsDue@44"
+min = 44
+max = 999
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "TowerCoinsDue@first43"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You have all the coins you currently need"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TowerCoinsDue@43"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+weenie_class_id = 39637
+stack_size = 12
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "We kill the monsters that get to the end, it's true, it's a lose lose for them. So don't feel bad that you've kill hundreds of innocent creatures"
+
+[[weenie.emote.action]]
+type = "SetMyQuestCompletions"
+order = 2
+extent = 1.0
+message = "TowerCoinsPaid"
+amount = 43
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+order = 3
+extent = 1.0
+message = "TowerCoinsDue@44"
+min = 44
+max = 999
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TowerCoinsDue@first44"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+weenie_class_id = 39637
+stack_size = 12
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "I heard the guy who invented this game is a genius, no worries though, you don't have to be a genius to win."
+
+[[weenie.emote.action]]
+type = "SetMyQuestCompletions"
+order = 2
+extent = 1.0
+message = "TowerCoinsPaid"
+amount = 44
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+order = 3
+extent = 1.0
+message = "TowerCoinsDue@45"
+min = 45
+max = 999
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "TowerCoinsDue@first44"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You have all the coins you currently need"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TowerCoinsDue@44"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+weenie_class_id = 39637
+stack_size = 12
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "I heard the guy who invented this game is a genius, no worries though, you don't have to be a genius to win."
+
+[[weenie.emote.action]]
+type = "SetMyQuestCompletions"
+order = 2
+extent = 1.0
+message = "TowerCoinsPaid"
+amount = 44
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+order = 3
+extent = 1.0
+message = "TowerCoinsDue@45"
+min = 45
+max = 999
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TowerCoinsDue@first45"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+weenie_class_id = 39637
+stack_size = 13
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "My legs are getting tired from standing here, win or lose I don't care but hurry it up."
+
+[[weenie.emote.action]]
+type = "SetMyQuestCompletions"
+order = 2
+extent = 1.0
+message = "TowerCoinsPaid"
+amount = 45
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+order = 3
+extent = 1.0
+message = "TowerCoinsDue@46"
+min = 46
+max = 999
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "TowerCoinsDue@first45"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You have all the coins you currently need"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TowerCoinsDue@45"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+weenie_class_id = 39637
+stack_size = 13
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "My legs are getting tired from standing here, win or lose I don't care but hurry it up."
+
+[[weenie.emote.action]]
+type = "SetMyQuestCompletions"
+order = 2
+extent = 1.0
+message = "TowerCoinsPaid"
+amount = 45
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+order = 3
+extent = 1.0
+message = "TowerCoinsDue@46"
+min = 46
+max = 999
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TowerCoinsDue@first46"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+weenie_class_id = 39637
+stack_size = 13
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "So close to winning, and someone told me you get a chest for your house if you win."
+
+[[weenie.emote.action]]
+type = "SetMyQuestCompletions"
+order = 2
+extent = 1.0
+message = "TowerCoinsPaid"
+amount = 46
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+order = 3
+extent = 1.0
+message = "TowerCoinsDue@47"
+min = 47
+max = 999
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "TowerCoinsDue@first46"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You have all the coins you currently need"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TowerCoinsDue@46"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+weenie_class_id = 39637
+stack_size = 13
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "So close to winning, and someone told me you get a chest for your house if you win."
+
+[[weenie.emote.action]]
+type = "SetMyQuestCompletions"
+order = 2
+extent = 1.0
+message = "TowerCoinsPaid"
+amount = 46
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+order = 3
+extent = 1.0
+message = "TowerCoinsDue@47"
+min = 47
+max = 999
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TowerCoinsDue@first47"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+weenie_class_id = 39637
+stack_size = 13
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Ok since you're getting so close to the end I feel I should be honest. You don't get anything for winning, except that party that was supposed to be at halfway. I've been told that's ready now."
+
+[[weenie.emote.action]]
+type = "SetMyQuestCompletions"
+order = 2
+extent = 1.0
+message = "TowerCoinsPaid"
+amount = 47
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+order = 3
+extent = 1.0
+message = "TowerCoinsDue@48"
+min = 48
+max = 999
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "TowerCoinsDue@first47"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You have all the coins you currently need"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TowerCoinsDue@47"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+weenie_class_id = 39637
+stack_size = 13
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Ok since you're getting so close to the end I feel I should be honest. You don't get anything for winning, except that party that was supposed to be at halfway. I've been told that's ready now."
+
+[[weenie.emote.action]]
+type = "SetMyQuestCompletions"
+order = 2
+extent = 1.0
+message = "TowerCoinsPaid"
+amount = 47
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+order = 3
+extent = 1.0
+message = "TowerCoinsDue@48"
+min = 48
+max = 999
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TowerCoinsDue@first48"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+weenie_class_id = 39637
+stack_size = 13
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "I know you don't want to trust me after what happened when you reached halfway. But really you're getting a party this time."
+
+[[weenie.emote.action]]
+type = "SetMyQuestCompletions"
+order = 2
+extent = 1.0
+message = "TowerCoinsPaid"
+amount = 48
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+order = 3
+extent = 1.0
+message = "TowerCoinsDue@49"
+min = 49
+max = 999
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "TowerCoinsDue@first48"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You have all the coins you currently need"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TowerCoinsDue@48"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+weenie_class_id = 39637
+stack_size = 13
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "I know you don't want to trust me after what happened when you reached halfway. But really you're getting a party this time."
+
+[[weenie.emote.action]]
+type = "SetMyQuestCompletions"
+order = 2
+extent = 1.0
+message = "TowerCoinsPaid"
+amount = 48
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+order = 3
+extent = 1.0
+message = "TowerCoinsDue@49"
+min = 49
+max = 999
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TowerCoinsDue@first49"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+weenie_class_id = 39637
+stack_size = 14
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Ok there's no party, never was. I have a problem."
+
+[[weenie.emote.action]]
+type = "SetMyQuestCompletions"
+order = 2
+extent = 1.0
+message = "TowerCoinsPaid"
+amount = 49
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+order = 3
+extent = 1.0
+message = "TowerCoinsDue@50"
+min = 50
+max = 999
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "TowerCoinsDue@first49"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You have all the coins you currently need"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TowerCoinsDue@49"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+weenie_class_id = 39637
+stack_size = 14
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Ok there's no party, never was. I have a problem."
+
+[[weenie.emote.action]]
+type = "SetMyQuestCompletions"
+order = 2
+extent = 1.0
+message = "TowerCoinsPaid"
+amount = 49
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+order = 3
+extent = 1.0
+message = "TowerCoinsDue@50"
+min = 50
+max = 999
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TowerCoinsDue@first50"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+weenie_class_id = 39637
+stack_size = 14
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Well hopefully you get something for winning, I mean that would just be ridiculous if you didn't get anything."
+
+[[weenie.emote.action]]
+type = "SetMyQuestCompletions"
+order = 2
+extent = 1.0
+message = "TowerCoinsPaid"
+amount = 50
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+order = 3
+extent = 1.0
+message = "TowerCoinsDue@51"
+min = 51
+max = 999
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "TowerCoinsDue@first50"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You have all the coins you currently need"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TowerCoinsDue@50"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+weenie_class_id = 39637
+stack_size = 14
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Well hopefully you get something for winning, I mean that would just be ridiculous if you didn't get anything."
+
+[[weenie.emote.action]]
+type = "SetMyQuestCompletions"
+order = 2
+extent = 1.0
+message = "TowerCoinsPaid"
+amount = 50
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+order = 3
+extent = 1.0
+message = "TowerCoinsDue@51"
+min = 51
+max = 999
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TowerCoinsDue@first51"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+weenie_class_id = 39637
+stack_size = 15
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "This is it, the last coins. Man imagine if you lost now, I would never be able to show my face again. No pressure, good luck!"
+
+[[weenie.emote.action]]
+type = "SetMyQuestCompletions"
+order = 2
+extent = 1.0
+message = "TowerCoinsPaid"
+amount = 51
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+order = 3
+extent = 1.0
+message = "TowerCoinsDue@52"
+min = 52
+max = 999
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "TowerCoinsDue@first51"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You have all the coins you currently need"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TowerCoinsDue@51"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+weenie_class_id = 39637
+stack_size = 15
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "This is it, the last coins. Man imagine if you lost now, I would never be able to show my face again. No pressure, good luck!"
+
+[[weenie.emote.action]]
+type = "SetMyQuestCompletions"
+order = 2
+extent = 1.0
+message = "TowerCoinsPaid"
+amount = 51
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+order = 3
+extent = 1.0
+message = "TowerCoinsDue@52"
+min = 52
+max = 999
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TowerCoinsDue@first52"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+weenie_class_id = 39637
+stack_size = 15
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Really I'm out of clever things to say, from here on you get 15 tokens."
+
+[[weenie.emote.action]]
+type = "SetMyQuestCompletions"
+order = 2
+extent = 1.0
+message = "TowerCoinsPaid"
+amount = 52
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+order = 3
+extent = 1.0
+message = "TowerCoinsDue@53"
+min = 53
+max = 999
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "TowerCoinsDue@first52"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You have all the coins you currently need"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TowerCoinsDue@52"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+weenie_class_id = 39637
+stack_size = 15
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Really I'm out of clever things to say, from here on you get 15 tokens."
+
+[[weenie.emote.action]]
+type = "SetMyQuestCompletions"
+order = 2
+extent = 1.0
+message = "TowerCoinsPaid"
+amount = 52
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+order = 3
+extent = 1.0
+message = "TowerCoinsDue@53"
+min = 53
+max = 999
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TowerCoinsDue@first53"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+weenie_class_id = 39637
+stack_size = 15
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Really I'm out of clever things to say, from here on you get 15 tokens."
+
+[[weenie.emote.action]]
+type = "SetMyQuestCompletions"
+order = 2
+extent = 1.0
+message = "TowerCoinsPaid"
+amount = 53
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+order = 3
+extent = 1.0
+message = "TowerCoinsDue@54"
+min = 54
+max = 999
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "TowerCoinsDue@first53"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You have all the coins you currently need"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TowerCoinsDue@53"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+weenie_class_id = 39637
+stack_size = 15
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Really I'm out of clever things to say, from here on you get 15 tokens."
+
+[[weenie.emote.action]]
+type = "SetMyQuestCompletions"
+order = 2
+extent = 1.0
+message = "TowerCoinsPaid"
+amount = 53
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+order = 3
+extent = 1.0
+message = "TowerCoinsDue@54"
+min = 54
+max = 999
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TowerCoinsDue@first54"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+weenie_class_id = 39637
+stack_size = 15
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Really I'm out of clever things to say, from here on you get 15 tokens."
+
+[[weenie.emote.action]]
+type = "SetMyQuestCompletions"
+order = 2
+extent = 1.0
+message = "TowerCoinsPaid"
+amount = 54
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+order = 3
+extent = 1.0
+message = "TowerCoinsDue@55"
+min = 55
+max = 999
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "TowerCoinsDue@first54"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You have all the coins you currently need"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TowerCoinsDue@54"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+weenie_class_id = 39637
+stack_size = 15
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Really I'm out of clever things to say, from here on you get 15 tokens."
+
+[[weenie.emote.action]]
+type = "SetMyQuestCompletions"
+order = 2
+extent = 1.0
+message = "TowerCoinsPaid"
+amount = 54
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+order = 3
+extent = 1.0
+message = "TowerCoinsDue@55"
+min = 55
+max = 999
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TowerCoinsDue@first55"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+weenie_class_id = 39637
+stack_size = 15
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Really I'm out of clever things to say, from here on you get 15 tokens."
+
+[[weenie.emote.action]]
+type = "SetMyQuestCompletions"
+order = 2
+extent = 1.0
+message = "TowerCoinsPaid"
+amount = 55
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+order = 3
+extent = 1.0
+message = "TowerCoinsDue@56"
+min = 56
+max = 999
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "TowerCoinsDue@first55"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You have all the coins you currently need"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TowerCoinsDue@55"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+weenie_class_id = 39637
+stack_size = 15
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Really I'm out of clever things to say, from here on you get 15 tokens."
+
+[[weenie.emote.action]]
+type = "SetMyQuestCompletions"
+order = 2
+extent = 1.0
+message = "TowerCoinsPaid"
+amount = 55
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+order = 3
+extent = 1.0
+message = "TowerCoinsDue@56"
+min = 56
+max = 999
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TowerCoinsDue@first56"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+weenie_class_id = 39637
+stack_size = 15
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Really I'm out of clever things to say, from here on you get 15 tokens."
+
+[[weenie.emote.action]]
+type = "SetMyQuestCompletions"
+order = 2
+extent = 1.0
+message = "TowerCoinsPaid"
+amount = 56
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+order = 3
+extent = 1.0
+message = "TowerCoinsDue@57"
+min = 57
+max = 999
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "TowerCoinsDue@first56"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You have all the coins you currently need"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TowerCoinsDue@56"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+weenie_class_id = 39637
+stack_size = 15
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Really I'm out of clever things to say, from here on you get 15 tokens."
+
+[[weenie.emote.action]]
+type = "SetMyQuestCompletions"
+order = 2
+extent = 1.0
+message = "TowerCoinsPaid"
+amount = 56
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+order = 3
+extent = 1.0
+message = "TowerCoinsDue@57"
+min = 57
+max = 999
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TowerCoinsDue@first57"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+weenie_class_id = 39637
+stack_size = 15
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Really I'm out of clever things to say, from here on you get 15 tokens."
+
+[[weenie.emote.action]]
+type = "SetMyQuestCompletions"
+order = 2
+extent = 1.0
+message = "TowerCoinsPaid"
+amount = 57
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+order = 3
+extent = 1.0
+message = "TowerCoinsDue@58"
+min = 58
+max = 999
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "TowerCoinsDue@first57"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You have all the coins you currently need"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TowerCoinsDue@57"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+weenie_class_id = 39637
+stack_size = 15
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Really I'm out of clever things to say, from here on you get 15 tokens."
+
+[[weenie.emote.action]]
+type = "SetMyQuestCompletions"
+order = 2
+extent = 1.0
+message = "TowerCoinsPaid"
+amount = 57
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+order = 3
+extent = 1.0
+message = "TowerCoinsDue@58"
+min = 58
+max = 999
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TowerCoinsDue@first58"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+weenie_class_id = 39637
+stack_size = 15
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Really I'm out of clever things to say, from here on you get 15 tokens."
+
+[[weenie.emote.action]]
+type = "SetMyQuestCompletions"
+order = 2
+extent = 1.0
+message = "TowerCoinsPaid"
+amount = 58
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+order = 3
+extent = 1.0
+message = "TowerCoinsDue@59"
+min = 59
+max = 999
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "TowerCoinsDue@first58"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You have all the coins you currently need"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TowerCoinsDue@58"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+weenie_class_id = 39637
+stack_size = 15
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Really I'm out of clever things to say, from here on you get 15 tokens."
+
+[[weenie.emote.action]]
+type = "SetMyQuestCompletions"
+order = 2
+extent = 1.0
+message = "TowerCoinsPaid"
+amount = 58
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+order = 3
+extent = 1.0
+message = "TowerCoinsDue@59"
+min = 59
+max = 999
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TowerCoinsDue@first59"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+weenie_class_id = 39637
+stack_size = 250
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Tell you what, you can have 250 tokens and that's it, so plan the rest of your moves carefully."
+
+[[weenie.emote.action]]
+type = "SetMyQuestCompletions"
+order = 2
+extent = 1.0
+message = "TowerCoinsPaid"
+amount = 59
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "TowerCoinsDue@first59"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You have all the coins you currently need"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TowerCoinsDue@59"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+weenie_class_id = 39637
+stack_size = 250
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Tell you what, you can have 250 tokens and that's it, so plan the rest of your moves carefully."
+
+[[weenie.emote.action]]
+type = "SetMyQuestCompletions"
+order = 2
+extent = 1.0
+message = "TowerCoinsPaid"
+amount = 59

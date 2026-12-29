@@ -86,6 +86,7 @@
 - Castling on: Shoushi and Yaraq have their journeyman and full scriveners.
 - Launch: creatures stand in the right rooms in nine dungeons, and four empty places have theirs.
 - Launch: `@telepoi` finds the towns by name.
+- Shifting Tactics on: the Tactical Arena's tower defense game can be played.
 
 ## 0.2.0 (2026-12-24)
 

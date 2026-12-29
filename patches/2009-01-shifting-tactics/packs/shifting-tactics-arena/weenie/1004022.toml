@@ -1,0 +1,69 @@
+[[weenie]]
+class = 1004022
+class_name = "tacticaldefensearchertower3"
+type = "Creature"
+prov = { from = "authored", by = "Dereth Network", confidence = "low", note = "the Archer Tower on the board, level 3 (https://wiki.dereth.network/wiki/Tactical_Defense_Game). Model, color and spell are the client's own; how hard it hits (4 to 6), how far (5.0 m) and how often are ours" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 62
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 1
+Level = 1
+ArmorType = 0
+PaletteTemplate = 9
+Tolerance = 128
+TargetingTactic = 64
+PhysicsState = 3080
+Faction1Bits = 8
+XpOverride = 0
+ShowableOnRadar = 1
+
+[weenie.bool]
+Stuck = true
+Attackable = false
+Invincible = true
+NoCorpse = true
+AiUsesMana = false
+AiImmobile = true
+NeverFailCasting = true
+
+[weenie.float]
+HeartbeatInterval = 5.0
+HealthRate = 0.0
+VisualAwarenessRange = 5.0
+PowerupTime = 1.0
+DefaultScale = 1.0
+
+[weenie.string]
+Name = "Archer Tower"
+
+[weenie.did]
+Setup = 0x0200187E
+ClothingBase = 0x10000761
+Icon = 0x06001C75
+MotionTable = 0x0900015A
+CombatTable = 0x3000000B
+SoundTable = 0x20000059
+PhysicsEffectTable = 0x3400009D
+
+[weenie.attribute]
+Strength = { init_level = 10 }
+Endurance = { init_level = 10 }
+Coordination = { init_level = 10 }
+Quickness = { init_level = 10 }
+Focus = { init_level = 10 }
+Self = { init_level = 10 }
+
+[weenie.vital]
+MaxHealth = { init_level = 995, current_level = 1000 }
+MaxStamina = { init_level = 990, current_level = 1000 }
+MaxMana = { init_level = 990, current_level = 1000 }
+
+[weenie.skill]
+WarMagic = { sac = 3, init_level = 300 }
+LifeMagic = { sac = 3, init_level = 1 }
+
+[weenie.spell_book]
+4938 = 3.0

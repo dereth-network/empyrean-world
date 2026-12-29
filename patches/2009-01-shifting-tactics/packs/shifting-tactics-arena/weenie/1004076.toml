@@ -1,0 +1,274 @@
+[[weenie]]
+class = 1004076
+class_name = "supremetactician"
+type = "Creature"
+prov = { from = "authored", by = "Dereth Network", confidence = "low", note = "attributes, words and looks from his page (https://wiki.dereth.network/wiki/Supreme_Tactician) and its picture; the clothes' classes and colors are the nearest we have" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 31
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+Level = 250
+PhysicsState = 1032
+Gender = 1
+RadarBlipColor = 8
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+HeritageGroup = 3
+Lifespan = 150
+
+[weenie.bool]
+Stuck = true
+Attackable = false
+DontTurnOrMoveWhenGiving = true
+
+[weenie.float]
+UseRadius = 3.0
+
+[weenie.string]
+Name = "Supreme Tactician"
+Template = "Society Officer"
+
+[weenie.did]
+Setup = 0x02000001
+MotionTable = 0x09000001
+SoundTable = 0x20000001
+CombatTable = 0x30000000
+PaletteBase = 0x0400007E
+Icon = 0x06001036
+
+[weenie.attribute]
+Strength = { init_level = 200 }
+Endurance = { init_level = 250 }
+Coordination = { init_level = 320 }
+Quickness = { init_level = 290 }
+Focus = { init_level = 350 }
+Self = { init_level = 350 }
+
+[weenie.vital]
+MaxHealth = { current_level = 125 }
+MaxStamina = { current_level = 250 }
+MaxMana = { current_level = 350 }
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 38463
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 38464
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 38465
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 38466
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 38467
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 38468
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 38469
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 38470
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 38471
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "TacticalDefenseGame"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "TacticalDefenseGame"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "My words are for the one who won this game."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TacticalDefenseGame"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+extent = 1.0
+message = "TacticalDefenseGame"
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Congratulations! Only a worthy combatant could survive all those monsters. Take this token as a reward."
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 2
+extent = 1.0
+message = "TacticalDefenseKey"
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+order = 3
+extent = 1.0
+message = "of1"
+stat = 281
+min = 1
+max = 1
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+order = 4
+extent = 1.0
+message = "of2"
+stat = 281
+min = 2
+max = 2
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+order = 5
+extent = 1.0
+message = "of4"
+stat = 281
+min = 4
+max = 4
+
+[[weenie.emote.action]]
+type = "IncrementQuest"
+order = 6
+extent = 1.0
+message = "TacticalDefenseWins"
+amount = 1
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+order = 7
+extent = 1.0
+message = "TacticalDefenseWins@1"
+min = 1
+max = 1
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+order = 8
+extent = 1.0
+message = "TacticalDefenseWins@10"
+min = 10
+max = 10
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+order = 9
+extent = 1.0
+message = "TacticalDefenseWins@100"
+min = 100
+max = 100
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "TacticalDefenseKey"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+weenie_class_id = 38722
+stack_size = 1
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 1
+extent = 1.0
+message = "TacticalDefenseKey"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "of1"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+weenie_class_id = 38234
+stack_size = 1
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "of2"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+weenie_class_id = 38237
+stack_size = 1
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "of4"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+weenie_class_id = 38236
+stack_size = 1
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TacticalDefenseWins@1"
+
+[[weenie.emote.action]]
+type = "AddCharacterTitle"
+extent = 1.0
+amount = 664
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TacticalDefenseWins@10"
+
+[[weenie.emote.action]]
+type = "AddCharacterTitle"
+extent = 1.0
+amount = 665
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "To have won this game so many times you truly are a tactician."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TacticalDefenseWins@100"
+
+[[weenie.emote.action]]
+type = "AddCharacterTitle"
+extent = 1.0
+amount = 666

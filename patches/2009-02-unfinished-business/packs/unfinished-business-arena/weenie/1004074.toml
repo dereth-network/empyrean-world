@@ -1,0 +1,32 @@
+[[weenie]]
+class = 1004074
+prov = { from = "authored", by = "Dereth Network", confidence = "low", note = "counts the creatures that get away; 30 of them lose the game" }
+
+[[weenie.emote]]
+category = "ReceiveLocalSignal"
+probability = 1.0
+quest = "escaped"
+
+[[weenie.emote.action]]
+type = "IncrementMyQuest"
+extent = 1.0
+message = "TowerCreaturesAway"
+amount = 1
+
+[[weenie.emote.action]]
+type = "InqMyQuestSolves"
+order = 1
+extent = 1.0
+message = "TowerCreaturesAway@lost"
+min = 30
+max = 30
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "TowerCreaturesAway@lost"
+
+[[weenie.emote.action]]
+type = "LocalSignal"
+extent = 1.0
+message = "lost"

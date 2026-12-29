@@ -14,6 +14,31 @@ surviving copy in that town. A lifestone bound in a closed copy moves too.
 The choice of copy rotates among the five remaining schools. The assignment
 and the decision to keep each player's position are reconstruction choices.
 
+## Tactical Defense
+
+The tower defense game of the Tactical Arena is played by the rules of its
+[page](https://wiki.dereth.network/wiki/Tactical_Defense_Game): the 49 waves,
+the creatures' names, levels and health, the prices, the coins and what is said
+come from there. The looks of the towers and the text of the Trap Tower's shot
+come from the client. No recording shows a game, so everything else is ours: how
+many creatures a wave has, how fast they walk, when they come, how hard and how
+far a tower shoots, and the one hour between two games. The prices were kept and
+the rest chosen so that whoever buys with care wins, and whoever stops buying
+loses.
+
+- Each society has its own of the three arenas. Only the Eldrytch Web's was
+  recorded; the other two are inferred from the three being alike.
+- The towers stand where the page's later map has them. The title picture of
+  this month's client shows a few of them elsewhere, but not all of them, so
+  January's own places can't be restored. Where the Ring Towers stood is not
+  known; their five places are ours.
+- A Ring Tower's shot has no target and would pass through the creatures, so an
+  unseen spot of heat around the tower stands in for it. It also hurts a player
+  or a pet that stands in it, but nobody can get down there from the gallery.
+- A game may be lost by letting 50 creatures through. From
+  [Unfinished Business](../2009-02-unfinished-business/) on it is 30, and the
+  Ring Tower is gone.
+
 The patch notes themselves are the original game's text, so they are linked here, not copied:
 
 - [The wiki's page for Shifting Tactics](https://wiki.dereth.network/wiki/Shifting_Tactics)
