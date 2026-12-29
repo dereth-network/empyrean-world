@@ -95,8 +95,9 @@
 - Celebration: the newlyweds, their gift boxes and the royal wedding cake are at the wedding.
 - Reign of Terror: Nuhmudira is in Zaikhal and rewards the first to bring each thing she asks for.
 - July 2008: the whole server can feed the six Node Pyramids to bring out T'thuun's Minions.
-- The Nexus Core Gem and the Shroud of Levistras drop once per server; Soul Crystal and Aerbax Mask Shards come once per character.
+- The Nexus Core Gem and the Shroud of Levistras drop once per server; six players can have a Soul Crystal Shard; Aerbax Mask Shards come once per character.
 - September 2004: the first of Morgluuk's heads counts as the first and opens the Temple of Kivik Lir.
+- The Calm: three lugians build the towns' crafting forges once somebody brings them a Forge Essence.
 
 ## 0.2.0 (2026-12-24)
 
