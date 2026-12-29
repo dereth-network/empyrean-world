@@ -1,0 +1,105 @@
+[[weenie]]
+class = 80360
+prov = { from = "authored", by = "Dereth Network", note = "for the officer's own society alone, as the page has it (https://wiki.dereth.network/wiki/Mitsuhara_Ryuhi); ACE's data asks for 4 or more" }
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+order = 1
+extent = 1.0
+message = "PlayerKillerStatus_4-4"
+min = 4
+max = 4
+stat = 134
+
+[[weenie.emote]]
+category = "Generation"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "LocalBroadcast"
+extent = 1.0
+message = "%n of the Radiant Blood has arrived to reward those members of the Radiant Blood who have forsaken Asheron's protection and risked themselves in the taking of this keep."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "KeepRewardsWait"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "My records indicate I have already rewarded you for aid to our Society with the taking of this keep."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "KeepRewardsWait"
+
+[[weenie.emote.action]]
+type = "InqIntStat"
+extent = 1.0
+message = "Faction1Bits_4"
+min = 4
+max = 4
+stat = 281
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "PlayerKillerStatus_4-4"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "KeepRewardsWait"
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "Faction1Bits_4"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Well done. Very well done indeed. You have aided our Society with the taking of this keep, and helped gain us access to both the Nexus and the Market beneath our feet. Take this, from our Masters, with their gratitude."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 38917
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 2
+extent = 1.0
+message = "KeepRewardsWait"
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "PlayerKillerStatus_4-4"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "I am sorry. I only have rewards for those who have truly endangered themselves in all ways in the taking of this Ley Line Nexus."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+extent = 1.0
+message = "You must be a Player Killer to receive any rewards from this Officer."

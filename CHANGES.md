@@ -69,6 +69,10 @@
 - The Price of Loyalty on: the halls to the Harbinger have the tentacles and creatures they had on retail, not over twice as many.
 - The Risen Princess on: the Claw Master Gatekeeper can come up at all five of its places.
 - Who Watches the Virindi on: the Minor Shivering Stone lies in its igloo again, and golems or Frosts stand round it.
+- Land Control: a society holds a keep for 72 hours at first, 68 from September 2008 and 71 at the end of retail.
+- End of retail: no warnings before a keep falls to the Creeping Blight, as on retail.
+- Land Control: the reward officer pays only the society that took the keep.
+- Land Control: Crystal Arrays and supply crates come in April 2009, and the arrays' little crystals in July 2009.
 - From the Darkest Depths on: Shadow Storms and the shadows with them roam the Direlands.
 - Evolution on: Ascendant Drudges hold their weapons, and 54 creature weapons do the damage they did on retail, 33 of them by estimate.
 - Infiltration: all six Burun Kings, and the Watchers who lead to them, are there from the start.
