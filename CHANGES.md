@@ -101,7 +101,7 @@
 - The Calm: three lugians build the towns' crafting forges once somebody brings them a Forge Essence.
 - Several NPCs, such as the Arcanum Researcher and Fianhe, no longer fall silent or take an item for nothing.
 - August 2008 to July 2013: Lormish Littlefinger sells Ilnorra's experience gem.
-- Six more of retail's live events, such as the Soul Crystals, are ready for an operator to start (EVENTS.md).
+- Eight more of retail's live events, such as the Soul Crystals and the Harbinger, are ready for an operator to start (EVENTS.md).
 
 ## 0.2.0 (2026-12-24)
 

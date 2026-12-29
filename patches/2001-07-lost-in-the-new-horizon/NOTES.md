@@ -23,9 +23,24 @@ the lair's portal.
 retired. It names neither the archmages nor the month, so all of them sell it until their next lists, in May and June
 2002.
 
-## The hollow minions of the live event
+## Run live: the Virindi Death Squads
 
-Of [the minions](https://wiki.dereth.network/wiki/Tumideon_Hollow_Minion) the death squads brought, no spots are known.
+[The raids](https://wiki.dereth.network/wiki/2001/07_-_Virindi_Death_Squads) could come anywhere, and players never
+found out what brought them. The page names two places and who came there, so there is one event for each, off until
+an operator starts it:
+
+- `deathsquadcragstone`: dolls and marionettes, west of Cragstone's keep;
+- `deathsquadaerlinthe`: Tumideon Hollow Minions and Virindi Executors, beside the building where the portal to Aerlinthe
+  leads.
+
+`@event start` brings one raid, and those near read "Reality distorts as if under great pressure." Stop the event and
+start it again for the next. "Reality restores from great pressure." is the operator's to send, with `@gamecastlocalemote`.
+All of them carry Quiddity Ingots. How many come, and the spots, are ours.
+
+A raid can be made anywhere else with `@create`. The page also has the Virindi Master (11622) and the Tusker Slave (11624)
+in raids, without a place. The Virindi Observer (11621) came with them this month.
+
+August takes the events away again. Nobody knows when the raids stopped; a developer said in January 2002 that they had.
 
 ## Jaleh al-Thani
 
