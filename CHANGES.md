@@ -66,6 +66,8 @@
 - Throne of Destiny on: 19 creatures of the Platinum Legion Keep stand in their rooms again.
 - Gaining Ground on: each spot in the Killer Phyntos hive has one of three kinds by chance, not several at once.
 - From September 2013: the falling stones in Presk's Bunker hit sooner.
+- The Price of Loyalty on: the halls to the Harbinger have the tentacles and creatures they had on retail, not over twice as many.
+- The Risen Princess on: the Claw Master Gatekeeper can come up at all five of its places.
 - Who Watches the Virindi on: the Minor Shivering Stone lies in its igloo again, and golems or Frosts stand round it.
 - From the Darkest Depths on: Shadow Storms and the shadows with them roam the Direlands.
 - Evolution on: Ascendant Drudges hold their weapons, and 54 creature weapons do the damage they did on retail, 33 of them by estimate.
