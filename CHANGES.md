@@ -87,6 +87,7 @@
 - Launch: creatures stand in the right rooms in nine dungeons, and four empty places have theirs.
 - Launch: `@telepoi` finds the towns by name.
 - Shifting Tactics on: the Tactical Arena's tower defense game can be played.
+- Launch: 247 camps, vendors, lifestones and other things wait for the month retail added them.
 
 ## 0.2.0 (2026-12-24)
 
