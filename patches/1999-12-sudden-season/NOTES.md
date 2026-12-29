@@ -80,6 +80,17 @@ survives, so it is put together from later ones:
   falls in the desert.
 - The winter recedes in [Dark Thaw](../2000-01-dark-thaw/NOTES.md).
 
+Holiday lights came with the winter: a paper lantern, a stand with four
+candles and a blue lantern.
+
+- Microsoft's [picture of January 5, 2000](https://wiki.dereth.network/wiki/Sudden_Season)
+  shows the bridge into Rithwic with four candle stands, in the snow. The
+  stands' places are worked out from the bridge's corners in the picture. The
+  snow falls from two spots along the bridge, which are ours. The lights' glow
+  is the one of February 2000: January toned it down, and the first is lost.
+- The Underground City and three other places have the lights that the map of
+  February 29, 2000 still has. That they stood in December is inferred.
+
 The first surviving rooms and some
 appearances also come from later months, as named in the restore recipe.
 The shared room in Frore gained three cells. Nearby placements and portals

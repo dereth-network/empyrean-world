@@ -14,6 +14,9 @@ The snow recedes. The Gelidite leaders, Tremblant and the Great Work are
 gone. A Memorial commemorates the expedition. The town criers
 tell the news their [patch page](https://wiki.dereth.network/wiki/Dark_Thaw) quotes.
 
+The candles and the falling snow on the bridge into Rithwic go with the winter,
+which is inferred. The lights that the map of February 29, 2000 still has stay.
+
 The [return to Frore](https://www.drunkenfell.com/index.php?title=Return_to_Frore)
 still starts at the Standing Stones. Kuyiza gives new directions and Mairisa
 hands over a complete Gelidite Treasure Key. The chest now includes a Gelidite
