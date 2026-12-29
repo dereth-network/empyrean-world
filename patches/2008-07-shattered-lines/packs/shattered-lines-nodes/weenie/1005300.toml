@@ -1,0 +1,258 @@
+[[weenie]]
+class = 1005300
+class_name = "dereth1005300-aerlinthenodepyramid"
+type = "Creature"
+prov = { from = "authored", by = "Dereth Network", confidence = "low", note = "dated: the pyramid that the whole server fed in July 2008, its icon and its lines by the event's page (https://wiki.dereth.network/wiki/2008/07_-_T%27thuun_Tainted_Ley_Lines) and its own (https://wiki.dereth.network/wiki/Aerlinthe_Node_Pyramid); inferred: it is made as other things that take gifts are; its model is the one its pictures show, the Arcane Pyramid's, and its size is measured from one of them; a crystal is given back, and the Minion comes, if it is found full" }
+
+[weenie.int]
+ItemType = 16
+EncumbranceVal = 0
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+PhysicsState = 6292504
+RadarBlipColor = 8
+ShowableOnRadar = 4
+
+[weenie.bool]
+Stuck = true
+AllowGive = true
+Attackable = false
+AiImmobile = true
+DontTurnOrMoveWhenGiving = true
+NpcLooksLikeObject = true
+
+[weenie.float]
+DefaultScale = 2.5
+UseRadius = 3.0
+
+[weenie.string]
+Name = "Aerlinthe Node Pyramid"
+
+[weenie.did]
+Setup = 0x020017D7
+SoundTable = 0x20000014
+Icon = 0x06006833
+PhysicsEffectTable = 0x3400002B
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 38222
+
+[[weenie.emote.action]]
+type = "UpdateQuest"
+extent = 1.0
+message = "AerlintheNodeCrystals"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "AerlintheNodeCrystals"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "AerlintheNodeCrystals@First"
+min = 1
+max = 1
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "AerlintheNodeCrystals@First"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You are the first to contribute a Blight Crystal to this Node Pyramid."
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+order = 1
+extent = 1.0
+message = "AerlintheNodeCrystals@Full"
+min = 1000
+max = 2147483647
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "AerlintheNodeCrystals@First"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "The pyramid pulses with light as it absorbs the Blight Crystal."
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+order = 1
+extent = 1.0
+message = "AerlintheNodeCrystals@Full"
+min = 1000
+max = 2147483647
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "AerlintheNodeCrystals@Full"
+
+[[weenie.emote.action]]
+type = "LocalBroadcast"
+extent = 1.0
+message = "The pyramid goes dark, and then seems to vaporize in a column of mist. The ground trembles, and a minion of T'thuun steps forth from the fog..."
+
+[[weenie.emote.action]]
+type = "StartEvent"
+order = 1
+extent = 1.0
+message = "aerlinthenodeminion"
+
+[[weenie.emote.action]]
+type = "StopEvent"
+order = 2
+extent = 1.0
+message = "aerlinthenodefeeding"
+
+[[weenie.emote.action]]
+type = "DeleteSelf"
+order = 3
+extent = 1.0
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "AerlintheNodeCrystals"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+destination_type = 0
+weenie_class_id = 38222
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+order = 1
+extent = 1.0
+message = "AerlintheNodeCrystals@Full"
+min = 1000
+max = 2147483647
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "AerlintheNodeCrystals@FullNow"
+min = 1000
+max = 2147483647
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "AerlintheNodeCrystals@FullNow"
+
+[[weenie.emote.action]]
+type = "LocalBroadcast"
+extent = 1.0
+message = "The pyramid goes dark, and then seems to vaporize in a column of mist. The ground trembles, and a minion of T'thuun steps forth from the fog..."
+
+[[weenie.emote.action]]
+type = "StartEvent"
+order = 1
+extent = 1.0
+message = "aerlinthenodeminion"
+
+[[weenie.emote.action]]
+type = "StopEvent"
+order = 2
+extent = 1.0
+message = "aerlinthenodefeeding"
+
+[[weenie.emote.action]]
+type = "DeleteSelf"
+order = 3
+extent = 1.0
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "AerlintheNodeCrystals@FullNow"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "AerlintheNodeCrystals@900"
+min = 900
+max = 999
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "AerlintheNodeCrystals@900"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "The pyramid is almost filled with the required number of Blight Crystals."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "AerlintheNodeCrystals@900"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "AerlintheNodeCrystals@500"
+min = 500
+max = 899
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "AerlintheNodeCrystals@500"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "The pyramid pulses with a robust inner light. It has reached half strength but still requires more Blight Crystals before it becomes fully functional."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "AerlintheNodeCrystals@500"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "AerlintheNodeCrystals@1"
+min = 1
+max = 499
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "AerlintheNodeCrystals@1"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "The pyramid's light is strengthening, but there will be a long way to go before it is restored.  It has not yet reached half strength."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "AerlintheNodeCrystals@1"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "This pyramid is inactive.  It has not yet been fed with any Blight Crystals."

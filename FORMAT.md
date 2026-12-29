@@ -131,6 +131,11 @@ Other sources of items such as a vendor or a chest have their own rules. A later
 clear the list with `remove_fields = ["one_time_drops"]`. Existing items and the record of
 the drop remain. See the two Frore packs for a working example.
 
+A quest can belong to the whole server. `server = "first"` lets only the first `max_solves` players have it; a script
+claims it with `UpdateQuest`, never with `StampQuest`. `server = "total"` adds everyone's solves up to one count. An event
+with `remembered = "until_changed"` or `remembered = "for_good"` keeps its state over a restart. `"until_changed"` needs a
+later month that changes its row or removes it. See the pack `shattered-lines-nodes` for both.
+
 A `[[rules]]` row can set the world's defaults for the server's settings in `[rules.properties]`: a
 switch, a whole number, a decimal number or text. Write a decimal setting with its point, `0.0` and not
 `0`: the server ignores a value of the wrong kind and logs a warning. A value the operator has set wins.
@@ -298,6 +303,8 @@ empyrean-import world build --world world.toml [--layer <id>] --out world.pack [
     `refund = { pyreals = N }` per copy. Once a layer is written the check
     requires an entry for every removed spell and every removed class a
     character could carry.
+  - For an `item` of `quest <name>` or `event <name>`, `forget = true` ends what the server remembers of it. A month
+    that still has a remembered event remembers it anew, so remove the event as well.
   - For training, each pair below is optional and can appear once in a lineage,
     in the layer making the indicated change in `features.toml`. Characters
     created with the new rules skip the conversion. The server accounts for
