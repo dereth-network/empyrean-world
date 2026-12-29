@@ -102,6 +102,7 @@
 - Several NPCs, such as the Arcanum Researcher and Fianhe, no longer fall silent or take an item for nothing.
 - August 2008 to July 2013: Lormish Littlefinger sells Ilnorra's experience gem.
 - Eight more of retail's live events, such as the Soul Crystals and the Harbinger, are ready for an operator to start (EVENTS.md).
+- Sudden Season: snow covers the whole island, and it snows.
 
 ## 0.2.0 (2026-12-24)
 

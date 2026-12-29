@@ -381,6 +381,10 @@ empyrean-import world build --world world.toml [--layer <id>] --out world.pack [
     same in the file's second Region, `0x130F0000`, which the game draws with 3D hardware: it
     copies just those terrain types' textures. A season needs both steps. Supply any missing
     textures in an earlier step.
+  - A classic portal step `{ swaps = [[0x120000D5, 0x120001F5], [0x0500145D, 0x05001464]] }` has the
+    file's Regions name the second scenery, terrain texture or terrain palette of each pair wherever
+    the month so far names the first: a season no capture holds. The month must have the second, and
+    a Region must name the first.
   - A `[local]` step `{ layout = <layout id>, picture = <picture id>, becomes = <picture id> }` has a
     layout show another picture, such as the month's own login picture. The layout must name the first
     picture once, and the month's portal must have the second.

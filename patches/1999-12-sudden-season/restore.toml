@@ -3,7 +3,9 @@
 # regenerate it, never edit by hand.
 #
 # Portal: no capture of 1999-12's own; the month before's, with what 2000-02's adds.
-# Portal: winter colors for five terrain types, keeping the original scenes, sky and roads from portal-2002-01-03.
+# Portal: snow on the ground as in January 2002 from portal-2002-01-03 and portal-2002-01-30.
+# Portal: snow on sand, sedimentary rock, marsh and obsidian too, inferred.
+# Portal: falling snow, by the month's own sceneries, which portal-2000-02-29 still holds.
 # Portal: Frore's shared room from February 2000.
 # Portal: the crystal's motions from August 2000.
 # Cell: no capture of 1999-12's own; the month before's, with what 2000-02's adds.
@@ -15,9 +17,31 @@ base = 2112
 steps = [
   { whole = "portal-1999-10-09", removes = true },
   { adds = "portal-2000-02-29" },
-  { records = [0x040010A8, 0x040010A9, 0x05001B1B, 0x05001B1C], from = "portal-2002-01-03" },
-  { terrain_palettes = [0, 1, 3, 9, 21], from = "portal-2002-01-03" },
-  { terrain_textures = [0, 1, 3, 9, 21], from = "portal-2002-01-03" },
+  { terrain_palettes = [0], from = "portal-2002-01-03" },
+  { terrain_textures = [0], from = "portal-2002-01-03" },
+  { terrain_palettes = [1, 3, 5, 7, 8, 9, 11, 12, 14, 21], from = "portal-2002-01-30" },
+  { terrain_textures = [1, 3, 5, 7, 8, 9, 11, 12, 14, 21, 32], from = "portal-2002-01-30" },
+  { swaps = [
+    [0x0500145D, 0x05001464], [0x050014A7, 0x05001464], [0x05001467, 0x05001464], [0x05001463, 0x05001464],
+    [0x040004C0, 0x040000CF], [0x040004D8, 0x040000CF], [0x040004BC, 0x040000CF], [0x040004BE, 0x040000CF],
+  ] },
+  { swaps = [
+    [0x120000D5, 0x120001F5], [0x120000C5, 0x120001F6], [0x120000C6, 0x120001F7], [0x120000C7, 0x120001F8],
+    [0x120000C9, 0x120001F9], [0x120000C8, 0x120001FA], [0x12000009, 0x120001FB], [0x120000BF, 0x120001FC],
+    [0x120000CA, 0x120001FD], [0x120000D2, 0x120001FE], [0x120000CF, 0x120001FF], [0x120000CB, 0x12000200],
+    [0x120000CC, 0x12000201], [0x120000CD, 0x12000202], [0x120000CE, 0x12000203], [0x1200000C, 0x12000204],
+    [0x12000077, 0x12000205], [0x12000080, 0x12000206], [0x120000C0, 0x12000207], [0x120000D0, 0x12000208],
+    [0x120000D1, 0x12000209], [0x12000008, 0x1200020A], [0x1200008D, 0x1200020B], [0x1200008E, 0x1200020C],
+    [0x120000D3, 0x1200020D], [0x120000C4, 0x1200020F], [0x120000C2, 0x12000210], [0x120000C3, 0x12000211],
+    [0x120000C1, 0x12000212], [0x12000006, 0x12000213], [0x12000072, 0x12000214], [0x1200006F, 0x12000215],
+    [0x12000099, 0x12000216], [0x12000084, 0x12000217], [0x12000085, 0x12000218], [0x12000086, 0x12000219],
+    [0x12000088, 0x1200021D], [0x12000087, 0x1200021E], [0x12000089, 0x1200021F], [0x1200008A, 0x12000220],
+    [0x1200008B, 0x12000221], [0x1200008C, 0x12000222], [0x120000A5, 0x12000223], [0x120000F6, 0x1200022B],
+    [0x12000076, 0x1200022C], [0x1200010A, 0x1200022D], [0x1200010B, 0x1200022E], [0x1200010C, 0x1200022F],
+    [0x1200010D, 0x12000230], [0x1200010E, 0x12000231], [0x12000103, 0x12000232], [0x12000104, 0x12000233],
+    [0x12000101, 0x12000234], [0x12000105, 0x12000235], [0x12000102, 0x12000236], [0x12000106, 0x12000237],
+    [0x12000107, 0x12000238], [0x12000193, 0x12000239], [0x120000F8, 0x1200023A],
+  ] },
   { records = [0x0D0002AB], from = "portal-2000-02-29" },
   { records = [0x09000097, 0x030007C0, 0x030007C1], from = "portal-2000-08-22" },
 ]

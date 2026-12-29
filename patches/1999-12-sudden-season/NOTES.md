@@ -66,8 +66,21 @@ advance the whole world.
 
 ### The land and the hunt
 
-The snow uses two terrain palettes from a later winter. The rest of the
-region keeps its earlier settings. The first surviving rooms and some
+Snow covers the whole island and falls everywhere. No file of this winter
+survives, so it is put together from later ones:
+
+- The ground and the roads are those of the deepest winter that does survive,
+  January 2002. That one leaves yellow sand, sedimentary rock, marsh and
+  obsidian bare. They are white here too, which is inferred: what was written
+  in 1999 has snow lying thick in a desert town, and the entire island coated.
+- The falling snow is the month's own. The game kept 59 sceneries from this
+  winter that nothing used afterwards. Each is one of October's with falling
+  snow added, and stands in its place again. 53 are the same but for the snow;
+  six are matched by their order. Open yellow sand had none, so little snow
+  falls in the desert.
+- The winter recedes in [Dark Thaw](../2000-01-dark-thaw/NOTES.md).
+
+The first surviving rooms and some
 appearances also come from later months, as named in the restore recipe.
 The shared room in Frore gained three cells. Nearby placements and portals
 in other dungeons follow the rooms they occupied through the renumbering.
