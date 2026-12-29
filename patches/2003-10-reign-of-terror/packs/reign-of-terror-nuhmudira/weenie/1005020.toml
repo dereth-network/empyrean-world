@@ -1,0 +1,675 @@
+[[weenie]]
+class = 1005020
+class_name = "dereth1005020-nuhmudiraritus"
+type = "Creature"
+prov = { from = "source", source = "ACE-World-16PY", revision = "v0.8.8", note = "dated: Nuhmudira in Zaikhal in October 2003, her words and gifts by the event's page (https://wiki.dereth.network/wiki/2003/10_-_Ancient_Olthoi_Queen); inferred: her numbers and robe are those she has in November 2004; that one offered twice is handed back" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 31
+ItemsCapacity = -1
+ContainersCapacity = -1
+Mass = 120
+ItemUseable = 32
+Level = 275
+ArmorType = 0
+PhysicsState = 6292504
+RadarBlipColor = 8
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+
+[weenie.bool]
+Stuck = true
+AllowGive = true
+ReportCollisions = true
+Ethereal = false
+Attackable = false
+ReportCollisionsAsEnvironment = true
+AllowEdgeSlide = true
+AiImmobile = true
+
+[weenie.float]
+HeartbeatInterval = 5.0
+HeartbeatTimestamp = 0.0
+HealthRate = 0.16
+StaminaRate = 5.0
+ManaRate = 1.0
+ArmorModVsSlash = 0.9
+ArmorModVsPierce = 1.0
+ArmorModVsBludgeon = 1.1
+ArmorModVsCold = 0.4
+ArmorModVsFire = 0.4
+ArmorModVsAcid = 1.0
+ArmorModVsElectric = 0.6
+UseRadius = 3.0
+ResistSlash = 1.0
+ResistPierce = 1.0
+ResistBludgeon = 1.0
+ResistFire = 1.0
+ResistCold = 1.0
+ResistAcid = 1.0
+ResistElectric = 1.0
+ResistHealthBoost = 1.0
+ResistStaminaDrain = 1.0
+ResistStaminaBoost = 1.0
+ResistManaDrain = 1.0
+ResistManaBoost = 1.0
+ObviousRadarRange = 10.0
+ResistHealthDrain = 1.0
+
+[weenie.string]
+Name = "Nuhmudira"
+Sex = "Female"
+HeritageGroup = "Gharu'ndim"
+Template = "Archmage"
+
+[weenie.did]
+Setup = 0x0200004E
+MotionTable = 0x09000001
+SoundTable = 0x20000001
+CombatTable = 0x30000000
+Icon = 0x06001036
+
+[weenie.attribute]
+Strength = { init_level = 290 }
+Endurance = { init_level = 290 }
+Quickness = { init_level = 290 }
+Coordination = { init_level = 290 }
+Focus = { init_level = 330 }
+Self = { init_level = 330 }
+
+[weenie.vital]
+MaxHealth = { init_level = 300, current_level = 445 }
+MaxStamina = { init_level = 200, current_level = 490 }
+MaxMana = { init_level = 300, current_level = 630 }
+
+[weenie.skill]
+MeleeDefense = { sac = 2, init_level = 1, last_used_time = 2082.9114878705013 }
+MissileDefense = { sac = 2, init_level = 1, last_used_time = 2082.9114878705013 }
+UnarmedCombat = { sac = 2, init_level = 1, last_used_time = 2082.9114878705013 }
+
+[weenie.body_part]
+Head = { d_type = 4, bh = 1, hlf = 0.33, hrf = 0.33, hlb = 0.33, hrb = 0.33 }
+Chest = { d_type = 4, bh = 2, hlf = 0.44, mlf = 0.17, hrf = 0.44, mrf = 0.17, hlb = 0.44, mlb = 0.17, hrb = 0.44, mrb = 0.17 }
+Abdomen = { d_type = 4, bh = 3, mlf = 0.17, mrf = 0.17, mlb = 0.17, mrb = 0.17 }
+UpperArm = { d_type = 4, bh = 1, hlf = 0.23, mlf = 0.03, hrf = 0.23, mrf = 0.03, hlb = 0.23, mlb = 0.03, hrb = 0.23, mrb = 0.03 }
+LowerArm = { d_type = 4, bh = 2, mlf = 0.3, mrf = 0.3, mlb = 0.3, mrb = 0.3 }
+Hand = { d_type = 4, d_val = 2, d_var = 0.75, bh = 2, mlf = 0.2, mrf = 0.2, mlb = 0.2, mrb = 0.2 }
+UpperLeg = { d_type = 4, bh = 3, mlf = 0.13, llf = 0.18, mrf = 0.13, lrf = 0.18, mlb = 0.13, llb = 0.18, mrb = 0.13, lrb = 0.18 }
+LowerLeg = { d_type = 4, bh = 3, llf = 0.6, lrf = 0.6, llb = 0.6, lrb = 0.6 }
+Foot = { d_type = 4, d_val = 2, d_var = 0.75, bh = 3, llf = 0.22, lrf = 0.22, llb = 0.22, lrb = 0.22 }
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 21483
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 1
+extent = 1.0
+message = "NuhmudiraEnergyCrystal@Ask"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "NuhmudiraEnergyCrystal@Ask"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "This menace needs to end. As I stated before, if Elysa is unable to end this, I will handle it myself. This Ancient Olthoi Queen has proven to be too great a menace to confront in a direct assault."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 2.0
+extent = 1.0
+message = "I've been studying her movements, watching her actions from afar, my perspicacity has allowed me to discover a weakness. But this weakness is not one that can easily be exploited."
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 2
+delay = 2.0
+extent = 1.0
+message = "Nuhmudira sighs."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+delay = 2.0
+extent = 1.0
+message = "As much as I dislike admitting when Asheron is correct, he has spoken true of the capacity of our bodies and the fragility of our forms. None, like you, will ever achieve the understanding that he possesses. This is a moment when we shall shine brighter than the Empyrean ever did."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 4
+delay = 2.0
+extent = 1.0
+message = "But this triumph will not come without sacrifice. I will need assistance in collecting several items necessary for this undertaking."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 5
+delay = 2.0
+extent = 1.0
+message = "To that end I have made decisions that will be considered suspect, but they are ultimately a necessity to see our continued prosperity. I beg your forgiveness now, of the affront that these words will undoubtedly be."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 6
+delay = 2.0
+extent = 1.0
+message = "I have offered assistance to the Virindi in the apprehension of the renegade Lugians and Tumeroks who, until recent months, had firmly been under their rule. In exchange, the Gerent of their species has offered an item of ubiquitous power. This item must be retrieved if I am to channel enough energy into the ritus that I must perform."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 7
+delay = 2.0
+extent = 1.0
+message = "The Gerent is located at 87.3 south and 17.5 west. He awaits the arrival of any Isparian and if you are able to reach him, will freely gift this item to you. Aerbax, the once Virindi, has apparently set his lesser minions against the Gerent, and though this being is of some power, he is new to this physical plane and as a result is vulnerable."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 8
+delay = 2.0
+extent = 1.0
+message = "Reach him, obtain this item, and return it to me. I will need only one, and you will be recompensed for your sacrifice."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "NuhmudiraEnergyCrystal@Ask"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "NuhmudiraDarkEssence@Ask"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "NuhmudiraDarkEssence@Ask"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "We have come closer to seeing the reign of this creature ended. Now, however, I must ask you to collect something of immense wickedness. When we freed ourselves from the Olthoi, we were given a time of respite; then came the Hopeslayer."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 2.0
+extent = 1.0
+message = "With his arrival the end of a world not our own became imminent. Yet we rose, despite our initial ignorance, to a victorious ending. One that we were able to celebrate and look back upon now with fond memories. We claimed this world when we spilled the Hopeslayer's blood."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 2.0
+extent = 1.0
+message = "We need a fragment of that darkness; it is a powerful focus. Without it, I fear I may lose my concentration during the ritus, and fail us all."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+delay = 2.0
+extent = 1.0
+message = "Aerbax holds this item now. In stasis, this object is protected by powerful wards. Perhaps within the confines of a dais."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 4
+delay = 2.0
+extent = 1.0
+message = "That is all I was able to decipher through my distant vision. I am sure that it has some bearing on what you will find there. Regardless of what you face, you must succeed and return this object to me. Without it, all is lost."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 5
+delay = 2.0
+extent = 1.0
+message = "He keeps it safe on his island. It is unlikely that he will know that we are making a move against this relic. Once he is aware that we have acquired such an antiquated and powerful artifact he will undoubtedly become enraged; then we shall need to face down the threat that he will pose."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 6
+delay = 2.0
+extent = 1.0
+message = "Yet, if we do not crush the olthoi here and now, there may not be a future for us to face Aerbax down. So this must be done. You can find his laboratory somewhere near these locations: 98 south and 98 west."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 7
+delay = 2.0
+extent = 1.0
+message = "Hurry, I need one of these objects as quickly as you can acquire them."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "NuhmudiraDarkEssence@Ask"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "NuhmudiraLivingTome@Ask"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "NuhmudiraLivingTome@Ask"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "And now my child, we come to the most deadly of the tasks that I must ask of the Children of Ispar."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 2.0
+extent = 1.0
+message = "In the farthest reaches of the western shore of Dereth, lying once beneath the waves, only now becoming present, is a temple. Ancient and timeless, a place of unknown fortune and foul intents has lain forgotten for millennia."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 2.0
+extent = 1.0
+message = "I need you to venture within the halls of this dark temple to collect a book for me. A book that is the compliment and conclusion to the ritus that I must undertake."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+delay = 2.0
+extent = 1.0
+message = "Now, I feel as though you must know what my intention is. The Olthoi Queen is an intelligent beast, capable of communicating with all that it views as its children. She is protective, matronly, and she has a weakness; the desire to protect and defend her young."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 4
+delay = 2.0
+extent = 1.0
+message = "The horde that has arrived beneath Dereth has come prepared to assail the island for as long as it may take to conquer, or destroy us. They have brought food stores, from wherever they last made their lairs. They have enough to support their horde for tens of years, perhaps hundreds."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 5
+delay = 2.0
+extent = 1.0
+message = "But we have been given a gift, for good or ill, by the undead that walk this world. A gift, a poison, that weakens and deadens the olthoi."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 6
+delay = 2.0
+extent = 1.0
+message = "With this, we can obliterate their race from Dereth once and for all; with fortune, perhaps from the world. My ritus will enable us to bring this about, my child."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 7
+delay = 2.0
+extent = 1.0
+message = "I will join my very essence with the Olthoi Queen and share the visions within her mind. I will know when these food stores are undefended, and then I will send those with poison to contaminate these food holds."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 8
+delay = 2.0
+extent = 1.0
+message = "We will poison their food and kill them all. The Queen will be vulnerable through this ritus. While she is weakened we must make a unified strike against her."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 9
+delay = 2.0
+extent = 1.0
+message = "I am certain that she will then bring her full forces to bear against us. We will not fail."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 10
+delay = 2.0
+extent = 1.0
+message = "Now, you must collect this book for me else I cannot complete this ritus. Without it the magic will be incomplete, and there will be no chance to accomplish our tasks."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 11
+delay = 2.0
+extent = 1.0
+message = "Go quickly. The temple is located at 33 south and 88 west. Return the book to me, our future relies upon your haste."
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 25373
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 1
+extent = 1.0
+message = "NuhmudiraEnergyCrystal"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "NuhmudiraEnergyCrystal"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+extent = 1.0
+message = "NuhmudiraEnergyCrystal"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+extent = 1.0
+message = "Nuhmudira's voice echoes on the wind. \"You have done very well, %tn. For your sacrifice I gift this to you. It is a small token of my appreciation.\""
+
+[[weenie.emote.action]]
+type = "Give"
+order = 2
+extent = 1.0
+destination_type = 0
+weenie_class_id = 25374
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+delay = 2.0
+extent = 1.0
+message = "We have come closer to seeing the reign of this creature ended. Now, however, I must ask you to collect something of immense wickedness. When we freed ourselves from the Olthoi, we were given a time of respite; then came the Hopeslayer."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 4
+delay = 2.0
+extent = 1.0
+message = "With his arrival the end of a world not our own became imminent. Yet we rose, despite our initial ignorance, to a victorious ending. One that we were able to celebrate and look back upon now with fond memories. We claimed this world when we spilled the Hopeslayer's blood."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 5
+delay = 2.0
+extent = 1.0
+message = "We need a fragment of that darkness; it is a powerful focus. Without it, I fear I may lose my concentration during the ritus, and fail us all."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 6
+delay = 2.0
+extent = 1.0
+message = "Aerbax holds this item now. In stasis, this object is protected by powerful wards. Perhaps within the confines of a dais."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 7
+delay = 2.0
+extent = 1.0
+message = "That is all I was able to decipher through my distant vision. I am sure that it has some bearing on what you will find there. Regardless of what you face, you must succeed and return this object to me. Without it, all is lost."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 8
+delay = 2.0
+extent = 1.0
+message = "He keeps it safe on his island. It is unlikely that he will know that we are making a move against this relic. Once he is aware that we have acquired such an antiquated and powerful artifact he will undoubtedly become enraged; then we shall need to face down the threat that he will pose."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 9
+delay = 2.0
+extent = 1.0
+message = "Yet, if we do not crush the olthoi here and now, there may not be a future for us to face Aerbax down. So this must be done. You can find his laboratory somewhere near these locations: 98 south and 98 west."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 10
+delay = 2.0
+extent = 1.0
+message = "Hurry, I need one of these objects as quickly as you can acquire them."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "NuhmudiraEnergyCrystal"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+destination_type = 0
+weenie_class_id = 25373
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 25371
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 1
+extent = 1.0
+message = "NuhmudiraDarkEssence"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "NuhmudiraDarkEssence"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+extent = 1.0
+message = "NuhmudiraDarkEssence"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+extent = 1.0
+message = "Nuhmudira smiles. \"Yes, this is the object that I needed, %tn. You have performed extraordinarily. Take this with my thanks.\""
+
+[[weenie.emote.action]]
+type = "Give"
+order = 2
+extent = 1.0
+destination_type = 0
+weenie_class_id = 25372
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+delay = 2.0
+extent = 1.0
+message = "And now my child, we come to the most deadly of the tasks that I must ask of the Children of Ispar."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 4
+delay = 2.0
+extent = 1.0
+message = "In the farthest reaches of the western shore of Dereth, lying once beneath the waves, only now becoming present, is a temple. Ancient and timeless, a place of unknown fortune and foul intents has lain forgotten for millennia."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 5
+delay = 2.0
+extent = 1.0
+message = "I need you to venture within the halls of this dark temple to collect a book for me. A book that is the compliment and conclusion to the ritus that I must undertake."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 6
+delay = 2.0
+extent = 1.0
+message = "Now, I feel as though you must know what my intention is. The Olthoi Queen is an intelligent beast, capable of communicating with all that it views as its children. She is protective, matronly, and she has a weakness; the desire to protect and defend her young."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 7
+delay = 2.0
+extent = 1.0
+message = "The horde that has arrived beneath Dereth has come prepared to assail the island for as long as it may take to conquer, or destroy us. They have brought food stores, from wherever they last made their lairs. They have enough to support their horde for tens of years, perhaps hundreds."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 8
+delay = 2.0
+extent = 1.0
+message = "But we have been given a gift, for good or ill, by the undead that walk this world. A gift, a poison, that weakens and deadens the olthoi."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 9
+delay = 2.0
+extent = 1.0
+message = "With this, we can obliterate their race from Dereth once and for all; with fortune, perhaps from the world. My ritus will enable us to bring this about, my child."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 10
+delay = 2.0
+extent = 1.0
+message = "I will join my very essence with the Olthoi Queen and share the visions within her mind. I will know when these food stores are undefended, and then I will send those with poison to contaminate these food holds."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 11
+delay = 2.0
+extent = 1.0
+message = "We will poison their food and kill them all. The Queen will be vulnerable through this ritus. While she is weakened we must make a unified strike against her."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 12
+delay = 2.0
+extent = 1.0
+message = "I am certain that she will then bring her full forces to bear against us. We will not fail."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 13
+delay = 2.0
+extent = 1.0
+message = "Now, you must collect this book for me else I cannot complete this ritus. Without it the magic will be incomplete, and there will be no chance to accomplish our tasks."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 14
+delay = 2.0
+extent = 1.0
+message = "Go quickly. The temple is located at 33 south and 88 west. Return the book to me, our future relies upon your haste."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "NuhmudiraDarkEssence"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+destination_type = 0
+weenie_class_id = 25371
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 25350
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+order = 1
+extent = 1.0
+message = "NuhmudiraLivingTome"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "NuhmudiraLivingTome"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+extent = 1.0
+message = "NuhmudiraLivingTome"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 1
+extent = 1.0
+message = "Nuhmudira's voice carries on the wind. \"Excellent...This book is the companion to my first. I will need to translate this correctly before I can lead our assault against the Olthoi Queen. Allow me to present you with this, %tn.\""
+
+[[weenie.emote.action]]
+type = "Give"
+order = 2
+extent = 1.0
+destination_type = 0
+weenie_class_id = 25406
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 3
+delay = 2.0
+extent = 1.0
+message = "\"It's a book I hope will one day bring cheer to the hearts of the children of this world.\""
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 4
+delay = 2.0
+extent = 1.0
+message = "Nuhmudira's voice echoes across the land. \"Children of Ispar, I must translate the contents of this book and prepare myself for the ritus. You have performed beyond my expectation and I swear that we shall soon rid our world of these creatures. I will call you to me within two days. Then, I shall enact the ritus and we shall strike the final blow against the Olthoi horde!\""
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "NuhmudiraLivingTome"
+
+[[weenie.emote.action]]
+type = "Give"
+extent = 1.0
+destination_type = 0
+weenie_class_id = 25350
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false

@@ -91,6 +91,7 @@
 - Emotions Unbound on: Kagami and Bayani give their kill tasks to Masters and Lords of a society.
 - Lay of the Land and Shedding Skin: tulips grow for the wedding, and the Florist takes them.
 - Celebration: the newlyweds, their gift boxes and the royal wedding cake are at the wedding.
+- Reign of Terror: Nuhmudira is in Zaikhal and rewards those who bring what she asks for.
 
 ## 0.2.0 (2026-12-24)
 
