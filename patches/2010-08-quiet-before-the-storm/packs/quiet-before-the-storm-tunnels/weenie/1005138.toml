@@ -1,0 +1,43 @@
+[[weenie]]
+class = 1005138
+class_name = "forgottentunnelsfieldclocksouth"
+type = "Generic"
+prov = { from = "authored", by = "Dereth Network", confidence = "low", note = "unseen: puts a field back up half an hour after its crystals went in, and when the dungeon wakes; the half hour is ours" }
+
+[weenie.int]
+PhysicsState = 1044
+HearLocalSignals = 1
+HearLocalSignalsRadius = 250
+
+[weenie.bool]
+Stuck = true
+IgnoreCollisions = true
+Visibility = true
+UiHidden = true
+
+[weenie.string]
+Name = "Energy Field Clock South"
+
+[weenie.did]
+Setup = 0x0200026B
+Icon = 0x06001066
+
+[[weenie.emote]]
+category = "Generation"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "StartEvent"
+extent = 1.0
+message = "NyrlehaSouthField"
+
+[[weenie.emote]]
+category = "ReceiveLocalSignal"
+probability = 1.0
+quest = "NyrlehaSouthFieldDown"
+
+[[weenie.emote.action]]
+type = "StartEvent"
+delay = 1800.0
+extent = 1.0
+message = "NyrlehaSouthField"

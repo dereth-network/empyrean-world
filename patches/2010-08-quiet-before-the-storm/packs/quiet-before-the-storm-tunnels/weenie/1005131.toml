@@ -1,0 +1,174 @@
+[[weenie]]
+class = 1005131
+class_name = "forgottentunnelsgeneratorsouth"
+type = "Creature"
+prov = { from = "authored", by = "Dereth Network", confidence = "low", note = "its lines, and that it takes both crystals at once: https://wiki.dereth.network/wiki/Forgotten_Tunnels_of_Nyr%27leha; its look is the wiki's picture; how long the field stays down is ours" }
+
+[weenie.int]
+ItemType = 16
+EncumbranceVal = 0
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 32
+PhysicsState = 2098200
+RadarBlipColor = 3
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+
+[weenie.bool]
+Stuck = true
+AllowGive = true
+IgnoreCollisions = true
+ReportCollisions = true
+GravityStatus = true
+Attackable = false
+ReportCollisionsAsEnvironment = true
+AiImmobile = true
+DontTurnOrMoveWhenGiving = true
+NpcLooksLikeObject = true
+
+[weenie.float]
+UseRadius = 3.0
+
+[weenie.string]
+Name = "Energy Field Generator"
+
+[weenie.did]
+Setup = 0x020017BD
+MotionTable = 0x090001E5
+SoundTable = 0x2000008A
+Icon = 0x06005A0C
+
+[weenie.attribute]
+Strength = { init_level = 10 }
+Endurance = { init_level = 10 }
+Quickness = { init_level = 10 }
+Coordination = { init_level = 10 }
+Focus = { init_level = 10 }
+Self = { init_level = 10 }
+
+[weenie.vital]
+MaxHealth = { init_level = 0 }
+MaxStamina = { init_level = 0 }
+MaxMana = { init_level = 0 }
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You feel the energy flowing from this device as your hand nears it. You decide it is best not to touch it."
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 1005048
+
+[[weenie.emote.action]]
+type = "InqOwnsItems"
+extent = 1.0
+destination_type = 0
+message = "NyrlehaSouthCrystal1"
+weenie_class_id = 1005048
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "Refuse"
+probability = 1.0
+weenie_class_id = 1005049
+
+[[weenie.emote.action]]
+type = "InqOwnsItems"
+extent = 1.0
+destination_type = 0
+message = "NyrlehaSouthCrystal1"
+weenie_class_id = 1005048
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "NyrlehaSouthCrystal1"
+
+[[weenie.emote.action]]
+type = "InqOwnsItems"
+extent = 1.0
+destination_type = 0
+message = "NyrlehaSouthCrystal2"
+weenie_class_id = 1005049
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "NyrlehaSouthCrystal1"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You think it would be wise to insert both crystals at the same time."
+
+[[weenie.emote]]
+category = "TestSuccess"
+probability = 1.0
+quest = "NyrlehaSouthCrystal2"
+
+[[weenie.emote.action]]
+type = "TakeItems"
+extent = 1.0
+destination_type = 0
+weenie_class_id = 1005048
+stack_size = -1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "TakeItems"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 1005049
+stack_size = -1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 2
+extent = 1.0
+message = "You drop all of the orange crystals you have into the device."
+
+[[weenie.emote.action]]
+type = "StopEvent"
+order = 3
+extent = 1.0
+message = "NyrlehaSouthField"
+
+[[weenie.emote.action]]
+type = "LocalSignal"
+order = 4
+extent = 1.0
+message = "NyrlehaSouthFieldDown"
+
+[[weenie.emote]]
+category = "TestFailure"
+probability = 1.0
+quest = "NyrlehaSouthCrystal2"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "You think it would be wise to insert both crystals at the same time."

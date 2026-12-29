@@ -1,0 +1,40 @@
+[[weenie]]
+class = 1005121
+class_name = "forgottentunnelslevereast"
+type = "Switch"
+prov = { from = "authored", by = "Dereth Network", confidence = "low", note = "a lever in the east golem room (the wiki's map); its look is that of the levers in halls with the same walls" }
+
+[weenie.int]
+ItemType = 128
+ItemUseable = 48
+PhysicsState = 16
+Active = 1
+ActivationResponse = 2048
+
+[weenie.bool]
+Stuck = true
+Ethereal = false
+GravityStatus = false
+
+[weenie.float]
+UseRadius = 2.5
+
+[weenie.string]
+Name = "Lever"
+
+[weenie.did]
+Setup = 0x02001207
+MotionTable = 0x0900006F
+SoundTable = 0x20000045
+Icon = 0x060010E8
+PhysicsEffectTable = 0x3400002B
+UseTargetAnimation = 0x10000051
+
+[[weenie.emote]]
+category = "Activation"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "LocalSignal"
+extent = 1.0
+message = "NyrlehaEastLever"

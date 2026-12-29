@@ -1,0 +1,52 @@
+[[weenie]]
+class = 1005100
+class_name = "forgottentunnelsdropdoor"
+type = "Door"
+prov = { from = "authored", by = "Dereth Network", confidence = "low", note = "opens five minutes after the ring is used and stays open 3 to 5 minutes (https://wiki.dereth.network/wiki/Forgotten_Tunnels_of_Nyr%27leha); four of them are ours" }
+
+[weenie.int]
+ItemType = 128
+Mass = 500
+ItemUseable = 1
+Value = 0
+PhysicsState = 24
+HearLocalSignals = 1
+HearLocalSignalsRadius = 250
+
+[weenie.bool]
+Stuck = true
+Open = false
+ReportCollisions = true
+Ethereal = false
+GravityStatus = false
+ResetMessagePending = false
+DefaultOpen = false
+
+[weenie.float]
+UseRadius = 2.0
+
+[weenie.string]
+Name = "Door"
+
+[weenie.did]
+Setup = 0x02000281
+MotionTable = 0x09000016
+SoundTable = 0x20000022
+Icon = 0x06001412
+PhysicsEffectTable = 0x3400002B
+
+[[weenie.emote]]
+category = "ReceiveLocalSignal"
+probability = 1.0
+quest = "NyrlehaRingTaken"
+
+[[weenie.emote.action]]
+type = "OpenMe"
+delay = 300.0
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "CloseMe"
+order = 1
+delay = 240.0
+extent = 1.0

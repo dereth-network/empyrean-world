@@ -1,0 +1,51 @@
+[[weenie]]
+class = 1005102
+class_name = "forgottentunnelseastleverdoor"
+type = "Door"
+prov = { from = "authored", by = "Dereth Network", confidence = "low", note = "a golem room's lever opens the ramp's door and the north or south one; which of the two, and how long, is ours" }
+
+[weenie.int]
+ItemType = 128
+Mass = 500
+ItemUseable = 1
+Value = 0
+PhysicsState = 24
+HearLocalSignals = 1
+HearLocalSignalsRadius = 250
+
+[weenie.bool]
+Stuck = true
+Open = false
+ReportCollisions = true
+Ethereal = false
+GravityStatus = false
+ResetMessagePending = false
+DefaultOpen = false
+
+[weenie.float]
+UseRadius = 2.0
+
+[weenie.string]
+Name = "Door"
+
+[weenie.did]
+Setup = 0x02000281
+MotionTable = 0x09000016
+SoundTable = 0x20000022
+Icon = 0x06001412
+PhysicsEffectTable = 0x3400002B
+
+[[weenie.emote]]
+category = "ReceiveLocalSignal"
+probability = 1.0
+quest = "NyrlehaEastLever"
+
+[[weenie.emote.action]]
+type = "OpenMe"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "CloseMe"
+order = 1
+delay = 300.0
+extent = 1.0

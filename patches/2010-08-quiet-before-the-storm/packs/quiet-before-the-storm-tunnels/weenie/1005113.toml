@@ -1,0 +1,39 @@
+[[weenie]]
+class = 1005113
+class_name = "forgottentunnelslockedmoarsmansouth"
+type = "Door"
+prov = { from = "authored", by = "Dereth Network", confidence = "low", note = "each room's key opens only that room's door (https://wiki.dereth.network/wiki/Forgotten_Tunnels_of_Nyr%27leha); that no lockpick does, and the minute before it shuts, are ours" }
+
+[weenie.int]
+ItemType = 128
+Mass = 500
+ItemUseable = 32
+Value = 0
+ResistLockpick = 9999
+PhysicsState = 24
+
+[weenie.bool]
+Stuck = true
+Open = false
+ReportCollisions = true
+Ethereal = false
+GravityStatus = false
+ResetMessagePending = false
+DefaultOpen = false
+Locked = true
+DefaultLocked = true
+
+[weenie.float]
+ResetInterval = 60.0
+UseRadius = 2.0
+
+[weenie.string]
+Name = "Door"
+LockCode = "nyrlehamoarsmansouth"
+
+[weenie.did]
+Setup = 0x02000281
+MotionTable = 0x09000016
+SoundTable = 0x20000022
+Icon = 0x06001412
+PhysicsEffectTable = 0x3400002B

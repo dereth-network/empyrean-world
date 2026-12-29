@@ -1,0 +1,90 @@
+[[weenie]]
+class = 1005132
+class_name = "forgottentunnelsring"
+type = "Generic"
+prov = { from = "authored", by = "Dereth Network", confidence = "low", note = "its lines, and that all four crystals must be in first: https://wiki.dereth.network/wiki/Forgotten_Tunnels_of_Nyr%27leha" }
+
+[weenie.int]
+ItemType = 128
+ItemUseable = 32
+PhysicsState = 1032
+
+[weenie.bool]
+Stuck = true
+Attackable = false
+
+[weenie.float]
+UseRadius = 3.0
+
+[weenie.string]
+Name = "Energy Ring"
+
+[weenie.did]
+Setup = 0x02001A05
+Icon = 0x06006DFC
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "InqEvent"
+extent = 1.0
+message = "NyrlehaNorthField"
+
+[[weenie.emote]]
+category = "EventSuccess"
+probability = 1.0
+quest = "NyrlehaNorthField"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "As you reach for the ring your hand burns from the fields surrounding it."
+
+[[weenie.emote]]
+category = "EventFailure"
+probability = 1.0
+quest = "NyrlehaNorthField"
+
+[[weenie.emote.action]]
+type = "InqEvent"
+extent = 1.0
+message = "NyrlehaSouthField"
+
+[[weenie.emote]]
+category = "EventSuccess"
+probability = 1.0
+quest = "NyrlehaSouthField"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "As you reach for the ring your hand burns from the fields surrounding it."
+
+[[weenie.emote]]
+category = "EventFailure"
+probability = 1.0
+quest = "NyrlehaSouthField"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+extent = 1.0
+message = "As you try to grab the ring a new one appears in your hand."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 1005050
+stack_size = 1
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "LocalSignal"
+order = 2
+extent = 1.0
+message = "NyrlehaRingTaken"

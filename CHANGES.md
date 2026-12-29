@@ -87,6 +87,7 @@
 - Launch: creatures stand in the right rooms in nine dungeons, and four empty places have theirs.
 - Launch: `@telepoi` finds the towns by name.
 - Shifting Tactics on: the Tactical Arena's tower defense game can be played.
+- Quiet Before the Storm on: the Forgotten Tunnels of Nyr'leha can be played, with all three society shields.
 - Launch: 247 camps, vendors, lifestones and other things wait for the month retail added them.
 - Emotions Unbound on: Kagami and Bayani give their kill tasks to Masters and Lords of a society.
 - Lay of the Land and Shedding Skin: tulips grow for the wedding, and the Florist takes them.

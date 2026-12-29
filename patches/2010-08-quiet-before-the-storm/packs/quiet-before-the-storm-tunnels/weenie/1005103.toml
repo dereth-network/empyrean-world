@@ -1,0 +1,51 @@
+[[weenie]]
+class = 1005103
+class_name = "forgottentunnelsupperdoor"
+type = "Door"
+prov = { from = "authored", by = "Dereth Network", confidence = "low", note = "a gem style lever opens a door midway (https://wiki.dereth.network/wiki/Forgotten_Tunnels_of_Nyr%27leha); 30 seconds are ours" }
+
+[weenie.int]
+ItemType = 128
+Mass = 500
+ItemUseable = 1
+Value = 0
+PhysicsState = 24
+HearLocalSignals = 1
+HearLocalSignalsRadius = 40
+
+[weenie.bool]
+Stuck = true
+Open = false
+ReportCollisions = true
+Ethereal = false
+GravityStatus = false
+ResetMessagePending = false
+DefaultOpen = false
+
+[weenie.float]
+UseRadius = 2.0
+
+[weenie.string]
+Name = "Door"
+
+[weenie.did]
+Setup = 0x02000281
+MotionTable = 0x09000016
+SoundTable = 0x20000022
+Icon = 0x06001412
+PhysicsEffectTable = 0x3400002B
+
+[[weenie.emote]]
+category = "ReceiveLocalSignal"
+probability = 1.0
+quest = "NyrlehaUpperLever"
+
+[[weenie.emote.action]]
+type = "OpenMe"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "CloseMe"
+order = 1
+delay = 30.0
+extent = 1.0
