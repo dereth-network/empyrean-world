@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+## 0.3.0 (2026-12-30)
+
 - All 167 months can be hosted, from Launch to the last patch of May 2014, each with its own creatures, quests, shops and loot.
 - End of retail: over 1,600 creatures have the level, health, attributes and armor recorded on retail.
 - End of retail: over 600 weapons, armor pieces and other items have the values, spells and texts recorded on retail.
